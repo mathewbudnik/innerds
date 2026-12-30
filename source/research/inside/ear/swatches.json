@@ -1,0 +1,600 @@
+{
+ "eardrum-living": [
+  {
+   "hex": "#724744",
+   "from": "eardrum-right-living",
+   "box": [
+    1270,
+    900,
+    1370,
+    1000
+   ],
+   "note": "front lower part, dark air behind it"
+  },
+  {
+   "hex": "#7c4f48",
+   "from": "eardrum-right-living",
+   "box": [
+    560,
+    1050,
+    640,
+    1150
+   ],
+   "note": "lower back part, dark air behind it"
+  },
+  {
+   "hex": "#9f6c57",
+   "from": "eardrum-right-living",
+   "box": [
+    800,
+    1100,
+    950,
+    1250
+   ],
+   "note": "middle, the inner wall shines through"
+  },
+  {
+   "hex": "#8d6146",
+   "from": "eardrum-right-chorda-living",
+   "box": [
+    1250,
+    950,
+    1330,
+    1030
+   ],
+   "note": "front lower part; warm light"
+  },
+  {
+   "hex": "#9d7a5c",
+   "from": "eardrum-right-chorda-living",
+   "box": [
+    560,
+    950,
+    660,
+    1050
+   ],
+   "note": "back part; warm light"
+  }
+ ],
+ "eardrum-fresh": [
+  {
+   "hex": "#878e95",
+   "from": "ossicles-and-windows-autopsy",
+   "box": [
+    88,
+    120,
+    108,
+    134
+   ],
+   "note": "free drum, lifted from its groove, lower part; Fig. 1 A, cold light"
+  },
+  {
+   "hex": "#979ba4",
+   "from": "ossicles-and-windows-autopsy",
+   "box": [
+    80,
+    96,
+    92,
+    106
+   ],
+   "note": "free drum, beside the handle; Fig. 1 A, cold light"
+  }
+ ],
+ "eardrum-rim-living": [
+  {
+   "hex": "#976746",
+   "from": "eardrum-right-chorda-living",
+   "box": [
+    625,
+    1400,
+    655,
+    1430
+   ],
+   "note": "thick rim, lower back; warm light"
+  }
+ ],
+ "hammer-under-skin-living": [
+  {
+   "hex": "#c28b78",
+   "from": "eardrum-right-living",
+   "box": [
+    1290,
+    650,
+    1350,
+    690
+   ],
+   "note": "short process under the drum skin"
+  },
+  {
+   "hex": "#b9674c",
+   "from": "eardrum-right-living",
+   "box": [
+    1150,
+    840,
+    1210,
+    880
+   ],
+   "note": "handle with its vessels"
+  },
+  {
+   "hex": "#c09d64",
+   "from": "eardrum-right-chorda-living",
+   "box": [
+    1290,
+    770,
+    1340,
+    810
+   ],
+   "note": "handle; warm light"
+  },
+  {
+   "hex": "#bcb683",
+   "from": "eardrum-right-chorda-living",
+   "box": [
+    1040,
+    1040,
+    1090,
+    1090
+   ],
+   "note": "flat tip; greenish light"
+  },
+  {
+   "hex": "#c46f5b",
+   "from": "through-drum-hole-living",
+   "box": [
+    345,
+    320,
+    385,
+    345
+   ],
+   "note": "tip seen in the hole; reddish light"
+  }
+ ],
+ "chorda-living": [
+  {
+   "hex": "#c8ceb3",
+   "from": "eardrum-right-chorda-living",
+   "box": [
+    800,
+    560,
+    880,
+    600
+   ],
+   "note": "seen through the drum; greenish light"
+  }
+ ],
+ "canal-skin-living": [
+  {
+   "hex": "#bc7e6b",
+   "from": "eardrum-right-living",
+   "box": [
+    1550,
+    1200,
+    1700,
+    1350
+   ],
+   "note": "front wall next to the drum"
+  },
+  {
+   "hex": "#d27c6a",
+   "from": "eardrum-right-living",
+   "box": [
+    900,
+    1600,
+    1050,
+    1700
+   ],
+   "note": "floor next to the drum, flushed"
+  },
+  {
+   "hex": "#b2754f",
+   "from": "eardrum-right-chorda-living",
+   "box": [
+    1500,
+    1450,
+    1600,
+    1600
+   ],
+   "note": "front wall; warm light"
+  },
+  {
+   "hex": "#a65c56",
+   "from": "through-drum-hole-living",
+   "box": [
+    650,
+    290,
+    690,
+    340
+   ],
+   "note": "back wall; reddish light"
+  }
+ ],
+ "vessel-on-drum-living": [
+  {
+   "hex": "#b65746",
+   "from": "eardrum-right-living",
+   "box": [
+    1122,
+    800,
+    1146,
+    824
+   ],
+   "note": "vessel beside the handle"
+  }
+ ],
+ "anvil-probably-living": [
+  {
+   "hex": "#d6b295",
+   "from": "back-wall-endoscope",
+   "box": [
+    705,
+    80,
+    722,
+    108
+   ],
+   "note": "long leg, C"
+  },
+  {
+   "hex": "#e9d0bc",
+   "from": "back-wall-endoscope",
+   "box": [
+    160,
+    70,
+    168,
+    105
+   ],
+   "note": "long leg, A, bright side"
+  }
+ ],
+ "anvil-living": [
+  {
+   "hex": "#a15149",
+   "from": "through-drum-hole-living",
+   "box": [
+    495,
+    283,
+    522,
+    300
+   ],
+   "note": "long leg; reddish light"
+  }
+ ],
+ "stirrup-living": [
+  {
+   "hex": "#996665",
+   "from": "through-drum-hole-living",
+   "box": [
+    590,
+    360,
+    602,
+    370
+   ],
+   "note": "rear leg; reddish light"
+  }
+ ],
+ "stirrup-fresh": [
+  {
+   "hex": "#f0f4dc",
+   "from": "ossicles-and-windows-autopsy",
+   "box": [
+    380,
+    302,
+    390,
+    308
+   ],
+   "note": "loose stirrup, neck, over-lit; Fig. 1 E"
+  },
+  {
+   "hex": "#c7b498",
+   "from": "ossicles-and-windows-autopsy",
+   "box": [
+    384,
+    288,
+    390,
+    296
+   ],
+   "note": "loose stirrup, joint face of the head; Fig. 1 E"
+  },
+  {
+   "hex": "#a09c88",
+   "from": "ossicles-and-windows-autopsy",
+   "box": [
+    351,
+    298,
+    361,
+    310
+   ],
+   "note": "loose stirrup, thin footplate (by its shape); Fig. 1 E"
+  }
+ ],
+ "stapedius-tendon-probably-living": [
+  {
+   "hex": "#caac90",
+   "from": "back-wall-endoscope",
+   "box": [
+    470,
+    175,
+    485,
+    187
+   ],
+   "note": "B"
+  },
+  {
+   "hex": "#dcc4b8",
+   "from": "back-wall-endoscope",
+   "box": [
+    104,
+    92,
+    116,
+    97
+   ],
+   "note": "A"
+  }
+ ],
+ "middle-ear-lining-probably-living": [
+  {
+   "hex": "#b09d83",
+   "from": "back-wall-endoscope",
+   "box": [
+    150,
+    175,
+    190,
+    205
+   ],
+   "note": "promontory, A"
+  },
+  {
+   "hex": "#b59780",
+   "from": "back-wall-endoscope",
+   "box": [
+    315,
+    75,
+    345,
+    105
+   ],
+   "note": "back wall, B"
+  }
+ ],
+ "middle-ear-lining-living": [
+  {
+   "hex": "#7e433e",
+   "from": "through-drum-hole-living",
+   "box": [
+    255,
+    440,
+    300,
+    470
+   ],
+   "note": "promontory; reddish light"
+  },
+  {
+   "hex": "#875447",
+   "from": "through-drum-hole-living",
+   "box": [
+    470,
+    395,
+    520,
+    430
+   ],
+   "note": "promontory, vessel-rich; reddish light"
+  }
+ ],
+ "facial-nerve-bulge-probably-living": [
+  {
+   "hex": "#b29179",
+   "from": "back-wall-endoscope",
+   "box": [
+    112,
+    38,
+    128,
+    50
+   ],
+   "note": "nerve behind thin bone and lining, A"
+  }
+ ],
+ "side-canal-bulge-probably-living": [
+  {
+   "hex": "#a48773",
+   "from": "back-wall-endoscope",
+   "box": [
+    60,
+    25,
+    76,
+    42
+   ],
+   "note": "canal behind bone and lining, A"
+  }
+ ],
+ "lining-vessel-living": [
+  {
+   "hex": "#842d2f",
+   "from": "through-drum-hole-living",
+   "box": [
+    345,
+    432,
+    352,
+    450
+   ],
+   "note": "larger vessel on the promontory"
+  }
+ ],
+ "bone-drilled-living": [
+  {
+   "hex": "#c19480",
+   "from": "cochlea-opened-in-operation",
+   "box": [
+    280,
+    420,
+    330,
+    470
+   ],
+   "note": "dense bone round the labyrinth, C; pinkish light"
+  },
+  {
+   "hex": "#f3cfba",
+   "from": "cochlea-opened-in-operation",
+   "box": [
+    462,
+    250,
+    490,
+    268
+   ],
+   "note": "canal wall, B; pinkish light"
+  }
+ ],
+ "jugular-bulb-living": [
+  {
+   "hex": "#8c6774",
+   "from": "cochlea-opened-in-operation",
+   "box": [
+    592,
+    222,
+    606,
+    236
+   ],
+   "note": "vein under the floor of the middle ear, B"
+  }
+ ],
+ "nerve-8-living": [
+  {
+   "hex": "#c8837b",
+   "from": "nerve-8-living",
+   "box": [
+    73,
+    74,
+    79,
+    84
+   ],
+   "note": "B, upper"
+  },
+  {
+   "hex": "#da9885",
+   "from": "nerve-8-living",
+   "box": [
+    88,
+    102,
+    96,
+    107
+   ],
+   "note": "B, lower"
+  },
+  {
+   "hex": "#f9a68c",
+   "from": "nerve-8-living",
+   "box": [
+    340,
+    110,
+    352,
+    130
+   ],
+   "note": "C, bright"
+  }
+ ],
+ "tube-cartilage-fixed": [
+  {
+   "hex": "#bda49f",
+   "from": "tube-cartilage-cadaver",
+   "box": [
+    490,
+    108,
+    540,
+    120
+   ],
+   "note": "side plate, B"
+  },
+  {
+   "hex": "#c2aead",
+   "from": "tube-cartilage-cadaver",
+   "box": [
+    540,
+    392,
+    580,
+    399
+   ],
+   "note": "side plate, D"
+  }
+ ],
+ "palate-muscle-fixed": [
+  {
+   "hex": "#7e5351",
+   "from": "tube-cartilage-cadaver",
+   "box": [
+    505,
+    148,
+    530,
+    156
+   ],
+   "note": "levator beside the tube, B"
+  }
+ ],
+ "bone-dissected": [
+  {
+   "hex": "#d5d9eb",
+   "from": "round-window-from-inside",
+   "box": [
+    20,
+    380,
+    100,
+    450
+   ],
+   "note": "dense bone round the cochlea; cold light"
+  },
+  {
+   "hex": "#c3bfc1",
+   "from": "round-window-from-inside",
+   "box": [
+    600,
+    330,
+    660,
+    390
+   ],
+   "note": "dense bone round the cochlea; cold light"
+  }
+ ],
+ "light-check": [
+  {
+   "hex": "#f7f5e9",
+   "from": "eardrum-right-living",
+   "box": [
+    1160,
+    1115,
+    1185,
+    1145
+   ],
+   "note": "glare on the drum"
+  },
+  {
+   "hex": "#ccd4c4",
+   "from": "eardrum-right-chorda-living",
+   "box": [
+    1180,
+    1215,
+    1220,
+    1240
+   ],
+   "note": "glare on the drum"
+  },
+  {
+   "hex": "#fbfbf6",
+   "from": "back-wall-endoscope",
+   "box": [
+    712,
+    150,
+    722,
+    158
+   ],
+   "note": "glare on the anvil, C"
+  },
+  {
+   "hex": "#e8c3c4",
+   "from": "through-drum-hole-living",
+   "box": [
+    615,
+    377,
+    619,
+    381
+   ],
+   "note": "glare on the stirrup"
+  }
+ ]
+}

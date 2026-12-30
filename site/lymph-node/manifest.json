@@ -1,0 +1,2789 @@
+{
+ "id": "lymph-node",
+ "category": "The body",
+ "model": "model.glb",
+ "environment": "../env/studio_small_08_1k.hdr",
+ "environmentIntensity": 0.9,
+ "autoRotate": false,
+ "scale": "Enlarged 12 times",
+ "liftLabel": "Take apart",
+ "keyLight": {
+  "azimuth": -32,
+  "elevation": 40,
+  "intensity": 1.9,
+  "color": "#fff3e6",
+  "follow": true
+ },
+ "order": 13.6,
+ "title": "A human lymph node",
+ "kicker": "Enlarged",
+ "blurb": "A lymph node about 12 mm long, cut in two along its length. Lymph comes in over the round side, seeps through the sinuses past crowds of immune cells, and leaves at the hilum.",
+ "camera": {
+  "azimuth": -8,
+  "elevation": 16,
+  "fov": 24
+ },
+ "apartView": {
+  "azimuth": 0,
+  "elevation": 8
+ },
+ "context": 0.06,
+ "tissue": {
+  "skin": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.22,
+   "fine": 1.1
+  },
+  "cut": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.05,
+   "fine": 0.5,
+   "shine": 0.35
+  },
+  "sinus cut": {
+   "mottle": 0.22,
+   "over": 0.9,
+   "relief": 0.1,
+   "fine": 0.5,
+   "shine": 0.6
+  },
+  "capsule": {
+   "mottle": 0.08,
+   "over": 6,
+   "relief": 0.1,
+   "fine": 0.8
+  },
+  "trabecula": {
+   "mottle": 0.08,
+   "over": 3,
+   "relief": 0.1,
+   "fine": 0.5
+  },
+  "follicle": {
+   "mottle": 0.1,
+   "over": 2,
+   "relief": 0.1,
+   "fine": 0.5
+  },
+  "cortex": {
+   "mottle": 0.09,
+   "over": 4,
+   "relief": 0.1,
+   "fine": 0.6
+  },
+  "paracortex": {
+   "mottle": 0.09,
+   "over": 3,
+   "relief": 0.1,
+   "fine": 0.6
+  },
+  "cord": {
+   "mottle": 0.12,
+   "over": 2,
+   "relief": 0.1,
+   "fine": 0.5
+  },
+  "sinus": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.02,
+   "fine": 1,
+   "clear": [
+    0.3,
+    0.8
+   ],
+   "sunk": 0.5
+  },
+  "lymph vessel": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.02,
+   "fine": 1,
+   "clear": [
+    0.52,
+    0.92
+   ]
+  },
+  "flap": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0,
+   "fine": 1
+  },
+  "venule": {
+   "mottle": 0.06,
+   "over": 1,
+   "relief": 0.04,
+   "fine": 0.4
+  },
+  "fat": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.16,
+   "fine": 1.5
+  },
+  "fat vessel": {
+   "mottle": 0.04,
+   "over": 1,
+   "relief": 0.02,
+   "fine": 0.4
+  },
+  "vessel cut": {
+   "mottle": 0.06,
+   "over": 1,
+   "relief": 0.06,
+   "fine": 0.4
+  },
+  "plug cut": {
+   "strands": [
+    1.3,
+    0.45
+   ],
+   "second": "#f3e2c6",
+   "glint": [
+    0.05,
+    0.04,
+    0.03
+   ]
+  },
+  "artery": {
+   "mottle": 0.05,
+   "over": 3,
+   "relief": 0.04,
+   "fine": 0.5
+  },
+  "vein": {
+   "mottle": 0.05,
+   "over": 3,
+   "relief": 0.04,
+   "fine": 0.5
+  },
+  "mantle": {
+   "mottle": 0.1,
+   "over": 4,
+   "relief": 0.2,
+   "fine": 2
+  },
+  "dark zone": {
+   "mottle": 0.1,
+   "over": 4,
+   "relief": 0.2,
+   "fine": 2
+  },
+  "light zone": {
+   "mottle": 0.1,
+   "over": 6,
+   "relief": 0.16,
+   "fine": 2
+  },
+  "mantle cell": {
+   "mottle": 0.16,
+   "over": 5,
+   "relief": 0.05,
+   "fine": 0.7
+  },
+  "dark cell": {
+   "mottle": 0.14,
+   "over": 6,
+   "relief": 0.05,
+   "fine": 0.8
+  },
+  "light cell": {
+   "mottle": 0.08,
+   "over": 7,
+   "relief": 0.05,
+   "fine": 0.8
+  },
+  "net": {
+   "mottle": 0.06,
+   "over": 3,
+   "relief": 0.05,
+   "fine": 0.6
+  },
+  "lining": {
+   "mottle": 0.05,
+   "over": 6,
+   "relief": 0.05,
+   "fine": 1
+  },
+  "vessel wall": {
+   "strands": [
+    2.6,
+    0.8
+   ],
+   "second": "#e6bcae",
+   "glint": [
+    0.05,
+    0.03,
+    0.03
+   ]
+  },
+  "wall cut": {
+   "mottle": 0.1,
+   "over": 2,
+   "relief": 0.1,
+   "fine": 0.5
+  },
+  "cusp": {
+   "mottle": 0.04,
+   "over": 5,
+   "relief": 0.04,
+   "fine": 0.8
+  }
+ },
+ "notes": [
+  "This node is drawn from published measurements and pictures of human lymph nodes, not scanned from one person. Every shape follows a rule, so no lump, follicle or vessel is a copy of a real one.",
+  "In life it would be 12 mm long, 8 mm high and 6 mm thick (0.5 by 0.3 by 0.2 in), a node of ordinary size. The page shows it 12 times larger.",
+  "Two layers are drawn twice as thick as in life, or you would hardly see them: the capsule and the sinus under it. The finest blood vessels are about twice too thick as well, and the high endothelial venules two to three times. The rest keeps its true proportions.",
+  "Nodes point every way in the body. That the notch faces down here is our choice.",
+  "The outside takes its color from a photograph of a living node, and its fine red vessels are painted by rule. We found no photograph of a living node cut open. So the colors inside are a gentle code that tells the tissues apart, not what a surgeon would see.",
+  "Red marks the artery and blue the vein, as in most anatomy books. Amber marks the high endothelial venules.",
+  "About one follicle in three has a germinal center here. That is a choice: it shows a node at work.",
+  "The front half is only a lid. Its medulla is worked out just behind the cut, and it holds no blood vessels.",
+  "The last two steps leave the 12 times scale. The follicle is shown about 200 times larger than life, the piece of lymph vessel about 100 times.",
+  "The descriptions were written from named sources, and a second reader compared most of them with those sources. Both are AI agents. No physician or teacher has looked at this page yet."
+ ],
+ "sources": [
+  {
+   "id": "M2",
+   "title": "Human Anatomy, 1907, pages 935 to 939, with Figs. 789 to 791: sizes measured by us",
+   "url": "https://archive.org/details/humananatomyincl00pierrich",
+   "licence": "Public domain",
+   "credit": "George A. Piersol (editor); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "M3",
+   "title": "Atlas and Epitome of Human Histology, 1903, Plate 23: a human node from the neck, sizes measured by us",
+   "url": "https://archive.org/details/cu31924001036429",
+   "licence": "Public domain",
+   "credit": "Johannes Sobotta; scan: Cornell University Library, Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "M4",
+   "title": "Determining the combined effect of the lymphatic valve leaflets and sinus on resistance to forward flow (Journal of Biomechanics, 2015): the proportions of the valve, from rats",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4600660/",
+   "licence": "No open licence; author manuscript in PubMed Central; used for facts only",
+   "credit": "John T. Wilson and others; doi 10.1016/j.jbiomech.2015.07.045",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "M5",
+   "title": "IL-21 shapes germinal center polarization via light zone B cell selection and cyclin D3 upregulation (Journal of Experimental Medicine, 2023): which way the light zone points, in mice",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10355162/",
+   "licence": "CC BY 4.0; used for facts only",
+   "credit": "Lina Petersone and others; doi 10.1084/jem.20221653",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "M1",
+   "title": "Microvascular architecture of human epicolic and paracolic lymph nodes (Pathology, Research and Practice, 2012, abstract): capillary cages around the follicles",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22296861/",
+   "licence": "No open licence found (Europe PMC lists none); used for facts only",
+   "credit": "K. Pitynski and others; doi 10.1016/j.prp.2011.12.008",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN1",
+   "title": "SEER Training Modules: Lymph Nodes",
+   "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/nodes.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN2",
+   "title": "StatPearls: Anatomy, Lymph Nodes",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557717/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Maciej Więcław, Vikas Gupta; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN3",
+   "title": "Lymph Node Subcapsular Sinus Macrophages as the Frontline of Lymphatic Immune Defense (Frontiers in Immunology, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6413714/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Louie DAP, Liao S; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN4",
+   "title": "Gray's Anatomy, 1918 edition, page 689: structure of the lymph nodes, their sinuses and blood vessels",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/689/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN5",
+   "title": "Characterization of ex vivo healthy human axillary lymph nodes with high resolution 7 Tesla MRI (European Radiology, 2011)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3034875/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Korteweg MA, Zwanenburg JJ, van Diest PJ, van den Bosch MA, Luijten PR, van Hillegersberg R, Mali WP, Veldhuis WB; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN6",
+   "title": "Gray's Anatomy, 1918 edition, page 687: structure and valves of the lymph vessels",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/687/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN7",
+   "title": "The origin of the cells in the efferent lymph from a single lymph node (The Journal of Experimental Medicine, 1965)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2138009/",
+   "licence": "CC BY-NC-SA 4.0; used for facts only, no text copied",
+   "credit": "Hall JG, Morris B; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN8",
+   "title": "The influence of the lymph node on the protein concentration of efferent lymph leaving the node (The Journal of Physiology, 1977, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/839457/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Quin JW, Shannon AD; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN9",
+   "title": "StatPearls: Lymphadenopathy",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK558918/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ruby Maini, Shivaraj Nagalli; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN10",
+   "title": "Smooth muscle in lymph node capsule and trabeculae (The Anatomical Record, 1975, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1200408/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Folse DS, Beathard GA, Granholm NA; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN11",
+   "title": "Multitier mechanics control stromal adaptations in the swelling lymph node (Nature Immunology, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9355878/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Assen FP, Abe J, Hons M, Hauschild R, Shamipour S, and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN12",
+   "title": "Gray's Anatomy, 1918 edition, page 688: the lymph nodes, capsule and trabeculae",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/688/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN13",
+   "title": "Stromal transdifferentiation drives lipomatosis and induces extensive vascular remodeling in the aging human lymph node (The Journal of Pathology, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10108032/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bekkhus T, Olofsson A, Sun Y, Magnusson PU, Ulvmar MH; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN14",
+   "title": "Inguinal lymph nodes: size, number, and other characteristics in asymptomatic patients by CT (Surgical and Radiologic Anatomy, 2014, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24435023/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Bontumasi N, Jacobson JA, Caoili E, Brandon C, Kim SM, Jamadar D; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN15",
+   "title": "Multiscale deep learning framework captures systemic immune features in lymph nodes predictive of triple negative breast cancer outcome in large-scale studies (The Journal of Pathology, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10720675/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Verghese G, Li M, Liu F, Lohan A, Kurian NC, and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN16",
+   "title": "New tools for immunologists: models of lymph node function from cells to tissues (Frontiers in Immunology, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10206051/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "Ozulumba T, Montalbine AN, Ortiz-Cárdenas JE, Pompano RR; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN17",
+   "title": "Two-photon imaging of lymphocyte motility and antigen response in intact lymph node (Science, 2002, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12016203/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Miller MJ, Wei SH, Parker I, Cahalan MD; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN18",
+   "title": "Dynamics of CD8+ T cell priming by dendritic cells in intact lymph nodes (Nature Immunology, 2003, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12730692/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Bousso P, Robey E; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN19",
+   "title": "The normal human lymph node cell classification and landscape defined by high-dimensional spatial proteomics (PLoS ONE, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13099103/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Bolognesi MM, Dall'Olio L, Mandelli GE, Lorenzi L, Bosisio FM, and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN20",
+   "title": "High endothelial venules (HEVs) in immunity, inflammation and cancer (Angiogenesis, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8487881/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Blanchard L, Girard JP; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN21",
+   "title": "The arterial blood supply of human inguinal and mesenteric lymph nodes (Journal of Anatomy, 1986, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3693046/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Semeraro D, Davies JD; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN22",
+   "title": "The flow of blood to lymph nodes and its relation to lymphocyte traffic and the immune response (The Journal of Experimental Medicine, 1977, abstract)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2180596/",
+   "licence": "CC BY-NC-SA 4.0; only the abstract was read, for facts",
+   "credit": "Hay JB, Hobbs BB; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN23",
+   "title": "Quantification of the Whole Lymph Node Vasculature Based on Tomography of the Vessel Corrosion Casts (Scientific Reports, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6746739/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Jafarnejad M, Ismail AZ, Duarte D, Vyas C, Ghahramani A, and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN24",
+   "title": "Remodeling of the Lymph Node High Endothelial Venules Reflects Tumor Invasiveness in Breast Cancer and is Associated with Dysregulation of Perivascular Stromal Cells (Cancers, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7827313/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Bekkhus T, Martikainen T, Olofsson A, Franzén Boger M, Vasiliu Bacovia D, Wärnberg F, Ulvmar MH; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN25",
+   "title": "Smoldering mantle cell lymphoma (Journal of Experimental & Clinical Cancer Research, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5732450/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Ye H, Desai A, Zeng D, Nomie K, Romaguera J, Ahmed M, Wang ML; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN26",
+   "title": "Recent advances in the immunological understanding of association between tonsil and immunoglobulin A nephropathy (Immunity, Inflammation and Disease, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6485698/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Harabuchi Y, Takahara M; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN27",
+   "title": "Subepithelial B cells in the human palatine tonsil. I. Morphologic, cytochemical and phenotypic characterization (European Journal of Immunology, 1996, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8814243/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Dono M, Burgio VL, Tacchetti C, Favre A, Augliera A, and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN28",
+   "title": "Biology of Germinal Center B Cells Relating to Lymphomagenesis (HemaSphere, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8171379/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Katia Basso; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN29",
+   "title": "Imaging of germinal center selection events during affinity maturation (Science, 2007, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17185562/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Allen CD, Okada T, Tang HL, Cyster JG; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN30",
+   "title": "Is there a typical germinal center? A large-scale immunohistological study on the cellular composition of germinal centers during the hapten-carrier-driven primary immune response in mice (The Journal of Immunology, 2011, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22102720/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Wittenbrink N, Klein A, Weiser AA, Schuchhardt J, Or-Guil M; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN31",
+   "title": "How Follicular Dendritic Cells Shape the B-Cell Antigenome (Frontiers in Immunology, 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4914831/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Kranich J, Krautler NJ; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN32",
+   "title": "Persistence of infectious HIV on follicular dendritic cells (The Journal of Immunology, 2001, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11123354/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Smith BA, Gartner S, Liu Y, Perelson AS, Stilianakis NI, and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN33",
+   "title": "Lymphatic Collecting Vessels in Health and Disease: A Review of Histopathological Modifications in Lymphedema (Lymphatic Research and Biology, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9603277/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Weber E, Aglianò M, Bertelli E, Gabriele G, Gennaro P, Barone V; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN34",
+   "title": "Determinants of valve gating in collecting lymphatic vessels from rat mesentery (American Journal of Physiology, Heart and Circulatory Physiology, 2011, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21460194/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Davis MJ, Rahbar E, Gashev AA, Zawieja DC, Moore JE; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN35",
+   "title": "Determining the combined effect of the lymphatic valve leaflets and sinus on resistance to forward flow (Journal of Biomechanics, 2015, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26315921/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Wilson JT, van Loon R, Wang W, Zawieja DC, Moore JE; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "LN36",
+   "title": "A spatially-organized multicellular innate immune response in lymph nodes limits systemic pathogen spread (Cell, 2012, author manuscript)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3514884/",
+   "licence": "Author manuscript; the page allows text mining and fair use, no open licence; used for facts only, no text copied",
+   "credit": "Kastenmüller W, Torabi-Parizi P, Subramanian N, Lämmermann T, Germain RN; read through NCBI E-utilities",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "checked": "2026-12-29",
+ "groups": [
+  {
+   "id": "lymphatic-valve",
+   "name": "Lymphatic valve",
+   "appears": true,
+   "view": {
+    "azimuth": 0,
+    "elevation": 54,
+    "on": [
+     "valve-wall"
+    ],
+    "names": [
+     "valve-cusps",
+     "valve-cusps-shut",
+     "valve-wall"
+    ]
+   }
+  },
+  {
+   "id": "germinal-center",
+   "name": "Germinal center",
+   "appears": true,
+   "clears": "lymphatic-valve",
+   "view": {
+    "azimuth": -6,
+    "elevation": 6,
+    "on": [
+     "mantle-zone"
+    ],
+    "names": [
+     "light-zone",
+     "dark-zone",
+     "mantle-zone",
+     "dendritic-cells"
+    ]
+   }
+  },
+  {
+   "id": "cortex-and-medulla",
+   "name": "Cortex and medulla",
+   "clears": "germinal-center",
+   "view": {
+    "azimuth": 0,
+    "elevation": 10,
+    "on": [
+     "follicles",
+     "cortex",
+     "paracortex",
+     "medullary-cords",
+     "node-artery",
+     "node-vein",
+     "efferent-roots"
+    ],
+    "names": [
+     "follicles",
+     "cortex",
+     "high-endothelial-venules",
+     "high-endothelial-venules-more",
+     "medullary-cords",
+     "paracortex",
+     "node-artery",
+     "node-vein"
+    ]
+   }
+  },
+  {
+   "id": "capsule-and-sinuses",
+   "name": "Capsule and sinuses",
+   "clears": "cortex-and-medulla",
+   "view": {
+    "azimuth": 0,
+    "elevation": 10,
+    "on": [
+     "capsule",
+     "subcapsular-sinus",
+     "cortex"
+    ],
+    "names": [
+     "capsule",
+     "trabeculae",
+     "subcapsular-sinus",
+     "medullary-sinuses",
+     "trabecular-sinuses"
+    ]
+   }
+  },
+  {
+   "id": "front-half",
+   "name": "Cut surface",
+   "clears": "capsule-and-sinuses",
+   "view": {
+    "azimuth": 0,
+    "elevation": 8,
+    "on": [
+     "capsule",
+     "capsule-front",
+     "node-artery"
+    ],
+    "names": [
+     "follicles",
+     "paracortex",
+     "medullary-cords",
+     "capsule",
+     "cortex"
+    ]
+   }
+  },
+  {
+   "id": "fat-and-lymph-vessels",
+   "name": "Fat and lymph vessels",
+   "clears": "front-half",
+   "view": {
+    "azimuth": -8,
+    "elevation": 12,
+    "on": [
+     "afferent-vessels",
+     "efferent-vessel",
+     "capsule",
+     "fat"
+    ],
+    "names": [
+     "afferent-vessels",
+     "efferent-vessel",
+     "fat",
+     "capsule"
+    ]
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "lymph-vessels",
+   "name": "Lymph vessels",
+   "detail": "What brings the lymph, and what takes it on"
+  },
+  {
+   "id": "tissue",
+   "name": "Tissue",
+   "detail": "What the node is made of"
+  },
+  {
+   "id": "sinuses",
+   "name": "Sinuses",
+   "detail": "The spaces the lymph seeps through"
+  },
+  {
+   "id": "blood-vessels",
+   "name": "Blood vessels",
+   "detail": "Drawn in the back half only"
+  },
+  {
+   "id": "follicle",
+   "name": "Follicle",
+   "detail": "Where B cells gather and are tested"
+  }
+ ],
+ "parts": [
+  {
+   "id": "capsule",
+   "name": "Capsule of the lymph node",
+   "short": "Capsule",
+   "group": "capsule-and-sinuses",
+   "status": "reconstruction",
+   "summary": "A thin coat of connective tissue that holds the node together and sets it apart from the tissue around it. Afferent vessels pierce it. When a busy node swells, the coat is stretched, which can make the node sore.",
+   "facts": [
+    {
+     "label": "Contains",
+     "value": "Connective tissue with some smooth muscle, seen in human and cattle nodes",
+     "source": "LN10"
+    },
+    {
+     "label": "Does",
+     "value": "Supports the node and gives off the trabeculae",
+     "source": "LN2"
+    },
+    {
+     "label": "Under strain",
+     "value": "In mice, the coat of a swollen node grew about 14 times thicker within two weeks",
+     "source": "LN11"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN4",
+    "LN9"
+   ],
+   "note": "Drawn 0.1 mm (0.004 in) thick, twice what we measured in pictures of human nodes (LN19, M2, M3). It is thicker at the hilum, as in life.",
+   "label": true,
+   "systems": [
+    "tissue"
+   ],
+   "explode": [
+    0.0,
+    0.03,
+    0.106
+   ],
+   "explodeWide": [
+    -0.16,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "afferent-vessels",
+   "name": "Afferent lymphatic vessels",
+   "find": [
+    "incoming lymph vessels"
+   ],
+   "short": "Afferent vessels",
+   "group": "fat-and-lymph-vessels",
+   "status": "approximate",
+   "summary": "They bring lymph, the fluid drained from the tissues, to be filtered. Several enter over the rounded side of the node and pour into the subcapsular sinus. Germs and scouting immune cells arrive in the same stream.",
+   "facts": [
+    {
+     "label": "Carry",
+     "value": "Fluid, proteins, germs and dendritic cells picked up in the tissues",
+     "source": "LN3"
+    },
+    {
+     "label": "At the capsule",
+     "value": "They branch into a dense net within it, then open into the sinus beneath",
+     "source": "LN4"
+    },
+    {
+     "label": "Number",
+     "value": "Usually more than the efferent vessels",
+     "source": "LN5"
+    },
+    {
+     "label": "Beads",
+     "value": "Each marks a valve; valves are most numerous close to the nodes",
+     "source": "LN6"
+    }
+   ],
+   "sources": [
+    "LN1",
+    "LN2",
+    "LN3"
+   ],
+   "note": "How many reach one node has not been counted, so the five here are approximate. A valve sits every 2 mm (0.08 in), behind each narrow spot. The dense net they form inside the capsule is left out. The vessels are cut short, and their paths are drawn by rule. In life they are paler and clearer, and their wall is thinner.",
+   "label": true,
+   "systems": [
+    "lymph-vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.017
+   ]
+  },
+  {
+   "id": "efferent-vessel",
+   "name": "Efferent lymphatic vessel",
+   "find": [
+    "outgoing lymph vessel"
+   ],
+   "short": "Efferent vessel",
+   "group": "fat-and-lymph-vessels",
+   "status": "approximate",
+   "summary": "Filtered lymph leaves here, at the hilum, the notch in the node's side. It carries out lymphocytes that found nothing to fight, along with antibodies made inside the node.",
+   "facts": [
+    {
+     "label": "Begins in",
+     "value": "The medullary sinuses",
+     "source": "LN4"
+    },
+    {
+     "label": "Passengers",
+     "value": "In normal sheep nodes, at most 4 percent of its lymphocytes were made on the spot",
+     "source": "LN7"
+    },
+    {
+     "label": "Extra fluid",
+     "value": "The popliteal node of a sheep added about 1 ml of lymph an hour of its own",
+     "source": "LN8"
+    },
+    {
+     "label": "Next stop",
+     "value": "Often another node; inguinal nodes send theirs on to the external iliac nodes",
+     "source": "LN2"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN1"
+   ],
+   "note": "Two roots join into one vessel here, a little wider than the afferent ones. One root lies in the cut, which opens it, so that one sees the lymph leave the medullary sinuses. The number of roots, and the order of the vessels at the hilum, are approximate. The vessel is cut short.",
+   "label": true,
+   "systems": [
+    "lymph-vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.017
+   ]
+  },
+  {
+   "id": "fat",
+   "name": "Fat around the lymph node",
+   "short": "Fat",
+   "group": "fat-and-lymph-vessels",
+   "status": "reconstruction",
+   "summary": "Nodes lie bedded in fat, and in many of them more fat fills the hilum, where the vessels come and go. With age, fat can also appear inside a node and take the place of its working tissue.",
+   "facts": [
+    {
+     "label": "Seen on scans",
+     "value": "CT showed fat within 85 percent of inguinal nodes near the skin, in 77 people",
+     "source": "LN14"
+    },
+    {
+     "label": "With age",
+     "value": "Found inside the nodes of most of 80 people, nearly all over 40, most with breast cancer",
+     "source": "LN13"
+    },
+    {
+     "label": "Starts in",
+     "value": "The medulla, then spreads outward",
+     "source": "LN13"
+    },
+    {
+     "label": "Where from",
+     "value": "Support cells of the node seem to turn into fat cells, rather than fat creeping in",
+     "source": "LN13"
+    }
+   ],
+   "sources": [
+    "LN13",
+    "LN5"
+   ],
+   "note": "Only the fat next to the node is shown. Its lobules and fine vessels are drawn by rule, and it reaches higher in life. The plug that stays in the notch stands for fat and fibrous tissue together.",
+   "label": true,
+   "systems": [
+    "tissue"
+   ],
+   "explode": [
+    0.0,
+    0.05,
+    -0.105
+   ],
+   "view": {
+    "azimuth": 30,
+    "elevation": -8
+   }
+  },
+  {
+   "id": "follicles",
+   "name": "Lymphoid follicles",
+   "also": [
+    "lymphoid nodules"
+   ],
+   "find": [
+    "B cell follicles"
+   ],
+   "group": "cortex-and-medulla",
+   "status": "reconstruction",
+   "summary": "Round clusters of B cells, the lymphocytes that can go on to make antibodies. Once its B cells meet their target, a germinal center forms inside, where they multiply.",
+   "facts": [
+    {
+     "label": "Two kinds",
+     "value": "Primary, at rest; secondary, with a germinal center",
+     "source": "LN2"
+    },
+    {
+     "label": "Size",
+     "value": "Active ones measured 0.1 to 1.3 mm (up to 0.05 in) in human axillary nodes",
+     "source": "LN5"
+    },
+    {
+     "label": "Germinal centers",
+     "value": "0 to 92 in one slice of a node, 2 on average, in patients with one kind of breast cancer",
+     "source": "LN15"
+    },
+    {
+     "label": "Neighbors",
+     "value": "They touch the subcapsular sinus, whose macrophages hand antigens down to them",
+     "source": "LN3"
+    }
+   ],
+   "sources": [
+    "LN2"
+   ],
+   "note": "This node has 150, and 22 of them lie on the cut. The first number is our estimate from the surface of the node, since we found no count. They measure about 0.4 to 0.8 mm (0.02 to 0.03 in) across. Their sizes and the gaps between them are drawn by rule.",
+   "label": true,
+   "systems": [
+    "tissue"
+   ],
+   "explode": [
+    -0.038,
+    0.0,
+    0.176
+   ],
+   "explodeWide": [
+    0.0,
+    0.0,
+    0.108
+   ]
+  },
+  {
+   "id": "cortex",
+   "name": "Cortex between the follicles",
+   "find": [
+    "interfollicular cortex"
+   ],
+   "short": "Cortex",
+   "group": "cortex-and-medulla",
+   "status": "reconstruction",
+   "summary": "The outer tissue that fills the gaps between the follicles. It marks one follicle off from the next and is home to cells that show captured antigens to lymphocytes.",
+   "facts": [
+    {
+     "label": "Also called",
+     "value": "Interfollicular zone",
+     "source": "LN16"
+    },
+    {
+     "label": "Color",
+     "value": "The cortex as a whole looks paler than the medulla when a node is cut",
+     "source": "LN12"
+    },
+    {
+     "label": "Missing at",
+     "value": "The hilum, where the medulla comes to the surface",
+     "source": "LN12"
+    },
+    {
+     "label": "In mice",
+     "value": "Macrophages of the subcapsular sinus reach a little deeper here than over the follicles",
+     "source": "LN3"
+    }
+   ],
+   "sources": [
+    "LN16"
+   ],
+   "note": "The color is a code. The line between this tissue and the paracortex is less sharp in life.",
+   "label": true,
+   "systems": [
+    "tissue"
+   ],
+   "explode": [
+    0.038,
+    0.0,
+    0.09
+   ],
+   "explodeWide": [
+    0.158,
+    0.0,
+    0.108
+   ]
+  },
+  {
+   "id": "paracortex",
+   "name": "Paracortex",
+   "find": [
+    "T cell zone",
+    "deep cortex"
+   ],
+   "group": "cortex-and-medulla",
+   "status": "reconstruction",
+   "summary": "The T cells' quarter. They move among dendritic cells, which display scraps of germs and other foreign matter. A T cell that recognizes its target multiplies, one reason a node swells during an infection.",
+   "facts": [
+    {
+     "label": "Way in",
+     "value": "Most lymphocytes arrive from the blood, through the high endothelial venules",
+     "source": "LN2"
+    },
+    {
+     "label": "T cell speed",
+     "value": "Peaks above 0.025 mm (0.001 in) a minute in mouse nodes",
+     "source": "LN17"
+    },
+    {
+     "label": "Fast checks",
+     "value": "In mice, one dendritic cell met at least 500 T cells an hour",
+     "source": "LN18"
+    },
+    {
+     "label": "No centers",
+     "value": "T cells multiply here without forming germinal centers",
+     "source": "LN2"
+    },
+    {
+     "label": "When it swells",
+     "value": "Mouse nodes can grow tenfold: lymphocytes pour in while the way out is shut at first",
+     "source": "LN11"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN16",
+    "LN9"
+   ],
+   "note": "The lumps are drawn after pictures of normal human nodes, where one measured 0.7 by 0.57 mm (0.03 by 0.02 in) (LN19). Ours are a little larger. Where they join and where they stand apart is drawn by rule.",
+   "label": true,
+   "systems": [
+    "tissue"
+   ],
+   "explode": [
+    -0.038,
+    0.0,
+    0.0
+   ],
+   "explodeWide": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "medullary-cords",
+   "name": "Medullary cords",
+   "find": [
+    "medulla"
+   ],
+   "group": "cortex-and-medulla",
+   "status": "reconstruction",
+   "summary": "Strands of tissue between the medullary sinuses. Plasma cells, which are B cells turned antibody makers, settle here and release their antibodies into the lymph flowing past.",
+   "facts": [
+    {
+     "label": "Plasma cells",
+     "value": "At least 70 percent of those mapped in six normal human nodes lay here",
+     "source": "LN19"
+    },
+    {
+     "label": "In the medulla too",
+     "value": "Macrophages, memory T cells and neutrophils",
+     "source": "LN16"
+    },
+    {
+     "label": "Form",
+     "value": "The same tissue makes round nodules in the cortex and rounded cords here",
+     "source": "LN4"
+    },
+    {
+     "label": "With age",
+     "value": "Fat cells can take over, starting in this part of the node",
+     "source": "LN13"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN16"
+   ],
+   "note": "On the cut most cords are near 0.14 mm (0.006 in) wide, wider than in a printed section (M2), where they are near 0.08 mm (0.003 in). The sinuses between them take up about two fifths of the cut, as they do there. Deeper in, the cords are drawn coarser and fewer.",
+   "label": true,
+   "systems": [
+    "tissue"
+   ],
+   "explode": [
+    0.038,
+    0.0,
+    -0.092
+   ],
+   "explodeWide": [
+    0.158,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "subcapsular-sinus",
+   "name": "Subcapsular sinus",
+   "find": [
+    "marginal sinus"
+   ],
+   "group": "capsule-and-sinuses",
+   "status": "reconstruction",
+   "summary": "The first stop for incoming lymph, a narrow space just under the capsule. Macrophages line its floor and catch germs drifting by, then pass samples to the B cells below.",
+   "facts": [
+    {
+     "label": "Lies between",
+     "value": "The capsule and the cortex",
+     "source": "LN2"
+    },
+    {
+     "label": "Cells",
+     "value": "Its macrophages hold on to germs but digest them poorly; their job is to trap and alert",
+     "source": "LN3"
+    },
+    {
+     "label": "Without them",
+     "value": "Mice robbed of a node's macrophages had almost ten times more bacteria, there and in blood",
+     "source": "LN36"
+    },
+    {
+     "label": "Slowed flow",
+     "value": "A mesh of fine fibers crosses the space and holds the lymph back",
+     "source": "LN4"
+    },
+    {
+     "label": "Leads to",
+     "value": "The trabecular sinuses",
+     "source": "LN2"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN3"
+   ],
+   "note": "Drawn 0.08 mm (0.003 in) wide, twice as wide as in a printed section (M2), and wider still between the follicles. It is a space, so the dark color is a code, and when taken apart it is shown as a clear cast. The fine fibers that cross it are left out.",
+   "label": true,
+   "systems": [
+    "sinuses"
+   ],
+   "explode": [
+    0.0,
+    -0.012,
+    -0.12
+   ],
+   "explodeWide": [
+    0.16,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "medullary-sinuses",
+   "name": "Medullary sinuses",
+   "group": "capsule-and-sinuses",
+   "status": "reconstruction",
+   "summary": "Winding channels between the medullary cords, the last stretch before lymph leaves the node. Macrophages clean it here, and plasma cells in the cords add antibodies to it.",
+   "facts": [
+    {
+     "label": "Leads to",
+     "value": "The efferent vessel",
+     "source": "LN2"
+    },
+    {
+     "label": "Cells",
+     "value": "Their macrophages digest what they catch better than those of the subcapsular sinus",
+     "source": "LN3"
+    },
+    {
+     "label": "Way out for",
+     "value": "Lymphocytes, both untried ones and those already activated",
+     "source": "LN16"
+    },
+    {
+     "label": "With age",
+     "value": "The channels shrink as fat replaces the tissue around them",
+     "source": "LN13"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN16",
+    "LN3"
+   ],
+   "note": "A space, shown as a clear cast when taken apart. The way the channels wind is drawn by rule, coarser deep in the node than on the cut.",
+   "label": true,
+   "systems": [
+    "sinuses"
+   ],
+   "explode": [
+    0.0,
+    -0.012,
+    -0.12
+   ],
+   "explodeWide": [
+    0.16,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "trabeculae",
+   "name": "Trabeculae of the lymph node",
+   "short": "Trabeculae",
+   "group": "capsule-and-sinuses",
+   "status": "reconstruction",
+   "summary": "Fine beams of connective tissue that run inward from the capsule and brace the soft tissue. Blood vessels travel along them, and lymph runs beside them in channels of its own.",
+   "facts": [
+    {
+     "label": "Reach",
+     "value": "About a quarter to a third of the way to the center, then split into a finer mesh",
+     "source": "LN12"
+    },
+    {
+     "label": "Contains",
+     "value": "Connective tissue and a little smooth muscle",
+     "source": "LN12"
+    },
+    {
+     "label": "In people",
+     "value": "They do not clearly divide the cortex into compartments, as they do in some animals",
+     "source": "LN12"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN12",
+    "LN4"
+   ],
+   "note": "In pictures they measured 0.03 to 0.07 mm thick and 0.4 to 0.9 mm long (LN19, M2). Here they are 0.07 mm thick, with a broad foot at the capsule, and up to 1.25 mm long, to reach a quarter to a third of the way in. Where each one stands follows a rule.",
+   "label": true,
+   "systems": [
+    "tissue"
+   ],
+   "explode": [
+    0.0,
+    0.03,
+    0.106
+   ],
+   "explodeWide": [
+    -0.16,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "trabecular-sinuses",
+   "name": "Trabecular sinuses",
+   "find": [
+    "cortical sinuses"
+   ],
+   "group": "capsule-and-sinuses",
+   "status": "reconstruction",
+   "summary": "Channels beside the trabeculae that carry lymph from the rim of the node into its depth. Macrophages in the sinuses clear debris from the lymph on its way.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The subcapsular sinus",
+     "source": "LN2"
+    },
+    {
+     "label": "Leads to",
+     "value": "The medullary sinuses",
+     "source": "LN2"
+    },
+    {
+     "label": "Inside",
+     "value": "A net of fine fibers, mostly wrapped in branching cells",
+     "source": "LN4"
+    },
+    {
+     "label": "Cleared away",
+     "value": "Cell debris, stray red blood cells and carbon particles",
+     "source": "LN2"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN12"
+   ],
+   "note": "A space, shown as a clear cast when taken apart. Drawn a little wider than in life. How it runs on from the tip of each trabecula to the medullary sinuses is drawn by rule.",
+   "label": true,
+   "systems": [
+    "sinuses"
+   ],
+   "explode": [
+    0.0,
+    -0.012,
+    -0.12
+   ],
+   "explodeWide": [
+    0.16,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "node-artery",
+   "name": "Artery of the lymph node",
+   "short": "Artery",
+   "group": "cortex-and-medulla",
+   "status": "approximate",
+   "summary": "It brings the node its blood, and with it a steady supply of fresh lymphocytes. Its branches run along the trabeculae or straight into the tissue, where they break up into capillaries.",
+   "facts": [
+    {
+     "label": "Way in",
+     "value": "Inguinal nodes: usually one, at the hilum; mesenteric nodes: several, through the capsule",
+     "source": "LN21"
+    },
+    {
+     "label": "Blood flow",
+     "value": "About 24 ml an hour in a sheep node weighing 1 gram",
+     "source": "LN22"
+    },
+    {
+     "label": "In a response",
+     "value": "Flow to sheep nodes rose about fourfold, before more lymphocytes came through",
+     "source": "LN22"
+    },
+    {
+     "label": "Width in mice",
+     "value": "0.03 to 0.05 mm at its entry, in nodes about 1 mm across",
+     "source": "LN23"
+    }
+   ],
+   "sources": [
+    "LN4",
+    "LN20"
+   ],
+   "note": "About 0.14 mm (0.006 in) wide at the hilum. The branching is drawn by rule. Two fine extra arteries come in through the capsule, as some nodes have. The fine cages where artery and vein meet lie around follicles (M1). Only 18 are drawn.",
+   "label": true,
+   "systems": [
+    "blood-vessels"
+   ],
+   "explode": [
+    -0.038,
+    0.0,
+    0.0
+   ],
+   "explodeWide": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "node-vein",
+   "name": "Vein of the lymph node",
+   "short": "Vein",
+   "group": "cortex-and-medulla",
+   "status": "approximate",
+   "summary": "It gathers the blood that has passed through the node and leaves beside the artery. Lymphocytes that slipped out of the blood on the way do not take this route; they go out with the lymph.",
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The capillaries, the high endothelial venules and the small veins of the medulla",
+     "source": "LN20"
+    },
+    {
+     "label": "Leaves at",
+     "value": "The hilum, where the artery comes in",
+     "source": "LN4"
+    },
+    {
+     "label": "Width in mice",
+     "value": "0.06 to 0.08 mm, wider than the artery",
+     "source": "LN23"
+    },
+    {
+     "label": "Share in mice",
+     "value": "In one mouse node, veins held 26 percent of the space in its blood vessels, arteries 14",
+     "source": "LN23"
+    }
+   ],
+   "sources": [
+    "LN4",
+    "LN20",
+    "LN2"
+   ],
+   "note": "About 0.2 mm (0.008 in) wide at the hilum: a choice, since we found no measure for people. The branching is drawn by rule.",
+   "label": true,
+   "systems": [
+    "blood-vessels"
+   ],
+   "explode": [
+    -0.038,
+    0.0,
+    0.0
+   ],
+   "explodeWide": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "high-endothelial-venules",
+   "name": "High endothelial venules",
+   "also": [
+    "HEVs"
+   ],
+   "group": "cortex-and-medulla",
+   "status": "approximate",
+   "summary": "The gates by which lymphocytes enter from the blood. Their lining cells are plump instead of flat and carry a coating that catches passing lymphocytes, which roll, stop, and squeeze through the wall.",
+   "facts": [
+    {
+     "label": "Found in",
+     "value": "The paracortex; the follicles have none",
+     "source": "LN24"
+    },
+    {
+     "label": "Lining cells",
+     "value": "5 to 7 thousandths of a millimeter tall",
+     "source": "LN20"
+    },
+    {
+     "label": "Traffic",
+     "value": "In sheep, about one in four lymphocytes reaching a node in the blood crossed into it",
+     "source": "LN22"
+    },
+    {
+     "label": "Open or shut",
+     "value": "About 9 in 10 were closed in slices of nodes from organ donors without cancer",
+     "source": "LN24"
+    },
+    {
+     "label": "In an infection",
+     "value": "Their network grows, which helps the node enlarge",
+     "source": "LN20"
+    }
+   ],
+   "sources": [
+    "LN20"
+   ],
+   "note": "Drawn two to three times as thick as in life, and there are far fewer than in life: 194 here. Their amber color is a code.",
+   "label": true,
+   "unlined": true,
+   "systems": [
+    "blood-vessels"
+   ],
+   "explode": [
+    -0.038,
+    0.0,
+    0.0
+   ],
+   "explodeWide": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "high-endothelial-venules-more",
+   "name": "High endothelial venules",
+   "also": [
+    "HEVs"
+   ],
+   "pieceOf": "high-endothelial-venules",
+   "group": "cortex-and-medulla",
+   "status": "approximate",
+   "summary": "The gates by which lymphocytes enter from the blood. Their lining cells are plump instead of flat and carry a coating that catches passing lymphocytes, which roll, stop, and squeeze through the wall.",
+   "facts": [
+    {
+     "label": "Found in",
+     "value": "The paracortex; the follicles have none",
+     "source": "LN24"
+    },
+    {
+     "label": "Lining cells",
+     "value": "5 to 7 thousandths of a millimeter tall",
+     "source": "LN20"
+    },
+    {
+     "label": "Traffic",
+     "value": "In sheep, about one in four lymphocytes reaching a node in the blood crossed into it",
+     "source": "LN22"
+    },
+    {
+     "label": "Open or shut",
+     "value": "About 9 in 10 were closed in slices of nodes from organ donors without cancer",
+     "source": "LN24"
+    },
+    {
+     "label": "In an infection",
+     "value": "Their network grows, which helps the node enlarge",
+     "source": "LN20"
+    }
+   ],
+   "sources": [
+    "LN20"
+   ],
+   "note": "Drawn two to three times as thick as in life, and there are far fewer than in life: 194 here. Their amber color is a code.",
+   "label": true,
+   "unlined": true,
+   "systems": [
+    "blood-vessels"
+   ],
+   "explode": [
+    -0.038,
+    0.0,
+    0.0
+   ],
+   "explodeWide": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "light-zone",
+   "name": "Light zone of the germinal center",
+   "short": "Light zone",
+   "group": "germinal-center",
+   "status": "schematic",
+   "summary": "The testing ground. B cells arrive with freshly altered antibodies and must show that these grip the antigen well. The best are kept; the rest die.",
+   "facts": [
+    {
+     "label": "Winners",
+     "value": "Go back to divide again, or leave as memory B cells or plasma cells",
+     "source": "LN28"
+    },
+    {
+     "label": "Short stay",
+     "value": "Only several hours at a time, in mouse nodes",
+     "source": "LN29"
+    },
+    {
+     "label": "The contest",
+     "value": "B cells seem to compete for help from T cells (seen in mice)",
+     "source": "LN29"
+    },
+    {
+     "label": "Losses",
+     "value": "At least 3 percent of the center's cells are lost each hour, in the mouse spleen",
+     "source": "LN30"
+    }
+   ],
+   "sources": [
+    "LN28"
+   ],
+   "note": "That it lies on the side of the capsule, away from the T cells, is known from the spleens of mice (M5). Not every cell is drawn. The pale color is a code.",
+   "label": true,
+   "systems": [
+    "follicle"
+   ]
+  },
+  {
+   "id": "dark-zone",
+   "name": "Dark zone of the germinal center",
+   "short": "Dark zone",
+   "group": "germinal-center",
+   "status": "schematic",
+   "summary": "The breeding ground. B cells divide fast here, and as they do, chance changes are written into the genes for their antibodies. Then they move to the light zone to be tested.",
+   "facts": [
+    {
+     "label": "What changes",
+     "value": "The part of the antibody that grips the antigen",
+     "source": "LN28"
+    },
+    {
+     "label": "Rounds",
+     "value": "A B cell may pass between the two zones several times",
+     "source": "LN28"
+    },
+    {
+     "label": "Size",
+     "value": "About the same as the light zone, in the mouse spleen",
+     "source": "LN30"
+    },
+    {
+     "label": "Not only here",
+     "value": "In mouse nodes, B cells were seen dividing in the light zone as well",
+     "source": "LN29"
+    }
+   ],
+   "sources": [
+    "LN28"
+   ],
+   "note": "That it lies on the side of the T cells is known from the spleens of mice (M5). The cells crowd far more in life. The colors are a code.",
+   "label": true,
+   "systems": [
+    "follicle"
+   ]
+  },
+  {
+   "id": "mantle-zone",
+   "name": "Mantle zone",
+   "group": "germinal-center",
+   "status": "schematic",
+   "summary": "A rim of small resting B cells around the germinal center. They are naive, meaning they have not yet met the antigen they are built to recognize.",
+   "facts": [
+    {
+     "label": "Shape",
+     "value": "In the tonsil it sits toward one side of the center, like a cap",
+     "source": "LN26"
+    },
+    {
+     "label": "Surface markers",
+     "value": "Its B cells carry two kinds of antibody, IgM and IgD, as receptors (seen in tonsils)",
+     "source": "LN27"
+    },
+    {
+     "label": "In lymph nodes",
+     "value": "B cells without the memory marker CD27 fill it, in normal human nodes",
+     "source": "LN19"
+    }
+   ],
+   "sources": [
+    "LN25",
+    "LN26",
+    "LN27"
+   ],
+   "note": "Not every cell is drawn, and those shown are two to three times too large. The colors are a code. The mantle is drawn thicker on the side of the capsule, which is our choice.",
+   "label": true,
+   "systems": [
+    "follicle"
+   ],
+   "view": {
+    "azimuth": -6,
+    "elevation": 6
+   }
+  },
+  {
+   "id": "dendritic-cells",
+   "name": "Follicular dendritic cells",
+   "short": "Dendritic cells",
+   "group": "germinal-center",
+   "status": "schematic",
+   "summary": "Cells with long, thin arms that join into a net. They hold antigens on their surface, unharmed, so that B cells can test themselves against the real thing.",
+   "facts": [
+    {
+     "label": "Found in",
+     "value": "The light zone, and the middle of follicles without a germinal center",
+     "source": "LN31"
+    },
+    {
+     "label": "Long memory",
+     "value": "In mice, HIV held on them could still infect after 9 months",
+     "source": "LN32"
+    },
+    {
+     "label": "Origin",
+     "value": "They grow from the tissue's own support cells, not from blood cells",
+     "source": "LN31"
+    },
+    {
+     "label": "Name",
+     "value": "From their long arms; they are not kin to the dendritic cells that alert T cells",
+     "source": "LN31"
+    }
+   ],
+   "sources": [
+    "LN31"
+   ],
+   "note": "Thirteen are drawn, and thicker than they are, in a color that is a code. In life their arms make a much denser net.",
+   "label": true,
+   "systems": [
+    "follicle"
+   ]
+  },
+  {
+   "id": "valve-cusps",
+   "name": "Cusps of the lymphatic valve",
+   "find": [
+    "flaps of the valve"
+   ],
+   "short": "Valve open",
+   "group": "lymphatic-valve",
+   "status": "schematic",
+   "summary": "Two thin flaps, shaped like half moons, that let lymph pass one way only. Flow pushes them apart; when lymph starts to slip back, they meet and close the vessel.",
+   "facts": [
+    {
+     "label": "Built of",
+     "value": "A core of elastic and collagen fibers, with a smooth lining on both faces",
+     "source": "LN33"
+    },
+    {
+     "label": "Attached by",
+     "value": "The curved edge; the free edge points the way the lymph flows",
+     "source": "LN6"
+    },
+    {
+     "label": "To shut",
+     "value": "A back pressure of 0.1 to 2.2 cm of water in rats, more when the vessel is stretched",
+     "source": "LN34"
+    },
+    {
+     "label": "Spacing",
+     "value": "Much closer together than the valves in veins",
+     "source": "LN6"
+    }
+   ],
+   "sources": [
+    "LN6",
+    "LN33",
+    "LN34"
+   ],
+   "note": "The same valve twice: open on the left, with a slot between the cusps, and shut on the right. Lymph flows upward here. The proportions are those measured in lymph vessels of rats (M4). The cusps are drawn thicker than they are.",
+   "label": true,
+   "systems": [
+    "lymph-vessels"
+   ]
+  },
+  {
+   "id": "valve-wall",
+   "name": "Wall of the lymphatic vessel",
+   "find": [
+    "lymphangion"
+   ],
+   "short": "Vessel wall",
+   "group": "lymphatic-valve",
+   "status": "schematic",
+   "summary": "The wall of a collecting vessel, which pumps. Its muscle squeezes the lymph onward from one valve to the next. Just past each valve the wall widens into a pouch, which gives the vessel its beaded look.",
+   "facts": [
+    {
+     "label": "Layers",
+     "value": "Three, as in a blood vessel, but without sharp borders",
+     "source": "LN33"
+    },
+    {
+     "label": "Muscle",
+     "value": "1 to 3 layers of smooth muscle cells in a healthy vessel",
+     "source": "LN33"
+    },
+    {
+     "label": "One squeeze",
+     "value": "Shuts the valve behind and opens the one ahead",
+     "source": "LN33"
+    },
+    {
+     "label": "The bulge",
+     "value": "In a computer model, valve and bulge together slowed flow less than a straight tube",
+     "source": "LN35"
+    },
+    {
+     "label": "Around a valve",
+     "value": "The wall is mostly bare of muscle; the stretches between valves do the squeezing",
+     "source": "LN33"
+    }
+   ],
+   "sources": [
+    "LN33",
+    "LN6"
+   ],
+   "note": "In front the wall is cut away above the line where the cusp grows into it. Behind the valve it widens to 1.65 times its width, as measured in rats (M4). Its thickness is drawn by eye.",
+   "label": true,
+   "systems": [
+    "lymph-vessels"
+   ]
+  },
+  {
+   "id": "subcapsular-sinus-floor",
+   "name": "Subcapsular sinus",
+   "find": [
+    "marginal sinus"
+   ],
+   "pieceOf": "subcapsular-sinus",
+   "group": "capsule-and-sinuses",
+   "status": "reconstruction",
+   "summary": "The first stop for incoming lymph, a narrow space just under the capsule. Macrophages line its floor and catch germs drifting by, then pass samples to the B cells below.",
+   "facts": [
+    {
+     "label": "Lies between",
+     "value": "The capsule and the cortex",
+     "source": "LN2"
+    },
+    {
+     "label": "Cells",
+     "value": "Its macrophages hold on to germs but digest them poorly; their job is to trap and alert",
+     "source": "LN3"
+    },
+    {
+     "label": "Without them",
+     "value": "Mice robbed of a node's macrophages had almost ten times more bacteria, there and in blood",
+     "source": "LN36"
+    },
+    {
+     "label": "Slowed flow",
+     "value": "A mesh of fine fibers crosses the space and holds the lymph back",
+     "source": "LN4"
+    },
+    {
+     "label": "Leads to",
+     "value": "The trabecular sinuses",
+     "source": "LN2"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN3"
+   ],
+   "note": "Drawn 0.08 mm (0.003 in) wide, twice as wide as in a printed section (M2), and wider still between the follicles. It is a space, so the dark color is a code, and when taken apart it is shown as a clear cast. The fine fibers that cross it are left out.",
+   "systems": [
+    "sinuses"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "trabecular-sinuses-floor",
+   "name": "Trabecular sinuses",
+   "find": [
+    "cortical sinuses"
+   ],
+   "pieceOf": "trabecular-sinuses",
+   "group": "capsule-and-sinuses",
+   "status": "reconstruction",
+   "summary": "Channels beside the trabeculae that carry lymph from the rim of the node into its depth. Macrophages in the sinuses clear debris from the lymph on its way.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The subcapsular sinus",
+     "source": "LN2"
+    },
+    {
+     "label": "Leads to",
+     "value": "The medullary sinuses",
+     "source": "LN2"
+    },
+    {
+     "label": "Inside",
+     "value": "A net of fine fibers, mostly wrapped in branching cells",
+     "source": "LN4"
+    },
+    {
+     "label": "Cleared away",
+     "value": "Cell debris, stray red blood cells and carbon particles",
+     "source": "LN2"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN12"
+   ],
+   "note": "A space, shown as a clear cast when taken apart. Drawn a little wider than in life. How it runs on from the tip of each trabecula to the medullary sinuses is drawn by rule.",
+   "systems": [
+    "sinuses"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "medullary-sinuses-floor",
+   "name": "Medullary sinuses",
+   "pieceOf": "medullary-sinuses",
+   "group": "capsule-and-sinuses",
+   "status": "reconstruction",
+   "summary": "Winding channels between the medullary cords, the last stretch before lymph leaves the node. Macrophages clean it here, and plasma cells in the cords add antibodies to it.",
+   "facts": [
+    {
+     "label": "Leads to",
+     "value": "The efferent vessel",
+     "source": "LN2"
+    },
+    {
+     "label": "Cells",
+     "value": "Their macrophages digest what they catch better than those of the subcapsular sinus",
+     "source": "LN3"
+    },
+    {
+     "label": "Way out for",
+     "value": "Lymphocytes, both untried ones and those already activated",
+     "source": "LN16"
+    },
+    {
+     "label": "With age",
+     "value": "The channels shrink as fat replaces the tissue around them",
+     "source": "LN13"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN16",
+    "LN3"
+   ],
+   "note": "A space, shown as a clear cast when taken apart. The way the channels wind is drawn by rule, coarser deep in the node than on the cut.",
+   "systems": [
+    "sinuses"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "capsule-front",
+   "name": "Capsule of the lymph node",
+   "short": "Capsule",
+   "pieceOf": "capsule",
+   "group": "front-half",
+   "status": "reconstruction",
+   "summary": "A thin coat of connective tissue that holds the node together and sets it apart from the tissue around it. Afferent vessels pierce it. When a busy node swells, the coat is stretched, which can make the node sore.",
+   "facts": [
+    {
+     "label": "Contains",
+     "value": "Connective tissue with some smooth muscle, seen in human and cattle nodes",
+     "source": "LN10"
+    },
+    {
+     "label": "Does",
+     "value": "Supports the node and gives off the trabeculae",
+     "source": "LN2"
+    },
+    {
+     "label": "Under strain",
+     "value": "In mice, the coat of a swollen node grew about 14 times thicker within two weeks",
+     "source": "LN11"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN4",
+    "LN9"
+   ],
+   "note": "Drawn 0.1 mm (0.004 in) thick, twice what we measured in pictures of human nodes (LN19, M2, M3). It is thicker at the hilum, as in life.",
+   "systems": [
+    "tissue"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.106
+   ],
+   "explodeWide": [
+    -0.16,
+    0.0,
+    0.0
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    180,
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "trabeculae-front",
+   "name": "Trabeculae of the lymph node",
+   "short": "Trabeculae",
+   "pieceOf": "trabeculae",
+   "group": "front-half",
+   "status": "reconstruction",
+   "summary": "Fine beams of connective tissue that run inward from the capsule and brace the soft tissue. Blood vessels travel along them, and lymph runs beside them in channels of its own.",
+   "facts": [
+    {
+     "label": "Reach",
+     "value": "About a quarter to a third of the way to the center, then split into a finer mesh",
+     "source": "LN12"
+    },
+    {
+     "label": "Contains",
+     "value": "Connective tissue and a little smooth muscle",
+     "source": "LN12"
+    },
+    {
+     "label": "In people",
+     "value": "They do not clearly divide the cortex into compartments, as they do in some animals",
+     "source": "LN12"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN12",
+    "LN4"
+   ],
+   "note": "In pictures they measured 0.03 to 0.07 mm thick and 0.4 to 0.9 mm long (LN19, M2). Here they are 0.07 mm thick, with a broad foot at the capsule, and up to 1.25 mm long, to reach a quarter to a third of the way in. Where each one stands follows a rule.",
+   "systems": [
+    "tissue"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.106
+   ],
+   "explodeWide": [
+    -0.16,
+    0.0,
+    0.0
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    180,
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "follicles-front",
+   "name": "Lymphoid follicles",
+   "also": [
+    "lymphoid nodules"
+   ],
+   "find": [
+    "B cell follicles"
+   ],
+   "pieceOf": "follicles",
+   "group": "front-half",
+   "status": "reconstruction",
+   "summary": "Round clusters of B cells, the lymphocytes that can go on to make antibodies. Once its B cells meet their target, a germinal center forms inside, where they multiply.",
+   "facts": [
+    {
+     "label": "Two kinds",
+     "value": "Primary, at rest; secondary, with a germinal center",
+     "source": "LN2"
+    },
+    {
+     "label": "Size",
+     "value": "Active ones measured 0.1 to 1.3 mm (up to 0.05 in) in human axillary nodes",
+     "source": "LN5"
+    },
+    {
+     "label": "Germinal centers",
+     "value": "0 to 92 in one slice of a node, 2 on average, in patients with one kind of breast cancer",
+     "source": "LN15"
+    },
+    {
+     "label": "Neighbors",
+     "value": "They touch the subcapsular sinus, whose macrophages hand antigens down to them",
+     "source": "LN3"
+    }
+   ],
+   "sources": [
+    "LN2"
+   ],
+   "note": "This node has 150, and 22 of them lie on the cut. The first number is our estimate from the surface of the node, since we found no count. They measure about 0.4 to 0.8 mm (0.02 to 0.03 in) across. Their sizes and the gaps between them are drawn by rule.",
+   "systems": [
+    "tissue"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.106
+   ],
+   "explodeWide": [
+    -0.16,
+    0.0,
+    0.0
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    180,
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "cortex-front",
+   "name": "Cortex between the follicles",
+   "find": [
+    "interfollicular cortex"
+   ],
+   "short": "Cortex",
+   "pieceOf": "cortex",
+   "group": "front-half",
+   "status": "reconstruction",
+   "summary": "The outer tissue that fills the gaps between the follicles. It marks one follicle off from the next and is home to cells that show captured antigens to lymphocytes.",
+   "facts": [
+    {
+     "label": "Also called",
+     "value": "Interfollicular zone",
+     "source": "LN16"
+    },
+    {
+     "label": "Color",
+     "value": "The cortex as a whole looks paler than the medulla when a node is cut",
+     "source": "LN12"
+    },
+    {
+     "label": "Missing at",
+     "value": "The hilum, where the medulla comes to the surface",
+     "source": "LN12"
+    },
+    {
+     "label": "In mice",
+     "value": "Macrophages of the subcapsular sinus reach a little deeper here than over the follicles",
+     "source": "LN3"
+    }
+   ],
+   "sources": [
+    "LN16"
+   ],
+   "note": "The color is a code. The line between this tissue and the paracortex is less sharp in life.",
+   "systems": [
+    "tissue"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.106
+   ],
+   "explodeWide": [
+    -0.16,
+    0.0,
+    0.0
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    180,
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "paracortex-front",
+   "name": "Paracortex",
+   "find": [
+    "T cell zone",
+    "deep cortex"
+   ],
+   "pieceOf": "paracortex",
+   "group": "front-half",
+   "status": "reconstruction",
+   "summary": "The T cells' quarter. They move among dendritic cells, which display scraps of germs and other foreign matter. A T cell that recognizes its target multiplies, one reason a node swells during an infection.",
+   "facts": [
+    {
+     "label": "Way in",
+     "value": "Most lymphocytes arrive from the blood, through the high endothelial venules",
+     "source": "LN2"
+    },
+    {
+     "label": "T cell speed",
+     "value": "Peaks above 0.025 mm (0.001 in) a minute in mouse nodes",
+     "source": "LN17"
+    },
+    {
+     "label": "Fast checks",
+     "value": "In mice, one dendritic cell met at least 500 T cells an hour",
+     "source": "LN18"
+    },
+    {
+     "label": "No centers",
+     "value": "T cells multiply here without forming germinal centers",
+     "source": "LN2"
+    },
+    {
+     "label": "When it swells",
+     "value": "Mouse nodes can grow tenfold: lymphocytes pour in while the way out is shut at first",
+     "source": "LN11"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN16",
+    "LN9"
+   ],
+   "note": "The lumps are drawn after pictures of normal human nodes, where one measured 0.7 by 0.57 mm (0.03 by 0.02 in) (LN19). Ours are a little larger. Where they join and where they stand apart is drawn by rule.",
+   "systems": [
+    "tissue"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.106
+   ],
+   "explodeWide": [
+    -0.16,
+    0.0,
+    0.0
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    180,
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "medullary-cords-front",
+   "name": "Medullary cords",
+   "find": [
+    "medulla"
+   ],
+   "pieceOf": "medullary-cords",
+   "group": "front-half",
+   "status": "reconstruction",
+   "summary": "Strands of tissue between the medullary sinuses. Plasma cells, which are B cells turned antibody makers, settle here and release their antibodies into the lymph flowing past.",
+   "facts": [
+    {
+     "label": "Plasma cells",
+     "value": "At least 70 percent of those mapped in six normal human nodes lay here",
+     "source": "LN19"
+    },
+    {
+     "label": "In the medulla too",
+     "value": "Macrophages, memory T cells and neutrophils",
+     "source": "LN16"
+    },
+    {
+     "label": "Form",
+     "value": "The same tissue makes round nodules in the cortex and rounded cords here",
+     "source": "LN4"
+    },
+    {
+     "label": "With age",
+     "value": "Fat cells can take over, starting in this part of the node",
+     "source": "LN13"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN16"
+   ],
+   "note": "On the cut most cords are near 0.14 mm (0.006 in) wide, wider than in a printed section (M2), where they are near 0.08 mm (0.003 in). The sinuses between them take up about two fifths of the cut, as they do there. Deeper in, the cords are drawn coarser and fewer.",
+   "systems": [
+    "tissue"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.106
+   ],
+   "explodeWide": [
+    -0.16,
+    0.0,
+    0.0
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    180,
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "subcapsular-sinus-front",
+   "name": "Subcapsular sinus",
+   "find": [
+    "marginal sinus"
+   ],
+   "pieceOf": "subcapsular-sinus",
+   "group": "front-half",
+   "status": "reconstruction",
+   "summary": "The first stop for incoming lymph, a narrow space just under the capsule. Macrophages line its floor and catch germs drifting by, then pass samples to the B cells below.",
+   "facts": [
+    {
+     "label": "Lies between",
+     "value": "The capsule and the cortex",
+     "source": "LN2"
+    },
+    {
+     "label": "Cells",
+     "value": "Its macrophages hold on to germs but digest them poorly; their job is to trap and alert",
+     "source": "LN3"
+    },
+    {
+     "label": "Without them",
+     "value": "Mice robbed of a node's macrophages had almost ten times more bacteria, there and in blood",
+     "source": "LN36"
+    },
+    {
+     "label": "Slowed flow",
+     "value": "A mesh of fine fibers crosses the space and holds the lymph back",
+     "source": "LN4"
+    },
+    {
+     "label": "Leads to",
+     "value": "The trabecular sinuses",
+     "source": "LN2"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN3"
+   ],
+   "note": "Drawn 0.08 mm (0.003 in) wide, twice as wide as in a printed section (M2), and wider still between the follicles. It is a space, so the dark color is a code, and when taken apart it is shown as a clear cast. The fine fibers that cross it are left out.",
+   "systems": [
+    "sinuses"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.106
+   ],
+   "explodeWide": [
+    -0.16,
+    0.0,
+    0.0
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    180,
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "trabecular-sinuses-front",
+   "name": "Trabecular sinuses",
+   "find": [
+    "cortical sinuses"
+   ],
+   "pieceOf": "trabecular-sinuses",
+   "group": "front-half",
+   "status": "reconstruction",
+   "summary": "Channels beside the trabeculae that carry lymph from the rim of the node into its depth. Macrophages in the sinuses clear debris from the lymph on its way.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The subcapsular sinus",
+     "source": "LN2"
+    },
+    {
+     "label": "Leads to",
+     "value": "The medullary sinuses",
+     "source": "LN2"
+    },
+    {
+     "label": "Inside",
+     "value": "A net of fine fibers, mostly wrapped in branching cells",
+     "source": "LN4"
+    },
+    {
+     "label": "Cleared away",
+     "value": "Cell debris, stray red blood cells and carbon particles",
+     "source": "LN2"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN12"
+   ],
+   "note": "A space, shown as a clear cast when taken apart. Drawn a little wider than in life. How it runs on from the tip of each trabecula to the medullary sinuses is drawn by rule.",
+   "systems": [
+    "sinuses"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.106
+   ],
+   "explodeWide": [
+    -0.16,
+    0.0,
+    0.0
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    180,
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "medullary-sinuses-front",
+   "name": "Medullary sinuses",
+   "pieceOf": "medullary-sinuses",
+   "group": "front-half",
+   "status": "reconstruction",
+   "summary": "Winding channels between the medullary cords, the last stretch before lymph leaves the node. Macrophages clean it here, and plasma cells in the cords add antibodies to it.",
+   "facts": [
+    {
+     "label": "Leads to",
+     "value": "The efferent vessel",
+     "source": "LN2"
+    },
+    {
+     "label": "Cells",
+     "value": "Their macrophages digest what they catch better than those of the subcapsular sinus",
+     "source": "LN3"
+    },
+    {
+     "label": "Way out for",
+     "value": "Lymphocytes, both untried ones and those already activated",
+     "source": "LN16"
+    },
+    {
+     "label": "With age",
+     "value": "The channels shrink as fat replaces the tissue around them",
+     "source": "LN13"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN16",
+    "LN3"
+   ],
+   "note": "A space, shown as a clear cast when taken apart. The way the channels wind is drawn by rule, coarser deep in the node than on the cut.",
+   "systems": [
+    "sinuses"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.106
+   ],
+   "explodeWide": [
+    -0.16,
+    0.0,
+    0.0
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    180,
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "efferent-roots",
+   "name": "Efferent lymphatic vessel",
+   "find": [
+    "outgoing lymph vessel"
+   ],
+   "short": "Efferent vessel",
+   "pieceOf": "efferent-vessel",
+   "group": "cortex-and-medulla",
+   "status": "approximate",
+   "summary": "Filtered lymph leaves here, at the hilum, the notch in the node's side. It carries out lymphocytes that found nothing to fight, along with antibodies made inside the node.",
+   "facts": [
+    {
+     "label": "Begins in",
+     "value": "The medullary sinuses",
+     "source": "LN4"
+    },
+    {
+     "label": "Passengers",
+     "value": "In normal sheep nodes, at most 4 percent of its lymphocytes were made on the spot",
+     "source": "LN7"
+    },
+    {
+     "label": "Extra fluid",
+     "value": "The popliteal node of a sheep added about 1 ml of lymph an hour of its own",
+     "source": "LN8"
+    },
+    {
+     "label": "Next stop",
+     "value": "Often another node; inguinal nodes send theirs on to the external iliac nodes",
+     "source": "LN2"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN1"
+   ],
+   "note": "Two roots join into one vessel here, a little wider than the afferent ones. One root lies in the cut, which opens it, so that one sees the lymph leave the medullary sinuses. The number of roots, and the order of the vessels at the hilum, are approximate. The vessel is cut short.",
+   "systems": [
+    "lymph-vessels"
+   ],
+   "explode": [
+    0.038,
+    0.0,
+    -0.092
+   ],
+   "explodeWide": [
+    0.158,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "efferent-roots-front",
+   "name": "Efferent lymphatic vessel",
+   "find": [
+    "outgoing lymph vessel"
+   ],
+   "short": "Efferent vessel",
+   "pieceOf": "efferent-vessel",
+   "group": "front-half",
+   "status": "approximate",
+   "summary": "Filtered lymph leaves here, at the hilum, the notch in the node's side. It carries out lymphocytes that found nothing to fight, along with antibodies made inside the node.",
+   "facts": [
+    {
+     "label": "Begins in",
+     "value": "The medullary sinuses",
+     "source": "LN4"
+    },
+    {
+     "label": "Passengers",
+     "value": "In normal sheep nodes, at most 4 percent of its lymphocytes were made on the spot",
+     "source": "LN7"
+    },
+    {
+     "label": "Extra fluid",
+     "value": "The popliteal node of a sheep added about 1 ml of lymph an hour of its own",
+     "source": "LN8"
+    },
+    {
+     "label": "Next stop",
+     "value": "Often another node; inguinal nodes send theirs on to the external iliac nodes",
+     "source": "LN2"
+    }
+   ],
+   "sources": [
+    "LN2",
+    "LN1"
+   ],
+   "note": "Two roots join into one vessel here, a little wider than the afferent ones. One root lies in the cut, which opens it, so that one sees the lymph leave the medullary sinuses. The number of roots, and the order of the vessels at the hilum, are approximate. The vessel is cut short.",
+   "systems": [
+    "lymph-vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.106
+   ],
+   "explodeWide": [
+    -0.16,
+    0.0,
+    0.0
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    180,
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "hilum-fat",
+   "name": "Fat around the lymph node",
+   "short": "Fat",
+   "pieceOf": "fat",
+   "group": "cortex-and-medulla",
+   "status": "reconstruction",
+   "summary": "Nodes lie bedded in fat, and in many of them more fat fills the hilum, where the vessels come and go. With age, fat can also appear inside a node and take the place of its working tissue.",
+   "facts": [
+    {
+     "label": "Seen on scans",
+     "value": "CT showed fat within 85 percent of inguinal nodes near the skin, in 77 people",
+     "source": "LN14"
+    },
+    {
+     "label": "With age",
+     "value": "Found inside the nodes of most of 80 people, nearly all over 40, most with breast cancer",
+     "source": "LN13"
+    },
+    {
+     "label": "Starts in",
+     "value": "The medulla, then spreads outward",
+     "source": "LN13"
+    },
+    {
+     "label": "Where from",
+     "value": "Support cells of the node seem to turn into fat cells, rather than fat creeping in",
+     "source": "LN13"
+    }
+   ],
+   "sources": [
+    "LN13",
+    "LN5"
+   ],
+   "note": "Only the fat next to the node is shown. Its lobules and fine vessels are drawn by rule, and it reaches higher in life. The plug that stays in the notch stands for fat and fibrous tissue together.",
+   "systems": [
+    "tissue"
+   ],
+   "explode": [
+    0.038,
+    0.0,
+    -0.092
+   ],
+   "explodeWide": [
+    0.158,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "hilum-fat-front",
+   "name": "Fat around the lymph node",
+   "short": "Fat",
+   "pieceOf": "fat",
+   "group": "front-half",
+   "status": "reconstruction",
+   "summary": "Nodes lie bedded in fat, and in many of them more fat fills the hilum, where the vessels come and go. With age, fat can also appear inside a node and take the place of its working tissue.",
+   "facts": [
+    {
+     "label": "Seen on scans",
+     "value": "CT showed fat within 85 percent of inguinal nodes near the skin, in 77 people",
+     "source": "LN14"
+    },
+    {
+     "label": "With age",
+     "value": "Found inside the nodes of most of 80 people, nearly all over 40, most with breast cancer",
+     "source": "LN13"
+    },
+    {
+     "label": "Starts in",
+     "value": "The medulla, then spreads outward",
+     "source": "LN13"
+    },
+    {
+     "label": "Where from",
+     "value": "Support cells of the node seem to turn into fat cells, rather than fat creeping in",
+     "source": "LN13"
+    }
+   ],
+   "sources": [
+    "LN13",
+    "LN5"
+   ],
+   "note": "Only the fat next to the node is shown. Its lobules and fine vessels are drawn by rule, and it reaches higher in life. The plug that stays in the notch stands for fat and fibrous tissue together.",
+   "systems": [
+    "tissue"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.106
+   ],
+   "explodeWide": [
+    -0.16,
+    0.0,
+    0.0
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    180,
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "view": {
+    "azimuth": 0,
+    "elevation": -60
+   }
+  },
+  {
+   "id": "valve-cusps-shut",
+   "name": "Cusps of the lymphatic valve",
+   "find": [
+    "flaps of the valve"
+   ],
+   "short": "Valve shut",
+   "pieceOf": "valve-cusps",
+   "group": "lymphatic-valve",
+   "status": "schematic",
+   "summary": "Two thin flaps, shaped like half moons, that let lymph pass one way only. Flow pushes them apart; when lymph starts to slip back, they meet and close the vessel.",
+   "facts": [
+    {
+     "label": "Built of",
+     "value": "A core of elastic and collagen fibers, with a smooth lining on both faces",
+     "source": "LN33"
+    },
+    {
+     "label": "Attached by",
+     "value": "The curved edge; the free edge points the way the lymph flows",
+     "source": "LN6"
+    },
+    {
+     "label": "To shut",
+     "value": "A back pressure of 0.1 to 2.2 cm of water in rats, more when the vessel is stretched",
+     "source": "LN34"
+    },
+    {
+     "label": "Spacing",
+     "value": "Much closer together than the valves in veins",
+     "source": "LN6"
+    }
+   ],
+   "sources": [
+    "LN6",
+    "LN33",
+    "LN34"
+   ],
+   "note": "The same valve twice: open on the left, with a slot between the cusps, and shut on the right. Lymph flows upward here. The proportions are those measured in lymph vessels of rats (M4). The cusps are drawn thicker than they are.",
+   "systems": [
+    "lymph-vessels"
+   ],
+   "label": true
+  }
+ ],
+ "credits": [
+  "Modeled for this page from published measurements of human lymph nodes."
+ ]
+}

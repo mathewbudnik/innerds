@@ -1,0 +1,1069 @@
+{
+ "parts": {
+  "pelvis-left": {
+   "triangles": 20444,
+   "min_mm": [
+    -8.9,
+    8.9,
+    -45.0
+   ],
+   "max_mm": [
+    91.2,
+    181.6,
+    131.0
+   ],
+   "size_mm": [
+    100.1,
+    172.7,
+    175.9
+   ],
+   "length_mm": 195.3
+  },
+  "pelvis": {
+   "triangles": 21816,
+   "min_mm": [
+    -108.8,
+    8.8,
+    -46.6
+   ],
+   "max_mm": [
+    -8.6,
+    181.7,
+    131.1
+   ],
+   "size_mm": [
+    100.1,
+    172.9,
+    177.7
+   ],
+   "length_mm": 195.2
+  },
+  "uterus-left": {
+   "triangles": 4065,
+   "min_mm": [
+    -8.9,
+    44.8,
+    44.3
+   ],
+   "max_mm": [
+    23.0,
+    99.9,
+    86.9
+   ],
+   "size_mm": [
+    31.9,
+    55.2,
+    42.6
+   ],
+   "length_mm": 54.4
+  },
+  "cervix-left": {
+   "triangles": 1775,
+   "min_mm": [
+    -8.8,
+    83.5,
+    25.7
+   ],
+   "max_mm": [
+    3.9,
+    107.5,
+    57.7
+   ],
+   "size_mm": [
+    12.8,
+    24.0,
+    32.0
+   ],
+   "length_mm": 30.9
+  },
+  "uterine-lining-left": {
+   "triangles": 908,
+   "min_mm": [
+    -8.9,
+    57.5,
+    50.2
+   ],
+   "max_mm": [
+    6.1,
+    92.4,
+    71.7
+   ],
+   "size_mm": [
+    15.0,
+    34.9,
+    21.5
+   ],
+   "length_mm": 40.5
+  },
+  "uterus": {
+   "triangles": 4311,
+   "min_mm": [
+    -40.7,
+    44.8,
+    44.3
+   ],
+   "max_mm": [
+    -8.7,
+    99.9,
+    86.9
+   ],
+   "size_mm": [
+    31.9,
+    55.2,
+    42.6
+   ],
+   "length_mm": 54.7
+  },
+  "cervix": {
+   "triangles": 1947,
+   "min_mm": [
+    -21.3,
+    83.5,
+    25.7
+   ],
+   "max_mm": [
+    -8.7,
+    107.5,
+    57.7
+   ],
+   "size_mm": [
+    12.6,
+    24.0,
+    32.0
+   ],
+   "length_mm": 30.9
+  },
+  "uterine-lining": {
+   "triangles": 929,
+   "min_mm": [
+    -23.7,
+    57.5,
+    50.2
+   ],
+   "max_mm": [
+    -8.7,
+    92.4,
+    71.7
+   ],
+   "size_mm": [
+    15.0,
+    34.9,
+    21.5
+   ],
+   "length_mm": 40.5
+  },
+  "urethra-left": {
+   "triangles": 1648,
+   "min_mm": [
+    -8.8,
+    53.9,
+    -27.2
+   ],
+   "max_mm": [
+    -2.0,
+    67.0,
+    8.9
+   ],
+   "size_mm": [
+    6.8,
+    13.1,
+    36.1
+   ],
+   "length_mm": 36.6
+  },
+  "bladder-left": {
+   "triangles": 4600,
+   "min_mm": [
+    -8.9,
+    20.1,
+    -0.3
+   ],
+   "max_mm": [
+    33.0,
+    79.2,
+    50.2
+   ],
+   "size_mm": [
+    41.9,
+    59.1,
+    50.5
+   ],
+   "length_mm": 60.5
+  },
+  "urethra": {
+   "triangles": 1809,
+   "min_mm": [
+    -15.6,
+    53.9,
+    -27.2
+   ],
+   "max_mm": [
+    -8.6,
+    67.0,
+    9.0
+   ],
+   "size_mm": [
+    6.9,
+    13.1,
+    36.2
+   ],
+   "length_mm": 36.7
+  },
+  "bladder": {
+   "triangles": 5234,
+   "min_mm": [
+    -50.6,
+    20.1,
+    -0.3
+   ],
+   "max_mm": [
+    -8.7,
+    79.2,
+    50.2
+   ],
+   "size_mm": [
+    42.0,
+    59.1,
+    50.5
+   ],
+   "length_mm": 60.9
+  },
+  "vagina-left": {
+   "triangles": 9577,
+   "min_mm": [
+    -8.8,
+    54.3,
+    -27.0
+   ],
+   "max_mm": [
+    17.0,
+    112.3,
+    47.8
+   ],
+   "size_mm": [
+    25.8,
+    58.0,
+    74.8
+   ],
+   "length_mm": 91.6
+  },
+  "vagina": {
+   "triangles": 10958,
+   "min_mm": [
+    -34.7,
+    54.3,
+    -27.0
+   ],
+   "max_mm": [
+    -8.6,
+    112.2,
+    47.8
+   ],
+   "size_mm": [
+    26.0,
+    57.9,
+    74.8
+   ],
+   "length_mm": 91.6
+  },
+  "rectum-left": {
+   "triangles": 8249,
+   "min_mm": [
+    -8.9,
+    76.3,
+    -31.5
+   ],
+   "max_mm": [
+    12.0,
+    145.3,
+    92.2
+   ],
+   "size_mm": [
+    20.9,
+    69.1,
+    123.7
+   ],
+   "length_mm": 125.4
+  },
+  "rectum": {
+   "triangles": 9463,
+   "min_mm": [
+    -26.7,
+    76.0,
+    -31.5
+   ],
+   "max_mm": [
+    -8.7,
+    145.4,
+    92.0
+   ],
+   "size_mm": [
+    18.0,
+    69.4,
+    123.5
+   ],
+   "length_mm": 125.0
+  },
+  "pelvic-floor-left": {
+   "triangles": 4162,
+   "min_mm": [
+    -8.8,
+    44.4,
+    -27.1
+   ],
+   "max_mm": [
+    44.8,
+    144.5,
+    20.4
+   ],
+   "size_mm": [
+    53.6,
+    100.1,
+    47.5
+   ],
+   "length_mm": 102.8
+  },
+  "pelvic-floor": {
+   "triangles": 4422,
+   "min_mm": [
+    -62.4,
+    44.4,
+    -27.1
+   ],
+   "max_mm": [
+    -8.6,
+    144.5,
+    20.4
+   ],
+   "size_mm": [
+    53.7,
+    100.1,
+    47.5
+   ],
+   "length_mm": 102.7
+  },
+  "left-fallopian-tube": {
+   "triangles": 5756,
+   "min_mm": [
+    20.5,
+    41.0,
+    54.7
+   ],
+   "max_mm": [
+    57.1,
+    86.1,
+    99.2
+   ],
+   "size_mm": [
+    36.6,
+    45.1,
+    44.6
+   ],
+   "length_mm": 51.8
+  },
+  "left-ovary": {
+   "triangles": 1699,
+   "min_mm": [
+    30.3,
+    56.3,
+    46.9
+   ],
+   "max_mm": [
+    53.3,
+    76.5,
+    81.9
+   ],
+   "size_mm": [
+    22.9,
+    20.3,
+    35.0
+   ],
+   "length_mm": 36.4
+  },
+  "left-fimbriae": {
+   "triangles": 7015,
+   "min_mm": [
+    15.5,
+    62.4,
+    63.7
+   ],
+   "max_mm": [
+    49.6,
+    95.2,
+    96.8
+   ],
+   "size_mm": [
+    34.1,
+    32.8,
+    33.1
+   ],
+   "length_mm": 36.6
+  },
+  "left-ovarian-ligament": {
+   "triangles": 528,
+   "min_mm": [
+    15.6,
+    63.9,
+    45.2
+   ],
+   "max_mm": [
+    37.2,
+    72.7,
+    67.7
+   ],
+   "size_mm": [
+    21.6,
+    8.9,
+    22.5
+   ],
+   "length_mm": 28.9
+  },
+  "left-round-ligament": {
+   "triangles": 1217,
+   "min_mm": [
+    13.0,
+    -6.7,
+    49.3
+   ],
+   "max_mm": [
+    68.3,
+    62.3,
+    72.2
+   ],
+   "size_mm": [
+    55.4,
+    69.0,
+    22.9
+   ],
+   "length_mm": 83.1
+  },
+  "left-uterosacral-ligament": {
+   "triangles": 2076,
+   "min_mm": [
+    -3.1,
+    101.2,
+    33.3
+   ],
+   "max_mm": [
+    24.2,
+    150.4,
+    55.2
+   ],
+   "size_mm": [
+    27.3,
+    49.2,
+    21.9
+   ],
+   "length_mm": 56.3
+  },
+  "left-cardinal-ligament": {
+   "triangles": 1360,
+   "min_mm": [
+    0.7,
+    84.6,
+    37.0
+   ],
+   "max_mm": [
+    54.2,
+    107.4,
+    80.6
+   ],
+   "size_mm": [
+    53.4,
+    22.8,
+    43.6
+   ],
+   "length_mm": 64.6
+  },
+  "left-uterine-artery": {
+   "triangles": 3552,
+   "min_mm": [
+    3.4,
+    66.6,
+    21.4
+   ],
+   "max_mm": [
+    55.6,
+    99.8,
+    84.4
+   ],
+   "size_mm": [
+    52.2,
+    33.2,
+    63.0
+   ],
+   "length_mm": 71.5
+  },
+  "left-ovarian-artery": {
+   "triangles": 2788,
+   "min_mm": [
+    21.0,
+    46.0,
+    51.8
+   ],
+   "max_mm": [
+    52.0,
+    68.5,
+    125.0
+   ],
+   "size_mm": [
+    31.1,
+    22.5,
+    73.2
+   ],
+   "length_mm": 73.2
+  },
+  "left-uterine-veins": {
+   "triangles": 4372,
+   "min_mm": [
+    10.1,
+    66.9,
+    21.7
+   ],
+   "max_mm": [
+    51.9,
+    108.9,
+    80.4
+   ],
+   "size_mm": [
+    41.8,
+    42.0,
+    58.7
+   ],
+   "length_mm": 67.7
+  },
+  "left-ovarian-vein": {
+   "triangles": 2317,
+   "min_mm": [
+    26.3,
+    48.5,
+    52.2
+   ],
+   "max_mm": [
+    58.6,
+    71.6,
+    126.5
+   ],
+   "size_mm": [
+    32.3,
+    23.1,
+    74.3
+   ],
+   "length_mm": 75.7
+  },
+  "left-female-ureters": {
+   "triangles": 1681,
+   "min_mm": [
+    7.4,
+    60.3,
+    25.7
+   ],
+   "max_mm": [
+    48.1,
+    103.8,
+    126.9
+   ],
+   "size_mm": [
+    40.8,
+    43.5,
+    101.2
+   ],
+   "length_mm": 104.5
+  },
+  "left-suspensory-ligament": {
+   "triangles": 1338,
+   "min_mm": [
+    42.7,
+    55.8,
+    72.0
+   ],
+   "max_mm": [
+    58.6,
+    71.1,
+    122.9
+   ],
+   "size_mm": [
+    15.9,
+    15.2,
+    50.9
+   ],
+   "length_mm": 51.3
+  },
+  "right-fallopian-tube": {
+   "triangles": 5863,
+   "min_mm": [
+    -74.5,
+    40.6,
+    54.7
+   ],
+   "max_mm": [
+    -38.1,
+    86.1,
+    99.0
+   ],
+   "size_mm": [
+    36.3,
+    45.6,
+    44.4
+   ],
+   "length_mm": 51.4
+  },
+  "right-ovary": {
+   "triangles": 1542,
+   "min_mm": [
+    -69.5,
+    56.5,
+    47.5
+   ],
+   "max_mm": [
+    -47.6,
+    75.9,
+    81.8
+   ],
+   "size_mm": [
+    21.8,
+    19.4,
+    34.3
+   ],
+   "length_mm": 36.8
+  },
+  "right-fimbriae": {
+   "triangles": 7304,
+   "min_mm": [
+    -67.9,
+    57.7,
+    64.7
+   ],
+   "max_mm": [
+    -32.8,
+    94.5,
+    97.6
+   ],
+   "size_mm": [
+    35.1,
+    36.8,
+    32.9
+   ],
+   "length_mm": 43.8
+  },
+  "right-ovarian-ligament": {
+   "triangles": 512,
+   "min_mm": [
+    -54.0,
+    63.6,
+    46.0
+   ],
+   "max_mm": [
+    -32.8,
+    72.6,
+    67.9
+   ],
+   "size_mm": [
+    21.1,
+    9.0,
+    21.9
+   ],
+   "length_mm": 28.3
+  },
+  "right-round-ligament": {
+   "triangles": 1248,
+   "min_mm": [
+    -85.8,
+    -6.6,
+    49.3
+   ],
+   "max_mm": [
+    -30.6,
+    62.3,
+    72.4
+   ],
+   "size_mm": [
+    55.3,
+    68.9,
+    23.1
+   ],
+   "length_mm": 83.4
+  },
+  "right-uterosacral-ligament": {
+   "triangles": 2014,
+   "min_mm": [
+    -41.8,
+    101.2,
+    33.2
+   ],
+   "max_mm": [
+    -14.1,
+    150.0,
+    55.8
+   ],
+   "size_mm": [
+    27.7,
+    48.8,
+    22.6
+   ],
+   "length_mm": 56.3
+  },
+  "right-cardinal-ligament": {
+   "triangles": 1430,
+   "min_mm": [
+    -71.8,
+    84.6,
+    38.1
+   ],
+   "max_mm": [
+    -18.4,
+    107.4,
+    80.7
+   ],
+   "size_mm": [
+    53.4,
+    22.9,
+    42.6
+   ],
+   "length_mm": 64.8
+  },
+  "right-uterine-artery": {
+   "triangles": 3488,
+   "min_mm": [
+    -73.2,
+    65.5,
+    21.4
+   ],
+   "max_mm": [
+    -21.6,
+    99.7,
+    84.4
+   ],
+   "size_mm": [
+    51.6,
+    34.2,
+    63.0
+   ],
+   "length_mm": 71.7
+  },
+  "right-ovarian-artery": {
+   "triangles": 2865,
+   "min_mm": [
+    -69.7,
+    44.7,
+    52.4
+   ],
+   "max_mm": [
+    -39.0,
+    67.4,
+    125.0
+   ],
+   "size_mm": [
+    30.6,
+    22.7,
+    72.7
+   ],
+   "length_mm": 72.8
+  },
+  "right-uterine-veins": {
+   "triangles": 4381,
+   "min_mm": [
+    -69.8,
+    66.8,
+    21.2
+   ],
+   "max_mm": [
+    -28.6,
+    108.7,
+    80.7
+   ],
+   "size_mm": [
+    41.2,
+    42.0,
+    59.5
+   ],
+   "length_mm": 68.2
+  },
+  "right-ovarian-vein": {
+   "triangles": 2156,
+   "min_mm": [
+    -75.5,
+    48.9,
+    52.8
+   ],
+   "max_mm": [
+    -43.8,
+    71.7,
+    126.4
+   ],
+   "size_mm": [
+    31.7,
+    22.9,
+    73.6
+   ],
+   "length_mm": 74.8
+  },
+  "right-female-ureters": {
+   "triangles": 1720,
+   "min_mm": [
+    -65.7,
+    60.3,
+    25.7
+   ],
+   "max_mm": [
+    -25.0,
+    103.8,
+    126.9
+   ],
+   "size_mm": [
+    40.7,
+    43.5,
+    101.2
+   ],
+   "length_mm": 104.3
+  },
+  "right-suspensory-ligament": {
+   "triangles": 1348,
+   "min_mm": [
+    -75.8,
+    55.5,
+    72.0
+   ],
+   "max_mm": [
+    -60.3,
+    71.0,
+    122.9
+   ],
+   "size_mm": [
+    15.5,
+    15.6,
+    50.9
+   ],
+   "length_mm": 51.2
+  },
+  "clitoris-left": {
+   "triangles": 2837,
+   "min_mm": [
+    -8.9,
+    18.7,
+    -42.2
+   ],
+   "max_mm": [
+    32.4,
+    68.0,
+    -19.8
+   ],
+   "size_mm": [
+    41.2,
+    49.3,
+    22.4
+   ],
+   "length_mm": 63.9
+  },
+  "left-vestibular-bulbs": {
+   "triangles": 996,
+   "min_mm": [
+    -7.9,
+    39.6,
+    -35.0
+   ],
+   "max_mm": [
+    17.2,
+    80.4,
+    -19.6
+   ],
+   "size_mm": [
+    25.1,
+    40.8,
+    15.4
+   ],
+   "length_mm": 44.9
+  },
+  "left-vestibular-glands": {
+   "triangles": 334,
+   "min_mm": [
+    0.4,
+    67.5,
+    -27.4
+   ],
+   "max_mm": [
+    6.3,
+    84.2,
+    -21.3
+   ],
+   "size_mm": [
+    5.9,
+    16.7,
+    6.1
+   ],
+   "length_mm": 17.1
+  },
+  "left-clitoral-nerves": {
+   "triangles": 544,
+   "min_mm": [
+    -7.9,
+    18.7,
+    -36.5
+   ],
+   "max_mm": [
+    32.6,
+    79.6,
+    -19.6
+   ],
+   "size_mm": [
+    40.5,
+    61.0,
+    16.9
+   ],
+   "length_mm": 72.2
+  },
+  "clitoris": {
+   "triangles": 3222,
+   "min_mm": [
+    -48.9,
+    18.7,
+    -43.3
+   ],
+   "max_mm": [
+    -8.7,
+    68.3,
+    -19.8
+   ],
+   "size_mm": [
+    40.2,
+    49.7,
+    23.5
+   ],
+   "length_mm": 64.1
+  },
+  "right-vestibular-bulbs": {
+   "triangles": 994,
+   "min_mm": [
+    -35.0,
+    39.1,
+    -35.6
+   ],
+   "max_mm": [
+    -9.7,
+    79.9,
+    -19.7
+   ],
+   "size_mm": [
+    25.4,
+    40.8,
+    15.9
+   ],
+   "length_mm": 44.7
+  },
+  "right-vestibular-glands": {
+   "triangles": 346,
+   "min_mm": [
+    -23.9,
+    67.5,
+    -27.4
+   ],
+   "max_mm": [
+    -18.1,
+    84.0,
+    -21.3
+   ],
+   "size_mm": [
+    5.8,
+    16.5,
+    6.1
+   ],
+   "length_mm": 17.1
+  },
+  "right-clitoral-nerves": {
+   "triangles": 494,
+   "min_mm": [
+    -50.1,
+    18.6,
+    -37.2
+   ],
+   "max_mm": [
+    -9.7,
+    79.7,
+    -19.5
+   ],
+   "size_mm": [
+    40.4,
+    61.1,
+    17.7
+   ],
+   "length_mm": 72.3
+  },
+  "left-broad-ligament": {
+   "triangles": 5577,
+   "min_mm": [
+    7.9,
+    23.9,
+    44.6
+   ],
+   "max_mm": [
+    54.2,
+    101.6,
+    90.5
+   ],
+   "size_mm": [
+    46.3,
+    77.7,
+    45.9
+   ],
+   "length_mm": 85.6
+  },
+  "peritoneum-left": {
+   "triangles": 14361,
+   "min_mm": [
+    -8.8,
+    13.1,
+    26.9
+   ],
+   "max_mm": [
+    54.6,
+    144.5,
+    92.8
+   ],
+   "size_mm": [
+    63.4,
+    131.4,
+    65.9
+   ],
+   "length_mm": 132.9
+  },
+  "right-broad-ligament": {
+   "triangles": 5328,
+   "min_mm": [
+    -71.9,
+    24.3,
+    44.6
+   ],
+   "max_mm": [
+    -25.7,
+    101.9,
+    91.6
+   ],
+   "size_mm": [
+    46.2,
+    77.6,
+    47.0
+   ],
+   "length_mm": 85.2
+  },
+  "peritoneum": {
+   "triangles": 18298,
+   "min_mm": [
+    -72.0,
+    12.8,
+    26.9
+   ],
+   "max_mm": [
+    -8.8,
+    144.1,
+    92.6
+   ],
+   "size_mm": [
+    63.2,
+    131.2,
+    65.7
+   ],
+   "length_mm": 132.8
+  }
+ },
+ "triangles": 241218
+}

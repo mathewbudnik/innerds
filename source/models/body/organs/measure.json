@@ -1,0 +1,2640 @@
+{
+ "file": {
+  "parts": 31,
+  "triangles": 82078,
+  "triangles_lungs": 15628,
+  "triangles_glands": 5900,
+  "triangles_lymph": 60550,
+  "limits_set": {
+   "lungs": 16000,
+   "glands": 6000,
+   "lymph": 24000
+  },
+  "lymph_limit_raised_to": 64000,
+  "open_or_shared_edges": 0,
+  "edges_run_twice_one_way": 0,
+  "edges_where_faces_fold_back": 0,
+  "smallest_triangle_mm2": 0.0821,
+  "faces_point_outward": true,
+  "transforms_in_file": false,
+  "compressed_or_textured": false,
+  "parts_in_detail": {
+   "aortic-lymph-nodes": {
+    "triangles": 4068,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 48,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.0821,
+    "volume_ml": 3.448,
+    "kind": "lymph"
+   },
+   "left-arm-lymph-vessels": {
+    "triangles": 3260,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 5,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.29756,
+    "volume_ml": 3.513,
+    "kind": "lymph"
+   },
+   "left-armpit-lymph-nodes": {
+    "triangles": 4066,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 49,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.12611,
+    "volume_ml": 5.191,
+    "kind": "lymph"
+   },
+   "left-chest-lymph-nodes": {
+    "triangles": 2234,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 23,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.192,
+    "volume_ml": 2.755,
+    "kind": "lymph"
+   },
+   "left-elbow-lymph-nodes": {
+    "triangles": 246,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 3,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.33593,
+    "volume_ml": 0.221,
+    "kind": "lymph"
+   },
+   "left-groin-lymph-nodes": {
+    "triangles": 2698,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 33,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.14178,
+    "volume_ml": 3.763,
+    "kind": "lymph"
+   },
+   "left-iliac-lymph-nodes": {
+    "triangles": 4064,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 32,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.12905,
+    "volume_ml": 2.387,
+    "kind": "lymph"
+   },
+   "left-knee-lymph-nodes": {
+    "triangles": 918,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 7,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.23566,
+    "volume_ml": 0.828,
+    "kind": "lymph"
+   },
+   "left-leg-lymph-vessels": {
+    "triangles": 5510,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 5,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.30329,
+    "volume_ml": 5.954,
+    "kind": "lymph"
+   },
+   "left-lower-lobe": {
+    "triangles": 3014,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 1,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.15298,
+    "volume_ml": 663.141,
+    "kind": "lung"
+   },
+   "left-neck-lymph-nodes": {
+    "triangles": 3954,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 42,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.08556,
+    "volume_ml": 2.403,
+    "kind": "lymph"
+   },
+   "left-palatine-tonsil": {
+    "triangles": 600,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 1,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.29126,
+    "volume_ml": 2.629,
+    "kind": "gland"
+   },
+   "left-parotid-gland": {
+    "triangles": 1400,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 1,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.1845,
+    "volume_ml": 9.351,
+    "kind": "gland"
+   },
+   "left-upper-lobe": {
+    "triangles": 3898,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 1,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.13452,
+    "volume_ml": 588.816,
+    "kind": "lung"
+   },
+   "right-arm-lymph-vessels": {
+    "triangles": 3260,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 5,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.29756,
+    "volume_ml": 3.513,
+    "kind": "lymph"
+   },
+   "right-armpit-lymph-nodes": {
+    "triangles": 4066,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 49,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.12611,
+    "volume_ml": 5.191,
+    "kind": "lymph"
+   },
+   "right-chest-lymph-nodes": {
+    "triangles": 2510,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 25,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.13746,
+    "volume_ml": 3.531,
+    "kind": "lymph"
+   },
+   "right-elbow-lymph-nodes": {
+    "triangles": 246,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 3,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.33593,
+    "volume_ml": 0.221,
+    "kind": "lymph"
+   },
+   "right-groin-lymph-nodes": {
+    "triangles": 2698,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 33,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.14178,
+    "volume_ml": 3.763,
+    "kind": "lymph"
+   },
+   "right-iliac-lymph-nodes": {
+    "triangles": 4144,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 31,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.10208,
+    "volume_ml": 2.394,
+    "kind": "lymph"
+   },
+   "right-knee-lymph-nodes": {
+    "triangles": 918,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 7,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.23566,
+    "volume_ml": 0.828,
+    "kind": "lymph"
+   },
+   "right-leg-lymph-vessels": {
+    "triangles": 5510,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 5,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.30329,
+    "volume_ml": 5.954,
+    "kind": "lymph"
+   },
+   "right-lower-lobe": {
+    "triangles": 3584,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 1,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.32153,
+    "volume_ml": 593.135,
+    "kind": "lung"
+   },
+   "right-lymphatic-duct": {
+    "triangles": 282,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 2,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.19531,
+    "volume_ml": 0.183,
+    "kind": "lymph"
+   },
+   "right-middle-lobe": {
+    "triangles": 2388,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 1,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.20369,
+    "volume_ml": 338.64,
+    "kind": "lung"
+   },
+   "right-neck-lymph-nodes": {
+    "triangles": 3914,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 40,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.09087,
+    "volume_ml": 2.408,
+    "kind": "lymph"
+   },
+   "right-palatine-tonsil": {
+    "triangles": 600,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 1,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.33455,
+    "volume_ml": 2.631,
+    "kind": "gland"
+   },
+   "right-parotid-gland": {
+    "triangles": 1400,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 1,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.2649,
+    "volume_ml": 9.297,
+    "kind": "gland"
+   },
+   "right-upper-lobe": {
+    "triangles": 2744,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 1,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.17708,
+    "volume_ml": 464.313,
+    "kind": "lung"
+   },
+   "thoracic-duct": {
+    "triangles": 1984,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 5,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.17865,
+    "volume_ml": 1.693,
+    "kind": "lymph"
+   },
+   "thyroid-gland": {
+    "triangles": 1900,
+    "edges_not_shared_by_two": 0,
+    "edges_run_twice_one_way": 0,
+    "pieces": 1,
+    "folded_edges": 0,
+    "smallest_triangle_mm2": 0.1318,
+    "volume_ml": 8.496,
+    "kind": "gland"
+   }
+  }
+ },
+ "neighbouring_pieces": {
+  "nerves.glb": {
+   "sha1": "b107a773634757de0b4e0f9750b1993d83480d02",
+   "stages_built_against_this_very_file": [
+    "chest",
+    "glands",
+    "lymph"
+   ]
+  },
+  "muscles.glb": {
+   "sha1": "4efc41a80d37d26c5772370352f5b39ef87ffc8b",
+   "stages_built_against_this_very_file": [
+    "chest",
+    "glands",
+    "lymph"
+   ]
+  }
+ },
+ "lungs": {
+  "volume_ml": {
+   "left-lower-lobe": 663.141,
+   "left-upper-lobe": 588.816,
+   "right-lower-lobe": 593.135,
+   "right-middle-lobe": 338.64,
+   "right-upper-lobe": 464.313,
+   "left lung": 1252.0,
+   "right lung": 1396.1,
+   "both": 2648.0
+  },
+  "share_of_both_percent": {
+   "left-lower-lobe": 25.0,
+   "left-upper-lobe": 22.2,
+   "right-lower-lobe": 22.4,
+   "right-middle-lobe": 12.8,
+   "right-upper-lobe": 17.5
+  },
+  "published_men": {
+   "breath out, CT, 5212 = full breath in (Kim 2017)": "3188 +- 839 ml",
+   "lying, breath out (Yamada 2020)": {
+    "both": "2688 +- 684",
+    "right": "1461 +- 356",
+    "left": "1227 +- 334",
+    "share percent": {
+     "right-upper-lobe": 20.0,
+     "right-middle-lobe": 10.7,
+     "right-lower-lobe": 23.8,
+     "left-upper-lobe": 25.5,
+     "left-lower-lobe": 20.0
+    }
+   }
+  },
+  "breath": "end of a quiet breath out",
+  "voxels_in_two_lobes": 1,
+  "triangles_corners_measured": 84099,
+  "standard_deviations_from_Kim_mean": -0.64,
+  "rib_cage": {
+   "how": "level rays from the middle of each lung to the first bone or cartilage, straight between two ribs; points with no rib above and below in that direction (towards the heart, above the first rib) are not judged",
+   "points_judged_percent": 91.6,
+   "outside_inner_face_percent": 0.01,
+   "outside_by_more_than_1_mm_percent": 0.0,
+   "outside_by_more_than_2_mm_percent": 0.0,
+   "furthest_outside_mm": 0.7,
+   "median_gap_inside_mm": 13.6
+  },
+  "overlap": {
+   "ribs, cartilages, breastbone, spine": {
+    "deepest_mm": 0.0,
+    "volume_ml": 0.0
+   },
+   "intercostal muscles and wall vessels": {
+    "deepest_mm": 0.0,
+    "volume_ml": 0.0
+   },
+   "diaphragm": {
+    "deepest_mm": 0.0,
+    "volume_ml": 0.0
+   },
+   "heart without the left atrium": {
+    "deepest_mm": 0.8,
+    "volume_ml": 0.02,
+    "deepest_at": [
+     26.0,
+     -176.0,
+     1231.0
+    ]
+   },
+   "left atrium": {
+    "deepest_mm": 1.6,
+    "volume_ml": 0.36,
+    "deepest_at": [
+     42.0,
+     -75.0,
+     1223.0
+    ],
+    "its_furthest_point_in_the_lung_mm": 4.7,
+    "which_lies_at": [
+     44.0,
+     -73.0,
+     1222.0
+    ],
+    "and_from_a_lung_vein_mm": 1.3
+   },
+   "of that its auricle (in front of y -103)": {
+    "deepest_mm": 0.0,
+    "volume_ml": 0.0
+   },
+   "great vessels": {
+    "deepest_mm": 0.0,
+    "volume_ml": 0.0
+   },
+   "windpipe, gullet": {
+    "deepest_mm": 0.0,
+    "volume_ml": 0.0
+   },
+   "thymus": {
+    "deepest_mm": 0.0,
+    "volume_ml": 0.0
+   },
+   "front and middle scalene muscles": {
+    "deepest_mm": 0.0,
+    "volume_ml": 0.0
+   }
+  },
+  "gap": {
+   "lower lobes to diaphragm, points within 12 mm": {
+    "points_percent": 30.3,
+    "median_mm": 2.5,
+    "p95_mm": 10.8
+   }
+  },
+  "other_shapes_more_than_1_mm_inside_the_lungs": {
+   "Bronchial artery (FJ1933)": {
+    "reaches_mm_into_the_lung": 20.8,
+    "at": [
+     -41.0,
+     -88.0,
+     1312.0
+    ]
+   },
+   "Right upper lobar artery (FJ2973)": {
+    "reaches_mm_into_the_lung": 20.4,
+    "at": [
+     -44.0,
+     -96.0,
+     1292.0
+    ]
+   },
+   "Esophageal artery (FJ1934)": {
+    "reaches_mm_into_the_lung": 14.6,
+    "at": [
+     -29.0,
+     -81.0,
+     1197.0
+    ]
+   },
+   "Bronchial branch of arch of aorta (FJ3418)": {
+    "reaches_mm_into_the_lung": 1.6,
+    "at": [
+     -30.0,
+     -75.0,
+     1268.0
+    ]
+   }
+  },
+  "deepest_mm_of_the_nerves_piece_inside_the_lungs": {},
+  "deepest_mm_of_the_muscles_piece_inside_the_lungs": {},
+  "bronchi_and_vessels": {
+   "left-lower-lobe": {
+    "veins": {
+     "in_own_lobe_percent": 96.6,
+     "in_another_lobe_percent": 1.3,
+     "outside_the_lungs_percent": 2.1,
+     "of_those_outside_at_the_root_percent": 72.7,
+     "own_of_all_inside_percent": 98.7
+    },
+    "bronchi": {
+     "in_own_lobe_percent": 96.9,
+     "in_another_lobe_percent": 0.0,
+     "outside_the_lungs_percent": 3.1,
+     "of_those_outside_at_the_root_percent": 25.5,
+     "own_of_all_inside_percent": 100.0
+    },
+    "arteries": {
+     "in_own_lobe_percent": 95.4,
+     "in_another_lobe_percent": 1.5,
+     "outside_the_lungs_percent": 3.1,
+     "of_those_outside_at_the_root_percent": 7.9,
+     "own_of_all_inside_percent": 98.4
+    }
+   },
+   "left-upper-lobe": {
+    "bronchi": {
+     "in_own_lobe_percent": 93.5,
+     "in_another_lobe_percent": 0.0,
+     "outside_the_lungs_percent": 6.5,
+     "of_those_outside_at_the_root_percent": 0.0,
+     "own_of_all_inside_percent": 100.0
+    },
+    "arteries": {
+     "in_own_lobe_percent": 93.9,
+     "in_another_lobe_percent": 0.8,
+     "outside_the_lungs_percent": 5.3,
+     "of_those_outside_at_the_root_percent": 18.0,
+     "own_of_all_inside_percent": 99.2
+    },
+    "veins": {
+     "in_own_lobe_percent": 90.3,
+     "in_another_lobe_percent": 2.1,
+     "outside_the_lungs_percent": 7.5,
+     "of_those_outside_at_the_root_percent": 23.2,
+     "own_of_all_inside_percent": 97.7
+    }
+   },
+   "right-lower-lobe": {
+    "bronchi": {
+     "in_own_lobe_percent": 87.4,
+     "in_another_lobe_percent": 0.1,
+     "outside_the_lungs_percent": 12.5,
+     "of_those_outside_at_the_root_percent": 42.9,
+     "own_of_all_inside_percent": 99.9
+    },
+    "arteries": {
+     "in_own_lobe_percent": 91.5,
+     "in_another_lobe_percent": 2.2,
+     "outside_the_lungs_percent": 6.3,
+     "of_those_outside_at_the_root_percent": 54.3,
+     "own_of_all_inside_percent": 97.6
+    },
+    "veins": {
+     "in_own_lobe_percent": 90.2,
+     "in_another_lobe_percent": 0.0,
+     "outside_the_lungs_percent": 9.8,
+     "of_those_outside_at_the_root_percent": 64.1,
+     "own_of_all_inside_percent": 100.0
+    }
+   },
+   "right-middle-lobe": {
+    "bronchi": {
+     "in_own_lobe_percent": 95.3,
+     "in_another_lobe_percent": 0.9,
+     "outside_the_lungs_percent": 3.7,
+     "of_those_outside_at_the_root_percent": 45.8,
+     "own_of_all_inside_percent": 99.0
+    },
+    "arteries": {
+     "in_own_lobe_percent": 93.5,
+     "in_another_lobe_percent": 6.0,
+     "outside_the_lungs_percent": 0.5,
+     "of_those_outside_at_the_root_percent": 0.0,
+     "own_of_all_inside_percent": 93.9
+    },
+    "veins": {
+     "in_own_lobe_percent": 82.3,
+     "in_another_lobe_percent": 0.0,
+     "outside_the_lungs_percent": 17.7,
+     "of_those_outside_at_the_root_percent": 97.4,
+     "own_of_all_inside_percent": 100.0
+    }
+   },
+   "right-upper-lobe": {
+    "bronchi": {
+     "in_own_lobe_percent": 94.7,
+     "in_another_lobe_percent": 0.0,
+     "outside_the_lungs_percent": 5.3,
+     "of_those_outside_at_the_root_percent": 18.7,
+     "own_of_all_inside_percent": 100.0
+    },
+    "arteries": {
+     "in_own_lobe_percent": 94.3,
+     "in_another_lobe_percent": 0.1,
+     "outside_the_lungs_percent": 5.6,
+     "of_those_outside_at_the_root_percent": 69.4,
+     "own_of_all_inside_percent": 99.9
+    },
+    "veins": {
+     "in_own_lobe_percent": 89.7,
+     "in_another_lobe_percent": 4.4,
+     "outside_the_lungs_percent": 5.9,
+     "of_those_outside_at_the_root_percent": 41.5,
+     "own_of_all_inside_percent": 95.3
+    }
+   },
+   "all": {
+    "bronchi": {
+     "in_own_lobe_percent": 93.1,
+     "in_another_lobe_percent": 0.2,
+     "outside_the_lungs_percent": 6.8,
+     "of_those_outside_at_the_root_percent": 29.7,
+     "own_of_all_inside_percent": 99.8
+    },
+    "arteries": {
+     "in_own_lobe_percent": 94.0,
+     "in_another_lobe_percent": 1.6,
+     "outside_the_lungs_percent": 4.5,
+     "of_those_outside_at_the_root_percent": 34.8,
+     "own_of_all_inside_percent": 98.4
+    },
+    "veins": {
+     "in_own_lobe_percent": 90.1,
+     "in_another_lobe_percent": 1.5,
+     "outside_the_lungs_percent": 8.4,
+     "of_those_outside_at_the_root_percent": 65.8,
+     "own_of_all_inside_percent": 98.4
+    }
+   }
+  },
+  "branches_in_all": 277,
+  "branches_that_stick_out_by_more_than_2_mm_away_from_the_root": [
+   {
+    "branch": "Right lateral basal segmental bronchial tree",
+    "id": "FJ2455",
+    "mm": 16.7,
+    "at": [
+     -112.0,
+     -77.0,
+     1145.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Right lateral basal segmental bronchial tree",
+    "id": "FJ2490",
+    "mm": 16.7,
+    "at": [
+     -97.0,
+     -64.0,
+     1144.0
+    ],
+    "inside_the": "liver"
+   },
+   {
+    "branch": "Medial segmental bronchial tree",
+    "id": "FJ2451",
+    "mm": 11.2,
+    "at": [
+     -37.0,
+     -155.0,
+     1180.0
+    ],
+    "inside_the": "liver"
+   },
+   {
+    "branch": "Left apical segmental bronchial tree",
+    "id": "FJ2444",
+    "mm": 10.2,
+    "at": [
+     27.0,
+     -97.0,
+     1353.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Left lateral basal segmental artery",
+    "id": "FJ2923",
+    "mm": 8.0,
+    "at": [
+     115.0,
+     -70.0,
+     1123.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Superior lingular vein",
+    "id": "FJ2938",
+    "mm": 7.6,
+    "at": [
+     65.0,
+     -149.0,
+     1223.0
+    ],
+    "inside_the": "heart"
+   },
+   {
+    "branch": "Left apical segmental artery",
+    "id": "FJ2915",
+    "mm": 7.4,
+    "at": [
+     27.0,
+     -97.0,
+     1348.0
+    ],
+    "inside_the": "left subclavian artery"
+   },
+   {
+    "branch": "Lateral branch of right lateral basal segmental artery",
+    "id": "FJ3005",
+    "mm": 6.7,
+    "at": [
+     -109.0,
+     -56.0,
+     1146.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Left apical segmental vein",
+    "id": "FJ2936",
+    "mm": 6.7,
+    "at": [
+     28.0,
+     -89.0,
+     1355.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Right posterior segmental bronchial tree",
+    "id": "FJ2517",
+    "mm": 6.1,
+    "at": [
+     -79.0,
+     -48.0,
+     1317.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Left lateral basal segmental bronchial tree",
+    "id": "FJ2533",
+    "mm": 6.1,
+    "at": [
+     113.0,
+     -66.0,
+     1125.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Right medial basal segmental bronchial tree",
+    "id": "FJ2488",
+    "mm": 5.2,
+    "at": [
+     -11.0,
+     -98.0,
+     1199.0
+    ],
+    "inside_the": "heart"
+   },
+   {
+    "branch": "Left apical segmental vein",
+    "id": "FJ2947",
+    "mm": 5.0,
+    "at": [
+     27.0,
+     -98.0,
+     1342.0
+    ],
+    "inside_the": "left subclavian artery"
+   },
+   {
+    "branch": "Left apical segmental artery",
+    "id": "FJ2917",
+    "mm": 4.9,
+    "at": [
+     20.0,
+     -90.0,
+     1344.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Left apical segmental bronchial tree",
+    "id": "FJ2464",
+    "mm": 4.6,
+    "at": [
+     54.0,
+     -67.0,
+     1342.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Right posterior segmental bronchial tree",
+    "id": "FJ2458",
+    "mm": 4.1,
+    "at": [
+     -71.0,
+     -50.0,
+     1323.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Apical part of right apical segmental vein",
+    "id": "FJ3068",
+    "mm": 3.9,
+    "at": [
+     -21.0,
+     -100.0,
+     1336.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Anterior part of right apical segmental vein",
+    "id": "FJ3042",
+    "mm": 3.9,
+    "at": [
+     -35.0,
+     -125.0,
+     1315.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Left lateral basal segmental artery",
+    "id": "FJ2922",
+    "mm": 3.6,
+    "at": [
+     109.0,
+     -53.0,
+     1127.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Left apical segmental bronchial tree",
+    "id": "FJ2460",
+    "mm": 3.6,
+    "at": [
+     48.0,
+     -68.0,
+     1343.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Right apical segmental bronchial tree",
+    "id": "FJ2522",
+    "mm": 3.6,
+    "at": [
+     -40.0,
+     -117.0,
+     1323.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Left anterior segmental bronchial tree",
+    "id": "FJ2474",
+    "mm": 3.5,
+    "at": [
+     70.0,
+     -135.0,
+     1287.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Lateral branch of right superior segmental artery",
+    "id": "FJ2991",
+    "mm": 3.4,
+    "at": [
+     -82.0,
+     -21.0,
+     1240.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Right apical segmental bronchial tree",
+    "id": "FJ2520",
+    "mm": 3.1,
+    "at": [
+     -27.0,
+     -60.0,
+     1338.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Left anterior segmental bronchial tree",
+    "id": "FJ2471",
+    "mm": 3.1,
+    "at": [
+     85.0,
+     -126.0,
+     1281.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Right posterior basal segmental vein",
+    "id": "FJ3041",
+    "mm": 3.0,
+    "at": [
+     -88.0,
+     -39.0,
+     1135.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Left anterior basal segmental artery",
+    "id": "FJ2883",
+    "mm": 2.9,
+    "at": [
+     125.0,
+     -127.0,
+     1147.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Anterior part of right apical segmental artery",
+    "id": "FJ2989",
+    "mm": 2.8,
+    "at": [
+     -25.0,
+     -63.0,
+     1338.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Left anterior segmental artery",
+    "id": "FJ2910",
+    "mm": 2.8,
+    "at": [
+     69.0,
+     -136.0,
+     1285.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Left apical segmental vein",
+    "id": "FJ2958",
+    "mm": 2.7,
+    "at": [
+     56.0,
+     -93.0,
+     1336.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Left anterior segmental bronchial tree",
+    "id": "FJ2468",
+    "mm": 2.6,
+    "at": [
+     87.0,
+     -119.0,
+     1285.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Left anterior basal segmental artery",
+    "id": "FJ2886",
+    "mm": 2.6,
+    "at": [
+     125.0,
+     -96.0,
+     1138.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Right apical segmental bronchial tree",
+    "id": "FJ2454",
+    "mm": 2.6,
+    "at": [
+     -48.0,
+     -102.0,
+     1337.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Left lateral basal segmental artery",
+    "id": "FJ2921",
+    "mm": 2.5,
+    "at": [
+     123.0,
+     -88.0,
+     1137.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Right posterior basal segmental bronchial tree",
+    "id": "FJ2457",
+    "mm": 2.4,
+    "at": [
+     -51.0,
+     -48.0,
+     1151.0
+    ],
+    "inside_the": "diaphragm"
+   },
+   {
+    "branch": "Right superior segmental bronchial tree",
+    "id": "FJ2459",
+    "mm": 2.3,
+    "at": [
+     -87.0,
+     -25.0,
+     1241.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Apical part of right apical segmental artery",
+    "id": "FJ3016",
+    "mm": 2.3,
+    "at": [
+     -35.0,
+     -116.0,
+     1324.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Left anterior segmental artery",
+    "id": "FJ2906",
+    "mm": 2.2,
+    "at": [
+     53.0,
+     -121.0,
+     1267.0
+    ],
+    "inside_the": ""
+   },
+   {
+    "branch": "Inferior lingular bronchial tree",
+    "id": "FJ2441",
+    "mm": 2.2,
+    "at": [
+     78.0,
+     -136.0,
+     1197.0
+    ],
+    "inside_the": "heart"
+   },
+   {
+    "branch": "Right posterior basal segmental vein",
+    "id": "FJ3043",
+    "mm": 2.1,
+    "at": [
+     -35.0,
+     -55.0,
+     1141.0
+    ],
+    "inside_the": "diaphragm"
+   },
+   {
+    "branch": "Left posterior basal segmental artery",
+    "id": "FJ2903",
+    "mm": 2.1,
+    "at": [
+     40.0,
+     -33.0,
+     1149.0
+    ],
+    "inside_the": ""
+   }
+  ],
+  "front_border_mm_from_the_midline": {
+   "published": "close to the midline from the angle of the breastbone (z 1285 here) to the 4th cartilages (z 1211 to 1236); the left one then swings out, up to 3.5 cm from the edge of the breastbone, and comes back in at the 6th (z 1149 to 1196) as the lingula (Gray, p. 1310; Complete Anatomy)",
+   "right": {
+    "1320": 19.6,
+    "1310": 18.8,
+    "1300": 18.0,
+    "1290": 11.6,
+    "1280": 8.4,
+    "1270": 6.0,
+    "1260": 5.2,
+    "1250": 4.4,
+    "1240": 4.4,
+    "1230": 4.4,
+    "1220": 4.4,
+    "1210": 5.2,
+    "1200": 6.0,
+    "1190": 9.2,
+    "1180": 82.0,
+    "1170": 111.6
+   },
+   "left": {
+    "1320": 31.6,
+    "1310": 22.8,
+    "1300": 19.6,
+    "1290": 12.4,
+    "1280": 9.2,
+    "1270": 8.4,
+    "1260": 8.4,
+    "1250": 8.4,
+    "1240": 10.0,
+    "1230": 16.4,
+    "1220": 30.8,
+    "1210": 42.0,
+    "1200": 48.4,
+    "1190": 50.0,
+    "1180": 46.8,
+    "1170": 46.8
+   }
+  },
+  "levels": {
+   "left": {
+    "apex_z": 1351.1,
+    "apex_above_front_end_of_first_rib_cm": 3.7,
+    "lower border, mid-clavicular line": {
+     "z": 1155.5,
+     "at": "sixth rib"
+    },
+    "lower border, mid-axillary line": {
+     "z": 1132.7,
+     "at": "eighth rib"
+    },
+    "lower border, beside the spine": {
+     "z": 1130.2,
+     "at": "tenth rib"
+    },
+    "oblique fissure": {
+     "behind_z": 1298.8,
+     "behind_below_apex_cm": 5.2,
+     "front_end": [
+      112.0,
+      -148.0,
+      1141.0
+     ],
+     "front_end_at": "sixth rib"
+    }
+   },
+   "right": {
+    "apex_z": 1352.7,
+    "apex_above_front_end_of_first_rib_cm": 3.9,
+    "lower border, mid-clavicular line": {
+     "z": 1180.5,
+     "at": "fifth rib"
+    },
+    "lower border, mid-axillary line": {
+     "z": 1162.6,
+     "at": "seventh rib"
+    },
+    "lower border, beside the spine": {
+     "z": 1126.7,
+     "at": "tenth rib"
+    },
+    "oblique fissure": {
+     "behind_z": 1294.8,
+     "behind_below_apex_cm": 5.8,
+     "front_end": [
+      -104.0,
+      -155.0,
+      1173.0
+     ],
+     "front_end_at": "fifth rib"
+    },
+    "horizontal fissure": {
+     "front_z": 1238.0,
+     "front_at": "fourth cartilage",
+     "mid-axillary_z": 1251.6
+    }
+   },
+   "spine_tips_z": {
+    "second": 1329.4,
+    "third": 1304.1,
+    "fourth": 1284.8,
+    "fifth": 1242.6
+   },
+   "gray": {
+    "apex": "2.5 to 4 cm above the first rib in front",
+    "lower border": "sixth rib at the mid-clavicular, eighth at the mid-axillary line",
+    "oblique fissure": "from the second thoracic spine, about 6 cm below the apex, to the sixth rib at the mid-clavicular line",
+    "horizontal fissure": "to the fourth costal cartilage"
+   }
+  },
+  "unevenness_of_the_outer_faces_mm (rms against the face evened out over 9 mm)": {
+   "left": {
+    "shoulder": 0.27,
+    "side": 0.3,
+    "back": 0.25
+   },
+   "right": {
+    "shoulder": 0.25,
+    "side": 0.39,
+    "back": 0.43
+   }
+  },
+  "fit_of_the_atlas_lung": {
+   "left": {
+    "scale": 0.9075,
+    "turned_degrees": 9.06,
+    "mean_gap_after_similarity_mm": 6.27,
+    "warp_mean_mm": 7.54,
+    "warp_p95_mm": 13.91,
+    "warp_max_mm": 23.68,
+    "mean_gap_after_warp_mm": 1.03,
+    "p95_gap_after_warp_mm": 4.16,
+    "volume_change_min_max": [
+     0.32,
+     3.36
+    ],
+    "fissures_moved_to_fit_the_bronchi_mm": {
+     "mean": 5.2,
+     "p95": 8.7,
+     "max": 14.6
+    }
+   },
+   "right": {
+    "scale": 0.9189,
+    "turned_degrees": 7.9,
+    "mean_gap_after_similarity_mm": 3.95,
+    "warp_mean_mm": 4.71,
+    "warp_p95_mm": 10.77,
+    "warp_max_mm": 19.71,
+    "mean_gap_after_warp_mm": 0.66,
+    "p95_gap_after_warp_mm": 2.27,
+    "volume_change_min_max": [
+     0.25,
+     3.9
+    ],
+    "fissures_moved_to_fit_the_bronchi_mm": {
+     "mean": 4.0,
+     "p95": 7.5,
+     "max": 12.7
+    }
+   }
+  }
+ },
+ "glands": {
+  "left-palatine-tonsil": {
+   "volume_ml": 2.63,
+   "size_mm (x, y, z)": [
+    16.8,
+    16.9,
+    21.0
+   ],
+   "lowest_and_highest_z": [
+    1450.5,
+    1471.5
+   ],
+   "deepest_overlap_with_body_mm": 0.0,
+   "with": "",
+   "share_of_volume_in_other_shapes_percent": 0.0,
+   "deepest_overlap_with_muscles_piece_mm": 0.0,
+   "with_muscle": "",
+   "deepest_point_of_a_nerve_inside_the_gland_mm": 0.0,
+   "of_nerve": "",
+   "deepest_point_of_the_body_inside_the_gland_mm": 0.0,
+   "of": "",
+   "thinnest_and_longest_mm": [
+    12.0,
+    21.3
+   ]
+  },
+  "left-parotid-gland": {
+   "volume_ml": 9.35,
+   "size_mm (x, y, z)": [
+    32.7,
+    68.6,
+    48.6
+   ],
+   "lowest_and_highest_z": [
+    1445.9,
+    1494.5
+   ],
+   "deepest_overlap_with_body_mm": 0.4,
+   "with": "Left platysma",
+   "share_of_volume_in_other_shapes_percent": 0.0,
+   "deepest_overlap_with_muscles_piece_mm": 1.1,
+   "with_muscle": "left-masseter",
+   "deepest_point_of_a_nerve_inside_the_gland_mm": 5.7,
+   "of_nerve": "left-facial-nerve",
+   "deepest_point_of_the_body_inside_the_gland_mm": 0.6,
+   "of": "Left platysma",
+   "front_to_back_mm_by_height (without the duct)": {
+    "1490": 39.3,
+    "1480": 37.5,
+    "1470": 35.0,
+    "1460": 24.5,
+    "1450": 19.3
+   },
+   "lower_edge_of_the_cheek_arch_z": 1499.4,
+   "angle_of_the_jaw_z": 1449,
+   "duct_mm": 69.6,
+   "duct_leaves_below_the_arch_mm": 25.1,
+   "gap_to_the_accessory_nerve_mm": 6.2,
+   "gap_to_the_ear_mm": 1.6,
+   "nearest_corner_to_the_skin_mm": 0.26
+  },
+  "right-palatine-tonsil": {
+   "volume_ml": 2.63,
+   "size_mm (x, y, z)": [
+    16.4,
+    16.9,
+    21.3
+   ],
+   "lowest_and_highest_z": [
+    1450.4,
+    1471.7
+   ],
+   "deepest_overlap_with_body_mm": 0.0,
+   "with": "",
+   "share_of_volume_in_other_shapes_percent": 0.0,
+   "deepest_overlap_with_muscles_piece_mm": 0.0,
+   "with_muscle": "",
+   "deepest_point_of_a_nerve_inside_the_gland_mm": 0.0,
+   "of_nerve": "",
+   "deepest_point_of_the_body_inside_the_gland_mm": 0.0,
+   "of": "",
+   "thinnest_and_longest_mm": [
+    12.1,
+    21.4
+   ]
+  },
+  "right-parotid-gland": {
+   "volume_ml": 9.3,
+   "size_mm (x, y, z)": [
+    32.9,
+    68.4,
+    49.6
+   ],
+   "lowest_and_highest_z": [
+    1445.8,
+    1495.4
+   ],
+   "deepest_overlap_with_body_mm": 0.4,
+   "with": "Right platysma",
+   "share_of_volume_in_other_shapes_percent": 0.0,
+   "deepest_overlap_with_muscles_piece_mm": 1.1,
+   "with_muscle": "right-masseter",
+   "deepest_point_of_a_nerve_inside_the_gland_mm": 5.7,
+   "of_nerve": "right-facial-nerve",
+   "deepest_point_of_the_body_inside_the_gland_mm": 0.4,
+   "of": "Right platysma",
+   "front_to_back_mm_by_height (without the duct)": {
+    "1490": 38.9,
+    "1480": 38.0,
+    "1470": 33.3,
+    "1460": 26.0,
+    "1450": 19.5
+   },
+   "lower_edge_of_the_cheek_arch_z": 1501.1,
+   "angle_of_the_jaw_z": 1449,
+   "duct_mm": 69.6,
+   "duct_leaves_below_the_arch_mm": 26.8,
+   "gap_to_the_accessory_nerve_mm": 6.2,
+   "gap_to_the_ear_mm": 1.7,
+   "nearest_corner_to_the_skin_mm": 0.21
+  },
+  "thyroid-gland": {
+   "volume_ml": 8.5,
+   "size_mm (x, y, z)": [
+    49.4,
+    22.7,
+    44.0
+   ],
+   "lowest_and_highest_z": [
+    1357.9,
+    1401.9
+   ],
+   "deepest_overlap_with_body_mm": 0.0,
+   "with": "",
+   "share_of_volume_in_other_shapes_percent": 0.0,
+   "deepest_overlap_with_muscles_piece_mm": 0.0,
+   "with_muscle": "",
+   "deepest_point_of_a_nerve_inside_the_gland_mm": 0.0,
+   "of_nerve": "",
+   "deepest_point_of_the_body_inside_the_gland_mm": 0.0,
+   "of": "",
+   "lobe_left_mm (height, depth)": [
+    43.4,
+    17.9
+   ],
+   "lobe_right_mm (height, depth)": [
+    44.0,
+    19.0
+   ],
+   "isthmus_height_mm": 10.0,
+   "isthmus_thickness_mm": 3.6,
+   "isthmus_over_rings": [
+    2,
+    4
+   ],
+   "lower_poles_at_ring": 6,
+   "upper_poles_up_the_thyroid_cartilage_percent": 26.6,
+   "ring_heights_z": {
+    "1": 1385,
+    "2": 1379,
+    "3": 1373,
+    "4": 1367,
+    "5": 1361,
+    "6": 1355.5
+   },
+   "published": {
+    "volume, men (Lin 2023, ultrasound)": "median 9.0 ml, range 3.9 to 19.1",
+    "volume, men (Morna 2020)": "7.1 +- 2.7 ml",
+    "lobe (Gray, p. 1269)": "about 5 x 3 x 2 cm",
+    "lobe (Morna 2020)": "about 3.3-3.5 x 1.5 x 1.2 cm, isthmus 0.3 cm",
+    "level (Gray, p. 1270)": "apex where the middle and lower thirds of the thyroid cartilage meet, base at the 5th or 6th ring, isthmus over the 2nd and 3rd"
+   },
+   "gaps_mm": {
+    "left recurrent laryngeal nerve": 1.4,
+    "left vagus nerve": 1.9,
+    "left sympathetic trunk": 1.4,
+    "left common carotid artery": 1.2,
+    "left internal jugular vein": 11.1,
+    "right recurrent laryngeal nerve": 1.2,
+    "right vagus nerve": 1.8,
+    "right sympathetic trunk": 1.2,
+    "right common carotid artery": 2.5,
+    "right internal jugular vein": 11.4
+   },
+   "share_of_the_gland_straight_behind_the_common_carotids_percent": 22.4,
+   "from_front_to_back_at_the_lower_ends (y, z 1358 to 1373)": {
+    "gland": [
+     -111.4,
+     -88.9
+    ],
+    "common carotid arteries": [
+     -115.7,
+     -104.5
+    ],
+    "internal jugular veins": [
+     -120.9,
+     -112.8
+    ]
+   }
+  },
+  "published": {
+   "parotid": "men 27.8 +- 8.2 ml by MRI (Brzoska 2022); 14 to 28 g (Gray, p. 1132)",
+   "tonsil": "3.0 +- 1.7 ml by MRI (Mao 2025); longest side about 20 mm (Fenech 2026)"
+  }
+ },
+ "thoracic_duct": {
+  "length_mm": 365.2,
+  "landmarks_in_order": [
+   {
+    "what": "starts as the cisterna chyli",
+    "z": 1050.0,
+    "level": "first lumbar",
+    "gray": "second lumbar vertebra",
+    "plutecki_2024": "a cisterna in 55.5%: at T12 10.1%, T12 to L1 15.6%, L1 13.1%, L1 to L2 19.1%, L2 4.8%"
+   },
+   {
+    "what": "passes the opening of the diaphragm behind the aorta",
+    "z": 1094.0,
+    "level": "twelfth thoracic",
+    "gray": "twelfth thoracic vertebra"
+   },
+   {
+    "what": "crosses the midline",
+    "z": 1242.6,
+    "level": "sixth thoracic",
+    "gray": "fifth thoracic vertebra"
+   },
+   {
+    "what": "comes out on the left of the gullet",
+    "z": 1260.8,
+    "level": "sixth thoracic",
+    "gray": "fifth thoracic vertebra"
+   },
+   {
+    "what": "passes behind the arch of the aorta",
+    "z": 1299.5,
+    "level": "fourth thoracic",
+    "the arch is in front of it": true
+   },
+   {
+    "what": "top of its arch in the neck",
+    "z": 1367.8,
+    "above_inner_end_of_collar_bone_cm": 3.2,
+    "gray": "3 to 4 cm above the collar bone"
+   },
+   {
+    "what": "opens into the angle of the left neck and arm veins",
+    "z": 1346.0,
+    "its end lies inside the vein by mm": 2.4
+   }
+  ],
+  "right_of_the_aorta_left_of_the_azygos_vein": [
+   1080,
+   1110,
+   1140,
+   1170,
+   1200,
+   1230
+  ],
+  "behind_the_gullet": [
+   1140,
+   1170,
+   1200,
+   1230,
+   1255,
+   1275
+  ],
+  "heights_checked": [
+   1080,
+   1110,
+   1140,
+   1170,
+   1200,
+   1230,
+   1255,
+   1275
+  ],
+  "table": [
+   {
+    "z": 1080,
+    "vertebra": "twelfth thoracic",
+    "duct": [
+     -4.0,
+     -104.0,
+     1081.0
+    ],
+    "aorta": [
+     9.0,
+     -100.0,
+     1079.0
+    ],
+    "azygos": [
+     -10.0,
+     -99.0,
+     1077.0
+    ],
+    "gullet": null
+   },
+   {
+    "z": 1110,
+    "vertebra": "eleventh thoracic",
+    "duct": [
+     -4.0,
+     -95.0,
+     1112.0
+    ],
+    "aorta": [
+     8.0,
+     -92.0,
+     1105.0
+    ],
+    "azygos": [
+     -10.0,
+     -90.0,
+     1111.0
+    ],
+    "gullet": null
+   },
+   {
+    "z": 1140,
+    "vertebra": "tenth thoracic",
+    "duct": [
+     -4.0,
+     -86.0,
+     1138.0
+    ],
+    "aorta": [
+     13.0,
+     -83.0,
+     1142.0
+    ],
+    "azygos": [
+     -10.0,
+     -80.0,
+     1139.0
+    ],
+    "gullet": [
+     17.0,
+     -107.0,
+     1140.0
+    ]
+   },
+   {
+    "z": 1170,
+    "vertebra": "ninth thoracic",
+    "duct": [
+     -4.0,
+     -79.0,
+     1170.0
+    ],
+    "aorta": [
+     21.0,
+     -76.0,
+     1170.0
+    ],
+    "azygos": [
+     -13.0,
+     -69.0,
+     1172.0
+    ],
+    "gullet": [
+     8.0,
+     -93.0,
+     1173.0
+    ]
+   },
+   {
+    "z": 1200,
+    "vertebra": "eighth thoracic",
+    "duct": [
+     -7.0,
+     -73.0,
+     1201.0
+    ],
+    "aorta": [
+     28.0,
+     -63.0,
+     1210.0
+    ],
+    "azygos": [
+     -15.0,
+     -66.0,
+     1203.0
+    ],
+    "gullet": [
+     7.0,
+     -83.0,
+     1198.0
+    ]
+   },
+   {
+    "z": 1230,
+    "vertebra": "seventh thoracic",
+    "duct": [
+     -5.0,
+     -67.0,
+     1232.0
+    ],
+    "aorta": [
+     31.0,
+     -60.0,
+     1231.0
+    ],
+    "azygos": [
+     -14.0,
+     -63.0,
+     1230.0
+    ],
+    "gullet": [
+     7.0,
+     -78.0,
+     1216.0
+    ]
+   },
+   {
+    "z": 1255,
+    "vertebra": "sixth thoracic",
+    "duct": [
+     6.0,
+     -66.0,
+     1257.0
+    ],
+    "aorta": [
+     32.0,
+     -60.0,
+     1253.0
+    ],
+    "azygos": [
+     -11.0,
+     -62.0,
+     1254.0
+    ],
+    "gullet": [
+     7.0,
+     -75.0,
+     1245.0
+    ]
+   },
+   {
+    "z": 1275,
+    "vertebra": "fifth thoracic",
+    "duct": [
+     8.0,
+     -67.0,
+     1277.0
+    ],
+    "aorta": [
+     28.0,
+     -68.0,
+     1276.0
+    ],
+    "azygos": [
+     -12.0,
+     -66.0,
+     1274.0
+    ],
+    "gullet": [
+     1.0,
+     -75.0,
+     1273.0
+    ]
+   }
+  ],
+  "published": {
+   "length (Gray, p. 690)": "380 to 450 mm",
+   "width when fasting (Padberg 2026)": "2.4 mm in the belly, 2.1 lower chest, 2.0 upper chest",
+   "width at its end (Plutecki 2024)": "3.8 mm"
+  }
+ },
+ "lymph": {
+  "nodes_in_all": 241,
+  "volume_of_all_nodes_ml": 35.1,
+  "published": "MRI of 20 healthy people showed 1,067 nodes of 0.48 ml on average (neck 0.36, armpit 0.61, along the aorta 0.32, pelvis 0.50, groin 0.68), so 53 nodes and 26 ml a person (Donners 2021): fewer and larger nodes than in the counts from dissection that this model follows",
+  "parts": {
+   "thoracic-duct": {
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 2.3,
+     "shape": "Left subclavian vein",
+     "at": [
+      29.0,
+      -114.0,
+      1347.0
+     ],
+     "share_of_length_inside_shapes_percent": 2.0
+    },
+    "free_ends": {
+     "vessel 0, start": {
+      "at": [
+       -3.0,
+       -111.0,
+       1050.0
+      ],
+      "mm_to_the_nearest_shape": 1.6
+     },
+     "vessel 0, end": {
+      "at": [
+       28.0,
+       -114.0,
+       1346.0
+      ],
+      "mm_to_the_nearest_shape": 0.0
+     }
+    },
+    "wall_of_the_duct (without its last 7 mm, in the vein)": {
+     "deepest_inside_a_shape_mm": 0.5,
+     "shape": "Intervertebral disk of sixth thoracic vertebra",
+     "at": [
+      -4.0,
+      -65.0,
+      1237.0
+     ],
+     "share_of_its_corners_inside_shapes_percent": 0.7
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": "more than 6"
+   },
+   "right-lymphatic-duct": {
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 1.2,
+     "shape": "Right subclavian vein",
+     "at": [
+      -30.0,
+      -114.0,
+      1346.0
+     ],
+     "share_of_length_inside_shapes_percent": 2.8
+    },
+    "free_ends": {
+     "vessel 0, start": {
+      "at": [
+       -33.0,
+       -103.0,
+       1356.0
+      ],
+      "mm_to_the_nearest_shape": 4.3
+     },
+     "vessel 0, end": {
+      "at": [
+       -30.0,
+       -114.0,
+       1346.0
+      ],
+      "mm_to_the_nearest_shape": 0.0
+     }
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": "more than 6"
+   },
+   "aortic-lymph-nodes": {
+    "nodes": 26,
+    "length_mm (least, mean, most)": [
+     8.0,
+     9.2,
+     12.0
+    ],
+    "mean_width_to_length": 0.67,
+    "mean_thickness_to_length": 0.55,
+    "triangles_of_a_node (least, most)": [
+     108,
+     108
+    ],
+    "nodes_beside_their_vessel": 7,
+    "nodes_volume_ml": 3.11,
+    "mean_volume_of_a_node_ml": 0.12,
+    "deepest_overlap_with_body_mm": 0.0,
+    "with": "",
+    "nodes_more_than_1_mm_into_another_shape": 0,
+    "deepest_overlap_with_nerves_piece_mm": 0.0,
+    "with_nerve": "",
+    "nodes_more_than_1_mm_into_a_nerve": 0,
+    "deepest_overlap_with_muscles_piece_mm": 0.0,
+    "with_muscle": "",
+    "deepest_overlap_with_the_lungs_and_glands_of_this_piece_mm": 0.0,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.3,
+     "shape": "Trunk of left renal artery",
+     "at": [
+      20.0,
+      -107.0,
+      1045.0
+     ],
+     "share_of_length_inside_shapes_percent": 0.3
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": "more than 6"
+   },
+   "left-groin-lymph-nodes": {
+    "nodes": 16,
+    "length_mm (least, mean, most)": [
+     9.0,
+     11.6,
+     15.0
+    ],
+    "mean_width_to_length": 0.62,
+    "mean_thickness_to_length": 0.51,
+    "triangles_of_a_node (least, most)": [
+     108,
+     140
+    ],
+    "nodes_beside_their_vessel": 5,
+    "nodes_volume_ml": 3.55,
+    "mean_volume_of_a_node_ml": 0.22,
+    "deepest_overlap_with_body_mm": 0.4,
+    "with": "Left superficial epigastric artery",
+    "nodes_more_than_1_mm_into_another_shape": 0,
+    "deepest_overlap_with_nerves_piece_mm": 0.0,
+    "with_nerve": "",
+    "nodes_more_than_1_mm_into_a_nerve": 0,
+    "deepest_overlap_with_muscles_piece_mm": 0.0,
+    "with_muscle": "",
+    "deepest_overlap_with_the_lungs_and_glands_of_this_piece_mm": 0.0,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.9,
+     "shape": "left-external-oblique",
+     "at": [
+      63.0,
+      -153.0,
+      832.0
+     ],
+     "share_of_length_inside_shapes_percent": 1.6
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": 0.6
+   },
+   "right-groin-lymph-nodes": {
+    "nodes": 16,
+    "length_mm (least, mean, most)": [
+     9.0,
+     11.6,
+     15.0
+    ],
+    "mean_width_to_length": 0.62,
+    "mean_thickness_to_length": 0.51,
+    "triangles_of_a_node (least, most)": [
+     108,
+     140
+    ],
+    "nodes_beside_their_vessel": 5,
+    "nodes_volume_ml": 3.55,
+    "mean_volume_of_a_node_ml": 0.22,
+    "deepest_overlap_with_body_mm": 0.0,
+    "with": "",
+    "nodes_more_than_1_mm_into_another_shape": 0,
+    "deepest_overlap_with_nerves_piece_mm": 0.0,
+    "with_nerve": "",
+    "nodes_more_than_1_mm_into_a_nerve": 0,
+    "deepest_overlap_with_muscles_piece_mm": 0.0,
+    "with_muscle": "",
+    "deepest_overlap_with_the_lungs_and_glands_of_this_piece_mm": 0.0,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.8,
+     "shape": "right-external-oblique",
+     "at": [
+      -63.0,
+      -153.0,
+      832.0
+     ],
+     "share_of_length_inside_shapes_percent": 1.6
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": 0.7
+   },
+   "left-iliac-lymph-nodes": {
+    "nodes": 23,
+    "length_mm (least, mean, most)": [
+     6.0,
+     7.8,
+     10.0
+    ],
+    "mean_width_to_length": 0.66,
+    "mean_thickness_to_length": 0.56,
+    "triangles_of_a_node (least, most)": [
+     108,
+     108
+    ],
+    "nodes_beside_their_vessel": 2,
+    "nodes_volume_ml": 1.82,
+    "mean_volume_of_a_node_ml": 0.08,
+    "deepest_overlap_with_body_mm": 0.0,
+    "with": "",
+    "nodes_more_than_1_mm_into_another_shape": 0,
+    "deepest_overlap_with_nerves_piece_mm": 0.0,
+    "with_nerve": "",
+    "nodes_more_than_1_mm_into_a_nerve": 0,
+    "deepest_overlap_with_muscles_piece_mm": 0.0,
+    "with_muscle": "",
+    "deepest_overlap_with_the_lungs_and_glands_of_this_piece_mm": 0.0,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.2,
+     "shape": "Left external iliac vein",
+     "at": [
+      20.0,
+      -92.0,
+      902.0
+     ],
+     "share_of_length_inside_shapes_percent": 0.0
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": "more than 6"
+   },
+   "right-iliac-lymph-nodes": {
+    "nodes": 23,
+    "length_mm (least, mean, most)": [
+     6.0,
+     7.8,
+     10.0
+    ],
+    "mean_width_to_length": 0.66,
+    "mean_thickness_to_length": 0.56,
+    "triangles_of_a_node (least, most)": [
+     108,
+     108
+    ],
+    "nodes_beside_their_vessel": 3,
+    "nodes_volume_ml": 1.82,
+    "mean_volume_of_a_node_ml": 0.08,
+    "deepest_overlap_with_body_mm": 0.0,
+    "with": "",
+    "nodes_more_than_1_mm_into_another_shape": 0,
+    "deepest_overlap_with_nerves_piece_mm": 0.0,
+    "with_nerve": "",
+    "nodes_more_than_1_mm_into_a_nerve": 0,
+    "deepest_overlap_with_muscles_piece_mm": 0.0,
+    "with_muscle": "",
+    "deepest_overlap_with_the_lungs_and_glands_of_this_piece_mm": 0.0,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.6,
+     "shape": "Right superior epigastric vein",
+     "at": [
+      -40.0,
+      -143.0,
+      808.0
+     ],
+     "share_of_length_inside_shapes_percent": 1.9
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": "more than 6"
+   },
+   "left-knee-lymph-nodes": {
+    "nodes": 6,
+    "length_mm (least, mean, most)": [
+     7.0,
+     8.5,
+     10.0
+    ],
+    "mean_width_to_length": 0.75,
+    "mean_thickness_to_length": 0.6,
+    "triangles_of_a_node (least, most)": [
+     108,
+     108
+    ],
+    "nodes_beside_their_vessel": 0,
+    "nodes_volume_ml": 0.73,
+    "mean_volume_of_a_node_ml": 0.12,
+    "deepest_overlap_with_body_mm": 0.0,
+    "with": "",
+    "nodes_more_than_1_mm_into_another_shape": 0,
+    "deepest_overlap_with_nerves_piece_mm": 0.0,
+    "with_nerve": "",
+    "nodes_more_than_1_mm_into_a_nerve": 0,
+    "deepest_overlap_with_muscles_piece_mm": 0.0,
+    "with_muscle": "",
+    "deepest_overlap_with_the_lungs_and_glands_of_this_piece_mm": 0.0,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.5,
+     "shape": "left-tibial-nerve",
+     "at": [
+      70.0,
+      -57.0,
+      431.0
+     ],
+     "share_of_length_inside_shapes_percent": 1.9
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": "more than 6"
+   },
+   "right-knee-lymph-nodes": {
+    "nodes": 6,
+    "length_mm (least, mean, most)": [
+     7.0,
+     8.5,
+     10.0
+    ],
+    "mean_width_to_length": 0.75,
+    "mean_thickness_to_length": 0.6,
+    "triangles_of_a_node (least, most)": [
+     108,
+     108
+    ],
+    "nodes_beside_their_vessel": 0,
+    "nodes_volume_ml": 0.73,
+    "mean_volume_of_a_node_ml": 0.12,
+    "deepest_overlap_with_body_mm": 0.0,
+    "with": "",
+    "nodes_more_than_1_mm_into_another_shape": 0,
+    "deepest_overlap_with_nerves_piece_mm": 0.0,
+    "with_nerve": "",
+    "nodes_more_than_1_mm_into_a_nerve": 0,
+    "deepest_overlap_with_muscles_piece_mm": 0.0,
+    "with_muscle": "",
+    "deepest_overlap_with_the_lungs_and_glands_of_this_piece_mm": 0.0,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.4,
+     "shape": "Right medial superior genicular artery",
+     "at": [
+      -68.0,
+      -67.0,
+      423.0
+     ],
+     "share_of_length_inside_shapes_percent": 1.0
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": "more than 6"
+   },
+   "left-leg-lymph-vessels": {
+    "vessels": 5,
+    "lengths_mm": [
+     821.7,
+     825.9,
+     427.6,
+     454.7,
+     378.7
+    ],
+    "distance_to_the_skin_veins_mm (median, p90)": [
+     8.2,
+     36.5
+    ],
+    "depth_under_the_skin_mm (median)": 3.6,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.5,
+     "shape": "Left semitendinosus",
+     "at": [
+      30.0,
+      -45.0,
+      423.0
+     ],
+     "share_of_length_inside_shapes_percent": 0.3
+    },
+    "free_ends": {
+     "vessel 0, start": {
+      "at": [
+       84.0,
+       -159.0,
+       -31.0
+      ],
+      "mm_to_the_nearest_shape": 2.2
+     },
+     "vessel 1, start": {
+      "at": [
+       47.0,
+       -62.0,
+       -12.0
+      ],
+      "mm_to_the_nearest_shape": 3.4
+     },
+     "vessel 2, start": {
+      "at": [
+       102.0,
+       -157.0,
+       -28.0
+      ],
+      "mm_to_the_nearest_shape": 3.2
+     },
+     "vessel 3, start": {
+      "at": [
+       100.0,
+       -66.0,
+       -39.0
+      ],
+      "mm_to_the_nearest_shape": 3.1
+     }
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": 0.5
+   },
+   "right-leg-lymph-vessels": {
+    "vessels": 5,
+    "lengths_mm": [
+     821.7,
+     825.9,
+     427.6,
+     454.7,
+     378.7
+    ],
+    "distance_to_the_skin_veins_mm (median, p90)": [
+     8.2,
+     36.5
+    ],
+    "depth_under_the_skin_mm (median)": 2.9,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.5,
+     "shape": "Right semitendinosus",
+     "at": [
+      -30.0,
+      -45.0,
+      423.0
+     ],
+     "share_of_length_inside_shapes_percent": 0.3
+    },
+    "free_ends": {
+     "vessel 0, start": {
+      "at": [
+       -84.0,
+       -159.0,
+       -31.0
+      ],
+      "mm_to_the_nearest_shape": 2.2
+     },
+     "vessel 1, start": {
+      "at": [
+       -47.0,
+       -62.0,
+       -12.0
+      ],
+      "mm_to_the_nearest_shape": 3.4
+     },
+     "vessel 2, start": {
+      "at": [
+       -102.0,
+       -157.0,
+       -28.0
+      ],
+      "mm_to_the_nearest_shape": 3.2
+     },
+     "vessel 3, start": {
+      "at": [
+       -100.0,
+       -66.0,
+       -39.0
+      ],
+      "mm_to_the_nearest_shape": 3.1
+     }
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": 0.5
+   },
+   "left-armpit-lymph-nodes": {
+    "nodes": 23,
+    "length_mm (least, mean, most)": [
+     7.0,
+     11.0,
+     16.0
+    ],
+    "mean_width_to_length": 0.64,
+    "mean_thickness_to_length": 0.54,
+    "triangles_of_a_node (least, most)": [
+     108,
+     140
+    ],
+    "nodes_beside_their_vessel": 10,
+    "nodes_volume_ml": 4.82,
+    "mean_volume_of_a_node_ml": 0.21,
+    "deepest_overlap_with_body_mm": 0.4,
+    "with": "Left subscapular artery",
+    "nodes_more_than_1_mm_into_another_shape": 0,
+    "deepest_overlap_with_nerves_piece_mm": 0.0,
+    "with_nerve": "",
+    "nodes_more_than_1_mm_into_a_nerve": 0,
+    "deepest_overlap_with_muscles_piece_mm": 0.0,
+    "with_muscle": "",
+    "deepest_overlap_with_the_lungs_and_glands_of_this_piece_mm": 0.0,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.5,
+     "shape": "Left lateral thoracic vein",
+     "at": [
+      128.0,
+      -136.0,
+      1219.0
+     ],
+     "share_of_length_inside_shapes_percent": 0.6
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": "more than 6"
+   },
+   "right-armpit-lymph-nodes": {
+    "nodes": 23,
+    "length_mm (least, mean, most)": [
+     7.0,
+     11.0,
+     16.0
+    ],
+    "mean_width_to_length": 0.64,
+    "mean_thickness_to_length": 0.54,
+    "triangles_of_a_node (least, most)": [
+     108,
+     140
+    ],
+    "nodes_beside_their_vessel": 10,
+    "nodes_volume_ml": 4.82,
+    "mean_volume_of_a_node_ml": 0.21,
+    "deepest_overlap_with_body_mm": 0.4,
+    "with": "Right subscapular artery",
+    "nodes_more_than_1_mm_into_another_shape": 0,
+    "deepest_overlap_with_nerves_piece_mm": 0.0,
+    "with_nerve": "",
+    "nodes_more_than_1_mm_into_a_nerve": 0,
+    "deepest_overlap_with_muscles_piece_mm": 0.0,
+    "with_muscle": "",
+    "deepest_overlap_with_the_lungs_and_glands_of_this_piece_mm": 0.0,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.6,
+     "shape": "Right lateral thoracic vein",
+     "at": [
+      -128.0,
+      -136.0,
+      1219.0
+     ],
+     "share_of_length_inside_shapes_percent": 0.6
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": "more than 6"
+   },
+   "left-elbow-lymph-nodes": {
+    "nodes": 2,
+    "length_mm (least, mean, most)": [
+     8.0,
+     9.0,
+     10.0
+    ],
+    "mean_width_to_length": 0.64,
+    "mean_thickness_to_length": 0.53,
+    "triangles_of_a_node (least, most)": [
+     108,
+     108
+    ],
+    "nodes_beside_their_vessel": 0,
+    "nodes_volume_ml": 0.21,
+    "mean_volume_of_a_node_ml": 0.11,
+    "deepest_overlap_with_body_mm": 0.0,
+    "with": "",
+    "nodes_more_than_1_mm_into_another_shape": 0,
+    "deepest_overlap_with_nerves_piece_mm": 0.0,
+    "with_nerve": "",
+    "nodes_more_than_1_mm_into_a_nerve": 0,
+    "deepest_overlap_with_muscles_piece_mm": 0.0,
+    "with_muscle": "",
+    "deepest_overlap_with_the_lungs_and_glands_of_this_piece_mm": 0.0,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.0,
+     "shape": "",
+     "at": null,
+     "share_of_length_inside_shapes_percent": 0.0
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": 1.9
+   },
+   "right-elbow-lymph-nodes": {
+    "nodes": 2,
+    "length_mm (least, mean, most)": [
+     8.0,
+     9.0,
+     10.0
+    ],
+    "mean_width_to_length": 0.64,
+    "mean_thickness_to_length": 0.53,
+    "triangles_of_a_node (least, most)": [
+     108,
+     108
+    ],
+    "nodes_beside_their_vessel": 0,
+    "nodes_volume_ml": 0.21,
+    "mean_volume_of_a_node_ml": 0.11,
+    "deepest_overlap_with_body_mm": 0.0,
+    "with": "",
+    "nodes_more_than_1_mm_into_another_shape": 0,
+    "deepest_overlap_with_nerves_piece_mm": 0.0,
+    "with_nerve": "",
+    "nodes_more_than_1_mm_into_a_nerve": 0,
+    "deepest_overlap_with_muscles_piece_mm": 0.0,
+    "with_muscle": "",
+    "deepest_overlap_with_the_lungs_and_glands_of_this_piece_mm": 0.0,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.0,
+     "shape": "",
+     "at": null,
+     "share_of_length_inside_shapes_percent": 0.0
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": 0.8
+   },
+   "left-arm-lymph-vessels": {
+    "vessels": 5,
+    "lengths_mm": [
+     321.0,
+     154.2,
+     501.8,
+     367.9,
+     365.8
+    ],
+    "distance_to_the_skin_veins_mm (median, p90)": [
+     5.0,
+     10.0
+    ],
+    "depth_under_the_skin_mm (median)": 4.3,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.5,
+     "shape": "left-median-nerve",
+     "at": [
+      256.0,
+      -134.0,
+      792.0
+     ],
+     "share_of_length_inside_shapes_percent": 0.4
+    },
+    "free_ends": {
+     "vessel 0, start": {
+      "at": [
+       242.0,
+       -119.0,
+       758.0
+      ],
+      "mm_to_the_nearest_shape": 2.5
+     },
+     "vessel 2, start": {
+      "at": [
+       252.0,
+       -136.0,
+       772.0
+      ],
+      "mm_to_the_nearest_shape": 3.0
+     },
+     "vessel 3, start": {
+      "at": [
+       269.0,
+       -119.0,
+       746.0
+      ],
+      "mm_to_the_nearest_shape": 3.0
+     }
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": 1.1
+   },
+   "right-arm-lymph-vessels": {
+    "vessels": 5,
+    "lengths_mm": [
+     321.0,
+     154.2,
+     501.8,
+     367.9,
+     365.8
+    ],
+    "distance_to_the_skin_veins_mm (median, p90)": [
+     5.0,
+     10.0
+    ],
+    "depth_under_the_skin_mm (median)": 4.3,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.5,
+     "shape": "right-median-nerve",
+     "at": [
+      -257.0,
+      -133.0,
+      798.0
+     ],
+     "share_of_length_inside_shapes_percent": 0.4
+    },
+    "free_ends": {
+     "vessel 0, start": {
+      "at": [
+       -242.0,
+       -119.0,
+       758.0
+      ],
+      "mm_to_the_nearest_shape": 2.5
+     },
+     "vessel 2, start": {
+      "at": [
+       -252.0,
+       -136.0,
+       772.0
+      ],
+      "mm_to_the_nearest_shape": 3.0
+     },
+     "vessel 3, start": {
+      "at": [
+       -269.0,
+       -119.0,
+       746.0
+      ],
+      "mm_to_the_nearest_shape": 3.0
+     }
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": 0.6
+   },
+   "right-chest-lymph-nodes": {
+    "nodes": 13,
+    "length_mm (least, mean, most)": [
+     8.0,
+     11.4,
+     24.0
+    ],
+    "mean_width_to_length": 0.65,
+    "mean_thickness_to_length": 0.53,
+    "triangles_of_a_node (least, most)": [
+     108,
+     140
+    ],
+    "nodes_beside_their_vessel": 5,
+    "nodes_volume_ml": 3.21,
+    "mean_volume_of_a_node_ml": 0.25,
+    "deepest_overlap_with_body_mm": 0.0,
+    "with": "",
+    "nodes_more_than_1_mm_into_another_shape": 0,
+    "deepest_overlap_with_nerves_piece_mm": 0.0,
+    "with_nerve": "",
+    "nodes_more_than_1_mm_into_a_nerve": 0,
+    "deepest_overlap_with_muscles_piece_mm": 0.0,
+    "with_muscle": "",
+    "deepest_overlap_with_the_lungs_and_glands_of_this_piece_mm": 0.0,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.5,
+     "shape": "Right upper lobar artery",
+     "at": [
+      -21.0,
+      -104.0,
+      1284.0
+     ],
+     "share_of_length_inside_shapes_percent": 0.5
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": "more than 6"
+   },
+   "left-chest-lymph-nodes": {
+    "nodes": 14,
+    "length_mm (least, mean, most)": [
+     7.0,
+     9.9,
+     19.0
+    ],
+    "mean_width_to_length": 0.69,
+    "mean_thickness_to_length": 0.58,
+    "triangles_of_a_node (least, most)": [
+     108,
+     140
+    ],
+    "nodes_beside_their_vessel": 1,
+    "nodes_volume_ml": 2.54,
+    "mean_volume_of_a_node_ml": 0.18,
+    "deepest_overlap_with_body_mm": 0.0,
+    "with": "",
+    "nodes_more_than_1_mm_into_another_shape": 0,
+    "deepest_overlap_with_nerves_piece_mm": 0.0,
+    "with_nerve": "",
+    "nodes_more_than_1_mm_into_a_nerve": 0,
+    "deepest_overlap_with_muscles_piece_mm": 0.0,
+    "with_muscle": "",
+    "deepest_overlap_with_the_lungs_and_glands_of_this_piece_mm": 0.0,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.5,
+     "shape": "Left main bronchus",
+     "at": [
+      16.0,
+      -81.0,
+      1290.0
+     ],
+     "share_of_length_inside_shapes_percent": 2.8
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": "more than 6"
+   },
+   "left-neck-lymph-nodes": {
+    "nodes": 24,
+    "length_mm (least, mean, most)": [
+     8.0,
+     9.3,
+     16.0
+    ],
+    "mean_width_to_length": 0.67,
+    "mean_thickness_to_length": 0.34,
+    "triangles_of_a_node (least, most)": [
+     108,
+     140
+    ],
+    "nodes_beside_their_vessel": 7,
+    "nodes_volume_ml": 2.0,
+    "mean_volume_of_a_node_ml": 0.08,
+    "deepest_overlap_with_body_mm": 0.0,
+    "with": "",
+    "nodes_more_than_1_mm_into_another_shape": 0,
+    "deepest_overlap_with_nerves_piece_mm": 0.0,
+    "with_nerve": "",
+    "nodes_more_than_1_mm_into_a_nerve": 0,
+    "deepest_overlap_with_muscles_piece_mm": 0.0,
+    "with_muscle": "",
+    "deepest_overlap_with_the_lungs_and_glands_of_this_piece_mm": 0.0,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.8,
+     "shape": "Left platysma",
+     "at": [
+      49.0,
+      -101.0,
+      1363.0
+     ],
+     "share_of_length_inside_shapes_percent": 1.2
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": 1.2
+   },
+   "right-neck-lymph-nodes": {
+    "nodes": 24,
+    "length_mm (least, mean, most)": [
+     8.0,
+     9.3,
+     16.0
+    ],
+    "mean_width_to_length": 0.67,
+    "mean_thickness_to_length": 0.34,
+    "triangles_of_a_node (least, most)": [
+     108,
+     140
+    ],
+    "nodes_beside_their_vessel": 6,
+    "nodes_volume_ml": 2.0,
+    "mean_volume_of_a_node_ml": 0.08,
+    "deepest_overlap_with_body_mm": 0.0,
+    "with": "",
+    "nodes_more_than_1_mm_into_another_shape": 0,
+    "deepest_overlap_with_nerves_piece_mm": 0.0,
+    "with_nerve": "",
+    "nodes_more_than_1_mm_into_a_nerve": 0,
+    "deepest_overlap_with_muscles_piece_mm": 0.0,
+    "with_muscle": "",
+    "deepest_overlap_with_the_lungs_and_glands_of_this_piece_mm": 0.0,
+    "vessels_middle_line": {
+     "deepest_inside_a_shape_mm": 0.8,
+     "shape": "Right platysma",
+     "at": [
+      -52.0,
+      -102.0,
+      1358.0
+     ],
+     "share_of_length_inside_shapes_percent": 0.9
+    },
+    "corners_that_touch_or_leave_the_skin": 0,
+    "nearest_corner_to_the_skin_mm": 1.2
+   }
+  },
+  "nodes_that_no_vessel_reaches": [],
+  "vessel_ends_that_touch_nothing (outside the feet and hands)": [
+   {
+    "part": "thoracic-duct",
+    "vessel": 0,
+    "which": "start",
+    "at": [
+     -3.0,
+     -111.0,
+     1050.0
+    ]
+   },
+   {
+    "part": "thoracic-duct",
+    "vessel": 0,
+    "which": "end",
+    "at": [
+     28.0,
+     -114.0,
+     1346.0
+    ]
+   },
+   {
+    "part": "right-lymphatic-duct",
+    "vessel": 0,
+    "which": "start",
+    "at": [
+     -33.0,
+     -103.0,
+     1356.0
+    ]
+   },
+   {
+    "part": "right-lymphatic-duct",
+    "vessel": 0,
+    "which": "end",
+    "at": [
+     -30.0,
+     -114.0,
+     1346.0
+    ]
+   }
+  ]
+ }
+}

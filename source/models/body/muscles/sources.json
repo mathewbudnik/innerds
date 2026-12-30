@@ -1,0 +1,442 @@
+[
+ {
+  "id": "bodyparts3d",
+  "title": "BodyParts3D 4.0, (c) The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "licence": "CC BY 4.0",
+  "used_for": "The bones, cartilages, skin and neighbours every muscle is seated on; external oblique and rectus abdominis are adapted from its shapes FJ1452 and FJ1452M",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "gray-1918",
+  "title": "Gray's Anatomy of the Human Body, 20th edition, 1918",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "Course and attachments of every muscle and of the lumbodorsal fascia",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "statpearls-latissimus",
+  "title": "StatPearls: Anatomy, Back, Latissimus Dorsi",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK448120/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Modern check of the attachments; what the muscle does",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "statpearls-quadratus",
+  "title": "StatPearls: Anatomy, Abdomen and Pelvis, Quadratus Lumborum",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK535407/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Modern check of the attachments: inner lip of the crest, iliolumbar ligament, rib 12, L1 to L4",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "statpearls-belly-wall",
+  "title": "StatPearls: Anatomy, Abdomen and Pelvis: Abdominal Wall",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK551649/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Fibre directions and actions of the flat belly muscles",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "statpearls-rectus-sheath",
+  "title": "StatPearls: Anatomy, Abdomen and Pelvis, Rectus Sheath",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK537153/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Which aponeuroses pass in front of and behind the rectus",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "statpearls-semilunar-line",
+  "title": "StatPearls: Anatomy, Abdomen and Pelvis: Linea Semilunaris",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK555983/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "The line along which the original belly surface was divided",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "statpearls-conjoint-tendon",
+  "title": "StatPearls: Anatomy, Abdomen and Pelvis: Conjoint Tendon",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK549772/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Where the lowest fibres of internal oblique and transversus end",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "statpearls-masseter",
+  "title": "StatPearls: Anatomy, Head and Neck, Masseter Muscle",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK539869/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Modern check of the attachments; what the muscle does",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "statpearls-medial-pterygoid",
+  "title": "StatPearls: Anatomy, Head and Neck, Medial Pterygoid Muscle",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK546588/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Modern check of the attachments; what the muscle does",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "statpearls-lateral-pterygoid",
+  "title": "StatPearls: Anatomy, Head and Neck, Lateral Pterygoid Muscle",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK549799/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Two heads and their relative size; what the muscle does",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "statpearls-face",
+  "title": "StatPearls: Anatomy, Head and Neck: Facial Muscles",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK493209/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Modern check of the face muscles; what zygomaticus major does",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "statpearls-scalp",
+  "title": "StatPearls: Anatomy, Head and Neck, Scalp",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK551565/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Layers of the scalp and what the aponeurosis joins",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "statpearls-nuchal-lines",
+  "title": "StatPearls: Anatomy, Head and Neck, Occipital Bone, Artery, Vein, and Nerve",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK541093/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Nuchal lines, where the occipital belly and the aponeurosis are held",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "statpearls-orbicularis-oculi",
+  "title": "StatPearls: Anatomy, Head and Neck: Orbicularis Oculi Muscle",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK441907/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Parts of the ring and their attachments; what the muscle does",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "statpearls-orbicularis-oris",
+  "title": "StatPearls: Anatomy, Head and Neck, Orbicularis Oris Muscle",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK545169/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Deep and superficial fibres; what the muscle does",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "statpearls-levator-labii",
+  "title": "StatPearls: Anatomy, Head and Neck: Levator Labii Superioris Muscle",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK541031/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Modern check of the attachments; what the muscle does",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "statpearls-buccinator",
+  "title": "StatPearls: Anatomy, Head and Neck: Buccinator Muscle",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK546678/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Modern check of the attachments; what the muscle does",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "belly-wall-ultrasound-2016",
+  "title": "Tahan and others 2016: Measurement of superficial and deep abdominal muscle thickness: an ultrasonography study",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4995748/",
+  "licence": "CC BY 4.0",
+  "used_for": "Thickness of rectus abdominis, external oblique, internal oblique and transversus in 75 men",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "belly-wall-ct-2020",
+  "title": "Jourdan and others 2020: Abdominal wall morphometric variability based on computed tomography",
+  "url": "https://europepmc.org/article/MED/31889321",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Width of the linea alba",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "rectus-bands-2018",
+  "title": "Broyles and others 2018: Defining the Anatomy of the Tendinous Intersections of the Rectus Abdominis Muscle",
+  "url": "https://europepmc.org/article/MED/28671887",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Number and depth of the tendinous bands",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "rectus-bands-2015",
+  "title": "Anita and others 2015: Variation in Tendinous Intersections of Rectus Abdominis Muscle in North Indian Population",
+  "url": "https://europepmc.org/article/MED/26266107",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Number of the tendinous bands: three in 52 of 54 cadavers",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "latissimus-ultrasound-2019",
+  "title": "Bashir and others 2019: Pattern of changes in latissimus dorsi, gluteus maximus, internal oblique and transverse abdominus muscle thickness",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6572951/",
+  "licence": "CC BY 3.0",
+  "used_for": "Resting thickness of latissimus dorsi in 44 healthy adults",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "latissimus-tendon-2026",
+  "title": "Kwon and others 2026: Morphological Analysis of the Latissimus Dorsi Tendon Insertion",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13278670/",
+  "licence": "CC BY 4.0",
+  "used_for": "Width, length and thickness of the tendon at the humerus in 32 dissections",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "latissimus-fascicles-1998",
+  "title": "Bogduk and others 1998: The morphology and biomechanics of latissimus dorsi",
+  "url": "https://europepmc.org/article/MED/11415812",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Where its bundles spring from: lower six thoracic spines, L1 and L2, lateral raphe, crest, lower three ribs",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "fascia-ultrasound-2025",
+  "title": "Zhou and others 2025: Comparative study of thoracolumbar fascia changes in weightlifters with and without low back pain",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12716693/",
+  "licence": "CC BY 4.0",
+  "used_for": "Thickness of the thoracolumbar fascia in 46 weightlifters",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "trunk-fibre-lengths-2001",
+  "title": "Delp and others 2001: Architecture of the rectus abdominis, quadratus lumborum, and erector spinae",
+  "url": "https://europepmc.org/article/MED/11182129",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Fibre lengths of quadratus lumborum in five cadavers",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "quadratus-bundles-2008",
+  "title": "Phillips and others 2008: Anatomy and biomechanics of quadratus lumborum",
+  "url": "https://europepmc.org/article/MED/18441751",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Where the bundles of quadratus lumborum act",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "masseter-ultrasound-1991",
+  "title": "Kiliaridis and Kälebo 1991: Masseter muscle thickness measured by ultrasonography and its relation to facial morphology",
+  "url": "https://europepmc.org/article/MED/1918575",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Thickness of the masseter, relaxed and clenched, in 20 men",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "masseter-ultrasound-2001",
+  "title": "Zhao and others 2001: Masseter thickness measured by ultrasonography of 50 young healthy adults",
+  "url": "https://europepmc.org/article/MED/12905821",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Thickness of the relaxed masseter in 25 men",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "chewing-muscles-ct-2026",
+  "title": "Sifil and Kahn 2026: Longitudinal Quantification of Age-Related Temporalis and Masseter Muscle Atrophy: A 10-Year CT Study",
+  "url": "https://europepmc.org/article/MED/41729133",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Volumes of temporalis and masseter",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "chewing-muscles-mri-2009",
+  "title": "Ng and others 2009: Quantitative analysis of human masticatory muscles using magnetic resonance imaging",
+  "url": "https://europepmc.org/article/MED/19372110",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Volumes of masseter and both pterygoids",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "forehead-ultrasound-2025",
+  "title": "Zhuang and others 2025: An Analysis of the Factors Influencing Forehead Soft-Tissue Thickness: An Ultrasound Study",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12728503/",
+  "licence": "CC BY-NC 4.0; read for facts only",
+  "used_for": "Thickness of the frontal belly and of the layers round it",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "occipital-belly-2015",
+  "title": "Jeon and others 2015: Morphological study of the occipital belly of the occipitofrontalis muscle and its innervation",
+  "url": "https://europepmc.org/article/MED/25772517",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Width, height and place of the occipital belly; its nerve",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "eye-ring-ultrasound-2025",
+  "title": "Lee and Kim 2025: Topographic Analysis of the Periorbital Region Including Orbicularis Oculi Muscle Based on Ultrasonography Interpretation",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11748098/",
+  "licence": "CC BY 4.0",
+  "used_for": "Thickness and depth of orbicularis oculi in 52 adults",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "upper-lid-ultrasound-2007",
+  "title": "Demirci and Nelson 2007: Ultrasound biomicroscopy of the upper eyelid structures in normal eyelids",
+  "url": "https://europepmc.org/article/MED/17413626",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Thickness of orbicularis oculi in the upper lid",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "eye-ring-side-2022",
+  "title": "Piao and others 2022: Ultrasonographic analyses of Crow's feet and novel guideline for botulinum toxin injection",
+  "url": "https://europepmc.org/article/MED/35716350",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Outer reach and thickness of orbicularis oculi beside the eye",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "eye-ring-origin-2015",
+  "title": "Hwang and others 2015: Origin of the Lower Orbicularis Oculi Muscle in Relation to the Nasojugal Groove",
+  "url": "https://europepmc.org/article/MED/26080203",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Where the lower half of the ring is held to the maxilla",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "upper-lip-ultrasound-2015",
+  "title": "Zhang and others 2015: Application of ultrasound imaging of upper lip orbicularis oris muscle",
+  "url": "https://europepmc.org/article/MED/26064229",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Thickness of the two layers of orbicularis oris in the upper lip",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "face-muscle-imaging-2026",
+  "title": "Pistoia and others 2026: Imaging of Facial Muscles in Facioscapulohumeral Muscular Dystrophy",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13549152/",
+  "licence": "CC BY 4.0",
+  "used_for": "Rough thickness of zygomaticus major and orbicularis oris (12 patients with a muscle disease, so a weak guide)",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "levator-labii-1997",
+  "title": "Ferreira and others 1997: Anatomical study of the levator labii superioris muscle",
+  "url": "https://europepmc.org/article/MED/9497543",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Length, widths and thickness in 20 half faces",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "zygomaticus-minor-2014",
+  "title": "Choi and others 2014: Clinical anatomic considerations of the zygomaticus minor muscle",
+  "url": "https://europepmc.org/article/MED/25006853",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Where the muscle ends and how often it is missing",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "zygomaticus-major-ct-2026",
+  "title": "Landfald and others 2026: Bone-Anchored CT Angiography Framework for In Vivo Assessment of Zygomaticus Major Morphology",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13604665/",
+  "licence": "CC BY 4.0",
+  "used_for": "Length and widths in 75 older patients",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "zygomaticus-origin-2005",
+  "title": "Spiegel and DeRosa 2005: The anatomical relationship between the orbicularis oculi muscle and the levator labii superioris and zygomaticus muscle complexes",
+  "url": "https://europepmc.org/article/MED/16327606",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Height of the origin of zygomaticus major below the Frankfort plane",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "depressor-anguli-2021",
+  "title": "Krag and others 2021: Topographic and Neural Anatomy of the Depressor Anguli Oris Muscle",
+  "url": "https://europepmc.org/article/MED/33565832",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Width and place of the origin; place of the knot of muscle beside the mouth",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "mouth-corner-knot-2014",
+  "title": "Choi and others 2014: Anatomical considerations regarding the location and boundary of the depressor anguli oris muscle",
+  "url": "https://europepmc.org/article/MED/25347627",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Place of the knot of muscle beside the mouth: 11.0 mm outside and 8.9 mm below its corner",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "depressor-anguli-ultrasound-2024",
+  "title": "Zhang and others 2024: Deciphering Depressor Anguli Oris for Lower Face Rejuvenation",
+  "url": "https://europepmc.org/article/MED/38377399",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Depth of the muscle under the skin",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "mentalis-2021",
+  "title": "Choi and others 2021: Effective Locations for Injecting Botulinum Toxin into the Mentalis Muscle; Cadaveric and Ultrasonographic Study",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7911364/",
+  "licence": "CC BY 4.0",
+  "used_for": "Length, width, thickness and depth of the mentalis; one muscle or two",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "mentalis-review-2023",
+  "title": "Yi and others 2023: Novel anatomical guidelines for botulinum neurotoxin injection in the mentalis muscle: a review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10520866/",
+  "licence": "CC BY-NC 4.0; read for facts only",
+  "used_for": "Origin and cone shape of the mentalis",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "mouth-corner-layers-2024",
+  "title": "Ishii and others 2024: The three layered structure of orbicularis oris and buccinator complex with partial connection at the modiolus and partial direct continuation",
+  "url": "https://europepmc.org/article/MED/38573505",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Order of the muscles that meet at the corner of the mouth",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "lip-margin-2007",
+  "title": "Hwang and others 2007: Musculature of the pars marginalis of the upper orbicularis oris muscle",
+  "url": "https://europepmc.org/article/MED/17251855",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "How the edge of the ring lies in front of the rest, and how thick it is",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "rectus-bands-review-2018",
+  "title": "Rai and others 2018: Tendinous Inscriptions of the Rectus Abdominis: A Comprehensive Review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6173272/",
+  "licence": "CC BY 3.0",
+  "used_for": "How far across the muscle the tendinous bands reach",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "belly-wall-fibres-2005",
+  "title": "Urquhart and others 2005: Regional morphology of the transversus abdominis and obliquus internus and externus abdominis muscles",
+  "url": "https://europepmc.org/article/MED/15698694",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Fibre directions of the flat belly muscles; how far transversus is held by the fascia of the back",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "back-fascia-2026",
+  "title": "Ishikawa and others 2026: Inferolateral collagen bundles as inseparable elements in the posterior layer of the thoracolumbar fascia",
+  "url": "https://europepmc.org/article/MED/41236078",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Which aponeuroses make up the posterior layer",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "back-muscles-3d-2026",
+  "title": "Guan and others 2026: Construction of musculoskeletal quantitative model based on deep learning and study of musculoskeletal relationship in patients with osteoporosis",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13669575/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Volume of quadratus lumborum in 410 patients with osteoporosis",
+  "checked": "2026-12-23"
+ }
+]

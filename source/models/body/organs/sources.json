@@ -1,0 +1,322 @@
+[
+ {
+  "id": "model",
+  "title": "Measured on this model",
+  "url": "models/body/organs/measure.json",
+  "licence": "CC BY 4.0, like the two bodies it is made from",
+  "used_for": "Volumes, lengths and counts of the parts as they are modelled here",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "bodyparts3d",
+  "title": "BodyParts3D 4.0, is-a element set. Credit: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "licence": "CC BY 4.0",
+  "used_for": "The body itself: every bone, vessel, muscle and organ the parts were fitted between",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "hra-lung-male",
+  "title": "3D Reference Organ for Lung, Male v1.4 (Browne, Schlehlein, 2024), HuBMAP CCF 3D Reference Object Library",
+  "url": "https://doi.org/10.48539/HBM532.KLZD.394",
+  "licence": "CC BY 4.0",
+  "used_for": "The shape of the five lobes, before they were fitted to this chest",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "gray-1918",
+  "title": "Anatomy of the Human Body, 20th edition (Henry Gray, 1918)",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "Borders and fissures of the lungs; place and size of the glands; course of the thoracic duct; groups of nodes and courses of the lymph vessels",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "complete-anatomy",
+  "title": "Left Lung (Complete Anatomy, Elsevier)",
+  "url": "https://www.elsevier.com/resources/anatomy/respiratory-system/lower-respiratory-system/left-lung/18965",
+  "licence": "Publisher's copyright; facts used",
+  "used_for": "Depth of the notch for the heart and place of the lingula",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "kim-2017",
+  "title": "CT Quantification of Lungs and Airways in Normal Korean Subjects (Korean J Radiol 2017)",
+  "url": "https://doi.org/10.3348/kjr.2017.18.4.739",
+  "licence": "CC BY-NC 4.0",
+  "used_for": "Lung volumes of men, breathed in and out, to compare with",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "yamada-2020",
+  "title": "Comparison of inspiratory and expiratory lung and lobe volumes among supine, standing, and sitting positions using conventional and upright CT (Sci Rep 2020)",
+  "url": "https://doi.org/10.1038/s41598-020-73240-8",
+  "licence": "CC BY 4.0",
+  "used_for": "Volume of each lobe and its share of the lungs",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "lin-2023",
+  "title": "Influencing Factors and New Reference Intervals of Adult Thyroid Volume in Iodine-Sufficient Areas of China (Biol Trace Elem Res 2023)",
+  "url": "https://doi.org/10.1007/s12011-023-03635-x",
+  "licence": "CC BY 4.0",
+  "used_for": "Thyroid volume of men",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "morna-2020",
+  "title": "A community-based ultrasound determination of normal thyroid volumes in the adult population, Assin North District, Ghana (Pan Afr Med J 2020)",
+  "url": "https://doi.org/10.11604/pamj.2020.37.251.20778",
+  "licence": "CC BY 4.0",
+  "used_for": "Length, width and depth of the thyroid lobes and the thickness of the isthmus",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "gurleyik-2012",
+  "title": "Incidence and Surgical Importance of Zuckerkandl's Tubercle of the Thyroid and Its Relations with Recurrent Laryngeal Nerve (ISRN Surg 2012)",
+  "url": "https://doi.org/10.5402/2012/450589",
+  "licence": "CC BY 3.0",
+  "used_for": "That the recurrent nerve climbs in the groove behind the lobe and not through it",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "brzoska-2022",
+  "title": "Population Based Average Parotid Gland Volume and Prevalence of Incidental Tumors in T1-MRI (Healthcare 2022)",
+  "url": "https://doi.org/10.3390/healthcare10112310",
+  "licence": "CC BY 4.0",
+  "used_for": "Parotid volume of men",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "chason-2024",
+  "title": "Anatomy, Head and Neck, Parotid Gland (StatPearls 2024)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30480958/",
+  "licence": "Publisher's copyright; only the abstract was read, facts used",
+  "used_for": "That the parotid lies under the cheek arch and laps over the jaw and the back of the chewing muscle",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "erbil-2007",
+  "title": "The relationship of the parotid duct to the buccal and zygomatic branches of the facial nerve; an anatomical study with parameters of clinical interest (Folia Morphol 2007)",
+  "url": "https://journals.viamedica.pl/folia_morphologica/article/download/16036/12674",
+  "licence": "Free to read, no licence given; facts used",
+  "used_for": "How far below the cheek arch the parotid duct starts",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "mao-2025",
+  "title": "MRI Detection of Unknown Primary Tumours in the Head and Neck: What Is the Expected Normal Asymmetry in the Size of the Palatine Tonsils? (Diagnostics 2025)",
+  "url": "https://doi.org/10.3390/diagnostics15060788",
+  "licence": "CC BY 4.0",
+  "used_for": "Tonsil volume",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "fenech-2026",
+  "title": "Trans-Cervical Ultrasound Imaging of the Adult Palatine Tonsils (J Med Radiat Sci 2026)",
+  "url": "https://doi.org/10.1002/jmrs.70139",
+  "licence": "CC BY 4.0",
+  "used_for": "Tonsil length and shape",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "plutecki-2024",
+  "title": "The Anatomy of the Thoracic Duct and Cisterna Chyli: A Meta-Analysis with Surgical Implications (J Clin Med 2024)",
+  "url": "https://doi.org/10.3390/jcm13154285",
+  "licence": "CC BY 4.0",
+  "used_for": "Where the thoracic duct starts and ends, its width at the end and the height of its loop in the neck",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "padberg-2026",
+  "title": "Impact of fat content of oral nutritional intake on visibility and diameter of the thoracic duct: a prospective study (Sci Rep 2026)",
+  "url": "https://doi.org/10.1038/s41598-026-62725-7",
+  "licence": "CC BY 4.0",
+  "used_for": "Width of the thoracic duct at three levels",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "kammerer-2016",
+  "title": "Morphology of the distal thoracic duct and the right lymphatic duct in different head and neck pathologies: an imaging based study (Head Face Med 2016)",
+  "url": "https://doi.org/10.1186/s13005-016-0108-y",
+  "licence": "CC BY 4.0",
+  "used_for": "Width of the right lymphatic duct",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "kanavaros-2024",
+  "title": "The right lymphatic duct: basic anatomy and clinical relevance (Vasa 2024)",
+  "url": "https://doi.org/10.1024/0301-1526/a001146",
+  "licence": "Publisher's copyright; only the abstract was read, facts used",
+  "used_for": "How variable the right lymphatic duct is",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "friedman-1999",
+  "title": "Quantification of lymph nodes in selective neck dissection (Laryngoscope 1999)",
+  "url": "https://doi.org/10.1097/00005537-199903000-00005",
+  "licence": "Publisher's copyright; only the abstract was read, facts used",
+  "used_for": "Number of neck nodes on each side",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "okumus-2017",
+  "title": "Ultrasonographic Appearances of Cervical Lymph Nodes in Healthy Turkish Adults Subpopulation: Preliminary Study (Open Dent J 2017)",
+  "url": "https://doi.org/10.2174/1874210601711010404",
+  "licence": "CC BY 4.0",
+  "used_for": "Shape of healthy neck nodes",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "donners-2021",
+  "title": "Whole-body diffusion-weighted MRI of normal lymph nodes: prospective apparent diffusion coefficient histogram and nodal distribution analysis in a healthy cohort (Cancer Imaging 2021)",
+  "url": "https://doi.org/10.1186/s40644-021-00432-4",
+  "licence": "CC BY 4.0",
+  "used_for": "Mean volume of the nodes of each region that MRI shows, to compare with",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "igual-rouilleault-2026",
+  "title": "Ultrasound imaging of the normal axilla: Anatomical characteristics of lymph nodes and age-related variations (Radiologia 2026)",
+  "url": "https://doi.org/10.1016/j.rxeng.2025.101653",
+  "licence": "Publisher's copyright; only the abstract was read, facts used",
+  "used_for": "Length of armpit nodes",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "ziyade-2013",
+  "title": "Determination of standard number, size and weight of mediastinal lymph nodes in postmortem examinations: reflection on lung cancer surgery (J Cardiothorac Surg 2013)",
+  "url": "https://doi.org/10.1186/1749-8090-8-94",
+  "licence": "CC BY 2.0",
+  "used_for": "Number and size of the chest nodes at each station",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "tunksakul-2025",
+  "title": "Cadaveric evidence on lymph node counts and grossing accuracy in pelvic lymph node dissection for prostate cancer staging (Sci Rep 2025)",
+  "url": "https://doi.org/10.1038/s41598-025-29196-8",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Number of iliac nodes along each vessel, and their usual size",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "vinnicombe-1995",
+  "title": "Normal pelvic lymph nodes: evaluation with CT after bipedal lymphangiography (Radiology 1995)",
+  "url": "https://doi.org/10.1148/radiology.194.2.7824709",
+  "licence": "Publisher's copyright; only the abstract was read, facts used",
+  "used_for": "Thickness of iliac nodes in men",
+  "checked": "2026-12-24"
+ },
+ {
+  "id": "panici-1992",
+  "title": "Anatomical study of para-aortic and pelvic lymph nodes in gynecologic malignancies (Obstet Gynecol 1992)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1553165/",
+  "licence": "Publisher's copyright; only the abstract was read, facts used",
+  "used_for": "Number of nodes along the aorta",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "takiar-2013",
+  "title": "Anatomic distribution of fluorodeoxyglucose-avid para-aortic lymph nodes in patients with cervical cancer (Int J Radiat Oncol Biol Phys 2013)",
+  "url": "https://doi.org/10.1016/j.ijrobp.2012.11.032",
+  "licence": "Publisher's copyright; only the abstract was read, facts used",
+  "used_for": "On which side of the aorta most nodes lie",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "dorfman-1991",
+  "title": "Upper abdominal lymph nodes: criteria for normal size determined with CT (Radiology 1991)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2068292/",
+  "licence": "Publisher's copyright; only the abstract was read, facts used",
+  "used_for": "Greatest normal width of the nodes along the aorta",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "de-carvalho-2011",
+  "title": "Anatomic aspects of inguinal lymph nodes applied to lymphadenectomy in penile cancer (Adv Urol 2011)",
+  "url": "https://doi.org/10.1155/2011/952532",
+  "licence": "CC BY",
+  "used_for": "Number of groin nodes, near the skin and deep",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "marshall-2020",
+  "title": "Anatomical characterization of the inguinal lymph nodes using microcomputed tomography to inform radical inguinal lymph node dissections in penile cancer (J Surg Oncol 2020)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32914446/",
+  "licence": "Publisher's copyright; only the abstract was read, facts used",
+  "used_for": "How far the groin nodes lie from the end of the great saphenous vein",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "musters-2011",
+  "title": "Features of the popliteal lymph nodes seen on musculoskeletal MRI in a Western population (Skeletal Radiol 2011)",
+  "url": "https://doi.org/10.1007/s00256-010-1093-z",
+  "licence": "CC BY-NC",
+  "used_for": "Size and height of the nodes behind the knee",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "suami-2007",
+  "title": "The lymphatic territories of the upper limb: anatomical study and clinical implications (Plast Reconstr Surg 2007)",
+  "url": "https://doi.org/10.1097/01.prs.0000246516.64780.61",
+  "licence": "Publisher's copyright; only the abstract was read, facts used",
+  "used_for": "Main courses of the arm vessels",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "granoff-2022",
+  "title": "Superficial and Functional Lymphatic Anatomy of the Upper Extremity (Plast Reconstr Surg 2022)",
+  "url": "https://doi.org/10.1097/prs.0000000000009555",
+  "licence": "Publisher's copyright; only the abstract was read, facts used",
+  "used_for": "How the forearm channels join those of the upper arm",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "fanning-2024",
+  "title": "Patterns of forearm lymphatic drainage to the epitrochlear lymph nodes in 1400 cutaneous melanoma patients (J Surg Oncol)",
+  "url": "https://doi.org/10.1002/jso.27811",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "How often the elbow nodes take part",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "pan-2013",
+  "title": "Superficial lymphatic drainage of the lower extremity: anatomical study and clinical implications (Plast Reconstr Surg 2013)",
+  "url": "https://doi.org/10.1097/prs.0b013e31829ad12e",
+  "licence": "Publisher's copyright; only the abstract was read, facts used",
+  "used_for": "Width and course of the leg vessels",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "hasselhof-2016",
+  "title": "Morphological and Molecular Characterization of Human Dermal Lymphatic Collectors (PLoS One 2016)",
+  "url": "https://doi.org/10.1371/journal.pone.0164964",
+  "licence": "CC BY 4.0",
+  "used_for": "Width of the great lymph vessels of the thigh",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "shinaoka-2020",
+  "title": "Lower-Limb Lymphatic Drainage Pathways and Lymph Nodes: A CT Lymphangiography Cadaver Study (Radiology 2020)",
+  "url": "https://doi.org/10.1148/radiol.2019191169",
+  "licence": "Publisher's copyright; only the abstract was read, facts used",
+  "used_for": "Which leg vessels reach the nodes behind the knee",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "shinaoka-2023",
+  "title": "A new lymphography protocol and interpretation principles based on functional lymphatic anatomy in lower limb lymphedema (Anat Sci Int)",
+  "url": "https://doi.org/10.1007/s12565-023-00754-2",
+  "licence": "CC BY 4.0",
+  "used_for": "The four groups of leg vessels",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "chang-2026",
+  "title": "An anatomically grounded human-scale steady hydraulic model of the lymphatic network (arXiv 2026, preprint)",
+  "url": "https://arxiv.org/abs/2610.12750",
+  "licence": "arXiv preprint; facts used",
+  "used_for": "How close together the valves of lymph vessels are, in the head and neck",
+  "checked": "2026-12-23"
+ }
+]

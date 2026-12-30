@@ -1,0 +1,28 @@
+{
+ "about": "The second reading of the texts beside this file. ok: nothing to say. remark: something was corrected, reworded or noted.",
+ "checked_on": "2026-12-29",
+ "entries": {
+  "serosa": "remark",
+  "long-muscle": "remark",
+  "circular-muscle": "remark",
+  "oblique-muscle": "remark",
+  "submucosa": "ok",
+  "lining": "ok",
+  "pyloric-sphincter": "remark",
+  "esophagus-end": "remark",
+  "duodenum-start": "remark",
+  "stomach-arteries": "remark",
+  "stomach-veins": "ok",
+  "vagus-branches": "ok",
+  "gastric-gland": "remark",
+  "curve-fat": "remark",
+  "pit-cells": "remark",
+  "neck-cells": "remark",
+  "parietal-cells": "remark",
+  "chief-cells": "remark",
+  "hormone-cells": "remark",
+  "lesser-fat": "remark",
+  "lesser-arteries": "remark",
+  "lesser-veins": "remark"
+ }
+}

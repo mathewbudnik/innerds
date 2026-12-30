@@ -1,0 +1,28 @@
+{
+ "about": "The second reading of the texts beside this file. ok: nothing to say. remark: something was corrected, reworded or noted.",
+ "checked_on": "2026-12-29",
+ "entries": {
+  "thoracolumbar-fascia": "remark",
+  "latissimus-dorsi": "remark",
+  "rectus-abdominis": "remark",
+  "internal-oblique": "remark",
+  "transversus-abdominis": "remark",
+  "quadratus-lumborum": "ok",
+  "masseter": "remark",
+  "temporalis": "remark",
+  "lateral-pterygoid": "remark",
+  "medial-pterygoid": "ok",
+  "epicranial-aponeurosis": "remark",
+  "frontal-belly-of-occipitofrontalis": "remark",
+  "occipital-belly-of-occipitofrontalis": "remark",
+  "orbicularis-oculi": "ok",
+  "orbicularis-oris": "remark",
+  "buccinator": "remark",
+  "levator-labii-superioris": "remark",
+  "zygomaticus-minor": "remark",
+  "zygomaticus-major": "remark",
+  "depressor-anguli-oris": "remark",
+  "mentalis": "remark",
+  "palmaris-longus": "remark"
+ }
+}

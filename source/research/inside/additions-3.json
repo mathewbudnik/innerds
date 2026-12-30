@@ -1,0 +1,82 @@
+{
+ "parts": {
+  "peritoneum": {
+   "summary": "The thin, clear lining of the abdomen, moist so that organs can slide. In the pelvis it drapes over bladder, uterus and the front of the rectum. Between them it dips into two pouches, the back one deeper. Its side folds form the broad ligaments.",
+   "facts": [
+    {
+     "label": "Front pouch",
+     "value": "Vesicouterine pouch, between bladder and uterus, down to where the cervix begins",
+     "source": "X73"
+    },
+    {
+     "label": "Back pouch",
+     "value": "Between uterus and rectum (rectouterine pouch or cul-de-sac)",
+     "source": "X36"
+    },
+    {
+     "label": "Back pouch depth",
+     "value": "Varies widely: 11 to 89% of the way down behind the vagina in one study (50 women)",
+     "source": "X74"
+    },
+    {
+     "label": "Lowest point",
+     "value": "The back pouch, when a woman sits or stands, so loose fluid in the abdomen collects there",
+     "source": "X36"
+    },
+    {
+     "label": "Not sealed",
+     "value": "In women the uterine tubes link the abdominal cavity to the outside; in men it is closed",
+     "source": "X72"
+    }
+   ],
+   "sources": [
+    "X71",
+    "X72",
+    "X73",
+    "X36"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "X36",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Broad Ligaments",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499943/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Morgan E. Craig, Sneha Sudanagunta, Megan Billow; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X71",
+   "title": "NCI Dictionary of Cancer Terms: peritoneum",
+   "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/peritoneum",
+   "licence": "Text free of copyright; the National Cancer Institute asks for credit (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X72",
+   "title": "The Many Faces of the Angry Peritoneum (Diagnostics, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12071784/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Maria Chiara Ambrosetti, Matilde Bariani, Giulia Angela Zamboni, Riccardo Valletta, Matteo Bonatti; doi 10.3390/diagnostics15091163; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X73",
+   "title": "Gray's Anatomy, 1918 edition, page 1152: the peritoneum in the pelvis",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1152/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X74",
+   "title": "The depth of the pouch of Douglas in nulliparous and parous women without genital prolapse and in patients with genital prolapse (American Journal of Obstetrics and Gynecology, 2000)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10739505/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "K Baessler, B Schuessler; doi 10.1067/mob.2000.104836",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

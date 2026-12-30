@@ -1,0 +1,651 @@
+{
+ "liver-surface-living": [
+  {
+   "hex": "#b96463",
+   "from": "gallbladder-living-adachi2023",
+   "box": [
+    425,
+    245,
+    480,
+    290
+   ],
+   "note": "color in life: front face near the edge, lamp straight on"
+  },
+  {
+   "hex": "#a03e3d",
+   "from": "gallbladder-living-adachi2023",
+   "box": [
+    610,
+    225,
+    690,
+    290
+   ],
+   "note": "color in life: same face, a little farther from the lamp"
+  },
+  {
+   "hex": "#b26465",
+   "from": "main-plane-living-meng2018",
+   "box": [
+    445,
+    320,
+    530,
+    395
+   ],
+   "note": "color in life: healthy donor, left half with blood flowing"
+  },
+  {
+   "hex": "#a45557",
+   "from": "main-plane-living-meng2018",
+   "box": [
+    590,
+    300,
+    650,
+    350
+   ],
+   "note": "color in life: healthy donor, same half, nearer the edge"
+  },
+  {
+   "hex": "#542e2b",
+   "from": "main-plane-living-meng2018",
+   "box": [
+    760,
+    190,
+    815,
+    290
+   ],
+   "note": "color in life: healthy donor, second piece of liver in half shade"
+  }
+ ],
+ "liver-underside-living": [
+  {
+   "hex": "#774e59",
+   "from": "underside-living-alius2023",
+   "box": [
+    690,
+    60,
+    760,
+    120
+   ],
+   "note": "color in life: right lobe, under side; slightly purple camera"
+  },
+  {
+   "hex": "#754954",
+   "from": "underside-living-alius2023",
+   "box": [
+    830,
+    520,
+    910,
+    580
+   ],
+   "note": "color in life: right lobe, below the groove"
+  },
+  {
+   "hex": "#683d46",
+   "from": "underside-living-alius2023",
+   "box": [
+    1760,
+    300,
+    1840,
+    400
+   ],
+   "note": "color in life: segment 4, under side"
+  }
+ ],
+ "liver-surface-no-blood-living": [
+  {
+   "hex": "#6a4646",
+   "from": "main-plane-living-meng2018",
+   "box": [
+    150,
+    260,
+    250,
+    360
+   ],
+   "note": "color in life: right half with its supply shut: darker and greyer, not the normal look"
+  }
+ ],
+ "capsule-veil-living": [
+  {
+   "hex": "#94686c",
+   "from": "main-plane-living-meng2018",
+   "box": [
+    640,
+    195,
+    685,
+    235
+   ],
+   "note": "color in life: whitish veil where the capsule is thicker, near the falciform side"
+  }
+ ],
+ "liver-surface-fresh": [
+  {
+   "hex": "#d67b96",
+   "from": "whole-fresh-suseno2007",
+   "box": [
+    540,
+    690,
+    640,
+    780
+   ],
+   "note": "not a color in life: front of the right lobe, autopsy, cool flash"
+  },
+  {
+   "hex": "#b85e7b",
+   "from": "whole-fresh-suseno2007",
+   "box": [
+    240,
+    500,
+    330,
+    580
+   ],
+   "note": "not a color in life: right side of the right lobe"
+  },
+  {
+   "hex": "#ab526d",
+   "from": "whole-fresh-suseno2007",
+   "box": [
+    1100,
+    740,
+    1180,
+    820
+   ],
+   "note": "not a color in life: left lobe"
+  },
+  {
+   "hex": "#874557",
+   "from": "whole-fresh-suseno2007",
+   "box": [
+    300,
+    1060,
+    400,
+    1110
+   ],
+   "note": "not a color in life: thin lower edge, less light"
+  },
+  {
+   "hex": "#951617",
+   "from": "cut-face-fresh-meng2018",
+   "box": [
+    505,
+    555,
+    555,
+    590
+   ],
+   "note": "not a color in life: skin of the same half under the same warm lamp, to compare with the cut face"
+  }
+ ],
+ "capsule-veil-fresh": [
+  {
+   "hex": "#dab3d1",
+   "from": "whole-fresh-suseno2007",
+   "box": [
+    840,
+    560,
+    890,
+    640
+   ],
+   "note": "not a color in life: bluish-white veil beside the cut falciform ligament"
+  }
+ ],
+ "falciform-root-fresh": [
+  {
+   "hex": "#cd9d91",
+   "from": "whole-fresh-suseno2007",
+   "box": [
+    975,
+    440,
+    1030,
+    490
+   ],
+   "note": "not a color in life: fatty strip between the two cut leaves of the falciform ligament"
+  }
+ ],
+ "cut-face-fresh": [
+  {
+   "hex": "#c9774a",
+   "from": "cut-face-fresh-meng2018",
+   "box": [
+    705,
+    105,
+    845,
+    180
+   ],
+   "note": "not a color in life: coarse grain, warm lamp"
+  },
+  {
+   "hex": "#c77858",
+   "from": "cut-face-fresh-meng2018",
+   "box": [
+    775,
+    65,
+    850,
+    110
+   ],
+   "note": "not a color in life: pinker grain near the top rim"
+  },
+  {
+   "hex": "#581e10",
+   "from": "cut-face-fresh-meng2018",
+   "box": [
+    100,
+    490,
+    200,
+    540
+   ],
+   "note": "not a color in life: lower end, in shade: the red between the grains"
+  }
+ ],
+ "hepatic-vein-wall-fresh": [
+  {
+   "hex": "#f0bea5",
+   "from": "cut-face-fresh-meng2018",
+   "box": [
+    918,
+    372,
+    950,
+    392
+   ],
+   "note": "not a color in life: smooth inner wall in the open mouth of the right hepatic vein, no blood"
+  },
+  {
+   "hex": "#fce9ce",
+   "from": "cut-face-fresh-meng2018",
+   "box": [
+    893,
+    285,
+    905,
+    315
+   ],
+   "note": "not a color in life: outside of the same vein, in half shade"
+  }
+ ],
+ "portal-vein-rim-fresh": [
+  {
+   "hex": "#f2d3a3",
+   "from": "cut-face-fresh-meng2018",
+   "box": [
+    502,
+    475,
+    545,
+    480
+   ],
+   "note": "not a color in life: cut rim of the right portal vein"
+  }
+ ],
+ "gallbladder-outside-living": [
+  {
+   "hex": "#b4828c",
+   "from": "gallbladder-living-adachi2023",
+   "box": [
+    235,
+    250,
+    275,
+    282
+   ],
+   "note": "color in life: blue-grey body between its fine vessels"
+  },
+  {
+   "hex": "#9d778d",
+   "from": "gallbladder-living-adachi2023",
+   "box": [
+    85,
+    300,
+    115,
+    330
+   ],
+   "note": "color in life: same, nearer the tip"
+  },
+  {
+   "hex": "#a16673",
+   "from": "gallbladder-living-adachi2023",
+   "box": [
+    285,
+    190,
+    320,
+    215
+   ],
+   "note": "color in life: same, upper end in half shade"
+  }
+ ],
+ "gallbladder-neck-living": [
+  {
+   "hex": "#c88184",
+   "from": "gallbladder-living-adachi2023",
+   "box": [
+    340,
+    350,
+    365,
+    390
+   ],
+   "note": "color in life: pink stretched fold beside the body"
+  }
+ ],
+ "round-ligament-fat-living": [
+  {
+   "hex": "#c67362",
+   "from": "gallbladder-living-adachi2023",
+   "box": [
+    245,
+    110,
+    275,
+    145
+   ],
+   "note": "color in life: round ligament wrapped in fat"
+  }
+ ],
+ "fat-living": [
+  {
+   "hex": "#f4a662",
+   "from": "gallbladder-living-adachi2023",
+   "box": [
+    420,
+    455,
+    520,
+    495
+   ],
+   "note": "color in life: fat below the liver"
+  }
+ ],
+ "gate-fold-living": [
+  {
+   "hex": "#d4a0b6",
+   "from": "underside-living-alius2023",
+   "box": [
+    1148,
+    245,
+    1176,
+    290
+   ],
+   "note": "color in life: pale pink sheath over duct and vessels"
+  },
+  {
+   "hex": "#c27963",
+   "from": "underside-living-alius2023",
+   "box": [
+    1340,
+    400,
+    1372,
+    455
+   ],
+   "note": "color in life: yellow fat strip in the same fold"
+  }
+ ],
+ "gallbladder-lining-removed": [
+  {
+   "hex": "#716d0c",
+   "from": "gallbladder-opened-uthman",
+   "box": [
+    545,
+    115,
+    640,
+    145
+   ],
+   "note": "not a color in life: olive, bile-stained"
+  },
+  {
+   "hex": "#595f0c",
+   "from": "gallbladder-opened-uthman",
+   "box": [
+    630,
+    375,
+    668,
+    440
+   ],
+   "note": "not a color in life: greener, in the hollow"
+  },
+  {
+   "hex": "#706e1a",
+   "from": "gallbladder-opened-uthman",
+   "box": [
+    560,
+    575,
+    640,
+    610
+   ],
+   "note": "not a color in life: lower edge, yellower"
+  }
+ ],
+ "gallbladder-lining-pit-removed": [
+  {
+   "hex": "#8d4805",
+   "from": "gallbladder-lining-uthman2006",
+   "box": [
+    735,
+    243,
+    805,
+    278
+   ],
+   "note": "not a color in life: bottom of a pit, amber brown"
+  },
+  {
+   "hex": "#562202",
+   "from": "gallbladder-lining-uthman2006",
+   "box": [
+    1290,
+    20,
+    1400,
+    80
+   ],
+   "note": "not a color in life: bottom of a pit, dark"
+  }
+ ],
+ "gallbladder-lining-ridge-diseased": [
+  {
+   "hex": "#e0b134",
+   "from": "gallbladder-lining-uthman2006",
+   "box": [
+    1050,
+    840,
+    1130,
+    900
+   ],
+   "note": "not a color in life: ridge full of stored fat: do not use as the healthy color"
+  }
+ ],
+ "artery-cadaver": [
+  {
+   "hex": "#ec7773",
+   "from": "gate-cadaver-kostov2023",
+   "box": [
+    1135,
+    560,
+    1160,
+    630
+   ],
+   "note": "not a color in life: proper hepatic artery, dissected body"
+  }
+ ],
+ "portal-vein-cadaver": [
+  {
+   "hex": "#c76379",
+   "from": "gate-cadaver-kostov2023",
+   "box": [
+    985,
+    800,
+    1010,
+    850
+   ],
+   "note": "not a color in life: portal vein with blood shining through, dissected body"
+  }
+ ],
+ "bile-duct-cadaver": [
+  {
+   "hex": "#cc846e",
+   "from": "gate-cadaver-kostov2023",
+   "box": [
+    806,
+    735,
+    836,
+    790
+   ],
+   "note": "not a color in life: common bile duct, dissected body"
+  }
+ ],
+ "gallbladder-outside-cadaver": [
+  {
+   "hex": "#c68c46",
+   "from": "gate-cadaver-kostov2023",
+   "box": [
+    560,
+    280,
+    640,
+    330
+   ],
+   "note": "not a color in life: stained green-brown by bile after death"
+  }
+ ],
+ "liver-surface-cadaver": [
+  {
+   "hex": "#744924",
+   "from": "gate-cadaver-kostov2023",
+   "box": [
+    330,
+    660,
+    440,
+    730
+   ],
+   "note": "not a color in life: brown after death"
+  }
+ ],
+ "cut-face-fixed": [
+  {
+   "hex": "#84612e",
+   "from": "clean-cut-fixed-laval1955",
+   "box": [
+    980,
+    860,
+    1080,
+    960
+   ],
+   "note": "not a color in life: knife cut, preserved: use only its contrast, not its hue"
+  },
+  {
+   "hex": "#7b5926",
+   "from": "clean-cut-fixed-laval1955",
+   "box": [
+    560,
+    290,
+    660,
+    360
+   ],
+   "note": "not a color in life: knife cut, upper part"
+  }
+ ],
+ "portal-sheath-fixed": [
+  {
+   "hex": "#8a6b2f",
+   "from": "clean-cut-fixed-laval1955",
+   "box": [
+    845,
+    752,
+    868,
+    775
+   ],
+   "note": "not a color in life: pale sheath round portal vein, artery and duct on the cut"
+  }
+ ],
+ "liver-surface-fixed": [
+  {
+   "hex": "#8e5e1c",
+   "from": "underside-fixed-laval1955",
+   "box": [
+    250,
+    560,
+    370,
+    680
+   ],
+   "note": "not a color in life: left lobe, under side, preserved"
+  }
+ ],
+ "bare-area-fixed": [
+  {
+   "hex": "#89672f",
+   "from": "underside-fixed-laval1955",
+   "box": [
+    1080,
+    560,
+    1200,
+    640
+   ],
+   "note": "not a color in life: rough area without lining: paler and duller than the lobe beside it"
+  }
+ ],
+ "gallbladder-outside-fixed": [
+  {
+   "hex": "#805318",
+   "from": "underside-fixed-laval1955",
+   "box": [
+    1120,
+    1160,
+    1200,
+    1260
+   ],
+   "note": "not a color in life: preserved"
+  }
+ ],
+ "code-portal-vein-drawing": [
+  {
+   "hex": "#5a5b5f",
+   "from": "trees-piersol1907-fig1443",
+   "box": [
+    800,
+    650,
+    900,
+    690
+   ],
+   "note": "not a color in life: printed grey-purple on yellowed paper, a code"
+  }
+ ],
+ "code-hepatic-artery-drawing": [
+  {
+   "hex": "#7b4c39",
+   "from": "trees-piersol1907-fig1443",
+   "box": [
+    1050,
+    520,
+    1080,
+    570
+   ],
+   "note": "not a color in life: printed red, a code"
+  }
+ ],
+ "code-hepatic-vein-drawing": [
+  {
+   "hex": "#6f7f82",
+   "from": "trees-piersol1907-fig1443",
+   "box": [
+    860,
+    1000,
+    920,
+    1080
+   ],
+   "note": "not a color in life: printed blue, a code"
+  }
+ ],
+ "code-bile-duct-drawing": [
+  {
+   "hex": "#8f7b3e",
+   "from": "trees-piersol1907-fig1443",
+   "box": [
+    1068,
+    440,
+    1098,
+    468
+   ],
+   "note": "not a color in life: printed yellow, a code"
+  }
+ ],
+ "code-gallbladder-drawing": [
+  {
+   "hex": "#988446",
+   "from": "trees-piersol1907-fig1443",
+   "box": [
+    960,
+    330,
+    1010,
+    400
+   ],
+   "note": "not a color in life: printed olive, a code"
+  }
+ ]
+}

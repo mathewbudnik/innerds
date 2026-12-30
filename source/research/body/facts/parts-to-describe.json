@@ -1,0 +1,5563 @@
+{
+ "organs": {
+  "gums": {
+   "name": "Gums",
+   "system": "digestive",
+   "ids": [
+    "gums"
+   ],
+   "made_of": [
+    "gingiva of upper jaw",
+    "gingiva of lower jaw"
+   ]
+  },
+  "eye-socket-nerves": {
+   "name": "Nerves of the eye socket",
+   "system": "nervous",
+   "ids": [
+    "left-eye-socket-nerves",
+    "right-eye-socket-nerves"
+   ],
+   "made_of": [
+    "anterior ethmoidal nerve",
+    "ciliary ganglion",
+    "frontal nerve",
+    "inferior branch of oculomotor nerve",
+    "infratrochlear nerve",
+    "lacrimal nerve",
+    "nasociliary nerve",
+    "communicating branch of nasociliary nerve with ciliary ganglion",
+    "ophthalmic nerve",
+    "posterior ethmoidal nerve",
+    "long ciliary nerve",
+    "short ciliary nerve",
+    "superior branch of oculomotor nerve",
+    "supra-orbital nerve",
+    "and 2 more"
+   ]
+  },
+  "eye": {
+   "name": "Eye",
+   "system": "nervous",
+   "ids": [
+    "left-eye",
+    "right-eye"
+   ],
+   "made_of": [
+    "iris",
+    "lens",
+    "sclera"
+   ]
+  },
+  "tear-gland": {
+   "name": "Tear gland and ducts",
+   "system": "nervous",
+   "ids": [
+    "left-tear-gland",
+    "right-tear-gland"
+   ],
+   "made_of": [
+    "lacrimal canaliculus",
+    "lacrimal gland",
+    "nasolacrimal duct",
+    "lacrimal sac"
+   ]
+  },
+  "optic-nerves": {
+   "name": "Optic nerves",
+   "system": "nervous",
+   "ids": [
+    "optic-nerves"
+   ],
+   "made_of": [
+    "optic nerve",
+    "optic chiasm",
+    "optic tract"
+   ]
+  },
+  "cerebrum": {
+   "name": "Cerebrum",
+   "system": "nervous",
+   "ids": [
+    "cerebrum"
+   ],
+   "made_of": [
+    "angular gyrus",
+    "cingulate gyrus",
+    "corpus callosum",
+    "inferior frontal gyrus",
+    "inferior temporal gyrus",
+    "insula",
+    "white matter of cerebral hemisphere",
+    "fusiform gyrus",
+    "parahippocampal gyrus",
+    "middle frontal gyrus",
+    "middle temporal gyrus",
+    "occipital lobe",
+    "orbital gyrus",
+    "postcentral gyrus",
+    "and 6 more"
+   ]
+  },
+  "brain-stem": {
+   "name": "Brain stem",
+   "system": "nervous",
+   "ids": [
+    "brain-stem"
+   ],
+   "made_of": [
+    "brachium of superior colliculus",
+    "brachium of inferior colliculus",
+    "inferior colliculus",
+    "medulla oblongata",
+    "midbrain",
+    "peduncle of midbrain",
+    "pons",
+    "superior colliculus"
+   ]
+  },
+  "cerebellum": {
+   "name": "Cerebellum",
+   "system": "nervous",
+   "ids": [
+    "cerebellum"
+   ],
+   "made_of": [
+    "cerebellum"
+   ]
+  },
+  "pineal-gland": {
+   "name": "Pineal gland",
+   "system": "endocrine",
+   "ids": [
+    "pineal-gland"
+   ],
+   "made_of": [
+    "pineal body"
+   ]
+  },
+  "pituitary-gland": {
+   "name": "Pituitary gland",
+   "system": "endocrine",
+   "ids": [
+    "pituitary-gland"
+   ],
+   "made_of": [
+    "pituitary gland"
+   ]
+  },
+  "liver": {
+   "name": "Liver",
+   "system": "digestive",
+   "ids": [
+    "liver"
+   ],
+   "made_of": [
+    "hepatovenous segment ix",
+    "hepatovenous segment vii",
+    "caudate lobe of liver",
+    "hepatovenous segment ii",
+    "hepatovenous segment iii",
+    "hepatovenous segment iv",
+    "hepatovenous segment v",
+    "hepatovenous segment vi",
+    "hepatovenous segment viii"
+   ]
+  },
+  "bile-ducts": {
+   "name": "Bile ducts",
+   "system": "digestive",
+   "ids": [
+    "bile-ducts"
+   ],
+   "made_of": [
+    "caudate lobe tributary of hepatic biliary tree",
+    "anterior superior tributary of hepatic biliary tree",
+    "anterior inferior tributary of hepatic biliary tree",
+    "common hepatic duct",
+    "cystic duct",
+    "lateral superior tributary of hepatic biliary tree",
+    "lateral inferior tributary of hepatic biliary tree",
+    "duct of caudate lobe of liver",
+    "hepatic duct",
+    "medial inferior tributary of hepatic biliary tree",
+    "medial superior tributary of hepatic biliary tree",
+    "posterior inferior tributary of hepatic biliary tree",
+    "posterior superior tributary of hepatic biliary tree"
+   ]
+  },
+  "pancreas": {
+   "name": "Pancreas",
+   "system": "digestive",
+   "ids": [
+    "pancreas"
+   ],
+   "made_of": [
+    "pancreas",
+    "pancreatic duct",
+    "parenchyma of pancreas",
+    "pancreatic duct tree"
+   ]
+  },
+  "larynx": {
+   "name": "Voice box (larynx)",
+   "system": "respiratory",
+   "ids": [
+    "larynx"
+   ],
+   "made_of": [
+    "cricoid cartilage",
+    "epiglottis",
+    "hyo-epiglottic ligament",
+    "cuneiform cartilage",
+    "arytenoid cartilage",
+    "corniculate cartilage",
+    "conus elasticus",
+    "lateral thyrohyoid ligament",
+    "thyrohyoid membrane",
+    "vocal ligament",
+    "median cricothyroid ligament",
+    "median thyrohyoid ligament",
+    "thyro-epiglottic ligament",
+    "thyroid cartilage"
+   ]
+  },
+  "bronchial-tree": {
+   "name": "Bronchial tree",
+   "system": "respiratory",
+   "ids": [
+    "left-bronchial-tree",
+    "right-bronchial-tree"
+   ],
+   "made_of": [
+    "inferior lingular bronchial tree",
+    "medial basal segmental bronchial tree",
+    "anterior segmental bronchial tree",
+    "apical segmental bronchial tree",
+    "lateral basal segmental bronchial tree",
+    "posterior basal segmental bronchial tree",
+    "posterior segmental bronchial tree",
+    "superior segmental bronchial tree",
+    "main bronchus",
+    "superior lingular bronchial tree",
+    "anterior basal segmental bronchial tree",
+    "lateral segmental bronchial tree",
+    "medial segmental bronchial tree",
+    "main bronchus proper"
+   ]
+  },
+  "trachea": {
+   "name": "Windpipe (trachea)",
+   "system": "respiratory",
+   "ids": [
+    "trachea"
+   ],
+   "made_of": [
+    "trachea"
+   ]
+  },
+  "spleen": {
+   "name": "Spleen",
+   "system": "lymphatic",
+   "ids": [
+    "spleen"
+   ],
+   "made_of": [
+    "spleen"
+   ]
+  },
+  "esophagus": {
+   "name": "Esophagus (gullet)",
+   "system": "digestive",
+   "ids": [
+    "esophagus"
+   ],
+   "made_of": [
+    "esophagus"
+   ]
+  },
+  "stomach": {
+   "name": "Stomach",
+   "system": "digestive",
+   "ids": [
+    "stomach"
+   ],
+   "made_of": [
+    "stomach"
+   ]
+  },
+  "appendix": {
+   "name": "Appendix",
+   "system": "digestive",
+   "ids": [
+    "appendix"
+   ],
+   "made_of": [
+    "appendix"
+   ]
+  },
+  "ascending-colon": {
+   "name": "Ascending colon",
+   "system": "digestive",
+   "ids": [
+    "ascending-colon"
+   ],
+   "made_of": [
+    "ascending colon"
+   ]
+  },
+  "descending-colon": {
+   "name": "Descending colon",
+   "system": "digestive",
+   "ids": [
+    "descending-colon"
+   ],
+   "made_of": [
+    "descending colon"
+   ]
+  },
+  "colon-bands": {
+   "name": "Muscle bands of the colon",
+   "system": "digestive",
+   "ids": [
+    "colon-bands"
+   ],
+   "made_of": [
+    "taenia libera",
+    "taenia mesocolica",
+    "taenia omentalis"
+   ]
+  },
+  "rectum": {
+   "name": "Rectum",
+   "system": "digestive",
+   "ids": [
+    "rectum"
+   ],
+   "made_of": [
+    "rectum"
+   ]
+  },
+  "transverse-colon": {
+   "name": "Transverse colon",
+   "system": "digestive",
+   "ids": [
+    "transverse-colon"
+   ],
+   "made_of": [
+    "transverse colon"
+   ]
+  },
+  "duodenum": {
+   "name": "Duodenum",
+   "system": "digestive",
+   "ids": [
+    "duodenum"
+   ],
+   "made_of": [
+    "duodenum"
+   ]
+  },
+  "ileum": {
+   "name": "Ileum",
+   "system": "digestive",
+   "ids": [
+    "ileum"
+   ],
+   "made_of": [
+    "proximal part of ileum",
+    "middle part of ileum",
+    "distal part of ileum",
+    "ileocecal junction"
+   ]
+  },
+  "jejunum": {
+   "name": "Jejunum",
+   "system": "digestive",
+   "ids": [
+    "jejunum"
+   ],
+   "made_of": [
+    "proximal part of jejunum",
+    "middle part of jejunum",
+    "distal part of jejunum"
+   ]
+  },
+  "tongue": {
+   "name": "Tongue",
+   "system": "digestive",
+   "ids": [
+    "tongue"
+   ],
+   "made_of": [
+    "genioglossus",
+    "hyoglossus",
+    "tongue"
+   ]
+  },
+  "pharynx": {
+   "name": "Throat (pharynx)",
+   "system": "digestive",
+   "ids": [
+    "pharynx"
+   ],
+   "made_of": [
+    "inferior pharyngeal constrictor",
+    "middle pharyngeal constrictor",
+    "palatopharyngeus",
+    "pterygomandibular raphe",
+    "salpingopharyngeus",
+    "stylopharyngeus",
+    "superior pharyngeal constrictor",
+    "pharyngeal raphe"
+   ]
+  },
+  "soft-palate": {
+   "name": "Muscles of the soft palate",
+   "system": "digestive",
+   "ids": [
+    "soft-palate"
+   ],
+   "made_of": [
+    "levator veli palatini",
+    "tensor veli palatini",
+    "uvular muscle"
+   ]
+  },
+  "sublingual-gland": {
+   "name": "Sublingual gland",
+   "system": "digestive",
+   "ids": [
+    "left-sublingual-gland",
+    "right-sublingual-gland"
+   ],
+   "made_of": [
+    "sublingual gland"
+   ]
+  },
+  "submandibular-gland": {
+   "name": "Submandibular gland",
+   "system": "digestive",
+   "ids": [
+    "left-submandibular-gland",
+    "right-submandibular-gland"
+   ],
+   "made_of": [
+    "submandibular gland"
+   ]
+  },
+  "skin": {
+   "name": "Skin",
+   "system": "skin",
+   "ids": [
+    "skin"
+   ],
+   "made_of": [
+    "skin"
+   ]
+  },
+  "ears": {
+   "name": "Ears",
+   "system": "nervous",
+   "ids": [
+    "ears"
+   ],
+   "made_of": [
+    "external ear"
+   ]
+  },
+  "gallbladder": {
+   "name": "Gallbladder",
+   "system": "digestive",
+   "ids": [
+    "gallbladder"
+   ],
+   "made_of": [
+    "gallbladder"
+   ]
+  },
+  "adrenal-gland": {
+   "name": "Adrenal gland",
+   "system": "endocrine",
+   "ids": [
+    "left-adrenal-gland",
+    "right-adrenal-gland"
+   ],
+   "made_of": [
+    "adrenal gland"
+   ]
+  },
+  "diaphragm": {
+   "name": "Diaphragm",
+   "system": "respiratory",
+   "ids": [
+    "diaphragm"
+   ],
+   "made_of": [
+    "diaphragm"
+   ]
+  },
+  "penis": {
+   "name": "Penis",
+   "system": "reproductive",
+   "ids": [
+    "penis"
+   ],
+   "made_of": [
+    "corpus cavernosum of penis",
+    "corpus spongiosum of penis",
+    "glans penis"
+   ]
+  },
+  "sperm-ducts": {
+   "name": "Sperm ducts (vas deferens)",
+   "system": "reproductive",
+   "ids": [
+    "sperm-ducts"
+   ],
+   "made_of": [
+    "deferent duct"
+   ]
+  },
+  "testes": {
+   "name": "Testes",
+   "system": "reproductive",
+   "ids": [
+    "testes"
+   ],
+   "made_of": [
+    "epididymis",
+    "testis"
+   ]
+  },
+  "seminal-vesicles": {
+   "name": "Seminal vesicles",
+   "system": "reproductive",
+   "ids": [
+    "seminal-vesicles"
+   ],
+   "made_of": [
+    "seminal vesicle"
+   ]
+  },
+  "prostate": {
+   "name": "Prostate",
+   "system": "reproductive",
+   "ids": [
+    "prostate"
+   ],
+   "made_of": [
+    "prostate"
+   ]
+  },
+  "ureter": {
+   "name": "Ureter",
+   "system": "urinary",
+   "ids": [
+    "left-ureter",
+    "right-ureter"
+   ],
+   "made_of": [
+    "ureter"
+   ]
+  },
+  "kidney": {
+   "name": "Kidney",
+   "system": "urinary",
+   "ids": [
+    "left-kidney",
+    "right-kidney"
+   ],
+   "made_of": [
+    "kidney"
+   ]
+  },
+  "urethra": {
+   "name": "Urethra",
+   "system": "urinary",
+   "ids": [
+    "urethra"
+   ],
+   "made_of": [
+    "urethra"
+   ]
+  },
+  "bladder": {
+   "name": "Bladder",
+   "system": "urinary",
+   "ids": [
+    "bladder"
+   ],
+   "made_of": [
+    "urinary bladder"
+   ]
+  },
+  "thymus": {
+   "name": "Thymus",
+   "system": "lymphatic",
+   "ids": [
+    "thymus"
+   ],
+   "made_of": [
+    "lobe of thymus"
+   ]
+  }
+ },
+ "muscles-trunk-arm": {
+  "eye-muscles": {
+   "name": "Muscles of the eye",
+   "system": "muscular",
+   "ids": [
+    "left-eye-muscles",
+    "right-eye-muscles"
+   ],
+   "made_of": [
+    "inferior oblique",
+    "inferior rectus",
+    "lateral rectus",
+    "levator palpebrae superioris",
+    "medial rectus",
+    "superior oblique",
+    "superior rectus",
+    "trochlea of superior oblique"
+   ]
+  },
+  "pectoralis-major": {
+   "name": "Pectoralis major",
+   "system": "muscular",
+   "ids": [
+    "right-pectoralis-major",
+    "left-pectoralis-major"
+   ],
+   "made_of": [
+    "abdominal part of pectoralis major",
+    "clavicular part of pectoralis major",
+    "sternocostal part of pectoralis major"
+   ]
+  },
+  "linea-alba": {
+   "name": "Linea alba",
+   "system": "muscular",
+   "ids": [
+    "linea-alba"
+   ],
+   "made_of": [
+    "linea alba"
+   ]
+  },
+  "pelvic-floor": {
+   "name": "Pelvic floor",
+   "system": "muscular",
+   "ids": [
+    "pelvic-floor"
+   ],
+   "made_of": [
+    "coccygeus",
+    "iliococcygeus",
+    "pubococcygeus",
+    "puborectalis",
+    "tendinous arch of levator ani"
+   ]
+  },
+  "anal-sphincter": {
+   "name": "Outer anal sphincter",
+   "system": "muscular",
+   "ids": [
+    "anal-sphincter"
+   ],
+   "made_of": [
+    "external anal sphincter"
+   ]
+  },
+  "outer-intercostal-muscles": {
+   "name": "Outer rib muscles (external intercostals)",
+   "system": "muscular",
+   "ids": [
+    "outer-intercostal-muscles"
+   ],
+   "made_of": [
+    "external intercostal muscle"
+   ]
+  },
+  "external-oblique": {
+   "name": "External oblique",
+   "system": "muscular",
+   "ids": [
+    "right-external-oblique",
+    "left-external-oblique"
+   ],
+   "made_of": [
+    "external oblique"
+   ]
+  },
+  "inner-intercostal-muscles": {
+   "name": "Inner rib muscles (internal intercostals)",
+   "system": "muscular",
+   "ids": [
+    "inner-intercostal-muscles"
+   ],
+   "made_of": [
+    "innermost intercostal muscle",
+    "internal intercostal muscle"
+   ]
+  },
+  "pectoralis-minor": {
+   "name": "Pectoralis minor",
+   "system": "muscular",
+   "ids": [
+    "right-pectoralis-minor",
+    "left-pectoralis-minor"
+   ],
+   "made_of": [
+    "pectoralis minor"
+   ]
+  },
+  "serratus-anterior": {
+   "name": "Serratus anterior",
+   "system": "muscular",
+   "ids": [
+    "right-serratus-anterior",
+    "left-serratus-anterior"
+   ],
+   "made_of": [
+    "serratus anterior"
+   ]
+  },
+  "subclavius": {
+   "name": "Subclavius",
+   "system": "muscular",
+   "ids": [
+    "right-subclavius",
+    "left-subclavius"
+   ],
+   "made_of": [
+    "subclavius"
+   ]
+  },
+  "transversus-thoracis": {
+   "name": "Transversus thoracis",
+   "system": "muscular",
+   "ids": [
+    "right-transversus-thoracis",
+    "left-transversus-thoracis"
+   ],
+   "made_of": [
+    "transversus thoracis"
+   ]
+  },
+  "deep-spine-muscles": {
+   "name": "Small deep muscles of the spine",
+   "system": "muscular",
+   "ids": [
+    "deep-spine-muscles"
+   ],
+   "made_of": [
+    "set of levatores costarum breves",
+    "set of levatores costarum longi",
+    "lumbar rotator",
+    "cervical rotator",
+    "thoracic rotator",
+    "lateral lumbar intertransversarius",
+    "medial lumbar intertransversarius",
+    "set of anterior cervical intertransversarii",
+    "set of interspinales lumborum",
+    "interspinalis thoracis",
+    "set of interspinales cervicis",
+    "set of posterior cervical intertransversarii"
+   ]
+  },
+  "hand-abductor-digiti-minimi": {
+   "name": "Abductor digiti minimi of the hand",
+   "system": "muscular",
+   "ids": [
+    "right-hand-abductor-digiti-minimi",
+    "left-hand-abductor-digiti-minimi"
+   ],
+   "made_of": [
+    "abductor digiti minimi of hand"
+   ]
+  },
+  "deltoid": {
+   "name": "Deltoid",
+   "system": "muscular",
+   "ids": [
+    "right-deltoid",
+    "left-deltoid"
+   ],
+   "made_of": [
+    "acromial part of deltoid",
+    "clavicular part of deltoid",
+    "spinal part of deltoid"
+   ]
+  },
+  "flexor-pollicis-brevis": {
+   "name": "Flexor pollicis brevis",
+   "system": "muscular",
+   "ids": [
+    "left-flexor-pollicis-brevis",
+    "right-flexor-pollicis-brevis"
+   ],
+   "made_of": [
+    "flexor pollicis brevis",
+    "superficial head of flexor pollicis brevis"
+   ]
+  },
+  "hand-flexor-digiti-minimi-brevis": {
+   "name": "Flexor digiti minimi brevis of the hand",
+   "system": "muscular",
+   "ids": [
+    "right-hand-flexor-digiti-minimi-brevis",
+    "left-hand-flexor-digiti-minimi-brevis"
+   ],
+   "made_of": [
+    "flexor digiti minimi brevis of hand"
+   ]
+  },
+  "flexor-retinaculum": {
+   "name": "Wrist band (flexor retinaculum)",
+   "system": "muscular",
+   "ids": [
+    "right-flexor-retinaculum",
+    "left-flexor-retinaculum"
+   ],
+   "made_of": [
+    "flexor retinaculum of wrist"
+   ]
+  },
+  "extensor-carpi-ulnaris": {
+   "name": "Extensor carpi ulnaris",
+   "system": "muscular",
+   "ids": [
+    "right-extensor-carpi-ulnaris",
+    "left-extensor-carpi-ulnaris"
+   ],
+   "made_of": [
+    "extensor carpi ulnaris"
+   ]
+  },
+  "flexor-carpi-ulnaris": {
+   "name": "Flexor carpi ulnaris",
+   "system": "muscular",
+   "ids": [
+    "right-flexor-carpi-ulnaris",
+    "left-flexor-carpi-ulnaris"
+   ],
+   "made_of": [
+    "humeral head of flexor carpi ulnaris",
+    "ulnar head of flexor carpi ulnaris"
+   ]
+  },
+  "pronator-teres": {
+   "name": "Pronator teres",
+   "system": "muscular",
+   "ids": [
+    "right-pronator-teres",
+    "left-pronator-teres"
+   ],
+   "made_of": [
+    "humeral head of pronator teres",
+    "ulnar head of pronator teres"
+   ]
+  },
+  "flexor-digitorum-superficialis": {
+   "name": "Flexor digitorum superficialis",
+   "system": "muscular",
+   "ids": [
+    "right-flexor-digitorum-superficialis",
+    "left-flexor-digitorum-superficialis"
+   ],
+   "made_of": [
+    "flexor digitorum superficialis"
+   ]
+  },
+  "forearm-membrane": {
+   "name": "Membrane between the bones of the forearm",
+   "system": "muscular",
+   "ids": [
+    "right-forearm-membrane",
+    "left-forearm-membrane"
+   ],
+   "made_of": [
+    "interosseous membrane of forearm"
+   ]
+  },
+  "triceps-brachii": {
+   "name": "Triceps brachii",
+   "system": "muscular",
+   "ids": [
+    "right-triceps-brachii",
+    "left-triceps-brachii"
+   ],
+   "made_of": [
+    "lateral head of triceps brachii",
+    "long head of triceps brachii",
+    "medial head of triceps brachii"
+   ]
+  },
+  "biceps-brachii": {
+   "name": "Biceps brachii",
+   "system": "muscular",
+   "ids": [
+    "right-biceps-brachii",
+    "left-biceps-brachii"
+   ],
+   "made_of": [
+    "long head of biceps brachii",
+    "short head of biceps brachii"
+   ]
+  },
+  "adductor-pollicis": {
+   "name": "Adductor pollicis",
+   "system": "muscular",
+   "ids": [
+    "right-adductor-pollicis",
+    "left-adductor-pollicis"
+   ],
+   "made_of": [
+    "oblique head of adductor pollicis",
+    "transverse head of adductor pollicis"
+   ]
+  },
+  "hand-opponens-digiti-minimi": {
+   "name": "Opponens digiti minimi of the hand",
+   "system": "muscular",
+   "ids": [
+    "right-hand-opponens-digiti-minimi",
+    "left-hand-opponens-digiti-minimi"
+   ],
+   "made_of": [
+    "opponens digiti minimi of hand"
+   ]
+  },
+  "abductor-pollicis-brevis": {
+   "name": "Abductor pollicis brevis",
+   "system": "muscular",
+   "ids": [
+    "right-abductor-pollicis-brevis",
+    "left-abductor-pollicis-brevis"
+   ],
+   "made_of": [
+    "abductor pollicis brevis"
+   ]
+  },
+  "abductor-pollicis-longus": {
+   "name": "Abductor pollicis longus",
+   "system": "muscular",
+   "ids": [
+    "right-abductor-pollicis-longus",
+    "left-abductor-pollicis-longus"
+   ],
+   "made_of": [
+    "abductor pollicis longus"
+   ]
+  },
+  "anconeus": {
+   "name": "Anconeus",
+   "system": "muscular",
+   "ids": [
+    "right-anconeus",
+    "left-anconeus"
+   ],
+   "made_of": [
+    "anconeus"
+   ]
+  },
+  "brachialis": {
+   "name": "Brachialis",
+   "system": "muscular",
+   "ids": [
+    "right-brachialis",
+    "left-brachialis"
+   ],
+   "made_of": [
+    "brachialis"
+   ]
+  },
+  "brachioradialis": {
+   "name": "Brachioradialis",
+   "system": "muscular",
+   "ids": [
+    "right-brachioradialis",
+    "left-brachioradialis"
+   ],
+   "made_of": [
+    "brachioradialis"
+   ]
+  },
+  "coracobrachialis": {
+   "name": "Coracobrachialis",
+   "system": "muscular",
+   "ids": [
+    "right-coracobrachialis",
+    "left-coracobrachialis"
+   ],
+   "made_of": [
+    "coracobrachialis"
+   ]
+  },
+  "extensor-carpi-radialis-brevis": {
+   "name": "Extensor carpi radialis brevis",
+   "system": "muscular",
+   "ids": [
+    "right-extensor-carpi-radialis-brevis",
+    "left-extensor-carpi-radialis-brevis"
+   ],
+   "made_of": [
+    "extensor carpi radialis brevis"
+   ]
+  },
+  "extensor-carpi-radialis-longus": {
+   "name": "Extensor carpi radialis longus",
+   "system": "muscular",
+   "ids": [
+    "right-extensor-carpi-radialis-longus",
+    "left-extensor-carpi-radialis-longus"
+   ],
+   "made_of": [
+    "extensor carpi radialis longus"
+   ]
+  },
+  "extensor-digiti-minimi": {
+   "name": "Extensor digiti minimi",
+   "system": "muscular",
+   "ids": [
+    "right-extensor-digiti-minimi",
+    "left-extensor-digiti-minimi"
+   ],
+   "made_of": [
+    "extensor digiti minimi"
+   ]
+  },
+  "extensor-digitorum": {
+   "name": "Extensor digitorum",
+   "system": "muscular",
+   "ids": [
+    "right-extensor-digitorum",
+    "left-extensor-digitorum"
+   ],
+   "made_of": [
+    "extensor digitorum"
+   ]
+  },
+  "extensor-indicis": {
+   "name": "Extensor indicis",
+   "system": "muscular",
+   "ids": [
+    "right-extensor-indicis",
+    "left-extensor-indicis"
+   ],
+   "made_of": [
+    "extensor indicis"
+   ]
+  },
+  "extensor-pollicis-brevis": {
+   "name": "Extensor pollicis brevis",
+   "system": "muscular",
+   "ids": [
+    "right-extensor-pollicis-brevis",
+    "left-extensor-pollicis-brevis"
+   ],
+   "made_of": [
+    "extensor pollicis brevis"
+   ]
+  },
+  "extensor-pollicis-longus": {
+   "name": "Extensor pollicis longus",
+   "system": "muscular",
+   "ids": [
+    "right-extensor-pollicis-longus",
+    "left-extensor-pollicis-longus"
+   ],
+   "made_of": [
+    "extensor pollicis longus"
+   ]
+  },
+  "flexor-carpi-radialis": {
+   "name": "Flexor carpi radialis",
+   "system": "muscular",
+   "ids": [
+    "right-flexor-carpi-radialis",
+    "left-flexor-carpi-radialis"
+   ],
+   "made_of": [
+    "flexor carpi radialis"
+   ]
+  },
+  "flexor-digitorum-profundus": {
+   "name": "Flexor digitorum profundus",
+   "system": "muscular",
+   "ids": [
+    "right-flexor-digitorum-profundus",
+    "left-flexor-digitorum-profundus"
+   ],
+   "made_of": [
+    "flexor digitorum profundus"
+   ]
+  },
+  "flexor-pollicis-longus": {
+   "name": "Flexor pollicis longus",
+   "system": "muscular",
+   "ids": [
+    "right-flexor-pollicis-longus",
+    "left-flexor-pollicis-longus"
+   ],
+   "made_of": [
+    "flexor pollicis longus"
+   ]
+  },
+  "infraspinatus": {
+   "name": "Infraspinatus",
+   "system": "muscular",
+   "ids": [
+    "right-infraspinatus",
+    "left-infraspinatus"
+   ],
+   "made_of": [
+    "infraspinatus muscle"
+   ]
+  },
+  "opponens-pollicis": {
+   "name": "Opponens pollicis",
+   "system": "muscular",
+   "ids": [
+    "right-opponens-pollicis",
+    "left-opponens-pollicis"
+   ],
+   "made_of": [
+    "opponens pollicis"
+   ]
+  },
+  "pronator-quadratus": {
+   "name": "Pronator quadratus",
+   "system": "muscular",
+   "ids": [
+    "right-pronator-quadratus",
+    "left-pronator-quadratus"
+   ],
+   "made_of": [
+    "pronator quadratus"
+   ]
+  },
+  "subscapularis": {
+   "name": "Subscapularis",
+   "system": "muscular",
+   "ids": [
+    "right-subscapularis",
+    "left-subscapularis"
+   ],
+   "made_of": [
+    "subscapularis"
+   ]
+  },
+  "supinator": {
+   "name": "Supinator",
+   "system": "muscular",
+   "ids": [
+    "right-supinator",
+    "left-supinator"
+   ],
+   "made_of": [
+    "supinator"
+   ]
+  },
+  "supraspinatus": {
+   "name": "Supraspinatus",
+   "system": "muscular",
+   "ids": [
+    "right-supraspinatus",
+    "left-supraspinatus"
+   ],
+   "made_of": [
+    "supraspinatus"
+   ]
+  },
+  "teres-major": {
+   "name": "Teres major",
+   "system": "muscular",
+   "ids": [
+    "right-teres-major",
+    "left-teres-major"
+   ],
+   "made_of": [
+    "teres major"
+   ]
+  },
+  "teres-minor": {
+   "name": "Teres minor",
+   "system": "muscular",
+   "ids": [
+    "right-teres-minor",
+    "left-teres-minor"
+   ],
+   "made_of": [
+    "teres minor"
+   ]
+  },
+  "hand-dorsal-interossei": {
+   "name": "Dorsal interossei of the hand",
+   "system": "muscular",
+   "ids": [
+    "right-hand-dorsal-interossei",
+    "left-hand-dorsal-interossei"
+   ],
+   "made_of": [
+    "set of dorsal interossei of hand"
+   ]
+  },
+  "hand-lumbricals": {
+   "name": "Lumbricals of the hand",
+   "system": "muscular",
+   "ids": [
+    "right-hand-lumbricals",
+    "left-hand-lumbricals"
+   ],
+   "made_of": [
+    "set of lumbricals of hand"
+   ]
+  },
+  "hand-palmar-interossei": {
+   "name": "Palmar interossei of the hand",
+   "system": "muscular",
+   "ids": [
+    "right-hand-palmar-interossei",
+    "left-hand-palmar-interossei"
+   ],
+   "made_of": [
+    "set of palmar interossei of hand"
+   ]
+  },
+  "trapezius": {
+   "name": "Trapezius",
+   "system": "muscular",
+   "ids": [
+    "right-trapezius",
+    "left-trapezius"
+   ],
+   "made_of": [
+    "ascending part of trapezius",
+    "descending part of trapezius",
+    "transverse part of trapezius"
+   ]
+  },
+  "erector-spinae": {
+   "name": "Erector spinae",
+   "system": "muscular",
+   "ids": [
+    "right-erector-spinae",
+    "left-erector-spinae"
+   ],
+   "made_of": [
+    "iliocostalis cervicis",
+    "iliocostalis lumborum",
+    "iliocostalis thoracis",
+    "longissimus capitis",
+    "longissimus cervicis",
+    "longissimus thoracis",
+    "spinalis thoracis",
+    "spinalis"
+   ]
+  },
+  "levator-scapulae": {
+   "name": "Levator scapulae",
+   "system": "muscular",
+   "ids": [
+    "right-levator-scapulae",
+    "left-levator-scapulae"
+   ],
+   "made_of": [
+    "levator scapulae"
+   ]
+  },
+  "rhomboid-major": {
+   "name": "Rhomboid major",
+   "system": "muscular",
+   "ids": [
+    "right-rhomboid-major",
+    "left-rhomboid-major"
+   ],
+   "made_of": [
+    "rhomboid major"
+   ]
+  },
+  "rhomboid-minor": {
+   "name": "Rhomboid minor",
+   "system": "muscular",
+   "ids": [
+    "right-rhomboid-minor",
+    "left-rhomboid-minor"
+   ],
+   "made_of": [
+    "rhomboid minor"
+   ]
+  },
+  "semispinalis": {
+   "name": "Semispinalis",
+   "system": "muscular",
+   "ids": [
+    "right-semispinalis",
+    "left-semispinalis"
+   ],
+   "made_of": [
+    "semispinalis capitis",
+    "semispinalis cervicis",
+    "semispinalis thoracis"
+   ]
+  },
+  "serratus-posterior-inferior": {
+   "name": "Serratus posterior inferior",
+   "system": "muscular",
+   "ids": [
+    "right-serratus-posterior-inferior",
+    "left-serratus-posterior-inferior"
+   ],
+   "made_of": [
+    "serratus posterior inferior"
+   ]
+  },
+  "serratus-posterior-superior": {
+   "name": "Serratus posterior superior",
+   "system": "muscular",
+   "ids": [
+    "right-serratus-posterior-superior",
+    "left-serratus-posterior-superior"
+   ],
+   "made_of": [
+    "serratus posterior superior"
+   ]
+  },
+  "splenius": {
+   "name": "Splenius",
+   "system": "muscular",
+   "ids": [
+    "right-splenius",
+    "left-splenius"
+   ],
+   "made_of": [
+    "splenius capitis",
+    "splenius cervicis"
+   ]
+  },
+  "digastric": {
+   "name": "Digastric",
+   "system": "muscular",
+   "ids": [
+    "left-digastric",
+    "right-digastric"
+   ],
+   "made_of": [
+    "digastric",
+    "intermediate tendon"
+   ]
+  },
+  "deep-neck-flexors": {
+   "name": "Deep neck flexors",
+   "system": "muscular",
+   "ids": [
+    "left-deep-neck-flexors",
+    "right-deep-neck-flexors"
+   ],
+   "made_of": [
+    "inferior oblique part of longus colli",
+    "longus capitis",
+    "rectus capitis anterior",
+    "rectus capitis lateralis",
+    "superior oblique part of longus colli",
+    "vertical intermediate part of longus colli"
+   ]
+  },
+  "platysma": {
+   "name": "Platysma",
+   "system": "muscular",
+   "ids": [
+    "left-platysma",
+    "right-platysma"
+   ],
+   "made_of": [
+    "platysma"
+   ]
+  },
+  "geniohyoid": {
+   "name": "Geniohyoid",
+   "system": "muscular",
+   "ids": [
+    "left-geniohyoid",
+    "right-geniohyoid"
+   ],
+   "made_of": [
+    "geniohyoid"
+   ]
+  },
+  "mylohyoid": {
+   "name": "Mylohyoid",
+   "system": "muscular",
+   "ids": [
+    "left-mylohyoid",
+    "right-mylohyoid"
+   ],
+   "made_of": [
+    "mylohyoid"
+   ]
+  },
+  "suboccipital-muscles": {
+   "name": "Suboccipital muscles",
+   "system": "muscular",
+   "ids": [
+    "left-suboccipital-muscles",
+    "right-suboccipital-muscles"
+   ],
+   "made_of": [
+    "obliquus capitis inferior",
+    "obliquus capitis superior",
+    "rectus capitis posterior major",
+    "rectus capitis posterior minor"
+   ]
+  },
+  "omohyoid": {
+   "name": "Omohyoid",
+   "system": "muscular",
+   "ids": [
+    "left-omohyoid",
+    "right-omohyoid"
+   ],
+   "made_of": [
+    "omohyoid"
+   ]
+  },
+  "scalenes": {
+   "name": "Scalenes",
+   "system": "muscular",
+   "ids": [
+    "left-scalenes",
+    "right-scalenes"
+   ],
+   "made_of": [
+    "scalenus anterior",
+    "scalenus medius",
+    "scalenus posterior"
+   ]
+  },
+  "sternocleidomastoid": {
+   "name": "Sternocleidomastoid",
+   "system": "muscular",
+   "ids": [
+    "left-sternocleidomastoid",
+    "right-sternocleidomastoid"
+   ],
+   "made_of": [
+    "sternocleidomastoid"
+   ]
+  },
+  "sternohyoid": {
+   "name": "Sternohyoid",
+   "system": "muscular",
+   "ids": [
+    "left-sternohyoid",
+    "right-sternohyoid"
+   ],
+   "made_of": [
+    "sternohyoid"
+   ]
+  },
+  "sternothyroid": {
+   "name": "Sternothyroid",
+   "system": "muscular",
+   "ids": [
+    "left-sternothyroid",
+    "right-sternothyroid"
+   ],
+   "made_of": [
+    "sternothyroid"
+   ]
+  },
+  "stylohyoid": {
+   "name": "Stylohyoid",
+   "system": "muscular",
+   "ids": [
+    "left-stylohyoid",
+    "right-stylohyoid"
+   ],
+   "made_of": [
+    "stylohyoid",
+    "stylohyoid ligament"
+   ]
+  },
+  "thyrohyoid": {
+   "name": "Thyrohyoid",
+   "system": "muscular",
+   "ids": [
+    "left-thyrohyoid",
+    "right-thyrohyoid"
+   ],
+   "made_of": [
+    "thyrohyoid"
+   ]
+  },
+  "larynx-muscles": {
+   "name": "Muscles of the voice box",
+   "system": "muscular",
+   "ids": [
+    "larynx-muscles"
+   ],
+   "made_of": [
+    "aryepiglotticus",
+    "lateral crico-arytenoid",
+    "oblique arytenoid",
+    "oblique part of cricothyroid",
+    "posterior crico-arytenoid",
+    "straight part of cricothyroid",
+    "thyro-arytenoid",
+    "vocalis",
+    "transverse arytenoid"
+   ]
+  }
+ },
+ "muscles-leg": {
+  "foot-lumbricals": {
+   "name": "Lumbricals of the foot",
+   "system": "muscular",
+   "ids": [
+    "right-foot-lumbricals",
+    "left-foot-lumbricals"
+   ],
+   "made_of": [
+    "first lumbrical of foot",
+    "second lumbrical of foot",
+    "third lumbrical of foot",
+    "fourth lumbrical of foot"
+   ]
+  },
+  "foot-plantar-interossei": {
+   "name": "Plantar interossei of the foot",
+   "system": "muscular",
+   "ids": [
+    "right-foot-plantar-interossei",
+    "left-foot-plantar-interossei"
+   ],
+   "made_of": [
+    "first plantar interosseous of foot",
+    "second plantar interosseous of foot",
+    "third plantar interosseous of foot"
+   ]
+  },
+  "foot-abductor-digiti-minimi": {
+   "name": "Abductor digiti minimi of the foot",
+   "system": "muscular",
+   "ids": [
+    "right-foot-abductor-digiti-minimi",
+    "left-foot-abductor-digiti-minimi"
+   ],
+   "made_of": [
+    "abductor digiti minimi of foot"
+   ]
+  },
+  "foot-flexor-digiti-minimi-brevis": {
+   "name": "Flexor digiti minimi brevis of the foot",
+   "system": "muscular",
+   "ids": [
+    "right-foot-flexor-digiti-minimi-brevis",
+    "left-foot-flexor-digiti-minimi-brevis"
+   ],
+   "made_of": [
+    "flexor digiti minimi brevis of foot"
+   ]
+  },
+  "leg-membrane": {
+   "name": "Membrane between the bones of the leg",
+   "system": "muscular",
+   "ids": [
+    "right-leg-membrane",
+    "left-leg-membrane"
+   ],
+   "made_of": [
+    "interosseous membrane of leg"
+   ]
+  },
+  "flexor-hallucis-brevis": {
+   "name": "Flexor hallucis brevis",
+   "system": "muscular",
+   "ids": [
+    "right-flexor-hallucis-brevis",
+    "left-flexor-hallucis-brevis"
+   ],
+   "made_of": [
+    "lateral head of flexor hallucis brevis",
+    "medial head of flexor hallucis brevis"
+   ]
+  },
+  "gastrocnemius": {
+   "name": "Gastrocnemius",
+   "system": "muscular",
+   "ids": [
+    "right-gastrocnemius",
+    "left-gastrocnemius"
+   ],
+   "made_of": [
+    "lateral head of gastrocnemius",
+    "medial head of gastrocnemius"
+   ]
+  },
+  "biceps-femoris": {
+   "name": "Biceps femoris",
+   "system": "muscular",
+   "ids": [
+    "right-biceps-femoris",
+    "left-biceps-femoris"
+   ],
+   "made_of": [
+    "long head of biceps femoris",
+    "short head of biceps femoris"
+   ]
+  },
+  "adductor-hallucis": {
+   "name": "Adductor hallucis",
+   "system": "muscular",
+   "ids": [
+    "right-adductor-hallucis",
+    "left-adductor-hallucis"
+   ],
+   "made_of": [
+    "oblique head of adductor hallucis",
+    "transverse head of adductor hallucis"
+   ]
+  },
+  "foot-opponens-digiti-minimi": {
+   "name": "Opponens digiti minimi of the foot",
+   "system": "muscular",
+   "ids": [
+    "right-foot-opponens-digiti-minimi",
+    "left-foot-opponens-digiti-minimi"
+   ],
+   "made_of": [
+    "opponens digiti minimi of foot"
+   ]
+  },
+  "abductor-hallucis": {
+   "name": "Abductor hallucis",
+   "system": "muscular",
+   "ids": [
+    "right-abductor-hallucis",
+    "left-abductor-hallucis"
+   ],
+   "made_of": [
+    "abductor hallucis"
+   ]
+  },
+  "adductor-brevis": {
+   "name": "Adductor brevis",
+   "system": "muscular",
+   "ids": [
+    "right-adductor-brevis",
+    "left-adductor-brevis"
+   ],
+   "made_of": [
+    "adductor brevis"
+   ]
+  },
+  "adductor-longus": {
+   "name": "Adductor longus",
+   "system": "muscular",
+   "ids": [
+    "right-adductor-longus",
+    "left-adductor-longus"
+   ],
+   "made_of": [
+    "adductor longus"
+   ]
+  },
+  "adductor-magnus": {
+   "name": "Adductor magnus",
+   "system": "muscular",
+   "ids": [
+    "right-adductor-magnus",
+    "left-adductor-magnus"
+   ],
+   "made_of": [
+    "adductor magnus"
+   ]
+  },
+  "adductor-minimus": {
+   "name": "Adductor minimus",
+   "system": "muscular",
+   "ids": [
+    "right-adductor-minimus",
+    "left-adductor-minimus"
+   ],
+   "made_of": [
+    "adductor minimus"
+   ]
+  },
+  "achilles-tendon": {
+   "name": "Achilles tendon",
+   "system": "muscular",
+   "ids": [
+    "right-achilles-tendon",
+    "left-achilles-tendon"
+   ],
+   "made_of": [
+    "calcaneal tendon"
+   ]
+  },
+  "extensor-digitorum-longus": {
+   "name": "Extensor digitorum longus",
+   "system": "muscular",
+   "ids": [
+    "right-extensor-digitorum-longus",
+    "left-extensor-digitorum-longus"
+   ],
+   "made_of": [
+    "extensor digitorum longus"
+   ]
+  },
+  "extensor-hallucis-brevis": {
+   "name": "Extensor hallucis brevis",
+   "system": "muscular",
+   "ids": [
+    "right-extensor-hallucis-brevis",
+    "left-extensor-hallucis-brevis"
+   ],
+   "made_of": [
+    "extensor hallucis brevis"
+   ]
+  },
+  "extensor-hallucis-longus": {
+   "name": "Extensor hallucis longus",
+   "system": "muscular",
+   "ids": [
+    "right-extensor-hallucis-longus",
+    "left-extensor-hallucis-longus"
+   ],
+   "made_of": [
+    "extensor hallucis longus"
+   ]
+  },
+  "fibularis-brevis": {
+   "name": "Fibularis brevis",
+   "system": "muscular",
+   "ids": [
+    "right-fibularis-brevis",
+    "left-fibularis-brevis"
+   ],
+   "made_of": [
+    "fibularis brevis"
+   ]
+  },
+  "fibularis-longus": {
+   "name": "Fibularis longus",
+   "system": "muscular",
+   "ids": [
+    "right-fibularis-longus",
+    "left-fibularis-longus"
+   ],
+   "made_of": [
+    "fibularis longus"
+   ]
+  },
+  "fibularis-tertius": {
+   "name": "Fibularis tertius",
+   "system": "muscular",
+   "ids": [
+    "right-fibularis-tertius",
+    "left-fibularis-tertius"
+   ],
+   "made_of": [
+    "fibularis tertius"
+   ]
+  },
+  "quadratus-plantae": {
+   "name": "Quadratus plantae",
+   "system": "muscular",
+   "ids": [
+    "right-quadratus-plantae",
+    "left-quadratus-plantae"
+   ],
+   "made_of": [
+    "flexor accessorius"
+   ]
+  },
+  "flexor-digitorum-brevis": {
+   "name": "Flexor digitorum brevis",
+   "system": "muscular",
+   "ids": [
+    "right-flexor-digitorum-brevis",
+    "left-flexor-digitorum-brevis"
+   ],
+   "made_of": [
+    "flexor digitorum brevis"
+   ]
+  },
+  "flexor-digitorum-longus": {
+   "name": "Flexor digitorum longus",
+   "system": "muscular",
+   "ids": [
+    "right-flexor-digitorum-longus",
+    "left-flexor-digitorum-longus"
+   ],
+   "made_of": [
+    "flexor digitorum longus"
+   ]
+  },
+  "flexor-hallucis-longus": {
+   "name": "Flexor hallucis longus",
+   "system": "muscular",
+   "ids": [
+    "right-flexor-hallucis-longus",
+    "left-flexor-hallucis-longus"
+   ],
+   "made_of": [
+    "flexor hallucis longus"
+   ]
+  },
+  "gemellus-inferior": {
+   "name": "Gemellus inferior",
+   "system": "muscular",
+   "ids": [
+    "right-gemellus-inferior",
+    "left-gemellus-inferior"
+   ],
+   "made_of": [
+    "gemellus inferior"
+   ]
+  },
+  "gemellus-superior": {
+   "name": "Gemellus superior",
+   "system": "muscular",
+   "ids": [
+    "right-gemellus-superior",
+    "left-gemellus-superior"
+   ],
+   "made_of": [
+    "gemellus superior"
+   ]
+  },
+  "gluteus-maximus": {
+   "name": "Gluteus maximus",
+   "system": "muscular",
+   "ids": [
+    "right-gluteus-maximus",
+    "left-gluteus-maximus"
+   ],
+   "made_of": [
+    "gluteus maximus"
+   ]
+  },
+  "gluteus-medius": {
+   "name": "Gluteus medius",
+   "system": "muscular",
+   "ids": [
+    "right-gluteus-medius",
+    "left-gluteus-medius"
+   ],
+   "made_of": [
+    "gluteus medius"
+   ]
+  },
+  "gluteus-minimus": {
+   "name": "Gluteus minimus",
+   "system": "muscular",
+   "ids": [
+    "right-gluteus-minimus",
+    "left-gluteus-minimus"
+   ],
+   "made_of": [
+    "gluteus minimus"
+   ]
+  },
+  "gracilis": {
+   "name": "Gracilis",
+   "system": "muscular",
+   "ids": [
+    "right-gracilis",
+    "left-gracilis"
+   ],
+   "made_of": [
+    "gracilis"
+   ]
+  },
+  "iliacus": {
+   "name": "Iliacus",
+   "system": "muscular",
+   "ids": [
+    "right-iliacus",
+    "left-iliacus"
+   ],
+   "made_of": [
+    "iliacus"
+   ]
+  },
+  "iliotibial-tract": {
+   "name": "Iliotibial tract",
+   "system": "muscular",
+   "ids": [
+    "right-iliotibial-tract",
+    "left-iliotibial-tract"
+   ],
+   "made_of": [
+    "iliotibial tract"
+   ]
+  },
+  "long-plantar-ligament": {
+   "name": "Long plantar ligament",
+   "system": "muscular",
+   "ids": [
+    "right-long-plantar-ligament",
+    "left-long-plantar-ligament"
+   ],
+   "made_of": [
+    "long plantar ligament"
+   ]
+  },
+  "obturator-externus": {
+   "name": "Obturator externus",
+   "system": "muscular",
+   "ids": [
+    "right-obturator-externus",
+    "left-obturator-externus"
+   ],
+   "made_of": [
+    "obturator externus"
+   ]
+  },
+  "obturator-internus": {
+   "name": "Obturator internus",
+   "system": "muscular",
+   "ids": [
+    "right-obturator-internus",
+    "left-obturator-internus"
+   ],
+   "made_of": [
+    "obturator internus"
+   ]
+  },
+  "pectineus": {
+   "name": "Pectineus",
+   "system": "muscular",
+   "ids": [
+    "right-pectineus",
+    "left-pectineus"
+   ],
+   "made_of": [
+    "pectineus"
+   ]
+  },
+  "piriformis": {
+   "name": "Piriformis",
+   "system": "muscular",
+   "ids": [
+    "right-piriformis",
+    "left-piriformis"
+   ],
+   "made_of": [
+    "piriformis"
+   ]
+  },
+  "plantaris": {
+   "name": "Plantaris",
+   "system": "muscular",
+   "ids": [
+    "right-plantaris",
+    "left-plantaris"
+   ],
+   "made_of": [
+    "plantaris"
+   ]
+  },
+  "popliteus": {
+   "name": "Popliteus",
+   "system": "muscular",
+   "ids": [
+    "right-popliteus",
+    "left-popliteus"
+   ],
+   "made_of": [
+    "popliteus"
+   ]
+  },
+  "psoas-major": {
+   "name": "Psoas major",
+   "system": "muscular",
+   "ids": [
+    "right-psoas-major",
+    "left-psoas-major"
+   ],
+   "made_of": [
+    "psoas major"
+   ]
+  },
+  "quadratus-femoris": {
+   "name": "Quadratus femoris",
+   "system": "muscular",
+   "ids": [
+    "right-quadratus-femoris",
+    "left-quadratus-femoris"
+   ],
+   "made_of": [
+    "quadratus femoris"
+   ]
+  },
+  "rectus-femoris": {
+   "name": "Rectus femoris",
+   "system": "muscular",
+   "ids": [
+    "right-rectus-femoris",
+    "left-rectus-femoris"
+   ],
+   "made_of": [
+    "rectus femoris"
+   ]
+  },
+  "sartorius": {
+   "name": "Sartorius",
+   "system": "muscular",
+   "ids": [
+    "right-sartorius",
+    "left-sartorius"
+   ],
+   "made_of": [
+    "sartorius"
+   ]
+  },
+  "semimembranosus": {
+   "name": "Semimembranosus",
+   "system": "muscular",
+   "ids": [
+    "right-semimembranosus",
+    "left-semimembranosus"
+   ],
+   "made_of": [
+    "semimembranosus"
+   ]
+  },
+  "semitendinosus": {
+   "name": "Semitendinosus",
+   "system": "muscular",
+   "ids": [
+    "right-semitendinosus",
+    "left-semitendinosus"
+   ],
+   "made_of": [
+    "semitendinosus"
+   ]
+  },
+  "soleus": {
+   "name": "Soleus",
+   "system": "muscular",
+   "ids": [
+    "right-soleus",
+    "left-soleus"
+   ],
+   "made_of": [
+    "soleus"
+   ]
+  },
+  "tensor-fasciae-latae": {
+   "name": "Tensor fasciae latae",
+   "system": "muscular",
+   "ids": [
+    "right-tensor-fasciae-latae",
+    "left-tensor-fasciae-latae"
+   ],
+   "made_of": [
+    "tensor fasciae latae"
+   ]
+  },
+  "tibialis-anterior": {
+   "name": "Tibialis anterior",
+   "system": "muscular",
+   "ids": [
+    "right-tibialis-anterior",
+    "left-tibialis-anterior"
+   ],
+   "made_of": [
+    "tibialis anterior"
+   ]
+  },
+  "tibialis-posterior": {
+   "name": "Tibialis posterior",
+   "system": "muscular",
+   "ids": [
+    "right-tibialis-posterior",
+    "left-tibialis-posterior"
+   ],
+   "made_of": [
+    "tibialis posterior"
+   ]
+  },
+  "vastus-intermedius": {
+   "name": "Vastus intermedius",
+   "system": "muscular",
+   "ids": [
+    "right-vastus-intermedius",
+    "left-vastus-intermedius"
+   ],
+   "made_of": [
+    "vastus intermedius"
+   ]
+  },
+  "vastus-lateralis": {
+   "name": "Vastus lateralis",
+   "system": "muscular",
+   "ids": [
+    "right-vastus-lateralis",
+    "left-vastus-lateralis"
+   ],
+   "made_of": [
+    "vastus lateralis"
+   ]
+  },
+  "vastus-medialis": {
+   "name": "Vastus medialis",
+   "system": "muscular",
+   "ids": [
+    "right-vastus-medialis",
+    "left-vastus-medialis"
+   ],
+   "made_of": [
+    "vastus medialis"
+   ]
+  }
+ },
+ "vessels": {
+  "hand-arteries": {
+   "name": "Arteries of the hand",
+   "system": "circulatory",
+   "ids": [
+    "right-hand-arteries",
+    "left-hand-arteries"
+   ],
+   "made_of": [
+    "palmaris longus",
+    "deep palmar arch",
+    "dorsal carpal branch of radial artery",
+    "dorsal carpal branch of ulnar artery",
+    "palmar metacarpal artery",
+    "superficial palmar arterial arch",
+    "arteria radialis indicis",
+    "first common palmar digital artery",
+    "second common palmar digital artery",
+    "third common palmar digital artery",
+    "set of dorsal digital arteries",
+    "set of dorsal metacarpal arteries",
+    "medial proper palmar digital artery of index finger",
+    "lateral proper palmar digital artery of middle finger",
+    "and 6 more"
+   ]
+  },
+  "brain-arteries": {
+   "name": "Arteries of the brain",
+   "system": "circulatory",
+   "ids": [
+    "brain-arteries"
+   ],
+   "made_of": [
+    "anterior cerebral artery",
+    "anterior communicating artery",
+    "anterior inferior cerebellar artery",
+    "anterior spinal artery",
+    "anterior choroidal artery",
+    "anterior temporal artery",
+    "insular part of middle cerebral artery",
+    "anterior temporal branch of lateral occipital artery",
+    "anterolateral central branch of middle cerebral artery",
+    "artery of central sulcus",
+    "artery of postcentral sulcus",
+    "anterior parietal artery",
+    "artery of precentral sulcus",
+    "precuneal branch of pericallosal artery",
+    "and 38 more"
+   ]
+  },
+  "vertebral-arteries": {
+   "name": "Vertebral and basilar arteries",
+   "system": "circulatory",
+   "ids": [
+    "vertebral-arteries"
+   ],
+   "made_of": [
+    "basilar artery",
+    "vertebral artery"
+   ]
+  },
+  "carotid-artery": {
+   "name": "Carotid artery",
+   "system": "circulatory",
+   "ids": [
+    "right-carotid-artery",
+    "left-carotid-artery"
+   ],
+   "made_of": [
+    "internal carotid artery",
+    "common carotid artery"
+   ]
+  },
+  "celiac-arteries": {
+   "name": "Celiac trunk and its branches",
+   "system": "circulatory",
+   "ids": [
+    "celiac-arteries"
+   ],
+   "made_of": [
+    "celiac artery",
+    "lobe branch of hepatic artery",
+    "caudate lobe branch of hepatic artery",
+    "splenic artery",
+    "anterior inferior segmental hepatic artery",
+    "anterior superior segmental hepatic artery",
+    "common hepatic artery",
+    "hepatic artery proper",
+    "lateral superior segmental hepatic artery",
+    "lateral inferior segmental hepatic artery",
+    "trunk of hepatic artery",
+    "medial inferior segmental hepatic artery",
+    "medial superior segmental hepatic artery",
+    "posterior inferior segmental hepatic artery",
+    "and 14 more"
+   ]
+  },
+  "portal-vein": {
+   "name": "Portal vein and its branches",
+   "system": "circulatory",
+   "ids": [
+    "portal-vein"
+   ],
+   "made_of": [
+    "hepatic portal vein",
+    "portal vein",
+    "caudate lobe branch of portal vein",
+    "anterior superior segmental branch of portal vein",
+    "anterior inferior segmental branch of portal vein",
+    "pre-hepatic portal vein",
+    "trunk of portal vein",
+    "posterior inferior segmental branch of portal vein",
+    "posterior superior segmental branch of portal vein",
+    "lateral inferior segmental branch of portal vein",
+    "lateral superior segmental branch of portal vein",
+    "medial superior segmental branch of portal vein",
+    "medial inferior segmental branch of portal vein",
+    "colic vein",
+    "and 11 more"
+   ]
+  },
+  "hepatic-veins": {
+   "name": "Veins of the liver",
+   "system": "circulatory",
+   "ids": [
+    "hepatic-veins"
+   ],
+   "made_of": [
+    "tributary of middle hepatic vein",
+    "middle hepatic vein",
+    "hepatic vein",
+    "anterior inferior segmental tributary of middle hepatic vein",
+    "medial inferior segmental tributary of middle hepatic vein",
+    "lateral inferior segmental tributary of hepatic vein",
+    "lateral superior segmental tributary of hepatic vein",
+    "medial superior segmental tributary of hepatic vein",
+    "posterior inferior segmental tributary of hepatic vein",
+    "posterior superior segmental tributary of hepatic vein",
+    "anterior superior segmental tributary of hepatic vein"
+   ]
+  },
+  "superior-mesenteric-artery": {
+   "name": "Superior mesenteric artery",
+   "system": "circulatory",
+   "ids": [
+    "superior-mesenteric-artery"
+   ],
+   "made_of": [
+    "superior mesenteric artery",
+    "ileal branch of inferior branch of ileocolic artery",
+    "anterior cecal artery",
+    "appendicular artery",
+    "ascending branch of inferior branch of ileocolic artery",
+    "ileal artery",
+    "ileocolic artery",
+    "marginal artery of colon",
+    "middle colic artery",
+    "posterior cecal artery",
+    "colic artery",
+    "trunk of superior mesenteric artery"
+   ]
+  },
+  "aorta": {
+   "name": "Aorta",
+   "system": "circulatory",
+   "ids": [
+    "aorta"
+   ],
+   "made_of": [
+    "descending thoracic aorta",
+    "abdominal aorta",
+    "arch of aorta",
+    "ascending aorta",
+    "descending aorta"
+   ]
+  },
+  "small-aorta-branches": {
+   "name": "Small branches of the aorta",
+   "system": "circulatory",
+   "ids": [
+    "small-aorta-branches"
+   ],
+   "made_of": [
+    "bronchial artery",
+    "esophageal artery",
+    "bronchial branch of arch of aorta",
+    "set of oesophageal branches of thoracic aorta",
+    "inferior phrenic artery",
+    "lumbar artery"
+   ]
+  },
+  "rib-arteries": {
+   "name": "Arteries between the ribs",
+   "system": "circulatory",
+   "ids": [
+    "rib-arteries"
+   ],
+   "made_of": [
+    "superior intercostal artery",
+    "first posterior intercostal artery",
+    "second posterior intercostal artery",
+    "posterior intercostal arteries",
+    "subcostal artery"
+   ]
+  },
+  "chest-wall-arteries": {
+   "name": "Arteries of the chest and belly wall",
+   "system": "circulatory",
+   "ids": [
+    "right-chest-wall-arteries",
+    "left-chest-wall-arteries"
+   ],
+   "made_of": [
+    "superior epigastric artery",
+    "internal thoracic artery",
+    "musculophrenic artery",
+    "inferior epigastric artery",
+    "superficial epigastric artery"
+   ]
+  },
+  "shoulder-arteries": {
+   "name": "Arteries of the shoulder",
+   "system": "circulatory",
+   "ids": [
+    "right-shoulder-arteries",
+    "left-shoulder-arteries"
+   ],
+   "made_of": [
+    "lateral thoracic artery",
+    "acromial branch of thoraco-acromial artery",
+    "anterior circumflex humeral artery",
+    "circumflex scapular artery",
+    "deltoid branch of thoraco-acromial artery",
+    "dorsal scapular artery",
+    "posterior circumflex humeral artery",
+    "subscapular artery",
+    "suprascapular artery",
+    "trunk of thoraco-acromial artery",
+    "thoracodorsal artery",
+    "superficial cervical artery",
+    "transverse cervical artery",
+    "pectoral branch of thoraco-acromial artery"
+   ]
+  },
+  "azygos-veins": {
+   "name": "Azygos system and rib veins",
+   "system": "circulatory",
+   "ids": [
+    "azygos-veins"
+   ],
+   "made_of": [
+    "accessory hemiazygos vein",
+    "superior intercostal vein",
+    "subcostal vein",
+    "azygos vein",
+    "hemiazygos vein",
+    "inferior phrenic vein",
+    "ascending lumbar vein",
+    "lumbar vein",
+    "superior phrenic vein"
+   ]
+  },
+  "chest-wall-veins": {
+   "name": "Veins of the chest and belly wall",
+   "system": "circulatory",
+   "ids": [
+    "left-chest-wall-veins",
+    "right-chest-wall-veins"
+   ],
+   "made_of": [
+    "set of anterior intercostal veins",
+    "musculophrenic vein",
+    "superficial epigastric vein",
+    "inferior epigastric vein",
+    "superior epigastric vein",
+    "internal thoracic vein"
+   ]
+  },
+  "inferior-mesenteric-artery": {
+   "name": "Inferior mesenteric artery",
+   "system": "circulatory",
+   "ids": [
+    "inferior-mesenteric-artery"
+   ],
+   "made_of": [
+    "marginal colic artery",
+    "ascending branch of colic artery",
+    "descending branch of colic artery",
+    "inferior mesenteric artery",
+    "colic artery",
+    "sigmoid artery",
+    "superior rectal artery"
+   ]
+  },
+  "renal-artery": {
+   "name": "Kidney artery (renal)",
+   "system": "circulatory",
+   "ids": [
+    "right-renal-artery",
+    "left-renal-artery"
+   ],
+   "made_of": [
+    "renal artery",
+    "superior segmental branch of renal artery",
+    "inferior segmental branch of renal artery",
+    "posterior segmental branch of renal artery",
+    "anterior division of renal artery",
+    "posterior division of renal artery",
+    "trunk of renal artery",
+    "ureteric segment of renal artery",
+    "inferior suprarenal artery",
+    "middle suprarenal artery"
+   ]
+  },
+  "lung-arteries": {
+   "name": "Arteries of the lung",
+   "system": "circulatory",
+   "ids": [
+    "right-lung-arteries",
+    "left-lung-arteries"
+   ],
+   "made_of": [
+    "anterior segmental artery",
+    "apical part of apical segmental artery",
+    "apical part of posterior segmental artery",
+    "posterior part of posterior segmental artery",
+    "upper lobar artery",
+    "posterior branch of anterior segmental artery",
+    "anterior branch of anterior segmental artery",
+    "anterior part of apical segmental artery",
+    "anterior branch of lateral segmental artery",
+    "posterior branch of lateral segmental artery",
+    "superior branch of medial segmental artery",
+    "inferior branch of medial segmental artery",
+    "lateral branch of superior segmental artery",
+    "medial branch of superior segmental artery",
+    "and 16 more"
+   ]
+  },
+  "foot-arteries": {
+   "name": "Arteries of the foot",
+   "system": "circulatory",
+   "ids": [
+    "right-foot-arteries",
+    "left-foot-arteries"
+   ],
+   "made_of": [
+    "dorsalis pedis artery",
+    "arcuate artery",
+    "deep plantar artery",
+    "dorsal digital artery of foot",
+    "lateral plantar artery",
+    "lateral tarsal artery",
+    "medial plantar artery",
+    "plantar arch",
+    "superficial medial plantar artery",
+    "set of common plantar digital arteries",
+    "set of dorsal digital arteries",
+    "set of plantar digital arteries proper",
+    "plantar metatarsal artery"
+   ]
+  },
+  "femoral-artery": {
+   "name": "Femoral artery",
+   "system": "circulatory",
+   "ids": [
+    "right-femoral-artery",
+    "left-femoral-artery"
+   ],
+   "made_of": [
+    "descending branch of lateral circumflex femoral artery",
+    "distal perforating artery",
+    "set of perforating arteries",
+    "descending genicular artery",
+    "femoral artery",
+    "lateral circumflex femoral artery"
+   ]
+  },
+  "foot-veins": {
+   "name": "Veins of the foot",
+   "system": "circulatory",
+   "ids": [
+    "left-foot-veins",
+    "right-foot-veins"
+   ],
+   "made_of": [
+    "dorsal venous arch of foot",
+    "tributary of plantar venous arch",
+    "set of plantar digital veins",
+    "plantar venous arch of foot",
+    "set of dorsal digital veins",
+    "plantar metatarsal vein"
+   ]
+  },
+  "anterior-tibial-artery": {
+   "name": "Anterior tibial artery",
+   "system": "circulatory",
+   "ids": [
+    "left-anterior-tibial-artery",
+    "right-anterior-tibial-artery"
+   ],
+   "made_of": [
+    "anterior tibial artery",
+    "anterior tibial recurrent artery"
+   ]
+  },
+  "popliteal-artery": {
+   "name": "Popliteal artery",
+   "system": "circulatory",
+   "ids": [
+    "left-popliteal-artery",
+    "right-popliteal-artery"
+   ],
+   "made_of": [
+    "inferior lateral genicular artery",
+    "inferior medial genicular artery",
+    "lateral superior genicular artery",
+    "medial superior genicular artery",
+    "middle genicular artery",
+    "popliteal artery"
+   ]
+  },
+  "posterior-tibial-artery": {
+   "name": "Posterior tibial artery",
+   "system": "circulatory",
+   "ids": [
+    "left-posterior-tibial-artery",
+    "right-posterior-tibial-artery"
+   ],
+   "made_of": [
+    "posterior tibial artery",
+    "set of calcaneal branches of posterior tibial artery"
+   ]
+  },
+  "lower-leg-veins": {
+   "name": "Deep veins of the lower leg",
+   "system": "circulatory",
+   "ids": [
+    "left-lower-leg-veins",
+    "right-lower-leg-veins"
+   ],
+   "made_of": [
+    "anterior tibial vein",
+    "posterior tibial vein",
+    "fibular vein"
+   ]
+  },
+  "femoral-vein": {
+   "name": "Femoral vein",
+   "system": "circulatory",
+   "ids": [
+    "left-femoral-vein",
+    "right-femoral-vein"
+   ],
+   "made_of": [
+    "deep femoral vein",
+    "set of perforating veins",
+    "femoral vein",
+    "lateral circumflex femoral vein",
+    "medial circumflex femoral vein"
+   ]
+  },
+  "great-saphenous-vein": {
+   "name": "Great saphenous vein",
+   "system": "circulatory",
+   "ids": [
+    "left-great-saphenous-vein",
+    "right-great-saphenous-vein"
+   ],
+   "made_of": [
+    "great saphenous vein"
+   ]
+  },
+  "popliteal-vein": {
+   "name": "Popliteal vein",
+   "system": "circulatory",
+   "ids": [
+    "left-popliteal-vein",
+    "right-popliteal-vein"
+   ],
+   "made_of": [
+    "genicular vein",
+    "popliteal vein"
+   ]
+  },
+  "small-saphenous-vein": {
+   "name": "Small saphenous vein",
+   "system": "circulatory",
+   "ids": [
+    "left-small-saphenous-vein",
+    "right-small-saphenous-vein"
+   ],
+   "made_of": [
+    "small saphenous vein"
+   ]
+  },
+  "hand-veins": {
+   "name": "Veins of the hand",
+   "system": "circulatory",
+   "ids": [
+    "left-hand-veins",
+    "right-hand-veins"
+   ],
+   "made_of": [
+    "dorsal metacarpal vein",
+    "dorsal venous network of hand",
+    "deep palmar venous arch",
+    "palmar metacarpal vein",
+    "superficial palmar venous arch",
+    "proper palmar digital vein of little finger",
+    "common palmar digital vein",
+    "proper palmar digital vein of index finger",
+    "proper palmar digital vein of middle finger",
+    "proper palmar digital vein of ring finger"
+   ]
+  },
+  "neck-arteries": {
+   "name": "Lower neck arteries",
+   "system": "circulatory",
+   "ids": [
+    "right-neck-arteries",
+    "left-neck-arteries"
+   ],
+   "made_of": [
+    "inferior thyroid artery",
+    "costocervical trunk",
+    "deep cervical artery",
+    "thyrocervical trunk"
+   ]
+  },
+  "shoulder-veins": {
+   "name": "Veins of the shoulder",
+   "system": "circulatory",
+   "ids": [
+    "left-shoulder-veins",
+    "right-shoulder-veins"
+   ],
+   "made_of": [
+    "anterior circumflex humeral vein",
+    "circumflex scapular vein",
+    "lateral thoracic vein",
+    "subscapular vein",
+    "suprascapular vein",
+    "thoracodorsal vein"
+   ]
+  },
+  "ulnar-artery": {
+   "name": "Ulnar artery",
+   "system": "circulatory",
+   "ids": [
+    "left-ulnar-artery",
+    "right-ulnar-artery"
+   ],
+   "made_of": [
+    "anterior interosseous artery",
+    "common interosseous artery",
+    "posterior ulnar recurrent artery",
+    "recurrent interosseous artery",
+    "ulnar artery",
+    "anterior ulnar recurrent artery"
+   ]
+  },
+  "brachial-artery": {
+   "name": "Brachial artery",
+   "system": "circulatory",
+   "ids": [
+    "left-brachial-artery",
+    "right-brachial-artery"
+   ],
+   "made_of": [
+    "inferior ulnar collateral artery",
+    "brachial artery",
+    "deep brachial artery",
+    "radial collateral branch of deep brachial artery",
+    "middle collateral branch of deep brachial artery",
+    "superior ulnar collateral artery"
+   ]
+  },
+  "axillary-artery": {
+   "name": "Axillary artery",
+   "system": "circulatory",
+   "ids": [
+    "left-axillary-artery",
+    "right-axillary-artery"
+   ],
+   "made_of": [
+    "axillary artery"
+   ]
+  },
+  "subclavian-vein": {
+   "name": "Subclavian and axillary veins",
+   "system": "circulatory",
+   "ids": [
+    "left-subclavian-vein",
+    "right-subclavian-vein"
+   ],
+   "made_of": [
+    "axillary vein",
+    "subclavian vein"
+   ]
+  },
+  "basilic-vein": {
+   "name": "Basilic vein",
+   "system": "circulatory",
+   "ids": [
+    "left-basilic-vein",
+    "right-basilic-vein"
+   ],
+   "made_of": [
+    "basilic vein",
+    "median antebrachial vein",
+    "median cubital vein"
+   ]
+  },
+  "cephalic-vein": {
+   "name": "Cephalic vein",
+   "system": "circulatory",
+   "ids": [
+    "left-cephalic-vein",
+    "right-cephalic-vein"
+   ],
+   "made_of": [
+    "cephalic vein"
+   ]
+  },
+  "radial-artery": {
+   "name": "Radial artery",
+   "system": "circulatory",
+   "ids": [
+    "left-radial-artery",
+    "right-radial-artery"
+   ],
+   "made_of": [
+    "radial artery",
+    "radial recurrent artery"
+   ]
+  },
+  "deep-arm-veins": {
+   "name": "Deep veins of the arm",
+   "system": "circulatory",
+   "ids": [
+    "left-deep-arm-veins",
+    "right-deep-arm-veins"
+   ],
+   "made_of": [
+    "radial vein",
+    "ulnar vein",
+    "medial brachial vein"
+   ]
+  },
+  "heart": {
+   "name": "Heart",
+   "system": "circulatory",
+   "ids": [
+    "heart"
+   ],
+   "made_of": [
+    "wall of ventricle",
+    "wall of atrium"
+   ]
+  },
+  "coronary-arteries": {
+   "name": "Coronary arteries",
+   "system": "circulatory",
+   "ids": [
+    "coronary-arteries"
+   ],
+   "made_of": [
+    "trunk of anterior interventricular branch of coronary artery",
+    "first anterior branch of anterior interventricular branch of coronary artery",
+    "diagonal branch of anterior descending branch of coronary artery",
+    "third anterior branch of anterior interventricular branch of coronary artery",
+    "conus branch of anterior interventricular branch of coronary artery",
+    "second anterior branch of anterior interventricular branch of coronary artery",
+    "circumflex branch of coronary artery",
+    "marginal branch of coronary artery",
+    "conus artery",
+    "first anterior ventricular branch of coronary artery",
+    "posterior interventricular branch of coronary artery",
+    "first posterior ventricular branch of coronary artery",
+    "trunk of coronary artery",
+    "septal branch of anterior interventricular artery",
+    "and 2 more"
+   ]
+  },
+  "heart-veins": {
+   "name": "Veins of the heart",
+   "system": "circulatory",
+   "ids": [
+    "heart-veins"
+   ],
+   "made_of": [
+    "coronary sinus",
+    "great cardiac vein",
+    "anterior interventricular vein",
+    "middle cardiac vein",
+    "posterior vein of ventricle",
+    "marginal vein",
+    "small cardiac vein",
+    "anterior cardiac vein"
+   ]
+  },
+  "pulmonary-trunk": {
+   "name": "Pulmonary trunk",
+   "system": "circulatory",
+   "ids": [
+    "pulmonary-trunk"
+   ],
+   "made_of": [
+    "pulmonary artery",
+    "pulmonary trunk"
+   ]
+  },
+  "lung-veins": {
+   "name": "Veins of the lung",
+   "system": "circulatory",
+   "ids": [
+    "left-lung-veins",
+    "right-lung-veins"
+   ],
+   "made_of": [
+    "superior pulmonary vein",
+    "posterior segmental vein",
+    "anterior segmental vein",
+    "inferior lingular vein",
+    "apical segmental vein",
+    "superior lingular vein",
+    "inferior pulmonary vein",
+    "posterior basal segmental vein",
+    "lateral basal segmental vein",
+    "anterior basal segmental vein",
+    "inferior part of anterior segmental vein",
+    "superior part of anterior segmental vein",
+    "superior part of medial segmental vein",
+    "trunk of apical segmental vein",
+    "and 7 more"
+   ]
+  },
+  "brachiocephalic-artery": {
+   "name": "Brachiocephalic artery",
+   "system": "circulatory",
+   "ids": [
+    "brachiocephalic-artery"
+   ],
+   "made_of": [
+    "brachiocephalic artery"
+   ]
+  },
+  "inferior-vena-cava": {
+   "name": "Inferior vena cava",
+   "system": "circulatory",
+   "ids": [
+    "inferior-vena-cava"
+   ],
+   "made_of": [
+    "inferior vena cava"
+   ]
+  },
+  "iliac-arteries": {
+   "name": "Iliac arteries",
+   "system": "circulatory",
+   "ids": [
+    "left-iliac-arteries",
+    "right-iliac-arteries"
+   ],
+   "made_of": [
+    "common iliac artery",
+    "external iliac artery",
+    "internal iliac artery"
+   ]
+  },
+  "iliac-veins": {
+   "name": "Iliac veins",
+   "system": "circulatory",
+   "ids": [
+    "left-iliac-veins",
+    "right-iliac-veins"
+   ],
+   "made_of": [
+    "common iliac vein",
+    "internal iliac vein",
+    "external iliac vein",
+    "iliolumbar vein",
+    "inferior gluteal vein",
+    "internal pudendal vein",
+    "lateral sacral vein",
+    "obturator vein",
+    "superior gluteal vein",
+    "median sacral vein"
+   ]
+  },
+  "renal-vein": {
+   "name": "Kidney vein (renal)",
+   "system": "circulatory",
+   "ids": [
+    "left-renal-vein",
+    "right-renal-vein"
+   ],
+   "made_of": [
+    "renal vein",
+    "suprarenal vein"
+   ]
+  },
+  "subclavian-artery": {
+   "name": "Subclavian artery",
+   "system": "circulatory",
+   "ids": [
+    "left-subclavian-artery",
+    "right-subclavian-artery"
+   ],
+   "made_of": [
+    "subclavian artery"
+   ]
+  },
+  "superior-vena-cava": {
+   "name": "Superior vena cava",
+   "system": "circulatory",
+   "ids": [
+    "superior-vena-cava"
+   ],
+   "made_of": [
+    "brachiocephalic vein",
+    "superior vena cava"
+   ]
+  },
+  "jugular-vein": {
+   "name": "Jugular vein",
+   "system": "circulatory",
+   "ids": [
+    "left-jugular-vein",
+    "right-jugular-vein"
+   ],
+   "made_of": [
+    "internal jugular vein"
+   ]
+  },
+  "testicular-arteries": {
+   "name": "Testicular arteries",
+   "system": "circulatory",
+   "ids": [
+    "testicular-arteries"
+   ],
+   "made_of": [
+    "testicular artery"
+   ]
+  },
+  "testicular-veins": {
+   "name": "Testicular veins",
+   "system": "circulatory",
+   "ids": [
+    "testicular-veins"
+   ],
+   "made_of": [
+    "testicular vein"
+   ]
+  }
+ },
+ "bones": {
+  "lower-teeth": {
+   "name": "Lower teeth",
+   "system": "skeletal",
+   "ids": [
+    "lower-teeth"
+   ],
+   "made_of": [
+    "lower first secondary molar tooth",
+    "lower first secondary premolar tooth",
+    "lower second secondary molar tooth",
+    "lower second secondary premolar tooth",
+    "lower central secondary incisor tooth",
+    "lower lateral secondary incisor tooth",
+    "lower secondary canine tooth"
+   ]
+  },
+  "upper-teeth": {
+   "name": "Upper teeth",
+   "system": "skeletal",
+   "ids": [
+    "upper-teeth"
+   ],
+   "made_of": [
+    "upper first secondary molar tooth",
+    "upper first secondary premolar tooth",
+    "upper second secondary molar tooth",
+    "upper second secondary premolar tooth",
+    "upper central secondary incisor tooth",
+    "upper lateral secondary incisor tooth",
+    "upper secondary canine tooth"
+   ]
+  },
+  "nose-cartilages": {
+   "name": "Cartilages of the nose",
+   "system": "skeletal",
+   "ids": [
+    "nose-cartilages"
+   ],
+   "made_of": [
+    "major alar cartilage",
+    "lateral nasal cartilage",
+    "septal nasal cartilage"
+   ]
+  },
+  "hyoid-bone": {
+   "name": "Hyoid bone",
+   "system": "skeletal",
+   "ids": [
+    "hyoid-bone"
+   ],
+   "made_of": [
+    "hyoid bone"
+   ]
+  },
+  "sternum": {
+   "name": "Breastbone (sternum)",
+   "system": "skeletal",
+   "ids": [
+    "sternum"
+   ],
+   "made_of": [
+    "xiphoid process",
+    "body of sternum",
+    "manubrium"
+   ]
+  },
+  "tenth-thoracic-vertebra": {
+   "name": "Tenth thoracic vertebra (T10)",
+   "system": "skeletal",
+   "ids": [
+    "tenth-thoracic-vertebra"
+   ],
+   "made_of": [
+    "tenth thoracic vertebra"
+   ]
+  },
+  "eleventh-thoracic-vertebra": {
+   "name": "Eleventh thoracic vertebra (T11)",
+   "system": "skeletal",
+   "ids": [
+    "eleventh-thoracic-vertebra"
+   ],
+   "made_of": [
+    "eleventh thoracic vertebra"
+   ]
+  },
+  "twelfth-thoracic-vertebra": {
+   "name": "Twelfth thoracic vertebra (T12)",
+   "system": "skeletal",
+   "ids": [
+    "twelfth-thoracic-vertebra"
+   ],
+   "made_of": [
+    "twelfth thoracic vertebra"
+   ]
+  },
+  "first-lumbar-vertebra": {
+   "name": "First lumbar vertebra (L1)",
+   "system": "skeletal",
+   "ids": [
+    "first-lumbar-vertebra"
+   ],
+   "made_of": [
+    "first lumbar vertebra"
+   ]
+  },
+  "first-thoracic-vertebra": {
+   "name": "First thoracic vertebra (T1)",
+   "system": "skeletal",
+   "ids": [
+    "first-thoracic-vertebra"
+   ],
+   "made_of": [
+    "first thoracic vertebra"
+   ]
+  },
+  "second-lumbar-vertebra": {
+   "name": "Second lumbar vertebra (L2)",
+   "system": "skeletal",
+   "ids": [
+    "second-lumbar-vertebra"
+   ],
+   "made_of": [
+    "second lumbar vertebra"
+   ]
+  },
+  "second-thoracic-vertebra": {
+   "name": "Second thoracic vertebra (T2)",
+   "system": "skeletal",
+   "ids": [
+    "second-thoracic-vertebra"
+   ],
+   "made_of": [
+    "second thoracic vertebra"
+   ]
+  },
+  "third-cervical-vertebra": {
+   "name": "Third cervical vertebra (C3)",
+   "system": "skeletal",
+   "ids": [
+    "third-cervical-vertebra"
+   ],
+   "made_of": [
+    "third cervical vertebra"
+   ]
+  },
+  "third-lumbar-vertebra": {
+   "name": "Third lumbar vertebra (L3)",
+   "system": "skeletal",
+   "ids": [
+    "third-lumbar-vertebra"
+   ],
+   "made_of": [
+    "third lumbar vertebra"
+   ]
+  },
+  "third-thoracic-vertebra": {
+   "name": "Third thoracic vertebra (T3)",
+   "system": "skeletal",
+   "ids": [
+    "third-thoracic-vertebra"
+   ],
+   "made_of": [
+    "third thoracic vertebra"
+   ]
+  },
+  "fourth-cervical-vertebra": {
+   "name": "Fourth cervical vertebra (C4)",
+   "system": "skeletal",
+   "ids": [
+    "fourth-cervical-vertebra"
+   ],
+   "made_of": [
+    "fourth cervical vertebra"
+   ]
+  },
+  "fourth-lumbar-vertebra": {
+   "name": "Fourth lumbar vertebra (L4)",
+   "system": "skeletal",
+   "ids": [
+    "fourth-lumbar-vertebra"
+   ],
+   "made_of": [
+    "fourth lumbar vertebra"
+   ]
+  },
+  "fourth-thoracic-vertebra": {
+   "name": "Fourth thoracic vertebra (T4)",
+   "system": "skeletal",
+   "ids": [
+    "fourth-thoracic-vertebra"
+   ],
+   "made_of": [
+    "fourth thoracic vertebra"
+   ]
+  },
+  "fifth-cervical-vertebra": {
+   "name": "Fifth cervical vertebra (C5)",
+   "system": "skeletal",
+   "ids": [
+    "fifth-cervical-vertebra"
+   ],
+   "made_of": [
+    "fifth cervical vertebra"
+   ]
+  },
+  "fifth-lumbar-vertebra": {
+   "name": "Fifth lumbar vertebra (L5)",
+   "system": "skeletal",
+   "ids": [
+    "fifth-lumbar-vertebra"
+   ],
+   "made_of": [
+    "fifth lumbar vertebra"
+   ]
+  },
+  "fifth-thoracic-vertebra": {
+   "name": "Fifth thoracic vertebra (T5)",
+   "system": "skeletal",
+   "ids": [
+    "fifth-thoracic-vertebra"
+   ],
+   "made_of": [
+    "fifth thoracic vertebra"
+   ]
+  },
+  "sixth-cervical-vertebra": {
+   "name": "Sixth cervical vertebra (C6)",
+   "system": "skeletal",
+   "ids": [
+    "sixth-cervical-vertebra"
+   ],
+   "made_of": [
+    "sixth cervical vertebra"
+   ]
+  },
+  "sixth-thoracic-vertebra": {
+   "name": "Sixth thoracic vertebra (T6)",
+   "system": "skeletal",
+   "ids": [
+    "sixth-thoracic-vertebra"
+   ],
+   "made_of": [
+    "sixth thoracic vertebra"
+   ]
+  },
+  "seventh-cervical-vertebra": {
+   "name": "Seventh cervical vertebra (C7)",
+   "system": "skeletal",
+   "ids": [
+    "seventh-cervical-vertebra"
+   ],
+   "made_of": [
+    "seventh cervical vertebra"
+   ]
+  },
+  "seventh-thoracic-vertebra": {
+   "name": "Seventh thoracic vertebra (T7)",
+   "system": "skeletal",
+   "ids": [
+    "seventh-thoracic-vertebra"
+   ],
+   "made_of": [
+    "seventh thoracic vertebra"
+   ]
+  },
+  "eighth-thoracic-vertebra": {
+   "name": "Eighth thoracic vertebra (T8)",
+   "system": "skeletal",
+   "ids": [
+    "eighth-thoracic-vertebra"
+   ],
+   "made_of": [
+    "eighth thoracic vertebra"
+   ]
+  },
+  "ninth-thoracic-vertebra": {
+   "name": "Ninth thoracic vertebra (T9)",
+   "system": "skeletal",
+   "ids": [
+    "ninth-thoracic-vertebra"
+   ],
+   "made_of": [
+    "ninth thoracic vertebra"
+   ]
+  },
+  "atlas": {
+   "name": "Atlas (C1)",
+   "system": "skeletal",
+   "ids": [
+    "atlas"
+   ],
+   "made_of": [
+    "atlas"
+   ]
+  },
+  "axis": {
+   "name": "Axis (C2)",
+   "system": "skeletal",
+   "ids": [
+    "axis"
+   ],
+   "made_of": [
+    "axis"
+   ]
+  },
+  "ethmoid": {
+   "name": "Ethmoid",
+   "system": "skeletal",
+   "ids": [
+    "ethmoid"
+   ],
+   "made_of": [
+    "ethmoid"
+   ]
+  },
+  "frontal-bone": {
+   "name": "Frontal bone",
+   "system": "skeletal",
+   "ids": [
+    "frontal-bone"
+   ],
+   "made_of": [
+    "frontal bone"
+   ]
+  },
+  "spinal-discs": {
+   "name": "Discs of the spine",
+   "system": "skeletal",
+   "ids": [
+    "spinal-discs"
+   ],
+   "made_of": [
+    "intervertebral disk of axis",
+    "intervertebral disk of fourth thoracic vertebra",
+    "intervertebral disk of fifth thoracic vertebra",
+    "intervertebral disk of sixth thoracic vertebra",
+    "intervertebral disk of seventh thoracic vertebra",
+    "intervertebral disk of eighth thoracic vertebra",
+    "intervertebral disk of ninth thoracic vertebra",
+    "intervertebral disk of tenth thoracic vertebra",
+    "intervertebral disk of eleventh thoracic vertebra",
+    "intervertebral disk",
+    "intervertebral disk of first lumbar vertebra",
+    "intervertebral disk of third cervical vertebra",
+    "intervertebral disk of second lumbar vertebra",
+    "intervertebral disk of third lumbar vertebra",
+    "and 9 more"
+   ]
+  },
+  "rib-10": {
+   "name": "Tenth rib",
+   "system": "skeletal",
+   "ids": [
+    "left-rib-10",
+    "right-rib-10"
+   ],
+   "made_of": [
+    "tenth rib"
+   ]
+  },
+  "rib-11": {
+   "name": "Eleventh rib",
+   "system": "skeletal",
+   "ids": [
+    "left-rib-11",
+    "right-rib-11"
+   ],
+   "made_of": [
+    "eleventh rib"
+   ]
+  },
+  "rib-12": {
+   "name": "Twelfth rib",
+   "system": "skeletal",
+   "ids": [
+    "left-rib-12",
+    "right-rib-12"
+   ],
+   "made_of": [
+    "twelfth rib"
+   ]
+  },
+  "rib-01": {
+   "name": "First rib",
+   "system": "skeletal",
+   "ids": [
+    "left-rib-01",
+    "right-rib-01"
+   ],
+   "made_of": [
+    "first rib"
+   ]
+  },
+  "rib-02": {
+   "name": "Second rib",
+   "system": "skeletal",
+   "ids": [
+    "left-rib-02",
+    "right-rib-02"
+   ],
+   "made_of": [
+    "second rib"
+   ]
+  },
+  "rib-03": {
+   "name": "Third rib",
+   "system": "skeletal",
+   "ids": [
+    "left-rib-03",
+    "right-rib-03"
+   ],
+   "made_of": [
+    "third rib"
+   ]
+  },
+  "rib-04": {
+   "name": "Fourth rib",
+   "system": "skeletal",
+   "ids": [
+    "left-rib-04",
+    "right-rib-04"
+   ],
+   "made_of": [
+    "fourth rib"
+   ]
+  },
+  "rib-05": {
+   "name": "Fifth rib",
+   "system": "skeletal",
+   "ids": [
+    "left-rib-05",
+    "right-rib-05"
+   ],
+   "made_of": [
+    "fifth rib"
+   ]
+  },
+  "rib-06": {
+   "name": "Sixth rib",
+   "system": "skeletal",
+   "ids": [
+    "left-rib-06",
+    "right-rib-06"
+   ],
+   "made_of": [
+    "sixth rib"
+   ]
+  },
+  "rib-07": {
+   "name": "Seventh rib",
+   "system": "skeletal",
+   "ids": [
+    "left-rib-07",
+    "right-rib-07"
+   ],
+   "made_of": [
+    "seventh rib"
+   ]
+  },
+  "rib-08": {
+   "name": "Eighth rib",
+   "system": "skeletal",
+   "ids": [
+    "left-rib-08",
+    "right-rib-08"
+   ],
+   "made_of": [
+    "eighth rib"
+   ]
+  },
+  "rib-09": {
+   "name": "Ninth rib",
+   "system": "skeletal",
+   "ids": [
+    "left-rib-09",
+    "right-rib-09"
+   ],
+   "made_of": [
+    "ninth rib"
+   ]
+  },
+  "rib-cartilages": {
+   "name": "Rib cartilages",
+   "system": "skeletal",
+   "ids": [
+    "rib-cartilages"
+   ],
+   "made_of": [
+    "first costal cartilage",
+    "second costal cartilage",
+    "third costal cartilage",
+    "fourth costal cartilage",
+    "fifth costal cartilage",
+    "sixth costal cartilage",
+    "seventh costal cartilage",
+    "cartilages of ribs 8 to 10",
+    "tips of ribs 11 and 12"
+   ]
+  },
+  "inferior-nasal-concha": {
+   "name": "Inferior nasal concha",
+   "system": "skeletal",
+   "ids": [
+    "left-inferior-nasal-concha",
+    "right-inferior-nasal-concha"
+   ],
+   "made_of": [
+    "inferior nasal concha"
+   ]
+  },
+  "lacrimal-bone": {
+   "name": "Lacrimal bone",
+   "system": "skeletal",
+   "ids": [
+    "left-lacrimal-bone",
+    "right-lacrimal-bone"
+   ],
+   "made_of": [
+    "lacrimal bone"
+   ]
+  },
+  "maxilla": {
+   "name": "Upper jaw (maxilla)",
+   "system": "skeletal",
+   "ids": [
+    "left-maxilla",
+    "right-maxilla"
+   ],
+   "made_of": [
+    "maxilla"
+   ]
+  },
+  "nasal-bone": {
+   "name": "Nasal bone",
+   "system": "skeletal",
+   "ids": [
+    "left-nasal-bone",
+    "right-nasal-bone"
+   ],
+   "made_of": [
+    "nasal bone"
+   ]
+  },
+  "palatine-bone": {
+   "name": "Palatine bone",
+   "system": "skeletal",
+   "ids": [
+    "left-palatine-bone",
+    "right-palatine-bone"
+   ],
+   "made_of": [
+    "palatine bone"
+   ]
+  },
+  "parietal-bone": {
+   "name": "Parietal bone",
+   "system": "skeletal",
+   "ids": [
+    "left-parietal-bone",
+    "right-parietal-bone"
+   ],
+   "made_of": [
+    "parietal bone"
+   ]
+  },
+  "temporal-bone": {
+   "name": "Temporal bone",
+   "system": "skeletal",
+   "ids": [
+    "left-temporal-bone",
+    "right-temporal-bone"
+   ],
+   "made_of": [
+    "temporal bone"
+   ]
+  },
+  "zygomatic-bone": {
+   "name": "Cheekbone (zygomatic)",
+   "system": "skeletal",
+   "ids": [
+    "left-zygomatic-bone",
+    "right-zygomatic-bone"
+   ],
+   "made_of": [
+    "zygomatic bone"
+   ]
+  },
+  "mandible": {
+   "name": "Lower jaw (mandible)",
+   "system": "skeletal",
+   "ids": [
+    "mandible"
+   ],
+   "made_of": [
+    "mandible"
+   ]
+  },
+  "occipital-bone": {
+   "name": "Occipital bone",
+   "system": "skeletal",
+   "ids": [
+    "occipital-bone"
+   ],
+   "made_of": [
+    "occipital bone"
+   ]
+  },
+  "sacrum": {
+   "name": "Sacrum",
+   "system": "skeletal",
+   "ids": [
+    "sacrum"
+   ],
+   "made_of": [
+    "sacrum"
+   ]
+  },
+  "sphenoid-bone": {
+   "name": "Sphenoid bone",
+   "system": "skeletal",
+   "ids": [
+    "sphenoid-bone"
+   ],
+   "made_of": [
+    "sphenoid bone"
+   ]
+  },
+  "vomer": {
+   "name": "Vomer",
+   "system": "skeletal",
+   "ids": [
+    "vomer"
+   ],
+   "made_of": [
+    "vomer"
+   ]
+  },
+  "hip-bone": {
+   "name": "Hip bone",
+   "system": "skeletal",
+   "ids": [
+    "right-hip-bone",
+    "left-hip-bone"
+   ],
+   "made_of": [
+    "hip bone"
+   ]
+  },
+  "distal-phalanx-of-second-toe": {
+   "name": "Distal phalanx of second toe",
+   "system": "skeletal",
+   "ids": [
+    "distal-phalanx-of-left-second-toe",
+    "distal-phalanx-of-right-second-toe"
+   ],
+   "made_of": [
+    "distal phalanx of second toe"
+   ]
+  },
+  "distal-phalanx-of-third-toe": {
+   "name": "Distal phalanx of third toe",
+   "system": "skeletal",
+   "ids": [
+    "distal-phalanx-of-left-third-toe",
+    "distal-phalanx-of-right-third-toe"
+   ],
+   "made_of": [
+    "distal phalanx of third toe"
+   ]
+  },
+  "distal-phalanx-of-fourth-toe": {
+   "name": "Distal phalanx of fourth toe",
+   "system": "skeletal",
+   "ids": [
+    "distal-phalanx-of-left-fourth-toe",
+    "distal-phalanx-of-right-fourth-toe"
+   ],
+   "made_of": [
+    "distal phalanx of fourth toe"
+   ]
+  },
+  "distal-phalanx-of-big-toe": {
+   "name": "Distal phalanx of big toe",
+   "system": "skeletal",
+   "ids": [
+    "distal-phalanx-of-left-big-toe",
+    "distal-phalanx-of-right-big-toe"
+   ],
+   "made_of": [
+    "distal phalanx of big toe"
+   ]
+  },
+  "distal-phalanx-of-index-finger": {
+   "name": "Distal phalanx of index finger",
+   "system": "skeletal",
+   "ids": [
+    "distal-phalanx-of-left-index-finger",
+    "distal-phalanx-of-right-index-finger"
+   ],
+   "made_of": [
+    "distal phalanx of index finger"
+   ]
+  },
+  "distal-phalanx-of-little-finger": {
+   "name": "Distal phalanx of little finger",
+   "system": "skeletal",
+   "ids": [
+    "distal-phalanx-of-left-little-finger",
+    "distal-phalanx-of-right-little-finger"
+   ],
+   "made_of": [
+    "distal phalanx of little finger"
+   ]
+  },
+  "distal-phalanx-of-little-toe": {
+   "name": "Distal phalanx of little toe",
+   "system": "skeletal",
+   "ids": [
+    "distal-phalanx-of-left-little-toe",
+    "distal-phalanx-of-right-little-toe"
+   ],
+   "made_of": [
+    "distal phalanx of little toe"
+   ]
+  },
+  "distal-phalanx-of-middle-finger": {
+   "name": "Distal phalanx of middle finger",
+   "system": "skeletal",
+   "ids": [
+    "distal-phalanx-of-left-middle-finger",
+    "distal-phalanx-of-right-middle-finger"
+   ],
+   "made_of": [
+    "distal phalanx of middle finger"
+   ]
+  },
+  "distal-phalanx-of-ring-finger": {
+   "name": "Distal phalanx of ring finger",
+   "system": "skeletal",
+   "ids": [
+    "distal-phalanx-of-left-ring-finger",
+    "distal-phalanx-of-right-ring-finger"
+   ],
+   "made_of": [
+    "distal phalanx of ring finger"
+   ]
+  },
+  "distal-phalanx-of-thumb": {
+   "name": "Distal phalanx of thumb",
+   "system": "skeletal",
+   "ids": [
+    "distal-phalanx-of-left-thumb",
+    "distal-phalanx-of-right-thumb"
+   ],
+   "made_of": [
+    "distal phalanx of thumb"
+   ]
+  },
+  "clavicle": {
+   "name": "Collarbone (clavicle)",
+   "system": "skeletal",
+   "ids": [
+    "left-clavicle",
+    "right-clavicle"
+   ],
+   "made_of": [
+    "clavicle"
+   ]
+  },
+  "first-metacarpal-bone": {
+   "name": "First metacarpal bone",
+   "system": "skeletal",
+   "ids": [
+    "left-first-metacarpal-bone",
+    "right-first-metacarpal-bone"
+   ],
+   "made_of": [
+    "first metacarpal bone"
+   ]
+  },
+  "first-metatarsal-bone": {
+   "name": "First metatarsal bone",
+   "system": "skeletal",
+   "ids": [
+    "left-first-metatarsal-bone",
+    "right-first-metatarsal-bone"
+   ],
+   "made_of": [
+    "first metatarsal bone"
+   ]
+  },
+  "second-metacarpal-bone": {
+   "name": "Second metacarpal bone",
+   "system": "skeletal",
+   "ids": [
+    "left-second-metacarpal-bone",
+    "right-second-metacarpal-bone"
+   ],
+   "made_of": [
+    "second metacarpal bone"
+   ]
+  },
+  "second-metatarsal-bone": {
+   "name": "Second metatarsal bone",
+   "system": "skeletal",
+   "ids": [
+    "left-second-metatarsal-bone",
+    "right-second-metatarsal-bone"
+   ],
+   "made_of": [
+    "second metatarsal bone"
+   ]
+  },
+  "third-metacarpal-bone": {
+   "name": "Third metacarpal bone",
+   "system": "skeletal",
+   "ids": [
+    "left-third-metacarpal-bone",
+    "right-third-metacarpal-bone"
+   ],
+   "made_of": [
+    "third metacarpal bone"
+   ]
+  },
+  "third-metatarsal-bone": {
+   "name": "Third metatarsal bone",
+   "system": "skeletal",
+   "ids": [
+    "left-third-metatarsal-bone",
+    "right-third-metatarsal-bone"
+   ],
+   "made_of": [
+    "third metatarsal bone"
+   ]
+  },
+  "fourth-metacarpal-bone": {
+   "name": "Fourth metacarpal bone",
+   "system": "skeletal",
+   "ids": [
+    "left-fourth-metacarpal-bone",
+    "right-fourth-metacarpal-bone"
+   ],
+   "made_of": [
+    "fourth metacarpal bone"
+   ]
+  },
+  "fourth-metatarsal-bone": {
+   "name": "Fourth metatarsal bone",
+   "system": "skeletal",
+   "ids": [
+    "left-fourth-metatarsal-bone",
+    "right-fourth-metatarsal-bone"
+   ],
+   "made_of": [
+    "fourth metatarsal bone"
+   ]
+  },
+  "fifth-metacarpal-bone": {
+   "name": "Fifth metacarpal bone",
+   "system": "skeletal",
+   "ids": [
+    "left-fifth-metacarpal-bone",
+    "right-fifth-metacarpal-bone"
+   ],
+   "made_of": [
+    "fifth metacarpal bone"
+   ]
+  },
+  "fifth-metatarsal-bone": {
+   "name": "Fifth metatarsal bone",
+   "system": "skeletal",
+   "ids": [
+    "left-fifth-metatarsal-bone",
+    "right-fifth-metatarsal-bone"
+   ],
+   "made_of": [
+    "fifth metatarsal bone"
+   ]
+  },
+  "calcaneus": {
+   "name": "Heel bone (calcaneus)",
+   "system": "skeletal",
+   "ids": [
+    "left-calcaneus",
+    "right-calcaneus"
+   ],
+   "made_of": [
+    "calcaneus"
+   ]
+  },
+  "capitate": {
+   "name": "Capitate",
+   "system": "skeletal",
+   "ids": [
+    "left-capitate",
+    "right-capitate"
+   ],
+   "made_of": [
+    "capitate"
+   ]
+  },
+  "cuboid-bone": {
+   "name": "Cuboid bone",
+   "system": "skeletal",
+   "ids": [
+    "left-cuboid-bone",
+    "right-cuboid-bone"
+   ],
+   "made_of": [
+    "cuboid bone"
+   ]
+  },
+  "femur": {
+   "name": "Thigh bone (femur)",
+   "system": "skeletal",
+   "ids": [
+    "left-femur",
+    "right-femur"
+   ],
+   "made_of": [
+    "femur"
+   ]
+  },
+  "fibula": {
+   "name": "Calf bone (fibula)",
+   "system": "skeletal",
+   "ids": [
+    "left-fibula",
+    "right-fibula"
+   ],
+   "made_of": [
+    "fibula"
+   ]
+  },
+  "hamate": {
+   "name": "Hamate",
+   "system": "skeletal",
+   "ids": [
+    "left-hamate",
+    "right-hamate"
+   ],
+   "made_of": [
+    "hamate"
+   ]
+  },
+  "humerus": {
+   "name": "Upper arm bone (humerus)",
+   "system": "skeletal",
+   "ids": [
+    "left-humerus",
+    "right-humerus"
+   ],
+   "made_of": [
+    "humerus"
+   ]
+  },
+  "intermediate-cuneiform-bone": {
+   "name": "Intermediate cuneiform bone",
+   "system": "skeletal",
+   "ids": [
+    "left-intermediate-cuneiform-bone",
+    "right-intermediate-cuneiform-bone"
+   ],
+   "made_of": [
+    "intermediate cuneiform bone"
+   ]
+  },
+  "foot-sesamoids": {
+   "name": "Sesamoid bones of the foot",
+   "system": "skeletal",
+   "ids": [
+    "left-foot-sesamoids",
+    "right-foot-sesamoids"
+   ],
+   "made_of": [
+    "sesamoid bone of foot"
+   ]
+  },
+  "lateral-cuneiform-bone": {
+   "name": "Lateral cuneiform bone",
+   "system": "skeletal",
+   "ids": [
+    "left-lateral-cuneiform-bone",
+    "right-lateral-cuneiform-bone"
+   ],
+   "made_of": [
+    "lateral cuneiform bone"
+   ]
+  },
+  "lunate": {
+   "name": "Lunate",
+   "system": "skeletal",
+   "ids": [
+    "left-lunate",
+    "right-lunate"
+   ],
+   "made_of": [
+    "lunate"
+   ]
+  },
+  "medial-cuneiform-bone": {
+   "name": "Medial cuneiform bone",
+   "system": "skeletal",
+   "ids": [
+    "left-medial-cuneiform-bone",
+    "right-medial-cuneiform-bone"
+   ],
+   "made_of": [
+    "medial cuneiform bone"
+   ]
+  },
+  "patella": {
+   "name": "Kneecap (patella)",
+   "system": "skeletal",
+   "ids": [
+    "left-patella",
+    "right-patella"
+   ],
+   "made_of": [
+    "patella"
+   ]
+  },
+  "pisiform": {
+   "name": "Pisiform",
+   "system": "skeletal",
+   "ids": [
+    "left-pisiform",
+    "right-pisiform"
+   ],
+   "made_of": [
+    "pisiform"
+   ]
+  },
+  "radius": {
+   "name": "Radius",
+   "system": "skeletal",
+   "ids": [
+    "left-radius",
+    "right-radius"
+   ],
+   "made_of": [
+    "radius"
+   ]
+  },
+  "scaphoid": {
+   "name": "Scaphoid",
+   "system": "skeletal",
+   "ids": [
+    "left-scaphoid",
+    "right-scaphoid"
+   ],
+   "made_of": [
+    "scaphoid"
+   ]
+  },
+  "scapula": {
+   "name": "Shoulder blade (scapula)",
+   "system": "skeletal",
+   "ids": [
+    "left-scapula",
+    "right-scapula"
+   ],
+   "made_of": [
+    "scapula"
+   ]
+  },
+  "talus": {
+   "name": "Ankle bone (talus)",
+   "system": "skeletal",
+   "ids": [
+    "left-talus",
+    "right-talus"
+   ],
+   "made_of": [
+    "talus"
+   ]
+  },
+  "tibia": {
+   "name": "Shin bone (tibia)",
+   "system": "skeletal",
+   "ids": [
+    "left-tibia",
+    "right-tibia"
+   ],
+   "made_of": [
+    "tibia"
+   ]
+  },
+  "trapezium": {
+   "name": "Trapezium",
+   "system": "skeletal",
+   "ids": [
+    "left-trapezium",
+    "right-trapezium"
+   ],
+   "made_of": [
+    "trapezium"
+   ]
+  },
+  "trapezoid": {
+   "name": "Trapezoid",
+   "system": "skeletal",
+   "ids": [
+    "left-trapezoid",
+    "right-trapezoid"
+   ],
+   "made_of": [
+    "trapezoid"
+   ]
+  },
+  "triquetral": {
+   "name": "Triquetral",
+   "system": "skeletal",
+   "ids": [
+    "left-triquetral",
+    "right-triquetral"
+   ],
+   "made_of": [
+    "triquetral"
+   ]
+  },
+  "ulna": {
+   "name": "Ulna",
+   "system": "skeletal",
+   "ids": [
+    "left-ulna",
+    "right-ulna"
+   ],
+   "made_of": [
+    "ulna"
+   ]
+  },
+  "middle-phalanx-of-ring-finger": {
+   "name": "Middle phalanx of ring finger",
+   "system": "skeletal",
+   "ids": [
+    "middle-phalanx-of-left-ring-finger",
+    "middle-phalanx-of-right-ring-finger"
+   ],
+   "made_of": [
+    "middle phalanx of ring finger"
+   ]
+  },
+  "middle-phalanx-of-second-toe": {
+   "name": "Middle phalanx of second toe",
+   "system": "skeletal",
+   "ids": [
+    "middle-phalanx-of-left-second-toe",
+    "middle-phalanx-of-right-second-toe"
+   ],
+   "made_of": [
+    "middle phalanx of second toe"
+   ]
+  },
+  "middle-phalanx-of-third-toe": {
+   "name": "Middle phalanx of third toe",
+   "system": "skeletal",
+   "ids": [
+    "middle-phalanx-of-left-third-toe",
+    "middle-phalanx-of-right-third-toe"
+   ],
+   "made_of": [
+    "middle phalanx of third toe"
+   ]
+  },
+  "middle-phalanx-of-fourth-toe": {
+   "name": "Middle phalanx of fourth toe",
+   "system": "skeletal",
+   "ids": [
+    "middle-phalanx-of-left-fourth-toe",
+    "middle-phalanx-of-right-fourth-toe"
+   ],
+   "made_of": [
+    "middle phalanx of fourth toe"
+   ]
+  },
+  "middle-phalanx-of-index-finger": {
+   "name": "Middle phalanx of index finger",
+   "system": "skeletal",
+   "ids": [
+    "middle-phalanx-of-left-index-finger",
+    "middle-phalanx-of-right-index-finger"
+   ],
+   "made_of": [
+    "middle phalanx of index finger"
+   ]
+  },
+  "middle-phalanx-of-little-finger": {
+   "name": "Middle phalanx of little finger",
+   "system": "skeletal",
+   "ids": [
+    "middle-phalanx-of-left-little-finger",
+    "middle-phalanx-of-right-little-finger"
+   ],
+   "made_of": [
+    "middle phalanx of little finger"
+   ]
+  },
+  "middle-phalanx-of-little-toe": {
+   "name": "Middle phalanx of little toe",
+   "system": "skeletal",
+   "ids": [
+    "middle-phalanx-of-left-little-toe",
+    "middle-phalanx-of-right-little-toe"
+   ],
+   "made_of": [
+    "middle phalanx of little toe"
+   ]
+  },
+  "middle-phalanx-of-middle-finger": {
+   "name": "Middle phalanx of middle finger",
+   "system": "skeletal",
+   "ids": [
+    "middle-phalanx-of-left-middle-finger",
+    "middle-phalanx-of-right-middle-finger"
+   ],
+   "made_of": [
+    "middle phalanx of middle finger"
+   ]
+  },
+  "navicular-bone-of-foot": {
+   "name": "Navicular bone of foot",
+   "system": "skeletal",
+   "ids": [
+    "navicular-bone-of-left-foot",
+    "navicular-bone-of-right-foot"
+   ],
+   "made_of": [
+    "navicular bone of foot"
+   ]
+  },
+  "proximal-phalanx-of-big-toe": {
+   "name": "Proximal phalanx of big toe",
+   "system": "skeletal",
+   "ids": [
+    "proximal-phalanx-of-right-big-toe",
+    "proximal-phalanx-of-left-big-toe"
+   ],
+   "made_of": [
+    "proximal phalanx of big toe"
+   ]
+  },
+  "proximal-phalanx-of-third-toe": {
+   "name": "Proximal phalanx of third toe",
+   "system": "skeletal",
+   "ids": [
+    "proximal-phalanx-of-left-third-toe",
+    "proximal-phalanx-of-right-third-toe"
+   ],
+   "made_of": [
+    "proximal phalanx of third toe"
+   ]
+  },
+  "proximal-phalanx-of-fourth-toe": {
+   "name": "Proximal phalanx of fourth toe",
+   "system": "skeletal",
+   "ids": [
+    "proximal-phalanx-of-left-fourth-toe",
+    "proximal-phalanx-of-right-fourth-toe"
+   ],
+   "made_of": [
+    "proximal phalanx of fourth toe"
+   ]
+  },
+  "proximal-phalanx-of-index-finger": {
+   "name": "Proximal phalanx of index finger",
+   "system": "skeletal",
+   "ids": [
+    "proximal-phalanx-of-left-index-finger",
+    "proximal-phalanx-of-right-index-finger"
+   ],
+   "made_of": [
+    "proximal phalanx of index finger"
+   ]
+  },
+  "proximal-phalanx-of-little-finger": {
+   "name": "Proximal phalanx of little finger",
+   "system": "skeletal",
+   "ids": [
+    "proximal-phalanx-of-left-little-finger",
+    "proximal-phalanx-of-right-little-finger"
+   ],
+   "made_of": [
+    "proximal phalanx of little finger"
+   ]
+  },
+  "proximal-phalanx-of-little-toe": {
+   "name": "Proximal phalanx of little toe",
+   "system": "skeletal",
+   "ids": [
+    "proximal-phalanx-of-left-little-toe",
+    "proximal-phalanx-of-right-little-toe"
+   ],
+   "made_of": [
+    "proximal phalanx of little toe"
+   ]
+  },
+  "proximal-phalanx-of-middle-finger": {
+   "name": "Proximal phalanx of middle finger",
+   "system": "skeletal",
+   "ids": [
+    "proximal-phalanx-of-left-middle-finger",
+    "proximal-phalanx-of-right-middle-finger"
+   ],
+   "made_of": [
+    "proximal phalanx of middle finger"
+   ]
+  },
+  "proximal-phalanx-of-ring-finger": {
+   "name": "Proximal phalanx of ring finger",
+   "system": "skeletal",
+   "ids": [
+    "proximal-phalanx-of-left-ring-finger",
+    "proximal-phalanx-of-right-ring-finger"
+   ],
+   "made_of": [
+    "proximal phalanx of ring finger"
+   ]
+  },
+  "proximal-phalanx-of-thumb": {
+   "name": "Proximal phalanx of thumb",
+   "system": "skeletal",
+   "ids": [
+    "proximal-phalanx-of-left-thumb",
+    "proximal-phalanx-of-right-thumb"
+   ],
+   "made_of": [
+    "proximal phalanx of thumb"
+   ]
+  },
+  "proximal-phalanx-of-second-toe": {
+   "name": "Proximal phalanx of second toe",
+   "system": "skeletal",
+   "ids": [
+    "proximal-phalanx-of-right-second-toe",
+    "proximal-phalanx-of-left-second-toe"
+   ],
+   "made_of": [
+    "proximal phalanx of second toe"
+   ]
+  }
+ },
+ "muscles-more": {
+  "thoracolumbar-fascia": {
+   "name": "Thoracolumbar fascia",
+   "system": "muscular",
+   "ids": [
+    "thoracolumbar-fascia"
+   ],
+   "made_of": [
+    "Thoracolumbar fascia: It follows this body's own back muscles and spines, but its outline and even thickness come from descriptions, and only the outer of its layers is modelled."
+   ]
+  },
+  "latissimus-dorsi": {
+   "name": "Latissimus dorsi",
+   "system": "muscular",
+   "ids": [
+    "left-latissimus-dorsi",
+    "right-latissimus-dorsi"
+   ],
+   "made_of": [
+    "Left latissimus dorsi: Laid from its published attachments onto these bones; it is thinner than measured in living people, and its slips from the lowest ribs are left out.",
+    "Right latissimus dorsi: Laid from its published attachments onto these bones; it is thinner than measured in living people, and its slips from the lowest ribs are left out."
+   ]
+  },
+  "rectus-abdominis": {
+   "name": "Rectus abdominis",
+   "system": "muscular",
+   "ids": [
+    "left-rectus-abdominis",
+    "right-rectus-abdominis"
+   ],
+   "made_of": [
+    "Left rectus abdominis: Its front keeps the bellies and furrows sculpted in the original body; its thickness, back and ends are modelled from descriptions, and the sheath in front of it is left out.",
+    "Right rectus abdominis: Its front keeps the bellies and furrows sculpted in the original body; its thickness, back and ends are modelled from descriptions, and the sheath in front of it is left out."
+   ]
+  },
+  "internal-oblique": {
+   "name": "Internal oblique",
+   "system": "muscular",
+   "ids": [
+    "left-internal-oblique",
+    "right-internal-oblique"
+   ],
+   "made_of": [
+    "Left internal oblique: A plain sheet at the published attachments, about a third of its measured thickness, because the original body leaves little room between the external oblique and the bowel.",
+    "Right internal oblique: A plain sheet at the published attachments, about a third of its measured thickness, because the original body leaves little room between the external oblique and the bowel."
+   ]
+  },
+  "transversus-abdominis": {
+   "name": "Transversus abdominis",
+   "system": "muscular",
+   "ids": [
+    "left-transversus-abdominis",
+    "right-transversus-abdominis"
+   ],
+   "made_of": [
+    "Left transversus abdominis: A plain sheet at the published attachments, thinner than measured, and it overlaps the colon, which lies against the belly wall in the original body.",
+    "Right transversus abdominis: A plain sheet at the published attachments, thinner than measured, and it overlaps the colon, which lies against the belly wall in the original body."
+   ]
+  },
+  "quadratus-lumborum": {
+   "name": "Quadratus lumborum",
+   "system": "muscular",
+   "ids": [
+    "left-quadratus-lumborum",
+    "right-quadratus-lumborum"
+   ],
+   "made_of": [
+    "Left quadratus lumborum: A plain slab at the published attachments; no published thickness was found, so it fills the space between its neighbours.",
+    "Right quadratus lumborum: A plain slab at the published attachments; no published thickness was found, so it fills the space between its neighbours."
+   ]
+  },
+  "masseter": {
+   "name": "Masseter",
+   "system": "muscular",
+   "ids": [
+    "left-masseter",
+    "right-masseter"
+   ],
+   "made_of": [
+    "Left masseter: Laid from its published attachments onto this skull; the thickness fits the measured range, but its volume (13 cm³) is below the published averages.",
+    "Right masseter: Laid from its published attachments onto this skull; the thickness fits the measured range, but its volume (13 cm³) is below the published averages."
+   ]
+  },
+  "temporalis": {
+   "name": "Temporalis",
+   "system": "muscular",
+   "ids": [
+    "left-temporalis",
+    "right-temporalis"
+   ],
+   "made_of": [
+    "Left temporalis: It fills the space between this skull and its skin; the upper edge was placed on the temporal line by eye, and the fascia over it is left out.",
+    "Right temporalis: It fills the space between this skull and its skin; the upper edge was placed on the temporal line by eye, and the fascia over it is left out."
+   ]
+  },
+  "lateral-pterygoid": {
+   "name": "Lateral pterygoid",
+   "system": "muscular",
+   "ids": [
+    "left-lateral-pterygoid",
+    "right-lateral-pterygoid"
+   ],
+   "made_of": [
+    "Left lateral pterygoid: Its two heads are one piece with a furrow between them, at about half the published volume, which is the space the original shapes leave.",
+    "Right lateral pterygoid: Its two heads are one piece with a furrow between them, at about half the published volume, which is the space the original shapes leave."
+   ]
+  },
+  "medial-pterygoid": {
+   "name": "Medial pterygoid",
+   "system": "muscular",
+   "ids": [
+    "left-medial-pterygoid",
+    "right-medial-pterygoid"
+   ],
+   "made_of": [
+    "Left medial pterygoid: At less than a third of the published volume, because the throat muscles and the jaw of the original body leave it only a narrow gap.",
+    "Right medial pterygoid: At less than a third of the published volume, because the throat muscles and the jaw of the original body leave it only a narrow gap."
+   ]
+  },
+  "epicranial-aponeurosis": {
+   "name": "Epicranial aponeurosis",
+   "system": "muscular",
+   "ids": [
+    "epicranial-aponeurosis"
+   ],
+   "made_of": [
+    "Epicranial aponeurosis: Its edges over the temples and its even thickness of 0.8 mm are a judgement, as no measurements were found."
+   ]
+  },
+  "frontal-belly-of-occipitofrontalis": {
+   "name": "Frontal belly of occipitofrontalis",
+   "system": "muscular",
+   "ids": [
+    "left-frontal-belly-of-occipitofrontalis",
+    "right-frontal-belly-of-occipitofrontalis"
+   ],
+   "made_of": [
+    "Left frontal belly of occipitofrontalis: Drawn about 0.7 mm thick, twice the measured value, so that it can be seen; its outline comes from descriptions.",
+    "Right frontal belly of occipitofrontalis: Drawn about 0.7 mm thick, twice the measured value, so that it can be seen; its outline comes from descriptions."
+   ]
+  },
+  "occipital-belly-of-occipitofrontalis": {
+   "name": "Occipital belly of occipitofrontalis",
+   "system": "muscular",
+   "ids": [
+    "left-occipital-belly-of-occipitofrontalis",
+    "right-occipital-belly-of-occipitofrontalis"
+   ],
+   "made_of": [
+    "Left occipital belly of occipitofrontalis: Its size and place follow published averages; its thickness of about 1 mm is a judgement, as no measurement was found.",
+    "Right occipital belly of occipitofrontalis: Its size and place follow published averages; its thickness of about 1 mm is a judgement, as no measurement was found."
+   ]
+  },
+  "orbicularis-oculi": {
+   "name": "Orbicularis oculi",
+   "system": "muscular",
+   "ids": [
+    "left-orbicularis-oculi",
+    "right-orbicularis-oculi"
+   ],
+   "made_of": [
+    "Left orbicularis oculi: Seated between this skull and its skin; the fibres at the edges of the lids are left out, as the stiff plates of the lids already touch the skin here.",
+    "Right orbicularis oculi: Seated between this skull and its skin; the fibres at the edges of the lids are left out, as the stiff plates of the lids already touch the skin here."
+   ]
+  },
+  "orbicularis-oris": {
+   "name": "Orbicularis oris",
+   "system": "muscular",
+   "ids": [
+    "orbicularis-oris"
+   ],
+   "made_of": [
+    "Orbicularis oris: Drawn as one even ring; its layers, and the fibres it shares with the muscles that run into it, are not shown."
+   ]
+  },
+  "buccinator": {
+   "name": "Buccinator",
+   "system": "muscular",
+   "ids": [
+    "left-buccinator",
+    "right-buccinator"
+   ],
+   "made_of": [
+    "Left buccinator: Laid between this body's gums, jaw and mouth; its thickness of about 2 mm is a judgement, as no measurement was found.",
+    "Right buccinator: Laid between this body's gums, jaw and mouth; its thickness of about 2 mm is a judgement, as no measurement was found."
+   ]
+  },
+  "levator-labii-superioris": {
+   "name": "Levator labii superioris",
+   "system": "muscular",
+   "ids": [
+    "left-levator-labii-superioris",
+    "right-levator-labii-superioris"
+   ],
+   "made_of": [
+    "Left levator labii superioris: Its ends were placed on this face, which makes it longer (36 mm) than the published average.",
+    "Right levator labii superioris: Its ends were placed on this face, which makes it longer (36 mm) than the published average."
+   ]
+  },
+  "zygomaticus-minor": {
+   "name": "Zygomaticus minor",
+   "system": "muscular",
+   "ids": [
+    "left-zygomaticus-minor",
+    "right-zygomaticus-minor"
+   ],
+   "made_of": [
+    "Left zygomaticus minor: Its course comes from descriptions; its width and thickness are a judgement.",
+    "Right zygomaticus minor: Its course comes from descriptions; its width and thickness are a judgement."
+   ]
+  },
+  "zygomaticus-major": {
+   "name": "Zygomaticus major",
+   "system": "muscular",
+   "ids": [
+    "left-zygomaticus-major",
+    "right-zygomaticus-major"
+   ],
+   "made_of": [
+    "Left zygomaticus major: Its ends were placed on this face, which makes it longer (52 mm) than the published average; its origin sits a few millimetres higher than published.",
+    "Right zygomaticus major: Its ends were placed on this face, which makes it longer (52 mm) than the published average; its origin sits a few millimetres higher than published."
+   ]
+  },
+  "depressor-anguli-oris": {
+   "name": "Depressor anguli oris",
+   "system": "muscular",
+   "ids": [
+    "left-depressor-anguli-oris",
+    "right-depressor-anguli-oris"
+   ],
+   "made_of": [
+    "Left depressor anguli oris: Its origin is drawn 33 mm wide, a little narrower than measured, and passes through the upper edge of this body's platysma, with which it blends in life.",
+    "Right depressor anguli oris: Its origin is drawn 33 mm wide, a little narrower than measured, and passes through the upper edge of this body's platysma, with which it blends in life."
+   ]
+  },
+  "mentalis": {
+   "name": "Mentalis",
+   "system": "muscular",
+   "ids": [
+    "left-mentalis",
+    "right-mentalis"
+   ],
+   "made_of": [
+    "Left mentalis: It stops about 7 mm short of the skin, because the fine slips that cross the fat of the chin are not drawn.",
+    "Right mentalis: It stops about 7 mm short of the skin, because the fine slips that cross the fat of the chin are not drawn."
+   ]
+  },
+  "palmaris-longus": {
+   "name": "Palmaris longus",
+   "system": "muscular",
+   "ids": [
+    "left-palmaris-longus",
+    "right-palmaris-longus"
+   ],
+   "made_of": [
+    "palmaris longus: the slender muscle of the forearm with its long tendon"
+   ]
+  }
+ },
+ "nerves": {
+  "spinal-cord": {
+   "name": "Spinal cord",
+   "system": "nervous",
+   "ids": [
+    "spinal-cord"
+   ],
+   "made_of": [
+    "Spinal cord: Its widths are published averages for each segment and its course follows the canal of these vertebrae; it was made to end at the first lumbar vertebra, the commonest place."
+   ]
+  },
+  "cauda-equina": {
+   "name": "Cauda equina",
+   "system": "nervous",
+   "ids": [
+    "cauda-equina"
+   ],
+   "made_of": [
+    "Cauda equina: Each root is drawn as one smooth strand in a chosen place inside the canal; in life a root is a bundle of finer threads."
+   ]
+  },
+  "cervical-spinal-nerves": {
+   "name": "Cervical spinal nerves",
+   "system": "nervous",
+   "ids": [
+    "left-cervical-spinal-nerves",
+    "right-cervical-spinal-nerves"
+   ],
+   "made_of": [
+    "Left cervical spinal nerves: They leave through the gaps between these vertebrae; only the fifth to seventh have published widths, and the others were chosen to match.",
+    "Right cervical spinal nerves: They leave through the gaps between these vertebrae; only the fifth to seventh have published widths, and the others were chosen to match."
+   ]
+  },
+  "thoracic-spinal-nerves": {
+   "name": "Thoracic spinal nerves",
+   "system": "nervous",
+   "ids": [
+    "left-thoracic-spinal-nerves",
+    "right-thoracic-spinal-nerves"
+   ],
+   "made_of": [
+    "Left thoracic spinal nerves: They leave through the gaps between these vertebrae; no published width was found for them so close to the spine, so it was chosen.",
+    "Right thoracic spinal nerves: They leave through the gaps between these vertebrae; no published width was found for them so close to the spine, so it was chosen."
+   ]
+  },
+  "lumbar-spinal-nerves": {
+   "name": "Lumbar spinal nerves",
+   "system": "nervous",
+   "ids": [
+    "left-lumbar-spinal-nerves",
+    "right-lumbar-spinal-nerves"
+   ],
+   "made_of": [
+    "Left lumbar spinal nerves: Their swellings have published widths and sit in the gaps between these vertebrae; the branches to the back are only short stumps.",
+    "Right lumbar spinal nerves: Their swellings have published widths and sit in the gaps between these vertebrae; the branches to the back are only short stumps."
+   ]
+  },
+  "sacral-spinal-nerves": {
+   "name": "Sacral and coccygeal nerves",
+   "system": "nervous",
+   "ids": [
+    "left-sacral-spinal-nerves",
+    "right-sacral-spinal-nerves"
+   ],
+   "made_of": [
+    "Left sacral and coccygeal nerves: This sacrum has no hollow canal, so the nerves pass through its solid bone to reach its holes; the widths below the second nerve were chosen.",
+    "Right sacral and coccygeal nerves: This sacrum has no hollow canal, so the nerves pass through its solid bone to reach its holes; the widths below the second nerve were chosen."
+   ]
+  },
+  "cervical-plexus": {
+   "name": "Cervical plexus",
+   "system": "nervous",
+   "ids": [
+    "left-cervical-plexus",
+    "right-cervical-plexus"
+   ],
+   "made_of": [
+    "Left cervical plexus: Its loops and skin branches follow descriptions and the muscles of this neck; the widths were chosen, and the branches to the neck muscles are left out.",
+    "Right cervical plexus: Its loops and skin branches follow descriptions and the muscles of this neck; the widths were chosen, and the branches to the neck muscles are left out."
+   ]
+  },
+  "phrenic-nerve": {
+   "name": "Phrenic nerve",
+   "system": "nervous",
+   "ids": [
+    "left-phrenic-nerve",
+    "right-phrenic-nerve"
+   ],
+   "made_of": [
+    "Left phrenic nerve: It was laid between this body's own vessels, heart and diaphragm after published descriptions, and comes out a few centimetres shorter than the published average.",
+    "Right phrenic nerve: It was laid between this body's own vessels, heart and diaphragm after published descriptions, and comes out a few centimetres shorter than the published average."
+   ]
+  },
+  "brachial-plexus": {
+   "name": "Brachial plexus",
+   "system": "nervous",
+   "ids": [
+    "left-brachial-plexus",
+    "right-brachial-plexus"
+   ],
+   "made_of": [
+    "Left brachial plexus: The common pattern, with the nerves to the shoulder blade, the side of the chest and the skin of the inner forearm; the widths of its trunks and cords were chosen, and smaller branches are left out.",
+    "Right brachial plexus: The common pattern, with the nerves to the shoulder blade, the side of the chest and the skin of the inner forearm; the widths of its trunks and cords were chosen, and smaller branches are left out."
+   ]
+  },
+  "musculocutaneous-nerve": {
+   "name": "Musculocutaneous nerve",
+   "system": "nervous",
+   "ids": [
+    "left-musculocutaneous-nerve",
+    "right-musculocutaneous-nerve"
+   ],
+   "made_of": [
+    "Left musculocutaneous nerve: Laid through these muscles and under the skin of this forearm after published descriptions; its finer branches are left out.",
+    "Right musculocutaneous nerve: Laid through these muscles and under the skin of this forearm after published descriptions; its finer branches are left out."
+   ]
+  },
+  "axillary-nerve": {
+   "name": "Axillary nerve",
+   "system": "nervous",
+   "ids": [
+    "left-axillary-nerve",
+    "right-axillary-nerve"
+   ],
+   "made_of": [
+    "Left axillary nerve: It follows this body's own artery round the bone and so lies about 1 cm nearer to the tip of the shoulder than the published average.",
+    "Right axillary nerve: It follows this body's own artery round the bone and so lies about 1 cm nearer to the tip of the shoulder than the published average."
+   ]
+  },
+  "radial-nerve": {
+   "name": "Radial nerve",
+   "system": "nervous",
+   "ids": [
+    "left-radial-nerve",
+    "right-radial-nerve"
+   ],
+   "made_of": [
+    "Left radial nerve: It follows this body's own artery behind the upper arm bone and so crosses that bone a little lower than the published average.",
+    "Right radial nerve: It follows this body's own artery behind the upper arm bone and so crosses that bone a little lower than the published average."
+   ]
+  },
+  "median-nerve": {
+   "name": "Median nerve",
+   "system": "nervous",
+   "ids": [
+    "left-median-nerve",
+    "right-median-nerve"
+   ],
+   "made_of": [
+    "Left median nerve: It follows this body's arteries and passes under the band of this wrist; most of its branches to single muscles are left out.",
+    "Right median nerve: It follows this body's arteries and passes under the band of this wrist; most of its branches to single muscles are left out."
+   ]
+  },
+  "ulnar-nerve": {
+   "name": "Ulnar nerve",
+   "system": "nervous",
+   "ids": [
+    "left-ulnar-nerve",
+    "right-ulnar-nerve"
+   ],
+   "made_of": [
+    "Left ulnar nerve: It follows this body's vessels and passes behind the inner bump of this elbow; its branches to the forearm muscles are left out.",
+    "Right ulnar nerve: It follows this body's vessels and passes behind the inner bump of this elbow; its branches to the forearm muscles are left out."
+   ]
+  },
+  "intercostal-nerves": {
+   "name": "Intercostal and subcostal nerves",
+   "system": "nervous",
+   "ids": [
+    "left-intercostal-nerves",
+    "right-intercostal-nerves"
+   ],
+   "made_of": [
+    "Left intercostal and subcostal nerves: Each was placed below this body's artery or, where there is none, below its rib; how high each one ends in front was spread evenly between two published levels.",
+    "Right intercostal and subcostal nerves: Each was placed below this body's artery or, where there is none, below its rib; how high each one ends in front was spread evenly between two published levels."
+   ]
+  },
+  "lumbar-plexus": {
+   "name": "Lumbar plexus",
+   "system": "nervous",
+   "ids": [
+    "left-lumbar-plexus",
+    "right-lumbar-plexus"
+   ],
+   "made_of": [
+    "Left lumbar plexus: Shown with the nerves to the lower belly wall and groin and laid inside this body's psoas muscle at published depths; the pattern differs between people, and most widths were chosen.",
+    "Right lumbar plexus: Shown with the nerves to the lower belly wall and groin and laid inside this body's psoas muscle at published depths; the pattern differs between people, and most widths were chosen."
+   ]
+  },
+  "femoral-nerve": {
+   "name": "Femoral nerve",
+   "system": "nervous",
+   "ids": [
+    "left-femoral-nerve",
+    "right-femoral-nerve"
+   ],
+   "made_of": [
+    "Left femoral nerve: Shown with the saphenous nerve, its long skin branch to the ankle; it follows this body's artery, and its many branches to the thigh muscles are reduced to three.",
+    "Right femoral nerve: Shown with the saphenous nerve, its long skin branch to the ankle; it follows this body's artery, and its many branches to the thigh muscles are reduced to three."
+   ]
+  },
+  "obturator-nerve": {
+   "name": "Obturator nerve",
+   "system": "nervous",
+   "ids": [
+    "left-obturator-nerve",
+    "right-obturator-nerve"
+   ],
+   "made_of": [
+    "Left obturator nerve: Laid from published landmarks between the inner thigh muscles of this body; no published width was found, so it was chosen.",
+    "Right obturator nerve: Laid from published landmarks between the inner thigh muscles of this body; no published width was found, so it was chosen."
+   ]
+  },
+  "lateral-femoral-cutaneous-nerve": {
+   "name": "Lateral femoral cutaneous nerve",
+   "system": "nervous",
+   "ids": [
+    "left-lateral-femoral-cutaneous-nerve",
+    "right-lateral-femoral-cutaneous-nerve"
+   ],
+   "made_of": [
+    "Left lateral femoral cutaneous nerve: Laid from published landmarks under the skin of this thigh; where it passes the hip bone differs a good deal between people.",
+    "Right lateral femoral cutaneous nerve: Laid from published landmarks under the skin of this thigh; where it passes the hip bone differs a good deal between people."
+   ]
+  },
+  "sacral-plexus": {
+   "name": "Sacral plexus",
+   "system": "nervous",
+   "ids": [
+    "left-sacral-plexus",
+    "right-sacral-plexus"
+   ],
+   "made_of": [
+    "Left sacral plexus: Shown with the nerves to the buttock and the skin nerve down the back of the thigh; it presses up to 2 mm into a vein that lies close to the bone here, and most widths were chosen.",
+    "Right sacral plexus: Shown with the nerves to the buttock and the skin nerve down the back of the thigh; it presses up to 2 mm into a vein that lies close to the bone here, and most widths were chosen."
+   ]
+  },
+  "sciatic-nerve": {
+   "name": "Sciatic nerve",
+   "system": "nervous",
+   "ids": [
+    "left-sciatic-nerve",
+    "right-sciatic-nerve"
+   ],
+   "made_of": [
+    "Left sciatic nerve: The common course, laid below this piriformis muscle and down the back of the thigh; in about one leg in ten it leaves the pelvis in another pattern.",
+    "Right sciatic nerve: The common course, laid below this piriformis muscle and down the back of the thigh; in about one leg in ten it leaves the pelvis in another pattern."
+   ]
+  },
+  "tibial-nerve": {
+   "name": "Tibial nerve",
+   "system": "nervous",
+   "ids": [
+    "left-tibial-nerve",
+    "right-tibial-nerve"
+   ],
+   "made_of": [
+    "Left tibial nerve: Shown with the two nerves of the sole and their toe branches; it follows this body's vessels, and below the knee it cuts through the edge of the soleus muscle, which has an arch for it in life.",
+    "Right tibial nerve: Shown with the two nerves of the sole and their toe branches; it follows this body's vessels, and below the knee it cuts through the edge of the soleus muscle, which has an arch for it in life."
+   ]
+  },
+  "common-fibular-nerve": {
+   "name": "Common fibular nerve",
+   "system": "nervous",
+   "ids": [
+    "left-common-fibular-nerve",
+    "right-common-fibular-nerve"
+   ],
+   "made_of": [
+    "Left common fibular nerve: Shown with its deep and superficial branches and laid round the neck of this fibula after published landmarks; the branches on the foot show the common pattern, which differs between people.",
+    "Right common fibular nerve: Shown with its deep and superficial branches and laid round the neck of this fibula after published landmarks; the branches on the foot show the common pattern, which differs between people."
+   ]
+  },
+  "sural-nerve": {
+   "name": "Sural nerve",
+   "system": "nervous",
+   "ids": [
+    "left-sural-nerve",
+    "right-sural-nerve"
+   ],
+   "made_of": [
+    "Left sural nerve: It runs beside this body's small saphenous vein; where its two roots meet differs between people.",
+    "Right sural nerve: It runs beside this body's small saphenous vein; where its two roots meet differs between people."
+   ]
+  },
+  "pudendal-nerve": {
+   "name": "Pudendal nerve",
+   "system": "nervous",
+   "ids": [
+    "left-pudendal-nerve",
+    "right-pudendal-nerve"
+   ],
+   "made_of": [
+    "Left pudendal nerve: Laid round the spine of this hip bone after descriptions; only its last stretch follows an artery that this body has.",
+    "Right pudendal nerve: Laid round the spine of this hip bone after descriptions; only its last stretch follows an artery that this body has."
+   ]
+  },
+  "facial-nerve": {
+   "name": "Facial nerve",
+   "system": "nervous",
+   "ids": [
+    "left-facial-nerve",
+    "right-facial-nerve"
+   ],
+   "made_of": [
+    "Left facial nerve: Laid from published landmarks and under the skin of this face; its branches show one common pattern, and they differ from person to person.",
+    "Right facial nerve: Laid from published landmarks and under the skin of this face; its branches show one common pattern, and they differ from person to person."
+   ]
+  },
+  "trigeminal-nerve": {
+   "name": "Trigeminal nerve",
+   "system": "nervous",
+   "ids": [
+    "left-trigeminal-nerve",
+    "right-trigeminal-nerve"
+   ],
+   "made_of": [
+    "Left trigeminal nerve: Its second and third divisions were laid through the holes and canals of this skull; the first is the body's own nerve in the eye socket, and the branches to chewing muscles and upper teeth are left out.",
+    "Right trigeminal nerve: Its second and third divisions were laid through the holes and canals of this skull; the first is the body's own nerve in the eye socket, and the branches to chewing muscles and upper teeth are left out."
+   ]
+  },
+  "vagus-nerve": {
+   "name": "Vagus nerve",
+   "system": "nervous",
+   "ids": [
+    "left-vagus-nerve",
+    "right-vagus-nerve"
+   ],
+   "made_of": [
+    "Left vagus nerve: It follows this body's neck vessels, gullet and stomach, with a gap bridged high in the neck where those vessels are missing; the small branches to throat, heart and lungs are left out.",
+    "Right vagus nerve: It follows this body's neck vessels, gullet and stomach, with a gap bridged high in the neck where those vessels are missing; the small branches to throat, heart and lungs are left out."
+   ]
+  },
+  "accessory-nerve": {
+   "name": "Accessory nerve",
+   "system": "nervous",
+   "ids": [
+    "left-accessory-nerve",
+    "right-accessory-nerve"
+   ],
+   "made_of": [
+    "Left accessory nerve: Laid from published landmarks down the side of this neck; its width was set between two published values that disagree.",
+    "Right accessory nerve: Laid from published landmarks down the side of this neck; its width was set between two published values that disagree."
+   ]
+  },
+  "greater-occipital-nerve": {
+   "name": "Greater occipital nerve",
+   "system": "nervous",
+   "ids": [
+    "left-greater-occipital-nerve",
+    "right-greater-occipital-nerve"
+   ],
+   "made_of": [
+    "Left greater occipital nerve: Laid through these neck muscles to the place where doctors look for it; its spread over the scalp is a common pattern.",
+    "Right greater occipital nerve: Laid through these neck muscles to the place where doctors look for it; its spread over the scalp is a common pattern."
+   ]
+  },
+  "sympathetic-trunk": {
+   "name": "Sympathetic trunk",
+   "system": "nervous",
+   "ids": [
+    "left-sympathetic-trunk",
+    "right-sympathetic-trunk"
+   ],
+   "made_of": [
+    "Left sympathetic trunk: Laid along these ribs and vertebrae; the number and size of its swellings differ between people, and most sizes here were chosen.",
+    "Right sympathetic trunk: Laid along these ribs and vertebrae; the number and size of its swellings differ between people, and most sizes here were chosen."
+   ]
+  }
+ },
+ "lymph-glands": {
+  "thyroid-gland": {
+   "name": "Thyroid gland",
+   "system": "endocrine",
+   "ids": [
+    "thyroid-gland"
+   ],
+   "made_of": [
+    "Thyroid gland: Drawn from published size and position into the room this body leaves for it, not copied from a scan, so its exact outline is a guess and it is a little larger than average."
+   ]
+  },
+  "parotid-gland": {
+   "name": "Parotid gland",
+   "system": "digestive",
+   "ids": [
+    "left-parotid-gland",
+    "right-parotid-gland"
+   ],
+   "made_of": [
+    "Left parotid gland: Drawn from published size and position into the room this body leaves for it, not copied from a scan, and smaller than average because there is little of that room between the jaw, the ear and the neck muscle.",
+    "Right parotid gland: Drawn from published size and position into the room this body leaves for it, not copied from a scan, and smaller than average because there is little of that room between the jaw, the ear and the neck muscle."
+   ]
+  },
+  "palatine-tonsil": {
+   "name": "Palatine tonsil",
+   "system": "lymphatic",
+   "ids": [
+    "left-palatine-tonsil",
+    "right-palatine-tonsil"
+   ],
+   "made_of": [
+    "Left palatine tonsil: Drawn from published size and position into the room this body leaves for it, not copied from a scan, so its exact outline and its pits are a guess.",
+    "Right palatine tonsil: Drawn from published size and position into the room this body leaves for it, not copied from a scan, so its exact outline and its pits are a guess."
+   ]
+  },
+  "thoracic-duct": {
+   "name": "Thoracic duct",
+   "system": "lymphatic",
+   "ids": [
+    "thoracic-duct"
+   ],
+   "made_of": [
+    "Thoracic duct: Laid along the published course between this body's own vessels and spine, with its many side branches reduced to the six main trunks."
+   ]
+  },
+  "lymphatic-duct": {
+   "name": "Lymphatic duct",
+   "system": "lymphatic",
+   "ids": [
+    "right-lymphatic-duct"
+   ],
+   "made_of": [
+    "Right lymphatic duct: Drawn from published descriptions as one short duct with three trunks, although these trunks often open into the veins separately."
+   ]
+  },
+  "aortic-lymph-nodes": {
+   "name": "Lymph nodes along the aorta",
+   "system": "lymphatic",
+   "ids": [
+    "aortic-lymph-nodes"
+   ],
+   "made_of": [
+    "Lymph nodes along the aorta: The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan."
+   ]
+  },
+  "neck-lymph-nodes": {
+   "name": "Neck lymph nodes",
+   "system": "lymphatic",
+   "ids": [
+    "left-neck-lymph-nodes",
+    "right-neck-lymph-nodes"
+   ],
+   "made_of": [
+    "Left neck lymph nodes: The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan, and the few nodes in front of and behind the ear are left out.",
+    "Right neck lymph nodes: The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan, and the few nodes in front of and behind the ear are left out."
+   ]
+  },
+  "armpit-lymph-nodes": {
+   "name": "Armpit lymph nodes",
+   "system": "lymphatic",
+   "ids": [
+    "left-armpit-lymph-nodes",
+    "right-armpit-lymph-nodes"
+   ],
+   "made_of": [
+    "Left armpit lymph nodes: The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan.",
+    "Right armpit lymph nodes: The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan."
+   ]
+  },
+  "elbow-lymph-nodes": {
+   "name": "Elbow lymph nodes",
+   "system": "lymphatic",
+   "ids": [
+    "left-elbow-lymph-nodes",
+    "right-elbow-lymph-nodes"
+   ],
+   "made_of": [
+    "Left elbow lymph nodes: The number of nodes follows published descriptions, but their size is a guess because no published one was found.",
+    "Right elbow lymph nodes: The number of nodes follows published descriptions, but their size is a guess because no published one was found."
+   ]
+  },
+  "chest-lymph-nodes": {
+   "name": "Chest lymph nodes",
+   "system": "lymphatic",
+   "ids": [
+    "left-chest-lymph-nodes",
+    "right-chest-lymph-nodes"
+   ],
+   "made_of": [
+    "Left chest lymph nodes: The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan, and only those round the windpipe, its branches and the aorta are shown.",
+    "Right chest lymph nodes: The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan, and only those round the windpipe, its branches and the aorta are shown."
+   ]
+  },
+  "iliac-lymph-nodes": {
+   "name": "Iliac lymph nodes",
+   "system": "lymphatic",
+   "ids": [
+    "left-iliac-lymph-nodes",
+    "right-iliac-lymph-nodes"
+   ],
+   "made_of": [
+    "Left iliac lymph nodes: The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan, and they are a little larger than the average real ones so that they can be seen.",
+    "Right iliac lymph nodes: The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan, and they are a little larger than the average real ones so that they can be seen."
+   ]
+  },
+  "groin-lymph-nodes": {
+   "name": "Groin lymph nodes",
+   "system": "lymphatic",
+   "ids": [
+    "left-groin-lymph-nodes",
+    "right-groin-lymph-nodes"
+   ],
+   "made_of": [
+    "Left groin lymph nodes: The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan.",
+    "Right groin lymph nodes: The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan."
+   ]
+  },
+  "knee-lymph-nodes": {
+   "name": "Knee lymph nodes",
+   "system": "lymphatic",
+   "ids": [
+    "left-knee-lymph-nodes",
+    "right-knee-lymph-nodes"
+   ],
+   "made_of": [
+    "Left knee lymph nodes: The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan.",
+    "Right knee lymph nodes: The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan."
+   ]
+  },
+  "arm-lymph-vessels": {
+   "name": "Arm lymph vessels",
+   "system": "lymphatic",
+   "ids": [
+    "left-arm-lymph-vessels",
+    "right-arm-lymph-vessels"
+   ],
+   "made_of": [
+    "Left arm lymph vessels: Only five main collecting vessels are drawn where a real arm has many more, and their beads stand for valves that in life follow one another every few millimetres.",
+    "Right arm lymph vessels: Only five main collecting vessels are drawn where a real arm has many more, and their beads stand for valves that in life follow one another every few millimetres."
+   ]
+  },
+  "leg-lymph-vessels": {
+   "name": "Leg lymph vessels",
+   "system": "lymphatic",
+   "ids": [
+    "left-leg-lymph-vessels",
+    "right-leg-lymph-vessels"
+   ],
+   "made_of": [
+    "Left leg lymph vessels: Only five main collecting vessels are drawn where a real leg has many more, and their beads stand for valves that in life follow one another every few millimetres.",
+    "Right leg lymph vessels: Only five main collecting vessels are drawn where a real leg has many more, and their beads stand for valves that in life follow one another every few millimetres."
+   ]
+  },
+  "fibular-artery": {
+   "name": "Fibular artery",
+   "system": "circulatory",
+   "ids": [
+    "left-fibular-artery",
+    "right-fibular-artery"
+   ],
+   "made_of": [
+    "fibular (peroneal) artery, beside the fibula"
+   ]
+  }
+ },
+ "vessels-more": {
+  "external-carotid-artery": {
+   "name": "External carotid artery",
+   "system": "circulatory",
+   "ids": [
+    "right-external-carotid-artery",
+    "left-external-carotid-artery"
+   ],
+   "made_of": [
+    "external carotid artery",
+    "superior thyroid artery",
+    "lingual artery",
+    "ascending pharyngeal artery",
+    "occipital artery",
+    "posterior auricular artery"
+   ]
+  },
+  "facial-artery": {
+   "name": "Facial artery",
+   "system": "circulatory",
+   "ids": [
+    "right-facial-artery",
+    "left-facial-artery"
+   ],
+   "made_of": [
+    "facial artery",
+    "its branches under the chin, to the two lips and to the side of the nose",
+    "angular artery at the inner corner of the eye"
+   ],
+   "for_the_model": [
+    "winding, in front of the straighter facial vein; thin above the side of the nose"
+   ]
+  },
+  "superficial-temporal-artery": {
+   "name": "Superficial temporal artery",
+   "system": "circulatory",
+   "ids": [
+    "right-superficial-temporal-artery",
+    "left-superficial-temporal-artery"
+   ],
+   "made_of": [
+    "superficial temporal artery",
+    "its frontal branch",
+    "its parietal branch",
+    "transverse facial artery"
+   ]
+  },
+  "maxillary-artery": {
+   "name": "Maxillary artery",
+   "system": "circulatory",
+   "ids": [
+    "right-maxillary-artery",
+    "left-maxillary-artery"
+   ],
+   "made_of": [
+    "maxillary artery",
+    "middle meningeal artery with its front and back branch",
+    "inferior alveolar artery",
+    "infraorbital artery"
+   ]
+  },
+  "external-jugular-vein": {
+   "name": "External jugular vein",
+   "system": "circulatory",
+   "ids": [
+    "right-external-jugular-vein",
+    "left-external-jugular-vein"
+   ],
+   "made_of": [
+    "external jugular vein",
+    "anterior jugular vein"
+   ],
+   "for_the_model": [
+    "the anterior jugular may end in the external jugular or the subclavian vein: either is right"
+   ]
+  },
+  "face-veins": {
+   "name": "Veins of the face",
+   "system": "circulatory",
+   "ids": [
+    "right-face-veins",
+    "left-face-veins"
+   ],
+   "made_of": [
+    "facial vein",
+    "common facial vein (the short trunk by which the facial vein, joined by the front branch of the retromandibular vein, reaches the internal jugular vein)",
+    "superficial temporal vein",
+    "maxillary vein",
+    "retromandibular vein"
+   ],
+   "for_the_model": [
+    "the facial vein ends in the internal jugular through the common facial vein (Gray 1918 p. 645)",
+    "the facial nerve lies over (outside) the retromandibular vein in the parotid",
+    "the facial vein lies behind the facial artery and runs straighter"
+   ]
+  },
+  "venous-sinuses": {
+   "name": "Venous sinuses of the brain",
+   "system": "circulatory",
+   "ids": [
+    "venous-sinuses"
+   ],
+   "made_of": [
+    "superior sagittal sinus",
+    "inferior sagittal sinus",
+    "straight sinus",
+    "confluence of sinuses",
+    "transverse sinus (left and right)",
+    "sigmoid sinus (left and right)",
+    "cavernous sinus (left and right)",
+    "superior petrosal sinus (left and right)",
+    "inferior petrosal sinus (left and right)"
+   ],
+   "for_the_model": [
+    "the superior sagittal sinus usually runs on into the RIGHT transverse sinus, the straight sinus into the left; the one fed from the top is the larger (Gray 1918 p. 657): do not make the two sides alike"
+   ]
+  },
+  "brain-veins": {
+   "name": "Veins of the brain",
+   "system": "circulatory",
+   "ids": [
+    "brain-veins"
+   ],
+   "made_of": [
+    "superior cerebral veins",
+    "superficial middle cerebral vein",
+    "superior anastomotic vein (vein of Trolard)",
+    "inferior anastomotic vein (vein of Labbé)",
+    "internal cerebral veins",
+    "basal veins",
+    "great cerebral vein (vein of Galen)"
+   ]
+  },
+  "gluteal-arteries": {
+   "name": "Gluteal arteries",
+   "system": "circulatory",
+   "ids": [
+    "right-gluteal-arteries",
+    "left-gluteal-arteries"
+   ],
+   "made_of": [
+    "superior gluteal artery",
+    "inferior gluteal artery"
+   ]
+  },
+  "obturator-artery": {
+   "name": "Obturator artery",
+   "system": "circulatory",
+   "ids": [
+    "right-obturator-artery",
+    "left-obturator-artery"
+   ],
+   "made_of": [
+    "obturator artery"
+   ]
+  },
+  "internal-pudendal-artery": {
+   "name": "Internal pudendal artery",
+   "system": "circulatory",
+   "ids": [
+    "right-internal-pudendal-artery",
+    "left-internal-pudendal-artery"
+   ],
+   "made_of": [
+    "internal pudendal artery as far as the pelvic floor",
+    "inferior rectal artery",
+    "perineal artery"
+   ],
+   "for_the_model": [
+    "the pudendal nerve (piece models/body/nerves) must run along the inner side of the artery, in the same canal: check the two against each other",
+    "stop at the pelvic floor"
+   ]
+  },
+  "pelvic-arteries": {
+   "name": "Arteries of the pelvis",
+   "system": "circulatory",
+   "ids": [
+    "right-pelvic-arteries",
+    "left-pelvic-arteries"
+   ],
+   "made_of": [
+    "open first part of the umbilical artery",
+    "superior vesical arteries",
+    "inferior vesical artery",
+    "middle rectal artery",
+    "iliolumbar artery",
+    "lateral sacral arteries"
+   ],
+   "for_the_model": [
+    "the middle rectal artery is often missing on one side: one on one side only would be as true as a pair; say in the note which was drawn"
+   ]
+  }
+ },
+ "joints": {
+  "pubic-symphysis": {
+   "name": "Pubic symphysis",
+   "system": "skeletal",
+   "ids": [
+    "pubic-symphysis"
+   ],
+   "made_of": [
+    "the disc of fibrocartilage between the two pubic bones"
+   ]
+  },
+  "patellar-ligament": {
+   "name": "Patellar ligament",
+   "system": "skeletal",
+   "ids": [
+    "right-patellar-ligament",
+    "left-patellar-ligament"
+   ],
+   "made_of": [
+    "the band from the lower end of the kneecap to the shin bone"
+   ],
+   "shown_as": "Left patellar ligament"
+  },
+  "obturator-membrane": {
+   "name": "Obturator membrane",
+   "system": "skeletal",
+   "ids": [
+    "right-obturator-membrane",
+    "left-obturator-membrane"
+   ],
+   "made_of": [
+    "obturator membrane, with the gap at its top (obturator canal)"
+   ],
+   "shown_as": "Left obturator membrane"
+  },
+  "plantar-aponeurosis": {
+   "name": "Plantar aponeurosis",
+   "system": "muscular",
+   "ids": [
+    "right-plantar-aponeurosis",
+    "left-plantar-aponeurosis"
+   ],
+   "made_of": [
+    "the tough sheet of the sole, from the heel bone to the bases of the toes"
+   ],
+   "shown_as": "Left plantar aponeurosis"
+  },
+  "ankle-retinacula": {
+   "name": "Ankle bands (retinacula)",
+   "system": "muscular",
+   "ids": [
+    "right-ankle-retinacula",
+    "left-ankle-retinacula"
+   ],
+   "made_of": [
+    "superior extensor retinaculum",
+    "inferior extensor retinaculum",
+    "flexor retinaculum of the ankle",
+    "superior and inferior fibular (peroneal) retinacula"
+   ],
+   "shown_as": "Left ankle bands (retinacula)"
+  },
+  "nuchal-ligament": {
+   "name": "Nuchal ligament",
+   "system": "skeletal",
+   "ids": [
+    "nuchal-ligament"
+   ],
+   "made_of": [
+    "the band in the midline of the nape, from the back of the skull to the seventh neck vertebra"
+   ]
+  },
+  "wrist-disc": {
+   "name": "Disc of the wrist",
+   "system": "skeletal",
+   "ids": [
+    "right-wrist-disc",
+    "left-wrist-disc"
+   ],
+   "made_of": [
+    "the triangular cartilage disc between the end of the ulna and the wrist bones"
+   ],
+   "shown_as": "Disc of the left wrist"
+  },
+  "extensor-retinaculum": {
+   "name": "Wrist band at the back (extensor retinaculum)",
+   "system": "muscular",
+   "ids": [
+    "right-extensor-retinaculum",
+    "left-extensor-retinaculum"
+   ],
+   "made_of": [
+    "extensor retinaculum of the wrist"
+   ],
+   "shown_as": "Left wrist band at the back (extensor retinaculum)"
+  },
+  "hand-sesamoids": {
+   "name": "Sesamoid bones of the thumb",
+   "system": "skeletal",
+   "ids": [
+    "right-hand-sesamoids",
+    "left-hand-sesamoids"
+   ],
+   "made_of": [
+    "the two small bones in the tendons at the palm side of the thumb’s knuckle, where the thumb joins the palm"
+   ],
+   "shown_as": "Sesamoid bones of the left thumb"
+  },
+  "jaw-disc": {
+   "name": "Disc of the jaw joint",
+   "system": "skeletal",
+   "ids": [
+    "right-jaw-disc",
+    "left-jaw-disc"
+   ],
+   "made_of": [
+    "the cartilage disc between the head of the lower jaw and the temporal bone"
+   ],
+   "shown_as": "Disc of the left jaw joint"
+  }
+ },
+ "more-parts": {
+  "multifidus": {
+   "name": "Multifidus",
+   "system": "muscular",
+   "ids": [
+    "right-multifidus",
+    "left-multifidus"
+   ],
+   "made_of": [
+    "multifidus, from the back of the sacrum to the second neck vertebra"
+   ]
+  },
+  "foot-dorsal-interossei": {
+   "name": "Dorsal interossei of the foot",
+   "system": "muscular",
+   "ids": [
+    "right-foot-dorsal-interossei",
+    "left-foot-dorsal-interossei"
+   ],
+   "made_of": [
+    "the four dorsal interossei between the metatarsal bones"
+   ],
+   "shown_as": "Dorsal interossei of the left foot"
+  },
+  "extensor-digitorum-brevis": {
+   "name": "Extensor digitorum brevis",
+   "system": "muscular",
+   "ids": [
+    "right-extensor-digitorum-brevis",
+    "left-extensor-digitorum-brevis"
+   ],
+   "made_of": [
+    "the three slips to toes 2, 3 and 4 (the slip to the big toe is a part of its own, extensor hallucis brevis)"
+   ]
+  },
+  "perineal-muscles": {
+   "name": "Superficial transverse perineal muscles",
+   "system": "muscular",
+   "ids": [
+    "perineal-muscles"
+   ],
+   "made_of": [
+    "superficial transverse perineal muscles (left and right)",
+    "perineal body"
+   ]
+  },
+  "olfactory-nerve": {
+   "name": "Olfactory bulb and tract",
+   "system": "nervous",
+   "ids": [
+    "right-olfactory-nerve",
+    "left-olfactory-nerve"
+   ],
+   "made_of": [
+    "olfactory bulb",
+    "olfactory tract"
+   ],
+   "shown_as": "Left olfactory bulb and tract"
+  },
+  "abducens-nerve": {
+   "name": "Abducens nerve",
+   "system": "nervous",
+   "ids": [
+    "right-abducens-nerve",
+    "left-abducens-nerve"
+   ],
+   "made_of": [
+    "abducens nerve (sixth cranial nerve)"
+   ]
+  },
+  "vestibulocochlear-nerve": {
+   "name": "Nerve of hearing and balance",
+   "system": "nervous",
+   "ids": [
+    "right-vestibulocochlear-nerve",
+    "left-vestibulocochlear-nerve"
+   ],
+   "made_of": [
+    "vestibulocochlear nerve (eighth cranial nerve), from the brain stem into the temporal bone"
+   ],
+   "shown_as": "Left nerve of hearing and balance"
+  },
+  "glossopharyngeal-nerve": {
+   "name": "Glossopharyngeal nerve",
+   "system": "nervous",
+   "ids": [
+    "right-glossopharyngeal-nerve",
+    "left-glossopharyngeal-nerve"
+   ],
+   "made_of": [
+    "glossopharyngeal nerve (ninth cranial nerve)"
+   ]
+  },
+  "hypoglossal-nerve": {
+   "name": "Hypoglossal nerve",
+   "system": "nervous",
+   "ids": [
+    "right-hypoglossal-nerve",
+    "left-hypoglossal-nerve"
+   ],
+   "made_of": [
+    "hypoglossal nerve (twelfth cranial nerve)"
+   ]
+  },
+  "parathyroid-glands": {
+   "name": "Parathyroid glands",
+   "system": "endocrine",
+   "ids": [
+    "parathyroid-glands"
+   ],
+   "made_of": [
+    "the four parathyroid glands"
+   ]
+  }
+ }
+}

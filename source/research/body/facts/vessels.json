@@ -1,0 +1,2939 @@
+{
+ "parts": {
+  "hand-arteries": {
+   "summary": "Two arches cross the palm, one near the surface and one deep, and each links the radial artery with the ulnar. From them, branches run along both sides of the fingers and meet again in the fingertips.",
+   "facts": [
+    {
+     "label": "Surface arch",
+     "value": "Mostly the ulnar artery; a branch from the radial side usually finishes it",
+     "source": "V1"
+    },
+    {
+     "label": "Deep arch",
+     "value": "The end of the radial artery meeting a branch of the ulnar",
+     "source": "V2"
+    },
+    {
+     "label": "Thumb",
+     "value": "Has its own artery, which forks to run along both sides",
+     "source": "V2"
+    },
+    {
+     "label": "Nails",
+     "value": "Branches from the finger arteries reach the tissue nails grow from",
+     "source": "V1"
+    },
+    {
+     "label": "Back of the hand",
+     "value": "Three slender arteries that start from a network over the wrist",
+     "source": "V3"
+    }
+   ],
+   "sources": [
+    "V2",
+    "V1"
+   ]
+  },
+  "brain-arteries": {
+   "summary": "Under the brain its main arteries join in a ring, the circle of Willis. From it the cerebral arteries spread over the brain and into it. Branches to the eye and the spinal cord are grouped here too.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The internal carotids and the vertebral arteries",
+     "source": "V4"
+    },
+    {
+     "label": "Largest",
+     "value": "The middle cerebral, to areas that run movement, sensation and speech",
+     "source": "V5"
+    },
+    {
+     "label": "Front",
+     "value": "The anterior cerebral, to the frontal and parietal lobes and some deeper parts",
+     "source": "V6"
+    },
+    {
+     "label": "Back",
+     "value": "The posterior cerebral, to the occipital and temporal lobes",
+     "source": "V7"
+    },
+    {
+     "label": "To the cerebellum",
+     "value": "Separate branches of the vertebral and basilar arteries",
+     "source": "V7"
+    }
+   ],
+   "sources": [
+    "V8",
+    "V9",
+    "V10",
+    "V11"
+   ]
+  },
+  "vertebral-arteries": {
+   "summary": "One on each side, threading up the neck through holes in the cervical vertebrae themselves. Inside the skull the two join to form the basilar artery, which runs up the brainstem and splits to feed the back of the brain.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The subclavian artery, as its first branch",
+     "source": "V12"
+    },
+    {
+     "label": "Passes through",
+     "value": "The upper six cervical vertebrae, then the large opening under the skull",
+     "source": "V13"
+    },
+    {
+     "label": "Supplies",
+     "value": "Spinal cord, cerebellum, the inside of the cerebrum, vertebrae and neck muscles",
+     "source": "V12"
+    },
+    {
+     "label": "Basilar ends as",
+     "value": "The two posterior cerebral arteries",
+     "source": "V14"
+    },
+    {
+     "label": "Basilar name",
+     "value": "From where it lies, at the skull's base",
+     "source": "V7"
+    }
+   ],
+   "sources": [
+    "V13",
+    "V14",
+    "V15"
+   ]
+  },
+  "carotid-artery": {
+   "summary": "A large artery in the side of the neck that carries blood to the head. Level with the larynx it splits in two; the inner branch, shown with it, passes through a canal in the skull to reach the brain and eye.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Right: the brachiocephalic trunk. Left: the aorta's arch",
+     "source": "V16"
+    },
+    {
+     "label": "Inner branch feeds",
+     "value": "The front part of the brain, plus the eye, nose and forehead",
+     "source": "V17"
+    },
+    {
+     "label": "Travels with",
+     "value": "The internal jugular vein and the vagus nerve, all three in one sheath",
+     "source": "V18"
+    },
+    {
+     "label": "Pulse",
+     "value": "Can be felt at the front edge of the sternocleidomastoid muscle",
+     "source": "V19"
+    },
+    {
+     "label": "Outer branch",
+     "value": "The external carotid, a part of its own here: face, most of the neck, outside of the head",
+     "source": "V16"
+    }
+   ],
+   "sources": [
+    "V20",
+    "V21",
+    "V22",
+    "V17"
+   ]
+  },
+  "celiac-arteries": {
+   "summary": "A trunk barely over a centimeter long leaves the aorta below the diaphragm and splits into three arteries. Their branches reach the stomach, liver, spleen, pancreas and the start of the intestine.",
+   "facts": [
+    {
+     "label": "Three branches",
+     "value": "Common hepatic, splenic and left gastric arteries",
+     "source": "V23"
+    },
+    {
+     "label": "Largest of three",
+     "value": "The splenic, known for its winding course to the spleen",
+     "source": "V24"
+    },
+    {
+     "label": "Smallest of three",
+     "value": "The left gastric, which runs along the stomach's lesser curvature (inner curve)",
+     "source": "V25"
+    },
+    {
+     "label": "To the liver",
+     "value": "Brings fresh oxygen, while the portal vein brings nutrients from the intestines",
+     "source": "V26"
+    },
+    {
+     "label": "Used in surgery",
+     "value": "One of the stomach's arteries often serves as a graft in heart bypass",
+     "source": "V27"
+    }
+   ],
+   "sources": [
+    "V25",
+    "V28",
+    "V29"
+   ]
+  },
+  "portal-vein": {
+   "summary": "Takes blood from the stomach, intestines, spleen and pancreas to the liver instead of straight back to the heart. There it branches out again, so the same blood passes through a second set of tiny vessels. The veins that feed it are included.",
+   "facts": [
+    {
+     "label": "Formed by",
+     "value": "The superior mesenteric and splenic veins",
+     "source": "V30"
+    },
+    {
+     "label": "Drains",
+     "value": "Stomach and intestines down to the upper rectum, plus spleen, pancreas and gallbladder",
+     "source": "V31"
+    },
+    {
+     "label": "Length",
+     "value": "About 8 cm (3.1 in)",
+     "source": "V32"
+    },
+    {
+     "label": "Carries",
+     "value": "Nutrients taken up from digested food",
+     "source": "V26"
+    },
+    {
+     "label": "Valves",
+     "value": "None in adults",
+     "source": "V32"
+    }
+   ],
+   "sources": [
+    "V31",
+    "V32"
+   ]
+  },
+  "hepatic-veins": {
+   "summary": "The way out of the liver. These veins collect the blood that came in by both the portal vein and the hepatic artery and empty it into the inferior vena cava, where that vein runs up a groove in the back of the liver.",
+   "facts": [
+    {
+     "label": "Main ones",
+     "value": "Three big veins, as a rule, which meet the vena cava behind the liver",
+     "source": "V31"
+    },
+    {
+     "label": "Smaller ones",
+     "value": "A varying number of small veins lower down",
+     "source": "V31"
+    },
+    {
+     "label": "Valves",
+     "value": "None",
+     "source": "V31"
+    }
+   ],
+   "sources": [
+    "V33",
+    "V31"
+   ]
+  },
+  "superior-mesenteric-artery": {
+   "summary": "Feeds nearly all of the small intestine and the first part of the large one. Its branches join in rows of arches, and from the last row fine, straight vessels run to the wall of the intestine. One branch goes to the appendix.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Front of the aorta, some 1.25 cm (half an inch) under the celiac trunk",
+     "source": "V34"
+    },
+    {
+     "label": "Supplies",
+     "value": "The cecum, ascending colon, half the transverse colon and nearly all the small intestine",
+     "source": "V35"
+    },
+    {
+     "label": "Small intestine",
+     "value": "Usually 12 to 15 branches",
+     "source": "V34"
+    },
+    {
+     "label": "Rows of arches",
+     "value": "One where the intestine's supporting fold is short, up to five where it is deep",
+     "source": "V34"
+    }
+   ],
+   "sources": [
+    "V35",
+    "V34"
+   ]
+  },
+  "aorta": {
+   "summary": "The body's main artery. It leaves the left side of the heart, arches backward, then runs down along the spine through the chest and abdomen before splitting in two for the pelvis and legs.",
+   "facts": [
+    {
+     "label": "Feeds",
+     "value": "Every artery except those that carry used blood from the heart to the lungs",
+     "source": "V4"
+    },
+    {
+     "label": "Width",
+     "value": "About 3 cm (1.2 in) at the heart, 1.75 cm (0.7 in) at its lower end",
+     "source": "V36"
+    },
+    {
+     "label": "Sections",
+     "value": "A short rising part, the arch, then a run down through chest and abdomen",
+     "source": "V36"
+    },
+    {
+     "label": "From the arch",
+     "value": "Three branches: a shared trunk for the right side, then left carotid and left subclavian",
+     "source": "V37"
+    },
+    {
+     "label": "Ends",
+     "value": "Level with the fourth lumbar vertebra",
+     "source": "V36"
+    }
+   ],
+   "sources": [
+    "V38",
+    "V36",
+    "V39"
+   ]
+  },
+  "small-aorta-branches": {
+   "summary": "These feed the airways of the lungs, the esophagus, the diaphragm from below, the muscles and skin of the lower back, and the front of the sacrum. They leave the aorta, or one of its other branches, on its way down the trunk.",
+   "facts": [
+    {
+     "label": "Airways",
+     "value": "Usually one bronchial artery for the right lung and two for the left",
+     "source": "V40"
+    },
+    {
+     "label": "Esophagus",
+     "value": "Four or five arteries, linked one to the next along its length",
+     "source": "V40"
+    },
+    {
+     "label": "Diaphragm",
+     "value": "Two inferior phrenic arteries spread over its underside",
+     "source": "V41"
+    },
+    {
+     "label": "Lower back",
+     "value": "Usually four lumbar arteries on each side, with branches into the spinal canal",
+     "source": "V41"
+    },
+    {
+     "label": "Sacrum",
+     "value": "The median sacral artery runs down in front of it, from the back of the aorta near its end",
+     "source": "V144"
+    }
+   ],
+   "sources": [
+    "V42",
+    "V40",
+    "V41",
+    "V144"
+   ]
+  },
+  "rib-arteries": {
+   "summary": "One runs in each gap between the ribs, tucked into a groove in the rib above. They feed the chest wall, and each sends a branch backward to the spine, the spinal cord and the back muscles.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The back of the aorta, except in the first two gaps",
+     "source": "V40"
+    },
+    {
+     "label": "First two gaps",
+     "value": "Fed from the subclavian artery instead",
+     "source": "V40"
+    },
+    {
+     "label": "Number",
+     "value": "Nine pairs, as a rule, leave the aorta",
+     "source": "V40"
+    },
+    {
+     "label": "Lowest pair",
+     "value": "The subcostal arteries, one along the underside of each twelfth rib",
+     "source": "V43"
+    },
+    {
+     "label": "Right side",
+     "value": "These reach farther, since the aorta lies to the left of the spine",
+     "source": "V40"
+    }
+   ],
+   "sources": [
+    "V43"
+   ]
+  },
+  "chest-wall-arteries": {
+   "summary": "An artery runs down inside the chest wall beside the sternum while another climbs the abdomen from the groin, and the two meet in the long abdominal muscle, the rectus abdominis. They feed muscle, skin and the diaphragm.",
+   "facts": [
+    {
+     "label": "Upper one",
+     "value": "The internal thoracic artery, a branch of the subclavian",
+     "source": "V44"
+    },
+    {
+     "label": "Lower ones",
+     "value": "The inferior epigastric leaves the external iliac; the superficial, the femoral",
+     "source": "V45"
+    },
+    {
+     "label": "Position",
+     "value": "The internal thoracic runs about 1.25 cm (half an inch) from the sternum's edge",
+     "source": "V46"
+    },
+    {
+     "label": "Upper one splits",
+     "value": "At the sixth gap between the ribs, one branch for the abdomen, one along the ribs",
+     "source": "V46"
+    },
+    {
+     "label": "Used in surgery",
+     "value": "The inferior epigastric can become a graft in a heart bypass",
+     "source": "V45"
+    }
+   ],
+   "sources": [
+    "V47",
+    "V44",
+    "V48",
+    "V45",
+    "V76"
+   ]
+  },
+  "shoulder-arteries": {
+   "summary": "Arteries that branch off around the axilla and the root of the neck to feed the shoulder joint, the muscles of the scapula, and those of the upper chest. Many of them link up around the scapula.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The axillary artery, and branches of the subclavian in the neck",
+     "source": "V13"
+    },
+    {
+     "label": "Largest branch",
+     "value": "Of the axillary artery: the subscapular, which runs to the scapula's lower tip",
+     "source": "V49"
+    },
+    {
+     "label": "Around the bone",
+     "value": "One passes in front of the humerus's neck, one behind, and they meet",
+     "source": "V50"
+    },
+    {
+     "label": "Detour",
+     "value": "If the axillary artery is tied off, their links carry blood around it",
+     "source": "V51"
+    }
+   ],
+   "sources": [
+    "V52",
+    "V53",
+    "V49",
+    "V50"
+   ]
+  },
+  "azygos-veins": {
+   "summary": "Veins along the spine that collect blood from the back of the chest wall, the lower back and the diaphragm. The main one, the azygos, climbs the right side of the spine to the superior vena cava.",
+   "facts": [
+    {
+     "label": "Azygos starts",
+     "value": "In the lower back, level with its first or second vertebra",
+     "source": "V54"
+    },
+    {
+     "label": "Azygos ends in",
+     "value": "The superior vena cava, after arching over the right lung's root",
+     "source": "V54"
+    },
+    {
+     "label": "Left side",
+     "value": "The hemiazygos veins, which drain across the spine into the azygos",
+     "source": "V54"
+    },
+    {
+     "label": "Lower back",
+     "value": "Four lumbar veins on each side, ending in the inferior vena cava",
+     "source": "V55"
+    },
+    {
+     "label": "Detour",
+     "value": "Can carry blood around a blocked superior vena cava",
+     "source": "V54"
+    }
+   ],
+   "sources": [
+    "V56",
+    "V54",
+    "V55",
+    "V57"
+   ]
+  },
+  "chest-wall-veins": {
+   "summary": "A vein lies in each gap between the ribs, beside the artery there. Others line the front of the trunk from the top of the chest to the groin. Together they drain the chest wall, the abdominal wall and part of the diaphragm.",
+   "facts": [
+    {
+     "label": "Between the ribs",
+     "value": "Most empty into the azygos veins, beside the spine",
+     "source": "V54"
+    },
+    {
+     "label": "Upward",
+     "value": "The internal thoracic vein, which ends in the brachiocephalic vein",
+     "source": "V58"
+    },
+    {
+     "label": "Downward, deep",
+     "value": "The inferior epigastric vein, which ends in the external iliac vein",
+     "source": "V59"
+    },
+    {
+     "label": "Downward, skin",
+     "value": "The superficial epigastric vein, which ends in the great saphenous vein",
+     "source": "V60"
+    },
+    {
+     "label": "Meeting point",
+     "value": "The upper and lower epigastric veins connect in the abdominal wall",
+     "source": "V59"
+    }
+   ],
+   "sources": [
+    "V43",
+    "V58",
+    "V46",
+    "V59"
+   ]
+  },
+  "inferior-mesenteric-artery": {
+   "summary": "Feeds the last stretch of the large intestine, from midway along the transverse colon to the rectum. Arches along the colon tie it to the larger superior mesenteric artery, so the two supplies meet.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The aorta, 3 or 4 cm (1.2 to 1.6 in) above its lower end",
+     "source": "V61"
+    },
+    {
+     "label": "Supplies",
+     "value": "Most of the rectum; the sigmoid, descending and left half of the transverse colon",
+     "source": "V62"
+    },
+    {
+     "label": "Sigmoid branches",
+     "value": "Two or three, for the lower descending colon and the sigmoid colon",
+     "source": "V63"
+    },
+    {
+     "label": "Ends as",
+     "value": "The superior rectal artery, which forks to run down both sides of the rectum",
+     "source": "V63"
+    }
+   ],
+   "sources": [
+    "V62",
+    "V63",
+    "V61"
+   ]
+  },
+  "renal-artery": {
+   "summary": "Brings blood to the kidney to be cleaned. The artery leaves the side of the aorta and fans out into four or five branches before entering. Small arteries to the adrenal gland are shown with it.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "One leaves each side of the aorta, just beneath the superior mesenteric artery",
+     "source": "V63"
+    },
+    {
+     "label": "Supplies",
+     "value": "The kidney, plus the ureter and the adrenal gland",
+     "source": "V64"
+    },
+    {
+     "label": "Blood filtered",
+     "value": "About 150 quarts (140 liters) a day, both kidneys together",
+     "source": "V65"
+    },
+    {
+     "label": "Right one",
+     "value": "Longer than its partner; the inferior vena cava lies in front of it",
+     "source": "V63"
+    },
+    {
+     "label": "Extra arteries",
+     "value": "Many people have one or two, on the left side more than the right",
+     "source": "V63"
+    }
+   ],
+   "sources": [
+    "V65",
+    "V63"
+   ]
+  },
+  "lung-arteries": {
+   "summary": "They bring blood low in oxygen to the lung's air sacs, where it picks up more. Each branch runs beside an airway, and the last ones open into a mesh of tiny vessels in the sac walls.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The right or left pulmonary artery",
+     "source": "V36"
+    },
+    {
+     "label": "In the right lung",
+     "value": "Two main branches: a small one to the top lobe, a larger one to the other two",
+     "source": "V36"
+    },
+    {
+     "label": "In the left lung",
+     "value": "Splits in two: each lobe has its own branch",
+     "source": "V36"
+    },
+    {
+     "label": "Lung tissue",
+     "value": "Fed by separate vessels, the bronchial arteries",
+     "source": "V66"
+    }
+   ],
+   "sources": [
+    "V67",
+    "V66"
+   ]
+  },
+  "foot-arteries": {
+   "summary": "One artery runs along the top of the foot and two along the sole. The top one sends a branch down between the metatarsals to complete an arch in the sole, and that arch feeds the toes.",
+   "facts": [
+    {
+     "label": "Top of the foot",
+     "value": "The dorsalis pedis, which carries on from the anterior tibial artery",
+     "source": "V68"
+    },
+    {
+     "label": "Sole",
+     "value": "Two plantar arteries; the outer one is much the larger",
+     "source": "V69"
+    },
+    {
+     "label": "Arch",
+     "value": "Gives off four arteries, each forking to two neighboring toes",
+     "source": "V70"
+    },
+    {
+     "label": "Pulse",
+     "value": "On top of the foot, as far as the gap between the first two long bones",
+     "source": "V71"
+    }
+   ],
+   "sources": [
+    "V68",
+    "V72",
+    "V69",
+    "V70"
+   ]
+  },
+  "femoral-artery": {
+   "summary": "The thigh's main artery. It enters at the groin, runs down the front and inner side, then slips through a gap in an inner thigh muscle to the back of the knee. Branches to the thigh and knee are included.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The external iliac artery",
+     "source": "V73"
+    },
+    {
+     "label": "Becomes",
+     "value": "The popliteal artery, two thirds of the way down the thigh",
+     "source": "V74"
+    },
+    {
+     "label": "Piercing branches",
+     "value": "Usually three; they go through a muscle to the back of the thigh",
+     "source": "V75"
+    },
+    {
+     "label": "To the knee",
+     "value": "The descending genicular, given off just before the gap",
+     "source": "V75"
+    },
+    {
+     "label": "Pulse",
+     "value": "Easy to feel at the groin, harder farther down",
+     "source": "V71"
+    }
+   ],
+   "sources": [
+    "V73",
+    "V76",
+    "V74"
+   ]
+  },
+  "foot-veins": {
+   "summary": "Veins from the toes join in two arches, one across the top of the foot and one deep in the sole. From there blood moves on into the saphenous veins and the deep veins of the leg.",
+   "facts": [
+    {
+     "label": "Top arch",
+     "value": "Crosses the far ends of the metatarsals",
+     "source": "V77"
+    },
+    {
+     "label": "From the top",
+     "value": "Both saphenous veins, the great and the small, set out from it",
+     "source": "V78"
+    },
+    {
+     "label": "Sole arch",
+     "value": "Runs beside the sole's arch of arteries",
+     "source": "V79"
+    },
+    {
+     "label": "From the sole",
+     "value": "Two veins that join behind the inner ankle as the posterior tibial veins",
+     "source": "V79"
+    }
+   ],
+   "sources": [
+    "V77",
+    "V79"
+   ]
+  },
+  "anterior-tibial-artery": {
+   "summary": "Slips forward between the two bones of the lower leg just below the knee, then runs down the front of the leg. At the ankle it comes close to the skin and carries on as the artery along the top of the foot.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The popliteal artery, where it forks",
+     "source": "V80"
+    },
+    {
+     "label": "Starts at",
+     "value": "About 3 cm (1.2 in) below the fibula's head",
+     "source": "V81"
+    },
+    {
+     "label": "Becomes",
+     "value": "The dorsalis pedis artery, on top of the foot",
+     "source": "V82"
+    },
+    {
+     "label": "To the knee",
+     "value": "One branch turns back up to the front of the joint",
+     "source": "V82"
+    },
+    {
+     "label": "Pulse",
+     "value": "Can be followed over the front of the ankle",
+     "source": "V71"
+    }
+   ],
+   "sources": [
+    "V82",
+    "V80"
+   ]
+  },
+  "popliteal-artery": {
+   "summary": "The thigh's main artery takes this name behind the knee. Four branches wrap the joint in a network and a fifth goes inside it; then the artery splits in two for the lower leg.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "The gap in the thigh muscle where the femoral artery ends",
+     "source": "V83"
+    },
+    {
+     "label": "Ends as",
+     "value": "The tibial arteries, anterior and posterior",
+     "source": "V84"
+    },
+    {
+     "label": "Inside the joint",
+     "value": "The middle branch feeds the ligaments and the lining",
+     "source": "V85"
+    },
+    {
+     "label": "Position",
+     "value": "Deep behind the knee, under the popliteal vein",
+     "source": "V83"
+    },
+    {
+     "label": "Pulse",
+     "value": "Can be felt behind the knee when the joint is bent",
+     "source": "V71"
+    }
+   ],
+   "sources": [
+    "V84",
+    "V86",
+    "V85"
+   ]
+  },
+  "posterior-tibial-artery": {
+   "summary": "Runs down the back of the lower leg, behind the tibia. At the ankle it passes halfway between the medial malleolus, the bump on the inner side, and the heel, then splits in two to feed the sole.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The popliteal artery, where it forks",
+     "source": "V80"
+    },
+    {
+     "label": "Ends as",
+     "value": "The inner and outer plantar arteries of the sole",
+     "source": "V72"
+    },
+    {
+     "label": "To the heel",
+     "value": "Several large branches feed its skin and fat",
+     "source": "V69"
+    },
+    {
+     "label": "Record",
+     "value": "Its branch into the tibia is the body's largest artery to a bone",
+     "source": "V87"
+    },
+    {
+     "label": "Pulse",
+     "value": "Just behind the medial malleolus; beginners often find it hard to feel",
+     "source": "V181"
+    }
+   ],
+   "sources": [
+    "V72"
+   ]
+  },
+  "lower-leg-veins": {
+   "summary": "Deep veins that run beside the arteries of the same names and carry blood from the foot and lower leg up to the knee. Valves inside them keep gravity from pulling the blood back down.",
+   "facts": [
+    {
+     "label": "Ends as",
+     "value": "The popliteal vein, behind the knee",
+     "source": "V79"
+    },
+    {
+     "label": "Fibular veins",
+     "value": "Join the posterior tibial veins",
+     "source": "V79"
+    },
+    {
+     "label": "Valves",
+     "value": "More of them than in the veins under the skin",
+     "source": "V77"
+    },
+    {
+     "label": "What moves blood",
+     "value": "Working muscles and breathing help push it upward",
+     "source": "V88"
+    }
+   ],
+   "sources": [
+    "V89",
+    "V79",
+    "V90",
+    "V91"
+   ]
+  },
+  "femoral-vein": {
+   "summary": "Shares a sheath with the femoral artery on its way up the thigh. It brings blood from the knee and lower leg, and near the groin it takes in the deep femoral vein and the great saphenous vein.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The popliteal vein",
+     "source": "V92"
+    },
+    {
+     "label": "Becomes",
+     "value": "The external iliac vein, at the inguinal ligament in the groin",
+     "source": "V79"
+    },
+    {
+     "label": "Deep femoral vein",
+     "value": "Joins about 4 cm (1.6 in) below the inguinal ligament",
+     "source": "V79"
+    },
+    {
+     "label": "Smaller veins",
+     "value": "The perforating and circumflex veins empty into the deep femoral vein",
+     "source": "V79"
+    },
+    {
+     "label": "Valves",
+     "value": "Three",
+     "source": "V79"
+    }
+   ],
+   "sources": [
+    "V92",
+    "V79"
+   ]
+  },
+  "great-saphenous-vein": {
+   "summary": "No vein in the body is longer. It lies just under the skin, starting at the inner edge of the foot, passing in front of the medial malleolus (inner ankle bump) and climbing the inside of the leg and thigh to the groin.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "The inner edge of the top of the foot",
+     "source": "V77"
+    },
+    {
+     "label": "Drains",
+     "value": "The foot and the leg",
+     "source": "V93"
+    },
+    {
+     "label": "Ends in",
+     "value": "The femoral vein, some 3 cm (1.2 in) below the inguinal ligament",
+     "source": "V77"
+    },
+    {
+     "label": "Valves",
+     "value": "10 to 20, more of them below the knee than above",
+     "source": "V60"
+    },
+    {
+     "label": "Linked to",
+     "value": "The small saphenous vein, through connections in the lower leg",
+     "source": "V60"
+    }
+   ],
+   "sources": [
+    "V77",
+    "V60"
+   ]
+  },
+  "popliteal-vein": {
+   "summary": "Starts where the deep veins of the lower leg meet, climbs behind the knee beside the popliteal artery, and carries on up the thigh as the femoral vein. Small veins from the knee join it on the way.",
+   "facts": [
+    {
+     "label": "Formed by",
+     "value": "The tibial veins, anterior and posterior",
+     "source": "V94"
+    },
+    {
+     "label": "Becomes",
+     "value": "The femoral vein, at the gap in the inner thigh muscle",
+     "source": "V79"
+    },
+    {
+     "label": "Also receives",
+     "value": "The small saphenous vein",
+     "source": "V79"
+    },
+    {
+     "label": "Valves",
+     "value": "Usually four",
+     "source": "V79"
+    }
+   ],
+   "sources": [
+    "V79"
+   ]
+  },
+  "small-saphenous-vein": {
+   "summary": "A vein just under the skin that runs from behind the lateral malleolus (outer ankle bump) up the middle of the calf. Near the knee it goes deeper to join the popliteal vein.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Behind the lateral malleolus, from the vein along the outer edge of the foot",
+     "source": "V60"
+    },
+    {
+     "label": "Drains",
+     "value": "The back of the lower leg",
+     "source": "V90"
+    },
+    {
+     "label": "Valves",
+     "value": "9 to 12, always one near its upper end",
+     "source": "V90"
+    },
+    {
+     "label": "Linked to",
+     "value": "The great saphenous vein, by a branch that leaves it before it goes deep",
+     "source": "V90"
+    }
+   ],
+   "sources": [
+    "V60",
+    "V77"
+   ]
+  },
+  "hand-veins": {
+   "summary": "On the back of the hand, veins from the fingers join in a network just under the skin. In the palm, pairs of veins follow the two arterial arches.",
+   "facts": [
+    {
+     "label": "Back of the hand",
+     "value": "Three veins carry blood from the fingers into the network",
+     "source": "V95"
+    },
+    {
+     "label": "Thumb side",
+     "value": "The network continues up the arm as the cephalic vein",
+     "source": "V95"
+    },
+    {
+     "label": "Little finger side",
+     "value": "The network continues up the arm as the basilic vein",
+     "source": "V96"
+    },
+    {
+     "label": "Palm arches",
+     "value": "Lead into the radial and ulnar veins of the forearm",
+     "source": "V97"
+    }
+   ],
+   "sources": [
+    "V95",
+    "V97"
+   ]
+  },
+  "neck-arteries": {
+   "summary": "Two trunks that leave the subclavian artery low in the neck, with their branches. One feeds the thyroid gland and larynx; the other, deep muscles at the back of the neck and the top two gaps between the ribs.",
+   "facts": [
+    {
+     "label": "Front trunk",
+     "value": "The thyrocervical, short and thick; three arteries fan out from it",
+     "source": "V98"
+    },
+    {
+     "label": "Thyroid branch",
+     "value": "Reaches the gland from below and feeds its lower back part",
+     "source": "V98"
+    },
+    {
+     "label": "Also feeds",
+     "value": "The trachea and the esophagus",
+     "source": "V98"
+    },
+    {
+     "label": "Back trunk",
+     "value": "The costocervical, with one branch up the neck and one down to the ribs",
+     "source": "V48"
+    },
+    {
+     "label": "Deep branch",
+     "value": "Climbs to the second cervical vertebra, feeding muscles deep in the back of the neck",
+     "source": "V48"
+    }
+   ],
+   "sources": [
+    "V98",
+    "V48",
+    "V40"
+   ]
+  },
+  "shoulder-veins": {
+   "summary": "Veins that drain the shoulder, the scapula and the side of the chest. Most match the arteries of the same names and empty into the axillary vein in the axilla.",
+   "facts": [
+    {
+     "label": "Ends in",
+     "value": "The axillary vein, for most of them",
+     "source": "V97"
+    },
+    {
+     "label": "Exception",
+     "value": "In about half of cases, the suprascapular vein drains to the external jugular vein",
+     "source": "V180"
+    },
+    {
+     "label": "Side of the chest",
+     "value": "The lateral thoracic vein helps link the axillary vein with the femoral vein in the groin",
+     "source": "V60"
+    },
+    {
+     "label": "Valves",
+     "value": "The subscapular vein has them at its end",
+     "source": "V100"
+    }
+   ],
+   "sources": [
+    "V49",
+    "V97",
+    "V99"
+   ]
+  },
+  "ulnar-artery": {
+   "summary": "Runs down the little finger side of the forearm and is the larger of its two main arteries. Near the elbow a short branch leaves it for the deep muscles and bones; past the wrist it splits to help form both palm arches.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The brachial artery, about 1 cm (0.4 in) below the bend of the elbow",
+     "source": "V101"
+    },
+    {
+     "label": "Short branch",
+     "value": "Only about 1 cm (0.4 in) long; it splits into a front and a back artery",
+     "source": "V102"
+    },
+    {
+     "label": "Feeds bones",
+     "value": "The front deep artery sends vessels into both the radius and the ulna",
+     "source": "V102"
+    },
+    {
+     "label": "To the elbow",
+     "value": "Two branches turn back up to join the network around the joint",
+     "source": "V102"
+    },
+    {
+     "label": "In the palm",
+     "value": "It forms most of the arch nearest the skin",
+     "source": "V1"
+    }
+   ],
+   "sources": [
+    "V2",
+    "V102"
+   ]
+  },
+  "brachial-artery": {
+   "summary": "The arm's main artery between axilla and elbow. One deep branch runs backward among the heads of the triceps to feed them, and smaller branches run down to join a network of vessels around the elbow.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The axillary artery",
+     "source": "V103"
+    },
+    {
+     "label": "Ends as",
+     "value": "The radial and ulnar arteries, about 1 cm (0.4 in) past the elbow's bend",
+     "source": "V50"
+    },
+    {
+     "label": "Position",
+     "value": "On the inner side of the humerus at first, in front of it by the elbow",
+     "source": "V50"
+    },
+    {
+     "label": "Deep branch",
+     "value": "Feeds the triceps and the deltoid",
+     "source": "V104"
+    },
+    {
+     "label": "Pulse",
+     "value": "Can be felt along the inner edge of the biceps",
+     "source": "V105"
+    }
+   ],
+   "sources": [
+    "V106",
+    "V104",
+    "V107"
+   ]
+  },
+  "axillary-artery": {
+   "summary": "The stretch of the arm's main artery that passes through the axilla. It sends branches to the chest and shoulder. Its curve changes as the arm moves and nearly disappears when the arm is held out to the side.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The subclavian artery, at the outer edge of the first rib",
+     "source": "V108"
+    },
+    {
+     "label": "Becomes",
+     "value": "The brachial artery, at the lower edge of the axilla",
+     "source": "V106"
+    },
+    {
+     "label": "Depth",
+     "value": "Deep at its start, just under the skin near its end",
+     "source": "V108"
+    },
+    {
+     "label": "Pulse",
+     "value": "Can be followed along the outer wall of the axilla",
+     "source": "V105"
+    }
+   ],
+   "sources": [
+    "V109",
+    "V106",
+    "V108"
+   ]
+  },
+  "subclavian-vein": {
+   "summary": "The main channel for blood leaving the arm. It starts as the axillary vein in the axilla, becomes the subclavian vein at the first rib, and joins the internal jugular vein behind the inner end of the clavicle.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "The lower edge of the axilla, carrying on from the basilic vein",
+     "source": "V97"
+    },
+    {
+     "label": "Ends as",
+     "value": "The brachiocephalic vein, after meeting the internal jugular",
+     "source": "V110"
+    },
+    {
+     "label": "Left side",
+     "value": "Most of the body's lymph enters the blood where it meets the internal jugular",
+     "source": "V111"
+    },
+    {
+     "label": "Valves",
+     "value": "Usually one pair in each of its two stretches",
+     "source": "V100"
+    }
+   ],
+   "sources": [
+    "V112",
+    "V100"
+   ]
+  },
+  "basilic-vein": {
+   "summary": "Climbs the little finger side of the forearm just under the skin, goes deeper just below the middle of the upper arm, and becomes the axillary vein. Two veins that feed it, one at the elbow and one on the forearm, are included.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "The little finger side of the network on the back of the hand",
+     "source": "V113"
+    },
+    {
+     "label": "Becomes",
+     "value": "The axillary vein, at the axilla",
+     "source": "V113"
+    },
+    {
+     "label": "Elbow vein",
+     "value": "The median cubital, which crosses over from the cephalic vein",
+     "source": "V96"
+    },
+    {
+     "label": "Forearm vein",
+     "value": "The median antebrachial, which drains the palm",
+     "source": "V113"
+    }
+   ],
+   "sources": [
+    "V113",
+    "V95"
+   ]
+  },
+  "cephalic-vein": {
+   "summary": "A vein just under the skin that climbs the thumb side of the forearm and the outer side of the upper arm. It dips between the shoulder and chest muscles to end just below the clavicle.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "The thumb side of the network on the back of the hand",
+     "source": "V96"
+    },
+    {
+     "label": "Ends in",
+     "value": "The axillary vein",
+     "source": "V113"
+    },
+    {
+     "label": "Elbow link",
+     "value": "A branch, the median cubital vein, crosses over to the basilic vein",
+     "source": "V96"
+    },
+    {
+     "label": "Valves",
+     "value": "Found at its upper end",
+     "source": "V100"
+    }
+   ],
+   "sources": [
+    "V96",
+    "V113",
+    "V95"
+   ]
+  },
+  "radial-artery": {
+   "summary": "Follows the thumb side of the forearm. At the wrist it lies close enough to the skin for taking a pulse. It then winds around to the back of the wrist and dives into the palm through the gap between thumb and first finger.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The fork of the brachial artery, just past the elbow",
+     "source": "V107"
+    },
+    {
+     "label": "Ends as",
+     "value": "The deep arch of the palm, joined by a branch of the ulnar artery",
+     "source": "V107"
+    },
+    {
+     "label": "Supplies",
+     "value": "Forearm, wrist and hand",
+     "source": "V114"
+    },
+    {
+     "label": "Size",
+     "value": "Narrower than the ulnar artery",
+     "source": "V107"
+    },
+    {
+     "label": "To the elbow",
+     "value": "An early branch turns back up to the joint",
+     "source": "V3"
+    }
+   ],
+   "sources": [
+    "V107",
+    "V105"
+   ]
+  },
+  "deep-arm-veins": {
+   "summary": "Veins that run deep in the arm beside its arteries. In the forearm, radial and ulnar veins follow the arteries of those names; at the elbow they unite as the brachial veins.",
+   "facts": [
+    {
+     "label": "Pairs",
+     "value": "Usually two veins flank each artery",
+     "source": "V97"
+    },
+    {
+     "label": "Cross links",
+     "value": "Short side branches connect the two veins of a pair",
+     "source": "V97"
+    },
+    {
+     "label": "Larger pair",
+     "value": "The ulnar veins",
+     "source": "V97"
+    },
+    {
+     "label": "Ends in",
+     "value": "The axillary vein; the inner one of the two brachial veins often joins the basilic",
+     "source": "V97"
+    },
+    {
+     "label": "Valves",
+     "value": "More of them than in the veins under the skin",
+     "source": "V95"
+    }
+   ],
+   "sources": [
+    "V97"
+   ]
+  },
+  "heart": {
+   "summary": "A muscle about the size of a man's fist, hollowed into four chambers. It is two pumps in one: the right half sends blood to the lungs, and the left half sends it to the rest of the body.",
+   "facts": [
+    {
+     "label": "Chambers",
+     "value": "Two atria take blood in; two ventricles, whose walls are thicker, drive it out",
+     "source": "V115"
+    },
+    {
+     "label": "Size",
+     "value": "About 12 cm (4.7 in) long, 8 to 9 cm wide and 6 cm thick",
+     "source": "V116"
+    },
+    {
+     "label": "Weight",
+     "value": "280 to 340 g (10 to 12 oz) in men, 230 to 280 g (8 to 10 oz) in women",
+     "source": "V116"
+    },
+    {
+     "label": "Output",
+     "value": "Around 5 liters (1.3 gallons) a minute in an adult",
+     "source": "V117"
+    },
+    {
+     "label": "Resting rate",
+     "value": "60 to 100 beats a minute is normal",
+     "source": "V118"
+    }
+   ],
+   "sources": [
+    "V115"
+   ]
+  },
+  "coronary-arteries": {
+   "summary": "The heart's own supply. A right and a left artery leave the aorta just above the heart and run in grooves across its surface, sending branches into the muscle. No other vessels leave the aorta before its arch.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The very start of the aorta, just above its valve",
+     "source": "V119"
+    },
+    {
+     "label": "Right one feeds",
+     "value": "The right atrium and some of each ventricle",
+     "source": "V67"
+    },
+    {
+     "label": "Left one feeds",
+     "value": "Left atrium and ventricle, plus the wall that divides the two ventricles",
+     "source": "V67"
+    },
+    {
+     "label": "Larger one",
+     "value": "The left; it splits into a branch down the front and one around the side",
+     "source": "V120"
+    }
+   ],
+   "sources": [
+    "V115",
+    "V119",
+    "V120"
+   ]
+  },
+  "heart-veins": {
+   "summary": "They gather the blood that has just fed the heart muscle. Most lead to one short, wide channel at the back of the heart, the coronary sinus, which returns it to the right atrium.",
+   "facts": [
+    {
+     "label": "Coronary sinus",
+     "value": "Takes in about two thirds of the heart muscle's used blood",
+     "source": "V121"
+    },
+    {
+     "label": "Sinus length",
+     "value": "About 38 mm (1.5 in), the median in 560 hearts after death",
+     "source": "V143"
+    },
+    {
+     "label": "Front of heart",
+     "value": "The great cardiac vein climbs from the tip, then curves around to the back",
+     "source": "V122"
+    },
+    {
+     "label": "Exceptions",
+     "value": "Three or four small front veins skip the sinus and enter the right atrium directly",
+     "source": "V123"
+    }
+   ],
+   "sources": [
+    "V115",
+    "V122"
+   ]
+  },
+  "pulmonary-trunk": {
+   "summary": "Blood low in oxygen leaves the right side of the heart through this trunk. After about 5 cm (2 in) it divides into a right and a left artery, one for each lung.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The right ventricle of the heart",
+     "source": "V124"
+    },
+    {
+     "label": "Width",
+     "value": "About 3 cm (1.2 in) before it divides",
+     "source": "V125"
+    },
+    {
+     "label": "Divides",
+     "value": "Under the arch of the aorta",
+     "source": "V36"
+    },
+    {
+     "label": "Unusual",
+     "value": "Arteries elsewhere in the body carry blood rich in oxygen",
+     "source": "V91"
+    },
+    {
+     "label": "Larger branch",
+     "value": "The right one, which is also the longer",
+     "source": "V36"
+    }
+   ],
+   "sources": [
+    "V91",
+    "V125",
+    "V36"
+   ]
+  },
+  "lung-veins": {
+   "summary": "Most veins carry blood low in oxygen. These do the opposite: they bring blood fresh from the lung, rich in oxygen, to the left side of the heart.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "A net of tiny vessels in the air sac walls",
+     "source": "V122"
+    },
+    {
+     "label": "Ends in",
+     "value": "The heart's left atrium",
+     "source": "V126"
+    },
+    {
+     "label": "Number",
+     "value": "Usually two from each lung, four in all",
+     "source": "V122"
+    },
+    {
+     "label": "Valves",
+     "value": "None",
+     "source": "V122"
+    }
+   ],
+   "sources": [
+    "V91"
+   ]
+  },
+  "brachiocephalic-artery": {
+   "summary": "One trunk that feeds the right arm and the right half of the head and neck. The left side has no such trunk: there the two arteries leave the aorta separately.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The start of the aorta's arch",
+     "source": "V37"
+    },
+    {
+     "label": "Size",
+     "value": "The arch's largest branch, 4 to 5 cm (1.6 to 2 in) long",
+     "source": "V37"
+    },
+    {
+     "label": "Divides",
+     "value": "Level with the joint between the right clavicle and the sternum",
+     "source": "V37"
+    },
+    {
+     "label": "Ends as",
+     "value": "Right common carotid artery and right subclavian artery",
+     "source": "V37"
+    }
+   ],
+   "sources": [
+    "V127",
+    "V37"
+   ]
+  },
+  "inferior-vena-cava": {
+   "summary": "Blood from the legs, pelvis and abdomen goes back to the heart in this vein. It climbs the front of the spine, to the right of the aorta, and lies in a groove on the back of the liver.",
+   "facts": [
+    {
+     "label": "Formed by",
+     "value": "The two common iliac veins, at the fifth lumbar vertebra",
+     "source": "V128"
+    },
+    {
+     "label": "Takes in",
+     "value": "Veins from the kidneys, liver, lower back and diaphragm",
+     "source": "V55"
+    },
+    {
+     "label": "Passes",
+     "value": "Through the diaphragm; only about 2.5 cm (1 in) of the vein lies in the chest",
+     "source": "V55"
+    },
+    {
+     "label": "Ends in",
+     "value": "The right atrium of the heart, low at the back",
+     "source": "V55"
+    }
+   ],
+   "sources": [
+    "V129",
+    "V55"
+   ]
+  },
+  "iliac-arteries": {
+   "summary": "The aorta ends by splitting into two common iliac arteries. Each divides again: the external branch goes on to the leg, and the internal branch feeds the pelvis, buttock and genitals.",
+   "facts": [
+    {
+     "label": "Common part",
+     "value": "About 5 cm (2 in) long",
+     "source": "V130"
+    },
+    {
+     "label": "External ends as",
+     "value": "The femoral artery; the name changes at the inguinal ligament in the groin",
+     "source": "V131"
+    },
+    {
+     "label": "Internal feeds",
+     "value": "Walls and organs of the pelvis, buttock, genitals and inner thigh",
+     "source": "V132"
+    },
+    {
+     "label": "Larger branch",
+     "value": "The external one",
+     "source": "V131"
+    },
+    {
+     "label": "Before birth",
+     "value": "The internal pair runs on through the umbilical cord to the placenta",
+     "source": "V133"
+    }
+   ],
+   "sources": [
+    "V39",
+    "V130",
+    "V132"
+   ]
+  },
+  "iliac-veins": {
+   "summary": "On each side, the external iliac vein from the leg and the internal iliac vein from the pelvis meet to form one common iliac vein. Left and right then merge into the inferior vena cava.",
+   "facts": [
+    {
+     "label": "External iliac",
+     "value": "Continues the femoral vein, from the inguinal ligament in the groin upward",
+     "source": "V79"
+    },
+    {
+     "label": "Internal drains",
+     "value": "The buttock, the front of the sacrum and the pelvic organs",
+     "source": "V59"
+    },
+    {
+     "label": "Longer side",
+     "value": "The left common iliac, which slants behind the right common iliac artery",
+     "source": "V128"
+    },
+    {
+     "label": "They merge",
+     "value": "At the fifth lumbar vertebra",
+     "source": "V128"
+    },
+    {
+     "label": "Valves",
+     "value": "None in the common iliac veins",
+     "source": "V128"
+    }
+   ],
+   "sources": [
+    "V134",
+    "V79",
+    "V59"
+   ]
+  },
+  "renal-vein": {
+   "summary": "Takes cleaned blood from the kidney to the inferior vena cava, passing in front of the renal artery. The vein of the adrenal gland is shown with it.",
+   "facts": [
+    {
+     "label": "Shape",
+     "value": "Short and thick",
+     "source": "V135"
+    },
+    {
+     "label": "Left one",
+     "value": "Longer than its partner; it passes over the front of the aorta on its way",
+     "source": "V57"
+    },
+    {
+     "label": "Left also receives",
+     "value": "The vein of the left testis and, in most people, that of the left adrenal gland",
+     "source": "V57"
+    },
+    {
+     "label": "Adrenal vein",
+     "value": "On the right it drains straight into the inferior vena cava",
+     "source": "V57"
+    }
+   ],
+   "sources": [
+    "V65",
+    "V135",
+    "V57"
+   ]
+  },
+  "subclavian-artery": {
+   "summary": "Where the arm's blood supply begins. From the chest this artery arches over the first rib, behind the clavicle, and on the way gives branches to the neck, the brain, the spinal cord and the chest wall.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Right: the brachiocephalic trunk. Left: the aorta's arch",
+     "source": "V136"
+    },
+    {
+     "label": "Becomes",
+     "value": "The axillary artery, at the outer edge of the first rib",
+     "source": "V137"
+    },
+    {
+     "label": "First branch",
+     "value": "The vertebral artery, which climbs to the brain",
+     "source": "V13"
+    },
+    {
+     "label": "Three names",
+     "value": "Subclavian, axillary and brachial are stretches of one trunk to the elbow",
+     "source": "V106"
+    }
+   ],
+   "sources": [
+    "V136",
+    "V137"
+   ]
+  },
+  "superior-vena-cava": {
+   "summary": "Blood from the head, neck, arms and chest comes back to the heart through this vein. It forms just right of the sternum, where the two brachiocephalic veins, one from each side of the neck, join. Both are shown with it.",
+   "facts": [
+    {
+     "label": "Ends in",
+     "value": "The right atrium of the heart, at its top",
+     "source": "V58"
+    },
+    {
+     "label": "Length",
+     "value": "About 7 cm (2.8 in)",
+     "source": "V58"
+    },
+    {
+     "label": "Each side vein",
+     "value": "Forms where the main veins of the neck and the arm meet",
+     "source": "V138"
+    },
+    {
+     "label": "Left side vein",
+     "value": "About 6 cm (2.4 in) long; it crosses behind the top of the sternum",
+     "source": "V58"
+    },
+    {
+     "label": "Valves",
+     "value": "None",
+     "source": "V54"
+    }
+   ],
+   "sources": [
+    "V139",
+    "V58",
+    "V138"
+   ]
+  },
+  "jugular-vein": {
+   "summary": "The internal jugular, a vein that shares a sheath with the carotid artery in the side of the neck. Used blood from the brain leaves the skull through it, joined by blood from the face and neck.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "The jugular foramen, an opening in the base of the skull",
+     "source": "V140"
+    },
+    {
+     "label": "Ends as",
+     "value": "The brachiocephalic vein, once the arm's main vein has joined it",
+     "source": "V138"
+    },
+    {
+     "label": "Valves",
+     "value": "One pair, about 2.5 cm (1 in) above its lower end",
+     "source": "V140"
+    },
+    {
+     "label": "Left and right",
+     "value": "The left one is usually the smaller",
+     "source": "V140"
+    }
+   ],
+   "sources": [
+    "V141",
+    "V18",
+    "V140"
+   ]
+  },
+  "testicular-arteries": {
+   "summary": "Two thin arteries with a long way to go, from the aorta near the kidneys down to the testes. The testes themselves start out up there before birth, and the arteries lengthen as they descend.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The aorta, just under the renal arteries",
+     "source": "V142"
+    },
+    {
+     "label": "Supplies",
+     "value": "The testis and the epididymis",
+     "source": "V142"
+    },
+    {
+     "label": "Route",
+     "value": "Down the back wall of the abdomen, then through the groin in the spermatic cord",
+     "source": "V142"
+    },
+    {
+     "label": "In the scrotum",
+     "value": "It twists and turns; two or three branches feed the epididymis, the rest the testis",
+     "source": "V142"
+    }
+   ],
+   "sources": [
+    "V142",
+    "V41"
+   ]
+  },
+  "testicular-veins": {
+   "summary": "Each begins as a mesh of many veins in the spermatic cord. These merge into three or four in the groin, then two, then one, as they climb the back of the abdomen. The two sides end in different places.",
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The testis and the epididymis",
+     "source": "V55"
+    },
+    {
+     "label": "Right one ends in",
+     "value": "The inferior vena cava, meeting it at a slant",
+     "source": "V55"
+    },
+    {
+     "label": "Left one ends in",
+     "value": "The left renal vein, meeting it square on",
+     "source": "V55"
+    },
+    {
+     "label": "Name of the mesh",
+     "value": "Pampiniform plexus; most of the bulk of the spermatic cord is this mesh",
+     "source": "V55"
+    }
+   ],
+   "sources": [
+    "V55"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "V1",
+   "title": "Gray's Anatomy, 1918 edition, page 598: the arch of the palm and the finger arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/598/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V2",
+   "title": "Gray's Anatomy, 1918 edition, page 595: the deep palm arch and the ulnar artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/595/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V3",
+   "title": "Gray's Anatomy, 1918 edition, page 594: branches of the radial artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/594/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V4",
+   "title": "SEER Training Modules: Circulatory Pathways",
+   "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/pathways.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V5",
+   "title": "Medical Subject Headings (MeSH) 2027: Middle Cerebral Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D020768",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V6",
+   "title": "Medical Subject Headings (MeSH) 2027: Anterior Cerebral Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D020771",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V7",
+   "title": "Gray's Anatomy, 1918 edition, page 580: the basilar artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/580/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V8",
+   "title": "Gray's Anatomy, 1918 edition, page 574: the circle of Willis",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/574/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V9",
+   "title": "Medical Subject Headings (MeSH) 2027: Circle of Willis",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D002941",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V10",
+   "title": "Medical Subject Headings (MeSH) 2027: Ophthalmic Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D009880",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V11",
+   "title": "Gray's Anatomy, 1918 edition, page 579: the spinal arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/579/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V12",
+   "title": "Medical Subject Headings (MeSH) 2027: Vertebral Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D014711",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V13",
+   "title": "Gray's Anatomy, 1918 edition, page 578: branches of the subclavian artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/578/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V14",
+   "title": "Medical Subject Headings (MeSH) 2027: Basilar Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D001488",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V15",
+   "title": "Medical Subject Headings (MeSH) 2027: Posterior Cerebral Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D020769",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V16",
+   "title": "Gray's Anatomy, 1918 edition, page 549: the common carotid artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/549/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V17",
+   "title": "Medical Subject Headings (MeSH) 2027: Carotid Artery, Internal",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D002343",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V18",
+   "title": "Gray's Anatomy, 1918 edition, page 550: relations of the common carotid artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/550/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V19",
+   "title": "Gray's Anatomy, 1918 edition, page 1290: surface anatomy of the head and neck",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1290/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V20",
+   "title": "MedlinePlus: Carotid Artery Disease",
+   "url": "https://medlineplus.gov/carotidarterydisease.html",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" (medlineplus.gov/copyright.html)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V21",
+   "title": "Medical Subject Headings (MeSH) 2027: Carotid Artery, Common",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D017536",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V22",
+   "title": "Gray's Anatomy, 1918 edition, page 567: the internal carotid artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/567/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V23",
+   "title": "Medical Subject Headings (MeSH) 2027: Celiac Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D002445",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V24",
+   "title": "Gray's Anatomy, 1918 edition, page 605: the splenic artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/605/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V25",
+   "title": "Gray's Anatomy, 1918 edition, page 603: the celiac artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/603/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V26",
+   "title": "SEER Training Modules: Accessory Organs (of digestion)",
+   "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/accessory.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V27",
+   "title": "Medical Subject Headings (MeSH) 2027: Gastroepiploic Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D024405",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V28",
+   "title": "Medical Subject Headings (MeSH) 2027: Hepatic Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D006499",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V29",
+   "title": "Medical Subject Headings (MeSH) 2027: Splenic Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D013157",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V30",
+   "title": "Medical Subject Headings (MeSH) 2027: Portal Vein",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D011169",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V31",
+   "title": "Gray's Anatomy, 1918 edition, page 680: the hepatic veins and portal system",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/680/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V32",
+   "title": "Gray's Anatomy, 1918 edition, page 681: the portal vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/681/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V33",
+   "title": "Medical Subject Headings (MeSH) 2027: Hepatic Veins",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D006503",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V34",
+   "title": "Gray's Anatomy, 1918 edition, page 607: the superior mesenteric artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/607/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V35",
+   "title": "Medical Subject Headings (MeSH) 2027: Mesenteric Artery, Superior",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D017538",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V36",
+   "title": "Gray's Anatomy, 1918 edition, page 545: the pulmonary artery and the aorta",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/545/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V37",
+   "title": "Gray's Anatomy, 1918 edition, page 548: branches of the aortic arch",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/548/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V38",
+   "title": "MedlinePlus: Aortic Aneurysm",
+   "url": "https://medlineplus.gov/aorticaneurysm.html",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" (medlineplus.gov/copyright.html)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V39",
+   "title": "Medical Subject Headings (MeSH) 2027: Iliac Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D007083",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V40",
+   "title": "Gray's Anatomy, 1918 edition, page 600: branches of the thoracic aorta",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/600/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V41",
+   "title": "Gray's Anatomy, 1918 edition, page 612: the inferior phrenic and lumbar arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/612/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V42",
+   "title": "Medical Subject Headings (MeSH) 2027: Bronchial Arteries",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D001981",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V43",
+   "title": "Gray's Anatomy, 1918 edition, page 601: the intercostal arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/601/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V44",
+   "title": "Gray's Anatomy, 1918 edition, page 583: the internal mammary artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/583/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V45",
+   "title": "Medical Subject Headings (MeSH) 2027: Epigastric Arteries",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D019074",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V46",
+   "title": "Gray's Anatomy, 1918 edition, page 584: branches of the internal mammary artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/584/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V47",
+   "title": "Medical Subject Headings (MeSH) 2027: Mammary Arteries",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D008323",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V48",
+   "title": "Gray's Anatomy, 1918 edition, page 585: the superior epigastric artery and costocervical trunk",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/585/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V49",
+   "title": "Gray's Anatomy, 1918 edition, page 588: branches of the axillary artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/588/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V50",
+   "title": "Gray's Anatomy, 1918 edition, page 589: the humeral circumflex arteries and brachial artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/589/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V51",
+   "title": "Gray's Anatomy, 1918 edition, page 587: detours around the axillary artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/587/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V52",
+   "title": "Medical Subject Headings (MeSH) 2027: Thoracic Arteries",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D013895",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V53",
+   "title": "Gray's Anatomy, 1918 edition, page 582: the arteries of the shoulder blade",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/582/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V54",
+   "title": "Gray's Anatomy, 1918 edition, page 667: the superior vena cava and azygos vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/667/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V55",
+   "title": "Gray's Anatomy, 1918 edition, page 678: the inferior vena cava",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/678/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V56",
+   "title": "Medical Subject Headings (MeSH) 2027: Azygos Vein",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D001401",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V57",
+   "title": "Gray's Anatomy, 1918 edition, page 679: the renal and suprarenal veins",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/679/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V58",
+   "title": "Gray's Anatomy, 1918 edition, page 666: the innominate veins and superior vena cava",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/666/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V59",
+   "title": "Gray's Anatomy, 1918 edition, page 673: the hypogastric (internal iliac) vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/673/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V60",
+   "title": "Gray's Anatomy, 1918 edition, page 670: the saphenous veins",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/670/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V61",
+   "title": "Gray's Anatomy, 1918 edition, pages 609 and 610: the arteries of the colon",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/609/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V62",
+   "title": "Medical Subject Headings (MeSH) 2027: Mesenteric Artery, Inferior",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D017537",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V63",
+   "title": "Gray's Anatomy, 1918 edition, page 610: the inferior mesenteric and renal arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/610/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V64",
+   "title": "Medical Subject Headings (MeSH) 2027: Renal Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D012077",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V65",
+   "title": "Your Kidneys & How They Work",
+   "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+   "licence": "\"The majority of information on this site is copyright free and can be freely downloaded and reproduced.\" (niddk.nih.gov/copyright)",
+   "credit": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V66",
+   "title": "Gray's Anatomy, 1918 edition, page 1100: the vessels of the lungs",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1100/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V67",
+   "title": "How the Heart Works: How Blood Flows through the Heart",
+   "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+   "licence": "\"Unless noted otherwise, information posted on the NHLBI website within the nhlbi.nih.gov domain is in the public domain\" (nhlbi.nih.gov/about/contact/trademark-branding-and-logo). The videos on the page are copyright Nucleus Medical Media and are not used",
+   "credit": "National Heart, Lung, and Blood Institute, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V68",
+   "title": "Gray's Anatomy, 1918 edition, page 636: the dorsalis pedis artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/636/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V69",
+   "title": "Gray's Anatomy, 1918 edition, page 639: the plantar arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/639/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V70",
+   "title": "Gray's Anatomy, 1918 edition, page 640: the plantar arch",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/640/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V71",
+   "title": "Gray's Anatomy, 1918 edition, page 1341: surface anatomy of the leg",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1341/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V72",
+   "title": "Gray's Anatomy, 1918 edition, page 637: the foot arteries and posterior tibial artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/637/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V73",
+   "title": "Medical Subject Headings (MeSH) 2027: Femoral Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D005263",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V74",
+   "title": "Gray's Anatomy, 1918 edition, page 625: the femoral artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/625/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V75",
+   "title": "Gray's Anatomy, 1918 edition, page 631: the perforating and highest genicular arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/631/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V76",
+   "title": "Gray's Anatomy, 1918 edition, page 623: the start of the femoral artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/623/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V77",
+   "title": "Gray's Anatomy, 1918 edition, page 669: the veins of the foot and great saphenous vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/669/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V78",
+   "title": "Gray's Anatomy, 1918 edition, page 1342: surface anatomy of the leg, continued",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1342/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V79",
+   "title": "Gray's Anatomy, 1918 edition, page 672: the popliteal and femoral veins",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/672/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V80",
+   "title": "Medical Subject Headings (MeSH) 2027: Tibial Arteries",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D016909",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V81",
+   "title": "Gray's Anatomy, 1918 edition, page 1346: surface markings of the leg arteries and veins",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1346/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V82",
+   "title": "Gray's Anatomy, 1918 edition, page 635: the anterior tibial artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/635/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V83",
+   "title": "Gray's Anatomy, 1918 edition, page 632: the popliteal artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/632/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V84",
+   "title": "Medical Subject Headings (MeSH) 2027: Popliteal Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D011150",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V85",
+   "title": "Gray's Anatomy, 1918 edition, page 633: branches of the popliteal artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/633/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V86",
+   "title": "Gray's Anatomy, 1918 edition, page 634: the network around the knee",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/634/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V87",
+   "title": "Gray's Anatomy, 1918 edition, page 638: branches of the posterior tibial artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/638/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V88",
+   "title": "SEER Training Modules: Physiology of Circulation",
+   "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/physiology.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V89",
+   "title": "Medical Subject Headings (MeSH) 2027: Venous Valves",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D055422",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V90",
+   "title": "Gray's Anatomy, 1918 edition, page 671: the small saphenous vein and deep leg veins",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/671/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V91",
+   "title": "SEER Training Modules: Classification and Structure of Blood Vessels",
+   "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/classification.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V92",
+   "title": "Medical Subject Headings (MeSH) 2027: Femoral Vein",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D005268",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V93",
+   "title": "Medical Subject Headings (MeSH) 2027: Saphenous Vein",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D012501",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V94",
+   "title": "Medical Subject Headings (MeSH) 2027: Popliteal Vein",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D011152",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V95",
+   "title": "Gray's Anatomy, 1918 edition, page 660: the superficial veins of the arm",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/660/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V96",
+   "title": "Gray's Anatomy, 1918 edition, page 661: the cephalic vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/661/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V97",
+   "title": "Gray's Anatomy, 1918 edition, page 663: the deep veins of the arm",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/663/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V98",
+   "title": "Gray's Anatomy, 1918 edition, page 581: the thyrocervical trunk",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/581/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V99",
+   "title": "Gray's Anatomy, 1918 edition, page 647: the external jugular vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/647/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V100",
+   "title": "Gray's Anatomy, 1918 edition, page 664: the subclavian vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/664/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V101",
+   "title": "Medical Subject Headings (MeSH) 2027: Ulnar Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D017535",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V102",
+   "title": "Gray's Anatomy, 1918 edition, page 596: branches of the ulnar artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/596/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V103",
+   "title": "Medical Subject Headings (MeSH) 2027: Brachial Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D001916",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V104",
+   "title": "Gray's Anatomy, 1918 edition, page 591: branches of the brachial artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/591/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V105",
+   "title": "Gray's Anatomy, 1918 edition, page 1331: surface anatomy of the arm",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1331/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V106",
+   "title": "Gray's Anatomy, 1918 edition, page 575: the subclavian artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/575/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V107",
+   "title": "Gray's Anatomy, 1918 edition, page 592: the elbow network and the radial artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/592/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V108",
+   "title": "Gray's Anatomy, 1918 edition, page 586: the axillary artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/586/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V109",
+   "title": "Medical Subject Headings (MeSH) 2027: Axillary Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D001366",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V110",
+   "title": "Medical Subject Headings (MeSH) 2027: Subclavian Vein",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D013350",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V111",
+   "title": "Gray's Anatomy, 1918 edition, page 690: the thoracic duct",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/690/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V112",
+   "title": "Medical Subject Headings (MeSH) 2027: Axillary Vein",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D001367",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V113",
+   "title": "Gray's Anatomy, 1918 edition, page 662: the basilic vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/662/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V114",
+   "title": "Medical Subject Headings (MeSH) 2027: Radial Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D017534",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V115",
+   "title": "SEER Training Modules: Structure of the Heart",
+   "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/structure.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V116",
+   "title": "Gray's Anatomy, 1918 edition, page 526: the heart",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/526/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V117",
+   "title": "SEER Training Modules: Heart",
+   "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V118",
+   "title": "How the Heart Works: How the Heart Beats",
+   "url": "https://www.nhlbi.nih.gov/health/heart/heart-beats",
+   "licence": "\"Unless noted otherwise, information posted on the NHLBI website within the nhlbi.nih.gov domain is in the public domain\" (nhlbi.nih.gov/about/contact/trademark-branding-and-logo). The videos on the page are copyright Nucleus Medical Media and are not used",
+   "credit": "National Heart, Lung, and Blood Institute, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V119",
+   "title": "Gray's Anatomy, 1918 edition, page 546: the ascending aorta and right coronary artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/546/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V120",
+   "title": "Gray's Anatomy, 1918 edition, page 547: the coronary arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/547/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V121",
+   "title": "Medical Subject Headings (MeSH) 2027: Coronary Sinus",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D054326",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V122",
+   "title": "Gray's Anatomy, 1918 edition, page 642: the pulmonary veins and coronary sinus",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/642/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V123",
+   "title": "Gray's Anatomy, 1918 edition, page 643: the cardiac veins",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/643/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V124",
+   "title": "Medical Subject Headings (MeSH) 2027: Pulmonary Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D011651",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V125",
+   "title": "Gray's Anatomy, 1918 edition, pages 543 and 544: the pulmonary artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/543/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V126",
+   "title": "Medical Subject Headings (MeSH) 2027: Pulmonary Veins",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D011667",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V127",
+   "title": "Medical Subject Headings (MeSH) 2027: Brachiocephalic Trunk",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D016122",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V128",
+   "title": "Gray's Anatomy, 1918 edition, page 677: the common iliac veins",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/677/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V129",
+   "title": "Medical Subject Headings (MeSH) 2027: Vena Cava, Inferior",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D014682",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V130",
+   "title": "Gray's Anatomy, 1918 edition, page 613: the common iliac arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/613/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V131",
+   "title": "Gray's Anatomy, 1918 edition, page 622: the external iliac artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/622/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V132",
+   "title": "Gray's Anatomy, 1918 edition, page 614: the hypogastric (internal iliac) artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/614/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V133",
+   "title": "Gray's Anatomy, 1918 edition, page 615: the hypogastric artery before and after birth",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/615/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V134",
+   "title": "Medical Subject Headings (MeSH) 2027: Iliac Vein",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D007084",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V135",
+   "title": "Medical Subject Headings (MeSH) 2027: Renal Veins",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D012082",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V136",
+   "title": "Medical Subject Headings (MeSH) 2027: Subclavian Artery",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D013348",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V137",
+   "title": "Gray's Anatomy, 1918 edition, page 577: the subclavian artery, continued",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/577/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V138",
+   "title": "Medical Subject Headings (MeSH) 2027: Brachiocephalic Veins",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D016121",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V139",
+   "title": "Medical Subject Headings (MeSH) 2027: Vena Cava, Superior",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D014683",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V140",
+   "title": "Gray's Anatomy, 1918 edition, page 648: the internal jugular vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/648/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V141",
+   "title": "Medical Subject Headings (MeSH) 2027: Jugular Veins",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D007601",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V142",
+   "title": "Gray's Anatomy, 1918 edition, page 611: the spermatic (testicular) arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/611/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V143",
+   "title": "Peculiarities in coronary sinus anatomy: implications for successful cannulation from an autoptic study (Europace, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8576278/",
+   "licence": "CC BY 4.0",
+   "credit": "S Sławek-Szmyt, K Szmyt, C Żaba, M Grygier, M Lesiak, A Araszkiewicz",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "V144",
+   "title": "Gray's Anatomy, 1918 edition, page 613: the middle sacral artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/613/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "V180",
+   "title": "Contribution to the study of the tributaries and the termination of the external jugular vein (Surgical and Radiologic Anatomy, 1994; abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7940081/",
+   "licence": "Copyrighted abstract; read for facts only",
+   "credit": "B Deslaugiers, P Vaysse, J M Combes and others",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "V181",
+   "title": "StatPearls: Peripheral Pulse",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542175/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Barret Zimmerman, Donna Williams; StatPearls Publishing LLC, 2025; read through Europe PMC",
+   "accessed": "2026-12-29"
+  }
+ ]
+}

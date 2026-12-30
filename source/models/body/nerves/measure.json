@@ -1,0 +1,2510 @@
+{
+ "file": {
+  "parts": 60,
+  "triangles": 59958,
+  "triangles allowed": 60000,
+  "megabytes": 1.12,
+  "extensions": [],
+  "textures": 0,
+  "materials": 1,
+  "nodes with a transform": 0,
+  "attributes": [
+   "NORMAL",
+   "POSITION"
+  ],
+  "single nerves (closed tubes)": 626,
+  "faults (not closed, loose, doubled, inside out, wrong normals or properties)": [],
+  "smallest face, mm2": 0.0124,
+  "shortest edge": 0.114,
+  "largest distance of a point of the file from the stored nerves": 0.0001
+ },
+ "bends": {
+  "turn at a joint between two pieces of a tube, degrees (joints buried inside another nerve are left out)": {
+   "face, scalp, neck, hands and feet": {
+    "joints": 1215,
+    "half are below": 10.8,
+    "90 % are below": 12.6,
+    "99 % are below": 14.4,
+    "largest": [
+     16.1,
+     "median, thumb outer side",
+     "left"
+    ],
+    "over 20 degrees": 0,
+    "over 20 degrees between two pieces longer than 8 mm (these show as corners)": 0
+   },
+   "all others": {
+    "joints": 2667,
+    "half are below": 13.9,
+    "90 % are below": 20.4,
+    "99 % are below": 26.2,
+    "largest": [
+     31.0,
+     "L4 root back",
+     "left"
+    ],
+    "over 20 degrees": 296,
+    "over 20 degrees between two pieces longer than 8 mm (these show as corners)": 0
+   }
+  },
+  "tightest curve of a centre line, as a multiple of the nerve's half-width there (under 1 it would fold)": [
+   2.19,
+   "mandibular and inferior alveolar",
+   "left"
+  ],
+  "nerves that end in a stump less than 15 mm beyond their last branch": [],
+  "sides of the tubes": {
+   "5": 431,
+   "7": 194,
+   "16": 1
+  }
+ },
+ "joints": {
+  "branch ends that must lie inside another nerve, the cord or the brain stem": 920,
+  "of these, outside": []
+ },
+ "bones": {
+  "points of the meshes tested": 211105,
+  "inside a bone by more than .1 mm but not in a canal, groove or hole that it uses": [],
+  "in a canal or hole": [
+   {
+    "part": "cauda-equina",
+    "bone": "Sacrum",
+    "where": "canal of the sacrum (not hollow in this body)",
+    "points inside": 2577,
+    "deepest": 13.71,
+    "at": [
+     -2,
+     -34,
+     889
+    ]
+   },
+   {
+    "part": "right-sacral-spinal-nerves",
+    "bone": "Sacrum",
+    "where": "canal and front holes of the sacrum (the sacrum of this body has no canal inside)",
+    "points inside": 375,
+    "deepest": 8.14,
+    "at": [
+     -11,
+     -40,
+     892
+    ]
+   },
+   {
+    "part": "left-sacral-spinal-nerves",
+    "bone": "Sacrum",
+    "where": "canal and front holes of the sacrum (the sacrum of this body has no canal inside)",
+    "points inside": 374,
+    "deepest": 8.13,
+    "at": [
+     9,
+     -40,
+     892
+    ]
+   },
+   {
+    "part": "left-facial-nerve",
+    "bone": "Left temporal bone",
+    "where": "inner ear canal and facial canal (closed in this body)",
+    "points inside": 348,
+    "deepest": 7.98,
+    "at": [
+     38,
+     -82,
+     1509
+    ]
+   },
+   {
+    "part": "right-facial-nerve",
+    "bone": "Right temporal bone",
+    "where": "inner ear canal and facial canal (closed in this body)",
+    "points inside": 347,
+    "deepest": 7.48,
+    "at": [
+     -39,
+     -81,
+     1510
+    ]
+   },
+   {
+    "part": "right-trigeminal-nerve",
+    "bone": "Mandible",
+    "where": "canal of the lower jaw",
+    "points inside": 294,
+    "deepest": 6.6,
+    "at": [
+     -30,
+     -138,
+     1442
+    ]
+   },
+   {
+    "part": "left-trigeminal-nerve",
+    "bone": "Mandible",
+    "where": "canal of the lower jaw",
+    "points inside": 294,
+    "deepest": 6.55,
+    "at": [
+     29,
+     -138,
+     1443
+    ]
+   },
+   {
+    "part": "right-trigeminal-nerve",
+    "bone": "Right maxilla",
+    "where": "canal under the eye socket",
+    "points inside": 57,
+    "deepest": 3.97,
+    "at": [
+     -29,
+     -155,
+     1496
+    ]
+   },
+   {
+    "part": "left-trigeminal-nerve",
+    "bone": "Left maxilla",
+    "where": "canal under the eye socket",
+    "points inside": 65,
+    "deepest": 3.72,
+    "at": [
+     27,
+     -156,
+     1496
+    ]
+   },
+   {
+    "part": "left-accessory-nerve",
+    "bone": "Occipital bone",
+    "where": "jugular opening",
+    "points inside": 155,
+    "deepest": 3.09,
+    "at": [
+     21,
+     -73,
+     1493
+    ]
+   },
+   {
+    "part": "right-accessory-nerve",
+    "bone": "Occipital bone",
+    "where": "jugular opening",
+    "points inside": 158,
+    "deepest": 3.09,
+    "at": [
+     -23,
+     -73,
+     1493
+    ]
+   },
+   {
+    "part": "left-vagus-nerve",
+    "bone": "Occipital bone",
+    "where": "jugular opening",
+    "points inside": 34,
+    "deepest": 2.48,
+    "at": [
+     20,
+     -76,
+     1497
+    ]
+   },
+   {
+    "part": "left-pudendal-nerve",
+    "bone": "Sacrum",
+    "where": "fourth front hole of the sacrum",
+    "points inside": 97,
+    "deepest": 2.43,
+    "at": [
+     23,
+     -17,
+     834
+    ]
+   },
+   {
+    "part": "right-pudendal-nerve",
+    "bone": "Sacrum",
+    "where": "fourth front hole of the sacrum",
+    "points inside": 96,
+    "deepest": 2.35,
+    "at": [
+     -25,
+     -18,
+     833
+    ]
+   },
+   {
+    "part": "right-vagus-nerve",
+    "bone": "Occipital bone",
+    "where": "jugular opening",
+    "points inside": 31,
+    "deepest": 2.28,
+    "at": [
+     -22,
+     -76,
+     1496
+    ]
+   },
+   {
+    "part": "right-trigeminal-nerve",
+    "bone": "Sphenoid bone",
+    "where": "oval and round holes of the skull base",
+    "points inside": 46,
+    "deepest": 2.15,
+    "at": [
+     -19,
+     -116,
+     1517
+    ]
+   },
+   {
+    "part": "left-trigeminal-nerve",
+    "bone": "Sphenoid bone",
+    "where": "oval and round holes of the skull base",
+    "points inside": 50,
+    "deepest": 2.06,
+    "at": [
+     18,
+     -116,
+     1517
+    ]
+   },
+   {
+    "part": "right-sympathetic-trunk",
+    "bone": "Sacrum",
+    "where": "front holes of the sacrum, where the short ties reach the nerves",
+    "points inside": 26,
+    "deepest": 1.62,
+    "at": [
+     -22,
+     -16,
+     835
+    ]
+   },
+   {
+    "part": "left-sympathetic-trunk",
+    "bone": "Sacrum",
+    "where": "front holes of the sacrum, where the short ties reach the nerves",
+    "points inside": 27,
+    "deepest": 1.6,
+    "at": [
+     21,
+     -16,
+     834
+    ]
+   }
+  ]
+ },
+ "skin": {
+  "rule": "at least 2 mm of cover, except where a source says that the nerve lies just beneath the skin",
+  "nerves with less than 2 mm somewhere, and why that is right": {
+   "median, index and middle, inner finger": "the nerves of a finger run nearer to the skin than its arteries [gray, 66015]",
+   "median, index and middle, outer finger": "the nerves of a finger run nearer to the skin than its arteries [gray, 66015]",
+   "median, middle and ring, inner finger": "the nerves of a finger run nearer to the skin than its arteries [gray, 66015]",
+   "median, middle and ring, outer finger": "the nerves of a finger run nearer to the skin than its arteries [gray, 66015]",
+   "median, thumb inner side": "the nerves of a finger run nearer to the skin than its arteries [gray, 66015]",
+   "radial, back of middle finger": "has pierced the deep fascia and runs under the skin of the back of the hand [gray, 66201 and 66335]",
+   "radial, back of thumb": "has pierced the deep fascia and runs under the skin of the back of the hand [gray, 66201 and 66335]",
+   "transverse cervical": "divides beneath the platysma, a thin muscle in the layer right under the skin [gray, 65266 and 29438]",
+   "transverse cervical, upper branch": "divides beneath the platysma, a thin muscle in the layer right under the skin [gray, 65266 and 29438]",
+   "ulnar, back of ring finger": "has pierced the deep fascia and runs under the skin of the back of the hand [gray, 66201 and 66335]",
+   "ulnar, back of the hand": "has pierced the deep fascia and runs under the skin of the back of the hand [gray, 66201 and 66335]",
+   "ulnar, little finger inner side": "the nerves of a finger run nearer to the skin than its arteries [gray, 66015]",
+   "ulnar, ring and little, inner finger": "the nerves of a finger run nearer to the skin than its arteries [gray, 66015]",
+   "ulnar, ring and little, outer finger": "the nerves of a finger run nearer to the skin than its arteries [gray, 66015]"
+  },
+  "their least cover": {
+   "left-cervical-plexus": {
+    "transverse cervical": 1.2,
+    "transverse cervical, upper branch": 1.3
+   },
+   "left-median-nerve": {
+    "median, thumb inner side": 1.4,
+    "median, index and middle, outer finger": 1.5,
+    "median, index and middle, inner finger": 1.5,
+    "median, middle and ring, inner finger": 1.4
+   },
+   "left-radial-nerve": {
+    "radial, back of thumb": 1.9,
+    "radial, back of middle finger": 1.6
+   },
+   "left-ulnar-nerve": {
+    "ulnar, ring and little, outer finger": 1.8,
+    "ulnar, ring and little, inner finger": 1.4,
+    "ulnar, little finger inner side": 1.8,
+    "ulnar, back of the hand": 1.7
+   },
+   "right-cervical-plexus": {
+    "transverse cervical": 1.2,
+    "transverse cervical, upper branch": 1.3
+   },
+   "right-median-nerve": {
+    "median, thumb inner side": 1.4,
+    "median, index and middle, outer finger": 1.4,
+    "median, middle and ring, outer finger": 1.4,
+    "median, middle and ring, inner finger": 1.7
+   },
+   "right-ulnar-nerve": {
+    "ulnar, ring and little, outer finger": 1.4,
+    "ulnar, ring and little, inner finger": 1.5,
+    "ulnar, little finger inner side": 1.8,
+    "ulnar, back of the hand": 1.4,
+    "ulnar, back of ring finger": 1.8
+   }
+  },
+  "for comparison: cover of the finger arteries that the body came with (5 % of the points have less than the first number, half less than the second)": {
+   "Medial proper palmar digital artery of left index finger": [
+    0.0,
+    3.2
+   ],
+   "Lateral proper palmar digital artery of left middle finger": [
+    1.8,
+    3.2
+   ],
+   "Lateral proper palmar digital artery of left ring finger": [
+    0.8,
+    2.4
+   ],
+   "Lateral proper palmar digital artery of left little finger": [
+    1.2,
+    2.4
+   ],
+   "Medial proper palmar digital artery of right index finger": [
+    -1.1,
+    2.2
+   ],
+   "Lateral proper palmar digital artery of right middle finger": [
+    3.0,
+    4.7
+   ],
+   "Lateral proper palmar digital artery of right ring finger": [
+    2.0,
+    3.8
+   ],
+   "Medial proper palmar digital artery of right middle finger": [
+    0.7,
+    3.3
+   ],
+   "Lateral proper palmar digital artery of right little finger": [
+    2.0,
+    3.5
+   ],
+   "Medial proper palmar digital artery of right ring finger": [
+    2.4,
+    4.2
+   ]
+  },
+  "outside the skin": [],
+  "free ends of nerves of the skin": 102,
+  "the five that end deepest under it, mm (passed up to 10)": [
+   [
+    8.7,
+    "superficial fibular, to outer third toe",
+    "right"
+   ],
+   [
+    8.4,
+    "superficial fibular, to outer third toe",
+    "left"
+   ],
+   [
+    7.3,
+    "superficial fibular, to outer fourth toe",
+    "right"
+   ],
+   [
+    6.7,
+    "superficial fibular, to outer fourth toe",
+    "left"
+   ],
+   [
+    6.7,
+    "superficial fibular, middle branch",
+    "left"
+   ]
+  ]
+ },
+ "vessels": {
+  "points of the meshes tested": 91189,
+  "arteries": {
+   "nerves that press more than .5 mm into one": 17,
+   "deepest eight": [
+    [
+     "saphenous",
+     "right",
+     "Set of perforating arteries",
+     1.01,
+     [
+      -62,
+      -131,
+      795
+     ]
+    ],
+    [
+     "radial and its superficial branch",
+     "right",
+     "Right circumflex scapular artery",
+     0.91,
+     [
+      -141,
+      -81,
+      1291
+     ]
+    ],
+    [
+     "C5 and upper trunk",
+     "right",
+     "Right dorsal scapular artery",
+     0.81,
+     [
+      -63,
+      -91,
+      1359
+     ]
+    ],
+    [
+     "saphenous",
+     "left",
+     "Set of perforating arteries",
+     0.79,
+     [
+      62,
+      -131,
+      795
+     ]
+    ],
+    [
+     "branch to vastus lateralis and intermedius",
+     "right",
+     "Set of perforating arteries",
+     0.75,
+     [
+      -82,
+      -118,
+      758
+     ]
+    ],
+    [
+     "medial cutaneous of forearm",
+     "right",
+     "Right subscapular artery",
+     0.69,
+     [
+      -134,
+      -89,
+      1290
+     ]
+    ],
+    [
+     "branch to vastus lateralis and intermedius",
+     "left",
+     "Set of perforating arteries",
+     0.66,
+     [
+      82,
+      -118,
+      758
+     ]
+    ],
+    [
+     "front skin branch, inner",
+     "right",
+     "Set of perforating arteries",
+     0.64,
+     [
+      -62,
+      -130,
+      799
+     ]
+    ]
+   ]
+  },
+  "veins": {
+   "nerves that press more than .5 mm into one": 43,
+   "deepest eight": [
+    [
+     "S1",
+     "right",
+     "Right internal iliac vein",
+     2.42,
+     [
+      -27,
+      -51,
+      875
+     ]
+    ],
+    [
+     "S1 to plexus",
+     "right",
+     "Right internal iliac vein",
+     2.18,
+     [
+      -28,
+      -52,
+      874
+     ]
+    ],
+    [
+     "sympathetic trunk",
+     "right",
+     "Right renal vein",
+     1.88,
+     [
+      -20,
+      -107,
+      1023
+     ]
+    ],
+    [
+     "S1 to plexus",
+     "right",
+     "Right superior gluteal vein",
+     1.77,
+     [
+      -37,
+      -48,
+      852
+     ]
+    ],
+    [
+     "ulnar",
+     "left",
+     "Left basilic vein",
+     1.59,
+     [
+      185,
+      -65,
+      1073
+     ]
+    ],
+    [
+     "ulnar",
+     "right",
+     "Right basilic vein",
+     1.52,
+     [
+      -185,
+      -65,
+      1075
+     ]
+    ],
+    [
+     "ilio-inguinal",
+     "left",
+     "Left superior epigastric vein",
+     1.49,
+     [
+      40,
+      -154,
+      816
+     ]
+    ],
+    [
+     "tie to L2",
+     "right",
+     "Left ascending lumbar vein",
+     1.45,
+     [
+      -20,
+      -104,
+      1016
+     ]
+    ]
+   ]
+  }
+ },
+ "organs": {
+  "in the heart, windpipe, bronchi, gullet or stomach by more than .3 mm (passed up to .6 mm)": [
+   [
+    "vagus left",
+    "left",
+    "Wall of left atrium",
+    0.45,
+    [
+     10,
+     -73,
+     1226
+    ]
+   ]
+  ],
+  "why not nothing": "behind the heart the left atrium and the aorta of this body touch (less than .3 mm apart at heights 1224 to 1236 mm), so the left vagus, which passes between them, presses into both",
+  "in other organs by more than .5 mm": {
+   "the nerve of the tongue ends in it": [
+    [
+     "lingual",
+     "right",
+     "Tongue",
+     4.99,
+     [
+      -11,
+      -154,
+      1452
+     ]
+    ],
+    [
+     "lingual",
+     "left",
+     "Tongue",
+     4.58,
+     [
+      11,
+      -149,
+      1452
+     ]
+    ]
+   ],
+   "the bowel of this body fills the hollow of the hip bone and lies in the front of iliacus and psoas and against the belly wall, where these nerves run": [
+    [
+     "femoral",
+     "left",
+     "Descending colon",
+     14.1,
+     [
+      77,
+      -110,
+      868
+     ]
+    ],
+    [
+     "lateral femoral cutaneous",
+     "right",
+     "Ascending colon",
+     12.4,
+     [
+      -110,
+      -114,
+      905
+     ]
+    ],
+    [
+     "lateral femoral cutaneous",
+     "left",
+     "Descending colon",
+     11.83,
+     [
+      98,
+      -100,
+      915
+     ]
+    ],
+    [
+     "genitofemoral",
+     "right",
+     "Distal part of ileum",
+     6.6,
+     [
+      -54,
+      -134,
+      835
+     ]
+    ],
+    [
+     "femoral",
+     "right",
+     "Ascending colon",
+     4.18,
+     [
+      -82,
+      -98,
+      887
+     ]
+    ],
+    [
+     "genitofemoral, branch to the thigh",
+     "right",
+     "Distal part of ileum",
+     4.04,
+     [
+      -58,
+      -129,
+      836
+     ]
+    ],
+    [
+     "genitofemoral",
+     "left",
+     "Distal part of ileum",
+     1.71,
+     [
+      42,
+      -146,
+      826
+     ]
+    ],
+    [
+     "T12 right",
+     "right",
+     "Ascending colon",
+     1.1,
+     [
+      -114,
+      -106,
+      968
+     ]
+    ],
+    [
+     "T12 right",
+     "right",
+     "Taenia omentalis",
+     0.79,
+     [
+      -115,
+      -106,
+      968
+     ]
+    ]
+   ],
+   "the rectum of this body lies on the sacrum without a gap": [
+    [
+     "sympathetic trunk",
+     "left",
+     "Rectum",
+     2.92,
+     [
+      3,
+      -14,
+      813
+     ]
+    ],
+    [
+     "sympathetic trunk",
+     "right",
+     "Rectum",
+     2.65,
+     [
+      -4,
+      -15,
+      812
+     ]
+    ],
+    [
+     "tie to S4",
+     "left",
+     "Rectum",
+     1.77,
+     [
+      7,
+      -14,
+      827
+     ]
+    ],
+    [
+     "S5",
+     "left",
+     "Rectum",
+     1.23,
+     [
+      13,
+      -15,
+      817
+     ]
+    ],
+    [
+     "Co1",
+     "left",
+     "Rectum",
+     0.76,
+     [
+      9,
+      -15,
+      807
+     ]
+    ],
+    [
+     "Co1 root",
+     "left",
+     "Rectum",
+     0.56,
+     [
+      9,
+      -14,
+      807
+     ]
+    ],
+    [
+     "Co1",
+     "right",
+     "Rectum",
+     0.51,
+     [
+      -11,
+      -16,
+      805
+     ]
+    ]
+   ],
+   "the left lobe of the liver of this body lies on the end of the gullet without a gap": [
+    [
+     "branch towards the liver",
+     "left",
+     "Hepatovenous segment IV",
+     8.94,
+     [
+      -2,
+      -147,
+      1126
+     ]
+    ],
+    [
+     "vagus left",
+     "left",
+     "Hepatovenous segment III",
+     7.18,
+     [
+      14,
+      -137,
+      1119
+     ]
+    ],
+    [
+     "branch towards the liver",
+     "left",
+     "Hepatovenous segment III",
+     3.88,
+     [
+      11,
+      -132,
+      1122
+     ]
+    ]
+   ],
+   "the kidney of this body touches the muscles behind it": [],
+   "they touch": [],
+   "NOT EXPLAINED": []
+  }
+ },
+ "muscles": {
+  "places tested along the middle of the finished nerves, one per mm": 71670,
+  "of these more than 1 mm inside a muscle that the nerve does not pass through": 1586,
+  "share, %": 2.2,
+  "deepest twenty: depth, length in mm, nerve, side, muscle": [
+   [
+    6.8,
+    20,
+    "tibial",
+    "left",
+    "Left soleus"
+   ],
+   [
+    6.7,
+    18,
+    "tibial",
+    "right",
+    "Right soleus"
+   ],
+   [
+    3.8,
+    17,
+    "accessory",
+    "right",
+    "Descending part of right trapezius"
+   ],
+   [
+    3.7,
+    17,
+    "accessory",
+    "left",
+    "Descending part of left trapezius"
+   ],
+   [
+    3.5,
+    18,
+    "obturator, front branch",
+    "left",
+    "Left adductor brevis"
+   ],
+   [
+    3.3,
+    5,
+    "branch to the hamstring muscles",
+    "left",
+    "Long head of left biceps femoris"
+   ],
+   [
+    3.1,
+    10,
+    "branch to the outer calf muscle",
+    "right",
+    "Right plantaris"
+   ],
+   [
+    3.1,
+    4,
+    "branch to the hamstring muscles",
+    "right",
+    "Long head of right biceps femoris"
+   ],
+   [
+    3.0,
+    33,
+    "radial and its superficial branch",
+    "right",
+    "Lateral head of right triceps brachii"
+   ],
+   [
+    3.0,
+    32,
+    "radial and its superficial branch",
+    "left",
+    "Lateral head of left triceps brachii"
+   ],
+   [
+    2.9,
+    19,
+    "obturator, front branch",
+    "right",
+    "Right adductor brevis"
+   ],
+   [
+    2.9,
+    13,
+    "sympathetic trunk",
+    "right",
+    "Right psoas major"
+   ],
+   [
+    2.9,
+    7,
+    "deep fibular",
+    "right",
+    "Right extensor digitorum longus"
+   ],
+   [
+    2.8,
+    16,
+    "iliohypogastric",
+    "right",
+    "Right external oblique"
+   ],
+   [
+    2.8,
+    8,
+    "branch to the outer calf muscle",
+    "left",
+    "Left plantaris"
+   ],
+   [
+    2.8,
+    6,
+    "genitofemoral",
+    "left",
+    "Left psoas major"
+   ],
+   [
+    2.7,
+    30,
+    "radial and its superficial branch",
+    "right",
+    "Medial head of right triceps brachii"
+   ],
+   [
+    2.6,
+    29,
+    "radial and its superficial branch",
+    "left",
+    "Medial head of left triceps brachii"
+   ],
+   [
+    2.5,
+    8,
+    "obturator, front branch",
+    "left",
+    "Left adductor magnus"
+   ],
+   [
+    2.5,
+    7,
+    "obturator, front branch",
+    "right",
+    "Right adductor magnus"
+   ]
+  ],
+  "muscles that nerves do pass through": "table THROUGH in routes.py"
+ },
+ "passes": {
+  "ulnar nerve behind the inner (medial) epicondyle": {
+   "left": {
+    "behind its tip": 8.8,
+    "clear of the bone": 0.9,
+    "under the skin": 14.4,
+    "passed": true
+   },
+   "right": {
+    "behind its tip": 8.8,
+    "clear of the bone": 0.7,
+    "under the skin": 13.2,
+    "passed": true
+   }
+  },
+  "median nerve under the flexor retinaculum of the wrist": {
+   "left": {
+    "covered by it for": 14.6,
+    "behind its inner face": [
+     0.5,
+     4.2
+    ],
+    "clear of the wrist bones": 5.6,
+    "passed": true
+   },
+   "right": {
+    "covered by it for": 16.1,
+    "behind its inner face": [
+     0.6,
+     4.3
+    ],
+    "clear of the wrist bones": 4.9,
+    "passed": true
+   }
+  },
+  "radial nerve in its groove behind the humerus": {
+   "left": {
+    "comes behind the bone and leaves it on the outer side at percent of the way from its top to the outer epicondyle": [
+     49.3,
+     66.6
+    ],
+    "clear of the bone in the middle of the back": 0.5,
+    "lies within 3 mm of the back of the bone for": 74.0,
+    "published": "enters the groove at 40.5 % and leaves it at 57 % [radial-humerus]",
+    "passed": true
+   },
+   "right": {
+    "comes behind the bone and leaves it on the outer side at percent of the way from its top to the outer epicondyle": [
+     49.4,
+     66.8
+    ],
+    "clear of the bone in the middle of the back": 0.39,
+    "lies within 3 mm of the back of the bone for": 76.0,
+    "published": "enters the groove at 40.5 % and leaves it at 57 % [radial-humerus]",
+    "passed": true
+   }
+  },
+  "axillary nerve round the surgical neck of the humerus": {
+   "left": {
+    "turns round the bone by degrees": 199.0,
+    "behind it": true,
+    "clear of the bone": [
+     0.28,
+     1.0
+    ],
+    "from the outer tip of the acromion to the nerve on the outer side": 60.0,
+    "published": "71 (52 to 90) from the tip of the acromion [axillary-mri]",
+    "passed": true
+   },
+   "right": {
+    "turns round the bone by degrees": 199.0,
+    "behind it": true,
+    "clear of the bone": [
+     0.3,
+     1.1
+    ],
+    "from the outer tip of the acromion to the nerve on the outer side": 58.0,
+    "published": "71 (52 to 90) from the tip of the acromion [axillary-mri]",
+    "passed": true
+   }
+  },
+  "phrenic nerve in front of the front (anterior) scalene muscle": {
+   "left": {
+    "height and gap in front of the muscle and place across it from inner 0 to outer border 1": [
+     [
+      1388,
+      2.3,
+      0.99
+     ],
+     [
+      1384,
+      1.4,
+      0.9
+     ],
+     [
+      1380,
+      1.8,
+      0.79
+     ],
+     [
+      1376,
+      1.9,
+      0.66
+     ],
+     [
+      1372,
+      2.4,
+      0.52
+     ],
+     [
+      1368,
+      4.0,
+      0.36
+     ],
+     [
+      1364,
+      7.0,
+      0.18
+     ],
+     [
+      1360,
+      10.1,
+      -0.02
+     ]
+    ],
+    "passed": true
+   },
+   "right": {
+    "height and gap in front of the muscle and place across it from inner 0 to outer border 1": [
+     [
+      1388,
+      1.2,
+      0.98
+     ],
+     [
+      1384,
+      0.8,
+      0.91
+     ],
+     [
+      1380,
+      1.0,
+      0.8
+     ],
+     [
+      1376,
+      1.5,
+      0.69
+     ],
+     [
+      1372,
+      2.1,
+      0.56
+     ],
+     [
+      1368,
+      3.8,
+      0.4
+     ],
+     [
+      1364,
+      6.8,
+      0.23
+     ]
+    ],
+    "passed": true
+   }
+  },
+  "vagus nerve between carotid artery and jugular vein": {
+   "left": {
+    "height and place from artery 0 to vein 1 and mm behind the line between them and gaps to artery and vein": [
+     [
+      1372,
+      0.28,
+      4.7,
+      3.1,
+      5.5
+     ],
+     [
+      1367,
+      0.35,
+      3.9,
+      2.6,
+      4.3
+     ],
+     [
+      1362,
+      0.4,
+      3.5,
+      2.6,
+      3.7
+     ],
+     [
+      1357,
+      0.45,
+      3.4,
+      3.2,
+      3.4
+     ],
+     [
+      1352,
+      0.49,
+      3.6,
+      4.3,
+      3.6
+     ]
+    ],
+    "passed": true
+   },
+   "right": {
+    "height and place from artery 0 to vein 1 and mm behind the line between them and gaps to artery and vein": [
+     [
+      1372,
+      0.24,
+      8.6,
+      5.5,
+      8.2
+     ],
+     [
+      1367,
+      0.28,
+      7.9,
+      4.8,
+      7.2
+     ],
+     [
+      1362,
+      0.32,
+      7.0,
+      3.8,
+      6.1
+     ],
+     [
+      1357,
+      0.3,
+      6.1,
+      2.9,
+      5.6
+     ],
+     [
+      1352,
+      0.28,
+      6.0,
+      2.5,
+      5.5
+     ]
+    ],
+    "passed": true
+   }
+  },
+  "femoral nerve on the outer side of the femoral artery at the groin": {
+   "left": {
+    "height and mm to the outer side centre to centre and gap": [
+     [
+      820,
+      20.2,
+      10.4
+     ],
+     [
+      811,
+      16.5,
+      7.0
+     ],
+     [
+      802,
+      13.4,
+      6.2
+     ]
+    ],
+    "passed": true
+   },
+   "right": {
+    "height and mm to the outer side centre to centre and gap": [
+     [
+      820,
+      19.1,
+      9.3
+     ],
+     [
+      811,
+      16.3,
+      6.9
+     ],
+     [
+      802,
+      13.8,
+      6.5
+     ]
+    ],
+    "passed": true
+   }
+  },
+  "sciatic nerve below piriformis, between the seat bone (ischial tuberosity) and the greater trochanter": {
+   "left": {
+    "passes under the muscle from front to back with its centre at least this far below it": 6.1,
+    "nowhere nearer to the muscle than": 4.3,
+    "place from the seat bone 0 to the trochanter 1": 0.23,
+    "surface clear of all bones": 1.3,
+    "published": ".1 to .6, on average a third of the way [sciatic-loc]",
+    "passed": true
+   },
+   "right": {
+    "passes under the muscle from front to back with its centre at least this far below it": 6.4,
+    "nowhere nearer to the muscle than": 4.3,
+    "place from the seat bone 0 to the trochanter 1": 0.25,
+    "surface clear of all bones": 1.2,
+    "published": ".1 to .6, on average a third of the way [sciatic-loc]",
+    "passed": true
+   }
+  },
+  "common fibular nerve and its deep branch round the neck of the fibula": {
+   "left": {
+    "turns round the bone by degrees from behind to the front": 147.0,
+    "clear of the bone": [
+     0.9,
+     5.8
+    ],
+    "on the outer side at mm below the tip of the fibula": 30.9,
+    "under the skin": 11.3,
+    "published": "29.4 (sd 4.5) below the tip [cfn-landmark]",
+    "passed": true
+   },
+   "right": {
+    "turns round the bone by degrees from behind to the front": 139.0,
+    "clear of the bone": [
+     0.9,
+     5.7
+    ],
+    "on the outer side at mm below the tip of the fibula": 29.9,
+    "under the skin": 12.1,
+    "published": "29.4 (sd 4.5) below the tip [cfn-landmark]",
+    "passed": true
+   }
+  },
+  "tibial nerve behind the inner (medial) malleolus": {
+   "left": {
+    "behind its back edge": 12.0,
+    "from its tip": 29.8,
+    "published": "21.7 (10.3 to 32.8) from the malleolus [tibial-retromal]",
+    "under the skin": 19.4,
+    "passed": true
+   },
+   "right": {
+    "behind its back edge": 11.7,
+    "from its tip": 30.8,
+    "published": "21.7 (10.3 to 32.8) from the malleolus [tibial-retromal]",
+    "under the skin": 19.1,
+    "passed": true
+   }
+  },
+  "each intercostal nerve under its rib, below the artery": {
+   "left": {
+    "per nerve mm below the lower edge of the rib and mm below the artery median and least": {
+     "T1": [
+      4.2,
+      2.4,
+      1.9
+     ],
+     "T2": [
+      4.1,
+      2.4,
+      1.8
+     ],
+     "T3": [
+      3.9,
+      2.5,
+      2.1
+     ],
+     "T4": [
+      3.0,
+      2.6,
+      1.8
+     ],
+     "T5": [
+      3.1,
+      2.4,
+      0.9
+     ],
+     "T6": [
+      2.6,
+      2.6,
+      1.2
+     ],
+     "T7": [
+      3.3,
+      2.5,
+      1.7
+     ],
+     "T8": [
+      3.4,
+      2.6,
+      1.5
+     ],
+     "T9": [
+      2.1,
+      2.6,
+      1.7
+     ],
+     "T10": [
+      1.5,
+      2.6,
+      2.2
+     ],
+     "T11": [
+      -0.8,
+      2.6,
+      1.4
+     ],
+     "T12": [
+      -0.9,
+      2.8,
+      2.5
+     ]
+    },
+    "passed": true
+   },
+   "right": {
+    "per nerve mm below the lower edge of the rib and mm below the artery median and least": {
+     "T1": [
+      4.4,
+      2.6,
+      2.0
+     ],
+     "T2": [
+      4.7,
+      2.6,
+      2.0
+     ],
+     "T3": [
+      4.2,
+      2.5,
+      2.1
+     ],
+     "T4": [
+      3.0,
+      2.6,
+      1.8
+     ],
+     "T5": [
+      3.3,
+      2.4,
+      0.9
+     ],
+     "T6": [
+      2.7,
+      2.5,
+      1.1
+     ],
+     "T7": [
+      3.4,
+      2.5,
+      1.7
+     ],
+     "T8": [
+      4.1,
+      2.6,
+      1.5
+     ],
+     "T9": [
+      2.5,
+      2.6,
+      1.7
+     ],
+     "T10": [
+      1.9,
+      2.5,
+      2.1
+     ],
+     "T11": [
+      -0.5,
+      2.5,
+      1.9
+     ],
+     "T12": [
+      1.4,
+      2.6,
+      1.7
+     ]
+    },
+    "passed": true
+   }
+  }
+ },
+ "cord": {
+  "length from the first nerve to the tip": 440.0,
+  "tip at the height of the body of": "L1",
+  "greatest width": [
+   13.2,
+   "in the neck"
+  ],
+  "width at the lumbar swelling": 9.4,
+  "thinnest between them": 8.2,
+  "nearest to a vertebra": 0.55,
+  "room in front, median": 5.8,
+  "room behind, median": 6.8
+ },
+ "widths": {
+  "how measured": "on the finished meshes, cut square to the nerve",
+  "cross-section in mm2, here and as published": {
+   "median at height 1150 mm": [
+    10.46,
+    10.39,
+    "bae-upper"
+   ],
+   "median at height 930 mm": [
+    7.23,
+    7.0,
+    "bae-upper"
+   ],
+   "median at height 795 mm": [
+    9.46,
+    9.73,
+    "bae-upper"
+   ],
+   "ulnar at height 1150 mm": [
+    7.46,
+    7.08,
+    "bae-upper"
+   ],
+   "ulnar at height 1048 mm": [
+    7.85,
+    8.0,
+    "bae-upper"
+   ],
+   "ulnar at height 850 mm": [
+    5.96,
+    5.73,
+    "bae-upper"
+   ],
+   "radial and its superficial branch at height 1157 mm": [
+    7.18,
+    7.16,
+    "bae-upper"
+   ],
+   "musculocutaneous at height 1200 mm": [
+    4.18,
+    4.18,
+    "bae-upper"
+   ],
+   "femoral at height 835 mm": [
+    31.64,
+    32.37,
+    "bae-lower"
+   ],
+   "sciatic at height 570 mm": [
+    57.02,
+    57.2,
+    "bae-lower"
+   ],
+   "tibial at height 390 mm": [
+    26.41,
+    27.39,
+    "bae-lower"
+   ],
+   "tibial at height 20 mm": [
+    16.44,
+    16.78,
+    "bae-lower"
+   ],
+   "common fibular at height 352 mm": [
+    12.83,
+    13.16,
+    "bae-lower"
+   ],
+   "sural at height 60 mm": [
+    4.5,
+    4.2,
+    "bae-lower"
+   ],
+   "vagus left at height 1366 mm": [
+    1.92,
+    1.9,
+    "vagus-csa"
+   ],
+   "vagus right at height 1366 mm": [
+    2.12,
+    2.1,
+    "vagus-csa"
+   ],
+   "phrenic left at height 1240 mm": [
+    2.72,
+    2.69,
+    "phrenic-diam"
+   ],
+   "great auricular at height 1440 mm": [
+    0.74,
+    0.8,
+    "gan-us"
+   ]
+  },
+  "greatest width in mm at one place, here and as published": {
+   "C7, max": [
+    3.3,
+    3.4,
+    "bp-mri"
+   ],
+   "L2, max": [
+    4.26,
+    4.3,
+    "drg-loc"
+   ],
+   "L5, max": [
+    6.33,
+    6.5,
+    "drg-loc"
+   ],
+   "S2 to plexus, 0.5": [
+    3.19,
+    3.3,
+    "s2-pudendal"
+   ],
+   "axillary, 0.1": [
+    2.99,
+    3.0,
+    "axillary-transfer"
+   ],
+   "medial cutaneous of forearm, 0.1": [
+    2.14,
+    2.19,
+    "bae-upper"
+   ],
+   "deep branch (posterior interosseous), 0.1": [
+    1.84,
+    1.69,
+    "bae-upper"
+   ],
+   "lateral femoral cutaneous, 0.25": [
+    1.92,
+    1.95,
+    "bae-lower"
+   ],
+   "superficial fibular, 0.5": [
+    1.85,
+    1.89,
+    "bae-lower"
+   ],
+   "deep fibular, 0.75": [
+    1.83,
+    1.78,
+    "bae-lower"
+   ],
+   "sural, 0.5": [
+    2.45,
+    2.48,
+    "sural-diam"
+   ],
+   "sural, communicating branch of the common fibular, 0.5": [
+    1.9,
+    2.11,
+    "sural-diam"
+   ],
+   "inner sole nerve, max": [
+    5.09,
+    5.2,
+    "tibial-ankle"
+   ],
+   "outer sole nerve, max": [
+    3.76,
+    3.7,
+    "tibial-ankle"
+   ],
+   "pudendal, 0.25": [
+    2.75,
+    2.94,
+    "pudendal-diam"
+   ],
+   "T5 left, 0.5": [
+    1.32,
+    1.3,
+    "intercostal-diam"
+   ],
+   "long thoracic, 0.1": [
+    1.49,
+    1.6,
+    "intercostal-diam"
+   ],
+   "greater occipital, 0.5": [
+    1.49,
+    1.52,
+    "crani-mrn"
+   ],
+   "facial, trunk, 0.8": [
+    1.99,
+    1.92,
+    "crani-mrn"
+   ],
+   "mandibular and inferior alveolar, 0.02": [
+    4.07,
+    4.42,
+    "crani-mrn"
+   ],
+   "mandibular and inferior alveolar, 0.5": [
+    2.51,
+    2.64,
+    "lingual-ian"
+   ],
+   "lingual, 0.25": [
+    2.1,
+    2.17,
+    "crani-mrn"
+   ],
+   "long nerve of the cheek (buccal), 0.5": [
+    1.61,
+    1.66,
+    "crani-mrn"
+   ],
+   "nerve of the ear and temple (auriculotemporal), 0.25": [
+    1.58,
+    1.5,
+    "crani-mrn"
+   ],
+   "trigeminal root, ganglion and maxillary nerve, 0.5": [
+    2.55,
+    2.48,
+    "crani-mrn"
+   ],
+   "recurrent laryngeal left, 0.1": [
+    1.32,
+    1.47,
+    "rln-diam"
+   ],
+   "phrenic left, 0.03": [
+    0.94,
+    0.83,
+    "phrenic-scalene"
+   ],
+   "sympathetic trunk, max": [
+    6.88,
+    7.7,
+    "scg-mri"
+   ]
+  }
+ },
+ "landmarks": {
+  "mm, here and as published": {
+   "lateral femoral cutaneous nerve to the front upper spine of the hip bone": [
+    15.2,
+    "15.6 (sd 4.2)",
+    "lfcn-us"
+   ],
+   "sciatic nerve divides this far above the backs of the knee knuckles of the femur": [
+    81.2,
+    "86.7 (sd 48.9)",
+    "sciatic-bif"
+   ],
+   "anterior interosseous nerve leaves the median nerve below the inner epicondyle": [
+    48.6,
+    "40 to 60",
+    "sp-ain"
+   ],
+   "musculocutaneous nerve enters the coracobrachialis from the tip of the coracoid process": [
+    59.5,
+    "56",
+    "sp-musculocut"
+   ],
+   "accessory nerve leaves the sternocleidomastoid below the mastoid tip": [
+    58.1,
+    "40 to 90",
+    "sp-cn11"
+   ],
+   "trunk of the facial nerve to the mastoid tip": [
+    14.6,
+    "12.5 (sd 2.3)",
+    "facial-trunk"
+   ],
+   "greater occipital nerve from the midline, 20 mm below the top of the trapezius (outer occipital protuberance)": [
+    22.6,
+    "20",
+    "gon-loc"
+   ],
+   "length of the phrenic nerve, left and right": [
+    [
+     282.0,
+     254.0
+    ],
+    "330 and 300",
+    "phrenic-diam"
+   ]
+  }
+ },
+ "symmetry": {
+  "nerves mirrored from left to right": 278,
+  "moved by the right side's own vessels and bones, at most": [
+   [
+    8.4,
+    "sympathetic trunk"
+   ],
+   [
+    8.3,
+    "genitofemoral"
+   ],
+   [
+    7.8,
+    "genitofemoral, branch to the thigh"
+   ],
+   [
+    7.1,
+    "branch to rectus femoris"
+   ],
+   [
+    7.0,
+    "ilio-inguinal"
+   ]
+  ],
+  "half moved less than": 0.4,
+  "built on each side for itself": [
+   "intercostal nerves",
+   "phrenic nerve",
+   "vagus nerve"
+  ]
+ },
+ "parts": {
+  "cauda-equina": {
+   "triangles": 3812,
+   "nerves": 37,
+   "length of all together": 6425.0,
+   "longest single run": [
+    "filum terminale",
+    272.0
+   ],
+   "nearest to bone outside its canals": 0.4,
+   "least depth under the skin": 30.6
+  },
+  "left-accessory-nerve": {
+   "triangles": 330,
+   "nerves": 2,
+   "length of all together": 387.0,
+   "longest single run": [
+    "accessory",
+    371.0
+   ],
+   "nearest to bone outside its canals": 2.21,
+   "least depth under the skin": 12.1
+  },
+  "left-axillary-nerve": {
+   "triangles": 260,
+   "nerves": 2,
+   "length of all together": 244.0,
+   "longest single run": [
+    "upper lateral cutaneous of arm",
+    147.0
+   ],
+   "nearest to bone outside its canals": 0.22,
+   "least depth under the skin": 2.3
+  },
+  "left-brachial-plexus": {
+   "triangles": 1384,
+   "nerves": 16,
+   "length of all together": 1698.0,
+   "longest single run": [
+    "medial cutaneous of forearm",
+    494.0
+   ],
+   "nearest to bone outside its canals": 0.09,
+   "least depth under the skin": 2.2
+  },
+  "left-cervical-plexus": {
+   "triangles": 1270,
+   "nerves": 12,
+   "length of all together": 865.0,
+   "longest single run": [
+    "supraclavicular, outer branches",
+    137.0
+   ],
+   "nearest to bone outside its canals": 0.11,
+   "least depth under the skin": 1.2
+  },
+  "left-cervical-spinal-nerves": {
+   "triangles": 1300,
+   "nerves": 22,
+   "length of all together": 582.0,
+   "longest single run": [
+    "C6",
+    37.0
+   ],
+   "nearest to bone outside its canals": 0.1,
+   "least depth under the skin": 23.1
+  },
+  "left-common-fibular-nerve": {
+   "triangles": 1298,
+   "nerves": 12,
+   "length of all together": 1729.0,
+   "longest single run": [
+    "deep fibular",
+    373.0
+   ],
+   "nearest to bone outside its canals": 0.1,
+   "least depth under the skin": 2.1
+  },
+  "left-facial-nerve": {
+   "triangles": 1020,
+   "nerves": 11,
+   "length of all together": 678.0,
+   "longest single run": [
+    "facial, branch along the lower jaw",
+    85.0
+   ],
+   "nearest to bone outside its canals": 0.1,
+   "least depth under the skin": 2.4
+  },
+  "left-femoral-nerve": {
+   "triangles": 1040,
+   "nerves": 8,
+   "length of all together": 2559.0,
+   "longest single run": [
+    "saphenous",
+    893.0
+   ],
+   "nearest to bone outside its canals": 0.43,
+   "least depth under the skin": 2.0
+  },
+  "left-greater-occipital-nerve": {
+   "triangles": 480,
+   "nerves": 3,
+   "length of all together": 376.0,
+   "longest single run": [
+    "greater occipital",
+    205.0
+   ],
+   "nearest to bone outside its canals": 0.1,
+   "least depth under the skin": 2.0
+  },
+  "left-intercostal-nerves": {
+   "triangles": 2930,
+   "nerves": 23,
+   "length of all together": 5094.0,
+   "longest single run": [
+    "T7 left",
+    385.0
+   ],
+   "nearest to bone outside its canals": 0.1,
+   "least depth under the skin": 2.0
+  },
+  "left-lateral-femoral-cutaneous-nerve": {
+   "triangles": 260,
+   "nerves": 2,
+   "length of all together": 787.0,
+   "longest single run": [
+    "lateral femoral cutaneous",
+    573.0
+   ],
+   "nearest to bone outside its canals": 6.69,
+   "least depth under the skin": 2.1
+  },
+  "left-lumbar-plexus": {
+   "triangles": 1568,
+   "nerves": 13,
+   "length of all together": 1807.0,
+   "longest single run": [
+    "ilio-inguinal",
+    375.0
+   ],
+   "nearest to bone outside its canals": 0.54,
+   "least depth under the skin": 2.7
+  },
+  "left-lumbar-spinal-nerves": {
+   "triangles": 750,
+   "nerves": 10,
+   "length of all together": 282.0,
+   "longest single run": [
+    "L5",
+    41.0
+   ],
+   "nearest to bone outside its canals": 0.08,
+   "least depth under the skin": 39.7
+  },
+  "left-median-nerve": {
+   "triangles": 1226,
+   "nerves": 14,
+   "length of all together": 1612.0,
+   "longest single run": [
+    "median",
+    526.0
+   ],
+   "nearest to bone outside its canals": 0.38,
+   "least depth under the skin": 1.4
+  },
+  "left-musculocutaneous-nerve": {
+   "triangles": 330,
+   "nerves": 3,
+   "length of all together": 771.0,
+   "longest single run": [
+    "musculocutaneous",
+    570.0
+   ],
+   "nearest to bone outside its canals": 1.12,
+   "least depth under the skin": 2.0
+  },
+  "left-obturator-nerve": {
+   "triangles": 270,
+   "nerves": 3,
+   "length of all together": 472.0,
+   "longest single run": [
+    "obturator, front branch",
+    181.0
+   ],
+   "nearest to bone outside its canals": 0.39,
+   "least depth under the skin": 15.8
+  },
+  "left-phrenic-nerve": {
+   "triangles": 420,
+   "nerves": 6,
+   "length of all together": 471.0,
+   "longest single run": [
+    "phrenic left",
+    282.0
+   ],
+   "nearest to bone outside its canals": 2.28,
+   "least depth under the skin": 18.4
+  },
+  "left-pudendal-nerve": {
+   "triangles": 502,
+   "nerves": 5,
+   "length of all together": 454.0,
+   "longest single run": [
+    "pudendal",
+    241.0
+   ],
+   "nearest to bone outside its canals": 0.13,
+   "least depth under the skin": 2.0
+  },
+  "left-radial-nerve": {
+   "triangles": 768,
+   "nerves": 6,
+   "length of all together": 1551.0,
+   "longest single run": [
+    "radial and its superficial branch",
+    552.0
+   ],
+   "nearest to bone outside its canals": 0.12,
+   "least depth under the skin": 1.6
+  },
+  "left-sacral-plexus": {
+   "triangles": 912,
+   "nerves": 8,
+   "length of all together": 974.0,
+   "longest single run": [
+    "back skin nerve of the thigh",
+    444.0
+   ],
+   "nearest to bone outside its canals": 0.11,
+   "least depth under the skin": 4.0
+  },
+  "left-sacral-spinal-nerves": {
+   "triangles": 348,
+   "nerves": 6,
+   "length of all together": 125.0,
+   "longest single run": [
+    "S1",
+    35.0
+   ],
+   "nearest to bone outside its canals": 2.56,
+   "least depth under the skin": 31.0
+  },
+  "left-sciatic-nerve": {
+   "triangles": 350,
+   "nerves": 2,
+   "length of all together": 503.0,
+   "longest single run": [
+    "sciatic",
+    387.0
+   ],
+   "nearest to bone outside its canals": 4.24,
+   "least depth under the skin": 41.1
+  },
+  "left-sural-nerve": {
+   "triangles": 494,
+   "nerves": 3,
+   "length of all together": 807.0,
+   "longest single run": [
+    "sural",
+    532.0
+   ],
+   "nearest to bone outside its canals": 0.24,
+   "least depth under the skin": 2.5
+  },
+  "left-sympathetic-trunk": {
+   "triangles": 2156,
+   "nerves": 21,
+   "length of all together": 1224.0,
+   "longest single run": [
+    "sympathetic trunk",
+    749.0
+   ],
+   "nearest to bone outside its canals": 0.08,
+   "least depth under the skin": 27.5
+  },
+  "left-thoracic-spinal-nerves": {
+   "triangles": 1784,
+   "nerves": 36,
+   "length of all together": 1517.0,
+   "longest single run": [
+    "T12",
+    96.0
+   ],
+   "nearest to bone outside its canals": 0.09,
+   "least depth under the skin": 29.0
+  },
+  "left-tibial-nerve": {
+   "triangles": 1934,
+   "nerves": 21,
+   "length of all together": 1876.0,
+   "longest single run": [
+    "tibial",
+    489.0
+   ],
+   "nearest to bone outside its canals": 0.09,
+   "least depth under the skin": 2.0
+  },
+  "left-trigeminal-nerve": {
+   "triangles": 1106,
+   "nerves": 11,
+   "length of all together": 673.0,
+   "longest single run": [
+    "nerve of the ear and temple (auriculotemporal)",
+    153.0
+   ],
+   "nearest to bone outside its canals": 0.09,
+   "least depth under the skin": 2.0
+  },
+  "left-ulnar-nerve": {
+   "triangles": 860,
+   "nerves": 8,
+   "length of all together": 1187.0,
+   "longest single run": [
+    "ulnar",
+    559.0
+   ],
+   "nearest to bone outside its canals": 0.1,
+   "least depth under the skin": 1.4
+  },
+  "left-vagus-nerve": {
+   "triangles": 610,
+   "nerves": 5,
+   "length of all together": 796.0,
+   "longest single run": [
+    "vagus left",
+    528.0
+   ],
+   "nearest to bone outside its canals": 0.2,
+   "least depth under the skin": 17.6
+  },
+  "right-accessory-nerve": {
+   "triangles": 340,
+   "nerves": 2,
+   "length of all together": 387.0,
+   "longest single run": [
+    "accessory",
+    371.0
+   ],
+   "nearest to bone outside its canals": 1.69,
+   "least depth under the skin": 11.9
+  },
+  "right-axillary-nerve": {
+   "triangles": 260,
+   "nerves": 2,
+   "length of all together": 241.0,
+   "longest single run": [
+    "upper lateral cutaneous of arm",
+    146.0
+   ],
+   "nearest to bone outside its canals": 0.15,
+   "least depth under the skin": 3.4
+  },
+  "right-brachial-plexus": {
+   "triangles": 1398,
+   "nerves": 16,
+   "length of all together": 1697.0,
+   "longest single run": [
+    "medial cutaneous of forearm",
+    494.0
+   ],
+   "nearest to bone outside its canals": 0.1,
+   "least depth under the skin": 2.0
+  },
+  "right-cervical-plexus": {
+   "triangles": 1256,
+   "nerves": 12,
+   "length of all together": 863.0,
+   "longest single run": [
+    "supraclavicular, outer branches",
+    135.0
+   ],
+   "nearest to bone outside its canals": 0.1,
+   "least depth under the skin": 1.2
+  },
+  "right-cervical-spinal-nerves": {
+   "triangles": 1300,
+   "nerves": 22,
+   "length of all together": 582.0,
+   "longest single run": [
+    "C6",
+    37.0
+   ],
+   "nearest to bone outside its canals": 0.13,
+   "least depth under the skin": 23.1
+  },
+  "right-common-fibular-nerve": {
+   "triangles": 1288,
+   "nerves": 12,
+   "length of all together": 1721.0,
+   "longest single run": [
+    "deep fibular",
+    373.0
+   ],
+   "nearest to bone outside its canals": 0.14,
+   "least depth under the skin": 2.0
+  },
+  "right-facial-nerve": {
+   "triangles": 1020,
+   "nerves": 11,
+   "length of all together": 678.0,
+   "longest single run": [
+    "facial, branch along the lower jaw",
+    85.0
+   ],
+   "nearest to bone outside its canals": 0.09,
+   "least depth under the skin": 2.5
+  },
+  "right-femoral-nerve": {
+   "triangles": 1006,
+   "nerves": 8,
+   "length of all together": 2555.0,
+   "longest single run": [
+    "saphenous",
+    892.0
+   ],
+   "nearest to bone outside its canals": 0.91,
+   "least depth under the skin": 2.1
+  },
+  "right-greater-occipital-nerve": {
+   "triangles": 480,
+   "nerves": 3,
+   "length of all together": 374.0,
+   "longest single run": [
+    "greater occipital",
+    204.0
+   ],
+   "nearest to bone outside its canals": 0.17,
+   "least depth under the skin": 2.0
+  },
+  "right-intercostal-nerves": {
+   "triangles": 2890,
+   "nerves": 23,
+   "length of all together": 5090.0,
+   "longest single run": [
+    "T7 right",
+    382.0
+   ],
+   "nearest to bone outside its canals": 0.09,
+   "least depth under the skin": 2.4
+  },
+  "right-lateral-femoral-cutaneous-nerve": {
+   "triangles": 260,
+   "nerves": 2,
+   "length of all together": 786.0,
+   "longest single run": [
+    "lateral femoral cutaneous",
+    573.0
+   ],
+   "nearest to bone outside its canals": 4.4,
+   "least depth under the skin": 2.5
+  },
+  "right-lumbar-plexus": {
+   "triangles": 1552,
+   "nerves": 13,
+   "length of all together": 1788.0,
+   "longest single run": [
+    "ilio-inguinal",
+    378.0
+   ],
+   "nearest to bone outside its canals": 2.1,
+   "least depth under the skin": 2.6
+  },
+  "right-lumbar-spinal-nerves": {
+   "triangles": 736,
+   "nerves": 10,
+   "length of all together": 282.0,
+   "longest single run": [
+    "L5",
+    41.0
+   ],
+   "nearest to bone outside its canals": 0.08,
+   "least depth under the skin": 39.7
+  },
+  "right-median-nerve": {
+   "triangles": 1250,
+   "nerves": 14,
+   "length of all together": 1610.0,
+   "longest single run": [
+    "median",
+    526.0
+   ],
+   "nearest to bone outside its canals": 0.15,
+   "least depth under the skin": 1.4
+  },
+  "right-musculocutaneous-nerve": {
+   "triangles": 330,
+   "nerves": 3,
+   "length of all together": 768.0,
+   "longest single run": [
+    "musculocutaneous",
+    569.0
+   ],
+   "nearest to bone outside its canals": 1.07,
+   "least depth under the skin": 2.4
+  },
+  "right-obturator-nerve": {
+   "triangles": 284,
+   "nerves": 3,
+   "length of all together": 472.0,
+   "longest single run": [
+    "obturator, front branch",
+    181.0
+   ],
+   "nearest to bone outside its canals": 0.35,
+   "least depth under the skin": 15.9
+  },
+  "right-phrenic-nerve": {
+   "triangles": 430,
+   "nerves": 6,
+   "length of all together": 453.0,
+   "longest single run": [
+    "phrenic right",
+    254.0
+   ],
+   "nearest to bone outside its canals": 2.12,
+   "least depth under the skin": 17.9
+  },
+  "right-pudendal-nerve": {
+   "triangles": 502,
+   "nerves": 5,
+   "length of all together": 458.0,
+   "longest single run": [
+    "pudendal",
+    243.0
+   ],
+   "nearest to bone outside its canals": 0.11,
+   "least depth under the skin": 2.0
+  },
+  "right-radial-nerve": {
+   "triangles": 792,
+   "nerves": 6,
+   "length of all together": 1544.0,
+   "longest single run": [
+    "radial and its superficial branch",
+    551.0
+   ],
+   "nearest to bone outside its canals": 0.09,
+   "least depth under the skin": 2.8
+  },
+  "right-sacral-plexus": {
+   "triangles": 898,
+   "nerves": 8,
+   "length of all together": 974.0,
+   "longest single run": [
+    "back skin nerve of the thigh",
+    444.0
+   ],
+   "nearest to bone outside its canals": 0.19,
+   "least depth under the skin": 4.1
+  },
+  "right-sacral-spinal-nerves": {
+   "triangles": 348,
+   "nerves": 6,
+   "length of all together": 126.0,
+   "longest single run": [
+    "S1",
+    35.0
+   ],
+   "nearest to bone outside its canals": 3.07,
+   "least depth under the skin": 31.0
+  },
+  "right-sciatic-nerve": {
+   "triangles": 364,
+   "nerves": 2,
+   "length of all together": 503.0,
+   "longest single run": [
+    "sciatic",
+    386.0
+   ],
+   "nearest to bone outside its canals": 4.3,
+   "least depth under the skin": 41.2
+  },
+  "right-sural-nerve": {
+   "triangles": 494,
+   "nerves": 3,
+   "length of all together": 806.0,
+   "longest single run": [
+    "sural",
+    532.0
+   ],
+   "nearest to bone outside its canals": 0.34,
+   "least depth under the skin": 2.3
+  },
+  "right-sympathetic-trunk": {
+   "triangles": 2142,
+   "nerves": 21,
+   "length of all together": 1225.0,
+   "longest single run": [
+    "sympathetic trunk",
+    751.0
+   ],
+   "nearest to bone outside its canals": 0.08,
+   "least depth under the skin": 27.3
+  },
+  "right-thoracic-spinal-nerves": {
+   "triangles": 1784,
+   "nerves": 36,
+   "length of all together": 1516.0,
+   "longest single run": [
+    "T12",
+    96.0
+   ],
+   "nearest to bone outside its canals": 0.09,
+   "least depth under the skin": 29.0
+  },
+  "right-tibial-nerve": {
+   "triangles": 1968,
+   "nerves": 21,
+   "length of all together": 1871.0,
+   "longest single run": [
+    "tibial",
+    489.0
+   ],
+   "nearest to bone outside its canals": 0.15,
+   "least depth under the skin": 2.4
+  },
+  "right-trigeminal-nerve": {
+   "triangles": 1096,
+   "nerves": 11,
+   "length of all together": 673.0,
+   "longest single run": [
+    "nerve of the ear and temple (auriculotemporal)",
+    152.0
+   ],
+   "nearest to bone outside its canals": 0.1,
+   "least depth under the skin": 2.0
+  },
+  "right-ulnar-nerve": {
+   "triangles": 836,
+   "nerves": 8,
+   "length of all together": 1182.0,
+   "longest single run": [
+    "ulnar",
+    559.0
+   ],
+   "nearest to bone outside its canals": 0.08,
+   "least depth under the skin": 1.4
+  },
+  "right-vagus-nerve": {
+   "triangles": 530,
+   "nerves": 5,
+   "length of all together": 704.0,
+   "longest single run": [
+    "vagus right",
+    483.0
+   ],
+   "nearest to bone outside its canals": 0.17,
+   "least depth under the skin": 17.9
+  },
+  "spinal-cord": {
+   "triangles": 352,
+   "nerves": 1,
+   "length of all together": 429.0,
+   "longest single run": [
+    "cord",
+    429.0
+   ],
+   "nearest to bone outside its canals": 0.1,
+   "least depth under the skin": 42.0
+  }
+ },
+ "all passed": {
+  "mesh": true,
+  "joints": true,
+  "bones": true,
+  "skin": true,
+  "vessels": true,
+  "organs": true,
+  "forks": true,
+  "muscles": true,
+  "places": true
+ }
+}

@@ -1,0 +1,304 @@
+{
+ "gland-lobule": [
+  {
+   "hex": "#f39c79",
+   "from": "gland-living-cris2015",
+   "box": [
+    305,
+    246,
+    330,
+    264
+   ],
+   "state": "living",
+   "in_life": true,
+   "note": "top of a lobule, body"
+  },
+  {
+   "hex": "#f49074",
+   "from": "gland-living-cris2015",
+   "box": [
+    262,
+    262,
+    280,
+    282
+   ],
+   "state": "living",
+   "in_life": true,
+   "note": "lobule next to it"
+  },
+  {
+   "hex": "#f0756e",
+   "from": "portal-confluence-living",
+   "box": [
+    470,
+    187,
+    493,
+    213
+   ],
+   "state": "living",
+   "in_life": true,
+   "note": "head of the gland, warm light"
+  },
+  {
+   "hex": "#673c0d",
+   "from": "gland-fresh-donors",
+   "box": [
+    115,
+    41,
+    150,
+    50
+   ],
+   "state": "fresh",
+   "in_life": false,
+   "note": "body, emptied of blood, dull ochre brown"
+  },
+  {
+   "hex": "#582d0a",
+   "from": "gland-fresh-donors",
+   "box": [
+    180,
+    62,
+    196,
+    74
+   ],
+   "state": "fresh",
+   "in_life": false,
+   "note": "body, further left"
+  },
+  {
+   "hex": "#edc0c0",
+   "from": "dissection-front-fixed",
+   "box": [
+    312,
+    252,
+    330,
+    262
+   ],
+   "state": "fixed",
+   "in_life": false,
+   "note": "lobule, preserved"
+  }
+ ],
+ "groove-between-lobules": [
+  {
+   "hex": "#da4a43",
+   "from": "gland-living-cris2015",
+   "box": [
+    380,
+    248,
+    390,
+    262
+   ],
+   "state": "living",
+   "in_life": true,
+   "note": "red tissue and vessels in the groove"
+  },
+  {
+   "hex": "#e54443",
+   "from": "gland-living-cris2015",
+   "box": [
+    336,
+    262,
+    344,
+    282
+   ],
+   "state": "living",
+   "in_life": true,
+   "note": "groove beside the big lobule"
+  }
+ ],
+ "fat": [
+  {
+   "hex": "#d26e47",
+   "from": "gland-living-cris2015",
+   "box": [
+    532,
+    90,
+    560,
+    140
+   ],
+   "state": "living",
+   "in_life": true,
+   "note": "fat beside the gland"
+  },
+  {
+   "hex": "#fa826d",
+   "from": "portal-confluence-living",
+   "box": [
+    640,
+    26,
+    653,
+    40
+   ],
+   "state": "living",
+   "in_life": true,
+   "note": "fat above the portal vein"
+  },
+  {
+   "hex": "#cf952b",
+   "from": "tail-fresh",
+   "box": [
+    340,
+    625,
+    378,
+    655
+   ],
+   "state": "fresh",
+   "in_life": false,
+   "note": "fat over the tail, cooled"
+  },
+  {
+   "hex": "#e1957a",
+   "from": "dissection-front-fixed",
+   "box": [
+    208,
+    268,
+    232,
+    290
+   ],
+   "state": "fixed",
+   "in_life": false,
+   "note": "fat between lobules, preserved"
+  }
+ ],
+ "stomach-outside": [
+  {
+   "hex": "#dd6865",
+   "from": "gland-living-cris2015",
+   "box": [
+    250,
+    80,
+    330,
+    150
+   ],
+   "state": "living",
+   "in_life": true,
+   "note": "back of the stomach; nearest living match for the outside of the duodenum"
+  }
+ ],
+ "vein-wall": [
+  {
+   "hex": "#ac6e87",
+   "from": "portal-confluence-living",
+   "box": [
+    633,
+    160,
+    650,
+    187
+   ],
+   "state": "living",
+   "in_life": true,
+   "note": "superior mesenteric vein, bluish violet"
+  },
+  {
+   "hex": "#e293b8",
+   "from": "portal-confluence-living",
+   "box": [
+    612,
+    107,
+    633,
+    120
+   ],
+   "state": "living",
+   "in_life": true,
+   "note": "portal vein, blood film on it"
+  }
+ ],
+ "artery-wall": [
+  {
+   "hex": "#fbcae5",
+   "from": "portal-confluence-living",
+   "box": [
+    566,
+    62,
+    576,
+    70
+   ],
+   "state": "living",
+   "in_life": true,
+   "note": "common hepatic artery, living; stand-in for the splenic artery"
+  },
+  {
+   "hex": "#b4a0be",
+   "from": "dissection-front-fixed",
+   "box": [
+    150,
+    95,
+    190,
+    112
+   ],
+   "state": "fixed",
+   "in_life": false,
+   "note": "splenic artery, preserved"
+  }
+ ],
+ "duodenum-lining": [
+  {
+   "hex": "#e25f3c",
+   "from": "papilla-living",
+   "box": [
+    178,
+    45,
+    200,
+    63
+   ],
+   "state": "living",
+   "in_life": true,
+   "note": "lining near the papilla"
+  },
+  {
+   "hex": "#ff714b",
+   "from": "papilla-living",
+   "box": [
+    238,
+    107,
+    260,
+    123
+   ],
+   "state": "living",
+   "in_life": true,
+   "note": "fold"
+  }
+ ],
+ "papilla": [
+  {
+   "hex": "#ff8960",
+   "from": "papilla-living",
+   "box": [
+    107,
+    80,
+    123,
+    97
+   ],
+   "state": "living",
+   "in_life": true,
+   "note": "mound round the opening"
+  },
+  {
+   "hex": "#ff9568",
+   "from": "papilla-living",
+   "box": [
+    133,
+    180,
+    157,
+    197
+   ],
+   "state": "living",
+   "in_life": true,
+   "note": "ridge below"
+  },
+  {
+   "hex": "#f03c21",
+   "from": "papilla-living",
+   "box": [
+    117,
+    59,
+    135,
+    64
+   ],
+   "state": "living",
+   "in_life": true,
+   "note": "red rim; red channel clipped by the lamp"
+  }
+ ]
+}

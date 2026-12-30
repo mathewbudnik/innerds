@@ -1,0 +1,29 @@
+{
+ "about": "The second reading of the texts beside this file. ok: nothing to say. remark: something was corrected, reworded or noted.",
+ "checked_on": "2026-12-23",
+ "entries": {
+  "retina": "ok",
+  "macula": "remark",
+  "optic-disc": "remark",
+  "conjunctiva": "remark",
+  "vitreous": "remark",
+  "cornea": "remark",
+  "iris": "remark",
+  "drainage-ring": "remark",
+  "ciliary-body": "ok",
+  "lens": "remark",
+  "lens-fibers": "remark",
+  "choroid": "remark",
+  "sclera": "remark",
+  "optic-nerve": "remark",
+  "superior-rectus": "remark",
+  "inferior-rectus": "remark",
+  "medial-rectus": "remark",
+  "lateral-rectus": "remark",
+  "inferior-oblique": "remark",
+  "levator": "remark",
+  "superior-oblique": "remark",
+  "tear-gland": "remark",
+  "tendon-ring": "remark"
+ }
+}

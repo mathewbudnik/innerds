@@ -1,0 +1,7340 @@
+{
+ "parts": 44,
+ "measured_together": {
+  "spine-ligaments": [
+   "anterior-longitudinal-ligament",
+   "supraspinous-ligament"
+  ],
+  "left-shoulder-ligaments": [
+   "left-coracoclavicular-ligament",
+   "left-coracoacromial-ligament",
+   "left-coracohumeral-ligament",
+   "left-acromioclavicular-ligament",
+   "left-glenohumeral-capsule"
+  ],
+  "left-elbow-ligaments": [
+   "left-ulnar-collateral-ligament",
+   "left-radial-collateral-ligament",
+   "left-annular-ligament"
+  ],
+  "right-shoulder-ligaments": [
+   "right-coracoclavicular-ligament",
+   "right-coracoacromial-ligament",
+   "right-coracohumeral-ligament",
+   "right-acromioclavicular-ligament",
+   "right-glenohumeral-capsule"
+  ],
+  "right-elbow-ligaments": [
+   "right-ulnar-collateral-ligament",
+   "right-radial-collateral-ligament",
+   "right-annular-ligament"
+  ]
+ },
+ "triangles": 47520,
+ "all_closed": true,
+ "all_outward": true,
+ "edges_crossing_own_skin": 0,
+ "all_inside_the_skin": true,
+ "sizes_with_a_published_range": 126,
+ "inside_it": 126,
+ "outside_it": [],
+ "deepest_overlaps": [
+  [
+   4.59,
+   "spine-ligaments",
+   "right-renal-artery"
+  ],
+  [
+   4.53,
+   "right-sphenomandibular-ligament",
+   "right-medial-pterygoid"
+  ],
+  [
+   3.71,
+   "right-shoulder-ligaments",
+   "right-deltoid"
+  ],
+  [
+   3.67,
+   "left-shoulder-ligaments",
+   "left-deltoid"
+  ],
+  [
+   3.61,
+   "left-sphenomandibular-ligament",
+   "left-medial-pterygoid"
+  ],
+  [
+   3.48,
+   "right-shoulder-ligaments",
+   "right-supraspinatus"
+  ],
+  [
+   3.44,
+   "left-shoulder-ligaments",
+   "left-supraspinatus"
+  ],
+  [
+   3.36,
+   "left-elbow-ligaments",
+   "left-flexor-digitorum-superficialis"
+  ],
+  [
+   3.34,
+   "right-elbow-ligaments",
+   "right-flexor-digitorum-superficialis"
+  ],
+  [
+   3.3,
+   "spine-ligaments",
+   "right-trapezius"
+  ],
+  [
+   2.99,
+   "nuchal-ligament",
+   "right-trapezius"
+  ],
+  [
+   2.93,
+   "spine-ligaments",
+   "right-serratus-posterior-inferior"
+  ],
+  [
+   2.9,
+   "spine-ligaments",
+   "vena-cava-of-the-testes"
+  ],
+  [
+   2.9,
+   "spine-ligaments",
+   "vena-cava-of-the-liver"
+  ],
+  [
+   2.9,
+   "spine-ligaments",
+   "vena-cava-of-the-kidneys"
+  ],
+  [
+   2.9,
+   "spine-ligaments",
+   "inferior-vena-cava"
+  ],
+  [
+   2.71,
+   "nuchal-ligament",
+   "left-trapezius"
+  ],
+  [
+   2.68,
+   "spine-ligaments",
+   "left-trapezius"
+  ],
+  [
+   2.62,
+   "spine-ligaments",
+   "left-iliac-veins"
+  ],
+  [
+   2.5,
+   "spine-ligaments",
+   "left-serratus-posterior-inferior"
+  ],
+  [
+   2.39,
+   "spine-ligaments",
+   "aorta-of-the-belly"
+  ],
+  [
+   2.39,
+   "spine-ligaments",
+   "aorta"
+  ],
+  [
+   2.31,
+   "right-elbow-ligaments",
+   "right-supinator"
+  ],
+  [
+   2.27,
+   "left-elbow-ligaments",
+   "left-supinator"
+  ],
+  [
+   2.25,
+   "left-shoulder-ligaments",
+   "left-subscapularis"
+  ],
+  [
+   2.24,
+   "right-shoulder-ligaments",
+   "right-subscapularis"
+  ],
+  [
+   2.23,
+   "left-shoulder-ligaments",
+   "left-triceps-brachii"
+  ],
+  [
+   2.19,
+   "right-shoulder-ligaments",
+   "right-triceps-brachii"
+  ],
+  [
+   2.15,
+   "spine-ligaments",
+   "right-splenius"
+  ],
+  [
+   2.13,
+   "spine-ligaments",
+   "right-deep-neck-flexors"
+  ],
+  [
+   2.02,
+   "left-shoulder-ligaments",
+   "left-infraspinatus"
+  ],
+  [
+   2.0,
+   "right-shoulder-ligaments",
+   "right-infraspinatus"
+  ],
+  [
+   1.94,
+   "spine-ligaments",
+   "aorta-of-the-testes"
+  ],
+  [
+   1.89,
+   "spine-ligaments",
+   "left-splenius"
+  ],
+  [
+   1.87,
+   "nuchal-ligament",
+   "right-splenius"
+  ],
+  [
+   1.82,
+   "right-shoulder-ligaments",
+   "right-trapezius"
+  ],
+  [
+   1.82,
+   "left-shoulder-ligaments",
+   "left-trapezius"
+  ],
+  [
+   1.78,
+   "spine-ligaments",
+   "thoracolumbar-fascia"
+  ],
+  [
+   1.75,
+   "spine-ligaments",
+   "right-serratus-posterior-superior"
+  ],
+  [
+   1.73,
+   "spine-ligaments",
+   "left-rhomboid-major"
+  ]
+ ],
+ "shapes_moved_to_make_room": {
+  "FJ1468": {
+   "part": "right-deltoid",
+   "moved_by_at_most": 1.4,
+   "triangles": [
+    2206,
+    3206
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ1468M": {
+   "part": "left-deltoid",
+   "moved_by_at_most": 1.4,
+   "triangles": [
+    2206,
+    3284
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2212": {
+   "part": "left-shoulder-arteries",
+   "moved_by_at_most": 1.8,
+   "triangles": [
+    3272,
+    3272
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2218": {
+   "part": "joined into a trunk",
+   "moved_by_at_most": 9.0,
+   "triangles": [
+    18338,
+    25914
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2220": {
+   "part": "joined into a trunk",
+   "moved_by_at_most": 9.3,
+   "triangles": [
+    22874,
+    27584
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2228": {
+   "part": "joined into a trunk",
+   "moved_by_at_most": 3.6,
+   "triangles": [
+    4304,
+    5216
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2243": {
+   "part": "left-radial-artery",
+   "moved_by_at_most": 5.0,
+   "triangles": [
+    2606,
+    4512
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2245": {
+   "part": "left-ulnar-artery",
+   "moved_by_at_most": 2.1,
+   "triangles": [
+    1300,
+    2702
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2264": {
+   "part": "right-shoulder-arteries",
+   "moved_by_at_most": 1.7,
+   "triangles": [
+    3238,
+    3238
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2270": {
+   "part": "joined into a trunk",
+   "moved_by_at_most": 9.0,
+   "triangles": [
+    18150,
+    25878
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2272": {
+   "part": "joined into a trunk",
+   "moved_by_at_most": 9.0,
+   "triangles": [
+    22622,
+    27278
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2280": {
+   "part": "joined into a trunk",
+   "moved_by_at_most": 5.2,
+   "triangles": [
+    4330,
+    5098
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2295": {
+   "part": "right-radial-artery",
+   "moved_by_at_most": 4.8,
+   "triangles": [
+    2602,
+    4488
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2297": {
+   "part": "right-ulnar-artery",
+   "moved_by_at_most": 2.1,
+   "triangles": [
+    1270,
+    2604
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2563": {
+   "part": "esophagus",
+   "moved_by_at_most": 4.2,
+   "triangles": [
+    578,
+    3140
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2740": {
+   "part": "pharynx",
+   "moved_by_at_most": 5.5,
+   "triangles": [
+    7422,
+    7422
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2742": {
+   "part": "pharynx",
+   "moved_by_at_most": 3.1,
+   "triangles": [
+    5904,
+    5904
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2743": {
+   "part": "pharynx",
+   "moved_by_at_most": 4.2,
+   "triangles": [
+    41400,
+    41400
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2746": {
+   "part": "pharynx",
+   "moved_by_at_most": 1.2,
+   "triangles": [
+    3268,
+    3268
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2749": {
+   "part": "pharynx",
+   "moved_by_at_most": 6.6,
+   "triangles": [
+    12968,
+    12968
+   ],
+   "loose_edges": [
+    1,
+    1
+   ]
+  },
+  "FJ2752": {
+   "part": "pharynx",
+   "moved_by_at_most": 5.5,
+   "triangles": [
+    7448,
+    7448
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2754": {
+   "part": "pharynx",
+   "moved_by_at_most": 3.1,
+   "triangles": [
+    5912,
+    5912
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2755": {
+   "part": "pharynx",
+   "moved_by_at_most": 4.2,
+   "triangles": [
+    41400,
+    41400
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ2758": {
+   "part": "pharynx",
+   "moved_by_at_most": 0.8,
+   "triangles": [
+    25752,
+    25752
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ3237": {
+   "part": "left-clavicle",
+   "moved_by_at_most": 2.4,
+   "triangles": [
+    1176,
+    1176
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ3289": {
+   "part": "mandible",
+   "moved_by_at_most": 3.9,
+   "triangles": [
+    5576,
+    6398
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "FJ3362": {
+   "part": "right-clavicle",
+   "moved_by_at_most": 2.3,
+   "triangles": [
+    1146,
+    1146
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "nerves:left-axillary-nerve": {
+   "part": "left-axillary-nerve",
+   "moved_by_at_most": 160.0,
+   "triangles": [
+    1486,
+    1486
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "nerves:left-median-nerve": {
+   "part": "left-median-nerve",
+   "moved_by_at_most": 103.7,
+   "triangles": [
+    1654,
+    1654
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "nerves:left-radial-nerve": {
+   "part": "left-radial-nerve",
+   "moved_by_at_most": 204.6,
+   "triangles": [
+    8320,
+    8320
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "nerves:right-axillary-nerve": {
+   "part": "right-axillary-nerve",
+   "moved_by_at_most": 59.5,
+   "triangles": [
+    1556,
+    1556
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "nerves:right-median-nerve": {
+   "part": "right-median-nerve",
+   "moved_by_at_most": 663.8,
+   "triangles": [
+    1650,
+    1650
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  },
+  "nerves:right-radial-nerve": {
+   "part": "right-radial-nerve",
+   "moved_by_at_most": 583.1,
+   "triangles": [
+    8634,
+    8634
+   ],
+   "loose_edges": [
+    0,
+    0
+   ]
+  }
+ },
+ "measured": {
+  "spine-ligaments": {
+   "kind": "tendon",
+   "triangles": 6812,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.1146,
+   "edges_crossing_own_skin": {
+    "anterior longitudinal": 0,
+    "supraspinous": 0
+   },
+   "volume_mm3": {
+    "anterior longitudinal": 12186,
+    "supraspinous": 4600
+   },
+   "ends in their bones": {
+    "anterior longitudinal": {
+     "occipital-bone": {
+      "deep": 0.56,
+      "gap": 0.0
+     },
+     "atlas": {
+      "deep": 1.14,
+      "gap": 0.0
+     },
+     "axis": {
+      "deep": 0.68,
+      "gap": 0.0
+     },
+     "third-cervical-vertebra": {
+      "deep": 0.37,
+      "gap": 0.0
+     },
+     "fourth-cervical-vertebra": {
+      "deep": 0.55,
+      "gap": 0.0
+     },
+     "fifth-cervical-vertebra": {
+      "deep": 0.62,
+      "gap": 0.0
+     },
+     "sixth-cervical-vertebra": {
+      "deep": 0.44,
+      "gap": 0.0
+     },
+     "seventh-cervical-vertebra": {
+      "deep": 0.63,
+      "gap": 0.0
+     },
+     "first-thoracic-vertebra": {
+      "deep": 0.83,
+      "gap": 0.0
+     },
+     "second-thoracic-vertebra": {
+      "deep": 0.97,
+      "gap": 0.0
+     },
+     "third-thoracic-vertebra": {
+      "deep": 1.21,
+      "gap": 0.0
+     },
+     "fourth-thoracic-vertebra": {
+      "deep": 1.08,
+      "gap": 0.0
+     },
+     "fifth-thoracic-vertebra": {
+      "deep": 1.06,
+      "gap": 0.0
+     },
+     "sixth-thoracic-vertebra": {
+      "deep": 0.74,
+      "gap": 0.0
+     },
+     "seventh-thoracic-vertebra": {
+      "deep": 0.72,
+      "gap": 0.0
+     },
+     "eighth-thoracic-vertebra": {
+      "deep": 0.8,
+      "gap": 0.0
+     },
+     "ninth-thoracic-vertebra": {
+      "deep": 0.74,
+      "gap": 0.0
+     },
+     "tenth-thoracic-vertebra": {
+      "deep": 0.72,
+      "gap": 0.0
+     },
+     "eleventh-thoracic-vertebra": {
+      "deep": 0.85,
+      "gap": 0.0
+     },
+     "twelfth-thoracic-vertebra": {
+      "deep": 0.92,
+      "gap": 0.0
+     },
+     "first-lumbar-vertebra": {
+      "deep": 0.84,
+      "gap": 0.0
+     },
+     "second-lumbar-vertebra": {
+      "deep": 1.02,
+      "gap": 0.0
+     },
+     "third-lumbar-vertebra": {
+      "deep": 0.73,
+      "gap": 0.0
+     },
+     "fourth-lumbar-vertebra": {
+      "deep": 0.77,
+      "gap": 0.0
+     },
+     "fifth-lumbar-vertebra": {
+      "deep": 0.93,
+      "gap": 0.0
+     },
+     "sacrum": {
+      "deep": 0.71,
+      "gap": 0.0
+     }
+    },
+    "supraspinous": {
+     "seventh-cervical-vertebra": {
+      "deep": -0.15,
+      "gap": 0.15
+     },
+     "first-thoracic-vertebra": {
+      "deep": 0.61,
+      "gap": 0.0
+     },
+     "second-thoracic-vertebra": {
+      "deep": 0.43,
+      "gap": 0.0
+     },
+     "third-thoracic-vertebra": {
+      "deep": 0.65,
+      "gap": 0.0
+     },
+     "fourth-thoracic-vertebra": {
+      "deep": 0.47,
+      "gap": 0.0
+     },
+     "fifth-thoracic-vertebra": {
+      "deep": 0.49,
+      "gap": 0.0
+     },
+     "sixth-thoracic-vertebra": {
+      "deep": 0.42,
+      "gap": 0.0
+     },
+     "seventh-thoracic-vertebra": {
+      "deep": 0.46,
+      "gap": 0.0
+     },
+     "eighth-thoracic-vertebra": {
+      "deep": 0.63,
+      "gap": 0.0
+     },
+     "ninth-thoracic-vertebra": {
+      "deep": 0.51,
+      "gap": 0.0
+     },
+     "tenth-thoracic-vertebra": {
+      "deep": 0.97,
+      "gap": 0.0
+     },
+     "eleventh-thoracic-vertebra": {
+      "deep": 0.62,
+      "gap": 0.0
+     },
+     "twelfth-thoracic-vertebra": {
+      "deep": 0.57,
+      "gap": 0.0
+     },
+     "first-lumbar-vertebra": {
+      "deep": 0.75,
+      "gap": 0.0
+     },
+     "second-lumbar-vertebra": {
+      "deep": 0.57,
+      "gap": 0.0
+     },
+     "third-lumbar-vertebra": {
+      "deep": 0.56,
+      "gap": 0.0
+     },
+     "fourth-lumbar-vertebra": {
+      "deep": 0.68,
+      "gap": 0.0
+     }
+    }
+   },
+   "sizes": [
+    {
+     "what": "front band at the second neck vertebra (published mean 3.8 between the first two, panjabi1991): width",
+     "mm": 4.86
+    },
+    {
+     "what": "front band at the second neck vertebra (published mean 3.8 between the first two, panjabi1991): mean thickness",
+     "mm": 1.09
+    },
+    {
+     "what": "front band at the fifth (published mean 7.5 from the third down, panjabi1991): width",
+     "mm": 7.17
+    },
+    {
+     "what": "front band at the fifth (published mean 7.5 from the third down, panjabi1991): mean thickness",
+     "mm": 0.91
+    },
+    {
+     "what": "front band at the seventh (published mean 7.5, panjabi1991): width",
+     "mm": 7.83
+    },
+    {
+     "what": "front band at the seventh (published mean 7.5, panjabi1991): mean thickness",
+     "mm": 0.66
+    },
+    {
+     "what": "front band at the sixth chest vertebra: width",
+     "mm": 18.58,
+     "published": [
+      7.6,
+      31.2
+     ],
+     "source": "thoracic2025",
+     "within": true
+    },
+    {
+     "what": "front band at the sixth chest vertebra: mean thickness",
+     "mm": 0.98,
+     "published": [
+      0.29,
+      1.65
+     ],
+     "source": "thoracic2025",
+     "within": true
+    },
+    {
+     "what": "front band at the ninth: width",
+     "mm": 19.23,
+     "published": [
+      7.6,
+      31.2
+     ],
+     "source": "thoracic2025",
+     "within": true
+    },
+    {
+     "what": "front band at the ninth: mean thickness",
+     "mm": 1.06,
+     "published": [
+      0.29,
+      1.65
+     ],
+     "source": "thoracic2025",
+     "within": true
+    },
+    {
+     "what": "front band at the first loin vertebra: width",
+     "mm": 21.66,
+     "published": [
+      14.7,
+      31.1
+     ],
+     "source": "all1998",
+     "within": true
+    },
+    {
+     "what": "front band at the first loin vertebra: mean thickness",
+     "mm": 0.78
+    },
+    {
+     "what": "front band at the fourth loin vertebra: width",
+     "mm": 22.4
+    },
+    {
+     "what": "front band at the fourth loin vertebra: mean thickness",
+     "mm": 1.22
+    },
+    {
+     "what": "front band in the loins: its face over the bone, outer 2 mm",
+     "mm": 0.27
+    },
+    {
+     "what": "front band in the loins: its face over the bone, middle",
+     "mm": 1.21
+    },
+    {
+     "what": "front band: its last 4 mm over the sacrum, highest",
+     "mm": 0.34
+    },
+    {
+     "what": "front band at the upper edge of the sacrum: thickness",
+     "mm": 1.33,
+     "published": [
+      1.2,
+      2.5
+     ],
+     "source": "sacral2017, sacral2016",
+     "within": true
+    },
+    {
+     "what": "rear band at the sixth chest vertebra: width",
+     "mm": 5.4,
+     "published": [
+      5.2,
+      15.6
+     ],
+     "source": "thoracic2025",
+     "within": true
+    },
+    {
+     "what": "rear band at the sixth chest vertebra: mean thickness",
+     "mm": 1.24,
+     "published": [
+      0.6,
+      2.4
+     ],
+     "source": "thoracic2025",
+     "within": true
+    },
+    {
+     "what": "rear band at the second loin vertebra: width",
+     "mm": 9.1,
+     "published": [
+      7.7,
+      11.9
+     ],
+     "source": "interspinous2021",
+     "within": true
+    },
+    {
+     "what": "rear band at the second loin vertebra: mean thickness",
+     "mm": 2.04
+    }
+   ],
+   "nearest to the skin": 5.7,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "right-renal-artery": [
+     4.59,
+     [
+      1.0,
+      -112.0,
+      1041.0
+     ],
+     "anterior longitudinal",
+     -3.7
+    ],
+    "right-trapezius": [
+     3.3,
+     [
+      -3.0,
+      0.0,
+      1245.0
+     ],
+     "supraspinous",
+     -1.8
+    ],
+    "right-serratus-posterior-inferior": [
+     2.93,
+     [
+      -5.0,
+      -20.0,
+      1071.0
+     ],
+     "supraspinous",
+     3.2
+    ],
+    "inferior-vena-cava": [
+     2.9,
+     [
+      -9.0,
+      -115.0,
+      1008.0
+     ],
+     "anterior longitudinal",
+     -2.8
+    ],
+    "vena-cava-of-the-kidneys": [
+     2.9,
+     [
+      -9.0,
+      -115.0,
+      1008.0
+     ],
+     "anterior longitudinal",
+     -2.8
+    ],
+    "vena-cava-of-the-liver": [
+     2.9,
+     [
+      -9.0,
+      -115.0,
+      1008.0
+     ],
+     "anterior longitudinal",
+     -2.8
+    ],
+    "vena-cava-of-the-testes": [
+     2.9,
+     [
+      -9.0,
+      -115.0,
+      1008.0
+     ],
+     "anterior longitudinal",
+     -2.8
+    ],
+    "left-trapezius": [
+     2.68,
+     [
+      2.0,
+      -1.0,
+      1246.0
+     ],
+     "supraspinous",
+     -1.7
+    ],
+    "left-iliac-veins": [
+     2.62,
+     [
+      11.0,
+      -87.0,
+      902.0
+     ],
+     "anterior longitudinal",
+     -2.8
+    ],
+    "left-serratus-posterior-inferior": [
+     2.5,
+     [
+      3.0,
+      -20.0,
+      1071.0
+     ],
+     "supraspinous",
+     2.6
+    ],
+    "aorta": [
+     2.39,
+     [
+      4.0,
+      -105.0,
+      1072.0
+     ],
+     "anterior longitudinal",
+     -2.0
+    ],
+    "aorta-of-the-belly": [
+     2.39,
+     [
+      4.0,
+      -105.0,
+      1072.0
+     ],
+     "anterior longitudinal",
+     -2.0
+    ],
+    "right-splenius": [
+     2.15,
+     [
+      -3.0,
+      -20.0,
+      1362.0
+     ],
+     "supraspinous",
+     0.9
+    ],
+    "right-deep-neck-flexors": [
+     2.13,
+     [
+      -7.0,
+      -77.0,
+      1327.0
+     ],
+     "anterior longitudinal",
+     -2.4
+    ],
+    "aorta-of-the-testes": [
+     1.94,
+     [
+      4.0,
+      -112.0,
+      1042.0
+     ],
+     "anterior longitudinal",
+     -1.7
+    ],
+    "left-splenius": [
+     1.89,
+     [
+      2.0,
+      -21.0,
+      1364.0
+     ],
+     "supraspinous",
+     -1.5
+    ],
+    "thoracolumbar-fascia": [
+     1.78,
+     [
+      1.0,
+      -20.0,
+      1060.0
+     ],
+     "supraspinous",
+     0.6
+    ],
+    "right-serratus-posterior-superior": [
+     1.75,
+     [
+      -2.0,
+      -17.0,
+      1355.0
+     ],
+     "supraspinous",
+     -1.9
+    ],
+    "left-rhomboid-major": [
+     1.73,
+     [
+      2.0,
+      -18.0,
+      1356.0
+     ],
+     "supraspinous",
+     -1.4
+    ],
+    "right-rhomboid-major": [
+     1.63,
+     [
+      -2.0,
+      -17.0,
+      1355.0
+     ],
+     "supraspinous",
+     -2.1
+    ],
+    "deep-spine-muscles": [
+     1.57,
+     [
+      -3.0,
+      -12.0,
+      1322.0
+     ],
+     "supraspinous",
+     3.0
+    ],
+    "left-deep-neck-flexors": [
+     1.53,
+     [
+      6.0,
+      -76.0,
+      1324.0
+     ],
+     "anterior longitudinal",
+     -1.8
+    ],
+    "right-erector-spinae": [
+     1.5,
+     [
+      -3.0,
+      -2.0,
+      1232.0
+     ],
+     "supraspinous",
+     1.5
+    ],
+    "left-serratus-posterior-superior": [
+     1.34,
+     [
+      2.0,
+      -18.0,
+      1356.0
+     ],
+     "supraspinous",
+     -1.0
+    ],
+    "atlas": [
+     1.21,
+     [
+      -1.0,
+      -86.0,
+      1468.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "diaphragm": [
+     1.19,
+     [
+      -8.0,
+      -112.0,
+      989.0
+     ],
+     "anterior longitudinal",
+     -2.3
+    ],
+    "third-thoracic-vertebra": [
+     1.15,
+     [
+      -4.0,
+      -74.0,
+      1318.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "left-erector-spinae": [
+     1.13,
+     [
+      0.0,
+      -34.0,
+      998.0
+     ],
+     "supraspinous",
+     -0.9
+    ],
+    "spinal-discs": [
+     1.13,
+     [
+      6.0,
+      -63.0,
+      1281.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "ninth-thoracic-vertebra": [
+     1.12,
+     [
+      -5.0,
+      -76.0,
+      1165.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "rib-arteries": [
+     1.09,
+     [
+      -5.0,
+      -95.0,
+      1105.0
+     ],
+     "anterior longitudinal",
+     -0.8
+    ],
+    "fourth-thoracic-vertebra": [
+     1.09,
+     [
+      -3.0,
+      -67.0,
+      1295.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "fifth-thoracic-vertebra": [
+     1.06,
+     [
+      -2.0,
+      -63.0,
+      1270.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "small-aorta-branches": [
+     1.01,
+     [
+      0.0,
+      -99.0,
+      929.0
+     ],
+     "anterior longitudinal",
+     0.1
+    ],
+    "tenth-thoracic-vertebra": [
+     0.98,
+     [
+      -2.0,
+      -79.0,
+      1153.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "second-thoracic-vertebra": [
+     0.98,
+     [
+      2.0,
+      -77.0,
+      1329.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "azygos-veins": [
+     0.97,
+     [
+      -0.0,
+      -75.0,
+      1172.0
+     ],
+     "anterior longitudinal",
+     -0.5
+    ],
+    "second-lumbar-vertebra": [
+     0.96,
+     [
+      -1.0,
+      -111.0,
+      1026.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "eighth-thoracic-vertebra": [
+     0.96,
+     [
+      -0.0,
+      -71.0,
+      1191.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "twelfth-thoracic-vertebra": [
+     0.95,
+     [
+      2.0,
+      -97.0,
+      1091.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "nuchal-ligament": [
+     0.94,
+     [
+      -1.0,
+      -28.0,
+      1397.0
+     ],
+     "supraspinous",
+     5.3
+    ],
+    "fifth-lumbar-vertebra": [
+     0.92,
+     [
+      -1.0,
+      -94.0,
+      917.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "right-multifidus": [
+     0.89,
+     [
+      -5.0,
+      -35.0,
+      997.0
+     ],
+     "supraspinous",
+     -1.1
+    ],
+    "right-latissimus-dorsi": [
+     0.88,
+     [
+      -1.0,
+      -15.0,
+      1076.0
+     ],
+     "supraspinous",
+     -0.1
+    ],
+    "left-latissimus-dorsi": [
+     0.86,
+     [
+      2.0,
+      -16.0,
+      1075.0
+     ],
+     "supraspinous",
+     -0.2
+    ],
+    "first-lumbar-vertebra": [
+     0.85,
+     [
+      2.0,
+      -104.0,
+      1062.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "eleventh-thoracic-vertebra": [
+     0.83,
+     [
+      -3.0,
+      -88.0,
+      1116.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "fourth-lumbar-vertebra": [
+     0.82,
+     [
+      5.0,
+      -109.0,
+      963.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "first-thoracic-vertebra": [
+     0.81,
+     [
+      1.0,
+      -84.0,
+      1353.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "right-rhomboid-minor": [
+     0.8,
+     [
+      -3.0,
+      -21.0,
+      1372.0
+     ],
+     "supraspinous",
+     -1.4
+    ],
+    "solar-plexus": [
+     0.74,
+     [
+      -7.0,
+      -103.0,
+      1076.0
+     ],
+     "anterior longitudinal",
+     -0.5
+    ],
+    "third-lumbar-vertebra": [
+     0.74,
+     [
+      -9.0,
+      -111.0,
+      990.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "sixth-thoracic-vertebra": [
+     0.73,
+     [
+      3.0,
+      -63.0,
+      1246.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "seventh-thoracic-vertebra": [
+     0.73,
+     [
+      -4.0,
+      -64.0,
+      1225.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "sacrum": [
+     0.72,
+     [
+      -7.0,
+      -76.0,
+      893.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "axis": [
+     0.71,
+     [
+      -1.0,
+      -86.0,
+      1453.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "seventh-cervical-vertebra": [
+     0.62,
+     [
+      1.0,
+      -89.0,
+      1377.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "fifth-cervical-vertebra": [
+     0.61,
+     [
+      0.0,
+      -90.0,
+      1404.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "thoracic-duct": [
+     0.59,
+     [
+      -4.0,
+      -66.0,
+      1237.0
+     ],
+     "anterior longitudinal",
+     -0.2
+    ],
+    "sixth-cervical-vertebra": [
+     0.59,
+     [
+      2.0,
+      -91.0,
+      1392.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "fourth-cervical-vertebra": [
+     0.55,
+     [
+      0.0,
+      -88.0,
+      1423.0
+     ],
+     "anterior longitudinal",
+     null
+    ],
+    "pharynx": [
+     0.54,
+     [
+      -1.0,
+      -90.0,
+      1386.0
+     ],
+     "anterior longitudinal",
+     0.0
+    ],
+    "occipital-bone": [
+     0.52,
+     [
+      -3.0,
+      -91.0,
+      1494.0
+     ],
+     "anterior longitudinal",
+     null
+    ]
+   }
+  },
+  "left-shoulder-ligaments": {
+   "kind": "tendon",
+   "triangles": 5910,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.0678,
+   "edges_crossing_own_skin": {
+    "coracoacromial": 0,
+    "trapezoid": 0,
+    "conoid": 0,
+    "acromioclavicular": 0,
+    "capsule": 0,
+    "coracohumeral": 0
+   },
+   "volume_mm3": {
+    "coracoacromial": 423,
+    "trapezoid": 581,
+    "conoid": 490,
+    "acromioclavicular": 560,
+    "capsule": 3264,
+    "coracohumeral": 1420
+   },
+   "ends in their bones": {
+    "coracoacromial": {
+     "scapula": [
+      {
+       "middle": [
+        132.7,
+        -89.2,
+        1329.0
+       ],
+       "extent": [
+        22.6,
+        3.2
+       ],
+       "deep": 0.95
+      },
+      {
+       "middle": [
+        152.5,
+        -76.9,
+        1344.7
+       ],
+       "extent": [
+        10.2,
+        2.0
+       ],
+       "deep": 0.67
+      }
+     ]
+    },
+    "trapezoid": {
+     "scapula": [
+      {
+       "middle": [
+        120.9,
+        -77.0,
+        1336.1
+       ],
+       "extent": [
+        15.5,
+        5.6
+       ],
+       "deep": 1.25
+      }
+     ],
+     "clavicle": [
+      {
+       "middle": [
+        120.4,
+        -70.9,
+        1344.9
+       ],
+       "extent": [
+        16.4,
+        6.6
+       ],
+       "deep": 0.45
+      }
+     ]
+    },
+    "conoid": {
+     "scapula": [
+      {
+       "middle": [
+        113.0,
+        -70.2,
+        1333.4
+       ],
+       "extent": [
+        10.5,
+        5.9
+       ],
+       "deep": 0.65
+      }
+     ],
+     "clavicle": [
+      {
+       "middle": [
+        108.4,
+        -63.6,
+        1339.7
+       ],
+       "extent": [
+        16.4,
+        4.8
+       ],
+       "deep": 0.93
+      }
+     ]
+    },
+    "acromioclavicular": {
+     "clavicle": [
+      {
+       "middle": [
+        138.6,
+        -68.4,
+        1348.9
+       ],
+       "extent": [
+        21.6,
+        9.2
+       ],
+       "deep": 0.79
+      }
+     ],
+     "scapula": [
+      {
+       "middle": [
+        147.7,
+        -64.6,
+        1344.1
+       ],
+       "extent": [
+        23.3,
+        8.6
+       ],
+       "deep": 0.8
+      }
+     ]
+    },
+    "capsule": {
+     "scapula": [
+      {
+       "middle": [
+        142.2,
+        -64.8,
+        1307.3
+       ],
+       "extent": [
+        40.8,
+        27.6
+       ],
+       "deep": 0.75
+      }
+     ],
+     "humerus": [
+      {
+       "middle": [
+        158.0,
+        -73.8,
+        1323.1
+       ],
+       "extent": [
+        41.2,
+        42.5
+       ],
+       "deep": 0.65
+      }
+     ]
+    },
+    "coracohumeral": {
+     "scapula": [
+      {
+       "middle": [
+        129.7,
+        -86.5,
+        1327.5
+       ],
+       "extent": [
+        18.4,
+        4.9
+       ],
+       "deep": 0.46
+      }
+     ],
+     "humerus": [
+      {
+       "middle": [
+        161.0,
+        -95.4,
+        1322.4
+       ],
+       "extent": [
+        19.6,
+        4.8
+       ],
+       "deep": 0.8
+      },
+      {
+       "middle": [
+        176.0,
+        -87.1,
+        1332.1
+       ],
+       "extent": [
+        13.2,
+        5.1
+       ],
+       "deep": 0.73
+      }
+     ],
+     "supraspinatus": [
+      {
+       "middle": [
+        172.8,
+        -86.8,
+        1334.6
+       ],
+       "extent": [
+        17.1,
+        5.8
+       ],
+       "deep": 1.59
+      }
+     ],
+     "subscapularis": [
+      {
+       "middle": [
+        156.3,
+        -94.8,
+        1322.3
+       ],
+       "extent": [
+        18.4,
+        3.6
+       ],
+       "deep": 1.27
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "coracoacromial: length between its ends",
+     "mm": 28.1,
+     "published": [
+      23,
+      44
+     ],
+     "source": "coracoacromial2019, coracoacromial2009",
+     "within": true
+    },
+    {
+     "what": "coracoacromial: end on the coracoid",
+     "mm": 22.6,
+     "published": [
+      11,
+      49
+     ],
+     "source": "coracoacromial2019",
+     "within": true
+    },
+    {
+     "what": "coracoacromial: end on the acromion",
+     "mm": 10.2,
+     "published": [
+      4.6,
+      20.6
+     ],
+     "source": "coracoacromial2019",
+     "within": true
+    },
+    {
+     "what": "coracoacromial: mean thickness",
+     "mm": 0.97,
+     "published": [
+      0.6,
+      1.9
+     ],
+     "source": "coracoacromial2019, coracoacromial2009",
+     "within": true
+    },
+    {
+     "what": "trapezoid: end on the clavicle, long",
+     "mm": 16.4,
+     "published": [
+      8,
+      29.5
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "trapezoid: end on the clavicle, wide",
+     "mm": 6.6,
+     "published": [
+      5.7,
+      20
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "trapezoid: end on the scapula, long",
+     "mm": 15.5,
+     "published": [
+      10.9,
+      26
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "trapezoid: end on the scapula, wide",
+     "mm": 5.6,
+     "published": [
+      5,
+      16
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "trapezoid: middle of its end to the outer end of the clavicle",
+     "mm": 23.42,
+     "published": [
+      15.5,
+      32.8
+     ],
+     "source": "rios2007",
+     "within": true
+    },
+    {
+     "what": "conoid: end on the clavicle, long",
+     "mm": 16.4,
+     "published": [
+      10,
+      30
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "conoid: end on the clavicle, wide",
+     "mm": 4.8,
+     "published": [
+      3,
+      11
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "conoid: end on the scapula, long",
+     "mm": 10.5,
+     "published": [
+      10,
+      18
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "conoid: end on the scapula, wide",
+     "mm": 5.9,
+     "published": [
+      3,
+      12.5
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "conoid: middle of its end to the outer end of the clavicle",
+     "mm": 35.42,
+     "published": [
+      23.2,
+      46.4
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "acromioclavicular: reach from the end of the clavicle inward",
+     "mm": 7.29,
+     "published": [
+      2.9,
+      10.5
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "coracohumeral: cut across, square mm",
+     "mm": 36.4,
+     "published": [
+      16,
+      66
+     ],
+     "source": "coracohumeral2020",
+     "within": true
+    },
+    {
+     "what": "coracohumeral: thickness at its thickest place",
+     "mm": 2.18,
+     "published": [
+      1.5,
+      4.2
+     ],
+     "source": "coracohumeral2020",
+     "within": true
+    },
+    {
+     "what": "coracohumeral: merges with the supraspinatus over",
+     "mm": 17.1,
+     "published": [
+      3,
+      22
+     ],
+     "source": "coracohumeral2025",
+     "within": true
+    },
+    {
+     "what": "coracohumeral: merges with the subscapularis over",
+     "mm": 18.4,
+     "published": [
+      5,
+      22
+     ],
+     "source": "coracohumeral2025",
+     "within": true
+    },
+    {
+     "what": "capsule: thickness in front",
+     "mm": 0.98,
+     "published": [
+      0.8,
+      2.0
+     ],
+     "source": "capsule2023",
+     "within": true
+    },
+    {
+     "what": "capsule: thickness behind",
+     "mm": 1.12,
+     "published": [
+      0.8,
+      1.6
+     ],
+     "source": "capsule2021",
+     "within": true
+    },
+    {
+     "what": "capsule: thickness below",
+     "mm": 0.93,
+     "published": [
+      0.8,
+      3.2
+     ],
+     "source": "capsule2018, capsule2023",
+     "within": true
+    },
+    {
+     "what": "axillary nerve: to the lowest point of the rim of the socket (published mean 12.4, axillary2004)",
+     "mm": 6.81
+    },
+    {
+     "what": "axillary nerve beneath the joint: to the capsule, nearest",
+     "mm": 0.89
+    },
+    {
+     "what": "axillary nerve beneath the joint: to the capsule, mean (published mean 2.5, axillary2004)",
+     "mm": 3.78
+    }
+   ],
+   "nearest to the skin": 0.6,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "left-deltoid": [
+     3.67,
+     [
+      140.0,
+      -94.0,
+      1330.0
+     ],
+     "coracoacromial",
+     0.0
+    ],
+    "left-supraspinatus": [
+     3.44,
+     [
+      163.0,
+      -71.0,
+      1337.0
+     ],
+     "capsule",
+     -2.5
+    ],
+    "left-subscapularis": [
+     2.25,
+     [
+      146.0,
+      -91.0,
+      1320.0
+     ],
+     "capsule",
+     -1.2
+    ],
+    "left-triceps-brachii": [
+     2.23,
+     [
+      150.0,
+      -59.0,
+      1294.0
+     ],
+     "capsule",
+     -1.7
+    ],
+    "left-infraspinatus": [
+     2.02,
+     [
+      164.0,
+      -55.0,
+      1321.0
+     ],
+     "capsule",
+     -1.2
+    ],
+    "left-trapezius": [
+     1.82,
+     [
+      145.0,
+      -58.0,
+      1349.0
+     ],
+     "acromioclavicular",
+     -1.0
+    ],
+    "left-scapula": [
+     1.27,
+     [
+      119.0,
+      -76.0,
+      1338.0
+     ],
+     "trapezoid",
+     null
+    ],
+    "left-biceps-brachii": [
+     1.24,
+     [
+      167.0,
+      -93.0,
+      1335.0
+     ],
+     "capsule",
+     1.6
+    ],
+    "left-clavicle": [
+     0.88,
+     [
+      102.0,
+      -64.0,
+      1339.0
+     ],
+     "conoid",
+     null
+    ],
+    "left-shoulder-veins": [
+     0.79,
+     [
+      170.0,
+      -97.0,
+      1325.0
+     ],
+     "coracohumeral",
+     -0.4
+    ],
+    "left-humerus": [
+     0.73,
+     [
+      170.0,
+      -97.0,
+      1322.0
+     ],
+     "coracohumeral",
+     null
+    ],
+    "left-teres-minor": [
+     0.67,
+     [
+      150.0,
+      -54.0,
+      1296.0
+     ],
+     "capsule",
+     -0.3
+    ]
+   }
+  },
+  "left-adductor-pollicis": {
+   "kind": "tendon",
+   "triangles": 296,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.045,
+   "edges_crossing_own_skin": {
+    "end": 0
+   },
+   "volume_mm3": {
+    "end": 125
+   },
+   "ends in their bones": {
+    "end": {
+     "first bone of the thumb": [
+      {
+       "middle": [
+        299.7,
+        -147.2,
+        757.6
+       ],
+       "extent": [
+        4.6,
+        2.3
+       ],
+       "deep": 0.77
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "length",
+     "mm": 14.65
+    },
+    {
+     "what": "thickness, median",
+     "mm": 2.37
+    }
+   ],
+   "nearest to the skin": 3.4,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "left-hand-sesamoids": [
+     1.3,
+     [
+      294.0,
+      -145.0,
+      763.0
+     ],
+     "end",
+     null
+    ],
+    "proximal-phalanx-of-left-thumb": [
+     0.73,
+     [
+      300.0,
+      -147.0,
+      757.0
+     ],
+     "end",
+     null
+    ],
+    "left-hand-veins": [
+     0.54,
+     [
+      299.0,
+      -145.0,
+      757.0
+     ],
+     "end",
+     0.3
+    ]
+   }
+  },
+  "left-alar-ligament": {
+   "kind": "tendon",
+   "triangles": 170,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.6097,
+   "edges_crossing_own_skin": {
+    "alar": 0
+   },
+   "volume_mm3": {
+    "alar": 160
+   },
+   "ends in their bones": {
+    "alar": {
+     "axis": [
+      {
+       "middle": [
+        2.4,
+        -74.8,
+        1473.1
+       ],
+       "extent": [
+        7.1,
+        3.2
+       ],
+       "deep": 0.6
+      }
+     ],
+     "occipital-bone": [
+      {
+       "middle": [
+        9.7,
+        -76.5,
+        1482.8
+       ],
+       "extent": [
+        6.8,
+        3.0
+       ],
+       "deep": 0.72
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "length between its ends",
+     "mm": 12.26,
+     "published": [
+      4,
+      13
+     ],
+     "source": "alar2007, alar1987",
+     "within": true
+    },
+    {
+     "what": "cut across: greatest width (published 6, alar1987)",
+     "mm": 5.08
+    },
+    {
+     "what": "cut across: mean thickness (published 3 at most, alar1987)",
+     "mm": 2.46
+    }
+   ],
+   "nearest to the skin": 44.5,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "occipital-bone": [
+     0.67,
+     [
+      9.0,
+      -76.0,
+      1485.0
+     ],
+     "alar",
+     null
+    ],
+    "axis": [
+     0.61,
+     [
+      2.0,
+      -75.0,
+      1474.0
+     ],
+     "alar",
+     null
+    ]
+   }
+  },
+  "left-elbow-ligaments": {
+   "kind": "tendon",
+   "triangles": 2158,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.1029,
+   "edges_crossing_own_skin": {
+    "ulnar collateral": 0,
+    "ulnar transverse": 0,
+    "annular": 0,
+    "radial collateral": 0,
+    "radial collateral to the ulna": 0
+   },
+   "volume_mm3": {
+    "ulnar collateral": 550,
+    "ulnar transverse": 103,
+    "annular": 642,
+    "radial collateral": 385,
+    "radial collateral to the ulna": 168
+   },
+   "ends in their bones": {
+    "ulnar collateral": {
+     "humerus": [
+      {
+       "middle": [
+        187.0,
+        -68.8,
+        1039.6
+       ],
+       "extent": [
+        7.4,
+        3.4
+       ],
+       "deep": 0.79
+      }
+     ],
+     "ulna": [
+      {
+       "middle": [
+        199.5,
+        -65.2,
+        1028.4
+       ],
+       "extent": [
+        26.6,
+        8.4
+       ],
+       "deep": 0.84
+      }
+     ]
+    },
+    "ulnar transverse": {
+     "ulna": [
+      {
+       "middle": [
+        198.8,
+        -69.1,
+        1022.2
+       ],
+       "extent": [
+        5.5,
+        3.1
+       ],
+       "deep": 0.52
+      },
+      {
+       "middle": [
+        199.3,
+        -57.6,
+        1032.6
+       ],
+       "extent": [
+        4.4,
+        1.2
+       ],
+       "deep": 0.45
+      }
+     ]
+    },
+    "annular": {
+     "ulna": [
+      {
+       "middle": [
+        218.9,
+        -75.6,
+        1024.5
+       ],
+       "extent": [
+        6.5,
+        1.0
+       ],
+       "deep": 0.59
+      },
+      {
+       "middle": [
+        222.6,
+        -61.1,
+        1021.6
+       ],
+       "extent": [
+        5.4,
+        1.3
+       ],
+       "deep": 0.84
+      }
+     ]
+    },
+    "radial collateral": {
+     "humerus": [
+      {
+       "middle": [
+        238.4,
+        -66.0,
+        1048.7
+       ],
+       "extent": [
+        7.9,
+        3.6
+       ],
+       "deep": 0.66
+      }
+     ]
+    },
+    "radial collateral to the ulna": {
+     "humerus": [
+      {
+       "middle": [
+        238.3,
+        -60.5,
+        1047.7
+       ],
+       "extent": [
+        5.1,
+        2.5
+       ],
+       "deep": 0.71
+      }
+     ],
+     "ulna": [
+      {
+       "middle": [
+        223.0,
+        -61.2,
+        1017.6
+       ],
+       "extent": [
+        8.7,
+        1.3
+       ],
+       "deep": 0.72
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "ulnar collateral: front bundle, from the epicondyle to the tubercle of the ulna",
+     "mm": 19.77,
+     "published": [
+      18,
+      31
+     ],
+     "source": "ucl2018, ucl2005",
+     "within": true
+    },
+    {
+     "what": "ulnar collateral: width half way",
+     "mm": 18.43
+    },
+    {
+     "what": "ulnar collateral: thickness, front",
+     "mm": 2.22
+    },
+    {
+     "what": "annular: height in front",
+     "mm": 10.4,
+     "published": [
+      8.1,
+      10.9
+     ],
+     "source": "annular2018",
+     "within": true
+    },
+    {
+     "what": "annular: thickness",
+     "mm": 1.37
+    },
+    {
+     "what": "radial collateral: length",
+     "mm": 26.21
+    },
+    {
+     "what": "radial collateral to the ulna: length",
+     "mm": 39.45
+    },
+    {
+     "what": "radial collateral: hold on the humerus, long",
+     "mm": 7.9,
+     "published": [
+      6.4,
+      12.5
+     ],
+     "source": "rcl2014",
+     "within": true
+    },
+    {
+     "what": "radial collateral to the ulna: hold on the humerus, wide",
+     "mm": 2.38,
+     "published": [
+      0.6,
+      4.7
+     ],
+     "source": "lucl2017",
+     "within": true
+    },
+    {
+     "what": "radial collateral to the ulna: hold on the ulna, long",
+     "mm": 8.7,
+     "published": [
+      7.5,
+      11
+     ],
+     "source": "lucl2013",
+     "within": true
+    },
+    {
+     "what": "radial collateral to the ulna: upper end of that hold below the head of the radius (published mean 13.6, lucl2013)",
+     "mm": 13.34
+    },
+    {
+     "what": "radial collateral to the ulna: lower end of it (published mean 23, lucl2013)",
+     "mm": 21.44
+    }
+   ],
+   "nearest to the skin": 10.6,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "left-flexor-digitorum-superficialis": [
+     3.36,
+     [
+      189.0,
+      -73.0,
+      1035.0
+     ],
+     "ulnar collateral",
+     -0.1
+    ],
+    "left-supinator": [
+     2.27,
+     [
+      234.0,
+      -59.0,
+      1040.0
+     ],
+     "radial collateral to the ulna",
+     -0.2
+    ],
+    "left-brachialis": [
+     1.52,
+     [
+      224.0,
+      -81.0,
+      1030.0
+     ],
+     "annular",
+     -0.6
+    ],
+    "left-ulna": [
+     0.87,
+     [
+      199.0,
+      -70.0,
+      1023.0
+     ],
+     "ulnar collateral",
+     null
+    ],
+    "left-humerus": [
+     0.75,
+     [
+      239.0,
+      -61.0,
+      1048.0
+     ],
+     "radial collateral to the ulna",
+     null
+    ],
+    "left-flexor-carpi-ulnaris": [
+     0.73,
+     [
+      198.0,
+      -57.0,
+      1040.0
+     ],
+     "ulnar collateral",
+     -1.7
+    ],
+    "left-brachioradialis": [
+     0.63,
+     [
+      241.0,
+      -79.0,
+      1036.0
+     ],
+     "radial collateral",
+     2.6
+    ]
+   }
+  },
+  "left-extensor-retinaculum": {
+   "kind": "tendon",
+   "triangles": 1216,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.1291,
+   "edges_crossing_own_skin": {
+    "band": 0
+   },
+   "volume_mm3": {
+    "band": 1900
+   },
+   "ends in their bones": {
+    "band": {
+     "radius": [
+      {
+       "middle": [
+        277.3,
+        -118.0,
+        819.2
+       ],
+       "extent": [
+        17.3,
+        1.8
+       ],
+       "deep": 0.43
+      }
+     ],
+     "pisiform": [
+      {
+       "middle": [
+        232.6,
+        -129.8,
+        793.6
+       ],
+       "extent": [
+        4.3,
+        1.1
+       ],
+       "deep": 0.43
+      }
+     ],
+     "triquetral": [
+      {
+       "middle": [
+        232.7,
+        -124.6,
+        797.0
+       ],
+       "extent": [
+        11.3,
+        3.0
+       ],
+       "deep": 0.54
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "from one styloid process to the other, straight across",
+     "mm": 49.79,
+     "published": [
+      46.7,
+      53.9
+     ],
+     "source": "retinaculum2026",
+     "within": true
+    },
+    {
+     "what": "the same along its curve",
+     "mm": 68.64
+    },
+    {
+     "what": "along its curve from the ridge on the back of the radius to the styloid process of the ulna (that study: its two strips together 44.4, so that its width between the processes is the straight one)",
+     "mm": 45.25
+    },
+    {
+     "what": "whole length, on to the pisiform bone",
+     "mm": 89.2
+    },
+    {
+     "what": "thumb side: above the tip of the radius",
+     "mm": 22.25,
+     "published": [
+      18.1,
+      29.7
+     ],
+     "source": "retinaculum2022",
+     "within": true
+    },
+    {
+     "what": "thumb side: below it",
+     "mm": 1.39,
+     "published": [
+      0.6,
+      11
+     ],
+     "source": "retinaculum2022",
+     "within": true
+    },
+    {
+     "what": "thumb side: height",
+     "mm": 23.64,
+     "published": [
+      22.1,
+      37.3
+     ],
+     "source": "retinaculum2022",
+     "within": true
+    },
+    {
+     "what": "thumb side: height, beside a second study",
+     "mm": 23.64,
+     "published": [
+      20.1,
+      33.5
+     ],
+     "source": "retinaculum2024",
+     "within": true
+    },
+    {
+     "what": "little finger side: above the tip of the ulna",
+     "mm": 4.74,
+     "published": [
+      -0.4,
+      5.2
+     ],
+     "source": "retinaculum2022",
+     "within": true
+    },
+    {
+     "what": "little finger side: below it",
+     "mm": 13.78,
+     "published": [
+      12.7,
+      23.1
+     ],
+     "source": "retinaculum2022",
+     "within": true
+    },
+    {
+     "what": "little finger side: height",
+     "mm": 18.51,
+     "published": [
+      14.5,
+      26.1
+     ],
+     "source": "retinaculum2022",
+     "within": true
+    },
+    {
+     "what": "height at the middle",
+     "mm": 27.59,
+     "published": [
+      26.6,
+      34.6
+     ],
+     "source": "retinaculum2026",
+     "within": true
+    },
+    {
+     "what": "mean thickness",
+     "mm": 1.13,
+     "published": [
+      1.0,
+      2.3
+     ],
+     "source": "retinaculum2013",
+     "within": true
+    },
+    {
+     "what": "extensor carpi ulnaris: how far up the ulna the band covers it",
+     "mm": 8.14
+    }
+   ],
+   "nearest to the skin": 0.4,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "left-brachioradialis": [
+     1.36,
+     [
+      276.0,
+      -113.0,
+      828.0
+     ],
+     "band",
+     -0.0
+    ],
+    "left-flexor-carpi-ulnaris": [
+     1.18,
+     [
+      232.0,
+      -129.0,
+      791.0
+     ],
+     "band",
+     -0.8
+    ],
+    "left-arm-lymph-vessels": [
+     0.81,
+     [
+      234.0,
+      -104.0,
+      808.0
+     ],
+     "band",
+     3.5
+    ],
+    "left-hand-arteries": [
+     0.63,
+     [
+      233.0,
+      -119.0,
+      793.0
+     ],
+     "band",
+     0.2
+    ],
+    "left-triquetral": [
+     0.62,
+     [
+      233.0,
+      -125.0,
+      797.0
+     ],
+     "band",
+     null
+    ]
+   }
+  },
+  "left-glenoid-labrum": {
+   "kind": "cartilage",
+   "triangles": 1296,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.2323,
+   "edges_crossing_own_skin": {
+    "labrum": 0
+   },
+   "volume_mm3": {
+    "labrum": 683
+   },
+   "ends in their bones": {
+    "labrum": {
+     "scapula": [
+      {
+       "middle": [
+        143.1,
+        -66.5,
+        1309.8
+       ],
+       "extent": [
+        30.6,
+        26.4
+       ],
+       "deep": 1.05
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "top: height of its section",
+     "mm": 6.35
+    },
+    {
+     "what": "top: breadth of its section",
+     "mm": 4.18
+    },
+    {
+     "what": "bottom: height of its section",
+     "mm": 4.47
+    },
+    {
+     "what": "bottom: breadth of its section",
+     "mm": 3.75
+    },
+    {
+     "what": "gap to the head of the humerus",
+     "mm": 0.14
+    }
+   ],
+   "nearest to the skin": 27.6,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "left-scapula": [
+     1.02,
+     [
+      139.0,
+      -71.0,
+      1323.0
+     ],
+     "labrum",
+     null
+    ]
+   }
+  },
+  "left-hand-sesamoids": {
+   "kind": "bone",
+   "triangles": 360,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.1387,
+   "edges_crossing_own_skin": {
+    "inner": 0,
+    "outer": 0
+   },
+   "volume_mm3": {
+    "inner": 28,
+    "outer": 20
+   },
+   "ends in their bones": {},
+   "sizes": [
+    {
+     "what": "inner: length",
+     "mm": 4.8,
+     "published": [
+      3.5000000000000004,
+      6.300000000000001
+     ],
+     "source": "sesamoid2025",
+     "within": true
+    },
+    {
+     "what": "inner: width",
+     "mm": 3.92,
+     "published": [
+      2.6,
+      5.4
+     ],
+     "source": "sesamoid2025",
+     "within": true
+    },
+    {
+     "what": "inner: gap to the bone of the thumb",
+     "mm": 0.28
+    },
+    {
+     "what": "inner: share of its face away from that bone that lies in the tendon",
+     "mm": 0.95
+    },
+    {
+     "what": "outer: length",
+     "mm": 4.7,
+     "published": [
+      3.2,
+      7.2
+     ],
+     "source": "sesamoid2025",
+     "within": true
+    },
+    {
+     "what": "outer: width",
+     "mm": 3.23,
+     "published": [
+      2.1,
+      5.300000000000001
+     ],
+     "source": "sesamoid2025",
+     "within": true
+    },
+    {
+     "what": "outer: gap to the bone of the thumb",
+     "mm": 0.86
+    },
+    {
+     "what": "outer: share of its face away from that bone that lies in the tendon",
+     "mm": 1.0
+    }
+   ],
+   "nearest to the skin": 6.5,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "left-adductor-pollicis": [
+     1.3,
+     [
+      294.0,
+      -145.0,
+      763.0
+     ],
+     "inner",
+     -0.6
+    ],
+    "left-flexor-pollicis-brevis": [
+     1.01,
+     [
+      297.0,
+      -151.0,
+      768.0
+     ],
+     "outer",
+     0.3
+    ]
+   }
+  },
+  "left-jaw-disc": {
+   "kind": "cartilage",
+   "triangles": 434,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.2826,
+   "edges_crossing_own_skin": {
+    "disc": 0
+   },
+   "volume_mm3": {
+    "disc": 225
+   },
+   "ends in their bones": {},
+   "sizes": [
+    {
+     "what": "front to back",
+     "mm": 11.88,
+     "published": [
+      7.8,
+      13.8
+     ],
+     "source": "jaw2022",
+     "within": true
+    },
+    {
+     "what": "inner to outer side",
+     "mm": 13.47,
+     "published": [
+      5.1,
+      15.1
+     ],
+     "source": "jaw2022",
+     "within": true
+    },
+    {
+     "what": "cut from front to back, square mm",
+     "mm": 24.26,
+     "published": [
+      5.3,
+      37.7
+     ],
+     "source": "jaw2022",
+     "within": true
+    },
+    {
+     "what": "thickness, front",
+     "mm": 2.08
+    },
+    {
+     "what": "thickness, middle",
+     "mm": 1.31
+    },
+    {
+     "what": "thickness, back",
+     "mm": 2.47
+    },
+    {
+     "what": "gap to the head of the jaw",
+     "mm": -0.08
+    },
+    {
+     "what": "gap to the skull",
+     "mm": 0.7
+    },
+    {
+     "what": "thickness, inner end",
+     "mm": 1.65
+    },
+    {
+     "what": "thickness, outer end",
+     "mm": 1.21
+    },
+    {
+     "what": "room between the head of the jaw and the skull above, narrowest",
+     "mm": 2.52,
+     "published": [
+      1.24,
+      3.56
+     ],
+     "source": "jawspace2015",
+     "within": true
+    },
+    {
+     "what": "room between the head of the jaw and the skull in front, narrowest",
+     "mm": 2.82,
+     "published": [
+      0.76,
+      2.84
+     ],
+     "source": "jawspace2015",
+     "within": true
+    },
+    {
+     "what": "room between the head of the jaw and the skull behind, narrowest",
+     "mm": 1.9,
+     "published": [
+      0.8,
+      3.4
+     ],
+     "source": "jawspace2015",
+     "within": true
+    }
+   ],
+   "nearest to the skin": 11.2,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "left-lateral-pterygoid": [
+     0.79,
+     [
+      45.0,
+      -102.0,
+      1501.0
+     ],
+     "disc",
+     -0.8
+    ]
+   }
+  },
+  "left-sphenomandibular-ligament": {
+   "kind": "tendon",
+   "triangles": 228,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.1026,
+   "edges_crossing_own_skin": {
+    "sphenomandibular": 0
+   },
+   "volume_mm3": {
+    "sphenomandibular": 32
+   },
+   "ends in their bones": {
+    "sphenomandibular": {
+     "sphenoid-bone": [
+      {
+       "middle": [
+        32.5,
+        -95.7,
+        1496.9
+       ],
+       "extent": [
+        2.9,
+        1.2
+       ],
+       "deep": 0.56
+      }
+     ],
+     "mandible": [
+      {
+       "middle": [
+        36.0,
+        -115.2,
+        1473.0
+       ],
+       "extent": [
+        3.9,
+        1.2
+       ],
+       "deep": 0.49
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "length between its ends",
+     "mm": 31.04
+    },
+    {
+     "what": "width half way",
+     "mm": 1.83
+    },
+    {
+     "what": "mean thickness half way",
+     "mm": 0.46
+    }
+   ],
+   "nearest to the skin": 23.6,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "left-medial-pterygoid": [
+     3.61,
+     [
+      31.0,
+      -104.0,
+      1483.0
+     ],
+     "sphenomandibular",
+     4.7
+    ],
+    "sphenoid-bone": [
+     0.62,
+     [
+      32.0,
+      -96.0,
+      1497.0
+     ],
+     "sphenomandibular",
+     null
+    ],
+    "mandible": [
+     0.58,
+     [
+      36.0,
+      -115.0,
+      1472.0
+     ],
+     "sphenomandibular",
+     null
+    ]
+   }
+  },
+  "left-stylomandibular-ligament": {
+   "kind": "tendon",
+   "triangles": 268,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.0206,
+   "edges_crossing_own_skin": {
+    "stylomandibular": 0
+   },
+   "volume_mm3": {
+    "stylomandibular": 42
+   },
+   "ends in their bones": {
+    "stylomandibular": {
+     "temporal-bone": [
+      {
+       "middle": [
+        39.9,
+        -89.2,
+        1480.2
+       ],
+       "extent": [
+        6.3,
+        1.1
+       ],
+       "deep": 0.52
+      }
+     ],
+     "mandible": [
+      {
+       "middle": [
+        38.0,
+        -99.1,
+        1459.2
+       ],
+       "extent": [
+        9.3,
+        1.1
+       ],
+       "deep": 0.54
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "length between its ends",
+     "mm": 23.29
+    },
+    {
+     "what": "width half way",
+     "mm": 1.97
+    },
+    {
+     "what": "mean thickness half way",
+     "mm": 0.87
+    }
+   ],
+   "nearest to the skin": 14.2,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "left-parotid-gland": [
+     1.03,
+     [
+      40.0,
+      -92.0,
+      1476.0
+     ],
+     "stylomandibular",
+     0.3
+    ],
+    "mandible": [
+     0.51,
+     [
+      38.0,
+      -100.0,
+      1456.0
+     ],
+     "stylomandibular",
+     null
+    ]
+   }
+  },
+  "left-subacromial-bursa": {
+   "kind": "cartilage",
+   "triangles": 1138,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.5625,
+   "edges_crossing_own_skin": {
+    "bursa": 0
+   },
+   "volume_mm3": {
+    "bursa": 1511
+   },
+   "ends in their bones": {},
+   "sizes": [
+    {
+     "what": "from the front outer corner of the acromion to its farthest edge (published at least 20, bursa1998)",
+     "mm": 39.17
+    },
+    {
+     "what": "thickness, median",
+     "mm": 0.94
+    },
+    {
+     "what": "gap to the axillary nerve",
+     "mm": 24.51
+    }
+   ],
+   "nearest to the skin": 3.7,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "left-deltoid": [
+     1.39,
+     [
+      186.0,
+      -83.0,
+      1333.0
+     ],
+     "bursa",
+     1.1
+    ],
+    "left-shoulder-ligaments": [
+     0.57,
+     [
+      149.0,
+      -84.0,
+      1339.0
+     ],
+     "bursa",
+     4.0
+    ]
+   }
+  },
+  "left-temporomandibular-ligament": {
+   "kind": "tendon",
+   "triangles": 202,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.1115,
+   "edges_crossing_own_skin": {
+    "temporomandibular": 0
+   },
+   "volume_mm3": {
+    "temporomandibular": 77
+   },
+   "ends in their bones": {
+    "temporomandibular": {
+     "temporal-bone": [
+      {
+       "middle": [
+        60.8,
+        -106.2,
+        1504.0
+       ],
+       "extent": [
+        6.4,
+        2.3
+       ],
+       "deep": 0.68
+      }
+     ],
+     "mandible": [
+      {
+       "middle": [
+        47.7,
+        -99.4,
+        1487.1
+       ],
+       "extent": [
+        4.8,
+        2.4
+       ],
+       "deep": 0.69
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "length between its ends",
+     "mm": 22.44
+    },
+    {
+     "what": "width half way",
+     "mm": 3.28
+    },
+    {
+     "what": "mean thickness half way",
+     "mm": 0.8
+    }
+   ],
+   "nearest to the skin": 4.3,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "left-temporal-bone": [
+     0.66,
+     [
+      60.0,
+      -106.0,
+      1504.0
+     ],
+     "temporomandibular",
+     null
+    ],
+    "mandible": [
+     0.63,
+     [
+      48.0,
+      -99.0,
+      1487.0
+     ],
+     "temporomandibular",
+     null
+    ]
+   }
+  },
+  "left-wrist-disc": {
+   "kind": "cartilage",
+   "triangles": 262,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.1559,
+   "edges_crossing_own_skin": {
+    "disc": 0
+   },
+   "volume_mm3": {
+    "disc": 152
+   },
+   "ends in their bones": {},
+   "sizes": [
+    {
+     "what": "from the radius to the ulna",
+     "mm": 13.5,
+     "published": [
+      11.7,
+      26.3
+     ],
+     "source": "tfcc2025",
+     "within": true
+    },
+    {
+     "what": "front to back along the radius",
+     "mm": 13.54,
+     "published": [
+      3.6,
+      15.6
+     ],
+     "source": "tfcc2025",
+     "within": true
+    },
+    {
+     "what": "thickness in the middle",
+     "mm": 1.23,
+     "published": [
+      0.6,
+      1.6
+     ],
+     "source": "tfcc2025b",
+     "within": true
+    }
+   ],
+   "nearest to the skin": 9.8,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "left-radius": [
+     0.75,
+     [
+      250.0,
+      -110.0,
+      811.0
+     ],
+     "disc",
+     null
+    ],
+    "left-ulna": [
+     0.66,
+     [
+      238.0,
+      -112.0,
+      810.0
+     ],
+     "disc",
+     null
+    ]
+   }
+  },
+  "ligamenta-flava": {
+   "kind": "tendon",
+   "triangles": 5128,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.1232,
+   "edges_crossing_own_skin": {
+    "axis to third-cervical-vertebra": 0,
+    "third-cervical-vertebra to fourth-cervical-vertebra": 0,
+    "fourth-cervical-vertebra to fifth-cervical-vertebra": 0,
+    "fifth-cervical-vertebra to sixth-cervical-vertebra": 0,
+    "sixth-cervical-vertebra to seventh-cervical-vertebra": 0,
+    "seventh-cervical-vertebra to first-thoracic-vertebra": 0,
+    "first-thoracic-vertebra to second-thoracic-vertebra": 0,
+    "second-thoracic-vertebra to third-thoracic-vertebra": 0,
+    "third-thoracic-vertebra to fourth-thoracic-vertebra": 0,
+    "fourth-thoracic-vertebra to fifth-thoracic-vertebra": 0,
+    "fifth-thoracic-vertebra to sixth-thoracic-vertebra": 0,
+    "sixth-thoracic-vertebra to seventh-thoracic-vertebra": 0,
+    "seventh-thoracic-vertebra to eighth-thoracic-vertebra": 0,
+    "eighth-thoracic-vertebra to ninth-thoracic-vertebra": 0,
+    "ninth-thoracic-vertebra to tenth-thoracic-vertebra": 0,
+    "tenth-thoracic-vertebra to eleventh-thoracic-vertebra": 0,
+    "eleventh-thoracic-vertebra to twelfth-thoracic-vertebra": 0,
+    "twelfth-thoracic-vertebra to first-lumbar-vertebra": 0,
+    "first-lumbar-vertebra to second-lumbar-vertebra": 0,
+    "second-lumbar-vertebra to third-lumbar-vertebra": 0,
+    "third-lumbar-vertebra to fourth-lumbar-vertebra": 0,
+    "fourth-lumbar-vertebra to fifth-lumbar-vertebra": 0,
+    "fifth-lumbar-vertebra to sacrum": 0
+   },
+   "volume_mm3": {
+    "axis to third-cervical-vertebra": 163,
+    "third-cervical-vertebra to fourth-cervical-vertebra": 151,
+    "fourth-cervical-vertebra to fifth-cervical-vertebra": 156,
+    "fifth-cervical-vertebra to sixth-cervical-vertebra": 150,
+    "sixth-cervical-vertebra to seventh-cervical-vertebra": 163,
+    "seventh-cervical-vertebra to first-thoracic-vertebra": 189,
+    "first-thoracic-vertebra to second-thoracic-vertebra": 193,
+    "second-thoracic-vertebra to third-thoracic-vertebra": 241,
+    "third-thoracic-vertebra to fourth-thoracic-vertebra": 257,
+    "fourth-thoracic-vertebra to fifth-thoracic-vertebra": 306,
+    "fifth-thoracic-vertebra to sixth-thoracic-vertebra": 238,
+    "sixth-thoracic-vertebra to seventh-thoracic-vertebra": 268,
+    "seventh-thoracic-vertebra to eighth-thoracic-vertebra": 284,
+    "eighth-thoracic-vertebra to ninth-thoracic-vertebra": 277,
+    "ninth-thoracic-vertebra to tenth-thoracic-vertebra": 331,
+    "tenth-thoracic-vertebra to eleventh-thoracic-vertebra": 358,
+    "eleventh-thoracic-vertebra to twelfth-thoracic-vertebra": 499,
+    "twelfth-thoracic-vertebra to first-lumbar-vertebra": 516,
+    "first-lumbar-vertebra to second-lumbar-vertebra": 462,
+    "second-lumbar-vertebra to third-lumbar-vertebra": 434,
+    "third-lumbar-vertebra to fourth-lumbar-vertebra": 596,
+    "fourth-lumbar-vertebra to fifth-lumbar-vertebra": 1201,
+    "fifth-lumbar-vertebra to sacrum": 1255
+   },
+   "ends in their bones": {
+    "axis to third-cervical-vertebra": {
+     "axis": [
+      {
+       "middle": [
+        4.5,
+        -56.4,
+        1444.3
+       ],
+       "extent": [
+        8.9,
+        1.7
+       ],
+       "deep": 0.61
+      },
+      {
+       "middle": [
+        -5.8,
+        -56.3,
+        1444.3
+       ],
+       "extent": [
+        8.8,
+        1.8
+       ],
+       "deep": 0.46
+      }
+     ],
+     "third-cervical-vertebra": [
+      {
+       "middle": [
+        -1.0,
+        -56.6,
+        1435.3
+       ],
+       "extent": [
+        18.8,
+        4.2
+       ],
+       "deep": 0.55
+      }
+     ]
+    },
+    "third-cervical-vertebra to fourth-cervical-vertebra": {
+     "third-cervical-vertebra": [
+      {
+       "middle": [
+        -0.9,
+        -57.6,
+        1429.3
+       ],
+       "extent": [
+        17.1,
+        4.1
+       ],
+       "deep": 0.45
+      }
+     ],
+     "fourth-cervical-vertebra": [
+      {
+       "middle": [
+        5.3,
+        -61.3,
+        1422.8
+       ],
+       "extent": [
+        10.6,
+        1.0
+       ],
+       "deep": 0.56
+      },
+      {
+       "middle": [
+        -7.0,
+        -61.7,
+        1423.1
+       ],
+       "extent": [
+        10.1,
+        1.1
+       ],
+       "deep": 0.61
+      }
+     ]
+    },
+    "fourth-cervical-vertebra to fifth-cervical-vertebra": {
+     "fourth-cervical-vertebra": [
+      {
+       "middle": [
+        -6.3,
+        -61.0,
+        1416.9
+       ],
+       "extent": [
+        9.2,
+        1.0
+       ],
+       "deep": 0.46
+      },
+      {
+       "middle": [
+        4.6,
+        -60.7,
+        1416.8
+       ],
+       "extent": [
+        8.5,
+        1.3
+       ],
+       "deep": 0.5
+      }
+     ],
+     "fifth-cervical-vertebra": [
+      {
+       "middle": [
+        -0.6,
+        -64.9,
+        1411.0
+       ],
+       "extent": [
+        18.7,
+        5.7
+       ],
+       "deep": 0.67
+      }
+     ]
+    },
+    "fifth-cervical-vertebra to sixth-cervical-vertebra": {
+     "fifth-cervical-vertebra": [
+      {
+       "middle": [
+        4.4,
+        -63.4,
+        1404.8
+       ],
+       "extent": [
+        8.9,
+        1.5
+       ],
+       "deep": 0.48
+      },
+      {
+       "middle": [
+        -5.9,
+        -64.0,
+        1404.6
+       ],
+       "extent": [
+        8.6,
+        1.5
+       ],
+       "deep": 0.5
+      }
+     ],
+     "sixth-cervical-vertebra": [
+      {
+       "middle": [
+        -0.5,
+        -64.3,
+        1397.6
+       ],
+       "extent": [
+        18.6,
+        4.9
+       ],
+       "deep": 0.54
+      }
+     ]
+    },
+    "sixth-cervical-vertebra to seventh-cervical-vertebra": {
+     "sixth-cervical-vertebra": [
+      {
+       "middle": [
+        -0.7,
+        -62.0,
+        1391.6
+       ],
+       "extent": [
+        16.9,
+        5.8
+       ],
+       "deep": 0.53
+      }
+     ],
+     "seventh-cervical-vertebra": [
+      {
+       "middle": [
+        -0.8,
+        -60.2,
+        1384.1
+       ],
+       "extent": [
+        18.7,
+        5.1
+       ],
+       "deep": 0.6
+      }
+     ]
+    },
+    "seventh-cervical-vertebra to first-thoracic-vertebra": {
+     "seventh-cervical-vertebra": [
+      {
+       "middle": [
+        -0.7,
+        -56.8,
+        1376.5
+       ],
+       "extent": [
+        16.0,
+        4.6
+       ],
+       "deep": 0.45
+      }
+     ],
+     "first-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.7,
+        -55.1,
+        1367.1
+       ],
+       "extent": [
+        17.9,
+        4.6
+       ],
+       "deep": 0.52
+      }
+     ]
+    },
+    "first-thoracic-vertebra to second-thoracic-vertebra": {
+     "first-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.7,
+        -50.1,
+        1359.2
+       ],
+       "extent": [
+        14.4,
+        3.1
+       ],
+       "deep": 0.51
+      }
+     ],
+     "second-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.4,
+        -48.8,
+        1350.0
+       ],
+       "extent": [
+        16.5,
+        6.6
+       ],
+       "deep": 0.53
+      }
+     ]
+    },
+    "second-thoracic-vertebra to third-thoracic-vertebra": {
+     "second-thoracic-vertebra": [
+      {
+       "middle": [
+        -1.1,
+        -44.3,
+        1340.3
+       ],
+       "extent": [
+        13.1,
+        4.2
+       ],
+       "deep": 0.47
+      }
+     ],
+     "third-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.5,
+        -39.9,
+        1331.0
+       ],
+       "extent": [
+        15.1,
+        10.3
+       ],
+       "deep": 0.69
+      }
+     ]
+    },
+    "third-thoracic-vertebra to fourth-thoracic-vertebra": {
+     "third-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.6,
+        -35.6,
+        1320.1
+       ],
+       "extent": [
+        12.9,
+        4.2
+       ],
+       "deep": 0.47
+      }
+     ],
+     "fourth-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.2,
+        -34.8,
+        1310.7
+       ],
+       "extent": [
+        17.9,
+        15.2
+       ],
+       "deep": 0.71
+      }
+     ]
+    },
+    "fourth-thoracic-vertebra to fifth-thoracic-vertebra": {
+     "fourth-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.6,
+        -26.9,
+        1296.7
+       ],
+       "extent": [
+        13.0,
+        4.5
+       ],
+       "deep": 0.56
+      }
+     ],
+     "fifth-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.6,
+        -27.0,
+        1284.5
+       ],
+       "extent": [
+        15.0,
+        10.6
+       ],
+       "deep": 0.64
+      }
+     ]
+    },
+    "fifth-thoracic-vertebra to sixth-thoracic-vertebra": {
+     "fifth-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.8,
+        -20.9,
+        1266.4
+       ],
+       "extent": [
+        13.0,
+        4.4
+       ],
+       "deep": 0.49
+      }
+     ],
+     "sixth-thoracic-vertebra": [
+      {
+       "middle": [
+        0.3,
+        -23.1,
+        1257.3
+       ],
+       "extent": [
+        14.9,
+        10.9
+       ],
+       "deep": 0.83
+      }
+     ]
+    },
+    "sixth-thoracic-vertebra to seventh-thoracic-vertebra": {
+     "sixth-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.7,
+        -16.7,
+        1235.2
+       ],
+       "extent": [
+        13.2,
+        4.0
+       ],
+       "deep": 0.46
+      }
+     ],
+     "seventh-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.8,
+        -19.6,
+        1224.0
+       ],
+       "extent": [
+        14.8,
+        10.2
+       ],
+       "deep": 0.65
+      }
+     ]
+    },
+    "seventh-thoracic-vertebra to eighth-thoracic-vertebra": {
+     "seventh-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.8,
+        -18.0,
+        1205.8
+       ],
+       "extent": [
+        12.8,
+        4.7
+       ],
+       "deep": 0.5
+      }
+     ],
+     "eighth-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.7,
+        -22.2,
+        1196.0
+       ],
+       "extent": [
+        14.8,
+        12.7
+       ],
+       "deep": 0.86
+      }
+     ]
+    },
+    "eighth-thoracic-vertebra to ninth-thoracic-vertebra": {
+     "eighth-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.7,
+        -21.8,
+        1178.2
+       ],
+       "extent": [
+        12.7,
+        3.7
+       ],
+       "deep": 0.46
+      }
+     ],
+     "ninth-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.9,
+        -25.7,
+        1167.6
+       ],
+       "extent": [
+        14.7,
+        7.8
+       ],
+       "deep": 0.79
+      }
+     ]
+    },
+    "ninth-thoracic-vertebra to tenth-thoracic-vertebra": {
+     "ninth-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.7,
+        -25.8,
+        1152.6
+       ],
+       "extent": [
+        12.6,
+        3.7
+       ],
+       "deep": 0.46
+      }
+     ],
+     "tenth-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.7,
+        -32.1,
+        1141.6
+       ],
+       "extent": [
+        14.6,
+        11.1
+       ],
+       "deep": 0.71
+      }
+     ]
+    },
+    "tenth-thoracic-vertebra to eleventh-thoracic-vertebra": {
+     "tenth-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.7,
+        -33.1,
+        1126.5
+       ],
+       "extent": [
+        13.6,
+        4.6
+       ],
+       "deep": 0.51
+      }
+     ],
+     "eleventh-thoracic-vertebra": [
+      {
+       "middle": [
+        -5.9,
+        -39.7,
+        1115.5
+       ],
+       "extent": [
+        10.5,
+        2.9
+       ],
+       "deep": 1.16
+      },
+      {
+       "middle": [
+        4.6,
+        -39.7,
+        1115.9
+       ],
+       "extent": [
+        10.2,
+        2.7
+       ],
+       "deep": 0.93
+      }
+     ]
+    },
+    "eleventh-thoracic-vertebra to twelfth-thoracic-vertebra": {
+     "eleventh-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.6,
+        -41.0,
+        1093.4
+       ],
+       "extent": [
+        14.4,
+        3.0
+       ],
+       "deep": 0.66
+      }
+     ],
+     "twelfth-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.7,
+        -49.6,
+        1077.9
+       ],
+       "extent": [
+        16.4,
+        9.4
+       ],
+       "deep": 1.22
+      }
+     ]
+    },
+    "twelfth-thoracic-vertebra to first-lumbar-vertebra": {
+     "twelfth-thoracic-vertebra": [
+      {
+       "middle": [
+        -0.9,
+        -52.1,
+        1064.8
+       ],
+       "extent": [
+        14.4,
+        3.3
+       ],
+       "deep": 0.63
+      }
+     ],
+     "first-lumbar-vertebra": [
+      {
+       "middle": [
+        -0.6,
+        -59.8,
+        1048.9
+       ],
+       "extent": [
+        16.3,
+        5.3
+       ],
+       "deep": 1.12
+      }
+     ]
+    },
+    "first-lumbar-vertebra to second-lumbar-vertebra": {
+     "first-lumbar-vertebra": [
+      {
+       "middle": [
+        4.0,
+        -62.1,
+        1035.3
+       ],
+       "extent": [
+        8.4,
+        3.8
+       ],
+       "deep": 0.73
+      },
+      {
+       "middle": [
+        -5.8,
+        -62.3,
+        1035.1
+       ],
+       "extent": [
+        6.3,
+        4.3
+       ],
+       "deep": 0.7
+      }
+     ],
+     "second-lumbar-vertebra": [
+      {
+       "middle": [
+        -3.8,
+        -64.9,
+        1023.0
+       ],
+       "extent": [
+        14.9,
+        6.0
+       ],
+       "deep": 0.55
+      },
+      {
+       "middle": [
+        6.8,
+        -66.3,
+        1027.0
+       ],
+       "extent": [
+        7.5,
+        0.9
+       ],
+       "deep": 0.51
+      }
+     ]
+    },
+    "second-lumbar-vertebra to third-lumbar-vertebra": {
+     "second-lumbar-vertebra": [
+      {
+       "middle": [
+        -5.9,
+        -65.6,
+        1004.9
+       ],
+       "extent": [
+        8.0,
+        7.8
+       ],
+       "deep": 0.64
+      },
+      {
+       "middle": [
+        4.6,
+        -65.5,
+        1005.2
+       ],
+       "extent": [
+        7.4,
+        6.9
+       ],
+       "deep": 0.62
+      }
+     ],
+     "third-lumbar-vertebra": [
+      {
+       "middle": [
+        -0.7,
+        -65.4,
+        995.6
+       ],
+       "extent": [
+        16.6,
+        8.9
+       ],
+       "deep": 0.63
+      }
+     ]
+    },
+    "third-lumbar-vertebra to fourth-lumbar-vertebra": {
+     "third-lumbar-vertebra": [
+      {
+       "middle": [
+        4.9,
+        -60.7,
+        979.6
+       ],
+       "extent": [
+        10.2,
+        7.4
+       ],
+       "deep": 0.62
+      },
+      {
+       "middle": [
+        -6.1,
+        -60.6,
+        979.6
+       ],
+       "extent": [
+        10.1,
+        7.8
+       ],
+       "deep": 0.68
+      }
+     ],
+     "fourth-lumbar-vertebra": [
+      {
+       "middle": [
+        -0.4,
+        -58.6,
+        969.2
+       ],
+       "extent": [
+        18.7,
+        9.2
+       ],
+       "deep": 0.61
+      }
+     ]
+    },
+    "fourth-lumbar-vertebra to fifth-lumbar-vertebra": {
+     "fourth-lumbar-vertebra": [
+      {
+       "middle": [
+        -0.6,
+        -54.2,
+        959.2
+       ],
+       "extent": [
+        18.7,
+        8.8
+       ],
+       "deep": 0.7
+      }
+     ],
+     "fifth-lumbar-vertebra": [
+      {
+       "middle": [
+        -0.7,
+        -45.3,
+        937.3
+       ],
+       "extent": [
+        20.2,
+        8.6
+       ],
+       "deep": 0.54
+      }
+     ]
+    },
+    "fifth-lumbar-vertebra to sacrum": {
+     "fifth-lumbar-vertebra": [
+      {
+       "middle": [
+        -0.7,
+        -43.1,
+        931.1
+       ],
+       "extent": [
+        19.5,
+        7.5
+       ],
+       "deep": 0.7
+      }
+     ],
+     "sacrum": [
+      {
+       "middle": [
+        -0.5,
+        -31.0,
+        907.2
+       ],
+       "extent": [
+        20.2,
+        7.1
+       ],
+       "deep": 0.73
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "loins: mean height",
+     "mm": 19.24,
+     "published": [
+      14,
+      22
+     ],
+     "source": "flavalumbar2008",
+     "within": true
+    },
+    {
+     "what": "chest: mean height",
+     "mm": 16.68
+    },
+    {
+     "what": "loins: mean width",
+     "mm": 18.5,
+     "published": [
+      11,
+      23
+     ],
+     "source": "flavalumbar2008",
+     "within": true
+    },
+    {
+     "what": "chest: mean width",
+     "mm": 15.23,
+     "published": [
+      0,
+      27
+     ],
+     "source": "thoracic2025",
+     "within": true
+    },
+    {
+     "what": "loins: mean thickness",
+     "mm": 4.09,
+     "published": [
+      3.5,
+      6
+     ],
+     "source": "flavalumbar2008",
+     "within": true
+    },
+    {
+     "what": "chest: mean thickness",
+     "mm": 2.3,
+     "published": [
+      0.2,
+      8.7
+     ],
+     "source": "thoracic2025",
+     "within": true
+    },
+    {
+     "what": "chest: mean length between its two ends on the bone",
+     "mm": 11.68,
+     "published": [
+      4.9,
+      15
+     ],
+     "source": "thoracic2025",
+     "within": true
+    },
+    {
+     "what": "neck: thickness between the sixth and seventh vertebra",
+     "mm": 1.13,
+     "published": [
+      0.93,
+      1.89
+     ],
+     "source": "flavaneck2021",
+     "within": true
+    },
+    {
+     "what": "neck: mean height",
+     "mm": 9.08
+    }
+   ],
+   "nearest to the skin": 31.4,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "deep-spine-muscles": [
+     1.36,
+     [
+      -6.0,
+      -22.0,
+      1268.0
+     ],
+     "fifth-thoracic-vertebra to sixth-thoracic-vertebra",
+     -3.0
+    ],
+    "twelfth-thoracic-vertebra": [
+     1.29,
+     [
+      7.0,
+      -50.0,
+      1081.0
+     ],
+     "eleventh-thoracic-vertebra to twelfth-thoracic-vertebra",
+     null
+    ],
+    "eleventh-thoracic-vertebra": [
+     1.14,
+     [
+      -8.0,
+      -40.0,
+      1118.0
+     ],
+     "tenth-thoracic-vertebra to eleventh-thoracic-vertebra",
+     null
+    ],
+    "first-lumbar-vertebra": [
+     1.14,
+     [
+      -4.0,
+      -58.0,
+      1048.0
+     ],
+     "twelfth-thoracic-vertebra to first-lumbar-vertebra",
+     null
+    ],
+    "eighth-thoracic-vertebra": [
+     0.85,
+     [
+      -8.0,
+      -24.0,
+      1202.0
+     ],
+     "seventh-thoracic-vertebra to eighth-thoracic-vertebra",
+     null
+    ],
+    "sixth-thoracic-vertebra": [
+     0.83,
+     [
+      7.0,
+      -25.0,
+      1260.0
+     ],
+     "fifth-thoracic-vertebra to sixth-thoracic-vertebra",
+     null
+    ],
+    "ninth-thoracic-vertebra": [
+     0.78,
+     [
+      -1.0,
+      -25.0,
+      1165.0
+     ],
+     "eighth-thoracic-vertebra to ninth-thoracic-vertebra",
+     null
+    ],
+    "tenth-thoracic-vertebra": [
+     0.73,
+     [
+      6.0,
+      -33.0,
+      1146.0
+     ],
+     "ninth-thoracic-vertebra to tenth-thoracic-vertebra",
+     null
+    ],
+    "sacrum": [
+     0.72,
+     [
+      -1.0,
+      -28.0,
+      907.0
+     ],
+     "fifth-lumbar-vertebra to sacrum",
+     null
+    ],
+    "seventh-thoracic-vertebra": [
+     0.71,
+     [
+      -7.0,
+      -20.0,
+      1226.0
+     ],
+     "sixth-thoracic-vertebra to seventh-thoracic-vertebra",
+     null
+    ],
+    "third-thoracic-vertebra": [
+     0.69,
+     [
+      7.0,
+      -45.0,
+      1332.0
+     ],
+     "second-thoracic-vertebra to third-thoracic-vertebra",
+     null
+    ],
+    "second-lumbar-vertebra": [
+     0.67,
+     [
+      -6.0,
+      -66.0,
+      1007.0
+     ],
+     "second-lumbar-vertebra to third-lumbar-vertebra",
+     null
+    ],
+    "fourth-lumbar-vertebra": [
+     0.67,
+     [
+      -9.0,
+      -57.0,
+      960.0
+     ],
+     "fourth-lumbar-vertebra to fifth-lumbar-vertebra",
+     null
+    ],
+    "fifth-lumbar-vertebra": [
+     0.67,
+     [
+      -7.0,
+      -43.0,
+      931.0
+     ],
+     "fifth-lumbar-vertebra to sacrum",
+     null
+    ],
+    "third-lumbar-vertebra": [
+     0.66,
+     [
+      -5.0,
+      -60.0,
+      981.0
+     ],
+     "third-lumbar-vertebra to fourth-lumbar-vertebra",
+     null
+    ],
+    "fourth-thoracic-vertebra": [
+     0.65,
+     [
+      6.0,
+      -39.0,
+      1316.0
+     ],
+     "third-thoracic-vertebra to fourth-thoracic-vertebra",
+     null
+    ],
+    "fifth-cervical-vertebra": [
+     0.64,
+     [
+      -4.0,
+      -64.0,
+      1410.0
+     ],
+     "fourth-cervical-vertebra to fifth-cervical-vertebra",
+     null
+    ],
+    "fourth-cervical-vertebra": [
+     0.61,
+     [
+      -8.0,
+      -63.0,
+      1423.0
+     ],
+     "third-cervical-vertebra to fourth-cervical-vertebra",
+     null
+    ],
+    "seventh-cervical-vertebra": [
+     0.59,
+     [
+      -1.0,
+      -58.0,
+      1384.0
+     ],
+     "sixth-cervical-vertebra to seventh-cervical-vertebra",
+     null
+    ],
+    "fifth-thoracic-vertebra": [
+     0.58,
+     [
+      6.0,
+      -29.0,
+      1287.0
+     ],
+     "fourth-thoracic-vertebra to fifth-thoracic-vertebra",
+     null
+    ],
+    "first-thoracic-vertebra": [
+     0.55,
+     [
+      -7.0,
+      -51.0,
+      1360.0
+     ],
+     "first-thoracic-vertebra to second-thoracic-vertebra",
+     null
+    ],
+    "third-cervical-vertebra": [
+     0.55,
+     [
+      -0.0,
+      -56.0,
+      1429.0
+     ],
+     "third-cervical-vertebra to fourth-cervical-vertebra",
+     null
+    ],
+    "sixth-cervical-vertebra": [
+     0.54,
+     [
+      -10.0,
+      -67.0,
+      1398.0
+     ],
+     "fifth-cervical-vertebra to sixth-cervical-vertebra",
+     null
+    ],
+    "second-thoracic-vertebra": [
+     0.52,
+     [
+      1.0,
+      -47.0,
+      1349.0
+     ],
+     "first-thoracic-vertebra to second-thoracic-vertebra",
+     null
+    ]
+   }
+  },
+  "nuchal-ligament": {
+   "kind": "tendon",
+   "triangles": 1242,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.7754,
+   "edges_crossing_own_skin": {
+    "sheet": 0
+   },
+   "volume_mm3": {
+    "sheet": 2447
+   },
+   "ends in their bones": {
+    "sheet": {
+     "occipital-bone": {
+      "deep": 0.74,
+      "gap": 0.0
+     },
+     "atlas": {
+      "deep": 0.48,
+      "gap": 0.0
+     },
+     "axis": {
+      "deep": 0.77,
+      "gap": 0.0
+     },
+     "third-cervical-vertebra": {
+      "deep": 0.7,
+      "gap": 0.0
+     },
+     "fourth-cervical-vertebra": {
+      "deep": 0.91,
+      "gap": 0.0
+     },
+     "fifth-cervical-vertebra": {
+      "deep": 0.76,
+      "gap": 0.0
+     },
+     "sixth-cervical-vertebra": {
+      "deep": 1.02,
+      "gap": 0.0
+     },
+     "seventh-cervical-vertebra": {
+      "deep": 0.67,
+      "gap": 0.0
+     }
+    }
+   },
+   "sizes": [
+    {
+     "what": "height",
+     "mm": 121.78
+    },
+    {
+     "what": "thickness of the sheet",
+     "mm": 1.0
+    },
+    {
+     "what": "thickness of the free edge",
+     "mm": 3.56
+    },
+    {
+     "what": "front to back at the second neck vertebra",
+     "mm": 15.66
+    }
+   ],
+   "nearest to the skin": 10.6,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "right-trapezius": [
+     2.99,
+     [
+      -1.0,
+      -28.0,
+      1398.0
+     ],
+     "sheet",
+     5.7
+    ],
+    "left-trapezius": [
+     2.71,
+     [
+      1.0,
+      -29.0,
+      1401.0
+     ],
+     "sheet",
+     8.2
+    ],
+    "right-splenius": [
+     1.87,
+     [
+      -1.0,
+      -30.0,
+      1387.0
+     ],
+     "sheet",
+     -2.3
+    ],
+    "left-splenius": [
+     1.54,
+     [
+      -1.0,
+      -24.0,
+      1378.0
+     ],
+     "sheet",
+     -2.4
+    ],
+    "sixth-cervical-vertebra": [
+     1.0,
+     [
+      -1.0,
+      -31.0,
+      1386.0
+     ],
+     "sheet",
+     null
+    ],
+    "spine-ligaments": [
+     0.91,
+     [
+      -1.0,
+      -28.0,
+      1397.0
+     ],
+     "sheet",
+     6.9
+    ],
+    "right-rhomboid-minor": [
+     0.91,
+     [
+      -1.0,
+      -25.0,
+      1378.0
+     ],
+     "sheet",
+     -1.7
+    ],
+    "right-erector-spinae": [
+     0.88,
+     [
+      -1.0,
+      -41.0,
+      1417.0
+     ],
+     "sheet",
+     -2.9
+    ],
+    "axis": [
+     0.87,
+     [
+      -1.0,
+      -38.0,
+      1437.0
+     ],
+     "sheet",
+     null
+    ],
+    "fourth-cervical-vertebra": [
+     0.85,
+     [
+      -1.0,
+      -42.0,
+      1406.0
+     ],
+     "sheet",
+     null
+    ],
+    "deep-spine-muscles": [
+     0.79,
+     [
+      -1.0,
+      -42.0,
+      1417.0
+     ],
+     "sheet",
+     -2.7
+    ],
+    "occipital-bone": [
+     0.79,
+     [
+      -1.0,
+      -28.0,
+      1486.0
+     ],
+     "sheet",
+     null
+    ],
+    "third-cervical-vertebra": [
+     0.77,
+     [
+      -1.0,
+      -40.0,
+      1418.0
+     ],
+     "sheet",
+     null
+    ],
+    "seventh-cervical-vertebra": [
+     0.72,
+     [
+      -1.0,
+      -24.0,
+      1376.0
+     ],
+     "sheet",
+     null
+    ],
+    "fifth-cervical-vertebra": [
+     0.68,
+     [
+      -1.0,
+      -39.0,
+      1396.0
+     ],
+     "sheet",
+     null
+    ],
+    "atlas": [
+     0.64,
+     [
+      -1.0,
+      -41.0,
+      1468.0
+     ],
+     "sheet",
+     null
+    ],
+    "right-suboccipital-muscles": [
+     0.63,
+     [
+      -1.0,
+      -38.0,
+      1444.0
+     ],
+     "sheet",
+     -1.1
+    ],
+    "right-serratus-posterior-superior": [
+     0.57,
+     [
+      -1.0,
+      -31.0,
+      1383.0
+     ],
+     "sheet",
+     -2.3
+    ]
+   }
+  },
+  "posterior-longitudinal-ligament": {
+   "kind": "tendon",
+   "triangles": 6254,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.5374,
+   "edges_crossing_own_skin": {
+    "posterior longitudinal": 0
+   },
+   "volume_mm3": {
+    "posterior longitudinal": 9597
+   },
+   "ends in their bones": {
+    "posterior longitudinal": {
+     "axis": [
+      {
+       "middle": [
+        -0.5,
+        -70.7,
+        1451.6
+       ],
+       "extent": [
+        7.4,
+        6.5
+       ],
+       "deep": 0.35
+      }
+     ],
+     "spinal-discs": [
+      {
+       "middle": [
+        -0.6,
+        -76.3,
+        977.6
+       ],
+       "extent": [
+        28.8,
+        5.8
+       ],
+       "deep": 1.1
+      },
+      {
+       "middle": [
+        -1.1,
+        -66.5,
+        948.6
+       ],
+       "extent": [
+        28.2,
+        9.3
+       ],
+       "deep": 0.4
+      },
+      {
+       "middle": [
+        -0.6,
+        -79.5,
+        1008.2
+       ],
+       "extent": [
+        28.2,
+        4.7
+       ],
+       "deep": 0.94
+      },
+      {
+       "middle": [
+        -0.7,
+        -55.2,
+        918.6
+       ],
+       "extent": [
+        25.6,
+        10.1
+       ],
+       "deep": 0.51
+      }
+     ],
+     "sacrum": [
+      {
+       "middle": [
+        -0.8,
+        -51.5,
+        909.2
+       ],
+       "extent": [
+        13.5,
+        2.9
+       ],
+       "deep": 0.51
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "width at the disc between the fifth and sixth neck vertebra (published about 10, pllneck1994)",
+     "mm": 9.53
+    },
+    {
+     "what": "width at the fifth neck vertebra (published about 5, pllneck1994)",
+     "mm": 6.63
+    },
+    {
+     "what": "width at the disc below the first loin vertebra",
+     "mm": 25.61,
+     "published": [
+      22.6,
+      34.6
+     ],
+     "source": "plllumbar2018",
+     "within": true
+    },
+    {
+     "what": "width at the disc below the third loin vertebra",
+     "mm": 28.95,
+     "published": [
+      22.9,
+      36.9
+     ],
+     "source": "plllumbar2018",
+     "within": true
+    },
+    {
+     "what": "width at the disc above the sacrum",
+     "mm": 28.59,
+     "published": [
+      21.3,
+      43.7
+     ],
+     "source": "plllumbar2018",
+     "within": true
+    },
+    {
+     "what": "width at the first loin vertebra (published mean 7.8, plllumbar2018b)",
+     "mm": 9.55
+    },
+    {
+     "what": "width at the fifth loin vertebra (published mean 1.9, plllumbar2018b)",
+     "mm": 4.63
+    },
+    {
+     "what": "mean width in the chest",
+     "mm": 9.76,
+     "published": [
+      7.8,
+      16.2
+     ],
+     "source": "thoracic2025",
+     "within": true
+    },
+    {
+     "what": "mean thickness in the chest",
+     "mm": 1.65,
+     "published": [
+      1.19,
+      2.27
+     ],
+     "source": "thoracic2025",
+     "within": true
+    }
+   ],
+   "nearest to the skin": 44.6,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "spinal-discs": [
+     1.29,
+     [
+      10.0,
+      -76.0,
+      1038.0
+     ],
+     "posterior longitudinal",
+     null
+    ],
+    "first-lumbar-vertebra": [
+     0.92,
+     [
+      9.0,
+      -75.0,
+      1040.0
+     ],
+     "posterior longitudinal",
+     null
+    ],
+    "fourth-lumbar-vertebra": [
+     0.81,
+     [
+      -12.0,
+      -75.0,
+      975.0
+     ],
+     "posterior longitudinal",
+     null
+    ],
+    "fifth-lumbar-vertebra": [
+     0.79,
+     [
+      -4.0,
+      -64.0,
+      944.0
+     ],
+     "posterior longitudinal",
+     null
+    ],
+    "second-lumbar-vertebra": [
+     0.72,
+     [
+      -12.0,
+      -79.0,
+      1011.0
+     ],
+     "posterior longitudinal",
+     null
+    ],
+    "first-thoracic-vertebra": [
+     0.58,
+     [
+      -4.0,
+      -65.0,
+      1354.0
+     ],
+     "posterior longitudinal",
+     null
+    ],
+    "sacrum": [
+     0.57,
+     [
+      -4.0,
+      -51.0,
+      909.0
+     ],
+     "posterior longitudinal",
+     null
+    ],
+    "third-lumbar-vertebra": [
+     0.56,
+     [
+      -10.0,
+      -77.0,
+      984.0
+     ],
+     "posterior longitudinal",
+     null
+    ],
+    "tenth-thoracic-vertebra": [
+     0.53,
+     [
+      -5.0,
+      -45.0,
+      1147.0
+     ],
+     "posterior longitudinal",
+     null
+    ],
+    "fourth-thoracic-vertebra": [
+     0.53,
+     [
+      3.0,
+      -43.0,
+      1294.0
+     ],
+     "posterior longitudinal",
+     null
+    ]
+   }
+  },
+  "right-shoulder-ligaments": {
+   "kind": "tendon",
+   "triangles": 5938,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.0543,
+   "edges_crossing_own_skin": {
+    "coracoacromial": 0,
+    "trapezoid": 0,
+    "conoid": 0,
+    "acromioclavicular": 0,
+    "capsule": 0,
+    "coracohumeral": 0
+   },
+   "volume_mm3": {
+    "coracoacromial": 424,
+    "trapezoid": 567,
+    "conoid": 469,
+    "acromioclavicular": 584,
+    "capsule": 3257,
+    "coracohumeral": 1422
+   },
+   "ends in their bones": {
+    "coracoacromial": {
+     "scapula": [
+      {
+       "middle": [
+        132.7,
+        -89.3,
+        1328.9
+       ],
+       "extent": [
+        22.6,
+        3.3
+       ],
+       "deep": 0.79
+      },
+      {
+       "middle": [
+        152.2,
+        -76.9,
+        1344.7
+       ],
+       "extent": [
+        10.4,
+        2.1
+       ],
+       "deep": 0.69
+      }
+     ]
+    },
+    "trapezoid": {
+     "scapula": [
+      {
+       "middle": [
+        120.9,
+        -77.0,
+        1336.2
+       ],
+       "extent": [
+        15.6,
+        5.5
+       ],
+       "deep": 1.22
+      }
+     ],
+     "clavicle": [
+      {
+       "middle": [
+        120.4,
+        -71.1,
+        1344.7
+       ],
+       "extent": [
+        16.4,
+        6.8
+       ],
+       "deep": 0.61
+      }
+     ]
+    },
+    "conoid": {
+     "scapula": [
+      {
+       "middle": [
+        112.9,
+        -70.3,
+        1333.3
+       ],
+       "extent": [
+        10.7,
+        5.9
+       ],
+       "deep": 0.69
+      }
+     ],
+     "clavicle": [
+      {
+       "middle": [
+        108.6,
+        -63.8,
+        1339.5
+       ],
+       "extent": [
+        15.7,
+        5.0
+       ],
+       "deep": 1.26
+      }
+     ]
+    },
+    "acromioclavicular": {
+     "clavicle": [
+      {
+       "middle": [
+        138.7,
+        -68.6,
+        1348.7
+       ],
+       "extent": [
+        22.9,
+        9.6
+       ],
+       "deep": 0.76
+      }
+     ],
+     "scapula": [
+      {
+       "middle": [
+        147.7,
+        -64.4,
+        1344.0
+       ],
+       "extent": [
+        23.4,
+        8.6
+       ],
+       "deep": 0.77
+      }
+     ]
+    },
+    "capsule": {
+     "scapula": [
+      {
+       "middle": [
+        142.2,
+        -64.7,
+        1307.3
+       ],
+       "extent": [
+        40.9,
+        27.6
+       ],
+       "deep": 0.72
+      }
+     ],
+     "humerus": [
+      {
+       "middle": [
+        157.9,
+        -74.0,
+        1323.1
+       ],
+       "extent": [
+        41.3,
+        42.3
+       ],
+       "deep": 0.68
+      }
+     ]
+    },
+    "coracohumeral": {
+     "scapula": [
+      {
+       "middle": [
+        129.7,
+        -86.3,
+        1327.6
+       ],
+       "extent": [
+        18.2,
+        4.7
+       ],
+       "deep": 0.47
+      }
+     ],
+     "humerus": [
+      {
+       "middle": [
+        160.9,
+        -95.4,
+        1322.3
+       ],
+       "extent": [
+        20.2,
+        4.5
+       ],
+       "deep": 0.79
+      },
+      {
+       "middle": [
+        176.0,
+        -87.1,
+        1332.1
+       ],
+       "extent": [
+        13.1,
+        5.3
+       ],
+       "deep": 0.71
+      }
+     ],
+     "supraspinatus": [
+      {
+       "middle": [
+        172.7,
+        -86.7,
+        1334.6
+       ],
+       "extent": [
+        17.5,
+        5.9
+       ],
+       "deep": 1.63
+      }
+     ],
+     "subscapularis": [
+      {
+       "middle": [
+        156.3,
+        -94.8,
+        1322.3
+       ],
+       "extent": [
+        18.6,
+        3.4
+       ],
+       "deep": 1.29
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "coracoacromial: length between its ends",
+     "mm": 27.99,
+     "published": [
+      23,
+      44
+     ],
+     "source": "coracoacromial2019, coracoacromial2009",
+     "within": true
+    },
+    {
+     "what": "coracoacromial: end on the coracoid",
+     "mm": 22.6,
+     "published": [
+      11,
+      49
+     ],
+     "source": "coracoacromial2019",
+     "within": true
+    },
+    {
+     "what": "coracoacromial: end on the acromion",
+     "mm": 10.4,
+     "published": [
+      4.6,
+      20.6
+     ],
+     "source": "coracoacromial2019",
+     "within": true
+    },
+    {
+     "what": "coracoacromial: mean thickness",
+     "mm": 0.97,
+     "published": [
+      0.6,
+      1.9
+     ],
+     "source": "coracoacromial2019, coracoacromial2009",
+     "within": true
+    },
+    {
+     "what": "trapezoid: end on the clavicle, long",
+     "mm": 16.4,
+     "published": [
+      8,
+      29.5
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "trapezoid: end on the clavicle, wide",
+     "mm": 6.8,
+     "published": [
+      5.7,
+      20
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "trapezoid: end on the scapula, long",
+     "mm": 15.6,
+     "published": [
+      10.9,
+      26
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "trapezoid: end on the scapula, wide",
+     "mm": 5.5,
+     "published": [
+      5,
+      16
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "trapezoid: middle of its end to the outer end of the clavicle",
+     "mm": 24.72,
+     "published": [
+      15.5,
+      32.8
+     ],
+     "source": "rios2007",
+     "within": true
+    },
+    {
+     "what": "conoid: end on the clavicle, long",
+     "mm": 15.7,
+     "published": [
+      10,
+      30
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "conoid: end on the clavicle, wide",
+     "mm": 5.0,
+     "published": [
+      3,
+      11
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "conoid: end on the scapula, long",
+     "mm": 10.7,
+     "published": [
+      10,
+      18
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "conoid: end on the scapula, wide",
+     "mm": 5.9,
+     "published": [
+      3,
+      12.5
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "conoid: middle of its end to the outer end of the clavicle",
+     "mm": 36.52,
+     "published": [
+      23.2,
+      46.4
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "acromioclavicular: reach from the end of the clavicle inward",
+     "mm": 8.34,
+     "published": [
+      2.9,
+      10.5
+     ],
+     "source": "clavicle2022",
+     "within": true
+    },
+    {
+     "what": "coracohumeral: cut across, square mm",
+     "mm": 36.65,
+     "published": [
+      16,
+      66
+     ],
+     "source": "coracohumeral2020",
+     "within": true
+    },
+    {
+     "what": "coracohumeral: thickness at its thickest place",
+     "mm": 2.18,
+     "published": [
+      1.5,
+      4.2
+     ],
+     "source": "coracohumeral2020",
+     "within": true
+    },
+    {
+     "what": "coracohumeral: merges with the supraspinatus over",
+     "mm": 17.5,
+     "published": [
+      3,
+      22
+     ],
+     "source": "coracohumeral2025",
+     "within": true
+    },
+    {
+     "what": "coracohumeral: merges with the subscapularis over",
+     "mm": 18.6,
+     "published": [
+      5,
+      22
+     ],
+     "source": "coracohumeral2025",
+     "within": true
+    },
+    {
+     "what": "capsule: thickness in front",
+     "mm": 0.96,
+     "published": [
+      0.8,
+      2.0
+     ],
+     "source": "capsule2023",
+     "within": true
+    },
+    {
+     "what": "capsule: thickness behind",
+     "mm": 1.12,
+     "published": [
+      0.8,
+      1.6
+     ],
+     "source": "capsule2021",
+     "within": true
+    },
+    {
+     "what": "capsule: thickness below",
+     "mm": 0.93,
+     "published": [
+      0.8,
+      3.2
+     ],
+     "source": "capsule2018, capsule2023",
+     "within": true
+    },
+    {
+     "what": "axillary nerve: to the lowest point of the rim of the socket (published mean 12.4, axillary2004)",
+     "mm": 6.12
+    },
+    {
+     "what": "axillary nerve beneath the joint: to the capsule, nearest",
+     "mm": 0.99
+    },
+    {
+     "what": "axillary nerve beneath the joint: to the capsule, mean (published mean 2.5, axillary2004)",
+     "mm": 3.24
+    }
+   ],
+   "nearest to the skin": 0.3,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "right-deltoid": [
+     3.71,
+     [
+      -140.0,
+      -94.0,
+      1330.0
+     ],
+     "coracoacromial",
+     0.1
+    ],
+    "right-supraspinatus": [
+     3.48,
+     [
+      -163.0,
+      -71.0,
+      1337.0
+     ],
+     "capsule",
+     -2.5
+    ],
+    "right-subscapularis": [
+     2.24,
+     [
+      -146.0,
+      -91.0,
+      1320.0
+     ],
+     "capsule",
+     -1.3
+    ],
+    "right-triceps-brachii": [
+     2.19,
+     [
+      -150.0,
+      -59.0,
+      1294.0
+     ],
+     "capsule",
+     -1.6
+    ],
+    "right-infraspinatus": [
+     2.0,
+     [
+      -165.0,
+      -55.0,
+      1321.0
+     ],
+     "capsule",
+     -1.2
+    ],
+    "right-trapezius": [
+     1.82,
+     [
+      -145.0,
+      -58.0,
+      1349.0
+     ],
+     "acromioclavicular",
+     -0.9
+    ],
+    "right-biceps-brachii": [
+     1.26,
+     [
+      -167.0,
+      -92.0,
+      1335.0
+     ],
+     "capsule",
+     1.4
+    ],
+    "right-clavicle": [
+     1.26,
+     [
+      -102.0,
+      -65.0,
+      1339.0
+     ],
+     "conoid",
+     null
+    ],
+    "right-scapula": [
+     1.26,
+     [
+      -120.0,
+      -76.0,
+      1338.0
+     ],
+     "trapezoid",
+     null
+    ],
+    "right-shoulder-veins": [
+     0.79,
+     [
+      -169.0,
+      -97.0,
+      1325.0
+     ],
+     "coracohumeral",
+     -0.4
+    ],
+    "right-humerus": [
+     0.78,
+     [
+      -168.0,
+      -97.0,
+      1322.0
+     ],
+     "coracohumeral",
+     null
+    ],
+    "right-teres-minor": [
+     0.68,
+     [
+      -150.0,
+      -54.0,
+      1296.0
+     ],
+     "capsule",
+     -0.4
+    ]
+   }
+  },
+  "right-adductor-pollicis": {
+   "kind": "tendon",
+   "triangles": 292,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.08,
+   "edges_crossing_own_skin": {
+    "end": 0
+   },
+   "volume_mm3": {
+    "end": 120
+   },
+   "ends in their bones": {
+    "end": {
+     "first bone of the thumb": [
+      {
+       "middle": [
+        299.6,
+        -147.1,
+        757.8
+       ],
+       "extent": [
+        4.5,
+        2.2
+       ],
+       "deep": 0.84
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "length",
+     "mm": 14.53
+    },
+    {
+     "what": "thickness, median",
+     "mm": 2.07
+    }
+   ],
+   "nearest to the skin": 3.7,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "right-hand-sesamoids": [
+     1.19,
+     [
+      -295.0,
+      -145.0,
+      763.0
+     ],
+     "end",
+     null
+    ],
+    "proximal-phalanx-of-right-thumb": [
+     0.79,
+     [
+      -300.0,
+      -147.0,
+      758.0
+     ],
+     "end",
+     null
+    ],
+    "right-hand-veins": [
+     0.51,
+     [
+      -299.0,
+      -145.0,
+      757.0
+     ],
+     "end",
+     0.3
+    ]
+   }
+  },
+  "right-alar-ligament": {
+   "kind": "tendon",
+   "triangles": 170,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.4934,
+   "edges_crossing_own_skin": {
+    "alar": 0
+   },
+   "volume_mm3": {
+    "alar": 155
+   },
+   "ends in their bones": {
+    "alar": {
+     "axis": [
+      {
+       "middle": [
+        3.8,
+        -74.8,
+        1473.0
+       ],
+       "extent": [
+        6.9,
+        2.8
+       ],
+       "deep": 0.62
+      }
+     ],
+     "occipital-bone": [
+      {
+       "middle": [
+        11.2,
+        -76.5,
+        1482.5
+       ],
+       "extent": [
+        7.1,
+        3.0
+       ],
+       "deep": 0.71
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "length between its ends",
+     "mm": 12.16,
+     "published": [
+      4,
+      13
+     ],
+     "source": "alar2007, alar1987",
+     "within": true
+    },
+    {
+     "what": "cut across: greatest width (published 6, alar1987)",
+     "mm": 4.93
+    },
+    {
+     "what": "cut across: mean thickness (published 3 at most, alar1987)",
+     "mm": 2.44
+    }
+   ],
+   "nearest to the skin": 44.1,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "occipital-bone": [
+     0.74,
+     [
+      -10.0,
+      -76.0,
+      1485.0
+     ],
+     "alar",
+     null
+    ],
+    "axis": [
+     0.61,
+     [
+      -4.0,
+      -74.0,
+      1474.0
+     ],
+     "alar",
+     null
+    ]
+   }
+  },
+  "right-elbow-ligaments": {
+   "kind": "tendon",
+   "triangles": 2158,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.1015,
+   "edges_crossing_own_skin": {
+    "ulnar collateral": 0,
+    "ulnar transverse": 0,
+    "annular": 0,
+    "radial collateral": 0,
+    "radial collateral to the ulna": 0
+   },
+   "volume_mm3": {
+    "ulnar collateral": 545,
+    "ulnar transverse": 109,
+    "annular": 661,
+    "radial collateral": 394,
+    "radial collateral to the ulna": 159
+   },
+   "ends in their bones": {
+    "ulnar collateral": {
+     "humerus": [
+      {
+       "middle": [
+        187.0,
+        -68.9,
+        1039.6
+       ],
+       "extent": [
+        7.3,
+        4.0
+       ],
+       "deep": 0.86
+      }
+     ],
+     "ulna": [
+      {
+       "middle": [
+        199.4,
+        -65.2,
+        1028.4
+       ],
+       "extent": [
+        26.5,
+        8.6
+       ],
+       "deep": 0.92
+      }
+     ]
+    },
+    "ulnar transverse": {
+     "ulna": [
+      {
+       "middle": [
+        199.0,
+        -69.1,
+        1022.1
+       ],
+       "extent": [
+        5.0,
+        2.1
+       ],
+       "deep": 0.57
+      },
+      {
+       "middle": [
+        199.2,
+        -57.7,
+        1032.4
+       ],
+       "extent": [
+        4.5,
+        1.3
+       ],
+       "deep": 0.51
+      }
+     ]
+    },
+    "annular": {
+     "ulna": [
+      {
+       "middle": [
+        219.2,
+        -75.7,
+        1024.8
+       ],
+       "extent": [
+        6.7,
+        0.9
+       ],
+       "deep": 0.61
+      },
+      {
+       "middle": [
+        222.6,
+        -61.1,
+        1021.7
+       ],
+       "extent": [
+        5.6,
+        1.4
+       ],
+       "deep": 1.04
+      }
+     ]
+    },
+    "radial collateral": {
+     "humerus": [
+      {
+       "middle": [
+        238.5,
+        -66.0,
+        1048.7
+       ],
+       "extent": [
+        8.0,
+        3.7
+       ],
+       "deep": 0.59
+      }
+     ]
+    },
+    "radial collateral to the ulna": {
+     "humerus": [
+      {
+       "middle": [
+        238.3,
+        -60.5,
+        1047.4
+       ],
+       "extent": [
+        5.4,
+        2.3
+       ],
+       "deep": 0.66
+      }
+     ],
+     "ulna": [
+      {
+       "middle": [
+        222.9,
+        -61.1,
+        1017.6
+       ],
+       "extent": [
+        8.7,
+        1.5
+       ],
+       "deep": 0.58
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "ulnar collateral: front bundle, from the epicondyle to the tubercle of the ulna",
+     "mm": 19.77,
+     "published": [
+      18,
+      31
+     ],
+     "source": "ucl2018, ucl2005",
+     "within": true
+    },
+    {
+     "what": "ulnar collateral: width half way",
+     "mm": 18.43
+    },
+    {
+     "what": "ulnar collateral: thickness, front",
+     "mm": 2.23
+    },
+    {
+     "what": "annular: height in front",
+     "mm": 10.38,
+     "published": [
+      8.1,
+      10.9
+     ],
+     "source": "annular2018",
+     "within": true
+    },
+    {
+     "what": "annular: thickness",
+     "mm": 1.38
+    },
+    {
+     "what": "radial collateral: length",
+     "mm": 26.09
+    },
+    {
+     "what": "radial collateral to the ulna: length",
+     "mm": 39.72
+    },
+    {
+     "what": "radial collateral: hold on the humerus, long",
+     "mm": 8.0,
+     "published": [
+      6.4,
+      12.5
+     ],
+     "source": "rcl2014",
+     "within": true
+    },
+    {
+     "what": "radial collateral to the ulna: hold on the humerus, wide",
+     "mm": 2.34,
+     "published": [
+      0.6,
+      4.7
+     ],
+     "source": "lucl2017",
+     "within": true
+    },
+    {
+     "what": "radial collateral to the ulna: hold on the ulna, long",
+     "mm": 8.7,
+     "published": [
+      7.5,
+      11
+     ],
+     "source": "lucl2013",
+     "within": true
+    },
+    {
+     "what": "radial collateral to the ulna: upper end of that hold below the head of the radius (published mean 13.6, lucl2013)",
+     "mm": 12.86
+    },
+    {
+     "what": "radial collateral to the ulna: lower end of it (published mean 23, lucl2013)",
+     "mm": 21.44
+    }
+   ],
+   "nearest to the skin": 9.3,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "right-flexor-digitorum-superficialis": [
+     3.34,
+     [
+      -189.0,
+      -73.0,
+      1035.0
+     ],
+     "ulnar collateral",
+     -0.1
+    ],
+    "right-supinator": [
+     2.31,
+     [
+      -234.0,
+      -59.0,
+      1041.0
+     ],
+     "radial collateral to the ulna",
+     -0.3
+    ],
+    "right-brachialis": [
+     1.7,
+     [
+      -223.0,
+      -81.0,
+      1029.0
+     ],
+     "annular",
+     -0.8
+    ],
+    "right-ulna": [
+     1.07,
+     [
+      -222.0,
+      -61.0,
+      1022.0
+     ],
+     "annular",
+     null
+    ],
+    "right-humerus": [
+     0.81,
+     [
+      -186.0,
+      -69.0,
+      1039.0
+     ],
+     "ulnar collateral",
+     null
+    ],
+    "right-flexor-carpi-ulnaris": [
+     0.66,
+     [
+      -198.0,
+      -57.0,
+      1041.0
+     ],
+     "ulnar collateral",
+     -1.6
+    ]
+   }
+  },
+  "right-extensor-retinaculum": {
+   "kind": "tendon",
+   "triangles": 1212,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.1393,
+   "edges_crossing_own_skin": {
+    "band": 0
+   },
+   "volume_mm3": {
+    "band": 1902
+   },
+   "ends in their bones": {
+    "band": {
+     "radius": [
+      {
+       "middle": [
+        277.3,
+        -118.2,
+        819.1
+       ],
+       "extent": [
+        17.3,
+        1.9
+       ],
+       "deep": 0.51
+      }
+     ],
+     "pisiform": [
+      {
+       "middle": [
+        232.6,
+        -129.8,
+        793.6
+       ],
+       "extent": [
+        5.0,
+        1.1
+       ],
+       "deep": 0.34
+      }
+     ],
+     "triquetral": [
+      {
+       "middle": [
+        233.0,
+        -124.7,
+        797.0
+       ],
+       "extent": [
+        12.2,
+        3.8
+       ],
+       "deep": 0.81
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "from one styloid process to the other, straight across",
+     "mm": 49.69,
+     "published": [
+      46.7,
+      53.9
+     ],
+     "source": "retinaculum2026",
+     "within": true
+    },
+    {
+     "what": "the same along its curve",
+     "mm": 68.07
+    },
+    {
+     "what": "along its curve from the ridge on the back of the radius to the styloid process of the ulna (that study: its two strips together 44.4, so that its width between the processes is the straight one)",
+     "mm": 44.56
+    },
+    {
+     "what": "whole length, on to the pisiform bone",
+     "mm": 89.7
+    },
+    {
+     "what": "thumb side: above the tip of the radius",
+     "mm": 22.64,
+     "published": [
+      18.1,
+      29.7
+     ],
+     "source": "retinaculum2022",
+     "within": true
+    },
+    {
+     "what": "thumb side: below it",
+     "mm": 0.83,
+     "published": [
+      0.6,
+      11
+     ],
+     "source": "retinaculum2022",
+     "within": true
+    },
+    {
+     "what": "thumb side: height",
+     "mm": 23.47,
+     "published": [
+      22.1,
+      37.3
+     ],
+     "source": "retinaculum2022",
+     "within": true
+    },
+    {
+     "what": "thumb side: height, beside a second study",
+     "mm": 23.47,
+     "published": [
+      20.1,
+      33.5
+     ],
+     "source": "retinaculum2024",
+     "within": true
+    },
+    {
+     "what": "little finger side: above the tip of the ulna",
+     "mm": 4.94,
+     "published": [
+      -0.4,
+      5.2
+     ],
+     "source": "retinaculum2022",
+     "within": true
+    },
+    {
+     "what": "little finger side: below it",
+     "mm": 13.9,
+     "published": [
+      12.7,
+      23.1
+     ],
+     "source": "retinaculum2022",
+     "within": true
+    },
+    {
+     "what": "little finger side: height",
+     "mm": 18.84,
+     "published": [
+      14.5,
+      26.1
+     ],
+     "source": "retinaculum2022",
+     "within": true
+    },
+    {
+     "what": "height at the middle",
+     "mm": 27.57,
+     "published": [
+      26.6,
+      34.6
+     ],
+     "source": "retinaculum2026",
+     "within": true
+    },
+    {
+     "what": "mean thickness",
+     "mm": 1.13,
+     "published": [
+      1.0,
+      2.3
+     ],
+     "source": "retinaculum2013",
+     "within": true
+    },
+    {
+     "what": "extensor carpi ulnaris: how far up the ulna the band covers it",
+     "mm": 8.23
+    }
+   ],
+   "nearest to the skin": 0.3,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "right-brachioradialis": [
+     1.42,
+     [
+      -276.0,
+      -113.0,
+      829.0
+     ],
+     "band",
+     -0.1
+    ],
+    "right-flexor-carpi-ulnaris": [
+     1.25,
+     [
+      -233.0,
+      -128.0,
+      791.0
+     ],
+     "band",
+     -0.8
+    ],
+    "right-arm-lymph-vessels": [
+     0.83,
+     [
+      -234.0,
+      -104.0,
+      809.0
+     ],
+     "band",
+     3.3
+    ],
+    "right-hand-arteries": [
+     0.54,
+     [
+      -231.0,
+      -121.0,
+      796.0
+     ],
+     "band",
+     0.4
+    ],
+    "right-triquetral": [
+     0.51,
+     [
+      -233.0,
+      -125.0,
+      796.0
+     ],
+     "band",
+     null
+    ]
+   }
+  },
+  "right-glenoid-labrum": {
+   "kind": "cartilage",
+   "triangles": 1296,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.2286,
+   "edges_crossing_own_skin": {
+    "labrum": 0
+   },
+   "volume_mm3": {
+    "labrum": 686
+   },
+   "ends in their bones": {
+    "labrum": {
+     "scapula": [
+      {
+       "middle": [
+        143.1,
+        -66.5,
+        1309.9
+       ],
+       "extent": [
+        30.6,
+        26.5
+       ],
+       "deep": 1.05
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "top: height of its section",
+     "mm": 6.33
+    },
+    {
+     "what": "top: breadth of its section",
+     "mm": 4.24
+    },
+    {
+     "what": "bottom: height of its section",
+     "mm": 4.48
+    },
+    {
+     "what": "bottom: breadth of its section",
+     "mm": 3.77
+    },
+    {
+     "what": "gap to the head of the humerus",
+     "mm": 0.12
+    }
+   ],
+   "nearest to the skin": 27.7,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "right-scapula": [
+     0.99,
+     [
+      -139.0,
+      -71.0,
+      1323.0
+     ],
+     "labrum",
+     null
+    ]
+   }
+  },
+  "right-hand-sesamoids": {
+   "kind": "bone",
+   "triangles": 360,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.1387,
+   "edges_crossing_own_skin": {
+    "inner": 0,
+    "outer": 0
+   },
+   "volume_mm3": {
+    "inner": 28,
+    "outer": 20
+   },
+   "ends in their bones": {},
+   "sizes": [
+    {
+     "what": "inner: length",
+     "mm": 4.8,
+     "published": [
+      3.5000000000000004,
+      6.300000000000001
+     ],
+     "source": "sesamoid2025",
+     "within": true
+    },
+    {
+     "what": "inner: width",
+     "mm": 3.92,
+     "published": [
+      2.6,
+      5.4
+     ],
+     "source": "sesamoid2025",
+     "within": true
+    },
+    {
+     "what": "inner: gap to the bone of the thumb",
+     "mm": 0.28
+    },
+    {
+     "what": "inner: share of its face away from that bone that lies in the tendon",
+     "mm": 0.97
+    },
+    {
+     "what": "outer: length",
+     "mm": 4.7,
+     "published": [
+      3.2,
+      7.2
+     ],
+     "source": "sesamoid2025",
+     "within": true
+    },
+    {
+     "what": "outer: width",
+     "mm": 3.23,
+     "published": [
+      2.1,
+      5.300000000000001
+     ],
+     "source": "sesamoid2025",
+     "within": true
+    },
+    {
+     "what": "outer: gap to the bone of the thumb",
+     "mm": 1.14
+    },
+    {
+     "what": "outer: share of its face away from that bone that lies in the tendon",
+     "mm": 0.96
+    }
+   ],
+   "nearest to the skin": 6.6,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "right-flexor-pollicis-brevis": [
+     1.37,
+     [
+      -299.0,
+      -152.0,
+      766.0
+     ],
+     "outer",
+     -0.1
+    ],
+    "right-adductor-pollicis": [
+     1.19,
+     [
+      -295.0,
+      -145.0,
+      763.0
+     ],
+     "inner",
+     -0.6
+    ]
+   }
+  },
+  "right-jaw-disc": {
+   "kind": "cartilage",
+   "triangles": 446,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.2363,
+   "edges_crossing_own_skin": {
+    "disc": 0
+   },
+   "volume_mm3": {
+    "disc": 227
+   },
+   "ends in their bones": {},
+   "sizes": [
+    {
+     "what": "front to back",
+     "mm": 11.91,
+     "published": [
+      7.8,
+      13.8
+     ],
+     "source": "jaw2022",
+     "within": true
+    },
+    {
+     "what": "inner to outer side",
+     "mm": 13.71,
+     "published": [
+      5.1,
+      15.1
+     ],
+     "source": "jaw2022",
+     "within": true
+    },
+    {
+     "what": "cut from front to back, square mm",
+     "mm": 23.97,
+     "published": [
+      5.3,
+      37.7
+     ],
+     "source": "jaw2022",
+     "within": true
+    },
+    {
+     "what": "thickness, front",
+     "mm": 1.84
+    },
+    {
+     "what": "thickness, middle",
+     "mm": 1.37
+    },
+    {
+     "what": "thickness, back",
+     "mm": 2.45
+    },
+    {
+     "what": "gap to the head of the jaw",
+     "mm": -0.09
+    },
+    {
+     "what": "gap to the skull",
+     "mm": 0.56
+    },
+    {
+     "what": "thickness, inner end",
+     "mm": 1.76
+    },
+    {
+     "what": "thickness, outer end",
+     "mm": 1.18
+    },
+    {
+     "what": "room between the head of the jaw and the skull above, narrowest",
+     "mm": 2.43,
+     "published": [
+      1.24,
+      3.56
+     ],
+     "source": "jawspace2015",
+     "within": true
+    },
+    {
+     "what": "room between the head of the jaw and the skull in front, narrowest",
+     "mm": 2.67,
+     "published": [
+      0.76,
+      2.84
+     ],
+     "source": "jawspace2015",
+     "within": true
+    },
+    {
+     "what": "room between the head of the jaw and the skull behind, narrowest",
+     "mm": 1.88,
+     "published": [
+      0.8,
+      3.4
+     ],
+     "source": "jawspace2015",
+     "within": true
+    }
+   ],
+   "nearest to the skin": 11.8,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "right-lateral-pterygoid": [
+     0.63,
+     [
+      -45.0,
+      -102.0,
+      1501.0
+     ],
+     "disc",
+     -0.7
+    ]
+   }
+  },
+  "right-sphenomandibular-ligament": {
+   "kind": "tendon",
+   "triangles": 228,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.1229,
+   "edges_crossing_own_skin": {
+    "sphenomandibular": 0
+   },
+   "volume_mm3": {
+    "sphenomandibular": 35
+   },
+   "ends in their bones": {
+    "sphenomandibular": {
+     "sphenoid-bone": [
+      {
+       "middle": [
+        32.8,
+        -95.8,
+        1496.7
+       ],
+       "extent": [
+        3.7,
+        1.6
+       ],
+       "deep": 1.01
+      }
+     ],
+     "mandible": [
+      {
+       "middle": [
+        37.3,
+        -115.1,
+        1473.0
+       ],
+       "extent": [
+        4.1,
+        1.4
+       ],
+       "deep": 0.5
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "length between its ends",
+     "mm": 30.89
+    },
+    {
+     "what": "width half way",
+     "mm": 1.98
+    },
+    {
+     "what": "mean thickness half way",
+     "mm": 0.45
+    }
+   ],
+   "nearest to the skin": 23.5,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "right-medial-pterygoid": [
+     4.53,
+     [
+      -32.0,
+      -105.0,
+      1482.0
+     ],
+     "sphenomandibular",
+     3.1
+    ],
+    "sphenoid-bone": [
+     0.84,
+     [
+      -33.0,
+      -96.0,
+      1497.0
+     ],
+     "sphenomandibular",
+     null
+    ],
+    "mandible": [
+     0.53,
+     [
+      -37.0,
+      -115.0,
+      1472.0
+     ],
+     "sphenomandibular",
+     null
+    ]
+   }
+  },
+  "right-stylomandibular-ligament": {
+   "kind": "tendon",
+   "triangles": 238,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.0255,
+   "edges_crossing_own_skin": {
+    "stylomandibular": 0
+   },
+   "volume_mm3": {
+    "stylomandibular": 41
+   },
+   "ends in their bones": {
+    "stylomandibular": {
+     "temporal-bone": [
+      {
+       "middle": [
+        40.0,
+        -89.1,
+        1480.1
+       ],
+       "extent": [
+        6.6,
+        1.0
+       ],
+       "deep": 0.6
+      }
+     ],
+     "mandible": [
+      {
+       "middle": [
+        38.6,
+        -99.3,
+        1459.4
+       ],
+       "extent": [
+        9.6,
+        1.3
+       ],
+       "deep": 0.56
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "length between its ends",
+     "mm": 23.12
+    },
+    {
+     "what": "width half way",
+     "mm": 1.99
+    },
+    {
+     "what": "mean thickness half way",
+     "mm": 0.86
+    }
+   ],
+   "nearest to the skin": 15.0,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "right-temporal-bone": [
+     0.56,
+     [
+      -40.0,
+      -89.0,
+      1481.0
+     ],
+     "stylomandibular",
+     null
+    ],
+    "mandible": [
+     0.55,
+     [
+      -39.0,
+      -100.0,
+      1457.0
+     ],
+     "stylomandibular",
+     null
+    ]
+   }
+  },
+  "right-subacromial-bursa": {
+   "kind": "cartilage",
+   "triangles": 1138,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.5625,
+   "edges_crossing_own_skin": {
+    "bursa": 0
+   },
+   "volume_mm3": {
+    "bursa": 1513
+   },
+   "ends in their bones": {},
+   "sizes": [
+    {
+     "what": "from the front outer corner of the acromion to its farthest edge (published at least 20, bursa1998)",
+     "mm": 39.02
+    },
+    {
+     "what": "thickness, median",
+     "mm": 0.95
+    },
+    {
+     "what": "gap to the axillary nerve",
+     "mm": 24.49
+    }
+   ],
+   "nearest to the skin": 3.9,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "right-deltoid": [
+     1.4,
+     [
+      -186.0,
+      -83.0,
+      1334.0
+     ],
+     "bursa",
+     1.1
+    ],
+    "right-shoulder-ligaments": [
+     0.58,
+     [
+      -149.0,
+      -84.0,
+      1339.0
+     ],
+     "bursa",
+     3.9
+    ]
+   }
+  },
+  "right-temporomandibular-ligament": {
+   "kind": "tendon",
+   "triangles": 206,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.1113,
+   "edges_crossing_own_skin": {
+    "temporomandibular": 0
+   },
+   "volume_mm3": {
+    "temporomandibular": 83
+   },
+   "ends in their bones": {
+    "temporomandibular": {
+     "temporal-bone": [
+      {
+       "middle": [
+        61.6,
+        -105.9,
+        1503.7
+       ],
+       "extent": [
+        6.4,
+        1.9
+       ],
+       "deep": 0.61
+      }
+     ],
+     "mandible": [
+      {
+       "middle": [
+        49.1,
+        -99.2,
+        1487.2
+       ],
+       "extent": [
+        5.1,
+        3.4
+       ],
+       "deep": 0.81
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "length between its ends",
+     "mm": 21.76
+    },
+    {
+     "what": "width half way",
+     "mm": 3.2
+    },
+    {
+     "what": "mean thickness half way",
+     "mm": 0.8
+    }
+   ],
+   "nearest to the skin": 4.8,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "mandible": [
+     0.77,
+     [
+      -49.0,
+      -99.0,
+      1487.0
+     ],
+     "temporomandibular",
+     null
+    ],
+    "right-temporal-bone": [
+     0.61,
+     [
+      -62.0,
+      -106.0,
+      1504.0
+     ],
+     "temporomandibular",
+     null
+    ]
+   }
+  },
+  "right-wrist-disc": {
+   "kind": "cartilage",
+   "triangles": 260,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.1784,
+   "edges_crossing_own_skin": {
+    "disc": 0
+   },
+   "volume_mm3": {
+    "disc": 149
+   },
+   "ends in their bones": {},
+   "sizes": [
+    {
+     "what": "from the radius to the ulna",
+     "mm": 13.49,
+     "published": [
+      11.7,
+      26.3
+     ],
+     "source": "tfcc2025",
+     "within": true
+    },
+    {
+     "what": "front to back along the radius",
+     "mm": 13.55,
+     "published": [
+      3.6,
+      15.6
+     ],
+     "source": "tfcc2025",
+     "within": true
+    },
+    {
+     "what": "thickness in the middle",
+     "mm": 1.22,
+     "published": [
+      0.6,
+      1.6
+     ],
+     "source": "tfcc2025b",
+     "within": true
+    }
+   ],
+   "nearest to the skin": 8.7,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "right-radius": [
+     0.69,
+     [
+      -250.0,
+      -110.0,
+      811.0
+     ],
+     "disc",
+     null
+    ],
+    "right-ulna": [
+     0.55,
+     [
+      -238.0,
+      -112.0,
+      810.0
+     ],
+     "disc",
+     null
+    ]
+   }
+  },
+  "transverse-ligament-of-atlas": {
+   "kind": "tendon",
+   "triangles": 204,
+   "closed": true,
+   "outward": true,
+   "smallest_triangle_mm2": 0.3168,
+   "edges_crossing_own_skin": {
+    "transverse": 0
+   },
+   "volume_mm3": {
+    "transverse": 188
+   },
+   "ends in their bones": {
+    "transverse": {
+     "atlas": [
+      {
+       "middle": [
+        -10.9,
+        -70.9,
+        1471.0
+       ],
+       "extent": [
+        4.8,
+        1.6
+       ],
+       "deep": 0.7
+      },
+      {
+       "middle": [
+        9.7,
+        -71.0,
+        1471.0
+       ],
+       "extent": [
+        4.7,
+        1.4
+       ],
+       "deep": 0.64
+      }
+     ]
+    }
+   },
+   "sizes": [
+    {
+     "what": "length",
+     "mm": 22.22,
+     "published": [
+      13.8,
+      27
+     ],
+     "source": "tla2013",
+     "within": true
+    },
+    {
+     "what": "height in the middle",
+     "mm": 7.57,
+     "published": [
+      6.1,
+      8.5
+     ],
+     "source": "tla2013",
+     "within": true
+    },
+    {
+     "what": "thickness in the middle",
+     "mm": 1.81,
+     "published": [
+      1.3,
+      4.3
+     ],
+     "source": "tla2013, tla1998",
+     "within": true
+    }
+   ],
+   "nearest to the skin": 42.4,
+   "inside the skin": true,
+   "overlaps over 0.5 mm (depth, place, which of its shapes, room between that neighbor and the bone there)": {
+    "atlas": [
+     0.68,
+     [
+      -11.0,
+      -71.0,
+      1470.0
+     ],
+     "transverse",
+     null
+    ],
+    "axis": [
+     0.52,
+     [
+      -1.0,
+      -69.0,
+      1472.0
+     ],
+     "transverse",
+     null
+    ]
+   }
+  }
+ }
+}

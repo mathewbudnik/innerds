@@ -1,0 +1,277 @@
+{
+ "node-outside-living": [
+  {
+   "hex": "#e2787a",
+   "from": "living-node-in-fat",
+   "box": [
+    330,
+    255,
+    360,
+    280
+   ],
+   "note": "middle of the node, blood flowing; warm surgical light"
+  },
+  {
+   "hex": "#e36a67",
+   "from": "living-node-in-fat",
+   "box": [
+    380,
+    265,
+    405,
+    280
+   ],
+   "note": "redder end of the same node"
+  }
+ ],
+ "node-outside-fresh": [
+  {
+   "hex": "#a8683d",
+   "from": "fresh-nodes-three-donors",
+   "box": [
+    130,
+    95,
+    175,
+    115
+   ],
+   "note": "donor 1, orange-tan"
+  },
+  {
+   "hex": "#72372f",
+   "from": "fresh-nodes-three-donors",
+   "box": [
+    70,
+    770,
+    110,
+    800
+   ],
+   "note": "donor 3, deep red"
+  },
+  {
+   "hex": "#774119",
+   "from": "fresh-node-with-ruler",
+   "box": [
+    262,
+    290,
+    285,
+    308
+   ],
+   "note": "node lying in fluid, darker than life"
+  },
+  {
+   "hex": "#7a4921",
+   "from": "fresh-node-with-ruler",
+   "box": [
+    290,
+    295,
+    320,
+    308
+   ],
+   "note": "same node, right half; a small glint in the patch"
+  }
+ ],
+ "cut-tissue-fresh": [
+  {
+   "hex": "#968967",
+   "from": "live-cut-slices",
+   "box": [
+    398,
+    105,
+    420,
+    122
+   ],
+   "note": "thin live slice in gel, blood washed out; the gray gel darkens it"
+  },
+  {
+   "hex": "#8c7e5e",
+   "from": "live-cut-slices",
+   "box": [
+    240,
+    125,
+    260,
+    140
+   ],
+   "note": "another slice, same light"
+  },
+  {
+   "hex": "#76684d",
+   "from": "live-cut-slices",
+   "box": [
+    85,
+    130,
+    100,
+    148
+   ],
+   "note": "another slice, in more shade"
+  }
+ ],
+ "cut-tissue-state-unknown": [
+  {
+   "hex": "#6a4017",
+   "from": "cut-mesenteric-node",
+   "box": [
+    555,
+    880,
+    600,
+    930
+   ],
+   "note": "cut face of a small node, strong yellow cast; fresh or fixed not stated"
+  }
+ ],
+ "fat-living": [
+  {
+   "hex": "#e9b282",
+   "from": "living-node-in-fat",
+   "box": [
+    470,
+    255,
+    510,
+    280
+   ],
+   "note": "lobe beside the node"
+  },
+  {
+   "hex": "#edaa80",
+   "from": "living-node-in-fat",
+   "box": [
+    220,
+    130,
+    265,
+    165
+   ],
+   "note": "lobe inside the bend of the vein"
+  },
+  {
+   "hex": "#deae7e",
+   "from": "living-node-in-fat",
+   "box": [
+    60,
+    205,
+    95,
+    225
+   ],
+   "note": "lobe at the left"
+  }
+ ],
+ "fat-fresh": [
+  {
+   "hex": "#a7733a",
+   "from": "fresh-node-with-ruler",
+   "box": [
+    360,
+    195,
+    378,
+    208
+   ],
+   "note": "wet edge of the fat the node came from"
+  }
+ ],
+ "fat-state-unknown": [
+  {
+   "hex": "#aa7a16",
+   "from": "cut-mesenteric-node",
+   "box": [
+    180,
+    130,
+    260,
+    180
+   ],
+   "note": "fat round a mesenteric node, yellow cast; fine vessels in the patch"
+  }
+ ],
+ "vein-living": [
+  {
+   "hex": "#e5a9a2",
+   "from": "living-node-in-fat",
+   "box": [
+    215,
+    60,
+    235,
+    85
+   ],
+   "note": "empty vein, a few fine vessels on it"
+  },
+  {
+   "hex": "#eaa28e",
+   "from": "living-node-in-fat",
+   "box": [
+    262,
+    238,
+    285,
+    252
+   ],
+   "note": "same vein, nearer the node"
+  },
+  {
+   "hex": "#f2878a",
+   "from": "living-node-in-fat",
+   "box": [
+    178,
+    172,
+    200,
+    195
+   ],
+   "note": "same vein where blood shows through"
+  },
+  {
+   "hex": "#c08d82",
+   "from": "living-lymph-vessel-and-vein",
+   "box": [
+    20,
+    20,
+    80,
+    45
+   ],
+   "note": "larger vein, pale"
+  },
+  {
+   "hex": "#b78e81",
+   "from": "living-lymph-vessel-and-vein",
+   "box": [
+    300,
+    150,
+    340,
+    185
+   ],
+   "note": "same vein, lower part, less light"
+  }
+ ],
+ "lymph-vessel-living": [
+  {
+   "hex": "#b98981",
+   "from": "living-lymph-vessel-widened",
+   "box": [
+    58,
+    82,
+    72,
+    96
+   ],
+   "note": "see-through wall, tiny vessels on it; green sheet behind"
+  }
+ ],
+ "stained-capsule": [
+  {
+   "hex": "#f29bda",
+   "from": "he-node-capsule-sinus",
+   "box": [
+    900,
+    12,
+    980,
+    32
+   ],
+   "note": "DYE (H&E), not a color of life"
+  }
+ ],
+ "stained-cortex": [
+  {
+   "hex": "#bd8dd8",
+   "from": "he-node-capsule-sinus",
+   "box": [
+    1000,
+    600,
+    1100,
+    700
+   ],
+   "note": "DYE (H&E), not a color of life; violet cell nuclei and gaps"
+  }
+ ]
+}

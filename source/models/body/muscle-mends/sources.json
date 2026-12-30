@@ -1,0 +1,298 @@
+[
+ {
+  "id": "bodyparts3d",
+  "title": "BodyParts3D 4.0, (c) The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "licence": "CC BY 4.0",
+  "used_for": "The bones, muscles, vessels, nerves and skin that everything here was fitted to; every shape in reshaped.npz is one of its own shapes, moved",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "gray1918",
+  "title": "Anatomy of the Human Body, 20th edition (Henry Gray, 1918), pages 388, 394, 397, 399 to 403, 415 to 417, 452 to 454, 461, 464, 470, 481, 490 and 495",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "Attachments, course and layers of every muscle and tendon of this piece; where a newer source differs, that one was followed",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "sp-back",
+  "title": "StatPearls: Anatomy, Back, Muscles",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK537074/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Where multifidus starts and ends and how many levels its bundles climb; order of the layers of the back",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-trapezius",
+  "title": "StatPearls: Anatomy, Back, Trapezius",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK518994/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Attachments of trapezius at the nape and its place as the outermost layer",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-suboccipital",
+  "title": "StatPearls: Anatomy, Head and Neck, Suboccipital Muscles",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK567762/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "The deepest layer of the nape and what covers it",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-thorax",
+  "title": "StatPearls: Anatomy, Thorax, Muscles",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK538321/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Slant and extent of the inner rib muscles, up to the breastbone in front",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-platysma",
+  "title": "StatPearls: Anatomy, Head and Neck, Platysma",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK545294/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Where platysma starts over the upper chest and the shoulder",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-foot",
+  "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Foot Muscles",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK539705/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Attachments of the dorsal interossei and of extensor digitorum brevis",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-hallucis",
+  "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Extensor Hallucis Longus Muscle",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK539875/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "End of the tendon on the base of the last bone of the big toe",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-sartorius",
+  "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Thigh Sartorius Muscle",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK532889/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "End of sartorius on the inner side of the shin bone, in front of gracilis and semitendinosus",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-hand",
+  "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Hand Muscles",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK537229/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Where the side bands of the fingers are joined by the small muscles of the hand",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-thenar",
+  "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Hand Thenar Eminence",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK580533/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Ends of the short flexor and the short abductor of the thumb",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-extensors",
+  "title": "StatPearls: Hand Extensor Tendon Lacerations",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK554431/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Hood, middle slip, side bands and end tendon on the back of the fingers",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "wang2025",
+  "title": "Assessment of neck muscle thickness and stiffness in Chinese healthy individuals by ultrasound (Wang R and others, Quantitative imaging in medicine and surgery, 2025)",
+  "url": "https://europepmc.org/article/PMC/PMC12514706",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Thickness of trapezius, splenius, semispinalis and multifidus at the fourth neck vertebra",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "wallbridge2018",
+  "title": "Parasternal intercostal muscle ultrasound in chronic obstructive pulmonary disease correlates with spirometric severity (Wallbridge P and others, Scientific reports, 2018)",
+  "url": "https://europepmc.org/article/PMC/PMC6189142",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Thickness of the inner rib muscles beside the breastbone",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "formenti2020",
+  "title": "Ultrasonographic assessment of parasternal intercostal muscles during mechanical ventilation (Formenti P and others, Annals of intensive care, 2020)",
+  "url": "https://europepmc.org/article/PMC/PMC7475948",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "That muscle and not membrane fills the spaces right beside the breastbone",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "kim2023",
+  "title": "The Distribution of the Nerves and Arteries of the Platysma for Clinical Applications (Kim YG and others, The Journal of craniofacial surgery, 2023; abstract)",
+  "url": "https://europepmc.org/article/MED/37610024",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "How far platysma reaches beyond the collarbone, 55 mm at its inner end to 84 mm at its outer one, and how far apart the two sides are",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "hubner2024",
+  "title": "Morphometric evaluation of the linea alba in fresh corpses (Hubner PNV and others, JPRAS open, 2024)",
+  "url": "https://europepmc.org/article/PMC/PMC11046057",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Length and width of the linea alba at several heights",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "martonovich2026",
+  "title": "The Anatomy of the Human Linea Alba: A Systematic Review and Meta-analysis (Martonovich N and others, Plastic and reconstructive surgery. Global open, 2026)",
+  "url": "https://europepmc.org/article/PMC/PMC13441126",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Length of the linea alba, and that it is widest at the navel",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "woxnerud2023",
+  "title": "Reference Data on the Normal Abdominal Wall Anatomy and Baseline Characteristics in Seventy-One Nulliparous Women (Woxnerud K and others, Journal of abdominal wall surgery, 2023)",
+  "url": "https://europepmc.org/article/PMC/PMC10831656",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Thickness of the linea alba and the gap between the two straight belly muscles",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "rath1996",
+  "title": "The abdominal linea alba: an anatomo-radiologic and biomechanical study (Rath AM and others, Surgical and radiologic anatomy, 1996; abstract)",
+  "url": "https://europepmc.org/article/MED/8983107",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Width of the linea alba above and below the navel",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "merh2021",
+  "title": "The fibers of the circular junction of the linea alba in normal adult anatomy (Merh R and others, Clinical anatomy, 2021; abstract)",
+  "url": "https://europepmc.org/article/MED/33427342",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "The ring of fibers round the navel",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "oh2008",
+  "title": "Morphologic variations of the umbilical ring, umbilical ligaments and ligamentum teres hepatis (Oh CS and others, Yonsei medical journal, 2008)",
+  "url": "https://europepmc.org/article/PMC/PMC2628028",
+  "licence": "CC BY-NC 3.0; read for facts only",
+  "used_for": "Shape and width of the ring at the navel",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "schweitzer2004",
+  "title": "The terminal tendon of the digital extensor mechanism: Part I, anatomic study (Schweitzer TP, Rayan GM, The Journal of hand surgery, 2004; abstract)",
+  "url": "https://europepmc.org/article/MED/15465241",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Where the end tendon of a finger holds, and the thin sheet between its side bands",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "hishiyama2026",
+  "title": "Anatomical study of the radial side of thumb metacarpophalangeal joint: the joint capsule and flexor pollicis brevis muscle (Hishiyama J and others, The Journal of hand surgery, European volume, 2026)",
+  "url": "https://europepmc.org/article/PMC/PMC12946208",
+  "licence": "CC BY-NC 4.0; read for facts only",
+  "used_for": "End of the short flexor of the thumb",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "picasso2023",
+  "title": "Ultrasound of the palmar aspect of the hand: normal anatomy and clinical applications of intrinsic muscles imaging (Picasso R and others, Journal of ultrasonography, 2023)",
+  "url": "https://europepmc.org/article/PMC/PMC10508329",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "That both heads of the short flexor end with the short abductor on the outer side of the first bone of the thumb",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "lee2014",
+  "title": "Pes anserinus and anserine bursa: anatomical study (Lee JH and others, Anatomy and cell biology, 2014)",
+  "url": "https://europepmc.org/article/PMC/PMC4076419",
+  "licence": "CC BY-NC 3.0; read for facts only",
+  "used_for": "Length of the end of sartorius on the shin bone: 26 to 37 mm",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "mozdzen2026",
+  "title": "Morphometry and functional topography of the pes anserinus complex: A standardized cadaveric study (Mozdzen K and others, Annals of anatomy, 2026; abstract)",
+  "url": "https://europepmc.org/article/MED/42066866",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Size of the end of sartorius on the shin bone",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "franettovich2021",
+  "title": "New insights into intrinsic foot muscle morphology and composition using ultra-high-field (7-Tesla) magnetic resonance imaging (Franettovich Smith MM and others, BMC musculoskeletal disorders, 2021)",
+  "url": "https://europepmc.org/article/PMC/PMC7818930",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Volume of the dorsal interossei and of extensor digitorum brevis in one woman",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "kura1997",
+  "title": "Quantitative analysis of the intrinsic muscles of the foot (Kura H and others, The Anatomical record, 1997; abstract)",
+  "url": "https://europepmc.org/article/MED/9294659",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Relative size of the small muscles of the foot",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "lawrence1995",
+  "title": "The deep peroneal nerve in the foot and ankle: an anatomic study (Lawrence SJ, Botte MJ, Foot and ankle international, 1995; abstract)",
+  "url": "https://europepmc.org/article/MED/8589813",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "That the deep fibular nerve passes under the tendon of extensor hallucis brevis on its way to the first web",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "loveday2013",
+  "title": "Is there an anatomical marker for the deep peroneal nerve in midfoot surgical approaches? (Loveday DT and others, Clinical anatomy, 2013; abstract)",
+  "url": "https://europepmc.org/article/MED/23378070",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Where the nerve crosses under extensor hallucis brevis, in nine of ten feet",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "hofste2020",
+  "title": "Inconsistent descriptions of lumbar multifidus morphology: A scoping review (Hofste A and others, BMC musculoskeletal disorders, 2020)",
+  "url": "https://europepmc.org/article/PMC/PMC7236939",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Bundles of multifidus in the lower back, where they start and end",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "harano2026",
+  "title": "An Insertion-Based Anatomical Reappraisal of the Lumbar Multifidus: Evidence From Gross Anatomical Dissection and In Vivo Ultrasonography (Harano T and others, Clinical anatomy, 2026; abstract)",
+  "url": "https://europepmc.org/article/MED/41665122",
+  "licence": "Rights with the publisher; only the abstract was read, for facts",
+  "used_for": "Ends of the bundles of multifidus in the lower back",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "liu2024",
+  "title": "Relationship between paraspinal muscle morphology and function in different directions in a healthy Chinese population at different ages: a cross-sectional study (Liu Y and others, BMC musculoskeletal disorders, 2024)",
+  "url": "https://europepmc.org/article/PMC/PMC11401413",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Cross-section of multifidus from the second lumbar vertebra to the sacrum",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "varol2023lumbar",
+  "title": "Correlation between Body Composition and Inter-Examiner Errors for Assessing Lumbar Multifidus Muscle Size, Shape and Quality Metrics with Ultrasound Imaging (Varol U and others, Bioengineering, 2023)",
+  "url": "https://europepmc.org/article/PMC/PMC9952113",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Cross-section of multifidus in the lower back",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "varol2023neck",
+  "title": "Inter-Examiner Disagreement for Assessing Cervical Multifidus Ultrasound Metrics Is Associated with Body Composition Features (Varol U and others, Sensors, 2023)",
+  "url": "https://europepmc.org/article/PMC/PMC9921918",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Cross-section of multifidus in the neck",
+  "checked": "2026-12-27"
+ }
+]

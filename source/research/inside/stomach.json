@@ -1,0 +1,1286 @@
+{
+ "blurb": "A muscular bag that holds a meal, grinds it up with acid juice and lets it out a little at a time. Its wall has three layers of muscle, each running in a different direction.",
+ "blurbSources": [
+  "D3",
+  "D5",
+  "D7",
+  "D10"
+ ],
+ "parts": {
+  "serosa": {
+   "summary": "A thin, slippery skin around the outside, part of the membrane that lines the abdomen. It is not quite complete: it parts along both curves to let vessels and nerves in, and leaves a small patch bare at the back.",
+   "facts": [
+    {
+     "label": "Glides on",
+     "value": "A little fluid, 50 to 100 ml in the whole abdomen, that keeps organs from rubbing",
+     "source": "D2"
+    },
+    {
+     "label": "Bare patch",
+     "value": "At the back near the inlet, where the stomach touches the diaphragm",
+     "source": "D1"
+    },
+    {
+     "label": "Curves",
+     "value": "Inner about 20 cm (8 in), outer about 29 cm (11 in), by MRI in ten adults after a meal",
+     "source": "D44"
+    },
+    {
+     "label": "Whole wall",
+     "value": "2.8 to 4.2 mm thick, by ultrasound from inside, in ten examinations",
+     "source": "D4"
+    }
+   ],
+   "sources": [
+    "D1",
+    "D2"
+   ]
+  },
+  "long-muscle": {
+   "summary": "The outermost of three muscle layers. One set of its fibers carries on from the esophagus, fans out from the inlet and is almost gone before the last part of the stomach. A second set starts partway down and thickens toward the outlet.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Its squeezes help push food toward the outlet",
+     "source": "D7"
+    },
+    {
+     "label": "At the outlet",
+     "value": "About a third of it turns inward and joins the sphincter, in all 80 bodies studied",
+     "source": "D45"
+    },
+    {
+     "label": "Nerve net",
+     "value": "A web of nerve cells just beneath it, against the circular layer, steers movement",
+     "source": "D7"
+    }
+   ],
+   "sources": [
+    "D5",
+    "D6",
+    "D45"
+   ]
+  },
+  "circular-muscle": {
+   "summary": "The middle layer, a sheet of rings that covers the whole stomach. The rings follow on from those of the esophagus and crowd together at the outlet, where they form its sphincter.",
+   "facts": [
+    {
+     "label": "Rhythm",
+     "value": "An electric beat, about 3 a minute, in 12 surgery patients with normal stomachs",
+     "source": "D9"
+    },
+    {
+     "label": "Beat starts",
+     "value": "On the greater curvature, in the middle to upper part of the stomach's body",
+     "source": "D9"
+    },
+    {
+     "label": "Beat travels",
+     "value": "About 3 mm a second down the body, twice as fast nearer the outlet",
+     "source": "D9"
+    },
+    {
+     "label": "Pacemaker",
+     "value": "Special cells between this layer and the lengthwise one",
+     "source": "D10"
+    },
+    {
+     "label": "Muscle thickness",
+     "value": "All layers: 0.9 mm in the dome, 1.2 mm near the outlet, in 53 people with obesity",
+     "source": "D11"
+    }
+   ],
+   "sources": [
+    "D5",
+    "D6",
+    "D8"
+   ]
+  },
+  "oblique-muscle": {
+   "summary": "The innermost muscle layer, found nowhere else in the digestive tract. It hooks over the notch between the esophagus and the stomach's dome, and its two arms slant down the front and back walls.",
+   "facts": [
+    {
+     "label": "Does",
+     "value": "Helps the other two muscle layers churn food",
+     "source": "D3"
+    },
+    {
+     "label": "Keeps",
+     "value": "The notch sharp, which helps hold the stomach's contents out of the esophagus",
+     "source": "D13"
+    },
+    {
+     "label": "Lies",
+     "value": "Mostly around the inlet end, not over the whole stomach",
+     "source": "D8"
+    },
+    {
+     "label": "Continues from",
+     "value": "Ring fibers of the esophagus that cross at the notch, as traced in one body",
+     "source": "D12"
+    }
+   ],
+   "sources": [
+    "D5",
+    "D7",
+    "D12"
+   ]
+  },
+  "submucosa": {
+   "summary": "Loose tissue that joins the lining to the muscle. Arteries branch in it before they enter the lining, and a net of nerves in it steers blood flow and the release of juices.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "1.2 mm near the outlet, over a quarter of the wall, in 35 people with a normal lining",
+     "source": "D15"
+    },
+    {
+     "label": "Carries",
+     "value": "Blood vessels, lymph vessels and nerves",
+     "source": "D7"
+    },
+    {
+     "label": "Feeds the lining",
+     "value": "Short twigs supply the glands, long ones the pits at the surface",
+     "source": "D16"
+    }
+   ],
+   "sources": [
+    "D8",
+    "D14",
+    "D7"
+   ]
+  },
+  "lining": {
+   "summary": "The soft inner surface, gathered into mostly lengthwise folds that flatten out as the stomach fills. A coat of mucus shields it from the stomach's own acid. Along the lesser curvature a few long folds leave a channel toward the outlet.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "1.0 to 1.6 mm, about a third of the wall, in ten ultrasound examinations",
+     "source": "D4"
+    },
+    {
+     "label": "Acid shield",
+     "value": "In lab samples: pH 2.3 above the mucus, a near neutral 7 at the cells beneath it",
+     "source": "D18"
+    },
+    {
+     "label": "The channel",
+     "value": "Water drunk after a meal can slip along it and be mostly gone in 20 minutes",
+     "source": "D19"
+    },
+    {
+     "label": "Pits",
+     "value": "About 3 million, each leading into as many as seven glands",
+     "source": "D20"
+    },
+    {
+     "label": "Smooth stretch",
+     "value": "The folds end where the stomach bends; the last part before the outlet is flat",
+     "source": "D21"
+    }
+   ],
+   "sources": [
+    "D8",
+    "D7",
+    "D17"
+   ]
+  },
+  "pyloric-sphincter": {
+   "summary": "A ring of thickened circular muscle at the way out, with a fold of lining over it. It lets well ground, runny food through a little at a time and sends larger pieces back.",
+   "facts": [
+    {
+     "label": "Muscle",
+     "value": "3.8 to 8 mm thick in a normal adult",
+     "source": "D23"
+    },
+    {
+     "label": "Lets through",
+     "value": "Bits smaller than about 2 mm; larger ones go back to be ground again",
+     "source": "D10"
+    },
+    {
+     "label": "Stretches to",
+     "value": "6 to 15 mm wide as a balloon inside it was filled, in 20 healthy volunteers",
+     "source": "D24"
+    },
+    {
+     "label": "Sits",
+     "value": "Right of the midline, level with the top of the first lumbar vertebra",
+     "source": "D25"
+    },
+    {
+     "label": "Standing up",
+     "value": "With an empty stomach it hangs lower, beside the second lumbar vertebra",
+     "source": "D46"
+    }
+   ],
+   "sources": [
+    "D1",
+    "D7",
+    "D10",
+    "D22"
+   ]
+  },
+  "esophagus-end": {
+   "summary": "The last short stretch, below the diaphragm, kept shut between swallows. Inside, at a jagged line, the layered lining of the esophagus gives way to the single layer of cells that lines the stomach.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "0.5 to 2.5 cm (up to 1 in) lies below the diaphragm",
+     "source": "D27"
+    },
+    {
+     "label": "Color change",
+     "value": "Pale pink above the line, salmon pink below it",
+     "source": "D21"
+    },
+    {
+     "label": "Line sits",
+     "value": "About 40 cm (16 in) from the front teeth",
+     "source": "D21"
+    },
+    {
+     "label": "Above the notch",
+     "value": "The line lies about 12 mm higher than the notch outside, on average, in 50 bodies",
+     "source": "D27"
+    },
+    {
+     "label": "Resting squeeze",
+     "value": "15 to 30 mmHg; a swallow makes it let go for about 5 to 10 seconds",
+     "source": "D13"
+    }
+   ],
+   "sources": [
+    "D26",
+    "D27"
+   ]
+  },
+  "duodenum-start": {
+   "summary": "The first stretch of the duodenum, where the small intestine begins, opened here to show its inside. It starts smooth; crosswise folds appear a few centimeters along and, unlike the stomach's, never flatten out. Most duodenal ulcers form in this stretch.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 5 cm (2 in), from the outlet to the neck of the gallbladder",
+     "source": "D31"
+    },
+    {
+     "label": "First folds",
+     "value": "About 2.5 to 5 cm (1 to 2 in) past the outlet",
+     "source": "D28"
+    },
+    {
+     "label": "Ulcers",
+     "value": "About 90% of duodenal ulcers lie within 3 cm of the outlet",
+     "source": "D30"
+    },
+    {
+     "label": "Acid control",
+     "value": "Brunner's glands, found only in the duodenum, release bicarbonate against the acid",
+     "source": "D32"
+    },
+    {
+     "label": "Free to move",
+     "value": "Only its first 2 cm; beyond that the duodenum is fixed at the back of the abdomen",
+     "source": "D32"
+    }
+   ],
+   "sources": [
+    "D28",
+    "D29",
+    "D30"
+   ]
+  },
+  "stomach-arteries": {
+   "summary": "Two arteries run toward each other along the greater curvature and often join. Short branches feed the fundus, the upper dome. All of them trace back to the celiac trunk, a branch off the front of the aorta.",
+   "facts": [
+    {
+     "label": "Greater curvature",
+     "value": "Left gastroomental from the splenic artery, right (usually wider) from the gastroduodenal",
+     "source": "D33"
+    },
+    {
+     "label": "Fundus",
+     "value": "Three to five short gastric arteries, from the splenic artery",
+     "source": "D7"
+    }
+   ],
+   "sources": [
+    "D7",
+    "D33"
+   ]
+  },
+  "stomach-veins": {
+   "summary": "They run beside the arteries of the greater curvature and share their names. Their blood does not go straight back to the heart: it reaches the portal vein and passes through the liver first.",
+   "facts": [
+    {
+     "label": "Greater curvature",
+     "value": "Left gastroomental into the splenic vein, right into the superior mesenteric vein",
+     "source": "D7"
+    },
+    {
+     "label": "Fundus",
+     "value": "Four or five short gastric veins, into the splenic vein",
+     "source": "D35"
+    },
+    {
+     "label": "Swollen veins",
+     "value": "Found in the stomach in about 17 to 25% of people with cirrhosis",
+     "source": "D36"
+    }
+   ],
+   "sources": [
+    "D7",
+    "D34"
+   ]
+  },
+  "vagus-branches": {
+   "summary": "Two trunks arrive on the esophagus, one in front and one behind. The front one, mostly from the left vagus, serves the front wall; the back one, mostly from the right vagus, the back wall. Both run on along the lesser curvature.",
+   "facts": [
+    {
+     "label": "Tells the stomach",
+     "value": "To relax and make room for a meal, and to make acid",
+     "source": "D39"
+    },
+    {
+     "label": "Front trunk",
+     "value": "Also serves the liver and bile ducts",
+     "source": "D39"
+    },
+    {
+     "label": "Back trunk",
+     "value": "Also serves the pancreas, spleen, kidneys and small intestine",
+     "source": "D37"
+    },
+    {
+     "label": "Last branches",
+     "value": "Spread like a crow's foot over the outlet end",
+     "source": "D39"
+    },
+    {
+     "label": "Why front and back",
+     "value": "The stomach turns 90 degrees before birth, swinging its left side to the front",
+     "source": "D7"
+    }
+   ],
+   "sources": [
+    "D37",
+    "D38",
+    "D39"
+   ]
+  },
+  "gastric-gland": {
+   "summary": "A narrow tube in the lining, opening into a pit. Neck cells make mucus. Parietal cells make acid and a substance needed to absorb vitamin B12. Chief cells make an enzyme that acid switches on to cut protein. Hormone cells help control the acid.",
+   "facts": [
+    {
+     "label": "Real size",
+     "value": "About 1.2 mm deep and 0.03 to 0.05 mm wide, measured in nine people",
+     "source": "D41"
+    },
+    {
+     "label": "How many",
+     "value": "About 15 million, some 135 under each square millimeter of lining",
+     "source": "D41"
+    },
+    {
+     "label": "Cells",
+     "value": "In the stomach's body: 43% mucous, 40% chief, 12% parietal, 4% hormone (ten men)",
+     "source": "D42"
+    },
+    {
+     "label": "Hormone cells",
+     "value": "Some release histamine, the strongest signal to make acid",
+     "source": "D40"
+    },
+    {
+     "label": "All together",
+     "value": "Produce about 1.5 to 3.5 liters of juice a day",
+     "source": "D43"
+    }
+   ],
+   "sources": [
+    "D3",
+    "D20",
+    "D40"
+   ]
+  },
+  "curve-fat": {
+   "summary": "The greater omentum, cut off near the stomach: a fatty fold of the peritoneum that drops from the greater curvature like an apron in front of the intestines. Vessels and nerves run inside it.",
+   "facts": [
+    {
+     "label": "What runs inside",
+     "value": "The gastroomental arteries usually run about 2 cm (0.8 in) away from the stomach",
+     "source": "D33"
+    },
+    {
+     "label": "Thickness",
+     "value": "5 to 15.5 mm (0.2 to 0.6 in) in a study of 100 bodies",
+     "source": "DF6"
+    },
+    {
+     "label": "What the rest does",
+     "value": "It stores fat, and clings to infected or injured spots, sealing them off",
+     "source": "DF7"
+    },
+    {
+     "label": "How far it hangs",
+     "value": "It usually drops 14 to 36 cm (5.5 to 14 in), then folds back up",
+     "source": "DF9"
+    }
+   ],
+   "sources": [
+    "DF1",
+    "D2",
+    "D1"
+   ]
+  },
+  "pit-cells": {
+   "summary": "One layer of tall cells that lines the pits and the whole inner surface of the stomach. They make the mucus that coats it and add bicarbonate, which neutralizes acid before it can reach them.",
+   "facts": [
+    {
+     "label": "Mucus coat",
+     "value": "About 0.14 mm (0.006 in) thick in quick frozen samples from the part before the outlet",
+     "source": "GD64"
+    },
+    {
+     "label": "Life span",
+     "value": "About 3 days in mice: they climb the pit and drop off at the surface",
+     "source": "GD35"
+    },
+    {
+     "label": "New cells",
+     "value": "Most form about 26 cells down from the pit's opening; a whole gland is 137 cells deep",
+     "source": "GD36"
+    },
+    {
+     "label": "Shallow wounds",
+     "value": "Nearby cells crawl over the gap; this starts within minutes",
+     "source": "GD37"
+    },
+    {
+     "label": "Helicobacter",
+     "value": "On human tissue in the lab, this bacterium clung to pit cells, not to deeper cells",
+     "source": "GD38"
+    }
+   ],
+   "sources": [
+    "D8",
+    "GD32",
+    "GD33"
+   ]
+  },
+  "neck-cells": {
+   "summary": "Small three-cornered cells about halfway down, below the pit. They make a second kind of mucus, which joins that of the pit cells in the coat over the stomach's surface, where the two lie in thin alternating layers.",
+   "facts": [
+    {
+     "label": "Natural antibiotic",
+     "value": "In lab tests a sugar in their mucus slowed the growth of the germ Helicobacter pylori",
+     "source": "GD40"
+    },
+    {
+     "label": "Bacteria trap",
+     "value": "Under the microscope, strands of this mucus had snagged some Helicobacter",
+     "source": "GD41"
+    },
+    {
+     "label": "Later on",
+     "value": "Long thought to turn into chief cells. A 2020 study in mice found that few do",
+     "source": "GD65"
+    },
+    {
+     "label": "In between",
+     "value": "In human samples some also hold pepsinogen, the chief cells' product",
+     "source": "GD43"
+    },
+    {
+     "label": "Time in the neck",
+     "value": "One to two weeks in mice",
+     "source": "GD44"
+    }
+   ],
+   "sources": [
+    "GD39",
+    "GD40",
+    "GD34"
+   ]
+  },
+  "parietal-cells": {
+   "summary": "Large cells that make the stomach's acid. Fine canals run through each one, and when the signal comes, pumps move into the canal walls and drive acid out. The same cells release intrinsic factor, which the intestine needs to take up vitamin B12.",
+   "facts": [
+    {
+     "label": "How many",
+     "value": "About one billion in a human stomach",
+     "source": "GD47"
+    },
+    {
+     "label": "Acid strength",
+     "value": "Down to pH 0.8, about 4 million times as acidic as the pH 7.4 it starts from",
+     "source": "GD47"
+    },
+    {
+     "label": "Power supply",
+     "value": "Mitochondria, which make a cell's energy, fill a third of it outside the nucleus",
+     "source": "D42"
+    },
+    {
+     "label": "Life span",
+     "value": "About 54 days in mice; making a new one takes about 2 days",
+     "source": "GD49"
+    },
+    {
+     "label": "If they are lost",
+     "value": "Vitamin B12 runs short; in pernicious anemia this takes 2 to 5 years to show",
+     "source": "GD50"
+    }
+   ],
+   "sources": [
+    "D14",
+    "D40",
+    "GD60"
+   ]
+  },
+  "chief-cells": {
+   "summary": "Short, grainy cells packed at the bottom of the gland. The grains hold pepsinogen, which does no harm until acid turns it into pepsin, the enzyme that cuts the protein in food into smaller pieces.",
+   "facts": [
+    {
+     "label": "Why two steps",
+     "value": "Released ready for use, pepsin could digest the stomach's own lining",
+     "source": "GD33"
+    },
+    {
+     "label": "Pepsin's pH",
+     "value": "Works best at 1.5 to 2 and stops above 6, once food reaches the small intestine",
+     "source": "GD33"
+    },
+    {
+     "label": "Also make",
+     "value": "Gastric lipase, which splits an estimated 10 to 20% of the fat in a meal",
+     "source": "GD61"
+    },
+    {
+     "label": "Without pepsin",
+     "value": "Protein still gets digested, by enzymes from the pancreas",
+     "source": "GD33"
+    },
+    {
+     "label": "Life span",
+     "value": "About 194 days in mice, over half a year",
+     "source": "GD62"
+    }
+   ],
+   "sources": [
+    "D14",
+    "GD32",
+    "GD43",
+    "GD33"
+   ]
+  },
+  "hormone-cells": {
+   "summary": "Small cells tucked against the outer side of the gland, mostly among the acid makers. Most do not reach the channel inside. They signal to neighboring cells or into the blood: some call for acid, some hold it back, some stir up hunger.",
+   "facts": [
+    {
+     "label": "Most common",
+     "value": "Ghrelin cells and histamine cells, then serotonin and somatostatin cells",
+     "source": "GD53"
+    },
+    {
+     "label": "Before a meal",
+     "value": "Ghrelin in the blood nearly doubles, then drops within an hour of eating (10 people)",
+     "source": "GD54"
+    },
+    {
+     "label": "Without a stomach",
+     "value": "The blood holds only about a third as much ghrelin (35%)",
+     "source": "GD55"
+    },
+    {
+     "label": "The brake",
+     "value": "Somatostatin cells, which damp down acid and ghrelin alike",
+     "source": "GD53"
+    },
+    {
+     "label": "Not among them",
+     "value": "Gastrin cells, which also drive acid; they sit nearer the stomach's outlet",
+     "source": "D3"
+    }
+   ],
+   "sources": [
+    "GD53",
+    "GD54"
+   ]
+  },
+  "lesser-fat": {
+   "summary": "The lesser omentum, cut off near the stomach: a fold of the peritoneum that links the lesser curvature to the liver. Vessels and nerves run inside it.",
+   "facts": [
+    {
+     "label": "What runs inside",
+     "value": "The left and right gastric vessels, close to the stomach",
+     "source": "DF4"
+    }
+   ],
+   "sources": [
+    "DF1",
+    "D2",
+    "D1"
+   ]
+  },
+  "lesser-arteries": {
+   "summary": "The left and right gastric arteries. They run toward each other along the lesser curvature, inside the lesser omentum, often join, and send branches to the front and back of the stomach.",
+   "facts": [
+    {
+     "label": "Left one",
+     "value": "From the celiac trunk, the smallest of its three branches; also reaches the esophagus",
+     "source": "D60"
+    },
+    {
+     "label": "Right one",
+     "value": "From the hepatic artery, down to the outlet, then along the curvature",
+     "source": "D61"
+    }
+   ],
+   "sources": [
+    "D7",
+    "D60",
+    "D61"
+   ]
+  },
+  "lesser-veins": {
+   "summary": "The left and right gastric veins, beside the arteries of the same names. They empty into the portal vein, so their blood passes through the liver before it goes back to the heart.",
+   "facts": [
+    {
+     "label": "Left one",
+     "value": "Runs up to the inlet, takes in veins from the esophagus, then turns to the portal vein",
+     "source": "D62"
+    },
+    {
+     "label": "Right one",
+     "value": "Small; runs along the last part of the lesser curvature to the portal vein",
+     "source": "D62"
+    }
+   ],
+   "sources": [
+    "D7",
+    "D34",
+    "D62"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "D1",
+   "title": "Gray's Anatomy, 1918 edition, page 1164: The Stomach",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1164/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D2",
+   "title": "Anatomy, Abdomen and Pelvis, Peritoneum (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534788/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Arjun Kalra, Chase J. Wehrle, Faiz Tuma; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D3",
+   "title": "Physiology, Gastrointestinal (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537103/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Ifeanyichukwu Ogobuiro, Justin Gonzales, Karlie R. Shumway, Faiz Tuma; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D4",
+   "title": "Individual variations in mucosa and total wall thickness in the stomach and rectum assessed via endoscopic ultrasound (Physiological Measurement, 2003), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14658784/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "C. H. Huh, M. S. Bhutani, E. B. Farfán, W. E. Bolch; doi 10.1088/0967-3334/24/4/401",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D5",
+   "title": "SEER Training Modules: Layers of UGI Organs",
+   "url": "https://training.seer.cancer.gov/ugi/anatomy/layers.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D6",
+   "title": "Gray's Anatomy, 1918 edition, page 1165: The Stomach",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1165/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D7",
+   "title": "Anatomy, Abdomen and Pelvis: Stomach (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482334/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Shazia R. Chaudhry, Maria Nataly P. Liman, Adekunle E. Omole, Diana C. Peterson; StatPearls Publishing LLC, 2024",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D8",
+   "title": "Gray's Anatomy, 1918 edition, page 1166: The Stomach",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1166/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D9",
+   "title": "Origin and propagation of human gastric slow-wave activity defined by high-resolution mapping (American Journal of Physiology, Gastrointestinal and Liver Physiology, 2010), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20595620/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "G. O'Grady, P. Du, L. K. Cheng, J. U. Egbuji, W. J. Lammers, J. A. Windsor, A. J. Pullan; doi 10.1152/ajpgi.00125.2010",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D10",
+   "title": "Gastroparesis (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551528/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Mustafa H. Gandhi, Eric Goosenberg; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D11",
+   "title": "Factors Affecting Histological Gastric Wall Thickness in Japanese Patients with Obesity (Obesity Surgery, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11906570/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Yuichi Endo, Hiroki Orimoto, Shun Nakamura, Wataru Miyoshino and colleagues",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D12",
+   "title": "Three-Dimensional Myoarchitecture of the Lower Esophageal Sphincter and Esophageal Hiatus Using Optical Sectioning Microscopy (Scientific Reports, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5640646/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Ali Zifan, Dushyant Kumar, Leo K. Cheng, Ravinder K. Mittal",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D13",
+   "title": "Physiology, Lower Esophageal Sphincter (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557452/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Ryan D. Rosen, Ryan Winters; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D14",
+   "title": "Gray's Anatomy, 1918 edition, page 1167: The Stomach",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1167/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D15",
+   "title": "Ultrasound Features of Helicobacter pylori-Related Gastritis (Antibiotics, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11763164/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Fulvia Terracciano, Antonella Marra, Veronica Nassisi, Chiara Lillo and colleagues",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D16",
+   "title": "Microvascular architecture of the mucosa of the gastric corpus in man (Acta Anatomica, 1987), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3504083/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "M. Raschke, W. Lierse, H. van Ackeren; doi 10.1159/000146443",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D17",
+   "title": "George Sclavunos (1869-1954): Anatomical Insights and his contribution into the \"Magenstrasse of Waldeyer\" (Acta Medica Academica, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11237905/",
+   "licence": "CC BY-NC-SA 3.0 (as the article states; PubMed Central lists CC BY-NC 3.0, the stricter one is kept); used for facts only, no text copied",
+   "credit": "Ioanna Verzoviti, Michail Saintanis, Dimosthenis Chrysikos, Dimitrios Filippou and colleagues",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D18",
+   "title": "Demonstration of a pH gradient across the mucus layer on the surface of human gastric mucosa in vitro (Gut, 1982), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7076026/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "H. M. Bahari, I. N. Ross, L. A. Turnberg; doi 10.1136/gut.23.6.513",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D19",
+   "title": "Does the appearance of the Magenstrasse depend on the amount of water consumed? (International Journal of Pharmaceutics: X, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12320173/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Linus Großmann, Johanna Cyrus, Stefan Senekowitsch, Toni Wildgrube and colleagues",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D20",
+   "title": "Current Status on Stem Cells and Cancers of the Gastric Epithelium (International Journal of Molecular Sciences, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4581291/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Werner Hoffmann",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D21",
+   "title": "Esophagogastroduodenoscopy (EGD) (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532268/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Amit Hudgi, Sahana Parthasarathy, Ali Mirza, Alex Woodcock, Eric Goosenberg; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D22",
+   "title": "Electromechanical coupling across the gastroduodenal junction (Acta Physiologica, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11841026/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 (CC BY-NC-ND 4.0)",
+   "credit": "Sam Simmonds, Jan D. Huizinga, Andrew J. Taberner, Peng Du, Timothy R. Angeli-Gordon",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D23",
+   "title": "Adult hypertrophic pyloric stenosis that improved by spontaneous double channel pylorus formation (JGH Open, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7857292/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Aiji Hattori, Hiroyuki Kawabata, Yuhei Umeda, Junya Tsuboi and colleagues",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D24",
+   "title": "Assessment of Pyloric Sphincter Physiology Using Functional Luminal Imaging Probe in Healthy Volunteers (Journal of Neurogastroenterology and Motility, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7329157/",
+   "licence": "Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)",
+   "credit": "Nitin Jagtap, Rakesh Kalapala, D. Nageshwar Reddy",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D25",
+   "title": "Gray's Anatomy, 1918 edition, page 1162: The Stomach",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1162/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D26",
+   "title": "Anatomy, Thorax, Esophagus (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482513/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Adekunle E. Omole, Bruno Bordoni; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D27",
+   "title": "Understanding the Columnar Lined Esophagus and Its Variations in Length With Age: A Cadaveric Study (Cureus, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10604499/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 3.0; used for facts only, no text copied",
+   "credit": "Sudipta D. Baruah, Satyajit Mitra, Bishwajeet Saikia, Joydev Sarma, Monalisa Nath",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D28",
+   "title": "Gray's Anatomy, 1918 edition, page 1173: The Small Intestine",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1173/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D29",
+   "title": "Anatomy, Abdomen and Pelvis: Duodenum (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482390/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Adekunle E. Omole, Shekhar Gogna, Arshia Khorasani-Zadeh; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D30",
+   "title": "Duodenal Ulcer (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557390/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Gisela A. Ocasio Quinones, Andrew Woolf; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D31",
+   "title": "Gray's Anatomy, 1918 edition, page 1169: The Duodenum",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1169/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D32",
+   "title": "Anatomy, Abdomen and Pelvis, Small Intestine (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459366/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Jason T. Collins, Amanda Nguyen, Adekunle E. Omole, Madhu Badireddy; StatPearls Publishing LLC, 2025",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D33",
+   "title": "Anatomy, Abdomen and Pelvis: Stomach Gastroepiploic Artery (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545306/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Joseph O'Malley, Bruno Bordoni; StatPearls Publishing LLC, 2022",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D34",
+   "title": "Anatomy, Abdomen and Pelvis, Portal Venous System (Hepatic Portal System) (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554589/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Joshua M. Harkins, Bareeqah Ahmad; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D35",
+   "title": "Gray's Anatomy, 1918 edition, page 681: The Portal System of Veins",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/681/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D36",
+   "title": "Gastric Varices (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK570618/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Abdul Aleem, Chenlu Tian, Hiral Shah; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D37",
+   "title": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve) (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537171/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Brian J. Kenny, Bruno Bordoni; StatPearls Publishing LLC, 2022",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D38",
+   "title": "Gray's Anatomy, 1918 edition, page 913: The Vagus Nerve",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/913/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D39",
+   "title": "Truncal Vagotomy (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526104/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Kevin Seeras, Ryan N. Qasawa, Shivana Prakash; StatPearls Publishing LLC, 2022",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D40",
+   "title": "Histology, Parietal Cells (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547758/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Carlos D. Varela-Chinchilla, Nancy Segura; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D41",
+   "title": "A model of the gastric gland ejection cycle: low ejection fractions require reduction of the glandular dead space (Journal of Theoretical Biology, 2001), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11397134/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "S. Kurbel, B. Kurbel, B. Dmitrović, A. Vcev; doi 10.1006/jtbi.2001.2313",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D42",
+   "title": "Stereological investigations on human gastric mucosa: I. Normal oxyntic mucosa (The Anatomical Record, 1986), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3789420/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "H. F. Helander, R. Leth, L. Olbe; doi 10.1002/ar.1092160306",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D43",
+   "title": "Autoimmune Gastritis and Hypochlorhydria: Known Concepts from a New Perspective (International Journal of Molecular Sciences, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241626/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Marica Vavallo, Sophia Cingolani, Giulio Cozza, Francesco P. Schiavone and colleagues",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D44",
+   "title": "Quantification of the Regional Properties of Gastric Motility Using Dynamic Magnetic Resonance Images (IEEE Open Journal of Engineering in Medicine and Biology, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10151011/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Saeed Hosseini, Recep Avci, Niranchan Paskaranandavadivel, Vinod Suresh, Leo K. Cheng",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D45",
+   "title": "The three muscle layers in the pyloric sphincter and their possible function during antropyloroduodenal motility (Scientific Reports, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8505543/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Mi-Sun Hur, Seunggyu Lee, Tong Mook Kang, Chang-Seok Oh",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D46",
+   "title": "Gray's Anatomy, 1918 edition, page 1163: The Stomach",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1163/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "DF1",
+   "title": "Imaging of peritoneal ligaments by endoscopic ultrasound (with videos) (Endoscopic Ultrasound, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4361999/",
+   "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported (CC BY-NC-SA 3.0)",
+   "credit": "Malay Sharma, Praveer Rai, Chittapuram Srinivasan Rameshbabu, Baiju Senadhipan",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "DF4",
+   "title": "Gray's Anatomy, 1918 edition, page 1157: The Peritoneum",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1157/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "DF6",
+   "title": "Surgical anatomy of the right gastro-omental artery: a study on 100 cadaver dissections (Surgical and Radiologic Anatomy, 2018), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29209990/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "N. Settembre, M. Labrousse, P. E. Magnan, A. Branchereau, P. Champsaur, R. Bussani, M. Braun, S. Malikov; doi 10.1007/s00276-017-1951-7",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "DF7",
+   "title": "Omentum a powerful biological source in regenerative surgery (Regenerative Therapy, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6700267/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 (CC BY-NC-ND 4.0)",
+   "credit": "Valerio Di Nicola",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "DF9",
+   "title": "Follicular dendritic cell sarcoma of the omentum: multidetector computed tomography findings (Korean Journal of Radiology, 2013), discussion",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3590332/",
+   "licence": "Creative Commons Attribution Non-Commercial 3.0 (CC BY-NC 3.0)",
+   "credit": "Jerry Chin-Wei Chien, Wilson T. Lao, Chi-Long Chen, Wing P. Chan",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD32",
+   "title": "Physiology, Stomach (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535425/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Mark Hsu, Anthony O. Safadi, Forshing Lui; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD33",
+   "title": "Physiology, Pepsin (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537005/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Rajiv Heda, Fadi Toro, Claudio R. Tombazzi; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD34",
+   "title": "Alternating laminated array of two types of mucin in the human gastric surface mucous layer (The Histochemical Journal, 1992), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1374372/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "H. Ota, T. Katsuyama",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD35",
+   "title": "Dynamics of epithelial cells in the corpus of the mouse stomach. II. Outward migration of pit cells (The Anatomical Record, 1993), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8338233/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "S. M. Karam, C. P. Leblond",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD36",
+   "title": "Study of the proliferation in human gastric mucosa after in vivo bromodeoxyuridine labelling (Gut, 1993), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8344575/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "S. Patel, D. A. Rew, I. Taylor, C. S. Potten, C. Owen, S. A. Roberts",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD37",
+   "title": "Gastric epithelial histology and precancerous conditions (World Journal of Gastrointestinal Oncology, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8919001/",
+   "licence": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0); used for facts only, no text copied",
+   "credit": "Hang Yang, Wen-Juan Yang, Bing Hu",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD38",
+   "title": "An in vitro adherence assay reveals that Helicobacter pylori exhibits cell lineage-specific tropism in the human gastric epithelium (PNAS, 1993), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8383333/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "P. Falk, K. A. Roth, T. Borén, T. U. Westblom, J. I. Gordon, S. Normark",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD39",
+   "title": "Cell lineage distribution atlas of the human stomach reveals heterogeneous gland populations in the gastric antrum (Gut, 2014)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4117823/",
+   "licence": "No open licence; the PMC file says it is available for text mining and fair use; used for facts only, no text copied",
+   "credit": "Eunyoung Choi, Joseph T. Roland, Brittney J. Barlow, Ryan O'Neal, Amy E. Rich, Ki Taek Nam, Chanjuan Shi, James R. Goldenring",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD40",
+   "title": "Dual Roles of Gastric Gland Mucin-specific O-glycans in Prevention of Gastric Cancer (Acta Histochemica et Cytochemica, 2014)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3972424/",
+   "licence": "CC BY (as the article states, no version named); used for facts only, no text copied",
+   "credit": "Jun Nakayama",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD41",
+   "title": "Helicobacter pylori and two ultrastructurally distinct layers of gastric mucous cell mucins in the surface mucous gel layer (Gut, 2001), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11559642/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "E. Hidaka, H. Ota, H. Hidaka, M. Hayama, K. Matsuzawa, T. Akamatsu, J. Nakayama, T. Katsuyama",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD43",
+   "title": "Electron immunocytochemical localization of pepsinogen I (PgI) in chief cells, mucous-neck cells and transitional mucous-neck/chief cells of the human fundic mucosa (Histochemistry, 1986), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3525475/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "M. Cornaggia, C. Capella, C. Riva, G. Finzi, E. Solcia",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD44",
+   "title": "Dynamics of epithelial cells in the corpus of the mouse stomach. III. Inward migration of neck cells followed by progressive transformation into zymogenic cells (The Anatomical Record, 1993), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8338234/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "S. M. Karam, C. P. Leblond",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD47",
+   "title": "In Pursuit of the Parietal Cell: An Evolution of Scientific Methodology and Techniques (Frontiers in Physiology, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920182/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Vanessa Baratta, Jason Own, Chiara Di Renzo, Jenna Ollodart, John P. Geibel, Maria Barahona",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD49",
+   "title": "A focus on parietal cells as a renewing cell population (World Journal of Gastroenterology, 2010), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20128020/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "S. M. Karam",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD50",
+   "title": "Pernicious Anemia (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK540989/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Sarosh Vaqar, Karen B. Shackelford; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD53",
+   "title": "Relationships of endocrine cells to each other and to other cell types in the human gastric fundus and corpus (Cell and Tissue Research, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6451671/",
+   "licence": "No open licence; the PMC file says it is available for text mining and fair use; used for facts only, no text copied",
+   "credit": "Josiane Fakhry, Martin J. Stebbing, Billie Hunne, Yulia Bayguinov, Sean M. Ward, Kent C. Sasse, Brid Callaghan, Rachel M. McQuade, John B. Furness",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD54",
+   "title": "A preprandial rise in plasma ghrelin levels suggests a role in meal initiation in humans (Diabetes, 2001), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11473029/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "D. E. Cummings, J. Q. Purnell, R. S. Frayo, K. Schmidova, B. E. Wisse, D. S. Weigle",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD55",
+   "title": "Stomach is a major source of circulating ghrelin, and feeding state determines plasma ghrelin-like immunoreactivity levels in humans (The Journal of Clinical Endocrinology and Metabolism, 2001), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11600536/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "H. Ariyasu, K. Takaya, T. Tagami, Y. Ogawa, K. Hosoda, T. Akamizu, M. Suda, T. Koh, K. Natsui, S. Toyooka, G. Shirakami, T. Usui, A. Shimatsu, K. Doi, H. Hosoda, M. Kojima, K. Kangawa, K. Nakao",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD60",
+   "title": "Talking Glossary of Genomic and Genetic Terms: Mitochondria",
+   "url": "https://www.genome.gov/genetics-glossary/Mitochondria",
+   "licence": "Public domain unless otherwise indicated; the institute asks to be named (genome.gov, Copyright Policy)",
+   "credit": "National Human Genome Research Institute, National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD61",
+   "title": "The Pathophysiology of Malabsorption (Viszeralmedizin, 2014)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4513829/",
+   "licence": "Copyright S. Karger GmbH; free to read in PMC, which names no licence; used for facts only, no text copied",
+   "credit": "Jutta Keller, Peter Layer",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD62",
+   "title": "Epithelial response of the rat gastric mucosa to chronic superficial injury (Yale Journal of Biology and Medicine, 1996)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2588992/",
+   "licence": "\"All rights reserved\" in the article; free to read in PMC; used for facts only, no text copied",
+   "credit": "E. R. Lacy, K. S. Cowart, J. S. King, J. DelValle, A. J. Smolka",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD64",
+   "title": "A novel method for the visualization of the in situ mucus layer in rat and man (Clinical Science, 1998), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9662491/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "N. Jordan, J. Newton, J. Pearson, A. Allen",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD65",
+   "title": "Proliferation and Differentiation of Gastric Mucous Neck and Chief Cells During Homeostasis and Injury-induced Metaplasia (Gastroenterology, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010566/",
+   "licence": "No open licence; the PMC file says it is available for text mining and fair use; used for facts only, no text copied",
+   "credit": "Joseph Burclaff, Spencer G. Willet, José B. Sáenz, Jason C. Mills",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "D60",
+   "title": "Gray's Anatomy, 1918 edition, page 603: The Left Gastric Artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/603/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "D61",
+   "title": "Gray's Anatomy, 1918 edition, page 604: The Right Gastric Artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/604/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "D62",
+   "title": "Gray's Anatomy, 1918 edition, page 682: The Coronary Vein and the Pyloric Vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/682/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  }
+ ]
+}

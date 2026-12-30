@@ -1,0 +1,3161 @@
+{
+ "parts": {
+  "eye-muscles": {
+   "summary": "Six muscles turn the eyeball and a seventh lifts the upper eyelid. One of the six, the superior oblique, threads its tendon through a small ring of gristle at the upper inner side of the socket, which works as a pulley.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Turn the eye up (elevation), down (depression), in (adduction), out (abduction); roll it",
+     "source": "M109"
+    },
+    {
+     "label": "Starts at",
+     "value": "The four rectus muscles share the common tendinous ring around the optic nerve",
+     "source": "M2"
+    },
+    {
+     "label": "Ends at",
+     "value": "The straight four reach the eyeball 5.5 to 7.7 mm from the edge of the cornea",
+     "source": "M96"
+    },
+    {
+     "label": "Nerve",
+     "value": "Oculomotor for most, trochlear for superior oblique, abducens for lateral rectus",
+     "source": "M2"
+    },
+    {
+     "label": "Teamwork",
+     "value": "Looking right pairs the outer muscle of the right eye with the inner one of the left",
+     "source": "M2"
+    }
+   ],
+   "sources": [
+    "M1",
+    "M2"
+   ]
+  },
+  "pectoralis-major": {
+   "summary": "This fan of muscle spreads from the clavicle, sternum and ribs and narrows to a flat tendon on the humerus. It lies under the breast tissue and is the largest muscle at the front of the chest.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Pulls the arm in (adduction) and across the chest; turns it inward (medial rotation)",
+     "source": "M4"
+    },
+    {
+     "label": "Starts at",
+     "value": "Clavicle, sternum, upper seven costal cartilages, and the external oblique's aponeurosis",
+     "source": "M3"
+    },
+    {
+     "label": "Ends at",
+     "value": "Humerus, by a flat tendon about 5 cm wide",
+     "source": "M4"
+    },
+    {
+     "label": "Nerve",
+     "value": "Medial and lateral pectoral nerves",
+     "source": "M97"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "It forms the front wall of the axilla",
+     "source": "M3"
+    }
+   ],
+   "sources": [
+    "M3",
+    "M4"
+   ]
+  },
+  "linea-alba": {
+   "summary": "A seam of tendon, not a muscle, down the middle of the abdomen from the tip of the sternum to the pubis. The sheet tendons of the flat abdominal muscles on each side meet and blend here.",
+   "facts": [
+    {
+     "label": "Lies between",
+     "value": "The two rectus abdominis muscles; it is narrow at the bottom and wider at the top",
+     "source": "M5"
+    },
+    {
+     "label": "Umbilicus",
+     "value": "The navel, in this seam; before birth the blood vessels of the cord passed through it",
+     "source": "M5"
+    },
+    {
+     "label": "In surgery",
+     "value": "The standard midline cut to open the abdomen follows this line",
+     "source": "M6"
+    }
+   ],
+   "sources": [
+    "M5"
+   ]
+  },
+  "pelvic-floor": {
+   "summary": "A sheet of muscles that closes the bottom of the pelvis. It holds up the organs above it, lets the urethra, the anal canal and, in women, the vagina through, and helps keep urine and stool in.",
+   "facts": [
+    {
+     "label": "Parts",
+     "value": "Puborectalis, pubococcygeus and iliococcygeus (the levator ani), plus coccygeus",
+     "source": "M7"
+    },
+    {
+     "label": "Starts at",
+     "value": "Back of the pubis, the tendinous arch on the side wall, and the ischial spine",
+     "source": "M9"
+    },
+    {
+     "label": "Ends at",
+     "value": "Coccyx, the anococcygeal ligament in front of it, and the wall of the rectum",
+     "source": "M9"
+    },
+    {
+     "label": "Nerve",
+     "value": "Pudendal nerve, with other branches of the sacral plexus",
+     "source": "M7"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "The puborectalis loops like a sling around the lower end of the rectum",
+     "source": "M9"
+    }
+   ],
+   "sources": [
+    "M7",
+    "M8"
+   ]
+  },
+  "anal-sphincter": {
+   "summary": "A sleeve of muscle wrapped around the anal canal, the passage that leads to the anus. It stays partly tight all the time, which keeps the opening shut, and you can squeeze it harder at will.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 4 cm long in men and 3 cm in women, and about 3 mm thick",
+     "source": "M98"
+    },
+    {
+     "label": "By ultrasound",
+     "value": "About 6 to 8 mm thick in healthy men, 2 cm above the opening",
+     "source": "M108"
+    },
+    {
+     "label": "Starts at",
+     "value": "Anococcygeal ligament, which runs from the tip of the coccyx to the anus",
+     "source": "M10"
+    },
+    {
+     "label": "Ends at",
+     "value": "Perineal body, a knot of fiber and muscle just in front of the anus",
+     "source": "M11"
+    },
+    {
+     "label": "Nerve",
+     "value": "Pudendal nerve, from sacral nerves S2 to S4",
+     "source": "M12"
+    }
+   ],
+   "sources": [
+    "M98",
+    "M10",
+    "M108"
+   ]
+  },
+  "outer-intercostal-muscles": {
+   "summary": "Eleven thin sheets on each side fill the gaps between the ribs, each running from one rib to the next. They lift the ribs as you breathe in.",
+   "facts": [
+    {
+     "label": "Breathing",
+     "value": "They work as you breathe in; the deeper layer mostly works as you breathe out",
+     "source": "M15"
+    },
+    {
+     "label": "Starts at",
+     "value": "Lower edge of a rib",
+     "source": "M13"
+    },
+    {
+     "label": "Ends at",
+     "value": "Upper edge of the rib below",
+     "source": "M13"
+    },
+    {
+     "label": "Fibers",
+     "value": "Slant down and toward the sternum at the front of the chest",
+     "source": "M13"
+    },
+    {
+     "label": "Nerve",
+     "value": "Intercostal nerves, from T1 to T11",
+     "source": "M16"
+    }
+   ],
+   "sources": [
+    "M13",
+    "M14"
+   ]
+  },
+  "external-oblique": {
+   "summary": "The outermost and biggest of the three flat muscles layered in the side of the abdomen. It runs down and forward from the lower ribs to the coxal bone and to a wide aponeurosis, a sheet of tendon that covers the front of the abdomen.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Both bend the trunk (flexion); one tilts it (lateral flexion), turns it to the other side",
+     "source": "M5"
+    },
+    {
+     "label": "Starts at",
+     "value": "Outer surfaces of the lower eight ribs",
+     "source": "M17"
+    },
+    {
+     "label": "Ends at",
+     "value": "Front half of the iliac crest, and the linea alba in the midline",
+     "source": "M17"
+    },
+    {
+     "label": "Nerve",
+     "value": "Lower intercostal nerves",
+     "source": "M5"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Its folded lower edge is the inguinal ligament, from the front of the ilium to the pubis",
+     "source": "M17"
+    }
+   ],
+   "sources": [
+    "M17"
+   ]
+  },
+  "inner-intercostal-muscles": {
+   "summary": "The deeper muscle layers between the ribs. The internal layer works as you breathe out where it lies between the bony ribs, and as you breathe in where it lies between the costal cartilages, beside the sternum.",
+   "facts": [
+    {
+     "label": "Layers",
+     "value": "Two, the internal intercostals and the innermost intercostals",
+     "source": "M18"
+    },
+    {
+     "label": "Starts at",
+     "value": "Internal layer: the inner surface of each rib and its cartilage",
+     "source": "M13"
+    },
+    {
+     "label": "Ends at",
+     "value": "Internal layer: the upper edge of the rib below",
+     "source": "M13"
+    },
+    {
+     "label": "Nerve",
+     "value": "Intercostal nerves, from T1 to T11",
+     "source": "M16"
+    },
+    {
+     "label": "Fibers",
+     "value": "The internal layer slants across the outer one",
+     "source": "M13"
+    }
+   ],
+   "sources": [
+    "M107",
+    "M15"
+   ]
+  },
+  "pectoralis-minor": {
+   "summary": "Lies hidden under the pectoralis major. It reaches from three ribs up to the coracoid process, a spur of bone on the scapula, and pulls the point of the shoulder down.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Draws the scapula down (depression) and forward (protraction); may lift ribs in breathing",
+     "source": "M107"
+    },
+    {
+     "label": "Starts at",
+     "value": "Third to fifth ribs, close to where their cartilage begins",
+     "source": "M4"
+    },
+    {
+     "label": "Ends at",
+     "value": "Coracoid process, the curved spur of the scapula",
+     "source": "M100"
+    },
+    {
+     "label": "Nerve",
+     "value": "Medial pectoral nerve, from C8 and T1",
+     "source": "M19"
+    },
+    {
+     "label": "Landmark",
+     "value": "Axillary lymph nodes are grouped into three levels by their position around it",
+     "source": "M20"
+    }
+   ],
+   "sources": [
+    "M4"
+   ]
+  },
+  "serratus-anterior": {
+   "summary": "A fan of muscle wrapped around the side of the chest, from the upper ribs back to the inner edge of the scapula. It draws the scapula forward, the movement behind a push.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Slides the scapula forward (protraction) and tilts it (rotation) so the arm can rise high",
+     "source": "M4"
+    },
+    {
+     "label": "Starts at",
+     "value": "The first eight or nine ribs",
+     "source": "M21"
+    },
+    {
+     "label": "Ends at",
+     "value": "Medial border of the scapula, from the superior to the inferior angle",
+     "source": "M21"
+    },
+    {
+     "label": "Nerve",
+     "value": "Long thoracic nerve, from C5, C6 and C7",
+     "source": "M22"
+    },
+    {
+     "label": "Feel it",
+     "value": "On the side of the chest, between pectoralis major and latissimus dorsi",
+     "source": "M21"
+    }
+   ],
+   "sources": [
+    "M21",
+    "M4"
+   ]
+  },
+  "subclavius": {
+   "summary": "Tucked between the clavicle and the first rib, this little muscle draws the shoulder down and forward. It also helps steady the joint where the clavicle meets the sternum.",
+   "facts": [
+    {
+     "label": "Also helps",
+     "value": "Lift the ribs in deep, forced breaths when the arms are held still",
+     "source": "M4"
+    },
+    {
+     "label": "Starts at",
+     "value": "First rib and its cartilage, where the two meet",
+     "source": "M4"
+    },
+    {
+     "label": "Ends at",
+     "value": "A groove on the underside of the clavicle",
+     "source": "M4"
+    },
+    {
+     "label": "Nerve",
+     "value": "A fine branch from the fifth and sixth cervical nerves",
+     "source": "M4"
+    }
+   ],
+   "sources": [
+    "M4",
+    "M23"
+   ]
+  },
+  "transversus-thoracis": {
+   "summary": "Lines the inside of the chest wall behind the sternum, fanning up and out from its lower end to the costal cartilages. It pulls those cartilages down as you breathe out.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Back of the lower sternum and the xiphoid process, and the nearest costal cartilages",
+     "source": "M13"
+    },
+    {
+     "label": "Ends at",
+     "value": "Inner surfaces of the second to sixth costal cartilages",
+     "source": "M13"
+    },
+    {
+     "label": "Nerve",
+     "value": "Intercostal nerves",
+     "source": "M13"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Its attachments can differ between the left and right sides of one person",
+     "source": "M13"
+    }
+   ],
+   "sources": [
+    "M13",
+    "M24"
+   ]
+  },
+  "deep-spine-muscles": {
+   "summary": "Dozens of short muscles that link one bone of the spine to the next, or to the rib below. Together they help straighten the back, bend it sideways and turn it.",
+   "facts": [
+    {
+     "label": "Rotators",
+     "value": "Run from the side of one bone to the back arch of the one above; help turn the trunk",
+     "source": "M25"
+    },
+    {
+     "label": "Interspinales",
+     "value": "Join the spinous processes of neighboring vertebrae and help straighten the spine",
+     "source": "M25"
+    },
+    {
+     "label": "Intertransversarii",
+     "value": "Join the transverse processes of neighboring vertebrae and help bend the spine sideways",
+     "source": "M25"
+    },
+    {
+     "label": "Levatores costarum",
+     "value": "Twelve a side, from a spine bone to the rib below; the lowest four reach one rib more",
+     "source": "M13"
+    },
+    {
+     "label": "Nerve",
+     "value": "Rear branches of the spinal nerves for some, front branches for others",
+     "source": "M25"
+    }
+   ],
+   "sources": [
+    "M25",
+    "M13",
+    "M24"
+   ]
+  },
+  "hand-abductor-digiti-minimi": {
+   "summary": "Runs along the little finger edge of the palm, in the thick pad there. It spreads the little finger away from the ring finger.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Spreads the little finger (abduction) and helps bend it at the knuckle (flexion)",
+     "source": "M26"
+    },
+    {
+     "label": "Starts at",
+     "value": "Pisiform, a small carpal bone, and the tendon of flexor carpi ulnaris",
+     "source": "M26"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the proximal phalanx of the little finger",
+     "source": "M26"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep branch of the ulnar nerve",
+     "source": "M28"
+    }
+   ],
+   "sources": [
+    "M26",
+    "M27"
+   ]
+  },
+  "deltoid": {
+   "summary": "The thick cap of muscle that gives the shoulder its rounded shape. It raises the arm out to the side as far as shoulder height, and its front and back fibers draw the arm forward and backward.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Outer third of the clavicle, and the acromion (tip) and spine (ridge) of the scapula",
+     "source": "M30"
+    },
+    {
+     "label": "Ends at",
+     "value": "Deltoid tuberosity, a raised patch halfway down the outer side of the humerus",
+     "source": "M30"
+    },
+    {
+     "label": "Nerve",
+     "value": "Axillary nerve, from C5 and C6",
+     "source": "M30"
+    },
+    {
+     "label": "Name",
+     "value": "For its triangle shape, like the Greek letter delta turned upside down",
+     "source": "M29"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "A common place for vaccine injections",
+     "source": "M29"
+    }
+   ],
+   "sources": [
+    "M29",
+    "M30"
+   ]
+  },
+  "flexor-pollicis-brevis": {
+   "summary": "A short muscle in the thick pad at the root of the thumb. It bends the thumb at the knuckle and has two parts, a larger one near the surface and a very small deep one.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Flexor retinaculum and trapezium; the deep part starts on the first metacarpal",
+     "source": "M31"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the proximal phalanx of the thumb; a sesamoid bone sits inside the tendon",
+     "source": "M31"
+    },
+    {
+     "label": "Nerve",
+     "value": "Median nerve for the surface part, ulnar nerve for the deep part",
+     "source": "M31"
+    }
+   ],
+   "sources": [
+    "M31",
+    "M32"
+   ]
+  },
+  "hand-flexor-digiti-minimi-brevis": {
+   "summary": "A short muscle in the pad on the little finger side of the palm. It helps bend the little finger at the knuckle, and some people do not have it.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Helps bend the little finger at the knuckle (flexion) and spread it (abduction)",
+     "source": "M26"
+    },
+    {
+     "label": "Starts at",
+     "value": "Hook of the hamate, a carpal bone, and the flexor retinaculum",
+     "source": "M26"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the proximal phalanx of the little finger",
+     "source": "M26"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep branch of the ulnar nerve",
+     "source": "M28"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Where it is missing, the abductor beside it is usually large",
+     "source": "M26"
+    }
+   ],
+   "sources": [
+    "M26",
+    "M27"
+   ]
+  },
+  "flexor-retinaculum": {
+   "summary": "A strap of strong fiber across the front of the wrist, not a muscle. It roofs over the hollow of the carpal bones and so makes the carpal tunnel.",
+   "facts": [
+    {
+     "label": "Covers",
+     "value": "Nine tendons that bend the fingers and thumb, and the median nerve",
+     "source": "M34"
+    },
+    {
+     "label": "Attaches to",
+     "value": "Pisiform and hamate on one side, scaphoid and trapezium on the other",
+     "source": "M33"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Small muscles that work the thumb and the little finger are anchored to it",
+     "source": "M33"
+    }
+   ],
+   "sources": [
+    "M33",
+    "M34"
+   ]
+  },
+  "extensor-carpi-ulnaris": {
+   "summary": "A long, slim muscle down the little finger side of the back of the forearm. It bends the wrist back and tips the hand toward the little finger.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Lateral epicondyle of the humerus, and the back of the ulna",
+     "source": "M35"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the fifth metacarpal, the hand bone of the little finger",
+     "source": "M35"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve, through its posterior interosseous branch",
+     "source": "M37"
+    },
+    {
+     "label": "At the wrist",
+     "value": "Its tendon runs in a groove beside the knob at the lower end of the ulna",
+     "source": "M36"
+    }
+   ],
+   "sources": [
+    "M35",
+    "M36"
+   ]
+  },
+  "flexor-carpi-ulnaris": {
+   "summary": "The strongest of the muscles that bend the wrist toward the palm. It runs down the little finger side of the forearm and also tips the hand to that side.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Medial epicondyle of the humerus, and the upper back edge of the ulna",
+     "source": "M39"
+    },
+    {
+     "label": "Ends at",
+     "value": "Pisiform, a small carpal bone, which ligaments tie to the hamate and fifth metacarpal",
+     "source": "M39"
+    },
+    {
+     "label": "Nerve",
+     "value": "Ulnar nerve, which enters the forearm between the muscle's two heads",
+     "source": "M28"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "The only front forearm muscle served entirely by the ulnar nerve",
+     "source": "M38"
+    }
+   ],
+   "sources": [
+    "M38",
+    "M39"
+   ]
+  },
+  "pronator-teres": {
+   "summary": "Slants across the front of the upper forearm from the inner side of the elbow. It rolls the radius over the ulna so that the palm turns to face down.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Turns the palm down (pronation) and helps bend the elbow (flexion)",
+     "source": "M41"
+    },
+    {
+     "label": "Starts at",
+     "value": "Just above the medial epicondyle of the humerus, with a small head on the ulna",
+     "source": "M39"
+    },
+    {
+     "label": "Ends at",
+     "value": "Outer side of the radius, about halfway down",
+     "source": "M39"
+    },
+    {
+     "label": "Nerve",
+     "value": "Median nerve, which slips between the muscle's two heads on its way down",
+     "source": "M41"
+    },
+    {
+     "label": "Name",
+     "value": "Pronator comes from Latin for lying face down",
+     "source": "M41"
+    }
+   ],
+   "sources": [
+    "M39",
+    "M40"
+   ]
+  },
+  "flexor-digitorum-superficialis": {
+   "summary": "The largest of the forearm muscles that bend the fingers. Its four tendons run through the wrist, one to each finger, and bend the middle joints.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the middle joints of the fingers, then the knuckles; helps bend the wrist (flexion)",
+     "source": "M40"
+    },
+    {
+     "label": "Starts at",
+     "value": "Medial epicondyle of the humerus, the ulna and the radius",
+     "source": "M40"
+    },
+    {
+     "label": "Ends at",
+     "value": "Sides of the middle phalanx of each finger",
+     "source": "M40"
+    },
+    {
+     "label": "Nerve",
+     "value": "Median nerve",
+     "source": "M40"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Each tendon splits at the first finger bone to let a deeper tendon pass through",
+     "source": "M40"
+    }
+   ],
+   "sources": [
+    "M42",
+    "M40"
+   ]
+  },
+  "forearm-membrane": {
+   "summary": "Not a muscle but a sheet of fiber that spans the gap between the radius and the ulna. It holds the two bones together, and the deep muscles of the forearm take hold of it.",
+   "facts": [
+    {
+     "label": "Runs between",
+     "value": "The facing edges of the radius and the ulna",
+     "source": "M43"
+    },
+    {
+     "label": "Separates",
+     "value": "The muscles at the front of the forearm from those at the back",
+     "source": "M44"
+    },
+    {
+     "label": "Opening",
+     "value": "An oval gap near its lower end lets blood vessels through to the back",
+     "source": "M43"
+    }
+   ],
+   "sources": [
+    "M43"
+   ]
+  },
+  "triceps-brachii": {
+   "summary": "The large three-headed muscle that covers the back of the upper arm. It straightens the elbow, working against the biceps and brachialis at the front.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens the elbow (extension); long head helps draw the arm back and in (adduction)",
+     "source": "M46"
+    },
+    {
+     "label": "Starts at",
+     "value": "One head on the scapula, two on the humerus",
+     "source": "M45"
+    },
+    {
+     "label": "Ends at",
+     "value": "Olecranon, the bony point of the elbow",
+     "source": "M45"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve",
+     "source": "M37"
+    },
+    {
+     "label": "Name",
+     "value": "From tri, three, and cep, head",
+     "source": "M45"
+    }
+   ],
+   "sources": [
+    "M45",
+    "M46"
+   ]
+  },
+  "biceps-brachii": {
+   "summary": "The two-headed muscle at the front of the upper arm. It bends the elbow, and with the elbow already bent it is the strongest muscle for turning the palm up.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Supraglenoid tubercle, just above the shoulder socket, and coracoid process of the scapula",
+     "source": "M46"
+    },
+    {
+     "label": "Ends at",
+     "value": "Radial tuberosity, a bump on the radius, and the fascia that wraps the forearm",
+     "source": "M46"
+    },
+    {
+     "label": "Nerve",
+     "value": "Musculocutaneous nerve",
+     "source": "M48"
+    },
+    {
+     "label": "Variation",
+     "value": "About 2 to 5 people in 100 have extra heads, from 3 to as many as 7 in all",
+     "source": "M102"
+    }
+   ],
+   "sources": [
+    "M47"
+   ]
+  },
+  "adductor-pollicis": {
+   "summary": "A triangular muscle in the deepest layer of the palm, spread between the middle of the hand and the thumb. It draws the thumb in against the palm.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Capitate, a carpal bone, and the second and third metacarpals",
+     "source": "M49"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the proximal phalanx of the thumb, on the side facing the fingers",
+     "source": "M31"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep branch of the ulnar nerve",
+     "source": "M28"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Its tendon often has a bone of its own inside it, called a sesamoid",
+     "source": "M49"
+    }
+   ],
+   "sources": [
+    "M49",
+    "M31"
+   ]
+  },
+  "hand-opponens-digiti-minimi": {
+   "summary": "Lies beneath the other muscles at the little finger side of the palm. It pulls the fifth metacarpal forward, which cups the palm and helps the little finger meet the thumb.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Hook of the hamate, a carpal bone, and the flexor retinaculum",
+     "source": "M26"
+    },
+    {
+     "label": "Ends at",
+     "value": "Whole length of the fifth metacarpal, the hand bone of the little finger",
+     "source": "M26"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep branch of the ulnar nerve",
+     "source": "M28"
+    }
+   ],
+   "sources": [
+    "M26",
+    "M50"
+   ]
+  },
+  "abductor-pollicis-brevis": {
+   "summary": "A thin layer of muscle just under the skin of the thick pad at the root of the thumb. It lifts the thumb forward, straight out from the palm.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Flexor retinaculum and two carpal bones, the scaphoid and trapezium",
+     "source": "M31"
+    },
+    {
+     "label": "Ends at",
+     "value": "Outer side of the base of the thumb's proximal phalanx",
+     "source": "M31"
+    },
+    {
+     "label": "Nerve",
+     "value": "Median nerve",
+     "source": "M31"
+    }
+   ],
+   "sources": [
+    "M31",
+    "M32"
+   ]
+  },
+  "abductor-pollicis-longus": {
+   "summary": "A deep muscle on the back of the forearm whose tendon runs to the root of the thumb. It swings the thumb out to the side, away from the palm.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Backs of the ulna and radius, and the interosseous membrane between them",
+     "source": "M36"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the first metacarpal, the hand bone of the thumb",
+     "source": "M36"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve, through its posterior interosseous branch",
+     "source": "M37"
+    },
+    {
+     "label": "Look for",
+     "value": "Its tendon edges the snuffbox, the hollow at the base of the thumb",
+     "source": "M51"
+    }
+   ],
+   "sources": [
+    "M36"
+   ]
+  },
+  "anconeus": {
+   "summary": "A little wedge of muscle behind the elbow that could pass for the tail end of the triceps. It helps the triceps straighten the elbow.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Back of the lateral epicondyle of the humerus, at the elbow",
+     "source": "M36"
+    },
+    {
+     "label": "Ends at",
+     "value": "Side of the olecranon, the point of the elbow, and the upper quarter of the ulna",
+     "source": "M36"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve",
+     "source": "M37"
+    }
+   ],
+   "sources": [
+    "M36"
+   ]
+  },
+  "brachialis": {
+   "summary": "Lies under the biceps, over the lower half of the humerus. It does one job, bending the elbow, and can do it in any position.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Lower half of the front of the humerus",
+     "source": "M46"
+    },
+    {
+     "label": "Ends at",
+     "value": "Tuberosity of the ulna, at the front of its upper end",
+     "source": "M46"
+    },
+    {
+     "label": "Nerve",
+     "value": "Musculocutaneous nerve, usually with a small branch of the radial nerve",
+     "source": "M46"
+    }
+   ],
+   "sources": [
+    "M52",
+    "M46"
+   ]
+  },
+  "brachioradialis": {
+   "summary": "The muscle closest to the skin along the thumb side of the forearm. It is grouped with the muscles that straighten the wrist and fingers, yet it bends the elbow and never crosses the wrist.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the elbow (flexion); helps turn the palm up (supination) or down (pronation)",
+     "source": "M53"
+    },
+    {
+     "label": "Starts at",
+     "value": "Lateral supracondylar ridge of the humerus, above the outer side of the elbow",
+     "source": "M36"
+    },
+    {
+     "label": "Ends at",
+     "value": "Thumb side of the lower end of the radius",
+     "source": "M36"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve",
+     "source": "M53"
+    },
+    {
+     "label": "Name",
+     "value": "From brachium, the arm where it starts, and radius, the bone where it ends",
+     "source": "M54"
+    }
+   ],
+   "sources": [
+    "M36",
+    "M53"
+   ]
+  },
+  "coracobrachialis": {
+   "summary": "Sits high on the inner side of the upper arm, and is the smallest of the three muscles at its front. It draws the arm forward and in toward the body.",
+   "facts": [
+    {
+     "label": "Also helps",
+     "value": "Hold the head of the humerus in the shoulder socket",
+     "source": "M46"
+    },
+    {
+     "label": "Starts at",
+     "value": "Tip of the coracoid process, the curved spur of the scapula",
+     "source": "M100"
+    },
+    {
+     "label": "Ends at",
+     "value": "Inner side of the humerus, about halfway down",
+     "source": "M46"
+    },
+    {
+     "label": "Nerve",
+     "value": "Musculocutaneous nerve, which passes right through the muscle",
+     "source": "M46"
+    }
+   ],
+   "sources": [
+    "M46"
+   ]
+  },
+  "extensor-carpi-radialis-brevis": {
+   "summary": "The main muscle for bending the wrist back. It lies on the thumb side of the back of the forearm, beneath a longer and thinner partner.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Lateral epicondyle of the humerus, by a tendon shared with its neighbors",
+     "source": "M55"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the third metacarpal, the hand bone of the middle finger",
+     "source": "M55"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve",
+     "source": "M37"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "At the wrist it shares one tendon sheath with extensor carpi radialis longus",
+     "source": "M36"
+    }
+   ],
+   "sources": [
+    "M55",
+    "M36"
+   ]
+  },
+  "extensor-carpi-radialis-longus": {
+   "summary": "A muscle on the thumb side of the forearm, partly covered by the brachioradialis. It bends the wrist back and tilts the hand toward the thumb.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Lateral supracondylar ridge of the humerus, above the outer side of the elbow",
+     "source": "M36"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the second metacarpal, the hand bone of the index finger",
+     "source": "M36"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve",
+     "source": "M37"
+    },
+    {
+     "label": "At the elbow",
+     "value": "Helps steady the joint and may help bend it",
+     "source": "M36"
+    }
+   ],
+   "sources": [
+    "M36"
+   ]
+  },
+  "extensor-digiti-minimi": {
+   "summary": "A slim muscle on the back of the forearm with a tendon for the little finger alone. With it you can hold that finger out straight while the other fingers are curled.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "A tendon shared with its neighbors at the lateral epicondyle of the humerus",
+     "source": "M36"
+    },
+    {
+     "label": "Ends at",
+     "value": "Back of the little finger's proximal phalanx, joined to the extensor digitorum tendon",
+     "source": "M36"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve, through its posterior interosseous branch",
+     "source": "M37"
+    }
+   ],
+   "sources": [
+    "M36"
+   ]
+  },
+  "extensor-digitorum": {
+   "summary": "A muscle on the back of the forearm that straightens the fingers. Its four tendons spread out across the back of the hand, one to each finger.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens the fingers and then helps bend the wrist back (extension)",
+     "source": "M36"
+    },
+    {
+     "label": "Starts at",
+     "value": "Lateral epicondyle of the humerus, the bony bump on the outer side of the elbow",
+     "source": "M36"
+    },
+    {
+     "label": "Ends at",
+     "value": "Backs of the middle and distal phalanges of the fingers",
+     "source": "M36"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve, through its posterior interosseous branch",
+     "source": "M37"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "On the back of the hand, slanting bands tie the ring finger's tendon to its neighbors",
+     "source": "M36"
+    }
+   ],
+   "sources": [
+    "M36"
+   ]
+  },
+  "extensor-indicis": {
+   "summary": "A narrow, deep muscle on the back of the forearm with a tendon for the index finger alone. It straightens that finger.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens the index finger and helps bend the wrist back (extension)",
+     "source": "M36"
+    },
+    {
+     "label": "Starts at",
+     "value": "Back of the ulna and the interosseous membrane beside it",
+     "source": "M36"
+    },
+    {
+     "label": "Ends at",
+     "value": "The index finger tendon of extensor digitorum, at the knuckle",
+     "source": "M36"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve, through its posterior interosseous branch",
+     "source": "M37"
+    }
+   ],
+   "sources": [
+    "M36"
+   ]
+  },
+  "extensor-pollicis-brevis": {
+   "summary": "A short, deep muscle on the back of the forearm that straightens the thumb at the knuckle. Its tendon shares a groove at the wrist with that of the abductor pollicis longus.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Back of the radius and the interosseous membrane beside it",
+     "source": "M36"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the proximal phalanx of the thumb",
+     "source": "M36"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve, through its posterior interosseous branch",
+     "source": "M37"
+    },
+    {
+     "label": "Look for",
+     "value": "Its tendon edges the snuffbox, the hollow at the base of the thumb",
+     "source": "M51"
+    }
+   ],
+   "sources": [
+    "M36"
+   ]
+  },
+  "extensor-pollicis-longus": {
+   "summary": "A deep muscle on the back of the forearm whose long tendon straightens the tip of the thumb. The tendon edges the snuffbox, a hollow at the base of the thumb where people once put tobacco to sniff.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Back of the ulna, in its middle third, and the interosseous membrane beside it",
+     "source": "M36"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the distal phalanx of the thumb",
+     "source": "M36"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve, through its posterior interosseous branch",
+     "source": "M37"
+    }
+   ],
+   "sources": [
+    "M36",
+    "M51"
+   ]
+  },
+  "flexor-carpi-radialis": {
+   "summary": "A slim muscle down the front of the forearm that bends the wrist and tilts it toward the thumb. More than half of its length is tendon.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the wrist (flexion), tilts it to the thumb (abduction); helps turn the palm down",
+     "source": "M40"
+    },
+    {
+     "label": "Starts at",
+     "value": "Medial epicondyle of the humerus, the bony bump on the inner side of the elbow",
+     "source": "M39"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the second metacarpal, with a slip to the third",
+     "source": "M39"
+    },
+    {
+     "label": "Nerve",
+     "value": "Median nerve",
+     "source": "M40"
+    }
+   ],
+   "sources": [
+    "M39",
+    "M40"
+   ]
+  },
+  "flexor-digitorum-profundus": {
+   "summary": "The deep forearm muscle that bends the fingertips. Its four tendons pass through slits in the tendons of the flexor above it, and they pull together, which gives the hand its power grip.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the end joints of the four fingers and helps bend the wrist (flexion)",
+     "source": "M40"
+    },
+    {
+     "label": "Starts at",
+     "value": "Upper three quarters of the ulna, and the interosseous membrane beside it",
+     "source": "M56"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the distal phalanx of each finger",
+     "source": "M56"
+    },
+    {
+     "label": "Nerve",
+     "value": "Median nerve for the index and middle fingers, ulnar nerve for the other two",
+     "source": "M28"
+    }
+   ],
+   "sources": [
+    "M40",
+    "M56"
+   ]
+  },
+  "flexor-pollicis-longus": {
+   "summary": "A deep forearm muscle with a long tendon that runs through the carpal tunnel to the end bone of the thumb. It bends the thumb.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the thumb at its joints and helps bend the wrist (flexion)",
+     "source": "M40"
+    },
+    {
+     "label": "Starts at",
+     "value": "Front of the radius, and the interosseous membrane beside it",
+     "source": "M40"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the distal phalanx of the thumb",
+     "source": "M57"
+    },
+    {
+     "label": "Nerve",
+     "value": "Anterior interosseous nerve, a branch of the median nerve",
+     "source": "M58"
+    }
+   ],
+   "sources": [
+    "M57",
+    "M40"
+   ]
+  },
+  "infraspinatus": {
+   "summary": "Covers most of the back of the scapula below its ridge. It turns the arm outward and, as one of the four rotator cuff muscles, helps keep the shoulder joint steady.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Turns the arm outward (lateral rotation) and helps carry it backward",
+     "source": "M30"
+    },
+    {
+     "label": "Starts at",
+     "value": "Infraspinous fossa, the hollow below the spine of the scapula",
+     "source": "M30"
+    },
+    {
+     "label": "Ends at",
+     "value": "Greater tubercle, the outer bump at the top of the humerus",
+     "source": "M30"
+    },
+    {
+     "label": "Nerve",
+     "value": "Suprascapular nerve, from C5 and C6",
+     "source": "M30"
+    }
+   ],
+   "sources": [
+    "M59",
+    "M30"
+   ]
+  },
+  "opponens-pollicis": {
+   "summary": "Lies deep in the thick pad at the root of the thumb. It swings the first metacarpal across the palm so that the thumb can meet the fingertips.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Trapezium, a carpal bone, and the flexor retinaculum",
+     "source": "M31"
+    },
+    {
+     "label": "Ends at",
+     "value": "Whole length of the first metacarpal, the hand bone of the thumb",
+     "source": "M31"
+    },
+    {
+     "label": "Nerve",
+     "value": "Median nerve",
+     "source": "M31"
+    }
+   ],
+   "sources": [
+    "M31",
+    "M50"
+   ]
+  },
+  "pronator-quadratus": {
+   "summary": "A flat patch of muscle that bridges the radius and the ulna just above the wrist, on the palm side. It rolls the radius over the ulna and so turns the palm down.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Front of the lower quarter of the ulna",
+     "source": "M40"
+    },
+    {
+     "label": "Ends at",
+     "value": "Lower quarter of the radius",
+     "source": "M40"
+    },
+    {
+     "label": "Nerve",
+     "value": "Anterior interosseous nerve, a branch of the median nerve",
+     "source": "M58"
+    }
+   ],
+   "sources": [
+    "M40"
+   ]
+  },
+  "subscapularis": {
+   "summary": "Fills the broad hollow on the side of the scapula that faces the ribs. It turns the arm inward and guards the front of the shoulder joint.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Subscapular fossa, the hollow on the front of the scapula",
+     "source": "M99"
+    },
+    {
+     "label": "Ends at",
+     "value": "Lesser tubercle, a small bump at the top of the humerus",
+     "source": "M60"
+    },
+    {
+     "label": "Nerve",
+     "value": "Upper and lower subscapular nerves, from C5 and C6",
+     "source": "M30"
+    },
+    {
+     "label": "Name",
+     "value": "From the Latin sub, under: it lies beneath the scapula, against the ribs",
+     "source": "M60"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "It tears less often than the other three rotator cuff muscles",
+     "source": "M60"
+    }
+   ],
+   "sources": [
+    "M99",
+    "M30"
+   ]
+  },
+  "supinator": {
+   "summary": "Wraps around the upper part of the radius, just below the elbow, and works with the biceps to turn the palm up.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Lateral epicondyle of the humerus and the upper end of the ulna",
+     "source": "M36"
+    },
+    {
+     "label": "Ends at",
+     "value": "Upper third of the radius, curled around the bone",
+     "source": "M36"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve, whose deep branch runs between the muscle's two layers",
+     "source": "M36"
+    }
+   ],
+   "sources": [
+    "M36"
+   ]
+  },
+  "supraspinatus": {
+   "summary": "The top muscle of the rotator cuff, set in the hollow above the ridge of the scapula. Its tendon runs under the point of the shoulder, and the muscle helps lift the arm out to the side.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Helps lift the arm to the side (abduction); holds the head of the humerus in its socket",
+     "source": "M30"
+    },
+    {
+     "label": "Starts at",
+     "value": "Supraspinous fossa, the hollow above the spine of the scapula",
+     "source": "M30"
+    },
+    {
+     "label": "Ends at",
+     "value": "Top of the greater tubercle, the outer bump at the upper end of the humerus",
+     "source": "M61"
+    },
+    {
+     "label": "Nerve",
+     "value": "Suprascapular nerve, from C5 and C6",
+     "source": "M30"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "The rotator cuff muscle that tears most often",
+     "source": "M61"
+    }
+   ],
+   "sources": [
+    "M61"
+   ]
+  },
+  "teres-major": {
+   "summary": "Links the lower corner of the scapula to the humerus. It works with the latissimus dorsi to draw the arm back and down to the side and to turn it inward.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Back of the inferior angle of the scapula",
+     "source": "M30"
+    },
+    {
+     "label": "Ends at",
+     "value": "Inner edge of the intertubercular sulcus, a groove near the top of the humerus",
+     "source": "M62"
+    },
+    {
+     "label": "Nerve",
+     "value": "Lower subscapular nerve, from C5 and C6",
+     "source": "M30"
+    }
+   ],
+   "sources": [
+    "M62",
+    "M30"
+   ]
+  },
+  "teres-minor": {
+   "summary": "A narrow muscle along the outer edge of the scapula, part of the rotator cuff. It turns the arm outward and guards the back of the shoulder joint.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Back of the lateral border of the scapula",
+     "source": "M30"
+    },
+    {
+     "label": "Ends at",
+     "value": "Greater tubercle, the outer bump at the top of the humerus",
+     "source": "M30"
+    },
+    {
+     "label": "Nerve",
+     "value": "Axillary nerve, from C5 and C6",
+     "source": "M103"
+    }
+   ],
+   "sources": [
+    "M63",
+    "M30"
+   ]
+  },
+  "hand-dorsal-interossei": {
+   "summary": "Four muscles that fill the gaps between the metacarpals. They spread the fingers apart, away from the line of the middle finger.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Spread the fingers (abduction), bend the knuckles (flexion), straighten the joints beyond",
+     "source": "M64"
+    },
+    {
+     "label": "Starts at",
+     "value": "Facing sides of two neighboring metacarpals",
+     "source": "M26"
+    },
+    {
+     "label": "Ends at",
+     "value": "Index, middle and ring fingers, at the proximal phalanx and the extensor tendon",
+     "source": "M26"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep branch of the ulnar nerve",
+     "source": "M64"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "The radial artery passes through the first one on its way into the palm",
+     "source": "M26"
+    }
+   ],
+   "sources": [
+    "M64",
+    "M26"
+   ]
+  },
+  "hand-lumbricals": {
+   "summary": "Four small muscles in the palm that start from tendons, not from bone. They bend the knuckles while straightening the joints beyond them, which helps with fine finger movements.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Tendons of the flexor digitorum profundus",
+     "source": "M26"
+    },
+    {
+     "label": "Ends at",
+     "value": "Extensor tendons on the backs of the fingers",
+     "source": "M26"
+    },
+    {
+     "label": "Nerve",
+     "value": "Median nerve for the two nearest the thumb, ulnar nerve for the other two",
+     "source": "M26"
+    },
+    {
+     "label": "Looks like",
+     "value": "An earthworm, whose Latin name is Lumbricus",
+     "source": "M65"
+    }
+   ],
+   "sources": [
+    "M65",
+    "M26"
+   ]
+  },
+  "hand-palmar-interossei": {
+   "summary": "Small muscles on the palm side of the metacarpals. They draw the fingers together, toward the line of the middle finger.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Close the fingers (adduction), bend the knuckles (flexion), straighten the joints beyond",
+     "source": "M66"
+    },
+    {
+     "label": "Number",
+     "value": "Three, or four when one at the thumb is counted as a separate muscle",
+     "source": "M104"
+    },
+    {
+     "label": "Starts at",
+     "value": "Each from the length of one metacarpal",
+     "source": "M26"
+    },
+    {
+     "label": "Ends at",
+     "value": "Proximal phalanx and extensor tendon of the same finger",
+     "source": "M26"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep branch of the ulnar nerve",
+     "source": "M66"
+    }
+   ],
+   "sources": [
+    "M26"
+   ]
+  },
+  "trapezius": {
+   "summary": "Covers the back of the neck and the shoulders. With its twin it makes a large diamond whose corners are the back of the skull, the two shoulders and the last thoracic vertebra.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Upper fibers: scapula up (elevation); middle: in (retraction); lower: down (depression)",
+     "source": "M68"
+    },
+    {
+     "label": "Starts at",
+     "value": "Occipital bone, and spinous processes of the last cervical and all thoracic vertebrae",
+     "source": "M67"
+    },
+    {
+     "label": "Ends at",
+     "value": "Outer third of the clavicle, and the acromion (tip) and spine (ridge) of the scapula",
+     "source": "M67"
+    },
+    {
+     "label": "Nerve",
+     "value": "Accessory nerve, the eleventh cranial nerve",
+     "source": "M68"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "By turning the scapula it helps the deltoid in throwing",
+     "source": "M68"
+    }
+   ],
+   "sources": [
+    "M67"
+   ]
+  },
+  "erector-spinae": {
+   "summary": "Three long columns of muscle run up each side of the spine, from the pelvis to the skull. They straighten the back and hold it upright.",
+   "facts": [
+    {
+     "label": "Parts",
+     "value": "Iliocostalis (outer), longissimus (middle) and spinalis (inner)",
+     "source": "M69"
+    },
+    {
+     "label": "Starts at",
+     "value": "Sacrum, iliac crest, and the lumbar and last two thoracic vertebrae",
+     "source": "M69"
+    },
+    {
+     "label": "Ends at",
+     "value": "Ribs, vertebrae, and the mastoid process of the skull",
+     "source": "M69"
+    },
+    {
+     "label": "Nerve",
+     "value": "Rear branches of the spinal nerves",
+     "source": "M25"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "It pulls the trunk back to balance a load in front, as in pregnancy",
+     "source": "M25"
+    }
+   ],
+   "sources": [
+    "M14",
+    "M69"
+   ]
+  },
+  "levator-scapulae": {
+   "summary": "Runs from the top cervical vertebrae down to the scapula and lifts it, which is just what the Latin name says. If the shoulder is held still, the muscle tips the neck sideways instead.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Transverse processes of the top four cervical vertebrae, C1 to C4",
+     "source": "M67"
+    },
+    {
+     "label": "Ends at",
+     "value": "Medial border of the scapula, above its spine, the ridge on its back",
+     "source": "M67"
+    },
+    {
+     "label": "Nerve",
+     "value": "Dorsal scapular nerve, and branches of the third and fourth cervical nerves",
+     "source": "M105"
+    }
+   ],
+   "sources": [
+    "M70",
+    "M67"
+   ]
+  },
+  "rhomboid-major": {
+   "summary": "Slants down and out from the upper spine to the inner edge of the scapula. It pulls the scapula back toward the spine, along with the smaller rhomboid above it and part of the trapezius.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Draws the scapula in (retraction) and tips its lower corner back and up",
+     "source": "M67"
+    },
+    {
+     "label": "Starts at",
+     "value": "Spinous processes of the second to fifth thoracic vertebrae",
+     "source": "M67"
+    },
+    {
+     "label": "Ends at",
+     "value": "Medial border of the scapula, from its spine (the ridge on its back) to the inferior angle",
+     "source": "M67"
+    },
+    {
+     "label": "Nerve",
+     "value": "Dorsal scapular nerve",
+     "source": "M71"
+    },
+    {
+     "label": "Name",
+     "value": "For its shape: a rhombus has equal sides, with opposite ones parallel",
+     "source": "M54"
+    }
+   ],
+   "sources": [
+    "M67"
+   ]
+  },
+  "rhomboid-minor": {
+   "summary": "The small partner just above the rhomboid major. It runs from the base of the neck to the inner edge of the scapula and helps pull it back toward the spine.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Spinous processes of the last cervical and first thoracic vertebrae",
+     "source": "M67"
+    },
+    {
+     "label": "Ends at",
+     "value": "Medial border of the scapula, where its spine, the ridge on its back, begins",
+     "source": "M67"
+    },
+    {
+     "label": "Nerve",
+     "value": "Dorsal scapular nerve",
+     "source": "M71"
+    }
+   ],
+   "sources": [
+    "M67"
+   ]
+  },
+  "semispinalis": {
+   "summary": "Slanting bundles beside the spine that climb from the thoracic vertebrae to the neck and skull. Both sides together straighten the spine and pull the head back; one side alone turns the body and the face the other way.",
+   "facts": [
+    {
+     "label": "Parts",
+     "value": "Thoracis in the upper back, cervicis in the neck, capitis up to the skull",
+     "source": "M69"
+    },
+    {
+     "label": "Starts at",
+     "value": "Transverse processes of the thoracic vertebrae, and the lower cervical vertebrae",
+     "source": "M69"
+    },
+    {
+     "label": "Ends at",
+     "value": "Spinous processes of upper thoracic and cervical vertebrae, and the occipital bone",
+     "source": "M69"
+    },
+    {
+     "label": "Nerve",
+     "value": "Rear branches of the spinal nerves",
+     "source": "M25"
+    }
+   ],
+   "sources": [
+    "M69",
+    "M25"
+   ]
+  },
+  "serratus-posterior-inferior": {
+   "summary": "Spans the place where the chest meets the lower back, running from the spine up and out to the lowest ribs. It pulls those ribs down, which helps push air out when you breathe out hard.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Spinous processes of the last two thoracic and first two or three lumbar vertebrae",
+     "source": "M13"
+    },
+    {
+     "label": "Ends at",
+     "value": "Lower edges of the ninth to twelfth ribs",
+     "source": "M13"
+    },
+    {
+     "label": "Nerve",
+     "value": "Front branches of the last four thoracic nerves, T9 to T12",
+     "source": "M105"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Gray's Anatomy of 1918 took the opposite view, that it helps you breathe in",
+     "source": "M24"
+    }
+   ],
+   "sources": [
+    "M13",
+    "M107"
+   ]
+  },
+  "serratus-posterior-superior": {
+   "summary": "Slants down and out across the top of the back, from the base of the neck to the upper ribs. It lifts those ribs as you breathe in.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Spinous processes of the last cervical and first two or three thoracic vertebrae",
+     "source": "M13"
+    },
+    {
+     "label": "Ends at",
+     "value": "Upper edges of the second to fifth ribs",
+     "source": "M13"
+    },
+    {
+     "label": "Nerve",
+     "value": "Intercostal nerves",
+     "source": "M13"
+    }
+   ],
+   "sources": [
+    "M13",
+    "M24"
+   ]
+  },
+  "splenius": {
+   "summary": "Two muscles that slant up from the spine behind the neck, one to the skull and one to the top cervical vertebrae. Both sides together pull the head back; one side alone turns the face toward that side.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Nuchal ligament; spinous processes of the last cervical and first six thoracic vertebrae",
+     "source": "M69"
+    },
+    {
+     "label": "Ends at",
+     "value": "Mastoid process and occipital bone; transverse processes of the top cervical vertebrae",
+     "source": "M69"
+    },
+    {
+     "label": "Nerve",
+     "value": "Rear branches of the cervical nerves",
+     "source": "M69"
+    }
+   ],
+   "sources": [
+    "M69"
+   ]
+  },
+  "digastric": {
+   "summary": "A muscle in two parts, joined end to end by a tendon that is looped to the hyoid bone in the neck. It curves under the mandible from the skull behind the ear to the chin.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lifts the hyoid bone in a swallow (elevation); helps pull the mandible down (depression)",
+     "source": "M74"
+    },
+    {
+     "label": "Attached at",
+     "value": "Mastoid notch behind the ear (posterior belly) and inside of the chin (anterior belly)",
+     "source": "M72"
+    },
+    {
+     "label": "Nerve",
+     "value": "Mylohyoid nerve for the front part, facial nerve for the rear part",
+     "source": "M74"
+    },
+    {
+     "label": "Name",
+     "value": "For its two bellies, one in front and one behind",
+     "source": "M75"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "The two parts grow from different arches of the embryo, so their nerves differ",
+     "source": "M75"
+    }
+   ],
+   "sources": [
+    "M72",
+    "M73"
+   ]
+  },
+  "deep-neck-flexors": {
+   "summary": "Deep muscles that lie against the front of the cervical vertebrae. Most of them bend the head and neck forward, the opposite of what the muscles behind the neck do.",
+   "facts": [
+    {
+     "label": "Parts",
+     "value": "Longus colli, longus capitis, rectus capitis anterior and rectus capitis lateralis",
+     "source": "M77"
+    },
+    {
+     "label": "Reach",
+     "value": "From the base of the skull down to the third thoracic vertebra",
+     "source": "M76"
+    },
+    {
+     "label": "Other moves",
+     "value": "Longus muscles help turn head and neck; rectus capitis lateralis tilts the head sideways",
+     "source": "M76"
+    },
+    {
+     "label": "Nerve",
+     "value": "Branches of the first to seventh cervical nerves",
+     "source": "M76"
+    }
+   ],
+   "sources": [
+    "M76",
+    "M77"
+   ]
+  },
+  "platysma": {
+   "summary": "Spreads up the side of the neck in one wide sheet, from the upper chest over the clavicle to the mandible and lower face. Though it lies on the neck, it counts as a muscle of facial expression.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Wrinkles the neck skin; pulls down the lower lip and the corner of the mouth (depression)",
+     "source": "M78"
+    },
+    {
+     "label": "Starts at",
+     "value": "Fascia over the upper pectoralis major and the deltoid",
+     "source": "M78"
+    },
+    {
+     "label": "Ends at",
+     "value": "Mandible, and the skin of the lower face",
+     "source": "M78"
+    },
+    {
+     "label": "Nerve",
+     "value": "Cervical branch of the facial nerve",
+     "source": "M78"
+    },
+    {
+     "label": "Look for",
+     "value": "Slanting ridges in the skin of the neck when it tightens",
+     "source": "M80"
+    }
+   ],
+   "sources": [
+    "M78",
+    "M79"
+   ]
+  },
+  "geniohyoid": {
+   "summary": "A narrow muscle in the floor of the mouth, side by side with its twin. It runs from the back of the chin to the hyoid bone and helps draw that bone, and the tongue with it, up and forward in swallowing.",
+   "facts": [
+    {
+     "label": "Also helps",
+     "value": "Pull the mandible down when the hyoid bone is held still",
+     "source": "M74"
+    },
+    {
+     "label": "Starts at",
+     "value": "Back of the chin, on the inner side of the mandible",
+     "source": "M74"
+    },
+    {
+     "label": "Ends at",
+     "value": "Front of the hyoid bone",
+     "source": "M74"
+    },
+    {
+     "label": "Nerve",
+     "value": "First cervical nerve, whose fibers travel with the hypoglossal nerve",
+     "source": "M101"
+    }
+   ],
+   "sources": [
+    "M74",
+    "M81"
+   ]
+  },
+  "mylohyoid": {
+   "summary": "A flat sheet that runs in from the mandible and meets its twin in the middle. Together they are the floor of the mouth, and you use them to swallow and to speak.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lifts the hyoid and floor of the mouth (elevation), pulls the mandible down (depression)",
+     "source": "M83"
+    },
+    {
+     "label": "Starts at",
+     "value": "Inner side of the mandible, from the chin to the last molar",
+     "source": "M101"
+    },
+    {
+     "label": "Ends at",
+     "value": "Hyoid bone, and a seam that runs from the chin to it",
+     "source": "M74"
+    },
+    {
+     "label": "Nerve",
+     "value": "Mylohyoid nerve, from the mandibular division of the trigeminal nerve",
+     "source": "M83"
+    },
+    {
+     "label": "Name",
+     "value": "The first part, mylo, comes from the Greek for molar teeth",
+     "source": "M83"
+    }
+   ],
+   "sources": [
+    "M74",
+    "M83"
+   ]
+  },
+  "suboccipital-muscles": {
+   "summary": "Four small muscles on each side, just below the back of the skull, that link it with the top two cervical vertebrae. They hold the head steady, tip it back and turn it.",
+   "facts": [
+    {
+     "label": "Parts",
+     "value": "Rectus capitis posterior major and minor, obliquus capitis superior and inferior",
+     "source": "M84"
+    },
+    {
+     "label": "Starts at",
+     "value": "First two cervical vertebrae, the atlas and the axis",
+     "source": "M25"
+    },
+    {
+     "label": "Ends at",
+     "value": "Occipital bone; the obliquus capitis inferior ends on the atlas instead",
+     "source": "M25"
+    },
+    {
+     "label": "Nerve",
+     "value": "Suboccipital nerve, the rear branch of the first cervical nerve",
+     "source": "M84"
+    },
+    {
+     "label": "Landmark",
+     "value": "Three of the four frame a triangle where surgeons find the vertebral artery",
+     "source": "M84"
+    }
+   ],
+   "sources": [
+    "M84",
+    "M25"
+   ]
+  },
+  "omohyoid": {
+   "summary": "A narrow muscle in two parts with a tendon between them. It runs forward from the scapula across the lower neck, then bends and climbs almost straight up to the hyoid bone.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Pulls the hyoid bone down (depression), back and to the side after a swallow",
+     "source": "M85"
+    },
+    {
+     "label": "Starts at",
+     "value": "Superior border of the scapula",
+     "source": "M85"
+    },
+    {
+     "label": "Ends at",
+     "value": "Lower edge of the hyoid bone",
+     "source": "M85"
+    },
+    {
+     "label": "Nerve",
+     "value": "Branches of the first three cervical nerves",
+     "source": "M85"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "A sling tied to the clavicle and first rib holds the bend in place",
+     "source": "M85"
+    }
+   ],
+   "sources": [
+    "M85"
+   ]
+  },
+  "scalenes": {
+   "summary": "Three deep muscles at the side of the neck that run from the cervical vertebrae to the top two ribs. They lift those ribs as you breathe in and bend the neck to the side.",
+   "facts": [
+    {
+     "label": "Parts",
+     "value": "Scalenus anterior, medius and posterior: front, middle and rear",
+     "source": "M86"
+    },
+    {
+     "label": "Starts at",
+     "value": "Transverse processes of the second to seventh cervical vertebrae",
+     "source": "M86"
+    },
+    {
+     "label": "Ends at",
+     "value": "First rib for the anterior and middle scalenes, second rib for the posterior",
+     "source": "M86"
+    },
+    {
+     "label": "Nerve",
+     "value": "Front branches of the third to eighth cervical nerves",
+     "source": "M106"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Nerve roots and an artery bound for the arm pass between the front and middle ones",
+     "source": "M88"
+    }
+   ],
+   "sources": [
+    "M86",
+    "M87"
+   ]
+  },
+  "sternocleidomastoid": {
+   "summary": "Slants across the side of the neck from the sternum and clavicle to the skull behind the ear. Working alone, it tilts the head to its own side and turns the face to the other.",
+   "facts": [
+    {
+     "label": "Both together",
+     "value": "Bend the neck forward, or lift the chest in a hard breath in",
+     "source": "M72"
+    },
+    {
+     "label": "Starts at",
+     "value": "Manubrium (upper part) of the sternum and the inner part of the clavicle",
+     "source": "M72"
+    },
+    {
+     "label": "Ends at",
+     "value": "Mastoid process and the occipital bone",
+     "source": "M72"
+    },
+    {
+     "label": "Nerve",
+     "value": "Accessory nerve (cranial nerve XI), with sensing fibers from the cervical plexus",
+     "source": "M89"
+    },
+    {
+     "label": "Landmark",
+     "value": "Divides the side of the neck into a front and a rear triangle",
+     "source": "M72"
+    }
+   ],
+   "sources": [
+    "M72",
+    "M73"
+   ]
+  },
+  "sternohyoid": {
+   "summary": "A slim strap on the front of the neck, running from the sternum and clavicle up to the hyoid bone. It draws the hyoid back down after a swallow has lifted it.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Back of the manubrium (upper part) of the sternum, and the inner end of the clavicle",
+     "source": "M85"
+    },
+    {
+     "label": "Ends at",
+     "value": "Lower edge of the hyoid bone",
+     "source": "M85"
+    },
+    {
+     "label": "Nerve",
+     "value": "Branches of the first three cervical nerves",
+     "source": "M85"
+    },
+    {
+     "label": "Name",
+     "value": "Joins the names of its two ends: the sternum and the hyoid",
+     "source": "M90"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "With its neighbors it shields the trachea, esophagus and thyroid gland",
+     "source": "M90"
+    }
+   ],
+   "sources": [
+    "M85"
+   ]
+  },
+  "sternothyroid": {
+   "summary": "Hidden behind the sternohyoid, it is broader but not as long. It runs from the sternum to the thyroid cartilage, which forms the Adam's apple, and pulls that cartilage down after a swallow.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Back of the sternum and the first costal cartilage",
+     "source": "M85"
+    },
+    {
+     "label": "Ends at",
+     "value": "Oblique line, on the side of the thyroid cartilage",
+     "source": "M85"
+    },
+    {
+     "label": "Nerve",
+     "value": "Branches of the first three cervical nerves",
+     "source": "M85"
+    },
+    {
+     "label": "Group",
+     "value": "One of four strap muscles, which help cover the front and sides of the thyroid gland",
+     "source": "M92"
+    }
+   ],
+   "sources": [
+    "M85",
+    "M91"
+   ]
+  },
+  "stylohyoid": {
+   "summary": "A slender muscle and, beside it, a fibrous cord. Both hang from the styloid process, a thin spike under the skull, and run to the hyoid bone, which the muscle draws up and back in swallowing.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Styloid process: the muscle near its base, the cord at its tip",
+     "source": "M74"
+    },
+    {
+     "label": "Ends at",
+     "value": "Hyoid bone: the muscle on its body, the cord on its lesser horn",
+     "source": "M74"
+    },
+    {
+     "label": "Nerve",
+     "value": "Facial nerve",
+     "source": "M74"
+    },
+    {
+     "label": "The cord",
+     "value": "Often turns partly to bone; in many animals it is a separate bone",
+     "source": "M74"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "The digastric's middle tendon pierces the muscle near its lower end",
+     "source": "M74"
+    }
+   ],
+   "sources": [
+    "M74",
+    "M93"
+   ]
+  },
+  "thyrohyoid": {
+   "summary": "Links the larynx to the hyoid bone just above it. When the hyoid rises in a swallow, this small muscle can pull the thyroid cartilage up after it.",
+   "facts": [
+    {
+     "label": "Also helps",
+     "value": "Draw the hyoid bone back down after the swallow",
+     "source": "M85"
+    },
+    {
+     "label": "Starts at",
+     "value": "Oblique line, on the side of the thyroid cartilage",
+     "source": "M85"
+    },
+    {
+     "label": "Ends at",
+     "value": "Lower edge of the greater horn of the hyoid bone",
+     "source": "M85"
+    },
+    {
+     "label": "Nerve",
+     "value": "Fibers of the first two cervical nerves that travel with the hypoglossal nerve",
+     "source": "M85"
+    },
+    {
+     "label": "Group",
+     "value": "One of the four strap muscles, in the deep layer with the sternothyroid",
+     "source": "M92"
+    }
+   ],
+   "sources": [
+    "M85"
+   ]
+  },
+  "larynx-muscles": {
+   "summary": "Small muscles that belong to the larynx alone, running from one of its cartilages to another. They move the vocal cords apart and together and stretch or slacken them, which controls the sound of the voice, and they help shield the airway in swallowing.",
+   "facts": [
+    {
+     "label": "Open",
+     "value": "Posterior cricoarytenoids swing the vocal cords apart",
+     "source": "M95"
+    },
+    {
+     "label": "Close",
+     "value": "Lateral cricoarytenoids and the arytenoid muscles bring the cords together",
+     "source": "M95"
+    },
+    {
+     "label": "Tighten",
+     "value": "Cricothyroids stretch the vocal cords",
+     "source": "M95"
+    },
+    {
+     "label": "Loosen",
+     "value": "Thyroarytenoids shorten and relax the vocal cords",
+     "source": "M95"
+    },
+    {
+     "label": "Nerve",
+     "value": "Recurrent laryngeal nerve; superior laryngeal nerve for the cricothyroids",
+     "source": "M94"
+    }
+   ],
+   "sources": [
+    "M94",
+    "M95"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "M1",
+   "title": "Anatomy, Head and Neck, Eye Extraocular Muscles (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30137849/",
+   "licence": "Copyright © 2022, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Shumway CL, Motlagh M, Wade M; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M2",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 1021 to 1024: Ocular muscles",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/1021/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M3",
+   "title": "Anatomy, Thorax, Pectoralis Major Major (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30252247/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Solari F, Burns B; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M4",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 436 to 439: Muscles of the front and side of the chest",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/436/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M5",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 417 to 418: Linea alba; nerves and actions of the belly muscles",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/417/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M6",
+   "title": "Laparotomy (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30247836/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Rajaretnam N, Okoye E, Burns B; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M7",
+   "title": "Anatomy, Abdomen and Pelvis: Pelvic Floor (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29489277/",
+   "licence": "Copyright © 2026, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bordoni B, Sugumar K, Leslie SW; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M8",
+   "title": "Anatomy, Abdomen and Pelvis: Levator Ani Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32310538/",
+   "licence": "Copyright © 2026, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Gowda SN, Omole AE, Bordoni B; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M9",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 422 to 424: Levator ani and coccygeus",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/422/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M10",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 425 to 426: External anal sphincter",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/425/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M11",
+   "title": "Anatomy, Abdomen and Pelvis, Perineal Body (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30726030/",
+   "licence": "Copyright © 2024, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bordoni B, Launico MV; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M12",
+   "title": "Anatomy, Abdomen and Pelvis, Pudendal Nerve (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32134612/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kinter KJ, Newton BW; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M13",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 403 to 404: Muscles of the thorax",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/403/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M14",
+   "title": "Muscles of the Trunk (SEER Training Modules)",
+   "url": "https://training.seer.cancer.gov/anatomy/muscular/groups/trunk.html",
+   "licence": "NCI text is free of copyright and may be reused with credit to the National Cancer Institute, unless otherwise indicated (www.cancer.gov/policies/copyright-reuse)",
+   "credit": "U.S. National Institutes of Health, National Cancer Institute",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M15",
+   "title": "Respiratory action of the intercostal muscles (Physiological Reviews, 2005, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15788709/",
+   "licence": "No licence stated in the PubMed record; used for facts only",
+   "credit": "De Troyer A, Kirkwood PA, Wilson TA; Physiological Reviews",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M16",
+   "title": "Anatomy, Thorax, Intercostal Nerves (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30855826/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Glenesk NL, Rahman S, Lopez PP; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M17",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 409 to 411: External oblique",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/409/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M18",
+   "title": "Anatomy, Thorax, Muscles (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30855905/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tang A, Bordoni B; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M19",
+   "title": "Anatomy, Thorax, Medial Pectoral Nerves (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32310519/",
+   "licence": "Copyright © 2026, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Maldonado KA, Launico MV; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M20",
+   "title": "Breast Lymphatics (Archived) (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31971733/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Rinaldi RM, Sapra A, Bellin LS; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M21",
+   "title": "Anatomy, Thorax, Serratus Anterior Muscles (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30285352/",
+   "licence": "Copyright © 2024, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Lung K, St Lucia K, Lui F; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M22",
+   "title": "Anatomy, Thorax, Long Thoracic Nerve (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30571017/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Lung K, Lui F; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M23",
+   "title": "Sternoclavicular Joint Injury (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29939671/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kiel J, Ponnarasu S, Kaiser K; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M24",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 407: Actions of the thorax muscles",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/407/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M25",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 400 to 402: Deep muscles of the back and suboccipital muscles",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/400/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M26",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 463 to 465: Little finger muscles, lumbricals and interossei",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/463/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M27",
+   "title": "Anatomy, Shoulder and Upper Limb, Hand Hypothenar Eminence (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31536229/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nguyen JD, Black AC, Duong H; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M28",
+   "title": "Hand Nerve Compression Syndromes (Archived) (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31613463/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sharrak S, Das JM; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M29",
+   "title": "Anatomy, Shoulder and Upper Limb, Deltoid Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30725741/",
+   "licence": "Copyright © 2024, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Elzanie A, Varacallo MA; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M30",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 439 to 442: Muscles of the shoulder",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/439/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M31",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 461 to 462: Thumb muscles of the palm",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/461/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M32",
+   "title": "Anatomy, Shoulder and Upper Limb, Hand Thenar Eminence (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35593840/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Luxenburg D, Rizzo MG; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M33",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 456 to 457: Transverse carpal ligament",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/456/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M34",
+   "title": "Anatomy, Shoulder and Upper Limb, Wrist Flexor Retinaculum (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31424782/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Deak N, Black AC, Bordoni B; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M35",
+   "title": "Anatomy, Shoulder and Upper Limb, Forearm Extensor Carpi Ulnaris Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30969582/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sawyer E, Sajjad H, Tadi P; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M36",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 451 to 456: Back of the forearm",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/451/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M37",
+   "title": "Radial Nerve Injury (Archived) (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30725989/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Gragossian A, Varacallo MA; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M38",
+   "title": "Anatomy, Shoulder and Upper Limb, Forearm Flexor Carpi Ulnaris Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30252307/",
+   "licence": "Copyright © 2024, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Lung BE, Siwiec RM; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M39",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 446 to 448: Front of the forearm, outer layer",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/446/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M40",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 448 to 451: Front of the forearm, deep layer",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/448/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M41",
+   "title": "Anatomy, Shoulder and Upper Limb, Pronator Teres (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35593871/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Luxenburg D, Rizzo MG; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M42",
+   "title": "Anatomy, Shoulder and Upper Limb, Hand Flexor Digitorum Superficialis Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30969545/",
+   "licence": "Copyright © 2022, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Okafor L, Varacallo MA; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M43",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 325: Membrane between the forearm bones",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/325/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M44",
+   "title": "Forearm Compartment Syndrome (Archived) (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32310590/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jimenez A, Marappa-Ganeshan R; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M45",
+   "title": "Anatomy, Shoulder and Upper Limb, Triceps Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30725681/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tiwana MS, Sinkler MA, Bordoni B; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M46",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 443 to 445: Muscles of the arm",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/443/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M47",
+   "title": "Anatomy, Shoulder and Upper Limb, Biceps Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30137823/",
+   "licence": "Copyright © 2024, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tiwana MS, Charlick M, Varacallo MA; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M48",
+   "title": "Anatomy, Shoulder and Upper Limb, Musculocutaneous Nerve (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30480938/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Desai SS, Arbor TC, Varacallo MA; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M49",
+   "title": "Anatomy, Shoulder and Upper Limb, Hand Adductor Pollicis (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30252315/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Acosta JR, Graefe SB, Varacallo MA; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M50",
+   "title": "Anatomy, Shoulder and Upper Limb, Hand Opponens Pollicis Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31536210/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nguyen JD, Duong H; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M51",
+   "title": "Anatomy, Shoulder and Upper Limb: Hand Anatomical Snuff Box (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29489241/",
+   "licence": "Copyright © 2025, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hallett Reid S, Jozsa F, Ashurst JV; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M52",
+   "title": "Anatomy, Shoulder and Upper Limb, Brachialis Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31869094/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Plantz MA, Bordoni B; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M53",
+   "title": "Anatomy, Shoulder and Upper Limb, Forearm Brachioradialis Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30252366/",
+   "licence": "Copyright © 2024, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Lung BE, Ekblad J, Bisogno M; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M54",
+   "title": "Muscle Groups (SEER Training Modules)",
+   "url": "https://training.seer.cancer.gov/anatomy/muscular/groups/",
+   "licence": "NCI text is free of copyright and may be reused with credit to the National Cancer Institute, unless otherwise indicated (www.cancer.gov/policies/copyright-reuse)",
+   "credit": "U.S. National Institutes of Health, National Cancer Institute",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M55",
+   "title": "Anatomy, Shoulder and Upper Limb, Forearm Extensor Carpi Radialis Brevis Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30969541/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Walkowski AD, Goldman EM; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M56",
+   "title": "Anatomy, Shoulder and Upper Limb, Hand Flexor Digitorum Profundus Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30252302/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Lung BE, Burns B; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M57",
+   "title": "Anatomy, Shoulder and Upper Limb, Hand Flexor Pollicis Longus Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30860725/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Benson DC, Miao KH, Varacallo MA; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M58",
+   "title": "Anatomy, Shoulder and Upper Limb, Forearm Anterior Interosseous Nerve (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30335313/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Wertheimer A, Kiel J; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M59",
+   "title": "Anatomy, Shoulder and Upper Limb, Infraspinatus Muscle (Archived) (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30020627/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Williams JM, Sinkler MA, Obremskey W; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M60",
+   "title": "Anatomy, Shoulder and Upper Limb, Subscapularis Muscle (Archived) (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30020716/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Aguirre K, Mudreac A, Kiel J; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M61",
+   "title": "Anatomy, Shoulder and Upper Limb, Arm Supraspinatus Muscle (Archived) (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30725887/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jeno SH, Munjal A, Schindler GS; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M62",
+   "title": "Anatomy, Shoulder and Upper Limb, Teres Major Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35593812/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Syros A, Rizzo MG; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M63",
+   "title": "Anatomy, Shoulder and Upper Limb, Teres Minor Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30020696/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Juneja P, Hubbard JB; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M64",
+   "title": "Anatomy, Shoulder and Upper Limb, Hand Dorsal Interossei Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30725607/",
+   "licence": "Copyright © 2025, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Valenzuela M, Bordoni B; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M65",
+   "title": "Anatomy, Shoulder and Upper Limb, Hand Lumbrical Muscles (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30521297/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Valenzuela M, Launico MV, Varacallo MA; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M66",
+   "title": "Anatomy, Shoulder and Upper Limb, Hand Palmar Interosseous Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30725850/",
+   "licence": "Copyright © 2025, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Valenzuela M, Bordoni B; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M67",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 432 to 435: Trapezius, rhomboids and levator scapulae",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/432/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M68",
+   "title": "Anatomy, Back, Trapezius (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30085536/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ourieff J, Scheckel B, Agarwal A; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M69",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 397 to 400: Splenius, erector spinae and semispinalis",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/397/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M70",
+   "title": "Anatomy, Head and Neck, Levator Scapulae Muscles (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31971759/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Henry JP, Munakomi S; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M71",
+   "title": "Anatomy, Back, Rhomboid Muscles (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30521277/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Farrell C, Kiel J; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M72",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 390 to 392: Sternocleidomastoid and digastric",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/390/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M73",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 1287: Surface anatomy of the head and neck, bones",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/1287/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M74",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 392 to 393: Muscles above the hyoid bone",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/392/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M75",
+   "title": "Anatomy, Head and Neck, Digastric Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31335072/",
+   "licence": "Copyright © 2024, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tranchito EN, Bordoni B; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M76",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 394 to 396: Muscles in front of the neck bones",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/394/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M77",
+   "title": "Anatomy, Head and Neck, Prevertebral Muscles (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32809404/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "McDavid LJ, Khan YS; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M78",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 388: Platysma",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/388/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M79",
+   "title": "Anatomy, Head and Neck, Platysma (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31424878/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hoerter JE, Patel BC; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M80",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 1289 to 1290: Surface anatomy of the neck muscles",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/1289/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M81",
+   "title": "Anatomy, Head and Neck, Sublingual Gland (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30571047/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Grewal JS, Bordoni B, Shah J, Ryan J; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M83",
+   "title": "Anatomy, Head and Neck, Mylohyoid Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31424877/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Toth J, Lappin SL; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M84",
+   "title": "Anatomy, Head and Neck, Suboccipital Muscles (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33620839/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "George T, Tadi P; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M85",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 393 to 394: Muscles below the hyoid bone",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/393/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M86",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 396: Scalene muscles",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/396/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M87",
+   "title": "Anatomy, Head and Neck, Scalenus Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30085600/",
+   "licence": "Copyright © 2025, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bordoni B, Jozsa F, Varacallo MA; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M88",
+   "title": "Anatomy, Head and Neck: Interscalene Triangle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31334942/",
+   "licence": "Copyright © 2026, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "La Rose J, Jozsa F; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M89",
+   "title": "Anatomy, Head and Neck: Sternocleidomastoid Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30422476/",
+   "licence": "Copyright © 2026, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bordoni B, Jozsa F, Varacallo MA; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M90",
+   "title": "Anatomy, Head and Neck, Sternohyoid Muscle (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31613473/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nguyen JD, Duong H; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M91",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 1073: Cartilages of the larynx",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/1073/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M92",
+   "title": "Anatomy, Head and Neck, Thyroid Muscles (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31082107/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mnatsakanian A, Al Khalili Y; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M93",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 145: Styloid process",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/145/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M94",
+   "title": "Anatomy, Head and Neck: Laryngeal Muscles (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31424849/",
+   "licence": "Copyright © 2024, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hoerter JE, Fakoya AO, Chandran SK; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M95",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 1081 to 1083: Muscles of the larynx",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/1081/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M96",
+   "title": "Anatomy, Head and Neck, Eye Extraocular Muscles (StatPearls, full chapter)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519565/",
+   "licence": "Copyright © 2022, StatPearls Publishing LLC. CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Shumway CL, Motlagh M, Wade M; StatPearls Publishing; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M97",
+   "title": "Anatomy, Thorax, Pectoralis Major Major (StatPearls, full chapter)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK525991/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Solari F, Burns B; StatPearls Publishing; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M98",
+   "title": "Anatomy, Abdomen and Pelvis, Perineal Body (StatPearls, full chapter)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537345/",
+   "licence": "Copyright © 2024, StatPearls Publishing LLC. CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bordoni B, Launico MV; StatPearls Publishing; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M99",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 202: Shoulder blade, the side facing the ribs",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/202/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M100",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 207: Coracoid process of the shoulder blade",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/207/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\" (collections.nlm.nih.gov/catalog/nlm:nlmuid-101532328-bk); the scan's page at the Internet Archive states no licence",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M101",
+   "title": "Anatomy, Head and Neck: Suprahyoid Muscle (StatPearls, full chapter)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546710/",
+   "licence": "Copyright © 2025, StatPearls Publishing LLC. CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Khan YS, Fakoya AO, Bordoni B; StatPearls Publishing; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M102",
+   "title": "Anatomy, Shoulder and Upper Limb, Biceps Muscle (StatPearls, full chapter)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519538/",
+   "licence": "Copyright © 2024, StatPearls Publishing LLC. CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tiwana MS, Charlick M, Varacallo MA; StatPearls Publishing; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M103",
+   "title": "Axillary Nerve Injury (StatPearls, abstract on PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30969717/",
+   "licence": "Copyright © 2026, StatPearls Publishing LLC. The full chapter states CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tessler J, Singh S, Talati R; StatPearls Publishing",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M104",
+   "title": "Anatomy, Shoulder and Upper Limb, Hand Palmar Interosseous Muscle (StatPearls, full chapter)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537165/",
+   "licence": "Copyright © 2025, StatPearls Publishing LLC. CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Valenzuela M, Bordoni B; StatPearls Publishing; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M105",
+   "title": "Anatomy, Back, Extrinsic Muscles (StatPearls, full chapter)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537216/",
+   "licence": "Copyright © 2024, StatPearls Publishing LLC. CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mitchell B, Imonugo O, Tripp JE; StatPearls Publishing; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M106",
+   "title": "Anatomy, Head and Neck, Scalenus Muscle (StatPearls, full chapter)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519058/",
+   "licence": "Copyright © 2025, StatPearls Publishing LLC. CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bordoni B, Jozsa F, Varacallo MA; StatPearls Publishing; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M107",
+   "title": "Anatomy, Thorax, Muscles (StatPearls, full chapter)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538321/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tang A, Bordoni B; StatPearls Publishing; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "M108",
+   "title": "Assessment of normal anal sphincter anatomy using transanal ultrasonography in healthy Korean volunteers: a retrospective observational study (Journal of Yeungnam medical science, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9273142/",
+   "licence": "CC BY-NC; read for facts only",
+   "credit": "Shon D, Kim S, Kang SI",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "M109",
+   "title": "Anatomy, Head and Neck, Orbit (StatPearls, full chapter)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539843/",
+   "licence": "Copyright © 2023, StatPearls Publishing LLC. CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Luibil N, Lopez MJ, Patel BC; StatPearls Publishing; read through Europe PMC",
+   "accessed": "2026-12-29"
+  }
+ ]
+}

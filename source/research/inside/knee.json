@@ -1,0 +1,1493 @@
+{
+ "parts": {
+  "femur": {
+   "summary": "Ends in two rounded knobs, the medial and lateral condyles, that rest on the tibia. A groove in front guides the patella, and the deep notch between the condyles holds both cruciate ligaments.",
+   "facts": [
+    {
+     "label": "In the notch",
+     "value": "Anterior cruciate on its lateral wall, posterior cruciate on its medial wall",
+     "source": "KN1"
+    },
+    {
+     "label": "Groove in front",
+     "value": "Its lateral lip is broader, stands out more and reaches higher than the medial one",
+     "source": "KN1"
+    },
+    {
+     "label": "On its sides",
+     "value": "Two bumps, the epicondyles, where the collateral ligaments attach",
+     "source": "KN1"
+    },
+    {
+     "label": "Growth",
+     "value": "About 70 percent of what the femur grows from age 7 on is added at this end",
+     "source": "KN2"
+    }
+   ],
+   "sources": [
+    "KN1"
+   ]
+  },
+  "tibia": {
+   "summary": "Two shallow fields on top, the tibial plateau, carry the femur. The ridge between them, the intercondylar eminence, has the cruciate ligaments and menisci anchored in front of it and behind it.",
+   "facts": [
+    {
+     "label": "Medial field",
+     "value": "Oval and slightly hollow",
+     "source": "KN3"
+    },
+    {
+     "label": "Lateral field",
+     "value": "Nearly round; hollow from side to side, slightly domed from front to back",
+     "source": "KN3"
+    },
+    {
+     "label": "Tuberosity",
+     "value": "The bump in front, where the patellar ligament ends",
+     "source": "KN3"
+    },
+    {
+     "label": "Load",
+     "value": "Peaks near 2.6 times body weight in walking, 3.5 going downstairs (5 artificial knees)",
+     "source": "KN4"
+    },
+    {
+     "label": "Growth",
+     "value": "About 57 percent of what the tibia grows from age 7 on is added at this end",
+     "source": "KN2"
+    }
+   ],
+   "sources": [
+    "KN3"
+   ]
+  },
+  "fibula": {
+   "summary": "Its head sits below the level of the joint, against the back of the lateral side of the tibia, and takes no part in the joint. What it gives the knee is an anchor for a ligament and a tendon.",
+   "facts": [
+    {
+     "label": "Holds",
+     "value": "The fibular collateral ligament and the tendon of biceps femoris",
+     "source": "KN5"
+    },
+    {
+     "label": "Meets",
+     "value": "A flat, nearly round facet at the back of the lateral condyle of the tibia",
+     "source": "KN3"
+    },
+    {
+     "label": "Pointed tip",
+     "value": "The apex, or styloid process, rises from the back of the head",
+     "source": "KN5"
+    },
+    {
+     "label": "Load",
+     "value": "About 7 percent of what the two bones carried, in tests on 10 legs",
+     "source": "KN6"
+    }
+   ],
+   "sources": [
+    "KN5"
+   ]
+  },
+  "patella": {
+   "summary": "Spongy bone in a thin hard shell. Fibers of the quadriceps tendon run over its rough front, while a ridge on its smooth back fits the groove of the femur.",
+   "facts": [
+    {
+     "label": "Back",
+     "value": "Two facets beside the ridge; the lateral one is broader and deeper",
+     "source": "KN7"
+    },
+    {
+     "label": "Contact",
+     "value": "As the knee straightens, it shifts from the upper facets to the lower ones",
+     "source": "KN8"
+    },
+    {
+     "label": "Load",
+     "value": "Up to about 7 times body weight presses it on the femur in a deep knee bend",
+     "source": "KN9"
+    },
+    {
+     "label": "Front",
+     "value": "Pierced by small holes for blood vessels",
+     "source": "KN7"
+    }
+   ],
+   "sources": [
+    "KN7",
+    "KN8"
+   ]
+  },
+  "femoral-cartilage": {
+   "summary": "One smooth sheet that lines the groove for the patella and wraps under and behind both condyles. In a study of 2,481 healthy knees it was thicker than the cartilage facing it on the tibia.",
+   "facts": [
+    {
+     "label": "In front",
+     "value": "About 2.1 mm (0.08 in) thick, averaged over 2,481 knees",
+     "source": "KN10"
+    },
+    {
+     "label": "Under load",
+     "value": "About 1.8 mm (0.07 in) where the condyles bear weight",
+     "source": "KN10"
+    },
+    {
+     "label": "At the back",
+     "value": "About 1.6 mm (0.06 in)",
+     "source": "KN10"
+    },
+    {
+     "label": "Vessels, nerves",
+     "value": "None; its cells are fed by fluid from the joint",
+     "source": "KN11"
+    }
+   ],
+   "sources": [
+    "KN1",
+    "KN10"
+   ]
+  },
+  "medial-tibial-cartilage": {
+   "summary": "Covers an oval, slightly hollow field. The condyle of the femur rests on the cartilage directly in the middle, while the medial meniscus slips between the two around the edge.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "About 1.6 mm (0.06 in) in the middle, 1.4 to 1.5 mm in front and behind",
+     "source": "KN10"
+    },
+    {
+     "label": "Meniscus",
+     "value": "Covers about 60 percent of this field",
+     "source": "KN12"
+    },
+    {
+     "label": "With age",
+     "value": "In front the same at all ages; middle and back thinner in older people (ages 15 to 64)",
+     "source": "KN10"
+    }
+   ],
+   "sources": [
+    "KN3"
+   ]
+  },
+  "lateral-tibial-cartilage": {
+   "summary": "Covers a nearly round field that is hollow from side to side but slightly domed from front to back. The femur rests directly on the middle of it; the lateral meniscus lies over the edge.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "About 1.7 mm (0.07 in) in the middle, 1.5 in front and 1.4 behind",
+     "source": "KN10"
+    },
+    {
+     "label": "Meniscus",
+     "value": "Covers about 80 percent of this field",
+     "source": "KN12"
+    },
+    {
+     "label": "At the back",
+     "value": "Runs a short way down over the rear edge of the tibia",
+     "source": "KN3"
+    }
+   ],
+   "sources": [
+    "KN3"
+   ]
+  },
+  "patellar-cartilage": {
+   "summary": "The thickest cartilage in the knee. It covers the oval on the back of the patella, with an upright ridge that slides in the groove of the femur and a facet on each side.",
+   "facts": [
+    {
+     "label": "Mean thickness",
+     "value": "2.8 mm (0.11 in) in 27 healthy men",
+     "source": "KN13"
+    },
+    {
+     "label": "Thickest spot",
+     "value": "5.7 mm (0.22 in), the average of the same 27 men",
+     "source": "KN13"
+    },
+    {
+     "label": "Facets",
+     "value": "Two; the lateral one is broader and deeper",
+     "source": "KN7"
+    },
+    {
+     "label": "Lower down",
+     "value": "The tip of the patella is bare of it; the patellar ligament attaches there",
+     "source": "KN7"
+    }
+   ],
+   "sources": [
+    "KN13",
+    "KN7"
+   ]
+  },
+  "medial-meniscus": {
+   "summary": "An open C, broader behind than in front, that deepens the shallow field on the tibia. It is tied to the tibial collateral ligament, which leaves it less room to move than the lateral meniscus.",
+   "facts": [
+    {
+     "label": "Outer rim",
+     "value": "Vessels reach only the outer 10 to 30 percent",
+     "source": "KN12"
+    },
+    {
+     "label": "Inner part",
+     "value": "No vessels; it lives on what seeps in from the joint fluid",
+     "source": "KN12"
+    },
+    {
+     "label": "Healing",
+     "value": "Likeliest for tears in the rim, where blood arrives",
+     "source": "KN16"
+    },
+    {
+     "label": "Slides",
+     "value": "About 5 mm (0.2 in) as the knee bends, in tests on 5 knees",
+     "source": "KN12"
+    },
+    {
+     "label": "How it carries",
+     "value": "Fibers along the C turn the downward push into a pull around the rim",
+     "source": "KN12"
+    }
+   ],
+   "sources": [
+    "KN14",
+    "KN15"
+   ]
+  },
+  "lateral-meniscus": {
+   "summary": "Almost a closed ring. It is not attached to the fibular collateral ligament, and near the popliteus tendon it is free of the capsule too, so it moves more than the medial meniscus and tears less often.",
+   "facts": [
+    {
+     "label": "Slides",
+     "value": "About 11 mm (0.4 in) as the knee bends, in tests on 5 knees",
+     "source": "KN12"
+    },
+    {
+     "label": "Outer rim",
+     "value": "Vessels reach the outer 10 to 25 percent",
+     "source": "KN12"
+    },
+    {
+     "label": "Bare spot",
+     "value": "No vessels enter it beside the popliteus tendon",
+     "source": "KN18"
+    },
+    {
+     "label": "Groove",
+     "value": "The popliteus tendon marks its outer edge",
+     "source": "KN14"
+    },
+    {
+     "label": "Tied to",
+     "value": "The femur, by the meniscofemoral ligaments at its back end",
+     "source": "KN12"
+    }
+   ],
+   "sources": [
+    "KN14",
+    "KN17"
+   ]
+  },
+  "transverse-ligament": {
+   "summary": "A slim cord that links the front ends of the two menisci. It can be thick or thin, and some knees do without it.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 35 mm (1.4 in), the average in 112 knees",
+     "source": "KN19"
+    },
+    {
+     "label": "How common",
+     "value": "Found in 34 to 94 percent of people, depending on the study",
+     "source": "KN19"
+    },
+    {
+     "label": "Nerves",
+     "value": "Many throughout; it may matter more for sensing than for holding",
+     "source": "KN20"
+    },
+    {
+     "label": "Also called",
+     "value": "Anterior intermeniscal ligament",
+     "source": "KN19"
+    }
+   ],
+   "sources": [
+    "KN14",
+    "KN19"
+   ]
+  },
+  "meniscofemoral-ligament": {
+   "summary": "Leaves the back end of the lateral meniscus and climbs behind the posterior cruciate ligament to the medial condyle of the femur. It steadies the meniscus. Not everyone has it.",
+   "facts": [
+    {
+     "label": "Also called",
+     "value": "Ligament of Wrisberg",
+     "source": "KN22"
+    },
+    {
+     "label": "How common",
+     "value": "Present in about 70 percent of legs, from 46 studies of 4,910 legs",
+     "source": "KN21"
+    },
+    {
+     "label": "Length",
+     "value": "About 28 mm (1.1 in), and 2.3 mm (0.09 in) thick",
+     "source": "KN21"
+    },
+    {
+     "label": "Holds against",
+     "value": "The tibia sliding back or twisting, together with the posterior cruciate",
+     "source": "KN22"
+    },
+    {
+     "label": "Its partner",
+     "value": "An anterior one; over 90 percent of knees have at least one of the two",
+     "source": "KN22"
+    }
+   ],
+   "sources": [
+    "KN21",
+    "KN14"
+   ]
+  },
+  "anterior-cruciate": {
+   "summary": "Runs from the front of the tibial plateau up, back and sideways to the lateral condyle of the femur. It is the main check on the tibia sliding forward, and it also limits twisting.",
+   "facts": [
+    {
+     "label": "Without it",
+     "value": "A test pull slides the tibia 10 to 15 mm forward; with the ligament, up to about 6",
+     "source": "KN24"
+    },
+    {
+     "label": "Two bundles",
+     "value": "One does more when the knee is bent, the other when it is nearly straight",
+     "source": "KN24"
+    },
+    {
+     "label": "Length",
+     "value": "32 to 33 mm (1.3 in) with the knee straight",
+     "source": "KN24"
+    },
+    {
+     "label": "Narrowest part",
+     "value": "Near the femur; it spreads out where it meets the tibia",
+     "source": "KN24"
+    },
+    {
+     "label": "Blood",
+     "value": "Mainly from the middle genicular artery, a branch of the popliteal artery",
+     "source": "KN24"
+    }
+   ],
+   "sources": [
+    "KN23",
+    "KN24"
+   ]
+  },
+  "posterior-cruciate": {
+   "summary": "The strongest ligament of the knee. From the back of the tibia it climbs forward to the medial condyle of the femur, crossing behind the anterior one, and it keeps the tibia from sliding back.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "36 to 38 mm (1.4 to 1.5 in) on average",
+     "source": "KN22"
+    },
+    {
+     "label": "Cross section",
+     "value": "About 40 to 60 square mm at the middle",
+     "source": "KN22"
+    },
+    {
+     "label": "Two bundles",
+     "value": "A larger and a smaller one; neither does the main work alone at any angle",
+     "source": "KN22"
+    },
+    {
+     "label": "Position",
+     "value": "Inside the capsule, but outside the space that holds the joint fluid",
+     "source": "KN25"
+    }
+   ],
+   "sources": [
+    "KN25",
+    "KN23"
+   ]
+  },
+  "tibial-collateral": {
+   "summary": "A flat band on the medial side in two layers. The long surface layer runs well down the tibia; the short deep layer is a thickening of the capsule, tied to the medial meniscus.",
+   "facts": [
+    {
+     "label": "Holds against",
+     "value": "The knee buckling inward, at every angle of bending",
+     "source": "KN26"
+    },
+    {
+     "label": "Long part",
+     "value": "95 mm (3.7 in) on average in 8 knees; it ends 61 mm below the joint",
+     "source": "KN27"
+    },
+    {
+     "label": "Deep part",
+     "value": "About 22 mm (0.9 in) wide; one piece above the meniscus, one below",
+     "source": "KN26"
+    },
+    {
+     "label": "Deep part resists",
+     "value": "The tibia turning outward",
+     "source": "KN26"
+    },
+    {
+     "label": "Crossed by",
+     "value": "Tendons of sartorius, gracilis and semitendinosus, over a small fluid sac",
+     "source": "KN23"
+    }
+   ],
+   "sources": [
+    "KN26",
+    "KN23"
+   ]
+  },
+  "fibular-collateral": {
+   "summary": "A round cord on the lateral side that stands clear of the lateral meniscus. The popliteus tendon passes beneath it, and near the fibula it splits the tendon of biceps femoris in two.",
+   "facts": [
+    {
+     "label": "Holds against",
+     "value": "The knee bowing outward, at every angle of bending",
+     "source": "KN28"
+    },
+    {
+     "label": "Also resists",
+     "value": "The tibia turning outward, when the knee is straight or slightly bent",
+     "source": "KN28"
+    },
+    {
+     "label": "Size",
+     "value": "4 to 5 mm wide and 2 to 3 mm thick",
+     "source": "KN28"
+    },
+    {
+     "label": "Nerve",
+     "value": "Common fibular nerve",
+     "source": "KN28"
+    }
+   ],
+   "sources": [
+    "KN23"
+   ]
+  },
+  "quadriceps-tendon": {
+   "summary": "Here the four heads of the quadriceps come together and take hold of the upper edge of the patella. Some fibers run on over the front of the bone into the patellar ligament.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "83 mm (3.3 in) on average, from 63 to 108 mm in 10 knees",
+     "source": "KN31"
+    },
+    {
+     "label": "Shape",
+     "value": "Widest at the patella, narrower toward the thigh",
+     "source": "KN31"
+    },
+    {
+     "label": "Layers",
+     "value": "Books show three; only 3 of 20 dissected legs had that pattern",
+     "source": "KN32"
+    },
+    {
+     "label": "Longer in",
+     "value": "Taller people",
+     "source": "KN31"
+    }
+   ],
+   "sources": [
+    "KN29",
+    "KN30"
+   ]
+  },
+  "patellar-ligament": {
+   "summary": "The last link of the strap that straightens the knee, a flat band of fibers from the tip of the patella to the tuberosity of the tibia. A pad of fat and a small fluid sac lie behind it.",
+   "facts": [
+    {
+     "label": "Width",
+     "value": "About 36 mm (1.4 in) at the top, 26 mm (1.0 in) at the bottom",
+     "source": "KN33"
+    },
+    {
+     "label": "Thickness",
+     "value": "About 6 mm (0.2 in), measured in 50 legs of men",
+     "source": "KN33"
+    },
+    {
+     "label": "Blood",
+     "value": "Best in the middle, sparser at both ends, where it most often tears",
+     "source": "KN9"
+    },
+    {
+     "label": "Behind it",
+     "value": "The infrapatellar fat pad and, lower down, a bursa",
+     "source": "KN30"
+    }
+   ],
+   "sources": [
+    "KN30"
+   ]
+  },
+  "patellar-retinacula": {
+   "summary": "Two sheets that run down from the sides of the quadriceps tendon, past the patella, to the tibia, merging with the capsule. If the tendon or the patellar ligament tears, they can still pass on part of the pull that straightens the knee.",
+   "facts": [
+    {
+     "label": "Made by",
+     "value": "Vastus medialis on the medial side, vastus lateralis on the lateral side",
+     "source": "KN29"
+    },
+    {
+     "label": "Joined by",
+     "value": "Fibers of the fascia lata and its iliotibial band",
+     "source": "KN30"
+    },
+    {
+     "label": "Medial side",
+     "value": "A band just under this sheet gives 53 to 80 percent of the hold on that side",
+     "source": "KN34"
+    },
+    {
+     "label": "Ends at",
+     "value": "The tibia, on both sides of its tuberosity",
+     "source": "KN30"
+    }
+   ],
+   "sources": [
+    "KN30",
+    "KN29",
+    "KN9"
+   ]
+  },
+  "popliteus-tendon": {
+   "summary": "Starts in a pit on the lateral condyle of the femur, dives under the fibular collateral ligament and slides along a groove in the lateral meniscus. Then it leaves the joint and becomes muscle behind the tibia.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "55 mm (2.2 in) on average",
+     "source": "KN28"
+    },
+    {
+     "label": "Track",
+     "value": "Two grooves on the femur: one for the bent knee, one for the straight knee",
+     "source": "KN1"
+    },
+    {
+     "label": "Passes",
+     "value": "Between the lateral meniscus and the fibular collateral ligament",
+     "source": "KN36"
+    },
+    {
+     "label": "Holds against",
+     "value": "The tibia turning outward, together with its neighbors",
+     "source": "KN37"
+    },
+    {
+     "label": "Now and then",
+     "value": "A small bone, the cyamella, sits inside it",
+     "source": "KN36"
+    }
+   ],
+   "sources": [
+    "KN1",
+    "KN23",
+    "KN14",
+    "KN35",
+    "KN36"
+   ]
+  },
+  "fibrous-capsule": {
+   "summary": "A thin, tough sleeve around the joint. Tendons and bands that merge with it brace nearly all of it. Under the quadriceps tendon it is missing, and there only the synovial membrane closes the joint.",
+   "facts": [
+    {
+     "label": "Holds against",
+     "value": "The knee straightening too far; its back, bands included, gave 55 percent of the hold",
+     "source": "KN38"
+    },
+    {
+     "label": "Braced by",
+     "value": "The fascia lata and the tendons around the knee",
+     "source": "KN30"
+    },
+    {
+     "label": "Holds",
+     "value": "The outer rims of both menisci, tying them to the edge of the tibia",
+     "source": "KN14"
+    },
+    {
+     "label": "Gap",
+     "value": "On the lateral side, where the popliteus tendon leaves the joint",
+     "source": "KN35"
+    }
+   ],
+   "sources": [
+    "KN30"
+   ]
+  },
+  "oblique-popliteal-ligament": {
+   "summary": "The largest ligament at the back of the knee. It branches off the tendon of semimembranosus and slants up and sideways across the capsule to the lateral condyle of the femur.",
+   "facts": [
+    {
+     "label": "Holds against",
+     "value": "The knee straightening too far; it gave about 8 percent of the resistance in tests",
+     "source": "KN38"
+    },
+    {
+     "label": "Length",
+     "value": "About 44 mm (1.7 in) in dissected knees, 58 mm (2.3 in) on MRI of young adults",
+     "source": "KN39"
+    },
+    {
+     "label": "Shape",
+     "value": "In 70 percent of dissections, two bands with small vessels and nerves between",
+     "source": "KN39"
+    },
+    {
+     "label": "Lying on it",
+     "value": "The popliteal artery",
+     "source": "KN30"
+    }
+   ],
+   "sources": [
+    "KN39",
+    "KN30"
+   ]
+  },
+  "synovial-membrane": {
+   "summary": "A thin lining that makes the slippery fluid of the joint. No other joint has a larger one. Above the patella it rises as a pouch, the suprapatellar bursa, between the quadriceps tendon and the femur.",
+   "facts": [
+    {
+     "label": "Surface",
+     "value": "A layer of cells only one or two deep, over loose tissue with vessels",
+     "source": "KN42"
+    },
+    {
+     "label": "Pouch",
+     "value": "Its walls start to fold double as the knee straightens past about 90 degrees (8 knees)",
+     "source": "KN43"
+    },
+    {
+     "label": "Held up by",
+     "value": "Articularis genus, a small muscle that ends in the pouch",
+     "source": "KN41"
+    },
+    {
+     "label": "Leaves out",
+     "value": "The cruciate ligaments; it passes in front of them",
+     "source": "KN41"
+    }
+   ],
+   "sources": [
+    "KN40",
+    "KN41",
+    "KN35"
+   ]
+  },
+  "fat-pad": {
+   "summary": "Soft fat behind the patellar ligament that takes up most of the front of the joint. It lies inside the capsule but outside the synovial membrane, which covers its back.",
+   "facts": [
+    {
+     "label": "Volume",
+     "value": "About 18 to 24 ml (0.6 to 0.8 fl oz), depending on its shape, in 41 knees",
+     "source": "KN45"
+    },
+    {
+     "label": "Shape",
+     "value": "In 35 of those 41 knees a tongue ran up along the medial side of the patella",
+     "source": "KN45"
+    },
+    {
+     "label": "Nerves",
+     "value": "Rich in pain endings, so it can hurt a good deal",
+     "source": "KN44"
+    },
+    {
+     "label": "Tied to",
+     "value": "The notch of the femur, by a fold of synovial membrane",
+     "source": "KN41"
+    },
+    {
+     "label": "Also called",
+     "value": "Hoffa pad",
+     "source": "KN44"
+    }
+   ],
+   "sources": [
+    "KN44",
+    "KN41"
+   ]
+  },
+  "popliteal-artery": {
+   "summary": "Feeds the knee through side branches, then divides to supply the leg below. It runs deepest of the vessels and nerves here, close behind the bones, resting on the oblique popliteal ligament.",
+   "facts": [
+    {
+     "label": "Width",
+     "value": "About 7.3 mm (0.3 in) outside, 5.8 mm inside; 4,668 people aged 45 to 79",
+     "source": "KN48"
+    },
+    {
+     "label": "Behind the tibia",
+     "value": "By 9.5 mm (0.4 in) at the joint and 6.6 mm just below it, with the knee straight",
+     "source": "KN49"
+    },
+    {
+     "label": "At the joint",
+     "value": "Gives the middle genicular artery, which feeds the cruciate ligaments",
+     "source": "KN46"
+    },
+    {
+     "label": "Forks",
+     "value": "In the usual pattern in 89 percent of 1,242 legs",
+     "source": "KN46"
+    }
+   ],
+   "sources": [
+    "KN46",
+    "KN47",
+    "KN30"
+   ]
+  },
+  "popliteal-vein": {
+   "summary": "Lies just behind the popliteal artery and clings to it. On the way up it crosses over, from the medial side of the artery below the knee to the lateral side above.",
+   "facts": [
+    {
+     "label": "Order",
+     "value": "From the skin inward: tibial nerve, vein, artery",
+     "source": "KN51"
+    },
+    {
+     "label": "Drains",
+     "value": "Much of the leg",
+     "source": "KN52"
+    },
+    {
+     "label": "Pushed by",
+     "value": "Calf muscles, which squeeze the blood upward as they tighten",
+     "source": "KN52"
+    },
+    {
+     "label": "Variants",
+     "value": "Some people have two, or one that forms higher up",
+     "source": "KN52"
+    }
+   ],
+   "sources": [
+    "KN47",
+    "KN50"
+   ]
+  },
+  "tibial-nerve": {
+   "summary": "Runs straight down the middle of the hollow behind the knee, closer to the skin than the vein and the artery. On the way it sends branches into the joint and to the calf.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The sciatic nerve, which splits above the hollow of the knee",
+     "source": "KN51"
+    },
+    {
+     "label": "To the joint",
+     "value": "Usually three branches, which follow genicular arteries",
+     "source": "KN53"
+    },
+    {
+     "label": "Moves",
+     "value": "From here: gastrocnemius, plantaris, soleus and popliteus",
+     "source": "KN53"
+    },
+    {
+     "label": "Feels",
+     "value": "A branch from here helps serve the skin of the lateral back of the leg",
+     "source": "KN51"
+    }
+   ],
+   "sources": [
+    "KN51",
+    "KN53"
+   ]
+  },
+  "superficial-zone": {
+   "summary": "The gliding surface. Tightly packed collagen fibers lie flat along it and take up the stretch and the sideways drag of movement, which shields the zones below. The flattened cells here are the most crowded.",
+   "facts": [
+    {
+     "label": "Share",
+     "value": "10 to 20 percent of the thickness",
+     "source": "KN11"
+    },
+    {
+     "label": "Fibers",
+     "value": "Tightly packed; mainly collagen types II and IX",
+     "source": "KN11"
+    },
+    {
+     "label": "Water",
+     "value": "About 80 percent, the most of any zone",
+     "source": "KN11"
+    },
+    {
+     "label": "Touches",
+     "value": "The joint fluid, which brings food to the cells",
+     "source": "KN11"
+    }
+   ],
+   "sources": [
+    "KN11"
+   ]
+  },
+  "middle-zone": {
+   "summary": "Between the flat fibers above and the upright ones below, the collagen here runs at a slant. When the joint is pressed, this zone is the first to push back.",
+   "facts": [
+    {
+     "label": "Share",
+     "value": "40 to 60 percent of the cartilage, the largest zone",
+     "source": "KN11"
+    },
+    {
+     "label": "Fibers",
+     "value": "Thicker than in the superficial zone",
+     "source": "KN11"
+    },
+    {
+     "label": "Cells",
+     "value": "Round and sparse",
+     "source": "KN11"
+    }
+   ],
+   "sources": [
+    "KN11"
+   ]
+  },
+  "deep-zone": {
+   "summary": "Stands up to pressure better than any other zone. Its collagen fibers, the thickest in cartilage, rise at right angles to the surface, and the cells line up in columns between them.",
+   "facts": [
+    {
+     "label": "Share",
+     "value": "About 30 percent of the cartilage",
+     "source": "KN11"
+    },
+    {
+     "label": "Water",
+     "value": "About 65 percent, the least of the soft zones",
+     "source": "KN11"
+    },
+    {
+     "label": "Rich in",
+     "value": "Proteoglycans, large molecules that help it withstand pressure; no zone has more",
+     "source": "KN11"
+    }
+   ],
+   "sources": [
+    "KN11"
+   ]
+  },
+  "calcified-cartilage": {
+   "summary": "Cartilage hardened with mineral. It grips the upright fibers and locks into the bone below. The tidemark is the fine line where the soft cartilage ends and the hard layer begins.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "About 0.1 mm (0.004 in), from 0.01 to 0.28 mm in 40 human condyles",
+     "source": "KN54"
+    },
+    {
+     "label": "Tidemark",
+     "value": "About 3 to 15 thousandths of a millimeter thick, measured at the hip, not the knee",
+     "source": "KN55"
+    },
+    {
+     "label": "Cells",
+     "value": "Few and enlarged",
+     "source": "KN11"
+    },
+    {
+     "label": "Two faces",
+     "value": "Both are uneven and interlock with the layers they meet",
+     "source": "KN54"
+    }
+   ],
+   "sources": [
+    "KN11",
+    "KN54",
+    "KN55"
+   ]
+  },
+  "subchondral-bone": {
+   "summary": "The bed under the cartilage, a dense plate of bone with spongy bone below it. The plate takes the load passed down through the cartilage. In the tibia it is thickest near the middle of each joint surface.",
+   "facts": [
+    {
+     "label": "Plate, middle",
+     "value": "Up to 1.5 mm (0.06 in) or more, measured in the tibial plateau",
+     "source": "KN57"
+    },
+    {
+     "label": "Plate, edge",
+     "value": "0.1 to 0.3 mm (0.004 to 0.01 in), near the rim of the plateau",
+     "source": "KN57"
+    },
+    {
+     "label": "Channels",
+     "value": "Fine ones pierce the plate and reach into the calcified cartilage",
+     "source": "KN56"
+    },
+    {
+     "label": "Blood",
+     "value": "Its vessels stop short of the soft cartilage in adults",
+     "source": "KN11"
+    }
+   ],
+   "sources": [
+    "KN56",
+    "KN57",
+    "KN11"
+   ]
+  },
+  "chondrocytes": {
+   "summary": "The cells of cartilage, few and far apart. Each looks after the material right around it, stays put inside it and rarely touches another cell. With no blood vessels in the cartilage, they live on what seeps in from the joint fluid.",
+   "facts": [
+    {
+     "label": "Share",
+     "value": "About 1.7 percent of the volume of the cartilage",
+     "source": "KN58"
+    },
+    {
+     "label": "Number",
+     "value": "About 9,600 in a cubic millimeter",
+     "source": "KN58"
+    },
+    {
+     "label": "Size",
+     "value": "About 0.013 mm (0.0005 in) across",
+     "source": "KN58"
+    },
+    {
+     "label": "Shape",
+     "value": "Flat at the top, round in the middle, in columns lower down",
+     "source": "KN11"
+    },
+    {
+     "label": "Repair",
+     "value": "They seldom divide, one reason why injured cartilage heals poorly",
+     "source": "KN11"
+    }
+   ],
+   "sources": [
+    "KN11"
+   ]
+  },
+  "collagen-fibers": {
+   "summary": "The framework that holds cartilage together. Fibers rise from the calcified layer, lean over in the middle and run flat along the surface, like arches side by side.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "90 to 95 percent is type II collagen",
+     "source": "KN11"
+    },
+    {
+     "label": "Share",
+     "value": "All its collagen makes up about 60 percent of the weight of dried cartilage",
+     "source": "KN11"
+    },
+    {
+     "label": "Lasts",
+     "value": "Hardly replaced once growth is over, as carbon dating showed in 23 people",
+     "source": "KN60"
+    },
+    {
+     "label": "Arches",
+     "value": "Seen under the electron microscope in the knees of rabbits",
+     "source": "KN59"
+    }
+   ],
+   "sources": [
+    "KN11",
+    "KN59"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "KN1",
+   "title": "Gray's Anatomy, 1918 edition, pages 247 to 248: the lower end of the femur",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/247/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN2",
+   "title": "Longitudinal growth and growth-plate activity in the lower extremity (Clinical Orthopaedics and Related Research, 1992, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1735225/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Pritchett JW; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN3",
+   "title": "Gray's Anatomy, 1918 edition, pages 256 to 257: the upper end of the tibia",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/256/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN4",
+   "title": "Loading of the knee joint during activities of daily living measured in vivo in five subjects (Journal of Biomechanics, 2010, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20537336/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Kutzner I, Heinlein B, Graichen F, Bender A, Rohlmann A, Halder A, Beier A, Bergmann G; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN5",
+   "title": "Gray's Anatomy, 1918 edition, page 260: the upper end of the fibula",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/260/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN6",
+   "title": "Biomechanical study on the load-bearing characteristics of the fibula and the effects of fibular resection (Clinical Orthopaedics and Related Research, 1992, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1600659/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Goh JC, Mech AM, Lee EH, Ang EJ, Bayon P, Pho RW; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN7",
+   "title": "Gray's Anatomy, 1918 edition, pages 255 to 256: the patella",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/255/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN8",
+   "title": "Gray's Anatomy, 1918 edition, page 347: movements of the patella",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/347/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN9",
+   "title": "StatPearls: Patellar Tendon Rupture",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513275/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ahmed Mabrouk, Ryan M. Siwiec; StatPearls Publishing LLC, 2026; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN10",
+   "title": "Knee Cartilage Thickness Differs Alongside Ages: A 3-T Magnetic Resonance Research Upon 2,481 Subjects via Deep Learning (Frontiers in Medicine, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7900571/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "Liping Si, Kai Xuan, Jingyu Zhong and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN11",
+   "title": "The Basic Science of Articular Cartilage: Structure, Composition, and Function (Sports Health, 2009)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3445147/",
+   "licence": "© 2009 The Author(s), no reuse licence stated in the record; used for facts only, no text copied",
+   "credit": "Alice J. Sophia Fox, Asheesh Bedi, Scott A. Rodeo; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN12",
+   "title": "The Basic Science of Human Knee Menisci: Structure, Composition, and Function (Sports Health, 2012)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3435920/",
+   "licence": "© 2012 The Author(s), no reuse licence stated in the record; used for facts only, no text copied",
+   "credit": "Alice J. S. Fox, Asheesh Bedi, Scott A. Rodeo; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN13",
+   "title": "Interindividual variability and correlation among morphological parameters of knee joint cartilage plates: analysis with three-dimensional MR imaging (Osteoarthritis and Cartilage, 2001, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11237657/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Eckstein F, Winzheimer M, Hohe J, Englmeier KH, Reiser M; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN14",
+   "title": "Gray's Anatomy, 1918 edition, pages 342 to 343: the menisci and transverse ligament",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/343/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN15",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Medial Meniscus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537276/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Connor Farrell, Alan G. Shamrock, Asa C. Black, John Kiel; StatPearls Publishing LLC, 2023; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN16",
+   "title": "StatPearls: Knee Meniscal Tears",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK431067/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Marc A. Raj, Matthew A. Bubnis; StatPearls Publishing LLC, 2023; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN17",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Knee Lateral Meniscus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519494/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Chandler F. Cox, Asa C. Black, John B. Hubbard; StatPearls Publishing LLC, 2023; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN18",
+   "title": "Microvasculature of the human meniscus (American Journal of Sports Medicine, 1982, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7081532/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Arnoczky SP, Warren RF; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN19",
+   "title": "The Anterior Intermeniscal Ligament: A Comparative Study of Morphology in Male and Female Cadavers (Cureus, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12162425/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Nicholas A. Tchekryguin, M. Cord Neal, Ethan Blythe and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN20",
+   "title": "Function of the Anterior Intermeniscal Ligament (Journal of Knee Surgery, 2018, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28355680/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Guess TM, Razu SS, Kuroki K, Cook JL; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN21",
+   "title": "Clinical Anatomy of the Posterior Meniscofemoral Ligament of Wrisberg: An Original MRI Study, Meta-analysis, and Systematic Review (Orthopaedic Journal of Sports Medicine, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7903841/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Przemysław A. Pękala, Dominik P. Łazarz, Mateusz A. Rosa and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN22",
+   "title": "Evolving evidence in the treatment of primary and recurrent posterior cruciate ligament injuries, part 1: anatomy, biomechanics and diagnostics (Knee Surgery, Sports Traumatology, Arthroscopy, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7917041/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Philipp W. Winkler, Bálint Zsidai, Nyaluma N. Wagala and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN23",
+   "title": "Gray's Anatomy, 1918 edition, pages 341 to 342: the collateral and cruciate ligaments",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/341/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN24",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Knee Anterior Cruciate Ligament",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559233/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Young Hu, Raghavendra Marappa-Ganeshan; StatPearls Publishing LLC, 2026; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN25",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Knee Posterior Cruciate Ligament",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535416/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Chandler F. Cox, Steven B. Graefe, Asa C. Black, Bruno Bordoni; StatPearls Publishing LLC, 2023; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN26",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Knee Medial Collateral Ligament",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK507780/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ahmed Mabrouk, John B. Hubbard; StatPearls Publishing LLC, 2025; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN27",
+   "title": "The anatomy of the medial part of the knee (Journal of Bone and Joint Surgery, 2007, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17768198/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "LaPrade RF, Engebretsen AH, Ly TV, Johansen S, Wentorf FA, Engebretsen L; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN28",
+   "title": "StatPearls: Lateral Collateral Ligament Knee Injury",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560847/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Reed J. Yaras, Nicholas O'Neill, Ahmed Mabrouk, Amjad M. Yaish; StatPearls Publishing LLC, 2024; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN29",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Anterior Thigh Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538425/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ayesha Khan, Abdul Arain; StatPearls Publishing LLC, 2023; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN30",
+   "title": "Gray's Anatomy, 1918 edition, page 340: the capsule and front and back ligaments of the knee",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/340/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN31",
+   "title": "Anatomic Evaluation of the Quadriceps Tendon in Cadaveric Specimens: Application for Anterior Cruciate Ligament Reconstruction Graft Choice (Spartan Medical Research Journal, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7746052/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Nathan Krebs, Amjad Yaish, Nicholas O'Neill; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN32",
+   "title": "Clinical anatomy of the quadriceps femoris and extensor apparatus of the knee (Clinical Orthopaedics and Related Research, 2009, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19690926/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Waligora AC, Johanson NA, Hirsch BE; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN33",
+   "title": "Morphometric analysis of patella and patellar ligament: a cadaveric study to aid patellar tendon grafts (Surgical and Radiologic Anatomy, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8536615/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Ashwini Aithal Padur, Naveen Kumar, Melissa Glenda Lewis and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN34",
+   "title": "Anterior Attachments of the Medial Patellofemoral Ligament (Journal of Bone and Joint Surgery, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11949200/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jing Cheng, M. Adeel Alam Shah, Jia-Wei Wang and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN35",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Knee",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK500017/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Marco Gupton, Onyebuchi Imonugo, Asa C. Black, Marjorie V. Launico, Robert R. Terreberry; StatPearls Publishing LLC, 2023; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN36",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Popliteus Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526084/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Scott Hyland, Matthew A. Varacallo; StatPearls Publishing LLC, 2023; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN37",
+   "title": "The role of the popliteofibular ligament and the tendon of popliteus in providing stability in the human knee (Journal of Bone and Joint Surgery, British volume, 2003, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12678372/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Pasque C, Noyes FR, Gibbons M, Levy M, Grood E; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN38",
+   "title": "Functional Interaction of the Cruciate Ligaments, Posteromedial and Posterolateral Capsule, Oblique Popliteal Ligament, and Other Structures in Preventing Abnormal Knee Hyperextension (American Journal of Sports Medicine, 2023, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36815786/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Noyes FR, Clark O, Nolan J, Johnson DJ; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN39",
+   "title": "The oblique popliteal ligament: an anatomic and MRI investigation (Surgical and Radiologic Anatomy, 2017, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28324130/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Hedderwick M, Stringer MD, McRedmond L, Meikle GR, Woodley SJ; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN40",
+   "title": "SEER Training Modules: Articulations",
+   "url": "https://training.seer.cancer.gov/anatomy/skeletal/articulations.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN41",
+   "title": "Gray's Anatomy, 1918 edition, page 344: the synovial membrane of the knee",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/344/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN42",
+   "title": "The Normal Synovium (Open Rheumatology Journal, 2011)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3263506/",
+   "licence": "CC BY-NC 3.0; used for facts only, no text copied",
+   "credit": "Malcolm D. Smith; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN43",
+   "title": "Dynamics of the suprapatellar bursa during knee joint extension (Surgical and Radiologic Anatomy, 2024, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38856943/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Edama M, Tanaka Y, Shirai T, Takano Y and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN44",
+   "title": "StatPearls: Hoffa Pad Impingement Syndrome",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK589637/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Matthew DuBose, Muhammad Taqi; StatPearls Publishing LLC, 2023; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN45",
+   "title": "Morphological characteristics of the infrapatellar fat pad (Scientific Reports, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9142527/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Mutsuaki Edama, Tomofumi Otsuki, Hirotake Yokota and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN46",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Popliteal Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537125/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Zach Bowers, Ali Nassereddin, Margaret A. Sinkler, Bruno Bordoni; StatPearls Publishing LLC, 2023; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN47",
+   "title": "Gray's Anatomy, 1918 edition, pages 632 to 633: the popliteal artery and its relations",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/632/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN48",
+   "title": "Atherosclerotic Burden and Remodeling Patterns of the Popliteal Artery as Detected in the Magnetic Resonance Imaging Osteoarthritis Initiative Data Set (Journal of the American Heart Association, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8483503/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Gador Canton, Daniel S. Hippe, Li Chen and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN49",
+   "title": "Magnetic resonance study on the anatomical relationship between the posterior proximal region of the tibia and the popliteal artery (Revista Brasileira de Ortopedia, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4563072/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Rogério Franco de Araujo Goes, Augusto Cardoso Filho and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN50",
+   "title": "Gray's Anatomy, 1918 edition, page 672: the popliteal vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/672/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN51",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Tibial Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537028/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sohil S. Desai, James La Rose; StatPearls Publishing LLC, 2026; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN52",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Popliteal Vein",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK541078/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ethan Sawyer, Margaret A. Sinkler, Prasanna Tadi; StatPearls Publishing LLC, 2023; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN53",
+   "title": "Gray's Anatomy, 1918 edition, pages 960 to 962: the tibial nerve",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/960/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN54",
+   "title": "Histomorphometric analysis of adult articular calcified cartilage zone (Journal of Structural Biology, 2009, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19723582/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Wang F, Ying Z, Duan X, Tan H and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN55",
+   "title": "Thickness determination of the tidemark of human articular cartilage using high-resolution micro-XRF imaging of zinc and lead (Osteoarthritis and Cartilage Open, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9718329/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "M. Rauwolf, A. Turyanskaya, P. Wobrauschek and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN56",
+   "title": "The basic science of the subchondral bone (Knee Surgery, Sports Traumatology, Arthroscopy, 2010, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20119671/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Madry H, van Dijk CN, Mueller-Gerbl M; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN57",
+   "title": "Quantitative morphology of the subchondral plate of the tibial plateau (Journal of Anatomy, 1994, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7559105/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Milz S, Putz R; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN58",
+   "title": "Quantitative structural organization of normal adult human articular cartilage (Osteoarthritis and Cartilage, 2002, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12127837/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Hunziker EB, Quinn TM, Häuselmann HJ; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN59",
+   "title": "A Review of the Collagen Orientation in the Articular Cartilage (Cartilage, 2021, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33525912/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Bloebaum RD, Wilson AS, Martin WN; read through Europe PMC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "KN60",
+   "title": "Radiocarbon dating reveals minimal collagen turnover in both healthy and osteoarthritic human cartilage (Science Translational Medicine, 2016, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27384346/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Heinemeier KM, Schjerling P, Heinemeier J and others; read through Europe PMC",
+   "accessed": "2026-12-28"
+  }
+ ]
+}

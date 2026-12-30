@@ -1,0 +1,2503 @@
+{
+ "parts": {
+  "gums": {
+   "summary": "Firm pink tissue that covers the tooth-bearing edge of both jaws and closes snugly around the neck of each tooth. It protects the teeth and is bound tightly to the bone beneath.",
+   "facts": [
+    {
+     "label": "Made of",
+     "value": "Tough connective tissue, about 60 percent of it collagen fibers",
+     "source": "O1"
+    },
+    {
+     "label": "Surface",
+     "value": "Faintly dimpled, like orange peel; the dimples appear at about age five",
+     "source": "O1"
+    },
+    {
+     "label": "Feeling",
+     "value": "Not very sensitive, although the surface is rich in blood vessels",
+     "source": "O2"
+    },
+    {
+     "label": "Nerve",
+     "value": "Branches of the trigeminal nerve",
+     "source": "O1"
+    }
+   ],
+   "sources": [
+    "O1",
+    "O2"
+   ]
+  },
+  "eye-socket-nerves": {
+   "summary": "Slender nerves that fan out behind and above the eyeball. Some bring in feeling from the eye, forehead and nose. Others move the eye, lift the upper lid, narrow the pupil and focus the lens.",
+   "facts": [
+    {
+     "label": "Feeling",
+     "value": "Lacrimal, frontal and nasociliary, the three branches of the ophthalmic nerve (V1)",
+     "source": "O3"
+    },
+    {
+     "label": "Movement",
+     "value": "Oculomotor and trochlear, which work five of the six muscles that turn the eye",
+     "source": "O4"
+    },
+    {
+     "label": "Sixth muscle",
+     "value": "Turns the eye outward; it has a nerve of its own, the abducens",
+     "source": "O4"
+    },
+    {
+     "label": "Relay point",
+     "value": "The ciliary ganglion, small as a pinhead, passes signals to the pupil and lens",
+     "source": "O5"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "No cranial nerve is smaller than the trochlear, and none runs farther inside the skull",
+     "source": "O6"
+    }
+   ],
+   "sources": [
+    "O3",
+    "O4"
+   ]
+  },
+  "eye": {
+   "summary": "A tough white coat gives the eyeball its shape. The colored iris adjusts the amount of light let in, and the clear lens behind it helps bring that light into focus at the back of the eye.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "About 24 mm across in a man, and slightly less from top to bottom",
+     "source": "O7"
+    },
+    {
+     "label": "White coat",
+     "value": "The sclera, about 1 mm thick at the back; it covers five sixths of the eyeball",
+     "source": "O8"
+    },
+    {
+     "label": "Eye color",
+     "value": "Set by how much dark pigment the iris holds and where it lies",
+     "source": "O9"
+    },
+    {
+     "label": "Lens",
+     "value": "Free of blood vessels, and firm by adulthood",
+     "source": "O10"
+    },
+    {
+     "label": "Not shown",
+     "value": "At the back, the retina, which senses light",
+     "source": "O11"
+    }
+   ],
+   "sources": [
+    "O11",
+    "O8",
+    "O10"
+   ]
+  },
+  "tear-gland": {
+   "summary": "An almond-sized gland above the outer corner of the eye makes the watery part of tears. Blinking spreads them, and small channels at the inner corner carry them away into the nose.",
+   "facts": [
+    {
+     "label": "Drain holes",
+     "value": "One near the inner end of each lid, 0.2 to 0.3 mm wide",
+     "source": "O12"
+    },
+    {
+     "label": "Tear sac",
+     "value": "Oval, 12 to 15 mm long, set in a deep groove of bone",
+     "source": "O13"
+    },
+    {
+     "label": "Last stretch",
+     "value": "The nasolacrimal duct, which runs through bone and opens low inside the nose",
+     "source": "O12"
+    },
+    {
+     "label": "Pump",
+     "value": "The muscle that shuts the eyelids also pumps tears along the ducts",
+     "source": "O14"
+    },
+    {
+     "label": "Protection",
+     "value": "Besides fluid, the gland releases antibodies",
+     "source": "O15"
+    }
+   ],
+   "sources": [
+    "O13",
+    "O15",
+    "O16"
+   ]
+  },
+  "optic-nerves": {
+   "summary": "Cables of nerve fibers that carry sight from the eyes to the brain. They meet below the brain, where about half the fibers cross over, so each side of the brain gets the opposite half of the view.",
+   "facts": [
+    {
+     "label": "Fibers",
+     "value": "About 1 million in each; averages in different studies run from 0.5 to 1.2 million",
+     "source": "O122"
+    },
+    {
+     "label": "At the crossing",
+     "value": "53 fibers change sides for every 47 that do not",
+     "source": "O18"
+    },
+    {
+     "label": "Name",
+     "value": "The crossing is called the chiasm, after chi, the Greek letter shaped like an X",
+     "source": "O18"
+    },
+    {
+     "label": "Ends at",
+     "value": "A relay station in the thalamus, deep in the brain",
+     "source": "O19"
+    },
+    {
+     "label": "Blind spot",
+     "value": "The place where the nerve leaves the eye has no light sensors",
+     "source": "O17"
+    }
+   ],
+   "sources": [
+    "O17",
+    "O18",
+    "O19"
+   ]
+  },
+  "cerebrum": {
+   "summary": "The biggest part of the brain: two wrinkled halves, parted by a deep cleft and joined by a bridge of fibers. It handles movement, touch, sight, hearing and language, and each half mostly serves the opposite side of the body.",
+   "facts": [
+    {
+     "label": "Lobes",
+     "value": "Five on each side: frontal, parietal, temporal, occipital and the hidden insula",
+     "source": "O20"
+    },
+    {
+     "label": "Outer layer",
+     "value": "The cortex, a folded sheet about 2 mm thick",
+     "source": "O21"
+    },
+    {
+     "label": "Why it is folded",
+     "value": "Folding packs a big brain into a skull that must be small enough for birth",
+     "source": "O22"
+    },
+    {
+     "label": "Moving and feeling",
+     "value": "On either side of the central sulcus, a groove: movement in front, touch behind",
+     "source": "O22"
+    },
+    {
+     "label": "Speech",
+     "value": "In most people its main area is in the left half",
+     "source": "O21"
+    }
+   ],
+   "sources": [
+    "O20",
+    "O21",
+    "O22"
+   ]
+  },
+  "brain-stem": {
+   "summary": "The stalk between the rest of the brain and the spinal cord. Breathing, heartbeat, blood pressure and sleep depend on it, and every fiber that links the brain with the cord runs through it.",
+   "facts": [
+    {
+     "label": "Parts",
+     "value": "From the top down: the midbrain, the pons (the bulge) and the medulla",
+     "source": "O20"
+    },
+    {
+     "label": "Cranial nerves",
+     "value": "All but two of the twelve begin here",
+     "source": "O23"
+    },
+    {
+     "label": "Four small bumps",
+     "value": "On the back: the upper two serve eye reflexes, the lower two serve hearing",
+     "source": "O23"
+    },
+    {
+     "label": "Pons",
+     "value": "Largely wiring that carries signals between the spinal cord and the brain above",
+     "source": "O20"
+    }
+   ],
+   "sources": [
+    "O20",
+    "O23"
+   ]
+  },
+  "cerebellum": {
+   "summary": "The part of the brain tucked under the back of the cerebrum, and second only to it in size. It does not start movements but guides them, so that walking, posture and fine actions stay under control.",
+   "facts": [
+    {
+     "label": "Nerve cells",
+     "value": "About 80 percent of all those in the brain",
+     "source": "O24"
+    },
+    {
+     "label": "Surface",
+     "value": "Less than 1 mm thick and tightly pleated; unfolded, it would be one sheet",
+     "source": "O24"
+    },
+    {
+     "label": "Typical weight",
+     "value": "About 150 g in men, roughly an eighth of the cerebrum",
+     "source": "O25"
+    },
+    {
+     "label": "Parts",
+     "value": "Two halves with a strip, the vermis, running between them",
+     "source": "O24"
+    },
+    {
+     "label": "Nickname",
+     "value": "Little brain",
+     "source": "O26"
+    }
+   ],
+   "sources": [
+    "O20",
+    "O24"
+   ]
+  },
+  "pineal-gland": {
+   "summary": "A tiny cone-shaped gland deep in the brain, under the back end of the bridge between its two halves. It makes melatonin, a hormone that rises in the dark, falls in the light and helps time sleep.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "About 0.8 cm long and 0.1 g",
+     "source": "O27"
+    },
+    {
+     "label": "Shape",
+     "value": "Like a pine cone",
+     "source": "O27"
+    },
+    {
+     "label": "Brain sand",
+     "value": "Tiny grains that harden with calcium over the years and can show on an X-ray",
+     "source": "O27"
+    },
+    {
+     "label": "Hormone route",
+     "value": "Melatonin reaches the blood by way of the fluid around the brain",
+     "source": "O28"
+    }
+   ],
+   "sources": [
+    "O26",
+    "O28",
+    "O27"
+   ]
+  },
+  "pituitary-gland": {
+   "summary": "A pea-sized gland that hangs by a thin stalk from the base of the brain, in the sella turcica, a hollow in the base of the skull. Its hormones steer growth and water balance and direct several other glands.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "About 8 mm front to back and 12 mm across, weighing 0.5 g",
+     "source": "O29"
+    },
+    {
+     "label": "Front lobe",
+     "value": "Growth hormone, prolactin and the signals to the thyroid, adrenals, ovaries and testes",
+     "source": "O28"
+    },
+    {
+     "label": "Back lobe",
+     "value": "Antidiuretic hormone, which saves water, and oxytocin",
+     "source": "O28"
+    },
+    {
+     "label": "Stalk",
+     "value": "Links it to the hypothalamus, the part of the brain that controls it",
+     "source": "O28"
+    },
+    {
+     "label": "In pregnancy",
+     "value": "Grows to nearly twice its size",
+     "source": "O29"
+    }
+   ],
+   "sources": [
+    "O28"
+   ]
+  },
+  "liver": {
+   "summary": "The largest organ inside the body, under the diaphragm on the upper right of the abdomen. It makes bile, stores sugar and iron, builds blood proteins and turns ammonia into urea.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "20 to 22.5 cm across and 1.4 to 1.6 kg in men",
+     "source": "O30"
+    },
+    {
+     "label": "Blood supply",
+     "value": "Oxygen through the hepatic artery, nutrients from the intestines through the portal vein",
+     "source": "O31"
+    },
+    {
+     "label": "Lobes",
+     "value": "Two main ones, the right larger than the left",
+     "source": "O32"
+    },
+    {
+     "label": "Working sections",
+     "value": "Eight, marked out by their blood supply",
+     "source": "O33"
+    }
+   ],
+   "sources": [
+    "O32",
+    "O31",
+    "O33"
+   ]
+  },
+  "bile-ducts": {
+   "summary": "Channels that gather bile from all parts of the liver. They merge into a right and a left duct, then into one common hepatic duct, which meets the duct from the gallbladder.",
+   "facts": [
+    {
+     "label": "Main trunk",
+     "value": "The common hepatic duct, about 4 cm long",
+     "source": "O34"
+    },
+    {
+     "label": "Two sides",
+     "value": "The right duct drains liver segments V to VIII, the left one II to IV",
+     "source": "O34"
+    },
+    {
+     "label": "Cystic duct",
+     "value": "The branch to the gallbladder, about 4 cm long, with 5 to 12 curved folds inside",
+     "source": "O35"
+    },
+    {
+     "label": "Common bile duct",
+     "value": "Its name below the gallbladder’s duct; it carries bile on to the small intestine",
+     "source": "O34"
+    },
+    {
+     "label": "Bile color",
+     "value": "Yellow-green, from the pigment bilirubin",
+     "source": "O34"
+    }
+   ],
+   "sources": [
+    "O32",
+    "O34"
+   ]
+  },
+  "pancreas": {
+   "summary": "A soft gland behind the stomach with two jobs. Most of it makes digestive juice for the small intestine, while clusters of cells dotted through it add two hormones, insulin and glucagon, to the bloodstream.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "12.5 to 15 cm long, 60 to 100 g",
+     "source": "O36"
+    },
+    {
+     "label": "Parts",
+     "value": "Head, neck, body and tail; the head sits in the curve of the duodenum",
+     "source": "O37"
+    },
+    {
+     "label": "Hormone share",
+     "value": "Only 1 to 4 percent of the gland; nearly all the rest serves digestion",
+     "source": "O123"
+    },
+    {
+     "label": "Blood sugar",
+     "value": "High levels bring out insulin, low levels bring out glucagon",
+     "source": "O38"
+    },
+    {
+     "label": "Main duct",
+     "value": "Joins the bile duct where both open into the small intestine",
+     "source": "O37"
+    }
+   ],
+   "sources": [
+    "O38",
+    "O31"
+   ]
+  },
+  "larynx": {
+   "summary": "The box of cartilage at the top of the trachea. Air pushed between its vocal cords makes them vibrate, which produces the voice, and a flap above them, the epiglottis, helps keep food out of the airway.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "About 44 mm tall in men and 36 mm in women",
+     "source": "O39"
+    },
+    {
+     "label": "Framework",
+     "value": "Nine cartilages, joined by ligaments and by muscles that are shown separately",
+     "source": "O40"
+    },
+    {
+     "label": "Adam's apple",
+     "value": "The bulge where the two plates of the largest cartilage, the thyroid, meet",
+     "source": "O41"
+    },
+    {
+     "label": "Cricoid ring",
+     "value": "About 5 mm high in front and 20 mm at the back, like a signet ring",
+     "source": "O42"
+    },
+    {
+     "label": "Pitch",
+     "value": "Tilting the thyroid cartilage stretches the cords, which makes the voice higher",
+     "source": "O42"
+    }
+   ],
+   "sources": [
+    "O40"
+   ]
+  },
+  "bronchial-tree": {
+   "summary": "The branching air pipes of the lungs. One main tube enters each lung and forks again and again, leading to tiny air sacs where oxygen passes into the blood. The finest branches and the sacs are not drawn.",
+   "facts": [
+    {
+     "label": "First split",
+     "value": "Level with the fourth or fifth vertebra of the chest",
+     "source": "O45"
+    },
+    {
+     "label": "Lobe branches",
+     "value": "Three in the right lung and two in the left",
+     "source": "O44"
+    },
+    {
+     "label": "Right and left",
+     "value": "The right main tube drops more steeply than the left, and is shorter and wider",
+     "source": "O44"
+    },
+    {
+     "label": "Inhaled objects",
+     "value": "Tend to lodge on the right side",
+     "source": "O44"
+    },
+    {
+     "label": "Walls",
+     "value": "The smaller the tube, the less cartilage and the more muscle it has",
+     "source": "O43"
+    }
+   ],
+   "sources": [
+    "O43"
+   ]
+  },
+  "trachea": {
+   "summary": "The main airway between the larynx and the lungs. Stiff C-shaped bands of cartilage hold it open, and its soft back wall gives way when food passes down the esophagus behind it.",
+   "facts": [
+    {
+     "label": "Typical length",
+     "value": "About 10 to 13 cm in adults",
+     "source": "O45"
+    },
+    {
+     "label": "Typical width",
+     "value": "2 to 2.5 cm",
+     "source": "O46"
+    },
+    {
+     "label": "Cartilage bands",
+     "value": "16 to 20, with muscle bridging the gap at the back",
+     "source": "O45"
+    },
+    {
+     "label": "Self-cleaning",
+     "value": "Tiny hairs sweep mucus, with the dust and germs stuck in it, up toward the pharynx",
+     "source": "O40"
+    }
+   ],
+   "sources": [
+    "O40",
+    "O45"
+   ]
+  },
+  "spleen": {
+   "summary": "A soft, dark purple organ high on the left side of the abdomen, behind the stomach. It filters the blood, clears out worn red cells and attacks germs.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "About 10 to 12 cm, weighing 150 to 200 g",
+     "source": "O47"
+    },
+    {
+     "label": "Rank",
+     "value": "The largest lymphatic organ",
+     "source": "O48"
+    },
+    {
+     "label": "Lies beneath",
+     "value": "The ninth to eleventh ribs",
+     "source": "O47"
+    },
+    {
+     "label": "Recycles",
+     "value": "Iron from worn-out red blood cells",
+     "source": "O49"
+    },
+    {
+     "label": "Holds",
+     "value": "About a quarter of the body's platelets",
+     "source": "O49"
+    }
+   ],
+   "sources": [
+    "O48",
+    "O50"
+   ]
+  },
+  "esophagus": {
+   "summary": "A muscular tube that takes food from the pharynx to the stomach. It runs down the chest behind the trachea and pierces the diaphragm just before it ends.",
+   "facts": [
+    {
+     "label": "Typical length",
+     "value": "About 23 to 25 cm in adults",
+     "source": "O51"
+    },
+    {
+     "label": "How food moves",
+     "value": "Waves of muscle push each mouthful down",
+     "source": "O51"
+    },
+    {
+     "label": "Sphincters",
+     "value": "One at each end, normally closed until something is swallowed",
+     "source": "O51"
+    },
+    {
+     "label": "Muscle type",
+     "value": "Mostly skeletal in the top third, smooth in the rest",
+     "source": "O51"
+    },
+    {
+     "label": "Width",
+     "value": "The narrowest part of the route food takes, tightest at its start and at the diaphragm",
+     "source": "O52"
+    }
+   ],
+   "sources": [
+    "O53"
+   ]
+  },
+  "stomach": {
+   "summary": "A stretchy bag in the upper left of the abdomen, between the esophagus and the small intestine. Its muscles churn food with acid and enzymes, then let it through a little at a time.",
+   "facts": [
+    {
+     "label": "Holds",
+     "value": "About 2 to 3 liters",
+     "source": "O54"
+    },
+    {
+     "label": "Empties in",
+     "value": "About 2 to 4 hours",
+     "source": "O54"
+    },
+    {
+     "label": "Mixing waves",
+     "value": "One about every 20 seconds",
+     "source": "O54"
+    },
+    {
+     "label": "Self-protection",
+     "value": "A coat of mucus keeps the stomach from digesting itself",
+     "source": "O54"
+    },
+    {
+     "label": "Vitamin B12",
+     "value": "It makes a substance needed to absorb this vitamin farther down, in the intestine",
+     "source": "O54"
+    }
+   ],
+   "sources": [
+    "O55",
+    "O54"
+   ]
+  },
+  "appendix": {
+   "summary": "A narrow, dead-end tube shaped like a worm, attached to the pouch where the large intestine begins. Its walls hold immune tissue, but no clear function has been proven.",
+   "facts": [
+    {
+     "label": "Typical length",
+     "value": "9 cm on average, with a range of 5 to 35 cm",
+     "source": "O56"
+    },
+    {
+     "label": "Full name",
+     "value": "Vermiform appendix, from the Latin for wormlike",
+     "source": "O56"
+    },
+    {
+     "label": "Where it points",
+     "value": "This varies, but the tip most often lies behind the cecum",
+     "source": "O56"
+    },
+    {
+     "label": "One theory",
+     "value": "Helpful intestinal microbes may take refuge in it",
+     "source": "O56"
+    }
+   ],
+   "sources": [
+    "O57",
+    "O56"
+   ]
+  },
+  "ascending-colon": {
+   "summary": "The part of the large intestine that climbs the right side of the abdomen to the liver. The shape drawn here starts with the cecum, the pouch that takes in what is left from the small intestine.",
+   "facts": [
+    {
+     "label": "Typical length",
+     "value": "About 20 to 25 cm, not counting the cecum",
+     "source": "O58"
+    },
+    {
+     "label": "Cecum",
+     "value": "A pouch about 6 by 9 cm, with the appendix on its lower part",
+     "source": "O58"
+    },
+    {
+     "label": "Job",
+     "value": "The colon takes up water and salts and makes no digestive enzymes",
+     "source": "O59"
+    },
+    {
+     "label": "Held by",
+     "value": "The peritoneum, the lining of the abdomen, which pins it to the back wall",
+     "source": "O60"
+    },
+    {
+     "label": "Ends at",
+     "value": "A sharp left turn under the liver",
+     "source": "O60"
+    }
+   ],
+   "sources": [
+    "O61",
+    "O60"
+   ]
+  },
+  "descending-colon": {
+   "summary": "The part of the large intestine that runs down the left side of the abdomen. The shape drawn here also takes in the sigmoid colon, which usually bends like an S before the rectum. In this body it is short and bends only once.",
+   "facts": [
+    {
+     "label": "Sigmoid loop",
+     "value": "25 to 40 cm long on average",
+     "source": "O62"
+    },
+    {
+     "label": "Starts at",
+     "value": "A bend beside the lower end of the spleen",
+     "source": "O60"
+    },
+    {
+     "label": "Job",
+     "value": "The sigmoid soaks up the last of the water and moves what is left on to the rectum",
+     "source": "O62"
+    },
+    {
+     "label": "Name",
+     "value": "Sigma, the Greek letter S, gave the sigmoid its name",
+     "source": "O62"
+    }
+   ],
+   "sources": [
+    "O60",
+    "O62"
+   ]
+  },
+  "colon-bands": {
+   "summary": "The colon's lengthwise muscle is bundled into these three ribbons. They are too short for the tube inside, so it puckers into a row of pouches, much like fabric on a drawstring.",
+   "facts": [
+    {
+     "label": "Pouches",
+     "value": "Known as haustra",
+     "source": "O59"
+    },
+    {
+     "label": "Width",
+     "value": "About 12 mm each",
+     "source": "O63"
+    },
+    {
+     "label": "Start at",
+     "value": "The base of the appendix",
+     "source": "O64"
+    },
+    {
+     "label": "End at",
+     "value": "The rectum, where they spread into a layer that wraps the whole tube",
+     "source": "O63"
+    }
+   ],
+   "sources": [
+    "O61",
+    "O63"
+   ]
+  },
+  "rectum": {
+   "summary": "The last section of the large intestine, curving down in front of the base of the spine. Stool collects here until it is passed. The shape drawn here includes the short anal canal at its lower end.",
+   "facts": [
+    {
+     "label": "Typical length",
+     "value": "About 12 to 15 cm (5 to 6 in)",
+     "source": "O65"
+    },
+    {
+     "label": "Anal canal",
+     "value": "About 2.5 to 4 cm long; it links the rectum with the anus",
+     "source": "O121"
+    },
+    {
+     "label": "Sphincters",
+     "value": "The internal one works on its own, the external one is under conscious control",
+     "source": "O59"
+    },
+    {
+     "label": "Inside",
+     "value": "Three folds reach in from the sides",
+     "source": "O65"
+    },
+    {
+     "label": "Name",
+     "value": "From the Latin for straight",
+     "source": "O65"
+    }
+   ],
+   "sources": [
+    "O59",
+    "O57"
+   ]
+  },
+  "transverse-colon": {
+   "summary": "The middle stretch of the large intestine, crossing the abdomen from right to left just below the stomach. It hangs from a wide fold of tissue, so it can shift more than the rest of the colon.",
+   "facts": [
+    {
+     "label": "Rank",
+     "value": "The longest part of the colon",
+     "source": "O61"
+    },
+    {
+     "label": "Runs between",
+     "value": "A bend under the liver and a sharper, higher one beside the spleen",
+     "source": "O60"
+    },
+    {
+     "label": "Whole colon",
+     "value": "About 150 cm (5 feet) from end to end",
+     "source": "O66"
+    }
+   ],
+   "sources": [
+    "O61",
+    "O60"
+   ]
+  },
+  "duodenum": {
+   "summary": "The first and shortest part of the small intestine. It curves like a C around the head of the pancreas and takes in acidic food from the stomach, bile from the liver and juice from the pancreas.",
+   "facts": [
+    {
+     "label": "Typical length",
+     "value": "About 25 to 30 cm",
+     "source": "O67"
+    },
+    {
+     "label": "Name",
+     "value": "Twelve fingers, in Latin: a rough measure of its length",
+     "source": "O67"
+    },
+    {
+     "label": "Width",
+     "value": "The widest part of the small intestine",
+     "source": "O67"
+    },
+    {
+     "label": "Bile enters",
+     "value": "In the second, descending part, together with pancreatic juice",
+     "source": "O37"
+    },
+    {
+     "label": "Hormones",
+     "value": "Acid makes it release secretin; fat and protein bring out cholecystokinin",
+     "source": "O67"
+    }
+   ],
+   "sources": [
+    "O67",
+    "O68"
+   ]
+  },
+  "jejunum": {
+   "summary": "The middle stretch of the small intestine, between the duodenum and the ileum. Large folds and tiny projections, the villi, crowd its lining and give it a wide surface for taking in digested food.",
+   "facts": [
+    {
+     "label": "Typical length",
+     "value": "About 2 m",
+     "source": "O69"
+    },
+    {
+     "label": "Versus the ileum",
+     "value": "A thicker wall, more blood vessels and a stronger red color",
+     "source": "O68"
+    },
+    {
+     "label": "Lining cells",
+     "value": "Worn out and replaced every 3 to 5 days",
+     "source": "O68"
+    },
+    {
+     "label": "Small intestine",
+     "value": "About 6 m (20 feet) long in all, and about 2.5 cm wide",
+     "source": "O69"
+    }
+   ],
+   "sources": [
+    "O68",
+    "O70",
+    "O59"
+   ]
+  },
+  "ileum": {
+   "summary": "The last stretch of the small intestine, ending at a valve that opens into the large intestine. Vitamin B12 and bile acids are absorbed here, along with whatever nutrients the upper parts missed.",
+   "facts": [
+    {
+     "label": "Typical length",
+     "value": "About 3 m",
+     "source": "O69"
+    },
+    {
+     "label": "Versus the jejunum",
+     "value": "Narrower and thinner walled, with few folds inside",
+     "source": "O70"
+    },
+    {
+     "label": "Immune tissue",
+     "value": "Clusters called Peyer patches, more of them here than in the jejunum",
+     "source": "O68"
+    },
+    {
+     "label": "Opens into",
+     "value": "The cecum, the pouch at the start of the large intestine",
+     "source": "O69"
+    }
+   ],
+   "sources": [
+    "O68",
+    "O69"
+   ]
+  },
+  "tongue": {
+   "summary": "A muscular organ for tasting, talking and steering food around the mouth. Two of the muscles that anchor it are drawn too, one from the chin and one from the hyoid bone.",
+   "facts": [
+    {
+     "label": "Muscles",
+     "value": "Eight pairs: four lie within the tongue, four reach it from outside",
+     "source": "O71"
+    },
+    {
+     "label": "From the chin",
+     "value": "The genioglossus, a fan of muscle that sticks the tongue out",
+     "source": "O72"
+    },
+    {
+     "label": "From the hyoid",
+     "value": "The hyoglossus, which pulls the tongue down and back",
+     "source": "O73"
+    },
+    {
+     "label": "Nerve",
+     "value": "Hypoglossal, for every tongue muscle except one",
+     "source": "O71"
+    },
+    {
+     "label": "Largest bumps",
+     "value": "8 to 12 in a V across the back, ringed by small moats",
+     "source": "O74"
+    }
+   ],
+   "sources": [
+    "O75",
+    "O72",
+    "O73"
+   ]
+  },
+  "pharynx": {
+   "summary": "The muscular wall of the throat, a funnel that hangs from the base of the skull and narrows into the esophagus. Air and food share it. In swallowing, its muscles lift it and squeeze food downward.",
+   "facts": [
+    {
+     "label": "Typical length",
+     "value": "About 12.5 cm",
+     "source": "O76"
+    },
+    {
+     "label": "Constrictors",
+     "value": "Three, which tighten one after another from the top down",
+     "source": "O77"
+    },
+    {
+     "label": "Long muscles",
+     "value": "Three, which shorten and raise the pharynx",
+     "source": "O77"
+    },
+    {
+     "label": "Nerve",
+     "value": "Vagus, except for stylopharyngeus, which uses the glossopharyngeal",
+     "source": "O77"
+    },
+    {
+     "label": "Upper part",
+     "value": "Lies behind the nose, and only air passes through it",
+     "source": "O78"
+    }
+   ],
+   "sources": [
+    "O79",
+    "O77",
+    "O78"
+   ]
+  },
+  "soft-palate": {
+   "summary": "Three of the five muscles in the soft, movable back end of the roof of the mouth. In swallowing they raise and tighten it, which shuts the way up to the nose so that food goes down.",
+   "facts": [
+    {
+     "label": "Levator",
+     "value": "Lifts the soft palate; starts at the skull base and the auditory tube (throat to ear)",
+     "source": "O80"
+    },
+    {
+     "label": "Tensor",
+     "value": "Tightens the soft palate; its tendon bends around a small hook of bone",
+     "source": "O80"
+    },
+    {
+     "label": "Uvular muscle",
+     "value": "Shortens the uvula, the tip that hangs at the back of the mouth",
+     "source": "O81"
+    },
+    {
+     "label": "Nerve",
+     "value": "Trigeminal for the tensor, vagus for the other two",
+     "source": "O81"
+    },
+    {
+     "label": "Other muscles",
+     "value": "Palatopharyngeus, shown with the pharynx, and palatoglossus, which is not drawn",
+     "source": "O81"
+    }
+   ],
+   "sources": [
+    "O81"
+   ]
+  },
+  "sublingual-gland": {
+   "summary": "Tucked beside the tongue, just beneath the lining of the mouth's floor, this gland makes saliva that is mostly slippery mucus. The two other main pairs, the parotid and the submandibular, are larger.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "Just under 2 g, about the shape of a flattened almond",
+     "source": "O82"
+    },
+    {
+     "label": "Share of saliva",
+     "value": "About 5 percent",
+     "source": "O83"
+    },
+    {
+     "label": "Ducts",
+     "value": "8 to 20 small ones",
+     "source": "O82"
+    },
+    {
+     "label": "What sets it apart",
+     "value": "Of the three main pairs, only this one has no capsule around it",
+     "source": "O83"
+    }
+   ],
+   "sources": [
+    "O83"
+   ]
+  },
+  "submandibular-gland": {
+   "summary": "A walnut-sized salivary gland tucked under the edge of the mandible. Between meals, this pair makes most of the saliva in the mouth.",
+   "facts": [
+    {
+     "label": "Share at rest",
+     "value": "About 70 percent of all saliva",
+     "source": "O84"
+    },
+    {
+     "label": "Duct",
+     "value": "About 5 cm long, opening beside the fold under the tongue",
+     "source": "O84"
+    },
+    {
+     "label": "Parts",
+     "value": "Two lobes, one shallow and one deep, with a muscle between them",
+     "source": "O84"
+    },
+    {
+     "label": "Rank",
+     "value": "The second largest salivary gland, after the parotid",
+     "source": "O84"
+    },
+    {
+     "label": "Saliva",
+     "value": "Wets food, lets you taste it and starts to break down starch",
+     "source": "O31"
+    }
+   ],
+   "sources": [
+    "O85",
+    "O84"
+   ]
+  },
+  "skin": {
+   "summary": "The largest organ you have. A thin, waterproof outer layer covers a thicker one that holds hair roots, nerve endings, blood vessels and sweat glands. Skin keeps germs out and helps hold body temperature steady.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "About 2 mm thick, and about six pounds (2.7 kg) in all",
+     "source": "O86"
+    },
+    {
+     "label": "Outer layer",
+     "value": "Thirty times as thick on the palms and soles (1.5 mm) as on the eyelids (0.05 mm)",
+     "source": "O87"
+    },
+    {
+     "label": "Renewal",
+     "value": "In young adults the outer layer replaces itself in 28 to 30 days",
+     "source": "O87"
+    },
+    {
+     "label": "Sweat glands",
+     "value": "About 3 million",
+     "source": "O87"
+    },
+    {
+     "label": "Goosebumps",
+     "value": "Made by tiny muscles that pull the hairs upright",
+     "source": "O86"
+    }
+   ],
+   "sources": [
+    "O88",
+    "O86",
+    "O87"
+   ]
+  },
+  "ears": {
+   "summary": "The outer ears, folds of springy cartilage under thin skin. They gather sound and direct it into the external acoustic meatus, the ear canal. The parts that sense sound lie farther in, beyond the tympanic membrane.",
+   "facts": [
+    {
+     "label": "Earlobe",
+     "value": "The one part without cartilage; it is fat and fibrous tissue",
+     "source": "O89"
+    },
+    {
+     "label": "Rim",
+     "value": "Called the helix",
+     "source": "O89"
+    },
+    {
+     "label": "Why the folds",
+     "value": "They change sound in ways that help show where it comes from",
+     "source": "O89"
+    },
+    {
+     "label": "Boost",
+     "value": "Strongest at about 2 to 4 kHz, a range that matters for speech",
+     "source": "O89"
+    },
+    {
+     "label": "Ear canal",
+     "value": "S-shaped, about 2.5 cm long",
+     "source": "O89"
+    }
+   ],
+   "sources": [
+    "O89",
+    "O90"
+   ]
+  },
+  "gallbladder": {
+   "summary": "A pear-shaped sac tucked against the underside of the liver. It holds bile and draws water out to thicken it, then empties it into the small intestine when you eat.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "About 7 to 10 cm long and 4 cm wide",
+     "source": "O91"
+    },
+    {
+     "label": "Holds",
+     "value": "30 to 50 mL of bile",
+     "source": "O91"
+    },
+    {
+     "label": "Trigger",
+     "value": "A hormone, cholecystokinin, released when fat reaches the small intestine",
+     "source": "O91"
+    },
+    {
+     "label": "Duct",
+     "value": "The cystic duct joins it to the ducts from the liver",
+     "source": "O32"
+    }
+   ],
+   "sources": [
+    "O31",
+    "O57",
+    "O91"
+   ]
+  },
+  "adrenal-gland": {
+   "summary": "A small gland on top of each kidney that works as two glands in one. Its outer layer makes hormones the body cannot live without. Its core releases epinephrine and norepinephrine, above all under stress.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "About 5 by 2 cm, weighing 4 to 5 g",
+     "source": "O92"
+    },
+    {
+     "label": "Shape",
+     "value": "Crescent on the left side, pyramid on the right",
+     "source": "O92"
+    },
+    {
+     "label": "Outer layer",
+     "value": "Aldosterone, which holds on to salt and water; cortisol, which raises blood sugar",
+     "source": "O93"
+    },
+    {
+     "label": "Core",
+     "value": "About 15 percent of the gland, and reddish brown inside a yellow shell",
+     "source": "O92"
+    },
+    {
+     "label": "At birth",
+     "value": "Large next to the kidney, about a third of its size; in adults, a thirtieth",
+     "source": "O92"
+    }
+   ],
+   "sources": [
+    "O93"
+   ]
+  },
+  "diaphragm": {
+   "summary": "A dome of muscle between the chest and the abdomen, and the main muscle of breathing. When it tightens, the chest gets roomier and air flows in. When it relaxes, air flows out.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Tip of the sternum, cartilages of the lower six ribs, and the lumbar spine",
+     "source": "O94"
+    },
+    {
+     "label": "Ends at",
+     "value": "A sheet of tendon at the top of the dome",
+     "source": "O94"
+    },
+    {
+     "label": "Nerve",
+     "value": "Phrenic, from the neck (C3 to C5)",
+     "source": "O94"
+    },
+    {
+     "label": "Main openings",
+     "value": "Three: for the aorta, the esophagus and the inferior vena cava",
+     "source": "O94"
+    },
+    {
+     "label": "Travel",
+     "value": "About 12 mm in quiet breathing, and more than twice as far in a deep breath",
+     "source": "O95"
+    }
+   ],
+   "sources": [
+    "O94",
+    "O96"
+   ]
+  },
+  "penis": {
+   "summary": "In males, urine and semen leave the body through this organ. Three columns of spongy tissue make up its shaft and fill with blood during an erection. The urethra runs through the lowest column.",
+   "facts": [
+    {
+     "label": "Upper columns",
+     "value": "Two, side by side, called the corpora cavernosa",
+     "source": "O97"
+    },
+    {
+     "label": "Lower column",
+     "value": "The corpus spongiosum; its widened tip is the glans",
+     "source": "O97"
+    },
+    {
+     "label": "Root",
+     "value": "The hidden part, attached to the arch of the pubic bones",
+     "source": "O97"
+    }
+   ],
+   "sources": [
+    "O98",
+    "O97"
+   ]
+  },
+  "sperm-ducts": {
+   "summary": "Muscular tubes, one on each side, that carry sperm up from the testes. Each passes through the groin into the pelvis, runs behind the bladder and meets the duct of a seminal vesicle.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "The lower end of the epididymis, beside the testis",
+     "source": "O99"
+    },
+    {
+     "label": "Ends as",
+     "value": "The ejaculatory duct, which opens into the urethra inside the prostate",
+     "source": "O99"
+    },
+    {
+     "label": "Moves sperm by",
+     "value": "Waves of muscle in its wall",
+     "source": "O99"
+    },
+    {
+     "label": "To the touch",
+     "value": "Like a stiff cord; the channel inside it is very narrow",
+     "source": "O100"
+    }
+   ],
+   "sources": [
+    "O99"
+   ]
+  },
+  "testes": {
+   "summary": "Two oval glands in the scrotum that make sperm and the hormone testosterone. Behind each lies the epididymis, a tightly coiled tube where sperm mature and are stored.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "About 5 cm long and 3 cm across",
+     "source": "O101"
+    },
+    {
+     "label": "Inside",
+     "value": "About 250 compartments in each testis, every one with 1 to 4 tightly coiled tubes",
+     "source": "O101"
+    },
+    {
+     "label": "Making sperm",
+     "value": "Takes about 74 days from start to finish",
+     "source": "O101"
+    },
+    {
+     "label": "Temperature",
+     "value": "About 3 °C cooler than the rest of the body, which sperm need to form",
+     "source": "O101"
+    },
+    {
+     "label": "Epididymis",
+     "value": "About 6 m long if it were uncoiled",
+     "source": "O99"
+    }
+   ],
+   "sources": [
+    "O101",
+    "O102",
+    "O99"
+   ]
+  },
+  "seminal-vesicles": {
+   "summary": "Two coiled glands behind the bladder. They make a thick fluid that provides most of the volume of semen, and its fructose, a sugar, feeds the sperm.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "About 3 to 5 cm long and 1 cm across",
+     "source": "O103"
+    },
+    {
+     "label": "Uncoiled",
+     "value": "A single tube about 10 cm long",
+     "source": "O103"
+    },
+    {
+     "label": "Share of semen",
+     "value": "About 60 percent",
+     "source": "O104"
+    },
+    {
+     "label": "Drains into",
+     "value": "The ejaculatory duct, formed where it meets the ductus deferens",
+     "source": "O104"
+    }
+   ],
+   "sources": [
+    "O104",
+    "O103"
+   ]
+  },
+  "prostate": {
+   "summary": "A walnut-sized gland that sits right under the bladder, with the urethra running through it. Its thin, milky fluid joins the semen and helps sperm swim.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "About 4 cm across, 3 cm tall and 2 cm deep",
+     "source": "O105"
+    },
+    {
+     "label": "Lies between",
+     "value": "The bladder above and the rectum behind",
+     "source": "O106"
+    },
+    {
+     "label": "Runs through it",
+     "value": "The urethra and the two ejaculatory ducts",
+     "source": "O107"
+    },
+    {
+     "label": "Largest zone",
+     "value": "The outer one, about 70 percent of the gland",
+     "source": "O107"
+    }
+   ],
+   "sources": [
+    "O104"
+   ]
+  },
+  "ureter": {
+   "summary": "The narrow, muscular pipe between kidney and bladder. Urine does not simply drain through; waves of muscle in the wall push it along.",
+   "facts": [
+    {
+     "label": "Typical length",
+     "value": "26 cm on average, with a range of 22 to 30 cm",
+     "source": "O108"
+    },
+    {
+     "label": "Typical width",
+     "value": "3 to 4 mm",
+     "source": "O108"
+    },
+    {
+     "label": "One-way entry",
+     "value": "It slants through the bladder wall, which stops urine from flowing back",
+     "source": "O108"
+    },
+    {
+     "label": "Two openings",
+     "value": "About 2.5 cm apart in an empty bladder, up to 5 cm in a full one",
+     "source": "O108"
+    }
+   ],
+   "sources": [
+    "O109"
+   ]
+  },
+  "kidney": {
+   "summary": "A bean-shaped organ that cleans the blood, set against the back wall of the abdomen beside the spine. It strains out wastes and spare water, which leave the body as urine.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "About 12 cm long, 6 cm wide and 3 cm thick",
+     "source": "O110"
+    },
+    {
+     "label": "Typical weight",
+     "value": "125 to 170 g in men",
+     "source": "O111"
+    },
+    {
+     "label": "Filters",
+     "value": "Nephrons, more than a million in each kidney",
+     "source": "O110"
+    },
+    {
+     "label": "In a day",
+     "value": "The pair filters 120 to 150 quarts of blood and makes 1 to 2 quarts of urine",
+     "source": "O112"
+    },
+    {
+     "label": "Position",
+     "value": "The liver takes up room on the right, so the right kidney is usually the lower one",
+     "source": "O110"
+    }
+   ],
+   "sources": [
+    "O110",
+    "O113"
+   ]
+  },
+  "urethra": {
+   "summary": "Urine's way out of the body, starting at the bladder. In a man, as drawn here, it runs through the prostate and along the penis, and it also carries semen.",
+   "facts": [
+    {
+     "label": "Typical length",
+     "value": "About 20 cm (7 to 8 inches) in men, 3 to 4 cm in women",
+     "source": "O114"
+    },
+    {
+     "label": "Longest part",
+     "value": "The spongy urethra, the stretch inside the penis",
+     "source": "O114"
+    },
+    {
+     "label": "Widest part",
+     "value": "The stretch inside the prostate, about 3 cm long",
+     "source": "O115"
+    },
+    {
+     "label": "Sphincters",
+     "value": "The internal one works on its own, the external one is under conscious control",
+     "source": "O114"
+    }
+   ],
+   "sources": [
+    "O114"
+   ]
+  },
+  "bladder": {
+   "summary": "A bag of muscle in the pelvis that stores urine. The lining lies in folds when the bag is empty, which gives it room to expand, and the wall tightens to push the urine out.",
+   "facts": [
+    {
+     "label": "Holds",
+     "value": "1.5 to 2 cups (about 350 to 470 mL)",
+     "source": "O112"
+    },
+    {
+     "label": "When full",
+     "value": "It rises out of the pelvis into the abdomen",
+     "source": "O116"
+    },
+    {
+     "label": "Wall muscle",
+     "value": "The detrusor, a mesh of smooth muscle fibers",
+     "source": "O117"
+    },
+    {
+     "label": "Three openings",
+     "value": "Two from the ureters and one into the urethra, set in a triangle",
+     "source": "O117"
+    }
+   ],
+   "sources": [
+    "O117",
+    "O112"
+   ]
+  },
+  "thymus": {
+   "summary": "Two soft lobes behind the sternum where T cells, a kind of white blood cell, mature. Large in childhood, the organ slowly shrinks after puberty as fat takes its place, and by old age it is small.",
+   "facts": [
+    {
+     "label": "Weight by age",
+     "value": "15 g at birth, 35 g at puberty, 25 g at 25, under 15 g at 60",
+     "source": "O118"
+    },
+    {
+     "label": "Strict selection",
+     "value": "About 19 in every 20 young T cells fail the screening here and die off",
+     "source": "O119"
+    },
+    {
+     "label": "Hormone",
+     "value": "Thymosin, which acts on lymphocytes outside the thymus and helps them mature",
+     "source": "O120"
+    }
+   ],
+   "sources": [
+    "O120",
+    "O119"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "O1",
+   "title": "StatPearls: Anatomy, Head and Neck, Oral Gingiva",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560662/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adam Koller, Amit Sapra; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O2",
+   "title": "Gray's Anatomy, 1918 edition, page 1112: the gums",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1112/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O3",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 5 (Trigeminal)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482283/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Trevor Huff, Luke J. Weisbrod, Daniel T. Daly; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O4",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 3 (Oculomotor)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537126/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Christopher Joyce, Patrick H. Le, Diana C. Peterson; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O5",
+   "title": "Gray's Anatomy, 1918 edition, pages 888 to 889: the ciliary ganglion",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/888/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O6",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 4 (Trochlear)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537244/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Seung Y. Kim, Mahsaw Motlagh, Imama A. Naqvi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O7",
+   "title": "Gray's Anatomy, 1918 edition, page 1001: size of the eyeball",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1001/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O8",
+   "title": "Gray's Anatomy, 1918 edition, page 1005: the sclera",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1005/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O9",
+   "title": "Gray's Anatomy, 1918 edition, pages 1012 to 1013: the iris",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1012/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O10",
+   "title": "Gray's Anatomy, 1918 edition, pages 1019 to 1021: the lens",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1019/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O11",
+   "title": "How the Eyes Work",
+   "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work",
+   "licence": "Public domain unless otherwise noted (nei.nih.gov/web-policies/copyright-policy)",
+   "credit": "Courtesy: National Eye Institute, National Institutes of Health (NEI/NIH)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O12",
+   "title": "StatPearls: Anatomy, Head and Neck: Eye Lacrimal Duct",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK531487/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Laurence Ducker, Roxana Y. Rivera; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O13",
+   "title": "Gray's Anatomy, 1918 edition, pages 1028 to 1029: the lacrimal gland, sac and ducts",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1028/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O14",
+   "title": "Gray's Anatomy, 1918 edition, pages 381 to 382: the muscles of the eyelids",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/381/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O15",
+   "title": "StatPearls: Anatomy, Head and Neck: Eye Lacrimal Gland",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532914/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ryan Machiele, Michael J. Lopez, Craig N. Czyz; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O16",
+   "title": "How Tears Work",
+   "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work/how-tears-work",
+   "licence": "Public domain unless otherwise noted (nei.nih.gov/web-policies/copyright-policy)",
+   "credit": "Courtesy: National Eye Institute, National Institutes of Health (NEI/NIH)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O17",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 2 (Optic)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK507907/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Austen M. Smith, Craig N. Czyz; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O18",
+   "title": "StatPearls: Neuroanatomy, Optic Chiasm",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542287/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ashley C. Ireland, Iverson B. Carter; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O19",
+   "title": "StatPearls: Neuroanatomy, Optic Tract",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK549840/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Divy Mehra, Majid Moshirfar; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O20",
+   "title": "SEER Training Modules: The Central Nervous System",
+   "url": "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O21",
+   "title": "StatPearls: Neuroanatomy, Cerebral Hemisphere",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK549789/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Toai Bui, Joe M. Das; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O22",
+   "title": "StatPearls: Neuroanatomy, Cerebral Cortex",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537247/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kinaan Javed, Vamsi Reddy, Forshing Lui; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O23",
+   "title": "StatPearls: Neuroanatomy, Brainstem",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544297/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hayden Basinger, Jeffery P. Hogg; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O24",
+   "title": "StatPearls: Neuroanatomy, Cerebellum",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538167/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sopiko Jimsheleishvili, Marine Dididze; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O25",
+   "title": "Gray's Anatomy, 1918 edition, page 788: the cerebellum",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/788/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O26",
+   "title": "SEER Training Modules: CNS Anatomy and ICD-O-3",
+   "url": "https://training.seer.cancer.gov/cns/cns-anatomy/cns-anatomy-and-icdO3.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O27",
+   "title": "StatPearls: Physiology, Pineal Gland",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK525955/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sadia Ilahi, Nitya Beriwal, Tahir B. Ilahi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O28",
+   "title": "SEER Training Modules: Pituitary and Pineal Glands",
+   "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/pituitary.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O29",
+   "title": "StatPearls: Anatomy, Head and Neck, Pituitary Gland",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551529/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Muthu Kuzhali Ganapathy, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O30",
+   "title": "Gray's Anatomy, 1918 edition, page 1188: the liver",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1188/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O31",
+   "title": "SEER Training Modules: Accessory Organs",
+   "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/accessory.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O32",
+   "title": "SEER Training Modules: Anatomy of the Liver and Gallbladder",
+   "url": "https://training.seer.cancer.gov/biliary/anatomy/liver.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O33",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Liver",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK500014/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hamilton Vernon, Chase J. Wehrle, Valentine Sampson K. Alia, Anup Kasi; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O34",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Biliary Ducts",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459246/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Melanie Hundt, Cheng Ying Wu, Michael Young; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O35",
+   "title": "Gray's Anatomy, 1918 edition, page 1198: the cystic duct",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1198/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O36",
+   "title": "Gray's Anatomy, 1918 edition, page 1199: the pancreas",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1199/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O37",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Pancreas",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532912/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Saurabh S. Talathi, Adekunle E. Omole, Michael Young; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O38",
+   "title": "SEER Training Modules: Pancreas, Islets of Langerhans",
+   "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/pancreas.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O39",
+   "title": "Gray's Anatomy, 1918 edition, page 1073: size of the larynx",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1073/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O40",
+   "title": "SEER Training Modules: Larynx and Trachea",
+   "url": "https://training.seer.cancer.gov/anatomy/respiratory/passages/larynx.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O41",
+   "title": "StatPearls: Anatomy, Head and Neck: Larynx",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538202/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Juan Suárez-Quintanilla, Alejandro Fernández Cabrera, Sandeep Sharma; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O42",
+   "title": "StatPearls: Anatomy, Head and Neck: Larynx Cartilage",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK553185/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "William Flynn, Paula Vickerton; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O43",
+   "title": "SEER Training Modules: Bronchi, Bronchial Tree, and Lungs",
+   "url": "https://training.seer.cancer.gov/anatomy/respiratory/passages/bronchi.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O44",
+   "title": "StatPearls: Anatomy, Thorax, Bronchial",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537353/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Christina Amador, Carly Weber, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O45",
+   "title": "StatPearls: Anatomy, Head and Neck, Trachea",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK448070/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hayley Derricott, Jonathan Jimenez, James La Rose; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O46",
+   "title": "Gray's Anatomy, 1918 edition, page 1084: the trachea",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1084/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O47",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Spleen",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482235/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Marjorie V. Launico; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O48",
+   "title": "SEER Training Modules: Spleen",
+   "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/spleen.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O49",
+   "title": "StatPearls: Physiology, Spleen",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537307/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Vaishali Kapila, Chase J. Wehrle, Faiz Tuma; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O50",
+   "title": "Gray's Anatomy, 1918 edition, page 1282: the spleen",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1282/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O51",
+   "title": "StatPearls: Anatomy, Thorax, Esophagus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482513/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Bruno Bordoni; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O52",
+   "title": "Gray's Anatomy, 1918 edition, pages 1144 to 1145: the esophagus",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1144/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O53",
+   "title": "SEER Training Modules: Pharynx and Esophagus",
+   "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/pharynx.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O54",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Stomach",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482334/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Shazia R. Chaudhry, Maria Nataly P. Liman, Adekunle E. Omole, Diana C. Peterson; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O55",
+   "title": "SEER Training Modules: Stomach",
+   "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/stomach.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O56",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Appendix",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459205/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bonnie D. Hodge, Sarang Kashyap, Arshia Khorasani-Zadeh; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O57",
+   "title": "Your Digestive System and How It Works",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+   "licence": "Most of the site is copyright free; NIDDK asks to be named as the source (NIDDK copyright page)",
+   "credit": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O58",
+   "title": "SEER Training Modules: Colorectal Anatomy and ICD-O-3",
+   "url": "https://training.seer.cancer.gov/colorectal/anatomy/colorectal-anatomy-and-icdO3.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O59",
+   "title": "SEER Training Modules: Small and Large Intestine",
+   "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/intestine.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O60",
+   "title": "Gray's Anatomy, 1918 edition, pages 1180 to 1181: the ascending, transverse and descending colon",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1180/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O61",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Large Intestine",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470577/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Pujyitha Mandiga, Preet Kahai, Stany Lobo; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O62",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Sigmoid Colon",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK549824/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Hussain Sajjad; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O63",
+   "title": "Gray's Anatomy, 1918 edition, page 1186: muscular coat of the large intestine",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1186/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O64",
+   "title": "Gray's Anatomy, 1918 edition, page 1178: the cecum and appendix",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1178/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O65",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Rectum",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537245/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Yun Hwa W. Wang, Jeffrey Wiseman; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O66",
+   "title": "SEER Training Modules: Colorectal Cancer, Anatomy",
+   "url": "https://training.seer.cancer.gov/colorectal/anatomy/",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O67",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Duodenum",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482390/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Shekhar Gogna, Arshia Khorasani-Zadeh; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O68",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Small Intestine",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459366/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jason T. Collins, Amanda Nguyen, Adekunle E. Omole, Madhu Badireddy; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O69",
+   "title": "SEER Training Modules: Anatomy of the Small Intestine",
+   "url": "https://training.seer.cancer.gov/ugi/anatomy/intestine.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O70",
+   "title": "Gray's Anatomy, 1918 edition, pages 1170 to 1171: the jejunum and ileum",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1170/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O71",
+   "title": "StatPearls: Anatomy, Head and Neck, Tongue",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK507782/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ary K. Dotiwala, Navdeep S. Samra; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O72",
+   "title": "StatPearls: Anatomy, Head and Neck: Genioglossus Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545141/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tiffany McCausland, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O73",
+   "title": "StatPearls: Anatomy, Head and Neck: Hyoglossus Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK574565/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Samy El Omda, Ryan Winters; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O74",
+   "title": "Gray's Anatomy, 1918 edition, page 1126: the papillae of the tongue",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1126/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O75",
+   "title": "SEER Training Modules: Mouth",
+   "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/mouth.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O76",
+   "title": "Gray's Anatomy, 1918 edition, page 1141: the pharynx",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1141/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O77",
+   "title": "StatPearls: Anatomy, Head and Neck, Pharynx Muscles (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539752/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Cameron Heyd, Robert Yellon; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O78",
+   "title": "SEER Training Modules: Pharynx",
+   "url": "https://training.seer.cancer.gov/anatomy/respiratory/passages/pharynx.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O79",
+   "title": "StatPearls: Anatomy, Head and Neck, Pharynx",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544271/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Khaled S. Albahout, Richard A. Lopez; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O80",
+   "title": "Gray's Anatomy, 1918 edition, pages 1139 to 1140: muscles of the palate",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1139/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O81",
+   "title": "StatPearls: Anatomy, Head and Neck, Palate",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557817/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Muhammad Helwany, Manu Rathee; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O82",
+   "title": "Gray's Anatomy, 1918 edition, page 1136: the sublingual gland",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1136/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O83",
+   "title": "StatPearls: Anatomy, Head and Neck, Sublingual Gland",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535426/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jeewanjot S. Grewal, Bruno Bordoni, Jamie Shah, Jesse Ryan; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O84",
+   "title": "StatPearls: Anatomy, Head and Neck, Submandibular Gland",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542272/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "James La Rose, Jesse Ryan; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O85",
+   "title": "Gray's Anatomy, 1918 edition, pages 1135 to 1136: the submaxillary (submandibular) gland",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1135/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O86",
+   "title": "SEER Training Modules: Anatomy of the Skin",
+   "url": "https://training.seer.cancer.gov/melanoma/anatomy/",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O87",
+   "title": "SEER Training Modules: Layers of the Skin",
+   "url": "https://training.seer.cancer.gov/melanoma/anatomy/layers.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O88",
+   "title": "StatPearls: Anatomy, Skin (Integument)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441980/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Wilfredo Lopez-Ojeda, Amarendra Pandey, Mandy Alhajj, Amanda M. Oakley; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O89",
+   "title": "StatPearls: External Ear Anatomy",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470359/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Andrew E. Sutton, Zachary Geiger; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O90",
+   "title": "How Do We Hear?",
+   "url": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+   "licence": "Public domain unless otherwise stated on the page (NIDCD copyright policy)",
+   "credit": "National Institute on Deafness and Other Communication Disorders, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O91",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Gallbladder",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459288/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mark W. Jones, Bradley Boget, Tafline C. Arbor, Michael Young; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O92",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Adrenal Glands (Suprarenal Glands)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482264/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Rishi Megha, Chase J. Wehrle, Sarang Kashyap, Stephen W. Leslie; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O93",
+   "title": "SEER Training Modules: Adrenal Gland",
+   "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/adrenal.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O94",
+   "title": "StatPearls: Anatomy, Thorax: Diaphragm",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519558/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kanwal Naveen S. Bains, Sarang Kashyap, Sarah L. Lappin; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O95",
+   "title": "Gray's Anatomy, 1918 edition, page 407: movements of the diaphragm",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/407/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O96",
+   "title": "SEER Training Modules: Mechanics of Ventilation",
+   "url": "https://training.seer.cancer.gov/anatomy/respiratory/mechanics.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O97",
+   "title": "SEER Training Modules: Penis",
+   "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/penis.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O98",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Penis",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482236/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Peter Sam, Chad A. LaGrange; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O99",
+   "title": "SEER Training Modules: Duct System",
+   "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/duct.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O100",
+   "title": "Gray's Anatomy, 1918 edition, pages 1245 to 1246: the ductus deferens",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1245/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O101",
+   "title": "SEER Training Modules: Testes",
+   "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/testes.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O102",
+   "title": "SEER Training Modules: Gonads",
+   "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/gonads.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O103",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Seminal Vesicle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499854/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Alastair C. McKay, Nkiruka Odeluga, Jay Jiang, Sandeep Sharma; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O104",
+   "title": "SEER Training Modules: Accessory Glands",
+   "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/glands.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O105",
+   "title": "Gray's Anatomy, 1918 edition, page 1252: the prostate",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1252/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O106",
+   "title": "SEER Training Modules: Prostate Cancer, Anatomy",
+   "url": "https://training.seer.cancer.gov/prostate/anatomy/",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O107",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Prostate",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK540987/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Omesh Singh, Srinivasa Rao Bolla; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O108",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis Ureter",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532980/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hernan A. Lescay, Jay Jiang, Stephen W. Leslie, Faiz Tuma; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O109",
+   "title": "SEER Training Modules: Ureters",
+   "url": "https://training.seer.cancer.gov/anatomy/urinary/components/ureters.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O110",
+   "title": "SEER Training Modules: Kidneys",
+   "url": "https://training.seer.cancer.gov/anatomy/urinary/components/kidney.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O111",
+   "title": "Gray's Anatomy, 1918 edition, page 1215: the kidneys",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1215/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O112",
+   "title": "The Urinary Tract and How It Works",
+   "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works",
+   "licence": "Most of the site is copyright free; NIDDK asks to be named as the source (NIDDK copyright page)",
+   "credit": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O113",
+   "title": "Your Kidneys and How They Work",
+   "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+   "licence": "Most of the site is copyright free; NIDDK asks to be named as the source (NIDDK copyright page)",
+   "credit": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O114",
+   "title": "SEER Training Modules: Urethra",
+   "url": "https://training.seer.cancer.gov/anatomy/urinary/components/urethra.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O115",
+   "title": "Gray's Anatomy, 1918 edition, page 1234: the male urethra",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1234/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O116",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Bladder",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK531465/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Esra S. Shermadou, Sajedur Rahman, Stephen W. Leslie; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O117",
+   "title": "SEER Training Modules: Urinary Bladder",
+   "url": "https://training.seer.cancer.gov/anatomy/urinary/components/bladder.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O118",
+   "title": "Gray's Anatomy, 1918 edition, page 1273: the thymus",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1273/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O119",
+   "title": "StatPearls: Anatomy, Head and Neck, Thymus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539748/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kailey Remien, Felix Jozsa, Arif Jan; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O120",
+   "title": "SEER Training Modules: Thymus",
+   "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/thymus.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O121",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Anal Canal",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554531/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Abdelwahab Ahmed, Tafline C. Arbor, Waqar A. Qureshi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O122",
+   "title": "Nerve fibre organisation in the human optic nerve and chiasm: what do we really know? (Eye, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11306597/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Pratap R. Pawar, Joshua Booth, Andrew Neely, Gawn McIlwaine, Christian J. Lueck; doi 10.1038/s41433-024-03137-7; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "O123",
+   "title": "Structural similarities and differences between the human and the mouse pancreas (Islets, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4589993/",
+   "licence": "Creative Commons Attribution-NonCommercial 3.0 (CC BY-NC 3.0); used for facts only, no text copied",
+   "credit": "Jurij Dolenšek, Marjan Slak Rupnik, Andraž Stožer",
+   "accessed": "2026-12-28"
+  }
+ ]
+}

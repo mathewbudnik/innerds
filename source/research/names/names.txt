@@ -1,0 +1,746 @@
+# The names of all parts, by page (the rule: RULE.md). key without its side | name, "~" where left or right goes if not in front | also called, separated by
+# "?" before a word: only for the search, not said on the sheet
+# "cortex-front = cortex": a piece of a part that is cut open; both are one thing, go by the name of the second and light up together
+# "group:" and "chip:" lines rename a page's groups and chips. What is not listed keeps the name it has.
+[body]
+femur | Femur | thigh bone
+tibia | Tibia | shin bone
+fibula | Fibula | calf bone
+patella | Patella | kneecap
+humerus | Humerus | upper arm bone
+clavicle | Clavicle | collarbone
+scapula | Scapula | shoulder blade
+sternum | Sternum | breastbone
+mandible | Mandible | lower jaw
+maxilla | Maxilla | upper jaw
+zygomatic-bone | Zygomatic bone | cheekbone
+hip-bone | Coxal bone | hip bone; os coxae
+sacrum | Sacrum and coccyx | ?tailbone
+calcaneus | Calcaneus | heel bone
+talus | Talus | ankle bone
+cuboid-bone | Cuboid | ?cuboid bone
+navicular-bone-of-foot | Navicular | ?navicular bone
+medial-cuneiform-bone | Medial cuneiform | ?medial cuneiform bone
+intermediate-cuneiform-bone | Intermediate cuneiform | ?intermediate cuneiform bone
+lateral-cuneiform-bone | Lateral cuneiform | ?lateral cuneiform bone
+triquetral | Triquetrum | triquetral bone
+ethmoid | Ethmoid bone |
+lower-teeth | Mandibular teeth | lower teeth
+upper-teeth | Maxillary teeth | upper teeth
+nose-cartilages | Nasal cartilages | ?cartilages of the nose
+spinal-discs | Intervertebral discs | ?discs of the spine
+rib-cartilages | Costal cartilages | rib cartilages
+atlas | Atlas (C1) | ?first cervical vertebra
+axis | Axis (C2) | ?second cervical vertebra
+brain-arteries | Arteries of the brain | ?cerebral arteries; ?cerebellar arteries; ?ophthalmic artery; ?circle of Willis
+carotid-artery | Common and internal carotid arteries | ?carotid artery
+small-aorta-branches | Bronchial, esophageal, inferior phrenic, lumbar and median sacral arteries | ?small branches of the aorta
+rib-arteries | Posterior intercostal and subcostal arteries | ?arteries between the ribs
+chest-wall-arteries | Internal thoracic and epigastric arteries | ?arteries of the chest and belly wall; ?internal mammary artery
+chest-wall-veins | Internal thoracic, anterior intercostal and epigastric veins | ?veins of the chest and abdominal wall
+azygos-veins | Azygos and lumbar veins | ?veins of the lower back; ?hemiazygos vein
+lower-leg-veins | Tibial and fibular veins | ?deep veins of the lower leg; ?peroneal veins
+neck-arteries | Thyrocervical and costocervical trunks | ?lower neck arteries; ?inferior thyroid artery
+deep-arm-veins | Brachial, radial and ulnar veins | ?deep veins of the arm
+heart-veins | Cardiac veins | ?veins of the heart
+lung-arteries | Branches of the ~ pulmonary artery | ?lobar arteries; ?segmental arteries; ?arteries of the lung
+lung-veins | Pulmonary veins | ?veins of the lung
+portal-vein | Hepatic portal vein and tributaries | portal system; ?superior mesenteric vein; ?inferior mesenteric vein; ?splenic vein; ?gastric veins | Hepatic portal vein
+celiac-arteries | Celiac trunk and branches | ?celiac artery; ?splenic artery; ?common hepatic artery; ?left gastric artery; ?gastroduodenal artery | Celiac trunk
+hepatic-veins | Hepatic veins | ?veins of the liver
+renal-artery | Renal artery | ?kidney artery
+renal-vein | Renal vein | ?kidney vein
+brachiocephalic-artery | Brachiocephalic trunk | brachiocephalic artery; innominate artery
+fibular-artery | Fibular artery | peroneal artery
+venous-sinuses | Dural venous sinuses | ?venous sinuses of the brain
+brain-veins | Cerebral veins | ?veins of the brain
+gums | Gingiva | gums
+esophagus | Esophagus | gullet
+appendix | Appendix | vermiform appendix
+colon-bands | Teniae coli | ?muscle bands of the colon
+pharynx | Pharynx | throat
+trachea | Trachea | windpipe
+larynx | Larynx | voice box
+upper-lobe | Superior lobe of the ~ lung | upper lobe
+middle-lobe | Middle lobe of the ~ lung |
+lower-lobe | Inferior lobe of the ~ lung | lower lobe
+bladder | Urinary bladder | bladder
+adrenal-gland | Adrenal gland | suprarenal gland
+pituitary-gland | Pituitary gland | hypophysis
+aortic-lymph-nodes | Lumbar lymph nodes | ?lymph nodes along the abdominal aorta; para-aortic nodes
+arm-lymph-vessels | Lymphatic vessels of the ~ upper limb | ?arm lymph vessels
+leg-lymph-vessels | Lymphatic vessels of the ~ lower limb | ?leg lymph vessels
+armpit-lymph-nodes | Axillary lymph nodes | armpit lymph nodes
+chest-lymph-nodes | Thoracic lymph nodes | ?chest lymph nodes
+elbow-lymph-nodes | Cubital lymph nodes | elbow lymph nodes; epitrochlear nodes
+groin-lymph-nodes | Inguinal lymph nodes | groin lymph nodes
+iliac-lymph-nodes | Iliac lymph nodes | ?pelvic lymph nodes
+knee-lymph-nodes | Popliteal lymph nodes | knee lymph nodes
+neck-lymph-nodes | Cervical lymph nodes | neck lymph nodes
+sperm-ducts | Ductus deferentes | vasa deferentia; ?ductus deferens; ?vas deferens; ?sperm ducts
+testes | Testes and epididymides | ?testicles
+seminal-vesicles | Seminal vesicles | seminal glands
+eye-muscles | Extraocular muscles | eye muscles
+leg-membrane | Interosseous membrane of the ~ leg | ?membrane between the bones of the leg
+forearm-membrane | Interosseous membrane of the ~ forearm | ?membrane between the bones of the forearm
+achilles-tendon | Calcaneal tendon | Achilles tendon
+pelvic-floor | Pelvic diaphragm | pelvic floor; ?levator ani and coccygeus
+outer-intercostal-muscles | External intercostals | ?outer rib muscles
+inner-intercostal-muscles | Internal and innermost intercostals | ?inner rib muscles
+deep-spine-muscles | Rotatores, interspinales, intertransversarii and levatores costarum | ?small deep muscles of the spine
+flexor-retinaculum | Flexor retinaculum of the ~ wrist | transverse carpal ligament; ?wrist band
+deep-neck-flexors | Prevertebral muscles | deep neck flexors; ?longus colli and longus capitis
+anal-sphincter | External anal sphincter | outer anal sphincter
+larynx-muscles | Laryngeal muscles | ?muscles of the voice box
+fibularis-longus | Fibularis longus | peroneus longus
+fibularis-brevis | Fibularis brevis | peroneus brevis
+fibularis-tertius | Fibularis tertius | peroneus tertius
+quadratus-plantae | Quadratus plantae | flexor accessorius
+transversus-thoracis | Transversus thoracis | triangularis sterni
+depressor-anguli-oris | Depressor anguli oris | triangularis
+left-epicranial-aponeurosis | Epicranial aponeurosis, left half | galea aponeurotica
+right-epicranial-aponeurosis | Epicranial aponeurosis, right half | galea aponeurotica
+common-fibular-nerve | Common fibular nerve | common peroneal nerve
+patellar-ligament | Patellar ligament | patellar tendon
+ankle-retinacula | Retinacula of the ~ ankle | ?ankle bands
+extensor-retinaculum | Extensor retinaculum of the ~ wrist | ?wrist band at the back
+wrist-disc | Articular disc of the ~ distal radioulnar joint | triangular fibrocartilage
+jaw-disc | Articular disc of the ~ temporomandibular joint | ?disc of the jaw joint
+# from the pieces that are still being modeled
+face-veins | Facial and retromandibular veins |
+gluteal-arteries | Superior and inferior gluteal arteries |
+pelvic-arteries | Vesical, middle rectal, lateral sacral and iliolumbar arteries | ?umbilical artery; ?arteries of the pelvis | Vesical and rectal arteries
+anterior-longitudinal-ligament | Anterior longitudinal ligament | ?ALL; ?ligaments of the spine
+posterior-longitudinal-ligament | Posterior longitudinal ligament | ?PLL; ?ligaments of the spine
+supraspinous-ligament | Supraspinous ligament | supraspinal ligament
+ligamenta-flava | Ligamenta flava | yellow ligaments; ?ligamentum flavum
+transverse-ligament-of-atlas | Transverse ligament of the atlas | ?cruciate ligament of the atlas
+alar-ligament | Alar ligament | check ligament
+coracoclavicular-ligament | Coracoclavicular ligament | ?conoid ligament; ?trapezoid ligament
+coracoacromial-ligament | Coracoacromial ligament |
+coracohumeral-ligament | Coracohumeral ligament |
+acromioclavicular-ligament | Acromioclavicular ligament |
+glenohumeral-capsule | Capsule of the ~ shoulder joint | ?glenohumeral ligaments; ?joint capsule of the shoulder
+glenoid-labrum | Glenoid labrum |
+subacromial-bursa | Subacromial bursa | ?subdeltoid bursa
+ulnar-collateral-ligament | Ulnar collateral ligament of the ~ elbow | medial collateral ligament of the elbow; ?UCL
+radial-collateral-ligament | Radial collateral ligament of the ~ elbow | ?lateral collateral ligament of the elbow; ?lateral ulnar collateral ligament
+annular-ligament | Annular ligament of the ~ radius |
+temporomandibular-ligament | Lateral temporomandibular ligament | lateral ligament of the jaw joint
+sphenomandibular-ligament | Sphenomandibular ligament |
+stylomandibular-ligament | Stylomandibular ligament |
+iliofemoral-ligament | Iliofemoral ligament | Y ligament; ?ligament of Bigelow
+pubofemoral-ligament | Pubofemoral ligament |
+ischiofemoral-ligament | Ischiofemoral ligament |
+hip-joint-capsule | Capsule of the ~ hip joint | ?hip capsule | Capsule of the ~ hip
+ligament-of-head-of-femur | Ligament of the head of the ~ femur | ligamentum teres of the femur; ?round ligament of the femur
+inguinal-ligament | Inguinal ligament | Poupart ligament
+anterior-sacroiliac-ligament | Anterior sacroiliac ligament |
+posterior-sacroiliac-ligament | Posterior sacroiliac ligament | ?dorsal sacroiliac ligament
+sacrotuberous-ligament | Sacrotuberous ligament |
+sacrospinous-ligament | Sacrospinous ligament |
+anterior-cruciate-ligament | Anterior cruciate ligament | ACL
+posterior-cruciate-ligament | Posterior cruciate ligament | PCL
+tibial-collateral-ligament | Tibial collateral ligament | medial collateral ligament; MCL
+fibular-collateral-ligament | Fibular collateral ligament | lateral collateral ligament; LCL
+medial-meniscus | Medial meniscus | ?inner meniscus
+lateral-meniscus | Lateral meniscus | ?outer meniscus
+suprapatellar-bursa | Suprapatellar bursa | ?bursa above the kneecap
+prepatellar-bursa | Prepatellar bursa | ?bursa in front of the kneecap
+infrapatellar-bursa | Deep infrapatellar bursa | ?bursa below the kneecap
+anterior-talofibular-ligament | Anterior talofibular ligament | ATFL
+posterior-talofibular-ligament | Posterior talofibular ligament | PTFL
+calcaneofibular-ligament | Calcaneofibular ligament | CFL
+deltoid-ligament | Deltoid ligament | medial collateral ligament of the ankle
+anterior-tibiofibular-ligament | Anterior tibiofibular ligament | AITFL; ?anterior inferior tibiofibular ligament; ?syndesmosis
+posterior-tibiofibular-ligament | Posterior tibiofibular ligament | PITFL; ?posterior inferior tibiofibular ligament; ?syndesmosis
+plantar-calcaneonavicular-ligament | Plantar calcaneonavicular ligament | spring ligament
+pubic-symphysis | Interpubic disc | interpubic fibrocartilage
+perineal-muscles | Superficial transverse perineal muscles | ?perineal body
+eye-socket-nerves | Nerves of the ~ orbit | ?nerves of the eye socket
+tear-gland | Lacrimal apparatus | ?tear gland and ducts
+brain-stem | Brainstem | ?brain stem
+ears | Auricles | pinnae; ?outer ears; ?external ears
+solar-plexus | Celiac plexus | solar plexus
+nerves-of-the-heart | Cardiac plexus | ?nerves of the heart
+nerves-of-the-bowel | Mesenteric plexuses | ?nerves of the bowel
+nerves-of-the-pelvis | Hypogastric plexuses | ?nerves of the pelvis; ?pelvic plexus
+skin | Skin | ?integument
+pulmonary-trunk | Pulmonary trunk and arteries | ?left pulmonary artery; ?right pulmonary artery | Pulmonary trunk
+superior-vena-cava | Superior vena cava and brachiocephalic veins | ?innominate vein | Superior vena cava
+vena-cava-of-the-chest | Superior vena cava |
+basilic-vein | Basilic vein | ?median cubital vein
+femoral-vein | Femoral vein | ?deep femoral vein; ?profunda femoris vein
+optic-nerves | Optic nerves, chiasm and tracts | | Optic nerves
+sacral-spinal-nerves | Sacral and coccygeal spinal nerves |
+gemellus-superior | Superior gemellus | ?gemellus superior
+gemellus-inferior | Inferior gemellus | ?gemellus inferior
+frontal-belly-of-occipitofrontalis | Frontal belly of occipitofrontalis | frontalis
+occipital-belly-of-occipitofrontalis | Occipital belly of occipitofrontalis | occipitalis
+stylohyoid | Stylohyoid | ?stylohyoid ligament
+chip: Skeleton | Skeletal
+chip: Muscles | Muscular
+chip: Nerves | Nervous
+chip: Circulation | Circulatory
+chip: Breathing | Respiratory
+chip: Digestion | Digestive
+chip: Hormones | Endocrine
+chip: Lymph | Lymphatic
+chip: Skin | Integumentary | Skin
+
+[heart]
+mitral-valve | Mitral valve | left atrioventricular valve; bicuspid valve
+tricuspid-valve | Tricuspid valve | right atrioventricular valve
+mitral-cords | Chordae tendineae of the mitral valve | tendinous cords; ?heart strings
+tricuspid-cords | Chordae tendineae of the tricuspid valve | tendinous cords; ?heart strings
+papillary-muscles-left | Papillary muscles of the left ventricle |
+papillary-muscles-right | Papillary muscles of the right ventricle |
+right-atrium-front | Right atrium, anterior part | | Right atrium
+right-atrium-back | Right atrium, posterior part |
+oval-fossa | Fossa ovalis | oval fossa; ?foramen ovale; ?fetal circulation
+aorta | Aorta | ?ductus arteriosus; ?fetal circulation
+left-auricle | Left auricle | left atrial appendage
+interventricular-septum | Interventricular septum | ?wall between the ventricles
+surface-fat | Epicardial fat | ?surface fat of the heart
+arch-branches | Branches of the aortic arch | ?brachiocephalic trunk; ?left common carotid artery; ?left subclavian artery
+left-main-coronary-artery | Left coronary artery | left main coronary artery
+left-anterior-descending-artery | Anterior interventricular artery | left anterior descending artery; ?LAD
+posterior-interventricular-artery | Posterior interventricular artery | posterior descending artery; ?PDA
+sinoatrial-node | Sinoatrial node | sinus node; SA node; ?pacemaker of the heart; ?sinuatrial node
+atrioventricular-node | Atrioventricular node | AV node
+atrioventricular-bundle | Atrioventricular bundle | bundle of His; ?His bundle; ?AV bundle
+left-bundle-branch | Left bundle branch | left branch of the atrioventricular bundle; ?LBB
+right-bundle-branch | Right bundle branch | right branch of the atrioventricular bundle; ?RBB
+subendocardial-branches | Subendocardial branches | Purkinje fibers; ?conduction myofibers
+subendocardial-branches-left = subendocardial-branches
+subendocardial-branches-right = subendocardial-branches
+group: Fat | Epicardial fat
+chip: Muscle | Myocardium
+chip: Fat | Epicardial fat
+
+[brain]
+outer-occipital-gyri | Lateral occipital gyri |
+heschls-gyrus | Transverse temporal gyrus | Heschl gyrus
+surface-arteries | Cortical branches of the ~ cerebral arteries | ?surface arteries of the brain
+surface-veins | Superficial cerebral veins | ?surface veins of the brain
+arachnoid | Arachnoid mater of the ~ cerebral hemisphere | arachnoid membrane
+base-arteries | Cerebral arterial circle, vertebral and basilar arteries | ?circle of Willis; ?arteries at the base | Cerebral arterial circle
+fornix | Fornix and mammillothalamic tract | | Fornix
+pineal-gland | Pineal gland and habenula | | Pineal gland
+optic-chiasm | Optic chiasm and tracts | | Optic chiasm
+cerebellar-peduncles | Cerebellar white matter and peduncles |
+deep-cerebellar-nuclei | Cerebellar nuclei | deep cerebellar nuclei
+basal-forebrain | Basal forebrain and septal nuclei |
+subthalamic-nucleus | Subthalamic nucleus and zona incerta |
+white-matter | White matter of the ~ cerebral hemisphere |
+olfactory-bulb | Olfactory bulb, tract and cortex | ?olfactory nerve; ?first cranial nerve | olfactory bulb
+nerve-roots | Oculomotor, trigeminal and abducens nerves | ?cranial nerves III, V and VI
+colliculi | Superior and inferior colliculi | ?tectal plate
+inferior-olive | Inferior olivary nucleus | inferior olive
+amygdala | Amygdala | amygdaloid body
+cerebral-peduncle | Crus cerebri | ?cerebral peduncle; ?cerebral crus
+midbrain | Tegmentum of the midbrain | ?midbrain | Midbrain
+straight-gyrus | Straight gyrus | gyrus rectus
+pituitary-gland | Pituitary gland | hypophysis
+group: Inner parts | Deep structures
+group: Fluid spaces | Ventricular system
+group: Stem and cerebellum | Brainstem and cerebellum
+group: Vessels and membranes | Vessels and meninges
+chip: Cortex | Cerebral cortex
+chip: Deep parts | Deep structures | Nuclei and tracts
+chip: Fluid spaces | Ventricular system | Four ventricles
+chip: Stem and cerebellum | Brainstem and cerebellum
+
+[eye]
+sclera | Sclera | white of the eye
+macula | Macula | macula lutea; ?yellow spot
+tear-gland | Lacrimal gland | tear gland
+superior-oblique | Superior oblique and trochlea | ?pulley | Superior oblique
+lens-fibers | Zonular fibers | suspensory ligament of the lens
+drainage-ring | Trabecular meshwork and scleral venous sinus | ?canal of Schlemm; ?drainage ring | Trabecular meshwork
+levator | Levator palpebrae superioris | ?lifter of the upper eyelid
+tendon-ring | Common tendinous ring | annulus of Zinn
+group: Layers of the wall | Layers of the eyeball
+group: Lens and gel | Lens and vitreous body
+group: Front of the eye | Anterior segment
+group: Muscles and nerve | Muscles, optic nerve and lacrimal gland
+chip: Focusing | Accommodation | How the lens focuses
+chip: Moving | Extraocular muscles
+chip: Wall | Layers of the eyeball
+chip: Fluid | Aqueous humor and tears | Where they form and drain
+
+[lungs]
+upper-lobe | Superior lobe of the ~ lung | upper lobe | superior lobe
+middle-lobe | Middle lobe of the ~ lung | | middle lobe
+lower-lobe | Inferior lobe of the ~ lung | lower lobe | inferior lobe
+trachea | Trachea | windpipe
+windpipe-rings | Tracheal cartilages | ?rings of the windpipe
+windpipe-foot | Tracheal bifurcation | ?foot of the windpipe
+main-bronchus | Main bronchus | primary bronchus
+lobar-bronchi | Lobar bronchi | secondary bronchi
+segmental-bronchi | Segmental bronchi | tertiary bronchi
+bronchus-rings | Cartilages of the ~ main bronchus |
+plates | Cartilages of the ~ intrapulmonary bronchi | ?cartilage plates | bronchial cartilages
+lung-trunk | Pulmonary trunk |
+lung-arteries | Pulmonary artery |
+lung-veins | Pulmonary veins |
+hilum | Hilum of the ~ lung | ?pleura; ?pleural cavity; ?pulmonary ligament
+right-apical-segment | Right apical segment | S1 | S1
+right-posterior-segment | Right posterior segment | S2 | S2
+right-anterior-segment | Right anterior segment | S3 | S3
+right-lateral-segment | Right lateral segment | S4 | S4
+right-medial-segment | Right medial segment | S5 | S5
+right-superior-segment | Right superior segment | S6 | S6
+right-medial-basal-segment | Right medial basal segment | S7 | S7
+right-anterior-basal-segment | Right anterior basal segment | S8 | S8
+right-lateral-basal-segment | Right lateral basal segment | S9 | S9
+right-posterior-basal-segment | Right posterior basal segment | S10 | S10
+left-apical-segment | Left apical segment | ?S1; ?S1+2; ?apicoposterior segment | S1+2
+left-posterior-segment | Left posterior segment | ?S2; ?S1+2; ?apicoposterior segment | S1+2
+left-anterior-segment | Left anterior segment | S3 | S3
+left-superior-lingular-segment | Left superior lingular segment | S4 | S4
+left-inferior-lingular-segment | Left inferior lingular segment | S5 | S5
+left-superior-segment | Left superior segment | S6 | S6
+left-medial-basal-segment | Left medial basal segment | ?S7; ?S7+8; ?anteromedial basal segment | S7+8
+left-anterior-basal-segment | Left anterior basal segment | ?S8; ?S7+8; ?anteromedial basal segment | S7+8
+left-lateral-basal-segment | Left lateral basal segment | S9 | S9
+left-posterior-basal-segment | Left posterior basal segment | S10 | S10
+group: Cartilage | Cartilages
+group: Arteries | Pulmonary arteries
+group: Veins | Pulmonary veins and hila
+group: Segments | Bronchopulmonary segments
+chip: Airways | Airways | Trachea to small bronchi
+
+[kidney]
+cortex | Renal cortex |
+capsule | Renal capsule | fibrous capsule of the kidney
+adrenal-gland | Adrenal gland | suprarenal gland
+cortex-front = cortex
+columns-front = columns
+pyramid-front = pyramid
+papilla-front = papilla
+minor-calyx-front = minor-calyx
+major-calyx-front = major-calyx
+renal-pelvis-front = renal-pelvis
+sinus-fat-front = sinus-fat
+group: Cortex and columns | Renal cortex and columns
+group: Pyramids | Renal pyramids
+group: Cups and funnel | Calyces, renal pelvis and ureter
+group: Fat | Renal sinus fat
+group: Front half | Anterior half
+group: Outside | Capsule and adrenal gland
+chip: Urine path | Collecting system | Calyces, pelvis, ureter
+chip: Tissue | Parenchyma | Cortex and medulla
+chip: Around it | Surroundings | Capsule, fat, adrenal gland
+
+[female]
+uterus | Uterus | womb
+uterine-lining | Endometrium | ?lining of the uterus
+cervix | Cervix | neck of the uterus
+vagina | Vagina |
+urethra | Urethra | ?urethral sphincter; ?internal urethral sphincter; ?external urethral sphincter
+left-fallopian-tube | Left uterine tube | fallopian tube; oviduct
+right-fallopian-tube | Right uterine tube | fallopian tube; oviduct
+fimbriae | Fimbriae of the ~ uterine tube | | fimbriae
+corpus-luteum | Corpus luteum | yellow body
+follicles | Ovarian follicles |
+broad-ligament | Broad ligament of the uterus |
+round-ligament | Round ligament of the uterus |
+suspensory-ligament | Suspensory ligament of the ~ ovary | infundibulopelvic ligament
+ovarian-ligament | Ovarian ligament | utero-ovarian ligament
+cardinal-ligament | Cardinal ligament | transverse cervical ligament
+uterosacral-ligament | Uterosacral ligament | rectouterine ligament
+female-ureters | Pelvic part of the ~ ureter |
+vestibular-bulbs | Vestibular bulb | bulb of the vestibule
+vestibular-glands | Greater vestibular gland | Bartholin gland
+clitoral-nerves | Dorsal nerve of the clitoris |
+bladder | Urinary bladder | bladder
+pelvic-floor | Levator ani | ?pelvic floor
+pelvis | Bony pelvis |
+uterus-front = uterus
+uterine-lining-front = uterine-lining
+cervix-front = cervix
+vagina-front = vagina
+right-fallopian-tube-front = right-fallopian-tube
+left-ovary | Left ovary |
+left-ovary-front = left-ovary
+corpus-luteum-front = corpus-luteum
+follicles-front = follicles
+group: Tubes and ovaries | Uterine tubes and ovaries
+group: Front half | Anterior half
+group: Neighbors | Neighboring organs
+chip: Tubes and ovaries | Uterine tubes and ovaries
+chip: Neighbors | Neighboring organs
+chip: Uterus | Uterus | Wall, endometrium, cervix
+
+[female-pelvis]
+uterus | Uterus | womb
+uterine-lining | Endometrium | ?lining of the uterus
+cervix | Cervix | neck of the uterus
+fallopian-tube | Uterine tube | fallopian tube; oviduct
+fimbriae | Fimbriae of the ~ uterine tube | | fimbriae
+broad-ligament | Broad ligament of the uterus |
+round-ligament | Round ligament of the uterus |
+suspensory-ligament | Suspensory ligament of the ~ ovary | infundibulopelvic ligament
+ovarian-ligament | Ovarian ligament | utero-ovarian ligament
+cardinal-ligament | Cardinal ligament | transverse cervical ligament
+uterosacral-ligament | Uterosacral ligament | rectouterine ligament
+female-ureters | Pelvic part of the ~ ureter |
+vestibular-bulbs | Vestibular bulb | bulb of the vestibule
+vestibular-glands | Greater vestibular gland | Bartholin gland
+clitoral-nerves | Dorsal nerve of the clitoris |
+bladder | Urinary bladder | bladder
+pelvic-floor | Levator ani | ?pelvic floor; ?perineal body
+pelvis | Bony pelvis |
+vagina | Vagina |
+urethra | Urethra | ?urethral sphincter; ?internal urethral sphincter; ?external urethral sphincter
+rectum | Rectum |
+clitoris | Clitoris |
+peritoneum | Peritoneum |
+uterus-left = uterus
+uterine-lining-left = uterine-lining
+cervix-left = cervix
+vagina-left = vagina
+bladder-left = bladder
+urethra-left = urethra
+rectum-left = rectum
+peritoneum-left = peritoneum
+clitoris-left = clitoris
+pelvic-floor-left = pelvic-floor
+pelvis-left = pelvis
+group: Tubes and ovaries | Uterine tubes and ovaries
+group: Surroundings | Neighboring organs
+chip: Tubes and ovaries | Uterine tubes and ovaries
+chip: Bowel and bones | Rectum and bony pelvis | Levator ani
+
+[male]
+seminiferous-tubules | Seminiferous tubules |
+tubules-loose | Lobules of the testis, loosened | ?loose lobules
+tubules-threads | Seminiferous tubules, uncoiled | ?single tubules
+left-testis-sac | Left tunica vaginalis | ?clear sac
+right-testis-sac | Right tunica vaginalis | ?clear sac
+sperm-duct | Ductus deferens | vas deferens; ?sperm duct
+sperm-duct-end | Pelvic part of the ~ ductus deferens | ?vas deferens; ?sperm duct
+left-testicular-veins | Left pampiniform plexus and testicular vein | ?testicular veins
+right-testicular-veins | Right pampiniform plexus and testicular vein | ?testicular veins
+cremaster | Cremaster |
+seminal-vesicle | Seminal vesicle | seminal gland
+bulbourethral-glands | Bulbourethral glands | Cowper glands
+prostate-front | Anterior fibromuscular stroma of the prostate | ?front of the prostate | Anterior stroma
+prostate-outer-zone | Peripheral zone of the prostate | ?outer zone | Peripheral zone
+prostate-central-zone | Central zone of the prostate | | Central zone
+prostate-transition-zone | Transition zone of the prostate | | Transition zone
+prostate-nerves | Right prostatic neurovascular bundle | ?nerve bundle of the prostate
+prostate-nerves-left | Left prostatic neurovascular bundle | ?nerve bundle of the prostate
+urethra | Urethra | ?urethral sphincter; ?internal urethral sphincter; ?external urethral sphincter
+urethra-penis | Spongy urethra | penile urethra
+glans | Glans penis |
+penile-vessels | Dorsal arteries and vein of the penis | ?vessels of the penis
+bladder | Urinary bladder | bladder
+pelvic-floor | Levator ani | ?pelvic floor
+pelvis | Bony pelvis |
+male-ureters | Pelvic part of the ureters |
+root-muscles | Bulbospongiosus and ischiocavernosus | ?muscles of the root
+left-testis | Left testis |
+left-testis-cover = left-testis
+left-testicular-veins-front = left-testicular-veins
+left-cremaster-inner = left-cremaster
+left-seminal-vesicle-half = left-seminal-vesicle
+prostate-front-left = prostate-front
+prostate-outer-zone-left = prostate-outer-zone
+prostate-central-zone-left = prostate-central-zone
+prostate-transition-zone-left = prostate-transition-zone
+urethra-left = urethra
+corpora-cavernosa-front = corpora-cavernosa
+group: Left cord | Left spermatic cord
+group: Neighbors | Neighboring organs
+chip: Way of the sperm | Sperm pathway | Tubules to urethra
+chip: Neighbors | Neighboring organs
+
+[stomach]
+serosa | Serosa | outer coat
+stomach-arteries | Arteries of the greater curvature and fundus | ?gastroomental arteries; ?gastroepiploic arteries; ?short gastric arteries | Arteries
+stomach-veins | Veins of the greater curvature and fundus | ?gastroomental veins; ?gastroepiploic veins; ?short gastric veins | Veins
+lesser-arteries | Arteries of the lesser curvature | ?gastric arteries
+lesser-veins | Veins of the lesser curvature | ?gastric veins
+curve-fat | Fat of the greater omentum | ?greater omentum; ?fat along the curvatures
+lesser-fat | Fat of the lesser omentum | ?lesser omentum
+vagus-branches | Vagal trunks and gastric branches | ?vagus nerve | Vagal trunks
+esophagus-end | Distal esophagus | ?abdominal part of the esophagus; ?end of the esophagus | Esophagus
+duodenum-start | Superior part of the duodenum | first part of the duodenum | Duodenum
+long-muscle | Longitudinal muscle layer | ?lengthwise muscle | Longitudinal muscle
+circular-muscle | Circular muscle layer | | Circular muscle
+oblique-muscle | Oblique muscle layer | | Oblique muscle
+lining | Gastric mucosa and folds | lining of the stomach; ?rugae | Mucosa
+gastric-gland | Gastric gland, enlarged |
+pit-cells | Surface mucous cells | pit cells; foveolar cells
+neck-cells | Mucous neck cells | | Neck cells
+hormone-cells | Enteroendocrine cells | ?hormone cells
+submucosa | Submucosa |
+pyloric-sphincter | Pyloric sphincter |
+serosa-front = serosa
+long-muscle-front = long-muscle
+circular-muscle-front = circular-muscle
+pyloric-sphincter-front = pyloric-sphincter
+oblique-muscle-front = oblique-muscle
+submucosa-front = submucosa
+lining-front = lining
+esophagus-end-front = esophagus-end
+duodenum-start-front = duodenum-start
+group: Gland | Gastric gland
+group: Lining | Mucosa and submucosa
+group: Lengthwise muscle | Longitudinal muscle
+group: Outside | Serosa and vessels
+chip: Inside | Mucosa and submucosa
+chip: Gland | Gastric gland
+
+[liver]
+round-ligament | Round ligament of the liver and ligamentum venosum | ?ligamentum teres | Round ligament
+vena-cava | Inferior vena cava |
+lobule | Hepatic lobule, enlarged | ?liver lobule | Lobule
+portal-vein | Hepatic portal vein | portal vein | Portal vein
+hepatic-artery | Common and proper hepatic arteries | ?hepatic artery proper | Hepatic artery
+caudate-lobe | Caudate lobe | segment 1
+segment-2 | Segment 2 | left posterior lateral segment
+segment-3 | Segment 3 | left anterior lateral segment
+segment-4a | Segment 4a | ?left medial segment
+segment-4b | Segment 4b | quadrate lobe; ?left medial segment
+segment-5 | Segment 5 | anterior medial segment
+segment-6 | Segment 6 | anterior lateral segment
+segment-7 | Segment 7 | posterior lateral segment
+segment-8 | Segment 8 | posterior medial segment
+bare-area | Bare area of the liver | | Bare area
+coronary-ligament | Coronary and triangular ligaments | | Coronary ligament
+capsule | Fibrous capsule of the liver | Glisson capsule | Fibrous capsule
+liver-cells | Hepatocyte plates | ?plates of liver cells | Hepatocytes
+sinusoids | Hepatic sinusoids | | Sinusoids
+gallbladder-front = gallbladder
+group: Lobule | Hepatic lobule
+group: Portal vein | Hepatic portal vein
+group: Artery and ducts | Hepatic artery and bile ducts
+chip: Bile | Biliary system
+chip: Lobule | Hepatic lobule
+group: Hepatic veins | Hepatic veins, vena cava and caudate lobe
+
+[muscle]
+long-head | Long head of the biceps brachii | | Long head
+short-head | Short head of the biceps brachii | | Short head
+long-head-tendon | Tendon of the long head | | Long head tendon
+elbow-tendon | Distal tendon of the biceps brachii | distal biceps tendon; ?tendon at the elbow | Distal tendon
+side-sheet | Bicipital aponeurosis | lacertus fibrosus
+short-head-sheet | Aponeurosis of the short head | ?front sheet | Aponeurosis
+muscle-sheath | Epimysium | ?sheath of the muscle
+muscle-nerve | Musculocutaneous nerve | ?nerve of the muscle
+muscle-vessels | Brachial vessels and muscular branch | ?artery and veins of the muscle | Brachial vessels
+fascicles | Muscle fascicles | ?bundles of fibers | Fascicle
+fascicles-copy | Small copy of the fascicle |
+muscle-capillaries | Capillaries |
+fiber | Muscle fiber | muscle cell
+fiber-copy | Small copy of the muscle fiber |
+fiber-nuclei | Nuclei of the muscle fiber | | Nuclei
+motor-end-plate | Neuromuscular junction | motor end plate
+myofibrils-copy | Small copy of the myofibrils |
+calcium-store | Sarcoplasmic reticulum | ?calcium store
+transverse-tubules | Transverse tubules | T tubules
+thick-filaments | Thick filaments | myosin filaments
+thin-filaments | Thin filaments | actin filaments
+z-discs | Z discs | Z lines | Z disc
+titin-upper | Titin | | Titin
+heads-rest | Myosin heads, at rest | | Myosin heads
+heads-work | Myosin heads, at work | | Myosin heads
+arm-bones | Humerus, scapula, radius and ulna | ?bones of the arm
+short-head-upper = short-head
+short-head-foot = short-head
+muscle-sheath-inner = muscle-sheath
+thin-filaments-lower = thin-filaments
+z-discs-lower = z-discs
+titin-lower = titin-upper
+group: Heads at work | Myosin heads at work
+group: Heads at rest | Myosin heads at rest
+group: The bundle, enlarged | Fascicle, enlarged
+group: One bundle | One fascicle
+group: One fiber | One muscle fiber
+group: Around it | Bones around it
+chip: Bundle | Fascicle
+chip: Fiber | Muscle fiber
+
+[ear]
+outer-ear | Auricle | pinna; ?outer ear
+ear-cartilage | Auricular cartilage | ?cartilage of the outer ear
+ear-canal | External acoustic meatus | ear canal | Acoustic meatus
+eardrum | Tympanic membrane | eardrum
+hammer | Malleus | hammer
+anvil | Incus | anvil
+stirrup | Stapes | stirrup
+tensor-tympani | Tensor tympani | ?muscle of the hammer
+stapedius | Stapedius | ?muscle of the stirrup
+hearing-tube | Auditory tube | Eustachian tube; pharyngotympanic tube
+temporal-bone | Temporal bone |
+semicircular-canals | Semicircular canals | ?bony canals
+soft-canals | Semicircular ducts | ?soft canals; ?membranous canals
+cochlear-ducts | Scala vestibuli, cochlear duct and scala tympani | ?scala media; ?three ducts of the cochlea | Cochlear duct and scalae
+hearing-organ | Spiral organ | organ of Corti
+hearing-nerve | Cochlear nerve | ?hearing nerve; ?vestibulocochlear nerve; ?auditory nerve; ?acoustic nerve; ?eighth cranial nerve
+balance-nerve | Vestibular nerve | ?balance nerve
+chorda-tympani | Chorda tympani | ?taste branch of the facial nerve
+covering-membrane | Tectorial membrane | ?covering membrane
+hearing-fibers | Cochlear nerve fibers | ?nerve fibers of hearing
+hearing-organ-slice | Spiral organ, enlarged | organ of Corti | Spiral organ
+temporal-bone-front = temporal-bone
+ear-canal-front = ear-canal
+ear-cartilage-front = ear-cartilage
+cochlea-front = cochlea
+vestibule-front = vestibule
+semicircular-canals-front = semicircular-canals
+cochlear-ducts-front = cochlear-ducts
+hearing-organ-front = hearing-organ
+group: Organ of Corti | Spiral organ
+group: Inside the inner ear | Membranous labyrinth
+group: Inner ear | Internal ear
+group: Outer ear | External ear
+group: Bone | Temporal bone
+chip: Outer ear | External ear
+chip: Ear bones | Auditory ossicles
+chip: Inner ear | Internal ear
+chip: Up close | Spiral organ | A slice, 200 times as large
+
+[skin]
+horny-layer | Stratum corneum | horny layer
+living-epidermis | Strata basale, spinosum and granulosum | viable epidermis | Viable epidermis
+pigment-cells | Melanocytes | pigment cells
+papillary-dermis | Papillary dermis | ?upper dermis; ?papillary layer
+reticular-dermis | Reticular dermis | ?deep dermis; ?reticular layer
+fat-layer | Subcutaneous fat | ?fat layer; ?hypodermis
+fat-sheets | Fibrous septa of the subcutaneous fat | ?skin ligaments; ?retinacula cutis | Fibrous septa
+follicle | Hair follicle |
+hair-muscle | Arrector pili | arrector muscle of hair; ?goosebump muscle
+oil-gland | Sebaceous gland | oil gland
+sweat-gland | Eccrine sweat gland | ?sweat gland
+skin-arteries | Cutaneous arteries | ?arteries of the skin
+skin-veins | Cutaneous veins | ?veins of the skin
+skin-nerves | Cutaneous nerves | ?nerves of the skin
+bare-endings | Free nerve endings | ?bare nerve endings
+touch-corpuscles | Tactile corpuscles | Meissner corpuscles; ?touch corpuscles
+pressure-corpuscles | Lamellar corpuscle | Pacinian corpuscle; ?pressure corpuscle
+group: Under the skin | Subcutaneous tissue
+group: Horny layer | Stratum corneum
+group: Living epidermis | Viable epidermis
+group: Upper dermis | Papillary dermis
+group: Deep dermis | Reticular dermis
+group: Fat | Subcutaneous fat
+
+[knee]
+femur | Femur | thigh bone
+tibia | Tibia | shin bone
+fibula | Fibula | ?calf bone
+patella | Patella | kneecap
+femoral-cartilage | Articular cartilage of the femur | | Femoral cartilage
+medial-tibial-cartilage | Articular cartilage of the medial tibial plateau | | Medial tibial cartilage
+lateral-tibial-cartilage | Articular cartilage of the lateral tibial plateau | | Lateral tibial cartilage
+patellar-cartilage | Articular cartilage of the patella | | Patellar cartilage
+medial-meniscus | Medial meniscus | ?inner meniscus
+lateral-meniscus | Lateral meniscus | ?outer meniscus
+transverse-ligament | Transverse ligament of the knee | ?anterior intermeniscal ligament | Transverse ligament
+meniscofemoral-ligament | Posterior meniscofemoral ligament | ligament of Wrisberg | Meniscofemoral ligament
+anterior-cruciate | Anterior cruciate ligament | ACL | Anterior cruciate
+posterior-cruciate | Posterior cruciate ligament | PCL | Posterior cruciate
+tibial-collateral | Tibial collateral ligament | medial collateral ligament; MCL | Tibial collateral
+fibular-collateral | Fibular collateral ligament | lateral collateral ligament; LCL | Fibular collateral
+quadriceps-tendon | Tendon of quadriceps femoris | quadriceps tendon | Quadriceps tendon
+patellar-ligament | Patellar ligament | patellar tendon
+patellar-retinacula | Patellar retinacula |
+popliteus-tendon | Tendon of popliteus | ?popliteus tendon | Popliteus tendon
+fibrous-capsule | Fibrous membrane of the joint capsule | ?joint capsule | Fibrous membrane
+oblique-popliteal-ligament | Oblique popliteal ligament | | Oblique popliteal
+synovial-membrane | Synovial membrane | ?suprapatellar bursa; ?joint lining
+fat-pad | Infrapatellar fat pad | Hoffa fat pad
+popliteal-artery | Popliteal artery |
+popliteal-vein | Popliteal vein |
+tibial-nerve | Tibial nerve |
+superficial-zone | Superficial zone | ?tangential zone
+middle-zone | Middle zone | ?transitional zone
+deep-zone | Deep zone | ?radial zone
+calcified-cartilage | Calcified cartilage and tidemark | | Calcified cartilage
+subchondral-bone | Subchondral bone |
+chondrocytes | Chondrocytes | cartilage cells
+collagen-fibers | Collagen fibers |
+
+[pancreas]
+head | Head of the pancreas | | Head
+uncinate-process | Uncinate process | ?hook of the pancreas
+neck | Neck of the pancreas | | Neck
+body | Body of the pancreas | | Body
+tail | Tail of the pancreas | | Tail
+pancreatic-duct | Pancreatic duct | main pancreatic duct; ?duct of Wirsung
+accessory-duct | Accessory pancreatic duct | ?duct of Santorini | Accessory duct
+bile-duct | Bile duct | common bile duct
+duodenum | Duodenum |
+major-papilla | Major duodenal papilla | ?papilla of Vater; ?hepatopancreatic ampulla | Major papilla
+minor-papilla | Minor duodenal papilla | | Minor papilla
+splenic-artery | Splenic artery |
+gastroduodenal-artery | Gastroduodenal artery |
+pancreaticoduodenal-arteries | Pancreaticoduodenal arteries |
+superior-mesenteric-artery | Superior mesenteric artery |
+dorsal-pancreatic-artery | Dorsal pancreatic artery |
+great-pancreatic-artery | Great pancreatic artery |
+tail-artery | Artery of the tail of the pancreas | caudal pancreatic artery | Artery of the tail
+portal-vein | Portal vein | hepatic portal vein
+splenic-vein | Splenic vein |
+superior-mesenteric-vein | Superior mesenteric vein |
+pancreaticoduodenal-veins | Pancreaticoduodenal veins |
+acini | Pancreatic acini |
+acinar-cells | Acinar cells |
+zymogen-granules | Zymogen granules |
+intercalated-duct | Intercalated duct | ?centroacinar cells
+beta-cells | Beta cells | B cells of the islet
+alpha-cells | Alpha cells | A cells of the islet
+delta-cells | Delta cells | D cells of the islet
+islet-capillaries | Capillaries of the islet | | Islet capillaries
+head-front = head
+neck-front = neck
+body-front = body
+tail-front = tail
+duodenum-front = duodenum
+major-papilla-front = major-papilla
+
+[lymph-node]
+afferent-vessels | Afferent lymphatic vessels | ?incoming lymph vessels | Afferent vessels
+efferent-vessel | Efferent lymphatic vessel | ?outgoing lymph vessel | Efferent vessel
+capsule | Capsule of the lymph node | | Capsule
+trabeculae | Trabeculae of the lymph node | | Trabeculae
+fat | Fat around the lymph node | | Fat
+follicles | Lymphoid follicles | lymphoid nodules; ?B cell follicles
+cortex | Cortex between the follicles | ?interfollicular cortex | Cortex
+paracortex | Paracortex | ?T cell zone; ?deep cortex
+medullary-cords | Medullary cords | ?medulla
+subcapsular-sinus | Subcapsular sinus | ?marginal sinus
+trabecular-sinuses | Trabecular sinuses | ?cortical sinuses
+medullary-sinuses | Medullary sinuses |
+node-artery | Artery of the lymph node | | Artery
+node-vein | Vein of the lymph node | | Vein
+high-endothelial-venules | High endothelial venules | HEVs
+mantle-zone | Mantle zone |
+light-zone | Light zone of the germinal center | | Light zone
+dark-zone | Dark zone of the germinal center | | Dark zone
+dendritic-cells | Follicular dendritic cells | | Dendritic cells
+valve-cusps | Cusps of the lymphatic valve | ?flaps of the valve | Valve cusps
+valve-wall | Wall of the lymphatic vessel | ?lymphangion | Vessel wall
+capsule-front = capsule
+trabeculae-front = trabeculae
+subcapsular-sinus-front = subcapsular-sinus
+trabecular-sinuses-front = trabecular-sinuses
+medullary-sinuses-front = medullary-sinuses
+follicles-front = follicles
+cortex-front = cortex
+paracortex-front = paracortex
+medullary-cords-front = medullary-cords
+subcapsular-sinus-floor = subcapsular-sinus
+trabecular-sinuses-floor = trabecular-sinuses
+medullary-sinuses-floor = medullary-sinuses
+high-endothelial-venules-more = high-endothelial-venules
+valve-cusps-shut = valve-cusps
+efferent-roots = efferent-vessel
+efferent-roots-front = efferent-vessel
+hilum-fat = fat
+hilum-fat-front = fat
+group: Front half | Cut surface

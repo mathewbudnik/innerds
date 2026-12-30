@@ -1,0 +1,12 @@
+{
+ "ulnar-collateral-ligament": ["elbow-ligaments", ["ulnar collateral", "ulnar transverse"]],
+ "radial-collateral-ligament": ["elbow-ligaments", ["radial collateral", "radial collateral to the ulna"]],
+ "annular-ligament": ["elbow-ligaments", ["annular"]],
+ "coracoclavicular-ligament": ["shoulder-ligaments", ["trapezoid", "conoid"]],
+ "coracoacromial-ligament": ["shoulder-ligaments", ["coracoacromial"]],
+ "coracohumeral-ligament": ["shoulder-ligaments", ["coracohumeral"]],
+ "acromioclavicular-ligament": ["shoulder-ligaments", ["acromioclavicular"]],
+ "glenohumeral-capsule": ["shoulder-ligaments", ["capsule"]],
+ "anterior-longitudinal-ligament": ["spine-ligaments", ["anterior longitudinal"]],
+ "supraspinous-ligament": ["spine-ligaments", ["supraspinous"]]
+}

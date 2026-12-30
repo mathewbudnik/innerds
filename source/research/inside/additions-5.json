@@ -1,0 +1,916 @@
+{
+ "parts": {
+  "capsule": {
+   "summary": "A thin skin, full of springy fibers, that wraps the liver. Thinner than a sheet of paper, it gives as the organ swells and shrinks by 10 to 15% over a day. Where the big vessels enter, it follows them inward as a sheath.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "About 0.07 mm (0.003 in) on average; anywhere from 0.03 to 0.1 mm is normal",
+     "source": "GD1"
+    },
+    {
+     "label": "Stretch",
+     "value": "In a lab test, human samples stretched by about half before they tore",
+     "source": "GD4"
+    },
+    {
+     "label": "Pain",
+     "value": "Its many nerves are thought to carry the ache at the upper right when the liver swells",
+     "source": "GD5"
+    },
+    {
+     "label": "In cirrhosis",
+     "value": "About 0.23 mm (0.009 in), more than three times as thick as normal",
+     "source": "GD1"
+    },
+    {
+     "label": "Also called",
+     "value": "Glisson's capsule, after a Cambridge professor whose book on the liver came out in 1654",
+     "source": "GD3"
+    }
+   ],
+   "sources": [
+    "GD1",
+    "GD2",
+    "GD3"
+   ]
+  },
+  "bare-area": {
+   "summary": "A patch at the back where liver and diaphragm are grown together. Elsewhere a little fluid lets the organs of the abdomen glide past each other; here a thin layer of connective tissue ties the two.",
+   "facts": [
+    {
+     "label": "Between them",
+     "value": "0.2 to 0.3 mm (about 0.01 in) of connective tissue, in a small study from 2020",
+     "source": "GD6"
+    },
+    {
+     "label": "How it forms",
+     "value": "In the uterus the growing liver turns, and this side of it sticks to the diaphragm",
+     "source": "GD6"
+    },
+    {
+     "label": "When it tears",
+     "value": "22 of 25 people had blood or fluid behind the peritoneum; only 5 had any inside it",
+     "source": "GD7"
+    },
+    {
+     "label": "Opens below",
+     "value": "Into the space around the right kidney, so fluid can pass between the two",
+     "source": "GD8"
+    },
+    {
+     "label": "Lymph",
+     "value": "Most lymph from the liver's front surface leaves this way, toward nodes in the chest",
+     "source": "GD9"
+    }
+   ],
+   "sources": [
+    "GD58",
+    "GD6",
+    "GD57"
+   ]
+  },
+  "liver-cells": {
+   "summary": "Walls one cell thick, with a blood channel along each side. Their cells make bile, most of the proteins dissolved in the blood and most of the factors that let it clot. They also process drugs and poisons.",
+   "facts": [
+    {
+     "label": "Age",
+     "value": "Under 3 years on average: the liver renews them all life long (radiocarbon dating)",
+     "source": "GD13"
+    },
+    {
+     "label": "Corner to middle",
+     "value": "About 20 liver cells in a row",
+     "source": "GD14"
+    },
+    {
+     "label": "In children",
+     "value": "The walls are often two cells thick",
+     "source": "GD10"
+    },
+    {
+     "label": "Regrowth",
+     "value": "In mice the cells just swell after a 30% loss of liver; after 70% they also divide",
+     "source": "GD63"
+    },
+    {
+     "label": "When hurt",
+     "value": "They spill enzymes into the blood, which common liver tests pick up",
+     "source": "GD12"
+    }
+   ],
+   "sources": [
+    "GD10",
+    "GD11",
+    "GD12"
+   ]
+  },
+  "sinusoids": {
+   "summary": "Blood channels hardly wider than a red blood cell. Tiny pores in their walls let fluid and the smallest particles through to the liver cells but keep the blood cells in. Scavenger cells along the walls clean the blood as it passes.",
+   "facts": [
+    {
+     "label": "Speed",
+     "value": "Red blood cells move about 1 mm (0.04 in) a second (11 living donors)",
+     "source": "GD16"
+    },
+    {
+     "label": "Pores",
+     "value": "About 0.0001 mm (107 nanometers) wide in people without liver disease",
+     "source": "GD20"
+    },
+    {
+     "label": "How many pores",
+     "value": "About 19 to 24 million in each square millimeter, 8 to 9% of the wall (13 biopsies)",
+     "source": "GD21"
+    },
+    {
+     "label": "Scavenger cells",
+     "value": "Kupffer cells, a kind of macrophage. Macrophages are about 70% of the liver's immune cells",
+     "source": "GD59"
+    },
+    {
+     "label": "In cirrhosis",
+     "value": "The pores are lost early; in animal studies even before the scarring starts",
+     "source": "GD18"
+    }
+   ],
+   "sources": [
+    "GD16",
+    "GD17",
+    "GD18",
+    "GD19",
+    "GD22"
+   ]
+  },
+  "central-vein": {
+   "summary": "Gathers the blood from all sides of the lobule: the first twig of a hepatic vein. By the time blood gets here, the pressure of the oxygen in it has dropped by about half.",
+   "facts": [
+    {
+     "label": "Width",
+     "value": "About 0.04 mm (0.0016 in) in a study of 25 people, 15 of them with fatty livers",
+     "source": "GD23"
+    },
+    {
+     "label": "Oxygen",
+     "value": "60 to 65 mmHg where blood enters the lobule, 30 to 35 mmHg here",
+     "source": "GD11"
+    },
+    {
+     "label": "Cells beside it",
+     "value": "Turn ammonia, which is toxic when it builds up in the blood, into glutamine",
+     "source": "GD24"
+    },
+    {
+     "label": "In an overdose",
+     "value": "Too much acetaminophen kills mainly the cells around this vein",
+     "source": "GD25"
+    },
+    {
+     "label": "In cirrhosis",
+     "value": "Fewer of these veins are left, as 3D images of three scarred livers showed",
+     "source": "GD24"
+    }
+   ],
+   "sources": [
+    "GD12",
+    "GD11"
+   ]
+  },
+  "portal-triads": {
+   "summary": "A branch of the portal vein, one of the hepatic artery and a small bile duct, side by side in a bed of fibers. The two vessels bring in blood, which mixes in the sinusoids. The duct takes bile out, the opposite way.",
+   "facts": [
+    {
+     "label": "Not always three",
+     "value": "In thin slices of 16 normal livers, 38% of these bundles showed no vein",
+     "source": "GD26"
+    },
+    {
+     "label": "Often more",
+     "value": "On average two ducts, two arteries and one vein",
+     "source": "GD26"
+    },
+    {
+     "label": "Size",
+     "value": "Average width at the narrowest: vein 0.035 mm, duct 0.013 mm, artery 0.012 mm",
+     "source": "GD26"
+    },
+    {
+     "label": "The fibers",
+     "value": "Run on from the capsule around the whole liver",
+     "source": "GD1"
+    },
+    {
+     "label": "If ducts are lost",
+     "value": "Bile backs up and harms the liver, as in the disease primary biliary cholangitis",
+     "source": "GD27"
+    }
+   ],
+   "sources": [
+    "GD12",
+    "GD11",
+    "GD1"
+   ]
+  },
+  "bile-canaliculi": {
+   "summary": "Gaps between neighboring liver cells, so fine that dozens would fit across the width of a hair. The cells pump bile salts into them and water follows, which makes the first bile. It leaves toward the ducts, against the direction of the blood.",
+   "facts": [
+    {
+     "label": "Walls",
+     "value": "None of their own, just the outer membranes of the liver cells, sealed at the edges",
+     "source": "GD28"
+    },
+    {
+     "label": "Share of bile",
+     "value": "About 75% of it starts here; cells of the bile ducts add the rest",
+     "source": "GD29"
+    },
+    {
+     "label": "Speed",
+     "value": "Not yet measured in people; a model gives 0.005 to 0.01 mm a second near the ducts",
+     "source": "GD23"
+    },
+    {
+     "label": "In living mice",
+     "value": "Bile acids mostly spread by diffusion here; only in the ducts did a current help",
+     "source": "GD30"
+    },
+    {
+     "label": "If bile backs up",
+     "value": "The seals can break, and bile leaks out between the cells",
+     "source": "GD28"
+    }
+   ],
+   "sources": [
+    "GD28",
+    "GD2",
+    "GD29",
+    "GD12"
+   ]
+  },
+  "pit-cells": {
+   "summary": "One layer of tall cells that lines the pits and the whole inner surface of the stomach. They make the mucus that coats it and add bicarbonate, which neutralizes acid before it can reach them.",
+   "facts": [
+    {
+     "label": "Mucus coat",
+     "value": "About 0.14 mm (0.006 in) thick in quick frozen samples from the part before the outlet",
+     "source": "GD64"
+    },
+    {
+     "label": "Life span",
+     "value": "About 3 days in mice: they climb the pit and drop off at the surface",
+     "source": "GD35"
+    },
+    {
+     "label": "New cells",
+     "value": "Most form about 26 cells down from the pit's opening; a whole gland is 137 cells deep",
+     "source": "GD36"
+    },
+    {
+     "label": "Shallow wounds",
+     "value": "Nearby cells crawl over the gap; this starts within minutes",
+     "source": "GD37"
+    },
+    {
+     "label": "Helicobacter",
+     "value": "On human tissue in the lab, this bacterium clung to pit cells, not to deeper cells",
+     "source": "GD38"
+    }
+   ],
+   "sources": [
+    "GD31",
+    "GD32",
+    "GD33"
+   ]
+  },
+  "neck-cells": {
+   "summary": "Small three-cornered cells about halfway down, below the pit. They make a second kind of mucus, which joins that of the pit cells in the coat over the stomach's surface, where the two lie in thin alternating layers.",
+   "facts": [
+    {
+     "label": "Natural antibiotic",
+     "value": "In lab tests a sugar in their mucus slowed the growth of the germ Helicobacter pylori",
+     "source": "GD40"
+    },
+    {
+     "label": "Bacteria trap",
+     "value": "Under the microscope, strands of this mucus had snagged some Helicobacter",
+     "source": "GD41"
+    },
+    {
+     "label": "Later on",
+     "value": "Long thought to turn into chief cells. A 2020 study in mice found that few do",
+     "source": "GD65"
+    },
+    {
+     "label": "In between",
+     "value": "In human samples some also hold pepsinogen, the chief cells' product",
+     "source": "GD43"
+    },
+    {
+     "label": "Time in the neck",
+     "value": "One to two weeks in mice",
+     "source": "GD44"
+    }
+   ],
+   "sources": [
+    "GD39",
+    "GD40",
+    "GD34"
+   ]
+  },
+  "parietal-cells": {
+   "summary": "Large cells that make the stomach's acid. Fine canals run through each one, and when the signal comes, pumps move into the canal walls and drive acid out. The same cells release intrinsic factor, which the intestine needs to take up vitamin B12.",
+   "facts": [
+    {
+     "label": "How many",
+     "value": "About one billion in a human stomach",
+     "source": "GD47"
+    },
+    {
+     "label": "Acid strength",
+     "value": "Down to pH 0.8, about 4 million times as acidic as the pH 7.4 it starts from",
+     "source": "GD47"
+    },
+    {
+     "label": "Power supply",
+     "value": "Mitochondria, which make a cell's energy, fill a third of it outside the nucleus",
+     "source": "GD48"
+    },
+    {
+     "label": "Life span",
+     "value": "About 54 days in mice; making a new one takes about 2 days",
+     "source": "GD49"
+    },
+    {
+     "label": "If they are lost",
+     "value": "Vitamin B12 runs short; in pernicious anemia this takes 2 to 5 years to show",
+     "source": "GD50"
+    }
+   ],
+   "sources": [
+    "GD45",
+    "GD46",
+    "GD60"
+   ]
+  },
+  "chief-cells": {
+   "summary": "Short, grainy cells packed at the bottom of the gland. The grains hold pepsinogen, which does no harm until acid turns it into pepsin, the enzyme that cuts the protein in food into smaller pieces.",
+   "facts": [
+    {
+     "label": "Why two steps",
+     "value": "Released ready for use, pepsin could digest the stomach's own lining",
+     "source": "GD33"
+    },
+    {
+     "label": "Pepsin's pH",
+     "value": "Works best at 1.5 to 2 and stops above 6, once food reaches the small intestine",
+     "source": "GD33"
+    },
+    {
+     "label": "Also make",
+     "value": "Gastric lipase, which splits an estimated 10 to 20% of the fat in a meal",
+     "source": "GD61"
+    },
+    {
+     "label": "Without pepsin",
+     "value": "Protein still gets digested, by enzymes from the pancreas",
+     "source": "GD33"
+    },
+    {
+     "label": "Life span",
+     "value": "About 194 days in mice, over half a year",
+     "source": "GD62"
+    }
+   ],
+   "sources": [
+    "GD45",
+    "GD32",
+    "GD43",
+    "GD33"
+   ]
+  },
+  "hormone-cells": {
+   "summary": "Small cells tucked against the outer side of the gland, mostly among the acid makers. Most do not reach the channel inside. They signal to neighboring cells or into the blood: some call for acid, some hold it back, some stir up hunger.",
+   "facts": [
+    {
+     "label": "Most common",
+     "value": "Ghrelin cells and histamine cells, then serotonin and somatostatin cells",
+     "source": "GD53"
+    },
+    {
+     "label": "Before a meal",
+     "value": "Ghrelin in the blood nearly doubles, then drops within an hour of eating (10 people)",
+     "source": "GD54"
+    },
+    {
+     "label": "Without a stomach",
+     "value": "The blood holds only about a third as much ghrelin (35%)",
+     "source": "GD55"
+    },
+    {
+     "label": "The brake",
+     "value": "Somatostatin cells, which damp down acid and ghrelin alike",
+     "source": "GD53"
+    },
+    {
+     "label": "Not among them",
+     "value": "Gastrin cells, which also drive acid; they sit nearer the stomach's outlet",
+     "source": "GD56"
+    }
+   ],
+   "sources": [
+    "GD53",
+    "GD54"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "GD1",
+   "title": "Glisson's capsule matrix structure and function is altered in patients with cirrhosis irrespective of aetiology (JHEP Reports, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10393548/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Jessica Llewellyn, Caterina Fede, Abigail E. Loneker, Chet S. Friday, Michael W. Hast, Neil D. Theise, Emma E. Furth, Maria Guido, Carla Stecco, Rebecca G. Wells",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD2",
+   "title": "Just How Small Is \"Nano\"? (nano.gov)",
+   "url": "https://www.nano.gov/about-nanotechnology/just-how-small-is-nano",
+   "licence": "\"government-produced materials appearing on this site are not copyright protected\" (nano.gov/copyrightinfo)",
+   "credit": "National Nanotechnology Coordination Office, National Nanotechnology Initiative",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD3",
+   "title": "Liver anatomy by Francis Glisson (Hepatobiliary Surgery and Nutrition, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9396083/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Thomas M. van Gulik",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD4",
+   "title": "Characterization of the nonlinear behaviour and the failure of human liver capsule through inflation tests (Journal of the Mechanical Behavior of Biomedical Materials, 2011), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22098859/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "A. Brunon, K. Bruyère-Garnier, M. Coret",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD5",
+   "title": "Mapping the hepatic neural niche: from three-dimensional innervation architecture to periportal interoception and human translation (Frontiers in Physiology, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13681172/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Kun Wang, Xiangkun Mei, Hongqiang Gao",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD6",
+   "title": "Structure and surgical dissection layers of the bare area of the liver (BMC Surgery, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7393883/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Takamichi Ishii, Satoru Seo, Takashi Ito, Satoshi Ogiso, Ken Fukumitsu, Kojiro Taura, Toshimi Kaido, Shinji Uemoto",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD7",
+   "title": "Traumatic laceration of the liver limited to the bare area: CT findings in 25 patients (AJR American Journal of Roentgenology, 1993), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8470569/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "R. M. Patten, R. P. Spear, L. M. Vincent, R. B. Hesla, G. J. Jurkovich",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD8",
+   "title": "Right perirenal space. Computed tomography evidence of communication between the bare area of the liver (Clinical Imaging, 1990), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2224630/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "J. H. Lim, Y. H. Auh, S. J. Suh, K. W. Kim",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD9",
+   "title": "Liver Anatomy (Surgical Clinics of North America, 2010)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4038911/",
+   "licence": "No open licence; the PMC file says it is available for text mining and fair use; used for facts only, no text copied",
+   "credit": "Sherif R. Z. Abdel-Misih, Mark Bloomston",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD10",
+   "title": "Histological and Molecular Evaluation of Liver Biopsies: A Practical and Updated Review (International Journal of Molecular Sciences, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12387026/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Joon Hyuk Choi",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD11",
+   "title": "Metabolic zonation of the liver: The oxygen gradient revisited (Redox Biology, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5257182/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Thomas Kietzmann",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD12",
+   "title": "Physiology, Liver (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535438/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Arjun Kalra, Ekrem Yetiskul, Chase J. Wehrle, Faiz Tuma; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD13",
+   "title": "Diploid hepatocytes drive physiological liver renewal in adult humans (Cell Systems, 2022), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35649419/",
+   "licence": "Creative Commons Attribution (CC BY), according to Europe PMC; only the abstract was read",
+   "credit": "P. Heinke, F. Rost, J. Rode, P. Trus, I. Simonova, E. Lázár, J. Feddema, T. Welsch, K. Alkass, M. Salehpour, A. Zimmermann, D. Seehofer, G. Possnert, G. Damm, H. Druid, L. Brusch, O. Bergmann",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD14",
+   "title": "Single-cell spatial proteomics maps human liver zonation patterns and their vulnerability to disruption in tissue architecture (Nature Metabolism, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13031132/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Caroline A. M. Weiss, Lauryn A. Brown, Lucas Miranda, Paolo Pellizzoni, Sophia Steigerwald, Kirsten Remmert, Jonathan M. Hernandez, Karsten Borgwardt, David E. Kleiner, Shani Ben-Moshe, Florian A. Rosenberger, Natalie Porat-Shliom, Matthias Mann",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD16",
+   "title": "Noninvasive in vivo analysis of the human hepatic microcirculation using orthogonal polarization spectral imaging (Transplantation, 2003), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12660497/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "G. Puhl, K. D. Schaser, B. Vollmar, M. D. Menger, U. Settmacher",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD17",
+   "title": "Shape and Biomechanical Characteristics of Human Red Blood Cells in Health and Disease (MRS Bulletin, 2010)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2998922/",
+   "licence": "No open licence; the PMC file says it is available for text mining and fair use; used for facts only, no text copied",
+   "credit": "Monica Diez-Silva, Ming Dao, Jongyoon Han, Chwee-Teck Lim, Subra Suresh",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD18",
+   "title": "Structural and functional aspects of liver sinusoidal endothelial cell fenestrae: a review (Comparative Hepatology, 2002)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC131011/",
+   "licence": "Open access: copying is permitted in all media if the notice and the original URL are kept (as stated in the article)",
+   "credit": "Filip Braet, Eddie Wisse",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD19",
+   "title": "SEER Training Modules: Accessory Organs",
+   "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/accessory.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD20",
+   "title": "The size of endothelial fenestrae in human liver sinusoids: implications for hepatocyte-directed gene transfer (Gene Therapy, 2008), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18401434/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "E. Wisse, F. Jacobs, B. Topal, P. Frederik, B. De Geest",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD21",
+   "title": "The sinusoidal lining cells in \"normal\" human liver. A scanning electron microscopic investigation (Liver, 1986), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3736357/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "T. Horn, J. H. Henriksen, P. Christoffersen",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD22",
+   "title": "Histology, Kupffer Cell (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK493226/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Hajira Basit, Michael L. Tan, Daniel R. Webster; StatPearls Publishing LLC, 2022",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD23",
+   "title": "3D spatially-resolved geometrical and functional models of human liver tissue reveal new aspects of NAFLD progression (Nature Medicine, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6899159/",
+   "licence": "No open licence; the author manuscript in PMC may be viewed, copied and text-mined for academic research under the publisher's terms; used for facts only, no text copied",
+   "credit": "Fabián Segovia-Miranda, Hernán Morales-Navarrete, Michael Kücken, Vincent Moser, Sarah Seifert, Urska Repnik, Fabian Rost, Mario Brosch, Alexander Hendricks, Sebastian Hinz, Christoph Röcken, Dieter Lütjohann, Yannis Kalaidzidis, Clemens Schafmayer, Lutz Brusch, Jochen Hampe, Marino Zerial",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD24",
+   "title": "3D reconstruction of human liver tissue at cellular resolution (Science Advances, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12915621/",
+   "licence": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0); used for facts only, no text copied",
+   "credit": "Wesley B. Fabyan, Chelsea L. Fortin, Dorice L. Goune, Heidi L. Kenerson, Susana P. Simmonds Bohorquez, Jonathan T. C. Liu, Matthew M. Yeh, Rotonya M. Carr, Raymond S. W. Yeung, Kelly R. Stevens",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD25",
+   "title": "Acetaminophen Toxicity (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441917/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "David H. Schaffer, Brian P. Murray, Babak Khazaeni; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD26",
+   "title": "The normal adult human liver biopsy: a quantitative reference standard (Hepatology, 1998), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9695993/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "A. R. Crawford, X. Z. Lin, J. M. Crawford",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD27",
+   "title": "Definition & Facts of Primary Biliary Cholangitis (Primary Biliary Cirrhosis)",
+   "url": "https://www.niddk.nih.gov/health-information/liver-disease/primary-biliary-cholangitis/definition-facts",
+   "licence": "\"The majority of information on this site is copyright free and can be freely downloaded and reproduced.\" (niddk.nih.gov/copyright)",
+   "credit": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD28",
+   "title": "Bile Formation and Secretion (Comprehensive Physiology, 2013)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4091928/",
+   "licence": "No open licence; the PMC file says it is available for text mining and fair use; used for facts only, no text copied",
+   "credit": "James L. Boyer",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD29",
+   "title": "Physiology, Bile Secretion (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470209/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Melanie Hundt, Hajira Basit, Savio John; StatPearls Publishing LLC, 2022",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD30",
+   "title": "Intravital Dynamic and Correlative Imaging of Mouse Livers Reveals Diffusion-Dominated Canalicular and Flow-Augmented Ductular Bile Flux (Hepatology, 2021), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32558958/",
+   "licence": "Creative Commons Attribution-NonCommercial (CC BY-NC), according to Europe PMC; only the abstract was read; used for facts only, no text copied",
+   "credit": "N. Vartak, G. Guenther, F. Joly, A. Damle-Vartak, G. Wibbelt, J. Fickel, S. Jörs, B. Begher-Tibbe, A. Friebel, K. Wansing, A. Ghallab, M. Rosselin, N. Boissier, I. Vignon-Clementel, C. Hedberg, F. Geisler, H. Hofer, P. Jansen, S. Hoehme, D. Drasdo, J. G. Hengstler",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD31",
+   "title": "Gray's Anatomy, 1918 edition, page 1166: The Stomach",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1166/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD32",
+   "title": "Physiology, Stomach (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535425/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Mark Hsu, Anthony O. Safadi, Forshing Lui; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD33",
+   "title": "Physiology, Pepsin (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537005/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Rajiv Heda, Fadi Toro, Claudio R. Tombazzi; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD34",
+   "title": "Alternating laminated array of two types of mucin in the human gastric surface mucous layer (The Histochemical Journal, 1992), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1374372/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "H. Ota, T. Katsuyama",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD35",
+   "title": "Dynamics of epithelial cells in the corpus of the mouse stomach. II. Outward migration of pit cells (The Anatomical Record, 1993), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8338233/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "S. M. Karam, C. P. Leblond",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD36",
+   "title": "Study of the proliferation in human gastric mucosa after in vivo bromodeoxyuridine labelling (Gut, 1993), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8344575/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "S. Patel, D. A. Rew, I. Taylor, C. S. Potten, C. Owen, S. A. Roberts",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD37",
+   "title": "Gastric epithelial histology and precancerous conditions (World Journal of Gastrointestinal Oncology, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8919001/",
+   "licence": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0); used for facts only, no text copied",
+   "credit": "Hang Yang, Wen-Juan Yang, Bing Hu",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD38",
+   "title": "An in vitro adherence assay reveals that Helicobacter pylori exhibits cell lineage-specific tropism in the human gastric epithelium (PNAS, 1993), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8383333/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "P. Falk, K. A. Roth, T. Borén, T. U. Westblom, J. I. Gordon, S. Normark",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD39",
+   "title": "Cell lineage distribution atlas of the human stomach reveals heterogeneous gland populations in the gastric antrum (Gut, 2014)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4117823/",
+   "licence": "No open licence; the PMC file says it is available for text mining and fair use; used for facts only, no text copied",
+   "credit": "Eunyoung Choi, Joseph T. Roland, Brittney J. Barlow, Ryan O'Neal, Amy E. Rich, Ki Taek Nam, Chanjuan Shi, James R. Goldenring",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD40",
+   "title": "Dual Roles of Gastric Gland Mucin-specific O-glycans in Prevention of Gastric Cancer (Acta Histochemica et Cytochemica, 2014)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3972424/",
+   "licence": "Creative Commons Attribution License (CC BY), as stated in the article",
+   "credit": "Jun Nakayama",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD41",
+   "title": "Helicobacter pylori and two ultrastructurally distinct layers of gastric mucous cell mucins in the surface mucous gel layer (Gut, 2001), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11559642/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "E. Hidaka, H. Ota, H. Hidaka, M. Hayama, K. Matsuzawa, T. Akamatsu, J. Nakayama, T. Katsuyama",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD43",
+   "title": "Electron immunocytochemical localization of pepsinogen I (PgI) in chief cells, mucous-neck cells and transitional mucous-neck/chief cells of the human fundic mucosa (Histochemistry, 1986), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3525475/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "M. Cornaggia, C. Capella, C. Riva, G. Finzi, E. Solcia",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD44",
+   "title": "Dynamics of epithelial cells in the corpus of the mouse stomach. III. Inward migration of neck cells followed by progressive transformation into zymogenic cells (The Anatomical Record, 1993), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8338234/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "S. M. Karam, C. P. Leblond",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD45",
+   "title": "Gray's Anatomy, 1918 edition, page 1167: The Stomach",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1167/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD46",
+   "title": "Histology, Parietal Cells (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547758/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Carlos D. Varela-Chinchilla, Nancy Segura; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD47",
+   "title": "In Pursuit of the Parietal Cell: An Evolution of Scientific Methodology and Techniques (Frontiers in Physiology, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6920182/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Vanessa Baratta, Jason Own, Chiara Di Renzo, Jenna Ollodart, John P. Geibel, Maria Barahona",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD48",
+   "title": "Stereological investigations on human gastric mucosa: I. Normal oxyntic mucosa (The Anatomical Record, 1986), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3789420/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "H. F. Helander, R. Leth, L. Olbe",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD49",
+   "title": "A focus on parietal cells as a renewing cell population (World Journal of Gastroenterology, 2010), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20128020/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "S. M. Karam",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD50",
+   "title": "Pernicious Anemia (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK540989/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Sarosh Vaqar, Karen B. Shackelford; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD53",
+   "title": "Relationships of endocrine cells to each other and to other cell types in the human gastric fundus and corpus (Cell and Tissue Research, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6451671/",
+   "licence": "No open licence; the PMC file says it is available for text mining and fair use; used for facts only, no text copied",
+   "credit": "Josiane Fakhry, Martin J. Stebbing, Billie Hunne, Yulia Bayguinov, Sean M. Ward, Kent C. Sasse, Brid Callaghan, Rachel M. McQuade, John B. Furness",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD54",
+   "title": "A preprandial rise in plasma ghrelin levels suggests a role in meal initiation in humans (Diabetes, 2001), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11473029/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "D. E. Cummings, J. Q. Purnell, R. S. Frayo, K. Schmidova, B. E. Wisse, D. S. Weigle",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD55",
+   "title": "Stomach is a major source of circulating ghrelin, and feeding state determines plasma ghrelin-like immunoreactivity levels in humans (The Journal of Clinical Endocrinology and Metabolism, 2001), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11600536/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "H. Ariyasu, K. Takaya, T. Tagami, Y. Ogawa, K. Hosoda, T. Akamizu, M. Suda, T. Koh, K. Natsui, S. Toyooka, G. Shirakami, T. Usui, A. Shimatsu, K. Doi, H. Hosoda, M. Kojima, K. Kangawa, K. Nakao",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD56",
+   "title": "Physiology, Gastrointestinal (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537103/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Ifeanyichukwu Ogobuiro, Justin Gonzales, Karlie R. Shumway, Faiz Tuma; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD57",
+   "title": "Anatomy, Abdomen and Pelvis, Peritoneum (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534788/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Arjun Kalra, Chase J. Wehrle, Faiz Tuma; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD58",
+   "title": "Gray's Anatomy, 1918 edition, page 1190: back surface of the liver",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1190/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD59",
+   "title": "The total mass, number, and distribution of immune cells in the human body (PNAS, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10623016/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Ron Sender, Yarden Weiss, Yoav Navon, Idan Milo, Nofar Azulay, Leeat Keren, Shai Fuchs, Danny Ben-Zvi, Elad Noor, Ron Milo",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD60",
+   "title": "Talking Glossary of Genomic and Genetic Terms: Mitochondria",
+   "url": "https://www.genome.gov/genetics-glossary/Mitochondria",
+   "licence": "Public domain unless otherwise indicated; the institute asks to be named (genome.gov, Copyright Policy)",
+   "credit": "National Human Genome Research Institute, National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD61",
+   "title": "The Pathophysiology of Malabsorption (Viszeralmedizin, 2014)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4513829/",
+   "licence": "Copyright S. Karger GmbH; free to read in PMC, which names no licence; used for facts only, no text copied",
+   "credit": "Jutta Keller, Peter Layer",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD62",
+   "title": "Epithelial response of the rat gastric mucosa to chronic superficial injury (Yale Journal of Biology and Medicine, 1996)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2588992/",
+   "licence": "\"All rights reserved\" in the article; free to read in PMC; used for facts only, no text copied",
+   "credit": "E. R. Lacy, K. S. Cowart, J. S. King, J. DelValle, A. J. Smolka",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD63",
+   "title": "Hypertrophy and unconventional cell division of hepatocytes underlie liver regeneration (Current Biology, 2012), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22658593/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Yuichiro Miyaoka, Kazuki Ebato, Hidenori Kato, Satoko Arakawa, Shigeomi Shimizu, Atsushi Miyajima",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD64",
+   "title": "A novel method for the visualization of the in situ mucus layer in rat and man (Clinical Science, 1998), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9662491/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "N. Jordan, J. Newton, J. Pearson, A. Allen",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD65",
+   "title": "Proliferation and Differentiation of Gastric Mucous Neck and Chief Cells During Homeostasis and Injury-induced Metaplasia (Gastroenterology, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7010566/",
+   "licence": "No open licence; the PMC file says it is available for text mining and fair use; used for facts only, no text copied",
+   "credit": "Joseph Burclaff, Spencer G. Willet, José B. Sáenz, Jason C. Mills",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

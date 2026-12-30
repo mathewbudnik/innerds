@@ -1,0 +1,188 @@
+{
+ "parts": {
+  "windpipe-foot": {
+   "summary": "The lowest stretch of the trachea, where it meets the two main bronchi. It is cut from the rest here so that you can look down on the ridge where the air parts.",
+   "sources": [
+    "R21",
+    "R23"
+   ],
+   "facts": [
+    {
+     "label": "Level with",
+     "value": "The 4th to 5th thoracic vertebrae",
+     "source": "R21"
+    },
+    {
+     "label": "Last ring",
+     "value": "Runs out in a beak that curves down and back between the two bronchi",
+     "source": "R23"
+    }
+   ]
+  },
+  "windpipe-rings": {
+   "summary": "C-shaped bands of cartilage in the wall of the trachea. They hold it open, and end at the back, where the wall is soft.",
+   "sources": [
+    "R21",
+    "R23"
+   ],
+   "facts": [
+    {
+     "label": "Number",
+     "value": "16 to 20",
+     "source": "R23"
+    },
+    {
+     "label": "Size",
+     "value": "Each about 4.5 mm tall and 1.8 mm thick, with gaps of 1.4 mm, on average in 10 bodies",
+     "source": "S2"
+    },
+    {
+     "label": "Older figure",
+     "value": "About 4 mm tall and 1 mm thick",
+     "source": "R23"
+    },
+    {
+     "label": "Not all alike",
+     "value": "Of 147 rings, 14% forked at one end and 4% were joined to the next",
+     "source": "S2"
+    }
+   ]
+  },
+  "left-bronchus-rings": {
+   "summary": "Bands of cartilage in the wall of the main bronchus, like those of the trachea but shorter and narrower. The left bronchus, the longer of the two, has more of them.",
+   "sources": [
+    "R23",
+    "R25"
+   ],
+   "facts": [
+    {
+     "label": "Number",
+     "value": "6 to 8 on the right, 9 to 12 on the left",
+     "source": "R23"
+    },
+    {
+     "label": "Bronchus",
+     "value": "1.6 to 2.5 cm long on the right, depending on where it is said to end; 4.5 cm on the left",
+     "source": "R25"
+    }
+   ]
+  },
+  "right-bronchus-rings": {
+   "summary": "Bands of cartilage in the wall of the main bronchus, like those of the trachea but shorter and narrower. The left bronchus, the longer of the two, has more of them.",
+   "sources": [
+    "R23",
+    "R25"
+   ],
+   "facts": [
+    {
+     "label": "Number",
+     "value": "6 to 8 on the right, 9 to 12 on the left",
+     "source": "R23"
+    },
+    {
+     "label": "Bronchus",
+     "value": "1.6 to 2.5 cm long on the right, depending on where it is said to end; 4.5 cm on the left",
+     "source": "R25"
+    }
+   ]
+  },
+  "left-plates": {
+   "summary": "Pieces of cartilage in the walls of the bronchi inside the lung, where rings give way to loose plates. They grow fewer farther down, and the smallest tubes have none.",
+   "sources": [
+    "R11",
+    "R6"
+   ],
+   "facts": [
+    {
+     "label": "Shape",
+     "value": "Plates, where the trachea has C-shaped rings",
+     "source": "R11"
+    },
+    {
+     "label": "Where",
+     "value": "Scattered along the sides, clearest where a tube forks",
+     "source": "R6"
+    },
+    {
+     "label": "Farther down",
+     "value": "Cartilage dwindles and muscle increases as the tubes get smaller",
+     "source": "R11"
+    }
+   ]
+  },
+  "right-plates": {
+   "summary": "Pieces of cartilage in the walls of the bronchi inside the lung, where rings give way to loose plates. They grow fewer farther down, and the smallest tubes have none.",
+   "sources": [
+    "R11",
+    "R6"
+   ],
+   "facts": [
+    {
+     "label": "Shape",
+     "value": "Plates, where the trachea has C-shaped rings",
+     "source": "R11"
+    },
+    {
+     "label": "Where",
+     "value": "Scattered along the sides, clearest where a tube forks",
+     "source": "R6"
+    },
+    {
+     "label": "Farther down",
+     "value": "Cartilage dwindles and muscle increases as the tubes get smaller",
+     "source": "R11"
+    }
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "R21",
+   "title": "StatPearls: Anatomy, Head and Neck, Trachea",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK448070/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hayley Derricott, Jonathan Jimenez, James La Rose; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R23",
+   "title": "Gray's Anatomy, 1918 edition, pages 1084 to 1087: the trachea and bronchi",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1084/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "S2",
+   "title": "Morphometric characterisation of human tracheas: focus on cartilaginous ring variation (BMC Research Notes, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5771073/",
+   "licence": "CC BY 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "credit": "Y. Premakumar and others: number, height, thickness and kinds of rings, gaps between them, 10 bodies",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R25",
+   "title": "Anatomic reference measures for central airway anatomy in Indian adults: implications for precision airway management in surgical patient safety (Patient Safety in Surgery, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12487123/",
+   "licence": "CC BY 4.0",
+   "credit": "Purnima Adhikari, Chandni Gupta, Koteshwara Prakashini, Rahul Magazine, Mohan K Manu, Santa Kumar Das, Sharma Paudel",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R11",
+   "title": "StatPearls: Anatomy, Thorax, Bronchial",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537353/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Christina Amador, Carly Weber, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R6",
+   "title": "Gray's Anatomy, 1918 edition, pages 1093 to 1100: the lungs",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1093/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  }
+ ]
+}

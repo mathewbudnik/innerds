@@ -1,0 +1,25 @@
+{
+ "about": "The second reading of the texts beside this file. ok: nothing to say. remark: something was corrected, reworded or noted.",
+ "checked_on": "2026-12-27",
+ "entries": {
+  "pubic-symphysis": "remark",
+  "knee-menisci": "remark",
+  "cruciate-ligaments": "remark",
+  "knee-collateral-ligaments": "remark",
+  "patellar-ligament": "remark",
+  "sacrotuberous-ligaments": "remark",
+  "obturator-membrane": "remark",
+  "hip-ligaments": "ok",
+  "ankle-ligaments": "remark",
+  "plantar-aponeurosis": "ok",
+  "ankle-retinacula": "remark",
+  "nuchal-ligament": "ok",
+  "spine-ligaments": "remark",
+  "shoulder-ligaments": "ok",
+  "elbow-ligaments": "remark",
+  "wrist-disc": "remark",
+  "extensor-retinaculum": "remark",
+  "hand-sesamoids": "remark",
+  "jaw-disc": "remark"
+ }
+}

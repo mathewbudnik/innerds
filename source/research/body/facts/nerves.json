@@ -1,0 +1,1562 @@
+{
+ "parts": {
+  "spinal-cord": {
+   "summary": "A cable of nerve tissue sheltered inside the vertebral column. It starts at the base of the skull and ends in the upper part of the lower back. It carries messages between brain and body, and handles many reflexes by itself.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "Up to 45 cm in men and 43 cm in women",
+     "source": "W2"
+    },
+    {
+     "label": "Width",
+     "value": "About 13 mm at its widest, in the neck, and 8 mm in the middle of the chest",
+     "source": "W3"
+    },
+    {
+     "label": "Lower end",
+     "value": "Most often level with the first lumbar vertebra, as in 288 of 629 adults scanned",
+     "source": "W4"
+    },
+    {
+     "label": "Nerves",
+     "value": "31 pairs, one pair from each of its segments",
+     "source": "W1"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "A reflex through the cord can pull a hand away before any pain is noticed",
+     "source": "W1"
+    }
+   ],
+   "sources": [
+    "W1"
+   ]
+  },
+  "cauda-equina": {
+   "summary": "A loose bundle of nerve roots, bathed in fluid, below the end of the spinal cord. The name is Latin for horse's tail, which it resembles. Its nerves give the legs movement and feeling, and help control the bladder and bowel.",
+   "facts": [
+    {
+     "label": "Made of",
+     "value": "Roots of nerves L2 to L5, S1 to S5 and the coccygeal nerve",
+     "source": "W6"
+    },
+    {
+     "label": "Why so long",
+     "value": "The spine outgrows the cord, so the lowest roots must run down to reach their exits",
+     "source": "W6"
+    },
+    {
+     "label": "Anchor thread",
+     "value": "The filum terminale, about 20 cm long, ties the cord to the coccyx",
+     "source": "W6"
+    },
+    {
+     "label": "First described",
+     "value": "By a French anatomist, Andre du Laurens, in 1595",
+     "source": "W5"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Spinal fluid is drawn here, near L4; the roots float freely and tend to escape the needle",
+     "source": "W5"
+    }
+   ],
+   "sources": [
+    "W5",
+    "W1",
+    "W6"
+   ]
+  },
+  "cervical-spinal-nerves": {
+   "summary": "Eight pairs of nerves, C1 to C8, that leave the spinal cord in the neck, shown here where they come out of the spine. The upper ones serve the neck and the back of the head, the lower ones the shoulder, arm and hand.",
+   "facts": [
+    {
+     "label": "Exit",
+     "value": "C1 to C7 above the vertebra of the same number, C8 below the seventh",
+     "source": "W7"
+    },
+    {
+     "label": "Moves",
+     "value": "C5 lifts the arm, C6 the wrist; C7 straightens the elbow, C8 bends the fingers",
+     "source": "W7"
+    },
+    {
+     "label": "Feels",
+     "value": "C6 the thumb, C7 the middle finger, C8 the little finger",
+     "source": "W8"
+    },
+    {
+     "label": "Networks",
+     "value": "C1 to C4 form the cervical plexus; C5 to C8, with T1, form the brachial plexus",
+     "source": "W7"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "In about half of people the topmost nerve has no root for feeling",
+     "source": "W7"
+    }
+   ],
+   "sources": [
+    "W7"
+   ]
+  },
+  "thoracic-spinal-nerves": {
+   "summary": "Twelve pairs of nerves, T1 to T12, that leave the spinal cord in the chest region, shown here where they come out of the spine. They serve the walls of the chest and abdomen, both muscles and skin. The first also helps serve the arm.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "12 on each side, eleven of them intercostal nerves and the last one subcostal",
+     "source": "W9"
+    },
+    {
+     "label": "Exit",
+     "value": "T1 to T12, each below the vertebra of the same number",
+     "source": "W10"
+    },
+    {
+     "label": "Feels",
+     "value": "T4 at the level of the nipples, T10 at the umbilicus (navel)",
+     "source": "W8"
+    },
+    {
+     "label": "Also carries",
+     "value": "With L1 and L2, the signals that start the fight or flight response",
+     "source": "W11"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Shingles usually keeps to the skin of one nerve, in 53 percent of cases a thoracic nerve",
+     "source": "W12"
+    }
+   ],
+   "sources": [
+    "W9",
+    "W7"
+   ]
+  },
+  "lumbar-spinal-nerves": {
+   "summary": "Five pairs of nerves, L1 to L5, that leave the spine in the lower back. The swelling on each, its posterior (dorsal) root ganglion, holds the cell bodies of its feeling fibers. They serve the lower abdominal wall, groin and much of the leg.",
+   "facts": [
+    {
+     "label": "Exit",
+     "value": "L1 to L5, each below the vertebra of the same number",
+     "source": "W13"
+    },
+    {
+     "label": "Moves",
+     "value": "L2 to L4 bend the hip and draw the thigh inward; L5 lifts the foot",
+     "source": "W13"
+    },
+    {
+     "label": "Feels",
+     "value": "L3 the inner side of the knee, L4 the front of the knee and the inner ankle",
+     "source": "W8"
+    },
+    {
+     "label": "Networks",
+     "value": "L1 to L4 form the lumbar plexus; L4 and L5 also feed the sacral plexus",
+     "source": "W15"
+    },
+    {
+     "label": "Swelling",
+     "value": "The posterior root ganglion; the one on L5 is the widest, about 6.5 mm",
+     "source": "W16"
+    }
+   ],
+   "sources": [
+    "W13",
+    "W14",
+    "W10"
+   ]
+  },
+  "sacral-spinal-nerves": {
+   "summary": "Five pairs of sacral nerves, S1 to S5, and one pair at the coccyx. They run down inside the sacrum, the bone of five fused vertebrae below the lower back, and serve the legs, bladder, bowel and genitals.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "5 sacral pairs and 1 coccygeal pair",
+     "source": "W14"
+    },
+    {
+     "label": "Exit",
+     "value": "S1 to S4 through holes in the sacrum, S5 through the opening at its lower end",
+     "source": "W17"
+    },
+    {
+     "label": "Controls",
+     "value": "S2 to S4: emptying the bladder, moving the bowel and sexual function",
+     "source": "W18"
+    },
+    {
+     "label": "Feels",
+     "value": "S1 the skin over the outer ankle",
+     "source": "W8"
+    }
+   ],
+   "sources": [
+    "W14",
+    "W17",
+    "W18",
+    "W19"
+   ]
+  },
+  "cervical-plexus": {
+   "summary": "A network at the side of the neck, formed by the front branches of the upper four cervical nerves. The branches shown bring in feeling from the neck, the shoulder and the skin around the ear. Others, left out here, move neck muscles.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Cervical nerves C1 to C4",
+     "source": "W7"
+    },
+    {
+     "label": "Feels",
+     "value": "Scalp behind the ear, skin around the ear, front of the neck, clavicle, shoulder",
+     "source": "W7"
+    },
+    {
+     "label": "Moves",
+     "value": "Neck muscles that shift the hyoid bone and, through the phrenic nerve, the diaphragm",
+     "source": "W7"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Its skin nerves all surface at one point behind the sternocleidomastoid muscle",
+     "source": "W7"
+    }
+   ],
+   "sources": [
+    "W7",
+    "W20"
+   ]
+  },
+  "phrenic-nerve": {
+   "summary": "The nerve that works the diaphragm, the main muscle of breathing. It starts in the neck and runs down through the chest beside the heart. Each of the two moves its own half.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Cervical nerves C3 to C5",
+     "source": "W21"
+    },
+    {
+     "label": "Feels",
+     "value": "Middle of the diaphragm, the sac around the heart and the lining between the lungs",
+     "source": "W21"
+    },
+    {
+     "label": "Typical length",
+     "value": "About 33 cm on the left and 30 cm on the right",
+     "source": "W23"
+    },
+    {
+     "label": "Before birth",
+     "value": "The diaphragm forms level with the neck, then sinks and takes its nerve along",
+     "source": "W21"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "It leaves the cord high up, so people paralyzed by an injury lower down may still breathe",
+     "source": "W21"
+    }
+   ],
+   "sources": [
+    "W21",
+    "W22",
+    "W7"
+   ]
+  },
+  "brachial-plexus": {
+   "summary": "The network of nerves for the whole arm. Five nerve roots leave the neck, join and split again on their way to the axilla, and come out as the main nerves of the shoulder, arm and hand.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Cervical nerves C5 to C8 and the first thoracic nerve, T1",
+     "source": "W7"
+    },
+    {
+     "label": "Pattern",
+     "value": "5 roots, 3 trunks, 6 divisions, 3 cords, then 5 end branches",
+     "source": "W7"
+    },
+    {
+     "label": "Supplies",
+     "value": "The skin of the arm and part of the chest, and some 50 muscles",
+     "source": "W10"
+    },
+    {
+     "label": "Side branches",
+     "value": "Include nerves to the scapula, the side of the chest and the inner forearm",
+     "source": "W25"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "If its long thoracic nerve is hurt, the scapula sticks out like a wing",
+     "source": "W26"
+    }
+   ],
+   "sources": [
+    "W7",
+    "W24"
+   ]
+  },
+  "musculocutaneous-nerve": {
+   "summary": "Supplies the three muscles on the front of the upper arm, two of which bend the elbow. Near the elbow it turns into a skin nerve that brings in feeling from the outer side of the forearm.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Cervical nerves C5 to C7",
+     "source": "W27"
+    },
+    {
+     "label": "Moves",
+     "value": "Biceps and brachialis, which bend the elbow, and the coracobrachialis at the shoulder",
+     "source": "W27"
+    },
+    {
+     "label": "Feels",
+     "value": "Skin on the outer side of the forearm",
+     "source": "W27"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "It passes right through the coracobrachialis muscle on its way down the arm",
+     "source": "W27"
+    }
+   ],
+   "sources": [
+    "W27"
+   ]
+  },
+  "axillary-nerve": {
+   "summary": "Leaves the axilla toward the back and wraps around the neck of the humerus. It works the deltoid, the shoulder muscle that lifts the arm out to the side.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Cervical nerves C5 and C6",
+     "source": "W28"
+    },
+    {
+     "label": "Moves",
+     "value": "Deltoid, which lifts the arm to the side, and teres minor, which turns it outward",
+     "source": "W28"
+    },
+    {
+     "label": "Feels",
+     "value": "A patch of skin over the lower, outer part of the deltoid",
+     "source": "W28"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "If it is hurt, its patch of skin, the regimental badge area, can tingle or go numb",
+     "source": "W28"
+    }
+   ],
+   "sources": [
+    "W28"
+   ]
+  },
+  "radial-nerve": {
+   "summary": "The nerve that straightens the arm and opens the hand. It winds around the humerus in a groove, then runs down the forearm to the back of the hand.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Cervical nerves C5 to C8 and the first thoracic nerve, T1",
+     "source": "W29"
+    },
+    {
+     "label": "Moves",
+     "value": "Straightens the elbow, lifts the wrist, and opens the fingers and thumb",
+     "source": "W29"
+    },
+    {
+     "label": "Feels",
+     "value": "Back of the arm and forearm, and the thumb side of the back of the hand",
+     "source": "W29"
+    },
+    {
+     "label": "Size",
+     "value": "Larger than any other end branch of the brachial plexus",
+     "source": "W29"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Damage to it most often causes wrist drop: the hand cannot be lifted at the wrist",
+     "source": "W29"
+    }
+   ],
+   "sources": [
+    "W29",
+    "W30"
+   ]
+  },
+  "median-nerve": {
+   "summary": "Passes through the upper arm without serving any muscle there. In the forearm and hand it bends the wrist and fingers, moves the thumb, and brings in feeling from the thumb side of the palm.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Usually cervical nerves C6 to C8 and the first thoracic nerve, T1",
+     "source": "W32"
+    },
+    {
+     "label": "Moves",
+     "value": "Most muscles that bend the wrist and fingers, and three at the base of the thumb",
+     "source": "W31"
+    },
+    {
+     "label": "Feels",
+     "value": "Palm side of the thumb and the next two fingers, and half of the ring finger",
+     "source": "W31"
+    },
+    {
+     "label": "Tight spot",
+     "value": "Shares a tunnel at the wrist with nine tendons",
+     "source": "W31"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Squeezed at the wrist, it causes carpal tunnel syndrome, the most common trapped nerve",
+     "source": "W31"
+    }
+   ],
+   "sources": [
+    "W31"
+   ]
+  },
+  "ulnar-nerve": {
+   "summary": "The nerve behind the funny bone. It passes behind the inner bump of the elbow, runs down the little finger side of the forearm, and works most of the small muscles of the hand.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The last cervical nerve, C8, and the first thoracic, T1; in some arms also fibers from C7",
+     "source": "W75"
+    },
+    {
+     "label": "Moves",
+     "value": "Most of the small hand muscles, and two muscles that bend the wrist and fingers",
+     "source": "W33"
+    },
+    {
+     "label": "Feels",
+     "value": "The little finger and half of the ring finger",
+     "source": "W33"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "It lies so shallow at the elbow that a knock can send a shock down the forearm",
+     "source": "W35"
+    }
+   ],
+   "sources": [
+    "W33",
+    "W34"
+   ]
+  },
+  "intercostal-nerves": {
+   "summary": "Twelve nerves on each side that run around the trunk, eleven between the ribs and one below the last. They work the muscles between the ribs and in the abdominal wall, and feel the skin in bands.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Front branches of the thoracic nerves, T1 to T12; the last is called the subcostal nerve",
+     "source": "W36"
+    },
+    {
+     "label": "Moves",
+     "value": "Muscles between the ribs; the lower nerves also move the abdominal muscles",
+     "source": "W37"
+    },
+    {
+     "label": "Feels",
+     "value": "T7 just below the sternum, T10 around the umbilicus (navel), T12 above the pubis",
+     "source": "W37"
+    },
+    {
+     "label": "Position",
+     "value": "In a groove under the rib, below a vein and an artery",
+     "source": "W37"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "The second one also feels the axilla and the inner upper arm, through a side branch",
+     "source": "W36"
+    }
+   ],
+   "sources": [
+    "W9",
+    "W36",
+    "W37",
+    "W8"
+   ]
+  },
+  "lumbar-plexus": {
+   "summary": "A network formed inside the psoas, a deep muscle beside the lower spine. It is shown with three nerves to the lower abdominal wall and groin, and it also gives rise to the main nerves of the front and inner thigh.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Lumbar nerves L1 to L4, with a small part from the last thoracic nerve, T12",
+     "source": "W19"
+    },
+    {
+     "label": "Nerves shown",
+     "value": "Iliohypogastric (T12, L1), ilioinguinal (L1) and genitofemoral (L1, L2)",
+     "source": "W19"
+    },
+    {
+     "label": "They move",
+     "value": "Internal oblique and transversus abdominis, two deep muscles of the abdominal wall",
+     "source": "W38"
+    },
+    {
+     "label": "They feel",
+     "value": "Outer buttock, top of the front and inner thigh, and part of the genitals",
+     "source": "W38"
+    },
+    {
+     "label": "Largest branch",
+     "value": "The femoral nerve, shown as a part of its own",
+     "source": "W38"
+    }
+   ],
+   "sources": [
+    "W19",
+    "W38",
+    "W39"
+   ]
+  },
+  "femoral-nerve": {
+   "summary": "The biggest branch of the lumbar plexus. It enters the thigh under the inguinal ligament in the groin, bends the hip and straightens the knee. Its long skin branch, the saphenous nerve, runs down to the inner ankle.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Lumbar nerves L2 to L4",
+     "source": "W39"
+    },
+    {
+     "label": "Moves",
+     "value": "Muscles that bend the hip and those that straighten the knee",
+     "source": "W39"
+    },
+    {
+     "label": "Feels",
+     "value": "Front and inner thigh, and the inner side of the lower leg and foot",
+     "source": "W39"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Its saphenous branch, from L3 and L4, is for feeling only and moves no muscle",
+     "source": "W40"
+    }
+   ],
+   "sources": [
+    "W39",
+    "W40"
+   ]
+  },
+  "obturator-nerve": {
+   "summary": "The nerve of the inner thigh. It leaves the pelvis through an opening called the obturator canal, splits in two around one of the inner thigh muscles, and works the group that draws the leg inward.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Lumbar nerves L2 to L4",
+     "source": "W42"
+    },
+    {
+     "label": "Moves",
+     "value": "Adductor muscles, which pull the thigh inward",
+     "source": "W41"
+    },
+    {
+     "label": "Feels",
+     "value": "The upper inner thigh, but in more than half of cases studied it reaches no skin at all",
+     "source": "W41"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Both the hip and the knee joint have branches from it",
+     "source": "W41"
+    }
+   ],
+   "sources": [
+    "W41"
+   ]
+  },
+  "lateral-femoral-cutaneous-nerve": {
+   "summary": "A nerve for feeling only. It crosses the pelvis, usually slips under the inguinal ligament in the groin, near the front point of the coxal bone, and serves the skin on the outer side of the thigh.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Most often lumbar nerves L2 and L3",
+     "source": "W43"
+    },
+    {
+     "label": "Feels",
+     "value": "Skin on the outer side of the thigh, toward the front",
+     "source": "W43"
+    },
+    {
+     "label": "Position",
+     "value": "About 10 mm inward of the front point of the coxal bone, though this varies a lot",
+     "source": "W43"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Tight clothing can press on it and make the outer thigh burn, tingle or go numb",
+     "source": "W43"
+    }
+   ],
+   "sources": [
+    "W43"
+   ]
+  },
+  "sacral-plexus": {
+   "summary": "A band of joined nerves inside the pelvis, shown with two nerves to the buttock muscles and the skin nerve down the back of the thigh. Most of it goes on as the sciatic nerve.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Sacral nerves S1 to S4, with branches from lumbar nerves L4 and L5",
+     "source": "W15"
+    },
+    {
+     "label": "Upper nerve",
+     "value": "Superior gluteal, L4 to S1: keeps the pelvis steady when you stand on one leg",
+     "source": "W45"
+    },
+    {
+     "label": "Lower nerve",
+     "value": "Inferior gluteal, L5 to S2: helps you rise from a seat and climb stairs",
+     "source": "W46"
+    },
+    {
+     "label": "Skin nerve",
+     "value": "Posterior femoral cutaneous, S1 to S3: feels the back of the thigh",
+     "source": "W74"
+    }
+   ],
+   "sources": [
+    "W19",
+    "W44"
+   ]
+  },
+  "sciatic-nerve": {
+   "summary": "No nerve in the body is larger. It leaves the pelvis, passes through the buttock and runs down the back of the thigh, where it splits into two nerves for the lower leg and foot.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Lumbar nerves L4 and L5 and sacral nerves S1 to S3",
+     "source": "W44"
+    },
+    {
+     "label": "Moves",
+     "value": "Hamstrings, which bend the knee; its branches work the lower leg and foot muscles",
+     "source": "W47"
+    },
+    {
+     "label": "Feels",
+     "value": "Most of the skin below the knee, foot included, but not along the inner side",
+     "source": "W47"
+    },
+    {
+     "label": "Splits",
+     "value": "On average about 9 cm above the knee joint, but anywhere from 3 to 42 cm in one study",
+     "source": "W48"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "In most legs all of it passes below the piriformis muscle; in some, part goes through it",
+     "source": "W47"
+    }
+   ],
+   "sources": [
+    "W44",
+    "W47",
+    "W15"
+   ]
+  },
+  "tibial-nerve": {
+   "summary": "One of the two branches of the sciatic nerve. It runs down through the calf, passes behind the inner ankle and divides into the two nerves of the sole. It points the foot down and curls the toes.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Spinal nerves L4 to S3, by way of the sciatic nerve",
+     "source": "W49"
+    },
+    {
+     "label": "Moves",
+     "value": "Muscles that point the foot down, turn the sole inward, and bend and spread the toes",
+     "source": "W49"
+    },
+    {
+     "label": "Feels",
+     "value": "Heel and sole of the foot",
+     "source": "W49"
+    },
+    {
+     "label": "Landmark",
+     "value": "Passes just behind the inner ankle, in a passage called the tarsal tunnel",
+     "source": "W49"
+    },
+    {
+     "label": "In the sole",
+     "value": "Medial and lateral plantar nerves, whose branches run on to the toes",
+     "source": "W49"
+    }
+   ],
+   "sources": [
+    "W49"
+   ]
+  },
+  "common-fibular-nerve": {
+   "summary": "One of the two branches of the sciatic nerve. It curls around the outer side of the leg just below the knee and splits: a deep branch that lifts the foot and a superficial one that turns the sole outward.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Spinal nerves L4 to S2, by way of the sciatic nerve",
+     "source": "W51"
+    },
+    {
+     "label": "Feels",
+     "value": "Outer lower leg, top of the foot, and the skin between the first two toes",
+     "source": "W50"
+    },
+    {
+     "label": "If injured",
+     "value": "The foot can no longer be lifted and the toes drag, which is called foot drop",
+     "source": "W50"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "It lies just under the skin beside the knee, where crossing the legs a lot can harm it",
+     "source": "W53"
+    }
+   ],
+   "sources": [
+    "W50",
+    "W53"
+   ]
+  },
+  "sural-nerve": {
+   "summary": "A nerve for feeling only. It runs down the back of the calf beside a vein, passes behind the outer ankle and follows the outer edge of the foot.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "A branch each from the tibial and common fibular nerves, joining low in the calf",
+     "source": "W54"
+    },
+    {
+     "label": "Feels",
+     "value": "Outer back of the lower leg, the heel, the outer ankle and the outer edge of the foot",
+     "source": "W54"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Surgeons often take a piece of it to repair another nerve, as it moves no muscle",
+     "source": "W54"
+    }
+   ],
+   "sources": [
+    "W54"
+   ]
+  },
+  "pudendal-nerve": {
+   "summary": "Works the sphincters that hold back urine and stool, and brings in feeling from the genitals and the skin around the anus. It leaves the pelvis, bends around a ligament and runs forward between the legs.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Sacral nerves S2 to S4",
+     "source": "W55"
+    },
+    {
+     "label": "Moves",
+     "value": "External sphincters of the anus and the urethra",
+     "source": "W56"
+    },
+    {
+     "label": "Branches",
+     "value": "Three: to the anus, to the perineum, and to the penis or clitoris",
+     "source": "W56"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Numbing it is one way to ease the pain of childbirth",
+     "source": "W55"
+    }
+   ],
+   "sources": [
+    "W55",
+    "W56"
+   ]
+  },
+  "facial-nerve": {
+   "summary": "Moves the muscles of the face, from the forehead to the front of the neck. Outside the skull it enters the parotid, the saliva gland in front of the ear, divides inside it and fans out over the face.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "Seventh cranial nerve",
+     "source": "W57"
+    },
+    {
+     "label": "Branches",
+     "value": "Five groups: temporal, zygomatic, buccal (cheek), mandibular and cervical (neck)",
+     "source": "W57"
+    },
+    {
+     "label": "Also carries",
+     "value": "Taste from the front two thirds of the tongue, and signals to tear and saliva glands",
+     "source": "W59"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Expressions driven by emotion take a different path in the brain from deliberate ones",
+     "source": "W60"
+    }
+   ],
+   "sources": [
+    "W57",
+    "W58",
+    "W60"
+   ]
+  },
+  "trigeminal-nerve": {
+   "summary": "The main nerve of feeling for the face, mouth and teeth. It has three divisions: V2 and V3 are shown here, V1 among the nerves of the orbit. The lowest also works the muscles of mastication (chewing).",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "Fifth of the cranial nerves; none of the others is larger",
+     "source": "W61"
+    },
+    {
+     "label": "First division",
+     "value": "Ophthalmic nerve (V1): feels the forehead, the eye and part of the nose",
+     "source": "W62"
+    },
+    {
+     "label": "Second division",
+     "value": "Maxillary nerve (V2): feels the face from lower eyelid to upper lip, and the upper teeth",
+     "source": "W64"
+    },
+    {
+     "label": "Third division",
+     "value": "Mandibular nerve (V3): feels lower teeth and lip, tongue and temple; moves muscles",
+     "source": "W63"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "On the front of the tongue it carries touch but not taste",
+     "source": "W63"
+    }
+   ],
+   "sources": [
+    "W61",
+    "W62",
+    "W63"
+   ]
+  },
+  "vagus-nerve": {
+   "summary": "No other cranial nerve is as long. It runs from the brainstem down the neck and chest into the abdomen, serves the heart, lungs and intestines, and moves the muscles of swallowing and voice.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "Tenth cranial nerve",
+     "source": "W67"
+    },
+    {
+     "label": "Name",
+     "value": "Latin for wandering, as it roams through the body to reach many organs",
+     "source": "W66"
+    },
+    {
+     "label": "Feels",
+     "value": "Pharynx, larynx, organs of the chest and abdomen, and the skin behind the ear",
+     "source": "W67"
+    },
+    {
+     "label": "Reach",
+     "value": "The only cranial nerve that goes on beyond the head and neck",
+     "source": "W14"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Its left branch to the larynx first loops under the aorta, then climbs back up",
+     "source": "W65"
+    }
+   ],
+   "sources": [
+    "W65",
+    "W66"
+   ]
+  },
+  "accessory-nerve": {
+   "summary": "Moves the head and shoulders through two muscles: the sternocleidomastoid turns the head to the opposite side, and the trapezius lifts the scapula. It runs down the side of the neck close to the surface.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "Eleventh cranial nerve",
+     "source": "W68"
+    },
+    {
+     "label": "Comes from",
+     "value": "Spinal cord segments C1 to C5, joined by a root from the brainstem",
+     "source": "W68"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Its spinal root climbs from the neck into the skull, then leaves by another opening",
+     "source": "W68"
+    }
+   ],
+   "sources": [
+    "W68"
+   ]
+  },
+  "greater-occipital-nerve": {
+   "summary": "A nerve for feeling only. Its patch of skin is the rear of the scalp, as far up as the crown. It passes between the top two cervical vertebrae, climbs through the neck muscles and spreads under the skin.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The back branch of the second cervical nerve, C2",
+     "source": "W69"
+    },
+    {
+     "label": "Route",
+     "value": "Usually pierces the semispinalis, a muscle at the back of the neck",
+     "source": "W69"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "When irritated, it can cause stabbing pain in the back of the scalp",
+     "source": "W69"
+    }
+   ],
+   "sources": [
+    "W69"
+   ]
+  },
+  "sympathetic-trunk": {
+   "summary": "A string of small nerve knots that runs down each side of the spine, all the way from the skull to the coccyx. It passes on the fight or flight signals that ready the body for stress.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Spinal cord segments T1 to L2",
+     "source": "W72"
+    },
+    {
+     "label": "Does",
+     "value": "Speeds the heart, opens the airways, widens the pupils, slows digestion",
+     "source": "W11"
+    },
+    {
+     "label": "Nerve knots",
+     "value": "Typically 3 in the neck, 12 in the chest, 4 in the lower back and 5 at the sacrum",
+     "source": "W72"
+    },
+    {
+     "label": "Lower end",
+     "value": "The two chains join in front of the joint between sacrum and coccyx",
+     "source": "W73"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "In 80 percent of people the lowest neck knot is fused with the first chest knot",
+     "source": "W70"
+    }
+   ],
+   "sources": [
+    "W70",
+    "W71"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "W1",
+   "title": "SEER Training Modules: The Central Nervous System",
+   "url": "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W2",
+   "title": "StatPearls: Neuroanatomy, Spinal Cord Morphology",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545206/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Muthu Kuzhali Ganapathy, Vamsi Reddy, Prasanna Tadi; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W3",
+   "title": "A Review of the Segmental Diameter of the Healthy Human Spinal Cord (Frontiers in Neurology, 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5179522/",
+   "licence": "CC BY; used for facts only, no text copied",
+   "credit": "Arvid Frostell, Ramil Hakim, Eric Peter Thelin, Per Mattsson, Mikael Svensson; doi 10.3389/fneur.2016.00238; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W4",
+   "title": "The Level of Conus Medullaris in 629 Healthy Japanese Individuals (Journal of Clinical Medicine, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8305241/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Hiroaki Nakashima, Keigo Ito, Yoshito Katayama, Mikito Tsushima, Kei Ando, Kazuyoshi Kobayashi, Masaaki Machino, Sadayuki Ito, Hiroyuki Koshimizu, Naoki Segi, Hiroyuki Tomita, Shiro Imagama; doi 10.3390/jcm10143182; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W5",
+   "title": "StatPearls: Anatomy, Back, Cauda Equina",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513251/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Erich J. Berg, John V. Ashurst; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W6",
+   "title": "StatPearls: Neuroanatomy, Conus Medullaris",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545227/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Yash Nene, Talha N. Jilani; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W7",
+   "title": "StatPearls: Anatomy, Head and Neck: Cervical Nerves",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538136/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Joshua A. Waxenbaum, Vamsi Reddy, Bruno Bordoni; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W8",
+   "title": "StatPearls: Anatomy, Skin, Dermatomes",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535401/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Patrick A. Whitman, Marjorie V. Launico, Oluwaseun O. Adigun; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W9",
+   "title": "Medical Subject Headings (MeSH): Thoracic Nerves",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D013900",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health; MeSH 2026, note unchanged in 2027",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W10",
+   "title": "StatPearls: Neuroanatomy, Spinal Nerves",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542218/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Joshua T. Kaiser, Julian G. Lugo-Pico; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W11",
+   "title": "StatPearls: Neuroanatomy, Sympathetic Nervous System",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542195/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mark N. Alshak, Joe M. Das; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W12",
+   "title": "StatPearls: Herpes Zoster",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441824/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Pragya A. Nair, Mauli Shah, Bhupendra C. Patel; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W13",
+   "title": "StatPearls: Anatomy, Back: Lumbar Spinal Nerves (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538322/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hajira Basit, Vamsi Reddy, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W14",
+   "title": "SEER Training Modules: The Peripheral Nervous System",
+   "url": "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W15",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Thigh Nerves",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482225/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Niklas L. Glenesk, Peter P. Lopez; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W16",
+   "title": "Lumbar Dorsal Root Ganglia Location: An Anatomic and MRI Assessment (International Journal of Spine Surgery, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337191/",
+   "licence": "Creative Commons, noncommercial (the page links to CC BY-NC-ND 3.0); used for facts only, no text copied",
+   "credit": "Michael P Silverstein, Lynn J Romrell, Edward C Benzel, Nicolas Thompson, Sandra Griffith, Isador H Lieberman; doi 10.14444/2003; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W17",
+   "title": "StatPearls: Anatomy, Back, Sacral Vertebrae",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551653/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mohammad H. Sattar, Stuart T. Guthrie; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W18",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Nerves",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532304/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kevin T. Spence, Stephen D. Forro; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W19",
+   "title": "StatPearls: Lumbosacral Plexopathy",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556030/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Alexander M. Dydyk, Young Hu, Sajid Hameed; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W20",
+   "title": "Medical Subject Headings (MeSH): Cervical Plexus",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D002572",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health; MeSH 2026, note unchanged in 2027",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W21",
+   "title": "StatPearls: Anatomy, Thorax, Phrenic Nerves",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513325/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kaitlin A. Oliver, John V. Ashurst; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W22",
+   "title": "StatPearls: Phrenic Nerve Injury",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482227/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sohaib Mandoorah, Therese Mead; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W23",
+   "title": "Phrenic Nerve Transfer to Musculocutaneous Nerve: An Anatomical and Histological Study (Life, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10532453/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Alexandra Fochtmann-Frana, Bettina Pretterklieber, Christine Radtke, Michael L. Pretterklieber; doi 10.3390/life13091892; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W24",
+   "title": "Medical Subject Headings (MeSH): Brachial Plexus",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D001917",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health; MeSH 2026, note unchanged in 2027",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W25",
+   "title": "StatPearls: Anatomy, Head and Neck: Brachial Plexus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK531473/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Lauren Polcaro, Matthew Charlick, Daniel T. Daly; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W26",
+   "title": "StatPearls: Anatomy, Thorax, Long Thoracic Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535396/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kirsten Lung, Forshing Lui; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W27",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Musculocutaneous Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534199/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sohil S. Desai, Tafline C. Arbor, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W28",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Axillary Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK493212/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ebubechi Okwumabua, Johnathan H. Thompson; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W29",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Radial Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534840/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nicholas M. Glover, Asa C. Black, Patrick B. Murphy; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W30",
+   "title": "Medical Subject Headings (MeSH): Radial Nerve",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D011826",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health; MeSH 2026, note unchanged in 2027",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W31",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Median Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK448084/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kelly A. Murphy, Nicholas Ryan, Adegbenro O. Fakoya; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W32",
+   "title": "Medical Subject Headings (MeSH): Median Nerve",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D008475",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health; MeSH 2026, note unchanged in 2027",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W33",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Ulnar Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499892/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Rachel E. Becker, Biagio Manna; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W34",
+   "title": "Elbow Evaluation Via Telephone and Video Visit (Cureus, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10314807/",
+   "licence": "Creative Commons Attribution (version not stated); used for facts only, no text copied",
+   "credit": "Rock P Vomer, David Carfagno, Adam Lewno, Neil P Shah, Bryan A Farford, Lisa Kieneker, George G A Pujalte; doi 10.7759/cureus.39843; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W35",
+   "title": "StatPearls: Cubital Tunnel Syndrome (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538259/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Munish Chauhan, Prashanth Anand, Joe M. Das; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W36",
+   "title": "StatPearls: Anatomy, Thorax, Intercostal Nerves",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538238/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Niklas L. Glenesk, Sajedur Rahman, Peter P. Lopez; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W37",
+   "title": "StatPearls: Anatomy, Anterolateral Abdominal Wall Nerves",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556034/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Aurimas Kudzinskas, Bruno Cunha; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W38",
+   "title": "StatPearls: Anatomy, Back, Lumbar Plexus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545137/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Omesh Singh, Yasir Al Khalili; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W39",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Thigh Femoral Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556065/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nader A. Refai, Asa C. Black, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W40",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Saphenous Nerve, Artery, and Vein",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK541045/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kevin Mathew, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W41",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Obturator Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551640/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Matthew Koh, Brian Markovich; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W42",
+   "title": "Medical Subject Headings (MeSH): Obturator Nerve",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D009776",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health; MeSH 2026, note unchanged in 2027",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W43",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Lateral Femoral Cutaneous Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532301/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Dr. Rohin Garg, Daniel Li, Bruno Bordoni; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W44",
+   "title": "Medical Subject Headings (MeSH): Sciatic Nerve",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D012584",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health; MeSH 2026, note unchanged in 2027",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W45",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Superior Gluteal Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535408/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kirsten Lung, Forshing Lui; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W46",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Inferior Gluteal Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532884/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Justin Merryman, Edinen Asuka, Asa C. Black, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W47",
+   "title": "StatPearls: Anatomy, Sciatic Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482431/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Brittney A. Giuffre, Asa C. Black, Rebecca Jeanmonod; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W48",
+   "title": "Sciatic Nerve Bifurcation and Anatomical Reference Points: Diagnostic and Clinical Implications (Diagnostics, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510813/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Mehmet Aydin, Cemre Savaşan, Mehmet Yilmaz, Ege Ozkubat, Gokcen Emmez, Alp Bayramoglu, Tulin Sen Esmer; doi 10.3390/diagnostics16162522; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W49",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Tibial Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537028/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sohil S. Desai, James La Rose; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W50",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Calf Common Peroneal Nerve (Common Fibular Nerve)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532968/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jonathan M. Hardin, Shruti Devendra; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W51",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Calf Deep Peroneal Nerve (Deep Fibular Nerve)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526033/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Lane L. Palmisano, Marjorie V. Launico; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W53",
+   "title": "StatPearls: Foot Drop",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554393/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Subhadra L. Nori, Michael F. Stretanski; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W54",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Sural Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546638/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mohammed A. Miniato, Nicholas Nedeff; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W55",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Pudendal Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554736/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kevin J. Kinter, Bruce W. Newton; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W56",
+   "title": "Medical Subject Headings (MeSH): Pudendal Nerve",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D060525",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health; MeSH 2026, note unchanged in 2027",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W57",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 7 (Facial) (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526119/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Dominika Dulak, Imama A. Naqvi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W58",
+   "title": "Medical Subject Headings (MeSH): Parotid Gland",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D010306",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health; MeSH 2026, note unchanged in 2027",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W59",
+   "title": "Medical Subject Headings (MeSH): Facial Nerve",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D005154",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health; MeSH 2026, note unchanged in 2027",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W60",
+   "title": "StatPearls: Facial Nerve Anatomy and Clinical Applications",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554569/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sinali O. Seneviratne, Bhupendra C. Patel; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W61",
+   "title": "Medical Subject Headings (MeSH): Trigeminal Nerve",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D014276",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health; MeSH 2026, note unchanged in 2027",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W62",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 5 (Trigeminal)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482283/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Trevor Huff, Luke J. Weisbrod, Daniel T. Daly; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W63",
+   "title": "StatPearls: Anatomy, Head and Neck, Mandibular Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK507820/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Rupendra N. Ghatak, Muhammad Helwany, Jacob G. Ginglen; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W64",
+   "title": "StatPearls: Anatomy, Head and Neck, Maxillary Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542277/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Shiza Shafique, Joe M. Das; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W65",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537171/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Brian J. Kenny, Bruno Bordoni; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W66",
+   "title": "StatPearls: Anatomy, Head and Neck: Anterior Vagus Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547696/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Maximo Baquiran, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W67",
+   "title": "Medical Subject Headings (MeSH): Vagus Nerve",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D014630",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health; MeSH 2026, note unchanged in 2027",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W68",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 11 (Accessory)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK507722/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bruno Bordoni, Matthew A. Varacallo; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W69",
+   "title": "StatPearls: Anatomy, Head and Neck, Occipital Nerves",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542213/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Megan Yu, Shu-Min Wang; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W70",
+   "title": "StatPearls: Anatomy, Head and Neck, Sympathetic Chain",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK563206/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nrusheel Kattar, Thomas Flowers; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W71",
+   "title": "Medical Subject Headings (MeSH): Sympathetic Nervous System",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D013564",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health; MeSH 2026, note unchanged in 2027",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W72",
+   "title": "StatPearls: Anatomy, Autonomic Nervous System",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539845/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Joshua A. Waxenbaum, Vamsi Reddy, Joe M. Das; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W73",
+   "title": "StatPearls: Anatomy, Back, Lumbar Sympathetic Chain",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539914/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Raghu Jetti, Bhavana Kadiyala, Srinivasa Rao Bolla; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W74",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Hip",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526019/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Roland Glenister, Sandeep Sharma; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "W75",
+   "title": "Anatomical and electrophysiological myotomes corresponding to the flexor carpi ulnaris muscle (Journal of Korean Medical Science, 2010)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2826750/",
+   "licence": "CC BY-NC 3.0; used for facts only, no text copied",
+   "credit": "Sung-Bom Pyun, Seok Kang, Hee-Kyu Kwon",
+   "accessed": "2026-12-29"
+  }
+ ]
+}

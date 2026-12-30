@@ -1,0 +1,1109 @@
+{
+ "about": "Licence lines to put into the source lists (field \"licence\" of the source with this id). Opened on 2026-12-29; nothing has been changed yet. No text or picture was taken from these sources, only facts, sizes and colors.",
+ "rows": [
+  {
+   "file": "web/body/manifest.json",
+   "id": "X11",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3570255/",
+   "old": "CC BY-NC 3.0; used for facts only, no text copied",
+   "new": "CC BY-NC 3.0 (as the article states; PubMed Central lists CC BY 3.0, the stricter one is kept); used for facts only, no text copied",
+   "opened": "PMC XML"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "X37",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3879302/",
+   "old": "Creative Commons Attribution License, as the article states; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC3879302"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "Y38",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3205725/",
+   "old": "CC BY, version not stated; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 3.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC3205725"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "S16",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6830855/",
+   "old": "Creative Commons Attribution License, as the article states; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 3.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC6830855"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "M108",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9273142/",
+   "old": "CC BY-NC; read for facts only",
+   "new": "CC BY-NC 4.0 (as the article states); read for facts only",
+   "opened": "PMC XML of PMC9273142"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "W3",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5179522/",
+   "old": "CC BY; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC5179522"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "W34",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10314807/",
+   "old": "Creative Commons Attribution (version not stated); used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 3.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC10314807"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T26",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10366308/",
+   "old": "CC BY",
+   "new": "CC BY 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC10366308"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T46",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13162110/",
+   "old": "CC BY-NC",
+   "new": "CC BY-NC 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC13162110"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T47",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13198931/",
+   "old": "CC BY",
+   "new": "CC BY 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC13198931"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T48",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8178099/",
+   "old": "CC BY-NC-ND",
+   "new": "CC BY-NC-ND 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC8178099"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T49",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8481575/",
+   "old": "CC BY",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC8481575"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T50",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12730312/",
+   "old": "CC BY",
+   "new": "CC BY 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC12730312"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T51",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11818326/",
+   "old": "CC BY",
+   "new": "CC BY 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC11818326"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T52",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11663516/",
+   "old": "CC BY-NC",
+   "new": "CC BY-NC 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC11663516"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T53",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8878018/",
+   "old": "CC BY",
+   "new": "CC BY 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC8878018"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T54",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7291336/",
+   "old": "CC BY",
+   "new": "CC BY 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC7291336"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T55",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9143847/",
+   "old": "CC BY",
+   "new": "CC BY 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC9143847"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T56",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8354843/",
+   "old": "not stated; read for facts only",
+   "new": "No open licence; © The Author(s), under exclusive licence to Springer-Verlag France 2021; read for facts only",
+   "opened": "PMC XML"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T57",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2998787/",
+   "old": "CC BY-NC",
+   "new": "CC BY-NC 3.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC2998787"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T58",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719441/",
+   "old": "CC BY-NC",
+   "new": "CC BY-NC 3.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC7719441"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T60",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9324306/",
+   "old": "not stated; read for facts only",
+   "new": "No open licence; © Georg Thieme Verlag, all rights reserved; read for facts only",
+   "opened": "PMC XML"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T61",
+   "url": "https://europepmc.org/article/MED/21495817",
+   "old": "not stated; only the abstract was read, for facts",
+   "new": "No open licence found (Europe PMC lists none); only the abstract was read, for facts",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T62",
+   "url": "https://europepmc.org/article/MED/1925910",
+   "old": "not stated; only the abstract was read, for facts",
+   "new": "No open licence found (Europe PMC lists none); only the abstract was read, for facts",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T63",
+   "url": "https://europepmc.org/article/MED/41575060",
+   "old": "not stated; only the abstract was read, for facts",
+   "new": "No open licence found (Europe PMC lists none); only the abstract was read, for facts",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T64",
+   "url": "https://europepmc.org/article/MED/39971389",
+   "old": "not stated; only the abstract was read, for facts",
+   "new": "No open licence found (Europe PMC lists none); only the abstract was read, for facts",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/body/manifest.json",
+   "id": "T65",
+   "url": "https://europepmc.org/article/MED/11812716",
+   "old": "not stated; only the abstract was read, for facts",
+   "new": "No open licence found (Europe PMC lists none); only the abstract was read, for facts",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "S1",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6240579/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC6240579"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "S2",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7159250/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC7159250"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "S3",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8751500/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY-NC-SA 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC8751500"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "S4",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11811384/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC11811384"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "S5",
+   "url": "https://doi.org/10.21203/rs.3.rs-779736/v1",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY 4.0; used for sizes and courses only; no text or picture copied",
+   "opened": "api.crossref.org/works/10.21203/rs.3.rs-779736/v1"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "S6",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9470778/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC9470778"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "S7",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7431020/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC7431020"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "S8",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11940034/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC11940034"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "S9",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2235343/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "S10",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2262868/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML, Europe PMC"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "S11",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32091126/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "S12",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20963693/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "S13",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31106844/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "S14",
+   "url": "https://archive.org/details/anatomyofhumanbo00grayrich",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "Public domain in the United States (published 1918); the archive page marks it as not in copyright; used for sizes and courses only; no text or picture copied",
+   "opened": "archive.org metadata"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "S15",
+   "url": "https://archive.org/details/manualofpractica03cunn",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "Public domain in the United States (published 1920); the archive page states no licence; used for sizes and courses only; no text or picture copied",
+   "opened": "archive.org metadata"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "S16",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11199433/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/brain/manifest.json",
+   "id": "X13",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8906194/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 3.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC8906194"
+  },
+  {
+   "file": "web/eye/manifest.json",
+   "id": "E1",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9049932/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC9049932"
+  },
+  {
+   "file": "web/eye/manifest.json",
+   "id": "E26",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8131156/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC8131156"
+  },
+  {
+   "file": "web/eye/manifest.json",
+   "id": "E38",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2633484/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 3.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC2633484"
+  },
+  {
+   "file": "web/eye/manifest.json",
+   "id": "E43",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3253100/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC3253100"
+  },
+  {
+   "file": "web/eye/manifest.json",
+   "id": "E44",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4238270/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 3.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC4238270"
+  },
+  {
+   "file": "web/eye/manifest.json",
+   "id": "E50",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6954479/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC6954479"
+  },
+  {
+   "file": "web/female/manifest.json",
+   "id": "M2",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12244600/",
+   "old": "CC BY-NC-SA; used for facts only, no text copied",
+   "new": "CC BY-NC-SA 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC12244600"
+  },
+  {
+   "file": "web/female/manifest.json",
+   "id": "M4",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478698/",
+   "old": "CC BY; used for facts only, no text copied",
+   "new": "CC BY 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC12478698"
+  },
+  {
+   "file": "web/female/manifest.json",
+   "id": "F33",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3760857/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC3760857"
+  },
+  {
+   "file": "web/female/manifest.json",
+   "id": "F34",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2811725/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC2811725"
+  },
+  {
+   "file": "web/female/manifest.json",
+   "id": "F35",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8593100/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC8593100"
+  },
+  {
+   "file": "web/female/manifest.json",
+   "id": "F41",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13682733/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC13682733"
+  },
+  {
+   "file": "web/female/manifest.json",
+   "id": "F42",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3175415/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 3.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC3175415"
+  },
+  {
+   "file": "web/female/manifest.json",
+   "id": "F55",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3731469/",
+   "old": "Open access; the statement names the Creative Commons Attribution License, but its link and Europe PMC say CC BY-NC (2.0); used for facts only, no text copied",
+   "new": "CC BY-NC 2.0 (licence field of PubMed Central and of the publisher's Crossref record; the sentence in the article says only \"Creative Commons Attribution License\"); used for facts only, no text copied",
+   "opened": "PMC XML, Europe PMC, api.crossref.org/works/10.1007/s13244-013-0261-9"
+  },
+  {
+   "file": "web/female-pelvis/manifest.json",
+   "id": "M2",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12244600/",
+   "old": "CC BY-NC-SA; used for facts only, no text copied",
+   "new": "CC BY-NC-SA 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC12244600"
+  },
+  {
+   "file": "web/female-pelvis/manifest.json",
+   "id": "M7",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13761106/",
+   "old": "CC BY; used for facts only, no text copied",
+   "new": "CC BY 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC13761106"
+  },
+  {
+   "file": "web/female-pelvis/manifest.json",
+   "id": "M9",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13891239/",
+   "old": "CC BY-NC-ND; used for facts only, no text copied",
+   "new": "CC BY-NC-ND 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC13891239"
+  },
+  {
+   "file": "web/female-pelvis/manifest.json",
+   "id": "M11",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8376323/",
+   "old": "CC BY; used for facts only, no text copied",
+   "new": "CC BY 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC8376323"
+  },
+  {
+   "file": "web/female-pelvis/manifest.json",
+   "id": "F33",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3760857/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC3760857"
+  },
+  {
+   "file": "web/female-pelvis/manifest.json",
+   "id": "F34",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2811725/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC2811725"
+  },
+  {
+   "file": "web/female-pelvis/manifest.json",
+   "id": "F35",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8593100/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC8593100"
+  },
+  {
+   "file": "web/female-pelvis/manifest.json",
+   "id": "F41",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13682733/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC13682733"
+  },
+  {
+   "file": "web/female-pelvis/manifest.json",
+   "id": "F42",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3175415/",
+   "old": "Creative Commons Attribution License (CC BY), no version number given; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 3.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC3175415"
+  },
+  {
+   "file": "web/female-pelvis/manifest.json",
+   "id": "F55",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3731469/",
+   "old": "Open access; the statement names the Creative Commons Attribution License, but its link and Europe PMC say CC BY-NC (2.0); used for facts only, no text copied",
+   "new": "CC BY-NC 2.0 (licence field of PubMed Central and of the publisher's Crossref record; the sentence in the article says only \"Creative Commons Attribution License\"); used for facts only, no text copied",
+   "opened": "PMC XML, Europe PMC, api.crossref.org/works/10.1007/s13244-013-0261-9"
+  },
+  {
+   "file": "web/heart/manifest.json",
+   "id": "H7",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6033960/",
+   "old": "CC BY (Creative Commons Attribution); the article names no version",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC6033960"
+  },
+  {
+   "file": "web/heart/manifest.json",
+   "id": "H39",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10566226/",
+   "old": "CC BY (Creative Commons Attribution); the article names no version",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 3.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC10566226"
+  },
+  {
+   "file": "web/heart/manifest.json",
+   "id": "H42",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200569/",
+   "old": "CC BY (Creative Commons Attribution); the article names no version",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC8200569"
+  },
+  {
+   "file": "web/kidney/manifest.json",
+   "id": "K21",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10953598/",
+   "old": "Creative Commons Attribution License (CC BY); the article gives no version number",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC10953598"
+  },
+  {
+   "file": "web/kidney/manifest.json",
+   "id": "K31",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12327334/",
+   "old": "Creative Commons Attribution License (CC BY); the article gives no version number",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC12327334"
+  },
+  {
+   "file": "web/kidney/manifest.json",
+   "id": "K32",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3051176/",
+   "old": "Creative Commons Attribution License; the article gives no version number",
+   "new": "CC BY (as the article states, no version named); used for facts only, no text copied",
+   "opened": "PMC XML"
+  },
+  {
+   "file": "web/knee/manifest.json",
+   "id": "N5",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7041285/",
+   "old": "Licence not checked; used for sizes only, no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes only, no text or picture copied",
+   "opened": "PMC XML of PMC7041285"
+  },
+  {
+   "file": "web/knee/manifest.json",
+   "id": "N7",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8618804/",
+   "old": "Licence not checked; used for sizes only, no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes only, no text or picture copied",
+   "opened": "PMC XML of PMC8618804"
+  },
+  {
+   "file": "web/knee/manifest.json",
+   "id": "N8",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11500921/",
+   "old": "Licence not checked; used for sizes only, no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes only, no text or picture copied",
+   "opened": "PMC XML of PMC11500921"
+  },
+  {
+   "file": "web/knee/manifest.json",
+   "id": "KN10",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7900571/",
+   "old": "CC BY; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC7900571"
+  },
+  {
+   "file": "web/liver/manifest.json",
+   "id": "S1",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30150048/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/liver/manifest.json",
+   "id": "S2",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14586564/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/liver/manifest.json",
+   "id": "S3",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6428891/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC6428891"
+  },
+  {
+   "file": "web/liver/manifest.json",
+   "id": "S4",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41257503/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/liver/manifest.json",
+   "id": "S5",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5086348/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC5086348"
+  },
+  {
+   "file": "web/liver/manifest.json",
+   "id": "S6",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10289848/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY-NC-ND, as the article states without a version; PubMed Central lists CC BY-NC-ND 4.0; used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC10289848"
+  },
+  {
+   "file": "web/liver/manifest.json",
+   "id": "S7",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20177869/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/liver/manifest.json",
+   "id": "S8",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530626/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "No open licence; © Georg Thieme Verlag; used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML"
+  },
+  {
+   "file": "web/liver/manifest.json",
+   "id": "S9",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11512644/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC11512644"
+  },
+  {
+   "file": "web/liver/manifest.json",
+   "id": "S10",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8549883/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/liver/manifest.json",
+   "id": "S11",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12758875/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY-NC-ND 4.0 (as the article states; PubMed Central lists CC BY-NC-SA 4.0); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML"
+  },
+  {
+   "file": "web/liver/manifest.json",
+   "id": "S12",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42721758/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY-NC-ND (Europe PMC names no version); used for sizes and courses only; no text or picture copied",
+   "opened": "Europe PMC"
+  },
+  {
+   "file": "web/liver/manifest.json",
+   "id": "S13",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12387026/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC12387026"
+  },
+  {
+   "file": "web/liver/manifest.json",
+   "id": "S14",
+   "url": "https://archive.org/details/humananatomyincl00pierrich",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "Public domain in the United States (published 1907); the archive page marks it as not in copyright; used for sizes and courses only; no text or picture copied",
+   "opened": "archive.org metadata"
+  },
+  {
+   "file": "web/liver/manifest.json",
+   "id": "S15",
+   "url": "https://archive.org/details/b21458856",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "Public domain in the United States (published 1902); the archive page says that its copyright has not been evaluated; used for sizes and courses only; no text or picture copied",
+   "opened": "archive.org metadata"
+  },
+  {
+   "file": "web/lungs/manifest.json",
+   "id": "S1",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4404098/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC4404098"
+  },
+  {
+   "file": "web/lungs/manifest.json",
+   "id": "S2",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5771073/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC5771073"
+  },
+  {
+   "file": "web/lungs/manifest.json",
+   "id": "S3",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11794330/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC11794330"
+  },
+  {
+   "file": "web/lungs/manifest.json",
+   "id": "S4",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4335784/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC4335784"
+  },
+  {
+   "file": "web/lungs/manifest.json",
+   "id": "S5",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6609438/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY-NC 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC6609438"
+  },
+  {
+   "file": "web/lungs/manifest.json",
+   "id": "S6",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12226683/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC12226683"
+  },
+  {
+   "file": "web/lungs/manifest.json",
+   "id": "S7",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17963079/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/lungs/manifest.json",
+   "id": "S8",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4715466/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC4715466"
+  },
+  {
+   "file": "web/lungs/manifest.json",
+   "id": "S9",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13131158/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY-NC-ND 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC13131158"
+  },
+  {
+   "file": "web/lungs/manifest.json",
+   "id": "S10",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579097/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC11579097"
+  },
+  {
+   "file": "web/lungs/manifest.json",
+   "id": "S11",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10176049/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY-NC-ND 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC10176049"
+  },
+  {
+   "file": "web/lungs/manifest.json",
+   "id": "S12",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "Public domain in the United States (published 1918); the archive page states no licence; used for sizes and courses only; no text or picture copied",
+   "opened": "archive.org metadata"
+  },
+  {
+   "file": "web/lungs/manifest.json",
+   "id": "S13",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7292778/",
+   "old": "Used for sizes and courses only; no text or picture copied",
+   "new": "CC BY-NC-ND 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "opened": "PMC XML of PMC7292778"
+  },
+  {
+   "file": "web/lymph-node/manifest.json",
+   "id": "M4",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4600660/",
+   "old": "Used for facts only",
+   "new": "No open licence; author manuscript in PubMed Central; used for facts only",
+   "opened": "PMC XML"
+  },
+  {
+   "file": "web/lymph-node/manifest.json",
+   "id": "M1",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22296861/",
+   "old": "Used for facts only",
+   "new": "No open licence found (Europe PMC lists none); used for facts only",
+   "opened": "Europe PMC record"
+  },
+  {
+   "file": "web/lymph-node/manifest.json",
+   "id": "LN16",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10206051/",
+   "old": "CC BY; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC10206051"
+  },
+  {
+   "file": "web/male/manifest.json",
+   "id": "T27",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6558623/",
+   "old": "Creative Commons Attribution License (CC BY), as stated in the article",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC6558623"
+  },
+  {
+   "file": "web/male/manifest.json",
+   "id": "T43",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5829726/",
+   "old": "Creative Commons Attribution License (CC BY), as stated in the article",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC5829726"
+  },
+  {
+   "file": "web/male/manifest.json",
+   "id": "X52",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6558623/",
+   "old": "Creative Commons Attribution License; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC6558623"
+  },
+  {
+   "file": "web/male/manifest.json",
+   "id": "X68",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5976995/",
+   "old": "Creative Commons Attribution License; used for facts only, no text copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC5976995"
+  },
+  {
+   "file": "web/muscle/manifest.json",
+   "id": "S1",
+   "url": "https://archive.org/details/textbookofhistol00bh",
+   "old": "Used for sizes, courses and colors only; no text or picture copied",
+   "new": "Public domain in the United States (published 1904); the archive page states no licence; used for sizes, courses and colors only; no text or picture copied",
+   "opened": "archive.org metadata"
+  },
+  {
+   "file": "web/muscle/manifest.json",
+   "id": "S2",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4076209/",
+   "old": "Used for sizes, courses and colors only; no text or picture copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for sizes, courses and colors only; no text or picture copied",
+   "opened": "PMC XML of PMC4076209"
+  },
+  {
+   "file": "web/muscle/manifest.json",
+   "id": "S3",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7427331/",
+   "old": "Used for sizes, courses and colors only; no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes, courses and colors only; no text or picture copied",
+   "opened": "PMC XML of PMC7427331"
+  },
+  {
+   "file": "web/muscle/manifest.json",
+   "id": "S4",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9005531/",
+   "old": "Used for sizes, courses and colors only; no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes, courses and colors only; no text or picture copied",
+   "opened": "PMC XML of PMC9005531"
+  },
+  {
+   "file": "web/muscle/manifest.json",
+   "id": "S5",
+   "url": "https://commons.wikimedia.org/wiki/File:Human_skeletal_muscle_tissue_3_-_TEM.jpg",
+   "old": "Used for sizes, courses and colors only; no text or picture copied",
+   "new": "Public domain, released by the author (Louisa Howard, Dartmouth), as the Commons page states; used for sizes, courses and colors only; no text or picture copied",
+   "opened": "Commons API"
+  },
+  {
+   "file": "web/muscle/manifest.json",
+   "id": "S6",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5316829/",
+   "old": "Used for sizes, courses and colors only; no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes, courses and colors only; no text or picture copied",
+   "opened": "PMC XML of PMC5316829"
+  },
+  {
+   "file": "web/muscle/manifest.json",
+   "id": "S7",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2845356/",
+   "old": "Used for sizes, courses and colors only; no text or picture copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 2.0; used for sizes, courses and colors only; no text or picture copied",
+   "opened": "PMC XML of PMC2845356"
+  },
+  {
+   "file": "web/muscle/manifest.json",
+   "id": "S8",
+   "url": "https://archive.org/details/cunninghamsmanua01cunnrich",
+   "old": "Used for sizes, courses and colors only; no text or picture copied",
+   "new": "Public domain in the United States (published 1920); the archive page marks it as not in copyright; used for sizes, courses and colors only; no text or picture copied",
+   "opened": "archive.org metadata"
+  },
+  {
+   "file": "web/pancreas/manifest.json",
+   "id": "N2",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20431765/",
+   "old": "Licence not checked; used for sizes only, no text or picture copied",
+   "new": "No open licence; © 2009 The Korean Society of Gastroenterology and others; used for sizes only, no text or picture copied",
+   "opened": "PMC2852735 XML"
+  },
+  {
+   "file": "web/pancreas/manifest.json",
+   "id": "N6",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869933/",
+   "old": "Licence not checked; used for sizes only, no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes only, no text or picture copied",
+   "opened": "PMC XML of PMC7869933"
+  },
+  {
+   "file": "web/pancreas/manifest.json",
+   "id": "N11",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2966538/",
+   "old": "Licence not checked; used for sizes only, no text or picture copied",
+   "new": "No open licence; author manuscript in PubMed Central; used for sizes only, no text or picture copied",
+   "opened": "PMC XML"
+  },
+  {
+   "file": "web/pancreas/manifest.json",
+   "id": "N12",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5827917/",
+   "old": "Licence not checked; used for sizes only, no text or picture copied",
+   "new": "CC BY-NC 4.0 (as the article states); used for sizes only, no text or picture copied",
+   "opened": "PMC XML of PMC5827917"
+  },
+  {
+   "file": "web/pancreas/manifest.json",
+   "id": "PA15",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23826303/",
+   "old": "Creative Commons Attribution (CC BY), according to Europe PMC; only the abstract was read",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; only the abstract was read",
+   "opened": "PMC XML of PMC3691162"
+  },
+  {
+   "file": "web/pancreas/manifest.json",
+   "id": "PA27",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37206452/",
+   "old": "Creative Commons Attribution-NonCommercial-NoDerivatives (CC BY-NC-ND), according to Europe PMC; only the abstract was read",
+   "new": "CC BY-NC-ND 4.0 (as the article states); only the abstract was read",
+   "opened": "PMC XML of PMC10191478"
+  },
+  {
+   "file": "web/pancreas/manifest.json",
+   "id": "PA50",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42110147/",
+   "old": "Creative Commons Attribution-NonCommercial-NoDerivatives (CC BY-NC-ND), according to Europe PMC; only the abstract was read",
+   "new": "CC BY-NC-ND 4.0 (as the article states); only the abstract was read",
+   "opened": "PMC XML of PMC13151004"
+  },
+  {
+   "file": "web/pancreas/manifest.json",
+   "id": "PA57",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7843926/",
+   "old": "Creative Commons Attribution License (CC BY), no version stated",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC7843926"
+  },
+  {
+   "file": "web/skin/manifest.json",
+   "id": "N4",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13097458/",
+   "old": "Facts only",
+   "new": "CC BY 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC13097458"
+  },
+  {
+   "file": "web/skin/manifest.json",
+   "id": "N5",
+   "url": "https://doi.org/10.7554/eLife.93554",
+   "old": "Facts only",
+   "new": "CC BY 4.0 (as the article states); used for facts only, no text copied",
+   "opened": "PMC XML of PMC12677895"
+  },
+  {
+   "file": "web/stomach/manifest.json",
+   "id": "N1",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9515405/",
+   "old": "CC BY; used for sizes and courses only, no text or picture copied",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 3.0; used for sizes and courses only, no text or picture copied",
+   "opened": "PMC XML of PMC9515405"
+  },
+  {
+   "file": "web/stomach/manifest.json",
+   "id": "N2",
+   "url": "https://archive.org/details/b21458856",
+   "old": "The archive page says that its copyright has not been evaluated; used for sizes and courses only, no text or picture copied",
+   "new": "Public domain in the United States (published 1902); the archive page says that its copyright has not been evaluated; used for sizes and courses only, no text or picture copied",
+   "opened": "archive.org metadata"
+  },
+  {
+   "file": "web/stomach/manifest.json",
+   "id": "N3",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10968203/",
+   "old": "CC BY; used for sizes and courses only, no text or picture copied",
+   "new": "CC BY 4.0 (as the article states); used for sizes and courses only, no text or picture copied",
+   "opened": "PMC XML of PMC10968203"
+  },
+  {
+   "file": "web/stomach/manifest.json",
+   "id": "D17",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11237905/",
+   "old": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported (CC BY-NC-SA 3.0)",
+   "new": "CC BY-NC-SA 3.0 (as the article states; PubMed Central lists CC BY-NC 3.0, the stricter one is kept); used for facts only, no text copied",
+   "opened": "PMC XML"
+  },
+  {
+   "file": "web/stomach/manifest.json",
+   "id": "D27",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10604499/",
+   "old": "Creative Commons Attribution License, as stated on the page",
+   "new": "CC BY, as the article states without a version; PubMed Central lists CC BY 3.0; used for facts only, no text copied",
+   "opened": "PMC XML of PMC10604499"
+  },
+  {
+   "file": "web/stomach/manifest.json",
+   "id": "GD40",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3972424/",
+   "old": "Creative Commons Attribution License (CC BY), as stated in the article",
+   "new": "CC BY (as the article states, no version named); used for facts only, no text copied",
+   "opened": "PMC XML"
+  },
+  {
+   "file": "research/body/facts-new/muscles.json",
+   "id": "MU85",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2684217/",
+   "old": "© Humana Press 2008; used for facts only, no text copied",
+   "new": "CC BY-NC 2.0 (publisher's Crossref record and Europe PMC; the article itself shows only © Humana Press 2008); used for facts only, no text copied",
+   "opened": "PMC XML, Crossref, Europe PMC"
+  }
+ ]
+}

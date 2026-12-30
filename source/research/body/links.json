@@ -1,0 +1,480 @@
+{
+ "about": "For each muscle, the ids of the nerve parts on the body that supply it, main nerve first. Ids are written without a side: a pair is one entry, and the left muscle goes with the left nerve. Where a small nerve is not a part of its own, the part that holds it is named.",
+ "muscles": {
+  "abductor-hallucis": [
+   "tibial-nerve"
+  ],
+  "abductor-pollicis-brevis": [
+   "median-nerve"
+  ],
+  "abductor-pollicis-longus": [
+   "radial-nerve"
+  ],
+  "adductor-brevis": [
+   "obturator-nerve"
+  ],
+  "adductor-hallucis": [
+   "tibial-nerve"
+  ],
+  "adductor-longus": [
+   "obturator-nerve"
+  ],
+  "adductor-magnus": [
+   "obturator-nerve",
+   "sciatic-nerve"
+  ],
+  "adductor-minimus": [
+   "obturator-nerve"
+  ],
+  "adductor-pollicis": [
+   "ulnar-nerve"
+  ],
+  "anal-sphincter": [
+   "pudendal-nerve"
+  ],
+  "anconeus": [
+   "radial-nerve"
+  ],
+  "biceps-brachii": [
+   "musculocutaneous-nerve"
+  ],
+  "biceps-femoris": [
+   "sciatic-nerve"
+  ],
+  "brachialis": [
+   "musculocutaneous-nerve",
+   "radial-nerve"
+  ],
+  "brachioradialis": [
+   "radial-nerve"
+  ],
+  "buccinator": [
+   "facial-nerve"
+  ],
+  "coracobrachialis": [
+   "musculocutaneous-nerve"
+  ],
+  "deep-neck-flexors": [
+   "cervical-plexus",
+   "cervical-spinal-nerves"
+  ],
+  "deep-spine-muscles": [
+   "cervical-spinal-nerves",
+   "thoracic-spinal-nerves",
+   "lumbar-spinal-nerves"
+  ],
+  "deltoid": [
+   "axillary-nerve"
+  ],
+  "depressor-anguli-oris": [
+   "facial-nerve"
+  ],
+  "diaphragm": [
+   "phrenic-nerve"
+  ],
+  "digastric": [
+   "trigeminal-nerve",
+   "facial-nerve"
+  ],
+  "erector-spinae": [
+   "cervical-spinal-nerves",
+   "thoracic-spinal-nerves",
+   "lumbar-spinal-nerves"
+  ],
+  "extensor-carpi-radialis-brevis": [
+   "radial-nerve"
+  ],
+  "extensor-carpi-radialis-longus": [
+   "radial-nerve"
+  ],
+  "extensor-carpi-ulnaris": [
+   "radial-nerve"
+  ],
+  "extensor-digiti-minimi": [
+   "radial-nerve"
+  ],
+  "extensor-digitorum": [
+   "radial-nerve"
+  ],
+  "extensor-digitorum-brevis": [
+   "common-fibular-nerve"
+  ],
+  "extensor-digitorum-longus": [
+   "common-fibular-nerve"
+  ],
+  "extensor-hallucis-brevis": [
+   "common-fibular-nerve"
+  ],
+  "extensor-hallucis-longus": [
+   "common-fibular-nerve"
+  ],
+  "extensor-indicis": [
+   "radial-nerve"
+  ],
+  "extensor-pollicis-brevis": [
+   "radial-nerve"
+  ],
+  "extensor-pollicis-longus": [
+   "radial-nerve"
+  ],
+  "external-oblique": [
+   "intercostal-nerves"
+  ],
+  "eye-muscles": [
+   "eye-socket-nerves",
+   "abducens-nerve"
+  ],
+  "fibularis-brevis": [
+   "common-fibular-nerve"
+  ],
+  "fibularis-longus": [
+   "common-fibular-nerve"
+  ],
+  "fibularis-tertius": [
+   "common-fibular-nerve"
+  ],
+  "flexor-carpi-radialis": [
+   "median-nerve"
+  ],
+  "flexor-carpi-ulnaris": [
+   "ulnar-nerve"
+  ],
+  "flexor-digitorum-brevis": [
+   "tibial-nerve"
+  ],
+  "flexor-digitorum-longus": [
+   "tibial-nerve"
+  ],
+  "flexor-digitorum-profundus": [
+   "median-nerve",
+   "ulnar-nerve"
+  ],
+  "flexor-digitorum-superficialis": [
+   "median-nerve"
+  ],
+  "flexor-hallucis-brevis": [
+   "tibial-nerve"
+  ],
+  "flexor-hallucis-longus": [
+   "tibial-nerve"
+  ],
+  "flexor-pollicis-brevis": [
+   "median-nerve",
+   "ulnar-nerve"
+  ],
+  "flexor-pollicis-longus": [
+   "median-nerve"
+  ],
+  "foot-abductor-digiti-minimi": [
+   "tibial-nerve"
+  ],
+  "foot-dorsal-interossei": [
+   "tibial-nerve"
+  ],
+  "foot-flexor-digiti-minimi-brevis": [
+   "tibial-nerve"
+  ],
+  "foot-lumbricals": [
+   "tibial-nerve"
+  ],
+  "foot-opponens-digiti-minimi": [
+   "tibial-nerve"
+  ],
+  "foot-plantar-interossei": [
+   "tibial-nerve"
+  ],
+  "frontal-belly-of-occipitofrontalis": [
+   "facial-nerve"
+  ],
+  "gastrocnemius": [
+   "tibial-nerve"
+  ],
+  "gemellus-inferior": [
+   "sacral-plexus"
+  ],
+  "gemellus-superior": [
+   "sacral-plexus"
+  ],
+  "geniohyoid": [
+   "cervical-spinal-nerves",
+   "hypoglossal-nerve"
+  ],
+  "gluteus-maximus": [
+   "sacral-plexus"
+  ],
+  "gluteus-medius": [
+   "sacral-plexus"
+  ],
+  "gluteus-minimus": [
+   "sacral-plexus"
+  ],
+  "gracilis": [
+   "obturator-nerve"
+  ],
+  "hand-abductor-digiti-minimi": [
+   "ulnar-nerve"
+  ],
+  "hand-dorsal-interossei": [
+   "ulnar-nerve"
+  ],
+  "hand-flexor-digiti-minimi-brevis": [
+   "ulnar-nerve"
+  ],
+  "hand-lumbricals": [
+   "median-nerve",
+   "ulnar-nerve"
+  ],
+  "hand-opponens-digiti-minimi": [
+   "ulnar-nerve"
+  ],
+  "hand-palmar-interossei": [
+   "ulnar-nerve"
+  ],
+  "iliacus": [
+   "femoral-nerve"
+  ],
+  "infraspinatus": [
+   "brachial-plexus"
+  ],
+  "inner-intercostal-muscles": [
+   "intercostal-nerves"
+  ],
+  "internal-oblique": [
+   "intercostal-nerves",
+   "lumbar-plexus"
+  ],
+  "larynx-muscles": [
+   "vagus-nerve"
+  ],
+  "lateral-pterygoid": [
+   "trigeminal-nerve"
+  ],
+  "latissimus-dorsi": [
+   "brachial-plexus"
+  ],
+  "levator-labii-superioris": [
+   "facial-nerve"
+  ],
+  "levator-scapulae": [
+   "brachial-plexus",
+   "cervical-plexus"
+  ],
+  "masseter": [
+   "trigeminal-nerve"
+  ],
+  "medial-pterygoid": [
+   "trigeminal-nerve"
+  ],
+  "mentalis": [
+   "facial-nerve"
+  ],
+  "multifidus": [
+   "cervical-spinal-nerves",
+   "thoracic-spinal-nerves",
+   "lumbar-spinal-nerves"
+  ],
+  "mylohyoid": [
+   "trigeminal-nerve"
+  ],
+  "obturator-externus": [
+   "obturator-nerve"
+  ],
+  "obturator-internus": [
+   "sacral-plexus"
+  ],
+  "occipital-belly-of-occipitofrontalis": [
+   "facial-nerve"
+  ],
+  "omohyoid": [
+   "cervical-plexus"
+  ],
+  "opponens-pollicis": [
+   "median-nerve"
+  ],
+  "orbicularis-oculi": [
+   "facial-nerve"
+  ],
+  "orbicularis-oris": [
+   "facial-nerve"
+  ],
+  "outer-intercostal-muscles": [
+   "intercostal-nerves"
+  ],
+  "palmaris-longus": [
+   "median-nerve"
+  ],
+  "pectineus": [
+   "femoral-nerve",
+   "obturator-nerve"
+  ],
+  "pectoralis-major": [
+   "brachial-plexus"
+  ],
+  "pectoralis-minor": [
+   "brachial-plexus"
+  ],
+  "pelvic-floor": [
+   "sacral-plexus"
+  ],
+  "perineal-muscles": [
+   "pudendal-nerve"
+  ],
+  "piriformis": [
+   "sacral-plexus"
+  ],
+  "plantaris": [
+   "tibial-nerve"
+  ],
+  "platysma": [
+   "facial-nerve"
+  ],
+  "popliteus": [
+   "tibial-nerve"
+  ],
+  "pronator-quadratus": [
+   "median-nerve"
+  ],
+  "pronator-teres": [
+   "median-nerve"
+  ],
+  "psoas-major": [
+   "lumbar-plexus"
+  ],
+  "quadratus-femoris": [
+   "sacral-plexus"
+  ],
+  "quadratus-lumborum": [
+   "intercostal-nerves",
+   "lumbar-plexus"
+  ],
+  "quadratus-plantae": [
+   "tibial-nerve"
+  ],
+  "rectus-abdominis": [
+   "intercostal-nerves"
+  ],
+  "rectus-femoris": [
+   "femoral-nerve"
+  ],
+  "rhomboid-major": [
+   "brachial-plexus"
+  ],
+  "rhomboid-minor": [
+   "brachial-plexus"
+  ],
+  "sartorius": [
+   "femoral-nerve"
+  ],
+  "scalenes": [
+   "cervical-plexus",
+   "cervical-spinal-nerves"
+  ],
+  "semimembranosus": [
+   "sciatic-nerve"
+  ],
+  "semispinalis": [
+   "cervical-spinal-nerves",
+   "thoracic-spinal-nerves"
+  ],
+  "semitendinosus": [
+   "sciatic-nerve"
+  ],
+  "serratus-anterior": [
+   "brachial-plexus"
+  ],
+  "serratus-posterior-inferior": [
+   "intercostal-nerves"
+  ],
+  "serratus-posterior-superior": [
+   "intercostal-nerves"
+  ],
+  "soft-palate": [
+   "vagus-nerve",
+   "trigeminal-nerve"
+  ],
+  "soleus": [
+   "tibial-nerve"
+  ],
+  "splenius": [
+   "cervical-spinal-nerves"
+  ],
+  "sternocleidomastoid": [
+   "accessory-nerve",
+   "cervical-plexus"
+  ],
+  "sternohyoid": [
+   "cervical-plexus"
+  ],
+  "sternothyroid": [
+   "cervical-plexus"
+  ],
+  "stylohyoid": [
+   "facial-nerve"
+  ],
+  "subclavius": [
+   "brachial-plexus"
+  ],
+  "suboccipital-muscles": [
+   "cervical-spinal-nerves"
+  ],
+  "subscapularis": [
+   "brachial-plexus"
+  ],
+  "supinator": [
+   "radial-nerve"
+  ],
+  "supraspinatus": [
+   "brachial-plexus"
+  ],
+  "temporalis": [
+   "trigeminal-nerve"
+  ],
+  "tensor-fasciae-latae": [
+   "sacral-plexus"
+  ],
+  "teres-major": [
+   "brachial-plexus"
+  ],
+  "teres-minor": [
+   "axillary-nerve"
+  ],
+  "thyrohyoid": [
+   "cervical-spinal-nerves",
+   "hypoglossal-nerve"
+  ],
+  "tibialis-anterior": [
+   "common-fibular-nerve"
+  ],
+  "tibialis-posterior": [
+   "tibial-nerve"
+  ],
+  "transversus-abdominis": [
+   "intercostal-nerves",
+   "lumbar-plexus"
+  ],
+  "transversus-thoracis": [
+   "intercostal-nerves"
+  ],
+  "trapezius": [
+   "accessory-nerve"
+  ],
+  "triceps-brachii": [
+   "radial-nerve"
+  ],
+  "vastus-intermedius": [
+   "femoral-nerve"
+  ],
+  "vastus-lateralis": [
+   "femoral-nerve"
+  ],
+  "vastus-medialis": [
+   "femoral-nerve"
+  ],
+  "zygomaticus-major": [
+   "facial-nerve"
+  ],
+  "zygomaticus-minor": [
+   "facial-nerve"
+  ]
+ }
+}

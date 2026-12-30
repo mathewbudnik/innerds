@@ -1,0 +1,3111 @@
+{
+ "parts": {
+  "abductor-hallucis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Medial plantar nerve (S1, S2)",
+     "source": "MU83"
+    }
+   ],
+   "sources": [
+    "MU1"
+   ]
+  },
+  "abductor-pollicis-brevis": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Moves the thumb away from the palm (abduction)",
+     "source": "MU2"
+    },
+    {
+     "label": "Nerve",
+     "value": "Median nerve, recurrent branch (C8, T1)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "abductor-pollicis-longus": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Moves the thumb away from the hand, at its base joint (abduction)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Posterior interosseous nerve (C7, C8), a branch of the radial nerve",
+     "source": "MU4"
+    }
+   ]
+  },
+  "adductor-brevis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Obturator nerve (L2 to L4)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "adductor-hallucis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Lateral plantar nerve (S1, S2), deep branch",
+     "source": "MU83"
+    }
+   ],
+   "sources": [
+    "MU1"
+   ]
+  },
+  "adductor-longus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Obturator nerve (L2 to L4)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "adductor-magnus": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Draws the thigh inward (adduction); its hamstring part straightens the hip (extension)",
+     "source": "MU5"
+    },
+    {
+     "label": "Nerve",
+     "value": "Obturator nerve (L2 to L4); tibial part of the sciatic nerve (L4), hamstring part",
+     "source": "MU6"
+    }
+   ]
+  },
+  "adductor-minimus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Obturator nerve (L2 to L4)",
+     "source": "MU7"
+    }
+   ]
+  },
+  "adductor-pollicis": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Draws the thumb back to the palm (adduction)",
+     "source": "MU2"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep branch of the ulnar nerve (C8, T1)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "anal-sphincter": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Keeps the anal canal closed by steady tension; you can also tighten it at will",
+     "source": "MU8"
+    },
+    {
+     "label": "Nerve",
+     "value": "Pudendal nerve (S2 to S4)",
+     "source": "MU9"
+    }
+   ]
+  },
+  "anconeus": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Helps straighten the elbow (extension) and steadies the joint",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve (C7 to T1)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "biceps-brachii": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the elbow (flexion) and turns the palm up (supination)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Musculocutaneous nerve (C5, C6)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "biceps-femoris": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Sciatic nerve (L5 to S2): tibial part, long head; common fibular part, short head",
+     "source": "MU5"
+    }
+   ]
+  },
+  "brachialis": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the elbow (flexion)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Musculocutaneous nerve (C5 to C7)",
+     "source": "MU3"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Often also gets a branch of the radial nerve, on its outer side",
+     "source": "MU10"
+    }
+   ]
+  },
+  "brachioradialis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Radial nerve (C5 to C7)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "buccinator": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Presses the cheek against the teeth, as in chewing, sucking and blowing",
+     "source": "MU11"
+    },
+    {
+     "label": "Nerve",
+     "value": "Facial nerve (cranial nerve VII), buccal branch",
+     "source": "MU12"
+    }
+   ]
+  },
+  "coracobrachialis": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Swings the arm forward (flexion) and draws it in (adduction)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Musculocutaneous nerve (C5 to C7)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "deep-neck-flexors": {
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Transverse processes of the cervical vertebrae, and bodies of T1 to T3",
+     "source": "MU13"
+    },
+    {
+     "label": "Ends at",
+     "value": "Occipital bone, and the front of the cervical vertebrae",
+     "source": "MU13"
+    },
+    {
+     "label": "Moves",
+     "value": "Bend the head and neck forward (flexion); one side alone tilts or slightly turns them",
+     "source": "MU14"
+    },
+    {
+     "label": "Nerve",
+     "value": "Front branches of the cervical nerves (C1 to C6)",
+     "source": "MU13"
+    }
+   ]
+  },
+  "deep-spine-muscles": {
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Mostly the transverse processes at the sides of the vertebrae; some the spinous processes",
+     "source": "MU15"
+    },
+    {
+     "label": "Ends at",
+     "value": "A neighboring vertebra; the levatores costarum end on the rib below",
+     "source": "MU16"
+    },
+    {
+     "label": "Moves",
+     "value": "Help turn the spine (rotation), straighten it (extension), tilt it (lateral flexion)",
+     "source": "MU17"
+    },
+    {
+     "label": "Nerve",
+     "value": "Rear branches of the spinal nerves; front branches for some intertransversarii",
+     "source": "MU18"
+    }
+   ]
+  },
+  "deltoid": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lifts the arm to the side (abduction), swings it forward (flexion) or backward (extension)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Axillary nerve (C5, C6)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "depressor-anguli-oris": {
+   "facts": [
+    {
+     "label": "Ends at",
+     "value": "Corner of the mouth, not bone",
+     "source": "MU19"
+    },
+    {
+     "label": "Moves",
+     "value": "Draws the corner of the mouth down (depression)",
+     "source": "MU20"
+    },
+    {
+     "label": "Nerve",
+     "value": "Facial nerve (cranial nerve VII), marginal mandibular branch",
+     "source": "MU20"
+    }
+   ]
+  },
+  "diaphragm": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Main muscle for breathing in (inspiration): lowers its dome and makes the chest larger",
+     "source": "MU21"
+    },
+    {
+     "label": "Nerve",
+     "value": "Phrenic nerve (C3 to C5)",
+     "source": "MU21"
+    },
+    {
+     "label": "Blood from",
+     "value": "Phrenic, musculophrenic and lower intercostal arteries",
+     "source": "MU21"
+    }
+   ]
+  },
+  "digastric": {
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Mastoid notch of the temporal bone (rear belly); inside of the chin (front belly)",
+     "source": "MU22"
+    },
+    {
+     "label": "Ends at",
+     "value": "Tendon between its two bellies, held to the hyoid bone by a loop",
+     "source": "MU22"
+    },
+    {
+     "label": "Nerve",
+     "value": "Mylohyoid nerve (from V3), front belly; facial nerve (cranial nerve VII), rear belly",
+     "source": "MU23"
+    }
+   ]
+  },
+  "erector-spinae": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Holds the spine upright, bends it back (extension); one side tilts it (lateral flexion)",
+     "source": "MU17"
+    },
+    {
+     "label": "Nerve",
+     "value": "Rear branches of the spinal nerves",
+     "source": "MU24"
+    }
+   ]
+  },
+  "extensor-carpi-radialis-brevis": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the wrist back (extension) and tilts it to the thumb side (abduction)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep branch of the radial nerve (C7, C8)",
+     "source": "MU25"
+    }
+   ]
+  },
+  "extensor-carpi-radialis-longus": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the wrist back (extension) and tilts it to the thumb side (abduction)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve (C6, C7)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "extensor-carpi-ulnaris": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the wrist back (extension) and tilts it to the little finger side (adduction)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Posterior interosseous nerve (C7, C8), a branch of the radial nerve",
+     "source": "MU26"
+    }
+   ]
+  },
+  "extensor-digiti-minimi": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens the little finger (extension)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Posterior interosseous nerve (C7, C8), a branch of the radial nerve",
+     "source": "MU4"
+    }
+   ]
+  },
+  "extensor-digitorum": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Posterior interosseous nerve (C7, C8), a branch of the radial nerve",
+     "source": "MU4"
+    }
+   ]
+  },
+  "extensor-digitorum-brevis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Deep fibular nerve (L5, S1)",
+     "source": "MU1"
+    }
+   ]
+  },
+  "extensor-digitorum-longus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Deep fibular nerve (L5, S1)",
+     "source": "MU1"
+    }
+   ]
+  },
+  "extensor-hallucis-brevis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Deep fibular nerve (L5, S1)",
+     "source": "MU85"
+    }
+   ],
+   "sources": [
+    "MU1"
+   ]
+  },
+  "extensor-hallucis-longus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Deep fibular nerve (L5, S1)",
+     "source": "MU1"
+    }
+   ]
+  },
+  "extensor-indicis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Posterior interosseous nerve (C7, C8), a branch of the radial nerve",
+     "source": "MU4"
+    }
+   ]
+  },
+  "extensor-pollicis-brevis": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens the thumb at its two lower joints (extension)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Posterior interosseous nerve (C7, C8), a branch of the radial nerve",
+     "source": "MU4"
+    }
+   ]
+  },
+  "extensor-pollicis-longus": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens the thumb at all its joints (extension)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Posterior interosseous nerve (C7, C8), a branch of the radial nerve",
+     "source": "MU4"
+    }
+   ]
+  },
+  "external-oblique": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Front branches of the thoracic nerves (T7 to T12)",
+     "source": "MU27"
+    }
+   ]
+  },
+  "eye-muscles": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Cranial nerves III (most), IV (superior oblique) and VI (lateral rectus)",
+     "source": "MU28"
+    }
+   ]
+  },
+  "fibularis-brevis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Superficial fibular nerve (L5, S1)",
+     "source": "MU1"
+    }
+   ]
+  },
+  "fibularis-longus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Superficial fibular nerve (L5, S1)",
+     "source": "MU1"
+    }
+   ]
+  },
+  "fibularis-tertius": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Deep fibular nerve (L4 to S1)",
+     "source": "MU85"
+    }
+   ]
+  },
+  "flexor-carpi-radialis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Median nerve (C6, C7)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "flexor-carpi-ulnaris": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the wrist (flexion) and tilts it to the little finger side (adduction)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Ulnar nerve (C7, C8)",
+     "source": "MU30"
+    }
+   ]
+  },
+  "flexor-digitorum-brevis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Medial plantar nerve (S1, S2)",
+     "source": "MU83"
+    }
+   ],
+   "sources": [
+    "MU1"
+   ]
+  },
+  "flexor-digitorum-longus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Tibial nerve (L5 to S2)",
+     "source": "MU1"
+    }
+   ]
+  },
+  "flexor-digitorum-profundus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Median nerve (C8, T1), thumb side; ulnar nerve (C8, T1), little finger side",
+     "source": "MU4"
+    }
+   ]
+  },
+  "flexor-digitorum-superficialis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Median nerve (C7 to T1)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "flexor-hallucis-brevis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Medial plantar nerve (S1, S2)",
+     "source": "MU83"
+    }
+   ],
+   "sources": [
+    "MU1"
+   ]
+  },
+  "flexor-hallucis-longus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Tibial nerve (L5 to S2)",
+     "source": "MU1"
+    }
+   ]
+  },
+  "flexor-pollicis-brevis": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the thumb where it meets the hand (flexion)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Median nerve, recurrent branch; ulnar nerve (C8, T1) for the deep part",
+     "source": "MU31"
+    }
+   ]
+  },
+  "flexor-pollicis-longus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Anterior interosseous nerve (C7, C8), a branch of the median nerve",
+     "source": "MU4"
+    }
+   ]
+  },
+  "foot-abductor-digiti-minimi": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Lateral plantar nerve (S1, S2)",
+     "source": "MU83"
+    }
+   ],
+   "sources": [
+    "MU1"
+   ]
+  },
+  "foot-dorsal-interossei": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Lateral plantar nerve (S1, S2)",
+     "source": "MU83"
+    }
+   ],
+   "sources": [
+    "MU1"
+   ]
+  },
+  "foot-flexor-digiti-minimi-brevis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Lateral plantar nerve (S1, S2)",
+     "source": "MU83"
+    }
+   ],
+   "sources": [
+    "MU1"
+   ]
+  },
+  "foot-lumbricals": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Medial plantar nerve (S1, S2), first one; lateral plantar nerve (S1, S2), the others",
+     "source": "MU83"
+    }
+   ],
+   "sources": [
+    "MU1"
+   ]
+  },
+  "foot-opponens-digiti-minimi": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Helps steady the little toe and turns it slightly toward the others (opposition)",
+     "source": "MU32"
+    },
+    {
+     "label": "Nerve",
+     "value": "Lateral plantar nerve (S1, S2)",
+     "source": "MU84"
+    }
+   ],
+   "sources": [
+    "MU1"
+   ]
+  },
+  "foot-plantar-interossei": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Lateral plantar nerve (S1, S2)",
+     "source": "MU83"
+    }
+   ],
+   "sources": [
+    "MU1"
+   ]
+  },
+  "frontal-belly-of-occipitofrontalis": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lifts the eyebrows (elevation) and wrinkles the forehead",
+     "source": "MU33"
+    },
+    {
+     "label": "Nerve",
+     "value": "Facial nerve (cranial nerve VII), temporal branch",
+     "source": "MU20"
+    }
+   ]
+  },
+  "gastrocnemius": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Tibial nerve (S1, S2)",
+     "source": "MU1"
+    }
+   ]
+  },
+  "gemellus-inferior": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Nerve to the quadratus femoris (L5, S1)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "gemellus-superior": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Nerve to the obturator internus (L5, S1)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "geniohyoid": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Pulls the hyoid up (elevation) and forward; if it is held, the mandible down (depression)",
+     "source": "MU34"
+    },
+    {
+     "label": "Nerve",
+     "value": "First cervical nerve (C1), through fibers that run with the hypoglossal nerve",
+     "source": "MU23"
+    }
+   ]
+  },
+  "gluteus-maximus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Inferior gluteal nerve (L5 to S2)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "gluteus-medius": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Superior gluteal nerve (L4 to S1)",
+     "source": "MU35"
+    }
+   ]
+  },
+  "gluteus-minimus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Superior gluteal nerve (L4 to S1)",
+     "source": "MU36"
+    }
+   ]
+  },
+  "gracilis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Obturator nerve (L2, L3)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "hand-abductor-digiti-minimi": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Deep branch of the ulnar nerve (C8, T1)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "hand-dorsal-interossei": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Deep branch of the ulnar nerve (C8, T1)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "hand-flexor-digiti-minimi-brevis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Deep branch of the ulnar nerve (C8, T1)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "hand-lumbricals": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bend the knuckles (flexion) and straighten the finger joints beyond them (extension)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Median nerve (C8, T1), two on the thumb side; ulnar nerve, deep branch (C8, T1), other two",
+     "source": "MU3"
+    }
+   ]
+  },
+  "hand-opponens-digiti-minimi": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Brings the little finger across toward the thumb (opposition)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep branch of the ulnar nerve (C8, T1)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "hand-palmar-interossei": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Deep branch of the ulnar nerve (C8, T1)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "iliacus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Femoral nerve (L2, L3)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "infraspinatus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Suprascapular nerve (C5, C6)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "inner-intercostal-muscles": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Pull the ribs down (depression) when you breathe out hard (forced expiration)",
+     "source": "MU37"
+    },
+    {
+     "label": "Nerve",
+     "value": "Intercostal nerves (T1 to T11)",
+     "source": "MU37"
+    }
+   ]
+  },
+  "internal-oblique": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Both sides bend the trunk forward (flexion); one side tilts it (lateral flexion), turns it",
+     "source": "MU38"
+    },
+    {
+     "label": "Nerve",
+     "value": "Thoracic nerves (T7 to T12); iliohypogastric and ilioinguinal nerves for the lower fibers",
+     "source": "MU39"
+    }
+   ]
+  },
+  "larynx-muscles": {
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Cricoid, thyroid and arytenoid cartilages of the larynx",
+     "source": "MU23"
+    },
+    {
+     "label": "Ends at",
+     "value": "Mostly the arytenoid cartilages; the cricothyroid ends on the thyroid cartilage",
+     "source": "MU23"
+    },
+    {
+     "label": "Moves",
+     "value": "Open (abduction), close (adduction), tighten and loosen the vocal cords",
+     "source": "MU23"
+    },
+    {
+     "label": "Nerve",
+     "value": "Vagus nerve (cranial nerve X): recurrent branch; superior branch for the cricothyroid",
+     "source": "MU23"
+    }
+   ]
+  },
+  "lateral-pterygoid": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Lateral pterygoid nerves, from the mandibular division of the trigeminal nerve (V3)",
+     "source": "MU40"
+    }
+   ]
+  },
+  "latissimus-dorsi": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Draws the arm in (adduction) and back (extension), and turns it inward (medial rotation)",
+     "source": "MU41"
+    },
+    {
+     "label": "Nerve",
+     "value": "Thoracodorsal nerve (C6 to C8)",
+     "source": "MU42"
+    }
+   ]
+  },
+  "levator-labii-superioris": {
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Lower edge of the eye socket, on the maxilla",
+     "source": "MU43"
+    },
+    {
+     "label": "Moves",
+     "value": "Lifts the upper lip (elevation) and turns it outward; also widens the nostril",
+     "source": "MU43"
+    },
+    {
+     "label": "Nerve",
+     "value": "Facial nerve (cranial nerve VII), zygomatic and buccal branches",
+     "source": "MU43"
+    }
+   ]
+  },
+  "levator-scapulae": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lifts the scapula (elevation); helps bend the neck to its side (lateral flexion), turn it",
+     "source": "MU44"
+    },
+    {
+     "label": "Nerve",
+     "value": "Dorsal scapular nerve (C4, C5) and branches of C3 and C4",
+     "source": "MU44"
+    }
+   ]
+  },
+  "masseter": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Masseteric nerve, from the mandibular division of the trigeminal nerve (V3)",
+     "source": "MU45"
+    }
+   ]
+  },
+  "medial-pterygoid": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Medial pterygoid nerve, from the mandibular division of the trigeminal nerve (V3)",
+     "source": "MU40"
+    }
+   ]
+  },
+  "mentalis": {
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Incisive fossa, a small hollow on the front of the mandible",
+     "source": "MU19"
+    },
+    {
+     "label": "Ends at",
+     "value": "Skin of the chin, not bone",
+     "source": "MU19"
+    },
+    {
+     "label": "Moves",
+     "value": "Pushes the lower lip up (elevation) and out (protrusion), and wrinkles the chin",
+     "source": "MU19"
+    },
+    {
+     "label": "Nerve",
+     "value": "Facial nerve (cranial nerve VII), marginal mandibular branch",
+     "source": "MU20"
+    }
+   ]
+  },
+  "multifidus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Rear branches of the spinal nerves (C1 to L5)",
+     "source": "MU24"
+    }
+   ]
+  },
+  "mylohyoid": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Mylohyoid nerve, from the mandibular division of the trigeminal nerve (V3)",
+     "source": "MU23"
+    }
+   ]
+  },
+  "obturator-externus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Obturator nerve (L3, L4)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "obturator-internus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Nerve to the obturator internus (L5, S1)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "occipital-belly-of-occipitofrontalis": {
+   "facts": [
+    {
+     "label": "Ends at",
+     "value": "Epicranial aponeurosis, the sheet of tendon over the top of the skull",
+     "source": "MU46"
+    },
+    {
+     "label": "Moves",
+     "value": "Pulls the scalp back",
+     "source": "MU33"
+    },
+    {
+     "label": "Nerve",
+     "value": "Facial nerve (cranial nerve VII), posterior auricular branch",
+     "source": "MU33"
+    }
+   ]
+  },
+  "omohyoid": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Ansa cervicalis, a loop of the cervical plexus (C1 to C3)",
+     "source": "MU47"
+    }
+   ]
+  },
+  "opponens-pollicis": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Brings the thumb across the palm toward the other fingers (opposition)",
+     "source": "MU2"
+    },
+    {
+     "label": "Nerve",
+     "value": "Median nerve, recurrent branch (C8, T1)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "orbicularis-oculi": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Closes the eyelids: gently in a blink, firmly at will",
+     "source": "MU48"
+    },
+    {
+     "label": "Nerve",
+     "value": "Facial nerve (cranial nerve VII), temporal and zygomatic branches",
+     "source": "MU49"
+    }
+   ]
+  },
+  "orbicularis-oris": {
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "No bone of its own: the corners of the mouth and the muscles around it",
+     "source": "MU50"
+    },
+    {
+     "label": "Ends at",
+     "value": "Skin and lining of the lips, not bone",
+     "source": "MU50"
+    },
+    {
+     "label": "Nerve",
+     "value": "Facial nerve (cranial nerve VII), buccal and mandibular branches",
+     "source": "MU50"
+    }
+   ]
+  },
+  "outer-intercostal-muscles": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lift the ribs (elevation) as you breathe in (inspiration)",
+     "source": "MU37"
+    },
+    {
+     "label": "Nerve",
+     "value": "Intercostal nerves (T1 to T11)",
+     "source": "MU37"
+    }
+   ]
+  },
+  "palmaris-longus": {
+   "facts": [
+    {
+     "label": "Ends at",
+     "value": "Flexor retinaculum at the wrist, and the palmar aponeurosis",
+     "source": "MU51"
+    },
+    {
+     "label": "Nerve",
+     "value": "Median nerve (C7, C8)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "pectineus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Femoral nerve (L2, L3), sometimes also the obturator nerve",
+     "source": "MU5"
+    }
+   ]
+  },
+  "pectoralis-major": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Medial pectoral nerve (C8, T1) and lateral pectoral nerve (C5 to C7)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "pectoralis-minor": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Medial pectoral nerve (C8, T1)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "pelvic-floor": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Holds up and lifts the organs of the pelvis (elevation); helps hold urine and stool",
+     "source": "MU52"
+    },
+    {
+     "label": "Nerve",
+     "value": "Nerve to the levator ani (mainly S3, S4)",
+     "source": "MU52"
+    },
+    {
+     "label": "Coccygeus",
+     "value": "This rear part has its own nerve branches, from S4 and S5",
+     "source": "MU53"
+    }
+   ]
+  },
+  "perineal-muscles": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Help steady the perineal body",
+     "source": "MU54"
+    },
+    {
+     "label": "Nerve",
+     "value": "Perineal branch of the pudendal nerve (S2 to S4)",
+     "source": "MU55"
+    }
+   ]
+  },
+  "piriformis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Front branches of the sacral nerves (S1, S2)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "plantaris": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Tibial nerve (S1, S2)",
+     "source": "MU56"
+    }
+   ]
+  },
+  "platysma": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Facial nerve (cranial nerve VII), cervical branch",
+     "source": "MU20"
+    }
+   ]
+  },
+  "popliteus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Tibial nerve (L5, S1)",
+     "source": "MU57"
+    }
+   ]
+  },
+  "pronator-quadratus": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Turns the palm down (pronation)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Anterior interosseous nerve (C7, C8), a branch of the median nerve",
+     "source": "MU4"
+    }
+   ]
+  },
+  "pronator-teres": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Median nerve (C6, C7)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "psoas-major": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Front branches of the lumbar nerves (L1 to L3)",
+     "source": "MU6"
+    }
+   ]
+  },
+  "quadratus-femoris": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Nerve to the quadratus femoris (L5, S1)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "quadratus-lumborum": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Subcostal nerve (T12) and branches of the lumbar nerves (L1 to L4)",
+     "source": "MU58"
+    }
+   ]
+  },
+  "quadratus-plantae": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Lateral plantar nerve (S1, S2)",
+     "source": "MU83"
+    }
+   ],
+   "sources": [
+    "MU1"
+   ]
+  },
+  "rectus-abdominis": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the trunk forward (flexion) and presses the abdomen in",
+     "source": "MU38"
+    },
+    {
+     "label": "Nerve",
+     "value": "Thoracoabdominal nerves (T7 to T11) and subcostal nerve (T12)",
+     "source": "MU59"
+    }
+   ]
+  },
+  "rectus-femoris": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Femoral nerve (L2 to L4)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "rhomboid-major": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Dorsal scapular nerve (C4, C5)",
+     "source": "MU41"
+    }
+   ]
+  },
+  "rhomboid-minor": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Draws the scapula in toward the spine (retraction) and up (elevation)",
+     "source": "MU41"
+    },
+    {
+     "label": "Nerve",
+     "value": "Dorsal scapular nerve (C4, C5)",
+     "source": "MU41"
+    }
+   ]
+  },
+  "sartorius": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Femoral nerve (L2, L3)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "scalenes": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lift ribs 1 and 2 (elevation) in hard breaths; bend the neck sideways (lateral flexion)",
+     "source": "MU60"
+    },
+    {
+     "label": "Nerve",
+     "value": "Front branches of the cervical nerves (C3 to C8)",
+     "source": "MU60"
+    }
+   ]
+  },
+  "semimembranosus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Tibial part of the sciatic nerve (L5 to S2)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "semispinalis": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straighten the spine and head (extension); one side turns them the other way (rotation)",
+     "source": "MU17"
+    },
+    {
+     "label": "Nerve",
+     "value": "Rear branches of the spinal nerves (C3 to T6 for the capitis)",
+     "source": "MU86"
+    }
+   ]
+  },
+  "semitendinosus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Tibial part of the sciatic nerve (L5 to S2)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "serratus-anterior": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Long thoracic nerve (C5 to C7)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "serratus-posterior-inferior": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Pulls the lower ribs down (depression) when you breathe out hard (forced expiration)",
+     "source": "MU37"
+    },
+    {
+     "label": "Nerve",
+     "value": "Front branches of the thoracic nerves (T9 to T12)",
+     "source": "MU41"
+    }
+   ]
+  },
+  "serratus-posterior-superior": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lifts the upper ribs (elevation) as you breathe in (inspiration)",
+     "source": "MU37"
+    },
+    {
+     "label": "Nerve",
+     "value": "Intercostal nerves (T2 to T5)",
+     "source": "MU41"
+    }
+   ]
+  },
+  "soft-palate": {
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Temporal, sphenoid and palatine bones, and the auditory tube",
+     "source": "MU61"
+    },
+    {
+     "label": "Ends at",
+     "value": "Palatine aponeurosis, the sheet of tendon inside the soft palate, and the uvula",
+     "source": "MU62"
+    },
+    {
+     "label": "Moves",
+     "value": "Lift (elevation) and tighten the soft palate in swallowing: food stays out of the nose",
+     "source": "MU62"
+    },
+    {
+     "label": "Nerve",
+     "value": "Vagus nerve (cranial nerve X); trigeminal nerve (cranial nerve V) for the tensor",
+     "source": "MU62"
+    },
+    {
+     "label": "Blood from",
+     "value": "Ascending palatine artery, from the facial artery, and lesser palatine artery",
+     "source": "MU62"
+    }
+   ]
+  },
+  "soleus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Tibial nerve (S1, S2)",
+     "source": "MU1"
+    }
+   ]
+  },
+  "splenius": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Both pull the head back (extension); one tilts (lateral flexion) and turns it to that side",
+     "source": "MU63"
+    },
+    {
+     "label": "Nerve",
+     "value": "Rear branches of the cervical nerves (C2, C3 for the capitis; lower for the cervicis)",
+     "source": "MU24"
+    }
+   ]
+  },
+  "sternocleidomastoid": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Both bend the neck (flexion); one tilts the head (lateral flexion) and turns the face away",
+     "source": "MU22"
+    },
+    {
+     "label": "Nerve",
+     "value": "Accessory nerve (cranial nerve XI), with fibers from C2 and C3",
+     "source": "MU47"
+    }
+   ]
+  },
+  "sternohyoid": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Pulls the hyoid bone down (depression)",
+     "source": "MU64"
+    },
+    {
+     "label": "Nerve",
+     "value": "Ansa cervicalis, a loop of the cervical plexus (C1 to C3)",
+     "source": "MU47"
+    }
+   ]
+  },
+  "sternothyroid": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Pulls the larynx down (depression)",
+     "source": "MU65"
+    },
+    {
+     "label": "Nerve",
+     "value": "Ansa cervicalis, a loop of the cervical plexus (C1 to C3)",
+     "source": "MU47"
+    }
+   ]
+  },
+  "stylohyoid": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Pulls the hyoid bone up (elevation) and back (retraction)",
+     "source": "MU66"
+    },
+    {
+     "label": "Nerve",
+     "value": "Facial nerve (cranial nerve VII)",
+     "source": "MU23"
+    }
+   ]
+  },
+  "subclavius": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Pulls the clavicle down (depression) and steadies it",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Nerve to the subclavius (C5, C6)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "suboccipital-muscles": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Tip the head back (extension) and turn the face to their own side (rotation)",
+     "source": "MU67"
+    },
+    {
+     "label": "Nerve",
+     "value": "Suboccipital nerve, the rear branch of C1",
+     "source": "MU67"
+    }
+   ]
+  },
+  "subscapularis": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Turns the arm inward (medial rotation) and draws it in (adduction)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Upper and lower subscapular nerves (C5 to C7)",
+     "source": "MU4"
+    }
+   ]
+  },
+  "supinator": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Turns the palm up (supination)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep branch of the radial nerve (C7, C8)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "supraspinatus": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Suprascapular nerve (C5, C6)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "temporalis": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lifts the mandible (elevation); its rear fibers pull it back (retraction)",
+     "source": "MU68"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep temporal nerves, from the mandibular division of the trigeminal nerve (V3)",
+     "source": "MU40"
+    }
+   ]
+  },
+  "tensor-fasciae-latae": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Superior gluteal nerve (L4 to S1)",
+     "source": "MU69"
+    }
+   ]
+  },
+  "teres-major": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Draws the arm in (adduction) and turns it inward (medial rotation)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Lower subscapular nerve (C5 to C7)",
+     "source": "MU42"
+    }
+   ]
+  },
+  "teres-minor": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Turns the arm outward (lateral rotation)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Axillary nerve (C5, C6)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "thyrohyoid": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Pulls the hyoid bone down (depression), or the larynx up to it (elevation)",
+     "source": "MU65"
+    },
+    {
+     "label": "Nerve",
+     "value": "First cervical nerve (C1), through fibers that run with the hypoglossal nerve",
+     "source": "MU70"
+    }
+   ]
+  },
+  "tibialis-anterior": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Deep fibular nerve (L4, L5)",
+     "source": "MU1"
+    }
+   ]
+  },
+  "tibialis-posterior": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Tibial nerve (L4, L5)",
+     "source": "MU1"
+    }
+   ]
+  },
+  "transversus-abdominis": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Presses the abdomen in and squeezes the organs behind it",
+     "source": "MU39"
+    },
+    {
+     "label": "Nerve",
+     "value": "Thoracic nerves (T7 to T12); iliohypogastric and ilioinguinal nerves for the lower fibers",
+     "source": "MU39"
+    }
+   ]
+  },
+  "transversus-thoracis": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Draws the costal cartilages down (depression), which helps you breathe out (expiration)",
+     "source": "MU71"
+    },
+    {
+     "label": "Nerve",
+     "value": "Intercostal nerves",
+     "source": "MU37"
+    }
+   ]
+  },
+  "trapezius": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Accessory nerve (cranial nerve XI)",
+     "source": "MU41"
+    }
+   ]
+  },
+  "triceps-brachii": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Radial nerve (C6 to C8)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "vastus-intermedius": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Femoral nerve (L2 to L4)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "vastus-lateralis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Femoral nerve (L2 to L4)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "vastus-medialis": {
+   "facts": [
+    {
+     "label": "Nerve",
+     "value": "Femoral nerve (L2 to L4)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "zygomaticus-major": {
+   "facts": [
+    {
+     "label": "Ends at",
+     "value": "Corner of the mouth, blending with the muscles there; not bone",
+     "source": "MU19"
+    },
+    {
+     "label": "Moves",
+     "value": "Pulls the corner of the mouth up (elevation) and outward in a smile",
+     "source": "MU20"
+    },
+    {
+     "label": "Nerve",
+     "value": "Facial nerve (cranial nerve VII), zygomatic and buccal branches",
+     "source": "MU20"
+    }
+   ]
+  },
+  "zygomaticus-minor": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lifts the upper lip (elevation)",
+     "source": "MU87"
+    },
+    {
+     "label": "Nerve",
+     "value": "Facial nerve (cranial nerve VII), zygomatic and buccal branches",
+     "source": "MU20"
+    }
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "MU1",
+   "title": "An Approach to the Examination of the Lumbar Plexus for Neurosurgical Residents: A Video Manuscript",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10917600/",
+   "licence": "CC BY 4.0",
+   "credit": "Hamzah N and others; The Malaysian Journal of Medical Sciences, 2024",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU2",
+   "title": "Gray's Anatomy, 1918 edition, page 462",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/462/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU3",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482410/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Osama Javed, Kenia A Maldonado, Roman Ashmyan; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU4",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Hand Compartments",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532942/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jesse A Raszewski, Asa C Black, Marjorie V Launico, Matthew A Varacallo; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU5",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Femur",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532982/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Amy Chang, Grant Breeland, Asa C Black, John B Hubbard; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU6",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Femoral Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK500008/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Marjorie V Launico, Margaret A Sinkler, Shivajee V Nallamothu; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU7",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Thigh Adductor Magnus Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534842/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Susan H Jeno, Marjorie V Launico, Gary S Schindler; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU8",
+   "title": "Gray's Anatomy, 1918 edition, page 426",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/426/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU9",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Pudendal Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554736/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kevin J Kinter, Bruce W Newton; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU10",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Brachialis Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551630/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mark A Plantz, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU11",
+   "title": "StatPearls: Anatomy, Head and Neck: Buccinator Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546678/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Manu Rathee, Prachi Jain; Copyright © 2024, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU12",
+   "title": "StatPearls: Anatomy, Head and Neck: Levator Anguli Oris Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547688/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Diem-Phuong D Dao, Adegbenro O Fakoya, Patrick H Le; Copyright © 2024, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU13",
+   "title": "StatPearls: Anatomy, Head and Neck, Prevertebral Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560569/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Laura J McDavid, Yusuf S Khan; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU14",
+   "title": "Gray's Anatomy, 1918 edition, page 396",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/396/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU15",
+   "title": "Gray's Anatomy, 1918 edition, page 400",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/400/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU16",
+   "title": "Gray's Anatomy, 1918 edition, page 403",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/403/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU17",
+   "title": "Gray's Anatomy, 1918 edition, page 402",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/402/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU18",
+   "title": "Gray's Anatomy, 1918 edition, page 401",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/401/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU19",
+   "title": "Gray's Anatomy, 1918 edition, page 383",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/383/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU20",
+   "title": "StatPearls: Anatomy, Head and Neck: Facial Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK493209/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adegbenro O Fakoya, Marc H Hohman, Katherine E Westbrook, Matthew A Varacallo; Copyright © 2024, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU21",
+   "title": "StatPearls: Anatomy, Thorax: Diaphragm",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519558/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kanwal Naveen S Bains, Sarang Kashyap, Sarah L Lappin; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU22",
+   "title": "Gray's Anatomy, 1918 edition, page 391",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/391/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU23",
+   "title": "StatPearls: Anatomy, Head and Neck: Laryngeal Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jacob E Hoerter, Adegbenro O Fakoya, Swapna K Chandran; Copyright © 2024, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU24",
+   "title": "StatPearls: Anatomy, Back, Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537074/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Brandi Henson, Bhavana Kadiyala, Mary Ann Edens; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU25",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Forearm Extensor Carpi Radialis Brevis Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539719/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Aaron D Walkowski, Evan M Goldman; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU26",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Forearm Extensor Carpi Ulnaris Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539760/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ethan Sawyer, Hussain Sajjad, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU27",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Anterolateral Abdominal Wall",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK525975/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kevin Seeras, Ryan N Qasawa, Ricky Ju, Shivana Prakash; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU28",
+   "title": "StatPearls: Anatomy, Head and Neck, Eye Extraocular Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519565/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Caleb L Shumway, Mahsaw Motlagh, Matthew Wade; Copyright © 2022, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU29",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Leg Anterior Compartment",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539725/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bradley Lezak, Marjorie V Launico; Copyright © 2026, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU30",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Forearm Flexor Carpi Ulnaris Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526051/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Brandon E Lung, Ryan M Siwiec; Copyright © 2024, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU31",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Hand Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537229/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ebubechi Okwumabua, Margaret A Sinkler, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU32",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Foot and Ankle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546698/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jennifer Ficke, Adegbenro O Fakoya, Doug W Byerly; Copyright © 2026, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU33",
+   "title": "Gray's Anatomy, 1918 edition, page 380",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/380/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU34",
+   "title": "Gray's Anatomy, 1918 edition, page 393",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/393/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU35",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Gluteus Medius Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557509/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Aashin Shah, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU36",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Gluteus Minimus Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556144/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Anthony J Greco, Renato C Vilella; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU37",
+   "title": "StatPearls: Anatomy, Thorax, Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538321/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Alex Tang, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU38",
+   "title": "Gray's Anatomy, 1918 edition, page 417",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/417/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU39",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Abdominal Wall",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551649/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "William Flynn, Paula Vickerton; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU40",
+   "title": "StatPearls: Anatomy, Head and Neck, Mastication Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK541027/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hajira Basit, Muhammad Ali Tariq, Marco A Siccardi; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU41",
+   "title": "StatPearls: Anatomy, Back, Extrinsic Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537216/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Brittney Mitchell, Onyebuchi Imonugo, Justine E Tripp; Copyright © 2024, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU42",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Teres Major Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK580487/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Alina Syros, Michael G Rizzo; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU43",
+   "title": "StatPearls: Anatomy, Head and Neck: Levator Labii Superioris Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK541031/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jeffrey Bloom, Michael J Lopez, Adegbenro O Fakoya, Appaji Rayi; Copyright © 2024, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU44",
+   "title": "StatPearls: Anatomy, Head and Neck, Levator Scapulae Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK553120/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "James P Henry, Sunil Munakomi; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU45",
+   "title": "StatPearls: Anatomy, Head and Neck, Masseter Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539869/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nicholas M Corcoran, Evan M Goldman; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU46",
+   "title": "Gray's Anatomy, 1918 edition, page 379",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/379/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU47",
+   "title": "StatPearls: Anatomy, Head and Neck, Thyroid Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK541063/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ani Mnatsakanian, Yasir Al Khalili; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU48",
+   "title": "Gray's Anatomy, 1918 edition, page 381",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/381/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU49",
+   "title": "StatPearls: Anatomy, Head and Neck: Orbicularis Oculi Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441907/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "John Tong, Michael J Lopez, Adegbenro O Fakoya, Bhupendra C Patel; Copyright © 2024, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU50",
+   "title": "StatPearls: Anatomy, Head and Neck, Orbicularis Oris Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545169/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Prachi Jain, Manu Rathee; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU51",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Hand Palmaris Tendon",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519516/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "David W Cooper, Bracken Burns; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU52",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Levator Ani Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556078/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Supreeth N Gowda, Adekunle E Omole, Bruno Bordoni; Copyright © 2026, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU53",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Pelvis Bones",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545204/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Christian Figueroa, Felix Jozsa, Patrick H Le; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU54",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Perineal Body",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537345/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bruno Bordoni, Marjorie V Launico; Copyright © 2024, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU55",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Superficial Perineal Space",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542289/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Michael W Fahmy, Tanisha Sanganeria, Sunil Munakomi; Copyright © 2022, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU56",
+   "title": "Anatomical Classification for Plantaris Tendon Insertion and Its Clinical Implications: A Cadaveric Study",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9140714/",
+   "licence": "CC BY 4.0",
+   "credit": "Park JH and others; International Journal of Environmental Research and Public Health, 2022",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU57",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Popliteus Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526084/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Scott Hyland, Matthew A Varacallo; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU58",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Posterior Abdominal Wall Nerves",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557605/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "James F Nunn, Yusuf S Khan; Copyright © 2022, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU59",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Rectus Sheath",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537153/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Karlin E Sevensma, Logan Leavitt, Kerent D Pihl; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU60",
+   "title": "StatPearls: Anatomy, Head and Neck, Scalenus Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519058/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bruno Bordoni, Felix Jozsa, Matthew A Varacallo; Copyright © 2025, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU61",
+   "title": "Gray's Anatomy, 1918 edition, page 1139",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1139/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU62",
+   "title": "StatPearls: Anatomy, Head and Neck, Palate",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557817/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Muhammad Helwany, Manu Rathee; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU63",
+   "title": "Gray's Anatomy, 1918 edition, page 397",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/397/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU64",
+   "title": "StatPearls: Anatomy, Head and Neck, Sternohyoid Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547693/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "John D Nguyen, Hieu Duong; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU65",
+   "title": "Gray's Anatomy, 1918 edition, page 394",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/394/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU66",
+   "title": "StatPearls: Anatomy, Head and Neck: Suprahyoid Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546710/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Yusuf S Khan, Adegbenro O Fakoya, Bruno Bordoni; Copyright © 2025, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU67",
+   "title": "StatPearls: Anatomy, Head and Neck, Suboccipital Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK567762/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tom George, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU68",
+   "title": "Gray's Anatomy, 1918 edition, page 387",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/387/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU69",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Tensor Fasciae Latae Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499870/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Amy P Trammell, Ahmed Nahian, Holly Pilson; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU70",
+   "title": "StatPearls: Anatomy, Head and Neck: Anterior Cervical Region",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557475/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Aaisha Shah, Bruno Cunha; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU71",
+   "title": "Gray's Anatomy, 1918 edition, page 407",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/407/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU72",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Arm Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554420/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Salem M Alshammari, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU73",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Forearm Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK536975/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Brittney Mitchell, Lacey Whited; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU74",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Hand Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546583/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "John D Nguyen, Asa C Black, Hieu Duong; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU75",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Hand Intrinsic Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539810/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Marjorie V Launico, Matthew A Varacallo; Copyright © 2025, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU76",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Anterior Thigh Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538425/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ayesha Khan, Abdul Arain; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU77",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Hamstring Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546688/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Young Hu, Avais Raja; Copyright © 2026, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU78",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Thigh Quadriceps Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513334/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bruno Bordoni, Matthew A Varacallo; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU79",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Leg Lateral Compartment",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519526/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Irfan A Khan, Navid Mahabadi, Anthony D'Abarno, Matthew A Varacallo; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU80",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Leg Posterior Compartment",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537340/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Rami Abuqubo, Steven B Graefe, James La Rose; Copyright © 2026, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU81",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Shoulder Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534836/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Cassidy McCausland, Ethan Sawyer, Benjamin J Eovaldi, Matthew A Varacallo; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU82",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Scapulohumeral Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546633/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jonathan G Wu, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU83",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Tibial Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537028/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sohil S Desai, James La Rose; Copyright © 2026, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU84",
+   "title": "Gray's Anatomy, 1918 edition, page 495",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/495/mode/1up",
+   "licence": "Public domain",
+   "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU85",
+   "title": "Evaluation and treatment of peroneal neuropathy",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2684217/",
+   "licence": "CC BY-NC 2.0 (publisher's Crossref record and Europe PMC; the article itself shows only © Humana Press 2008); used for facts only, no text copied",
+   "credit": "Baima J, Krivickas L; Current Reviews in Musculoskeletal Medicine, 2008",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU86",
+   "title": "StatPearls: Anatomy, Head and Neck, Occipital Bone, Artery, Vein, and Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK541093/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Alex M Germann, Varun Kashyap; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU87",
+   "title": "StatPearls: Anatomy, Head and Neck: Face",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551530/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "John D Nguyen, Hieu Duong; Copyright © 2023, StatPearls Publishing LLC; read in the open archive of NCBI Bookshelf",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU88",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Forearm Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545155/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "David R Berezovsky, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  }
+ ],
+ "replaces": {
+  "digastric": [
+   "Attached at"
+  ],
+  "orbicularis-oris": [
+   "Attached to"
+  ],
+  "outer-intercostal-muscles": [
+   "Breathing"
+  ],
+  "sternocleidomastoid": [
+   "Both together"
+  ],
+  "geniohyoid": [
+   "Also helps"
+  ],
+  "thyrohyoid": [
+   "Also helps"
+  ],
+  "deep-neck-flexors": [
+   "Other moves"
+  ]
+ },
+ "groups": {
+  "upper-arm-front": {
+   "title": "Front of the upper arm",
+   "ids": [
+    "biceps-brachii",
+    "brachialis",
+    "coracobrachialis"
+   ],
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bend the elbow (flexion); biceps brachii also turns the palm up (supination)",
+     "source": "MU72"
+    },
+    {
+     "label": "Nerve",
+     "value": "Musculocutaneous nerve (C5 to C7)",
+     "source": "MU72"
+    },
+    {
+     "label": "Artery",
+     "value": "Brachial artery",
+     "source": "MU72"
+    },
+    {
+     "label": "Exception",
+     "value": "Coracobrachialis moves only the shoulder, not the elbow",
+     "source": "MU3"
+    },
+    {
+     "label": "Second exception",
+     "value": "Brachialis often also gets a branch of the radial nerve",
+     "source": "MU10"
+    }
+   ]
+  },
+  "upper-arm-back": {
+   "title": "Back of the upper arm",
+   "ids": [
+    "triceps-brachii"
+   ],
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens the elbow (extension)",
+     "source": "MU72"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve (C6 to C8)",
+     "source": "MU3"
+    },
+    {
+     "label": "Artery",
+     "value": "Deep artery of the arm, a branch of the brachial artery",
+     "source": "MU72"
+    },
+    {
+     "label": "Exception",
+     "value": "The long head starts on the scapula, so it crosses the shoulder too",
+     "source": "MU3"
+    }
+   ]
+  },
+  "forearm-front": {
+   "title": "Front of the forearm",
+   "ids": [
+    "pronator-teres",
+    "flexor-carpi-radialis",
+    "palmaris-longus",
+    "flexor-carpi-ulnaris",
+    "flexor-digitorum-superficialis",
+    "flexor-digitorum-profundus",
+    "flexor-pollicis-longus",
+    "pronator-quadratus"
+   ],
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bend the wrist, fingers and thumb (flexion), and turn the palm down (pronation)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Median nerve, for most of them",
+     "source": "MU73"
+    },
+    {
+     "label": "Artery",
+     "value": "Ulnar artery and its branches; the deep three get the anterior interosseous artery",
+     "source": "MU88"
+    },
+    {
+     "label": "Exception",
+     "value": "Ulnar nerve: flexor carpi ulnaris; little finger side of flexor digitorum profundus",
+     "source": "MU73"
+    }
+   ]
+  },
+  "forearm-back": {
+   "title": "Back of the forearm",
+   "ids": [
+    "brachioradialis",
+    "extensor-carpi-radialis-longus",
+    "extensor-carpi-radialis-brevis",
+    "extensor-digitorum",
+    "extensor-digiti-minimi",
+    "extensor-carpi-ulnaris",
+    "anconeus",
+    "supinator",
+    "abductor-pollicis-longus",
+    "extensor-pollicis-brevis",
+    "extensor-pollicis-longus",
+    "extensor-indicis"
+   ],
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straighten the wrist, fingers and thumb (extension), and turn the palm up (supination)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Radial nerve, mostly through its posterior interosseous branch",
+     "source": "MU73"
+    },
+    {
+     "label": "Artery",
+     "value": "Posterior interosseous artery",
+     "source": "MU73"
+    },
+    {
+     "label": "Exception",
+     "value": "Straight from the radial nerve: anconeus, brachioradialis, extensor carpi radialis longus",
+     "source": "MU73"
+    },
+    {
+     "label": "Second exception",
+     "value": "Brachioradialis bends the elbow (flexion); anconeus straightens it (extension)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "thenar-muscles": {
+   "title": "Thenar muscles",
+   "ids": [
+    "abductor-pollicis-brevis",
+    "flexor-pollicis-brevis",
+    "opponens-pollicis"
+   ],
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Move the thumb: off the palm (abduction), bent (flexion), to the fingers (opposition)",
+     "source": "MU74"
+    },
+    {
+     "label": "Nerve",
+     "value": "Median nerve, recurrent branch (C8, T1)",
+     "source": "MU3"
+    },
+    {
+     "label": "Artery",
+     "value": "Superficial palmar arch",
+     "source": "MU75"
+    },
+    {
+     "label": "Exception",
+     "value": "Deep part of flexor pollicis brevis: often the ulnar nerve",
+     "source": "MU74"
+    },
+    {
+     "label": "Not in this group",
+     "value": "Adductor pollicis: deep branch of the ulnar nerve (C8, T1)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "hypothenar-muscles": {
+   "title": "Hypothenar muscles",
+   "ids": [
+    "hand-abductor-digiti-minimi",
+    "hand-flexor-digiti-minimi-brevis",
+    "hand-opponens-digiti-minimi"
+   ],
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Move the little finger: outward (abduction), bent (flexion), to the thumb (opposition)",
+     "source": "MU3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep branch of the ulnar nerve (C8, T1)",
+     "source": "MU3"
+    },
+    {
+     "label": "Artery",
+     "value": "Ulnar artery",
+     "source": "MU75"
+    },
+    {
+     "label": "Exception",
+     "value": "None: one nerve serves all three",
+     "source": "MU3"
+    }
+   ]
+  },
+  "thigh-front": {
+   "title": "Front of the thigh",
+   "ids": [
+    "rectus-femoris",
+    "vastus-lateralis",
+    "vastus-medialis",
+    "vastus-intermedius",
+    "sartorius"
+   ],
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straighten the knee (extension) and bend the hip (flexion)",
+     "source": "MU5"
+    },
+    {
+     "label": "Nerve",
+     "value": "Femoral nerve (L2 to L4)",
+     "source": "MU6"
+    },
+    {
+     "label": "Artery",
+     "value": "Femoral artery",
+     "source": "MU76"
+    },
+    {
+     "label": "Exception",
+     "value": "Sartorius bends the knee (flexion) instead of straightening it",
+     "source": "MU5"
+    }
+   ]
+  },
+  "thigh-inner": {
+   "title": "Inner side of the thigh",
+   "ids": [
+    "adductor-longus",
+    "adductor-brevis",
+    "adductor-magnus",
+    "adductor-minimus",
+    "gracilis",
+    "pectineus",
+    "obturator-externus"
+   ],
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Draw the thigh inward (adduction)",
+     "source": "MU5"
+    },
+    {
+     "label": "Nerve",
+     "value": "Obturator nerve (L2 to L4)",
+     "source": "MU6"
+    },
+    {
+     "label": "Artery",
+     "value": "Deep artery of the thigh and obturator artery",
+     "source": "MU6"
+    },
+    {
+     "label": "Exception",
+     "value": "Hamstring part of adductor magnus: tibial part of the sciatic nerve (L4)",
+     "source": "MU6"
+    },
+    {
+     "label": "Second exception",
+     "value": "Pectineus: mainly the femoral nerve, sometimes also the obturator nerve",
+     "source": "MU76"
+    }
+   ]
+  },
+  "thigh-back": {
+   "title": "Back of the thigh",
+   "ids": [
+    "biceps-femoris",
+    "semitendinosus",
+    "semimembranosus"
+   ],
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straighten the hip (extension) and bend the knee (flexion)",
+     "source": "MU5"
+    },
+    {
+     "label": "Nerve",
+     "value": "Sciatic nerve, mostly its tibial part (L5 to S2)",
+     "source": "MU5"
+    },
+    {
+     "label": "Artery",
+     "value": "Deep artery of the thigh",
+     "source": "MU6"
+    },
+    {
+     "label": "Exception",
+     "value": "Short head of biceps femoris: common fibular part of the sciatic nerve (L5 to S2)",
+     "source": "MU5"
+    }
+   ]
+  },
+  "hamstrings": {
+   "title": "Hamstrings",
+   "ids": [
+    "biceps-femoris",
+    "semitendinosus",
+    "semimembranosus"
+   ],
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straighten the hip (extension) and bend the knee (flexion)",
+     "source": "MU5"
+    },
+    {
+     "label": "Nerve",
+     "value": "Tibial part of the sciatic nerve (L5 to S2)",
+     "source": "MU5"
+    },
+    {
+     "label": "Artery",
+     "value": "Deep artery of the thigh, with help from the inferior gluteal artery",
+     "source": "MU77"
+    },
+    {
+     "label": "Exception",
+     "value": "Short head of biceps femoris: starts on the femur, so it moves only the knee",
+     "source": "MU77"
+    },
+    {
+     "label": "Second exception",
+     "value": "That short head has its own nerve, the common fibular nerve",
+     "source": "MU77"
+    }
+   ]
+  },
+  "quadriceps": {
+   "title": "Quadriceps femoris",
+   "ids": [
+    "rectus-femoris",
+    "vastus-lateralis",
+    "vastus-medialis",
+    "vastus-intermedius"
+   ],
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straighten the knee (extension)",
+     "source": "MU78"
+    },
+    {
+     "label": "Nerve",
+     "value": "Femoral nerve (L2 to L4)",
+     "source": "MU5"
+    },
+    {
+     "label": "Artery",
+     "value": "Femoral artery and its deep branch",
+     "source": "MU78"
+    },
+    {
+     "label": "Exception",
+     "value": "Rectus femoris also bends the hip (flexion)",
+     "source": "MU78"
+    }
+   ]
+  },
+  "lower-leg-front": {
+   "title": "Front of the lower leg",
+   "ids": [
+    "tibialis-anterior",
+    "extensor-hallucis-longus",
+    "extensor-digitorum-longus",
+    "fibularis-tertius"
+   ],
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lift the foot (dorsiflexion) and straighten the toes (extension)",
+     "source": "MU29"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep fibular nerve (L4 to S1)",
+     "source": "MU85"
+    },
+    {
+     "label": "Artery",
+     "value": "Anterior tibial artery",
+     "source": "MU29"
+    },
+    {
+     "label": "Exception",
+     "value": "Tibialis anterior turns the sole in (inversion); fibularis tertius turns it out (eversion)",
+     "source": "MU29"
+    }
+   ]
+  },
+  "lower-leg-outer": {
+   "title": "Outer side of the lower leg",
+   "ids": [
+    "fibularis-longus",
+    "fibularis-brevis"
+   ],
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Turn the sole outward (eversion), and help point the foot down (plantar flexion)",
+     "source": "MU79"
+    },
+    {
+     "label": "Nerve",
+     "value": "Superficial fibular nerve (L5, S1)",
+     "source": "MU1"
+    },
+    {
+     "label": "Artery",
+     "value": "Branches of the anterior tibial and fibular arteries",
+     "source": "MU79"
+    },
+    {
+     "label": "Exception",
+     "value": "None: both share the same nerve and the same movement",
+     "source": "MU1"
+    }
+   ]
+  },
+  "lower-leg-back": {
+   "title": "Back of the lower leg",
+   "ids": [
+    "gastrocnemius",
+    "soleus",
+    "plantaris",
+    "popliteus",
+    "tibialis-posterior",
+    "flexor-digitorum-longus",
+    "flexor-hallucis-longus"
+   ],
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Point the foot down (plantar flexion); tibialis posterior turns the sole in (inversion)",
+     "source": "MU80"
+    },
+    {
+     "label": "Nerve",
+     "value": "Tibial nerve",
+     "source": "MU80"
+    },
+    {
+     "label": "Artery",
+     "value": "Posterior tibial artery, with help from its fibular branch",
+     "source": "MU80"
+    },
+    {
+     "label": "Exception",
+     "value": "Popliteus works only at the knee: it turns the tibia to unlock it (medial rotation)",
+     "source": "MU80"
+    },
+    {
+     "label": "Second exception",
+     "value": "Gastrocnemius helps bend the knee; the two long toe flexors bend the toes (flexion)",
+     "source": "MU80"
+    }
+   ]
+  },
+  "rotator-cuff": {
+   "title": "Rotator cuff",
+   "ids": [
+    "supraspinatus",
+    "infraspinatus",
+    "teres-minor",
+    "subscapularis"
+   ],
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Together they hold up and steady the shoulder joint",
+     "source": "MU81"
+    },
+    {
+     "label": "Nerve",
+     "value": "Suprascapular nerve (C5, C6) for two: supraspinatus and infraspinatus",
+     "source": "MU3"
+    },
+    {
+     "label": "Artery",
+     "value": "Suprascapular and subscapular arteries and their branches",
+     "source": "MU82"
+    },
+    {
+     "label": "Exception",
+     "value": "Teres minor: axillary nerve (C5, C6). Subscapularis: subscapular nerves (C5 to C7)",
+     "source": "MU3"
+    },
+    {
+     "label": "Second exception",
+     "value": "Subscapularis turns the arm in (medial rotation); infraspinatus, teres minor out (lateral)",
+     "source": "MU3"
+    }
+   ]
+  },
+  "chewing-muscles": {
+   "title": "Muscles of mastication",
+   "ids": [
+    "masseter",
+    "temporalis",
+    "medial-pterygoid",
+    "lateral-pterygoid"
+   ],
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lift the mandible to bite (elevation), and swing it from side to side to grind",
+     "source": "MU40"
+    },
+    {
+     "label": "Nerve",
+     "value": "Mandibular division of the trigeminal nerve (V3)",
+     "source": "MU40"
+    },
+    {
+     "label": "Artery",
+     "value": "Maxillary artery",
+     "source": "MU40"
+    },
+    {
+     "label": "Exception",
+     "value": "Lateral pterygoid pulls the mandible down (depression) and forward (protrusion), not up",
+     "source": "MU40"
+    }
+   ]
+  }
+ }
+}

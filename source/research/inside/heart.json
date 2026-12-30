@@ -1,0 +1,1876 @@
+{
+ "blurb": "A fist-sized muscle that works as two pumps side by side: the right half sends blood to the lungs, the left half sends it around the body. An adult's moves about 5 liters (1.3 gallons) a minute.",
+ "blurbSources": [
+  "H2",
+  "H6"
+ ],
+ "parts": {
+  "left-ventricle": {
+   "summary": "Pumps oxygen-rich blood out to the whole body. It has to push harder than any other chamber, so its wall is the thickest of the four. It also forms the tip of the heart.",
+   "facts": [
+    {
+     "label": "Wall after death",
+     "value": "12 mm (0.5 in) on average, give or take 2, leaving out the ridges inside",
+     "source": "H4"
+    },
+    {
+     "label": "Wall in life",
+     "value": "About 5 to 9 mm (0.2 to 0.35 in) when relaxed, thinner toward the tip (MRI)",
+     "source": "H5"
+    },
+    {
+     "label": "Holds when full",
+     "value": "About 155 mL (5.2 fl oz) in men and 123 mL (4.2 fl oz) in women (MRI)",
+     "source": "H5"
+    },
+    {
+     "label": "Each beat",
+     "value": "Pumps out about 103 mL in men and 83 mL in women, two thirds of what it holds (MRI)",
+     "source": "H5"
+    },
+    {
+     "label": "Each minute",
+     "value": "About 5 liters (1.3 gallons) in a normal adult",
+     "source": "H6"
+    }
+   ],
+   "sources": [
+    "H1",
+    "H2",
+    "H3"
+   ]
+  },
+  "right-ventricle": {
+   "summary": "Pumps used blood to the lungs. That takes much less force than reaching the whole body, so its wall is far thinner than the left ventricle's. It forms most of the lower front of the heart.",
+   "facts": [
+    {
+     "label": "Wall after death",
+     "value": "2.7 to 3.6 mm (about 0.1 in) on average, depending on the spot",
+     "source": "H4"
+    },
+    {
+     "label": "Holds when full",
+     "value": "About 163 mL (5.5 fl oz) in men and 127 mL (4.3 fl oz) in women (MRI)",
+     "source": "H5"
+    },
+    {
+     "label": "Pressure",
+     "value": "About a fifth of that in the left ventricle",
+     "source": "H9"
+    },
+    {
+     "label": "Shape inside",
+     "value": "A crescent in cross section; the wall it shares with the left side bulges into it",
+     "source": "H10"
+    }
+   ],
+   "sources": [
+    "H1",
+    "H2",
+    "H7",
+    "H8"
+   ]
+  },
+  "aorta": {
+   "summary": "The body's main artery. All the others, except those that go to the lungs, start from it or its branches. Shown are its short rise from the left ventricle, its arch, and the start of its way down, cut off in the chest.",
+   "facts": [
+    {
+     "label": "First branches",
+     "value": "The two coronary arteries, the only ones before the arch",
+     "source": "H12"
+    },
+    {
+     "label": "Rising part",
+     "value": "About 5 cm (2 in) long before the arch begins",
+     "source": "H13"
+    },
+    {
+     "label": "Width in life",
+     "value": "Rising part, men: 32 mm at ages 45 to 54, 35 mm at 75 to 84; women 29 and 31 (MRI)",
+     "source": "H5"
+    },
+    {
+     "label": "Wall in life",
+     "value": "1.5 mm, measured farther down the chest in adults aged 25 to 35 (MRI)",
+     "source": "H14"
+    },
+    {
+     "label": "Before birth",
+     "value": "The ductus arteriosus led blood here from the pulmonary trunk, past the lungs",
+     "source": "H87"
+    }
+   ],
+   "sources": [
+    "H11",
+    "H12"
+   ]
+  },
+  "pulmonary-arteries": {
+   "summary": "The way out of the right ventricle: a wide trunk that carries used blood toward the lungs. Under the arch of the aorta it splits in two, one artery for each lung.",
+   "facts": [
+    {
+     "label": "Trunk width",
+     "value": "27 mm in men and 25 in women as the heart squeezes, 23 and 21 between beats (MRI)",
+     "source": "H5"
+    },
+    {
+     "label": "Branch width",
+     "value": "In men about 20 mm (0.8 in) each as the heart squeezes, 17 mm between beats (MRI)",
+     "source": "H5"
+    },
+    {
+     "label": "Trunk length",
+     "value": "About 5 cm (2 in)",
+     "source": "H13"
+    },
+    {
+     "label": "Longer branch",
+     "value": "The right one, which passes behind the rising part of the aorta",
+     "source": "H15"
+    },
+    {
+     "label": "Unusual",
+     "value": "Most arteries carry oxygen-rich blood; these carry blood low in oxygen",
+     "source": "H16"
+    }
+   ],
+   "sources": [
+    "H1",
+    "H15",
+    "H13"
+   ]
+  },
+  "right-atrium-front": {
+   "summary": "The front of the chamber where used blood arrives from the body. An ear-shaped pouch, the right auricle, opens off it, and rows of small muscle ridges line the inside of its wall.",
+   "facts": [
+    {
+     "label": "Right auricle",
+     "value": "Wide and blunt; the left one is long and narrow",
+     "source": "H7"
+    },
+    {
+     "label": "Auricle points",
+     "value": "Forward and left, so that it partly covers the base of the aorta",
+     "source": "H18"
+    },
+    {
+     "label": "Wall after death",
+     "value": "About 1 mm between the ridges near the auricle's tip, less in places (45 preserved hearts)",
+     "source": "H19"
+    },
+    {
+     "label": "Holds when full",
+     "value": "The whole right atrium: about 108 mL in men and 85 mL in women (MRI)",
+     "source": "H5"
+    },
+    {
+     "label": "Size after death",
+     "value": "On average 57 mm (2.2 in) from the lower vena cava's mouth to the auricle's tip",
+     "source": "H4"
+    }
+   ],
+   "sources": [
+    "H1",
+    "H17",
+    "H18"
+   ]
+  },
+  "mitral-valve": {
+   "summary": "The one-way door from the left atrium to the left ventricle. It has two leaflets. The front one hangs from about a third of the ring around the opening, the back one from the rest. The leaflets shown are a reconstruction.",
+   "facts": [
+    {
+     "label": "Back leaflet",
+     "value": "In most hearts two notches divide it into three scallops",
+     "source": "H20"
+    },
+    {
+     "label": "Ring in life",
+     "value": "33 mm (1.3 in) from front to back in men, 30 mm in women, while shut (MRI)",
+     "source": "H21"
+    },
+    {
+     "label": "Ring after death",
+     "value": "77 mm (3 in) around on average in 1,062 preserved hearts",
+     "source": "H4"
+    },
+    {
+     "label": "Leaflet thickness",
+     "value": "After death: front 1.6 mm, back 1.1 at ages 20 to 59; front 3.2, back 2.0 from 60 on",
+     "source": "H22"
+    },
+    {
+     "label": "Heart sound",
+     "value": "The first one, 'lub', comes from this valve and the tricuspid closing",
+     "source": "H23"
+    }
+   ],
+   "sources": [
+    "H1",
+    "H20"
+   ]
+  },
+  "tricuspid-valve": {
+   "summary": "The one-way door from the right atrium to the right ventricle, and the widest of the four valves. It is reconstructed here with three leaflets, as its name says, though real ones have from two to six.",
+   "facts": [
+    {
+     "label": "Leaflets",
+     "value": "Three in 54% of 579 people examined by ultrasound, four in most of the rest",
+     "source": "H9"
+    },
+    {
+     "label": "Ring in life",
+     "value": "109 mm (4.3 in) around in men, 100 mm in women, while shut (ultrasound)",
+     "source": "H25"
+    },
+    {
+     "label": "Ring after death",
+     "value": "97 mm (3.8 in) around on average in 1,062 preserved hearts",
+     "source": "H4"
+    },
+    {
+     "label": "Largest leaflet",
+     "value": "The front one; the one against the dividing wall is the smallest and moves least",
+     "source": "H7"
+    },
+    {
+     "label": "Heart sound",
+     "value": "Closes together with the mitral valve; that is the 'lub' of the heartbeat",
+     "source": "H23"
+    }
+   ],
+   "sources": [
+    "H1",
+    "H7",
+    "H24",
+    "H9"
+   ]
+  },
+  "aortic-valve": {
+   "summary": "The one-way door from the left ventricle into the aorta, with three pocket-shaped cusps. The two arteries that feed the heart muscle leave the aorta just above it. The cusps shown are a reconstruction, set in a short cuff of the aorta.",
+   "facts": [
+    {
+     "label": "Width",
+     "value": "In donated hearts, 23 mm (0.9 in) across in men and 21 mm in women",
+     "source": "H29"
+    },
+    {
+     "label": "Heart sound",
+     "value": "The second one, 'dub', comes from this valve and the pulmonary closing",
+     "source": "H23"
+    },
+    {
+     "label": "Cusps",
+     "value": "Sturdier than those of the pulmonary valve",
+     "source": "H26"
+    },
+    {
+     "label": "With age",
+     "value": "After death, the thickest spot of a cusp is 0.9 mm at ages 20 to 59, 1.4 from 60 on",
+     "source": "H22"
+    }
+   ],
+   "sources": [
+    "H1",
+    "H26",
+    "H27",
+    "H28"
+   ]
+  },
+  "pulmonary-valve": {
+   "summary": "The one-way door from the right ventricle into the pulmonary trunk. Like the aortic valve it has three pocket-shaped cusps, whose edges overlap when it shuts. The cusps shown are a reconstruction, set in a short cuff of the trunk.",
+   "facts": [
+    {
+     "label": "Cusps",
+     "value": "Named anterior, left and right",
+     "source": "H30"
+    },
+    {
+     "label": "Width",
+     "value": "In donated hearts, 26 mm (1 in) across in men and 24 mm in women",
+     "source": "H29"
+    },
+    {
+     "label": "Timing",
+     "value": "Opens as the ventricle squeezes, shuts as it relaxes and refills",
+     "source": "H30"
+    },
+    {
+     "label": "Heart sound",
+     "value": "Shuts together with the aortic valve; that is the 'dub' of the heartbeat",
+     "source": "H23"
+    }
+   ],
+   "sources": [
+    "H1",
+    "H30",
+    "H26"
+   ]
+  },
+  "interventricular-septum": {
+   "summary": "The thick wall that separates the two ventricles. Nearly all of it is muscle, and it bulges toward the right ventricle. Here it keeps a ring of the right ventricle's muscle, which carries the pulmonary valve.",
+   "facts": [
+    {
+     "label": "Thin patch",
+     "value": "A small spot just below the aortic valve is membrane, not muscle",
+     "source": "H31"
+    },
+    {
+     "label": "After death",
+     "value": "13 mm (0.5 in) thick on average, give or take 3",
+     "source": "H4"
+    },
+    {
+     "label": "In life",
+     "value": "Upper front part: 9 mm in men and 7.6 mm in women when relaxed (MRI)",
+     "source": "H5"
+    },
+    {
+     "label": "Blood supply",
+     "value": "Front two thirds: anterior interventricular artery; back third: the posterior one",
+     "source": "H32"
+    }
+   ],
+   "sources": [
+    "H31",
+    "H26"
+   ]
+  },
+  "left-atrium": {
+   "summary": "The chamber where blood arrives from the lungs, rich in oxygen, before it moves on to the left ventricle. It forms most of the back of the heart.",
+   "facts": [
+    {
+     "label": "Holds when full",
+     "value": "About 72 mL in men and 64 mL in women, without its auricle (MRI)",
+     "source": "H5"
+    },
+    {
+     "label": "Wall after death",
+     "value": "From 2.2 mm where the pulmonary veins enter to 6.5 mm low on the back",
+     "source": "H34"
+    },
+    {
+     "label": "Neighbor",
+     "value": "The esophagus runs behind it, within 5 mm of its lining in 6 of 15 bodies",
+     "source": "H34"
+    },
+    {
+     "label": "Veins",
+     "value": "Usually four from the lungs, two on each side",
+     "source": "H35"
+    }
+   ],
+   "sources": [
+    "H1",
+    "H33"
+   ]
+  },
+  "superior-vena-cava": {
+   "summary": "Used blood from the head, neck, arms and chest reaches the heart through this large vein, which opens into the top of the right atrium. It is cut here just below the point where two veins join to form it.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 7 cm (2.8 in)",
+     "source": "H37"
+    },
+    {
+     "label": "Formed by",
+     "value": "The right and left brachiocephalic veins, near the first rib on the right",
+     "source": "H13"
+    },
+    {
+     "label": "Valves",
+     "value": "None",
+     "source": "H13"
+    },
+    {
+     "label": "Lower half",
+     "value": "Lies inside the sac that surrounds the heart",
+     "source": "H37"
+    }
+   ],
+   "sources": [
+    "H36",
+    "H37"
+   ]
+  },
+  "left-anterior-descending-artery": {
+   "summary": "Runs down the front of the heart in the groove between the two ventricles, toward the tip. Shown with one side branch, the first diagonal.",
+   "facts": [
+    {
+     "label": "Feeds",
+     "value": "The front of the left ventricle and the front two thirds of the septum",
+     "source": "H32"
+    },
+    {
+     "label": "Share of flow",
+     "value": "About half of all the blood that feeds the heart muscle",
+     "source": "H38"
+    },
+    {
+     "label": "When it flows",
+     "value": "Mostly between beats; the squeezing muscle pinches its small branches",
+     "source": "H38"
+    },
+    {
+     "label": "Length",
+     "value": "About 11 cm (4.3 in) in 100 adults, from 7 to 14 cm",
+     "source": "H39"
+    },
+    {
+     "label": "Width inside",
+     "value": "In life, 3.7 mm near its start and 1.9 mm far down",
+     "source": "H40"
+    }
+   ],
+   "sources": [
+    "H38"
+   ]
+  },
+  "right-coronary-artery": {
+   "summary": "Leaves the aorta just above its valve and follows the groove between the right atrium and the right ventricle around to the back. Shown with its marginal branch, which runs along the heart's sharp lower edge.",
+   "facts": [
+    {
+     "label": "Feeds",
+     "value": "The right atrium, and part of each ventricle",
+     "source": "H1"
+    },
+    {
+     "label": "Heartbeat",
+     "value": "In 60% of people it feeds the node that sets off each beat",
+     "source": "H32"
+    },
+    {
+     "label": "At the back",
+     "value": "In about 8 of 10 hearts it also gives off the artery between the ventricles",
+     "source": "H42"
+    },
+    {
+     "label": "Width inside",
+     "value": "In life, 3.9 or 2.8 mm on average near its start, depending on the branching",
+     "source": "H40"
+    }
+   ],
+   "sources": [
+    "H28",
+    "H41"
+   ]
+  },
+  "surface-fat": {
+   "summary": "Normal hearts have fat on them. It lies between the muscle and a thin outer skin, fills the grooves, and surrounds the coronary arteries. How much there is differs a lot between people.",
+   "facts": [
+    {
+     "label": "Covers",
+     "value": "About 80% of the heart's surface",
+     "source": "H44"
+    },
+    {
+     "label": "Share of weight",
+     "value": "About 20% of the heart's total",
+     "source": "H44"
+    },
+    {
+     "label": "After death",
+     "value": "On average 2.8 mm on the right ventricle's side, under 1 mm on the left ventricle",
+     "source": "H4"
+    },
+    {
+     "label": "Range",
+     "value": "On the right ventricle's side, from none to 15 mm (0.6 in) in 1,062 hearts",
+     "source": "H4"
+    },
+    {
+     "label": "Use",
+     "value": "Releases fatty acids, a main fuel of the heart muscle",
+     "source": "H44"
+    }
+   ],
+   "sources": [
+    "H4",
+    "H43",
+    "H44",
+    "H32"
+   ]
+  },
+  "mitral-cords": {
+   "summary": "Tendon-like cords that tie the leaflets of the mitral valve to the papillary muscles. When the ventricle squeezes, they keep the leaflets from flipping back into the atrium. The paths shown here are approximate.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "About 19 main ones on average, counted in 31 hearts after death",
+     "source": "H47"
+    },
+    {
+     "label": "Length",
+     "value": "After death, about 19 mm (0.75 in) to the front leaflet and 15 mm (0.6 in) to the back",
+     "source": "H47"
+    },
+    {
+     "label": "Thickness",
+     "value": "After death at a mean age of 76: 0.6 mm at the leaflet's edge, 1.3 for the thickest kind",
+     "source": "H48"
+    },
+    {
+     "label": "Made of",
+     "value": "Mostly collagen fibers, packed tightly in the core",
+     "source": "H48"
+    }
+   ],
+   "sources": [
+    "H45",
+    "H46"
+   ]
+  },
+  "tricuspid-cords": {
+   "summary": "Cords that tie the leaflets of the tricuspid valve to the papillary muscles, finer and more delicate than the mitral ones. Others spring straight from the wall and are not shown. The paths drawn here are approximate.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "About 25 on average",
+     "source": "H7"
+    },
+    {
+     "label": "Job",
+     "value": "Keep the leaflets from being pushed into the atrium when the ventricle squeezes",
+     "source": "H45"
+    }
+   ],
+   "sources": [
+    "H45",
+    "H7"
+   ]
+  },
+  "papillary-muscles-left": {
+   "summary": "Two cones of muscle that rise from the lower third of the left ventricle, near its tip. Each sends chordae tendineae to both leaflets of the mitral valve. Here they are cut where they join the wall.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 3 cm (1.2 in) each in 31 hearts after death",
+     "source": "H47"
+    },
+    {
+     "label": "Does",
+     "value": "Tightens the chordae tendineae as the ventricle squeezes, so no leaflet turns inside out",
+     "source": "H50"
+    },
+    {
+     "label": "Blood supply",
+     "value": "Two arteries feed the front muscle, only one the back muscle",
+     "source": "H20"
+    }
+   ],
+   "sources": [
+    "H49",
+    "H20",
+    "H26"
+   ]
+  },
+  "papillary-muscles-right": {
+   "summary": "Cones of muscle inside the right ventricle that hold the chordae tendineae of the tricuspid valve. There are usually three: a large one on the front wall, one on the lower wall, and a small one on the wall between the ventricles.",
+   "facts": [
+    {
+     "label": "Does",
+     "value": "They squeeze along with the ventricle, which keeps the chordae tendineae tight",
+     "source": "H50"
+    },
+    {
+     "label": "Heads",
+     "value": "The one on the lower wall and the one on the dividing wall often have several",
+     "source": "H9"
+    },
+    {
+     "label": "Older count",
+     "value": "A 1918 textbook counts two, plus chordae tendineae that spring straight from the septum",
+     "source": "H27"
+    }
+   ],
+   "sources": [
+    "H49",
+    "H50"
+   ]
+  },
+  "right-atrium-back": {
+   "summary": "The smooth-walled back of the right atrium. The two large veins from the body, the venae cavae, open here, and so does the coronary sinus, which returns blood from the heart's own muscle.",
+   "facts": [
+    {
+     "label": "Between the veins",
+     "value": "On average 41 mm (1.6 in) between the mouths of the venae cavae, after death",
+     "source": "H4"
+    },
+    {
+     "label": "Wall after death",
+     "value": "2.6 mm on average between the venae cavae, surface fat included (1.5 to 5.5), in 45 hearts",
+     "source": "H19"
+    },
+    {
+     "label": "Heartbeat",
+     "value": "Each beat starts close by, where the superior vena cava joins the atrium",
+     "source": "H52"
+    },
+    {
+     "label": "Front border",
+     "value": "The terminal crest, a strip of raised muscle; past it the wall is ridged",
+     "source": "H18"
+    }
+   ],
+   "sources": [
+    "H19",
+    "H51",
+    "H18",
+    "H2"
+   ]
+  },
+  "oval-fossa": {
+   "summary": "A shallow dip in the wall between the two atria. Before birth there was an opening here, the foramen ovale, that let blood bypass the lungs. It usually seals after birth, but in some people it never quite does.",
+   "facts": [
+    {
+     "label": "Size after death",
+     "value": "15 by 14 mm (0.6 by 0.55 in) on average",
+     "source": "H4"
+    },
+    {
+     "label": "Floor",
+     "value": "About 1.5 mm thick after death; part of the rim around it is 5.5 mm",
+     "source": "H34"
+    },
+    {
+     "label": "Never sealed",
+     "value": "27% of 965 normal hearts studied after death (1984)",
+     "source": "H55"
+    },
+    {
+     "label": "With age",
+     "value": "In that study, 34% of hearts up to age 30 but 20% of those past 80",
+     "source": "H55"
+    },
+    {
+     "label": "Another count",
+     "value": "12% of 917 hearts, tested by pushing a thin probe through",
+     "source": "H4"
+    }
+   ],
+   "sources": [
+    "H53",
+    "H12",
+    "H54"
+   ]
+  },
+  "left-auricle": {
+   "summary": "A narrow, ear-shaped pouch that opens off the left atrium. It reaches forward, and its tip often lies over the pulmonary trunk.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 46 mm (1.8 in) on average in 612 people (CT)",
+     "source": "H56"
+    },
+    {
+     "label": "Lobes",
+     "value": "Two in 54% of 500 normal hearts; the others had one, three or four",
+     "source": "H57"
+    },
+    {
+     "label": "Inside",
+     "value": "Muscle ridges line it; the wall of the left atrium itself is smooth",
+     "source": "H56"
+    },
+    {
+     "label": "Hormone",
+     "value": "When stretched, it releases hormones that help lower blood volume and pressure",
+     "source": "H56"
+    }
+   ],
+   "sources": [
+    "H17",
+    "H7",
+    "H56",
+    "H34"
+   ]
+  },
+  "pulmonary-veins-left": {
+   "summary": "Two veins, an upper and a lower, that bring oxygen-rich blood from the left lung back to the left atrium.",
+   "facts": [
+    {
+     "label": "Width after death",
+     "value": "At the heart, upper 13.8 mm and lower 13.3 on average (0.5 in), in 92 hearts",
+     "source": "H35"
+    },
+    {
+     "label": "Shared opening",
+     "value": "In 8 of 130 hearts the two entered the atrium together",
+     "source": "H35"
+    },
+    {
+     "label": "On the way",
+     "value": "In front of the aorta, where it runs down through the chest",
+     "source": "H58"
+    },
+    {
+     "label": "Valves",
+     "value": "None",
+     "source": "H58"
+    }
+   ],
+   "sources": [
+    "H1",
+    "H35"
+   ]
+  },
+  "pulmonary-veins-right": {
+   "summary": "Two veins, an upper and a lower, that bring oxygen-rich blood from the right lung back to the left atrium.",
+   "facts": [
+    {
+     "label": "Width after death",
+     "value": "At the heart, upper 14.3 mm and lower 13.7 on average (0.55 in), in 92 hearts",
+     "source": "H35"
+    },
+    {
+     "label": "Extra vein",
+     "value": "About 1 in 5 hearts has a third one, for the lung's middle lobe",
+     "source": "H35"
+    },
+    {
+     "label": "On the way",
+     "value": "Behind the superior vena cava and the right atrium",
+     "source": "H58"
+    },
+    {
+     "label": "Heart muscle",
+     "value": "A sleeve of it reaches from the atrium onto the veins",
+     "source": "H35"
+    }
+   ],
+   "sources": [
+    "H1",
+    "H35"
+   ]
+  },
+  "inferior-vena-cava": {
+   "summary": "Used blood from the legs, pelvis and abdomen reaches the heart through this large vein. Only its last stretch lies in the chest: it comes up through the diaphragm and opens into the bottom of the right atrium.",
+   "facts": [
+    {
+     "label": "In the chest",
+     "value": "About 2.5 cm (1 in) long",
+     "source": "H60"
+    },
+    {
+     "label": "Mouth",
+     "value": "25 mm (1 in) wide on average in 140 hearts after death",
+     "source": "H61"
+    },
+    {
+     "label": "Flap at its mouth",
+     "value": "Present in 99 of 140 hearts; not shown here",
+     "source": "H61"
+    },
+    {
+     "label": "Before birth",
+     "value": "That flap steers the blood through the opening between the atria, into the left one",
+     "source": "H51"
+    }
+   ],
+   "sources": [
+    "H59",
+    "H60",
+    "H51"
+   ]
+  },
+  "arch-branches": {
+   "summary": "Three arteries that rise from the arch of the aorta toward the head and arms. In order from the heart: the brachiocephalic trunk, the left common carotid and the left subclavian.",
+   "facts": [
+    {
+     "label": "First and largest",
+     "value": "The brachiocephalic trunk, 4 to 5 cm (1.6 to 2 in) long",
+     "source": "H62"
+    },
+    {
+     "label": "It feeds",
+     "value": "The right arm, and the head and neck on the same side",
+     "source": "H63"
+    },
+    {
+     "label": "This pattern",
+     "value": "In about 81% of people, from 51 studies of 23,882 aortas",
+     "source": "H64"
+    },
+    {
+     "label": "Variation",
+     "value": "Sometimes only two: the left carotid then branches off the first trunk",
+     "source": "H62"
+    }
+   ],
+   "sources": [
+    "H13",
+    "H12"
+   ]
+  },
+  "left-main-coronary-artery": {
+   "summary": "The short stem of the left coronary artery. It leaves the aorta just above the aortic valve and soon splits into the anterior interventricular (left anterior descending) artery and the circumflex artery.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 9 mm (0.4 in) in 100 adults, from 2 to 19.5 mm",
+     "source": "H39"
+    },
+    {
+     "label": "Width inside",
+     "value": "4.5 mm in healthy arteries in life, give or take 0.5",
+     "source": "H40"
+    },
+    {
+     "label": "Share of flow",
+     "value": "About 80% of the blood that feeds the heart muscle",
+     "source": "H52"
+    },
+    {
+     "label": "Splits into",
+     "value": "Two branches in about 69% of people and three in 27% (85 studies)",
+     "source": "H65"
+    }
+   ],
+   "sources": [
+    "H52",
+    "H28"
+   ]
+  },
+  "circumflex-artery": {
+   "summary": "Follows the groove between the left atrium and the left ventricle, around the side of the heart to the back. Shown with the left marginal branch.",
+   "facts": [
+    {
+     "label": "Feeds",
+     "value": "The left atrium and the side and back of the left ventricle",
+     "source": "H32"
+    },
+    {
+     "label": "Length",
+     "value": "About 6.6 cm (2.6 in) in 100 adults, from 4 to 11 cm",
+     "source": "H39"
+    },
+    {
+     "label": "Width inside",
+     "value": "In life, 3.4 or 4.2 mm on average near its start, depending on the branching",
+     "source": "H40"
+    },
+    {
+     "label": "Neighbor",
+     "value": "Runs close to the back of the mitral valve's ring, as the coronary sinus does",
+     "source": "H20"
+    }
+   ],
+   "sources": [
+    "H28",
+    "H38",
+    "H32"
+   ]
+  },
+  "posterior-interventricular-artery": {
+   "summary": "Lies in the groove between the ventricles on the underside and back of the heart. Here it branches off the right coronary artery, as it does in most people.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The right coronary artery in 79% of hearts, the left in 7%; mixed in 14%",
+     "source": "H42"
+    },
+    {
+     "label": "Another count",
+     "value": "Right 94%, left 5%, both 1%, by which artery reaches the back of 1,062 hearts",
+     "source": "H4"
+    },
+    {
+     "label": "Feeds",
+     "value": "The underside of the left and right ventricles",
+     "source": "H1"
+    }
+   ],
+   "sources": [
+    "H28",
+    "H41",
+    "H42"
+   ]
+  },
+  "great-cardiac-vein": {
+   "summary": "The longest vein of the heart. It starts near the tip, climbs the groove on the front, then turns left around the heart and continues as the coronary sinus.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "68 mm (2.7 in) on average in 52 hearts after death, 96 mm in 40 others",
+     "source": "H66"
+    },
+    {
+     "label": "Width",
+     "value": "2.8 mm where it turns left in those 52; about 6 mm near its end in the other 40",
+     "source": "H66"
+    },
+    {
+     "label": "Drains",
+     "value": "The left atrium and both ventricles",
+     "source": "H67"
+    },
+    {
+     "label": "Beside it",
+     "value": "The anterior interventricular artery, for the climb up the front",
+     "source": "H67"
+    }
+   ],
+   "sources": [
+    "H66",
+    "H67",
+    "H68"
+   ]
+  },
+  "coronary-sinus": {
+   "summary": "A wide vein at the back of the heart that gathers most of the blood the heart muscle has used and empties it into the right atrium. Shown with the posterior vein of the left ventricle, which joins it.",
+   "facts": [
+    {
+     "label": "Share",
+     "value": "About two thirds of the heart muscle's used blood",
+     "source": "H69"
+    },
+    {
+     "label": "Length",
+     "value": "38 mm (1.5 in) in 560 hearts after death: 31 in women, 44 in men (medians)",
+     "source": "H68"
+    },
+    {
+     "label": "Mouth",
+     "value": "About 12 by 10 mm, between the inferior vena cava and the tricuspid valve",
+     "source": "H68"
+    },
+    {
+     "label": "Not shown",
+     "value": "A thin flap at its mouth, present in about 80% of hearts",
+     "source": "H68"
+    }
+   ],
+   "sources": [
+    "H58",
+    "H69",
+    "H2"
+   ]
+  },
+  "middle-cardiac-vein": {
+   "summary": "Runs beside the posterior interventricular artery, up the groove between the ventricles on the underside and back of the heart, and joins the coronary sinus.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "The tip of the heart",
+     "source": "H67"
+    },
+    {
+     "label": "Width in life",
+     "value": "4.8 mm (0.2 in) at its end, give or take 1, in 102 people (CT)",
+     "source": "H70"
+    },
+    {
+     "label": "Ends",
+     "value": "About 1 cm (0.4 in) before the coronary sinus reaches the right atrium",
+     "source": "H70"
+    }
+   ],
+   "sources": [
+    "H67",
+    "H58"
+   ]
+  },
+  "small-cardiac-veins": {
+   "summary": "Thin veins on the right side of the heart: the small cardiac vein, in the groove beside the right coronary artery, and the anterior veins, which cross the front of the right ventricle.",
+   "facts": [
+    {
+     "label": "Small vein drains",
+     "value": "The rear of the right ventricle and right atrium; it ends in the coronary sinus",
+     "source": "H58"
+    },
+    {
+     "label": "Anterior veins",
+     "value": "Three or four; they open straight into the right atrium",
+     "source": "H58"
+    },
+    {
+     "label": "Hard to see",
+     "value": "On CT scans the small vein showed in only 28 of 102 people",
+     "source": "H70"
+    }
+   ],
+   "sources": [
+    "H67",
+    "H41",
+    "H58"
+   ]
+  },
+  "sinoatrial-node": {
+   "summary": "A small crescent of special muscle cells in the wall of the right atrium, beside the opening of the superior vena cava. It starts each normal heartbeat by itself, so it is the pacemaker of the heart.",
+   "facts": [
+    {
+     "label": "Own rate",
+     "value": "About 93 a minute with its nerves blocked, as measured in 30 healthy young adults",
+     "source": "H84"
+    },
+    {
+     "label": "Changes its pace",
+     "value": "Sympathetic nerves speed it up, the vagus nerve slows it down",
+     "source": "H72"
+    },
+    {
+     "label": "Lies",
+     "value": "Wholly just under the outer surface of the heart in 72% of 47 hearts",
+     "source": "H76"
+    },
+    {
+     "label": "Length",
+     "value": "13.5 mm (0.5 in) on average in 47 adult hearts",
+     "source": "H76"
+    },
+    {
+     "label": "Blood supply",
+     "value": "Right coronary artery in 73% of 30 hearts, left in 3%, both in 23%",
+     "source": "H78"
+    }
+   ],
+   "sources": [
+    "H72",
+    "H76",
+    "H77",
+    "H73",
+    "H81",
+    "H85"
+   ]
+  },
+  "atrioventricular-node": {
+   "summary": "A small group of special muscle cells under the lining of the right atrium, near the opening of the coronary sinus. It takes up the signal from the atria, slows it down and passes it on to the ventricles.",
+   "facts": [
+    {
+     "label": "Why it slows",
+     "value": "The ventricles get time to finish filling before they contract",
+     "source": "H23"
+    },
+    {
+     "label": "Own rate",
+     "value": "40 to 60 beats a minute when the pace is set from this region",
+     "source": "H73"
+    },
+    {
+     "label": "Lies",
+     "value": "Between the coronary sinus, tendon of Todaro and septal leaflet of the tricuspid valve",
+     "source": "H73"
+    },
+    {
+     "label": "Size",
+     "value": "About 5 mm (0.2 in) across, an average of earlier measurements",
+     "source": "H79"
+    },
+    {
+     "label": "Blood supply",
+     "value": "Right coronary artery in 80% of 30 hearts, left in 10%, both in 10%",
+     "source": "H78"
+    }
+   ],
+   "sources": [
+    "H23",
+    "H71",
+    "H73",
+    "H77"
+   ]
+  },
+  "atrioventricular-bundle": {
+   "summary": "A short cord of special muscle fibers from the atrioventricular node to the top of the wall between the ventricles. In a normal heart it is the only path for the signal from the atria to the ventricles.",
+   "facts": [
+    {
+     "label": "Course",
+     "value": "Through the membranous septum, then along the top of the muscular septum",
+     "source": "H79"
+    },
+    {
+     "label": "Splits into",
+     "value": "The right and left bundle branches, one on each side of the septum",
+     "source": "H71"
+    },
+    {
+     "label": "Size",
+     "value": "Where it goes through: 2.7 mm long, 3.7 mm wide and 1.4 mm thick on average",
+     "source": "H80"
+    },
+    {
+     "label": "Blood supply",
+     "value": "Atrioventricular nodal and anterior septal arteries, both in 9 of 10 hearts examined",
+     "source": "H86"
+    }
+   ],
+   "sources": [
+    "H71",
+    "H77"
+   ]
+  },
+  "left-bundle-branch": {
+   "summary": "A broad, thin sheet of special muscle fibers on the left side of the wall between the ventricles. It fans out and carries the signal to the papillary muscles and the lower part of the left ventricle.",
+   "facts": [
+    {
+     "label": "Splits into",
+     "value": "Three groups of fibers: anterior, septal and posterior",
+     "source": "H75"
+    },
+    {
+     "label": "Lies",
+     "value": "On the left side of the septum, right under the lining of the left ventricle",
+     "source": "H71"
+    },
+    {
+     "label": "Trunk",
+     "value": "9 mm (0.35 in) long, 5 mm wide at its start and 9 mm at its end",
+     "source": "H75"
+    },
+    {
+     "label": "Blood supply",
+     "value": "Branches of the anterior and posterior interventricular arteries",
+     "source": "H75"
+    }
+   ],
+   "sources": [
+    "H75",
+    "H77"
+   ]
+  },
+  "right-bundle-branch": {
+   "summary": "A thin cord of special muscle fibers on the right side of the wall between the ventricles. It carries the signal to the base of the anterior papillary muscle, and from there to the wall of the right ventricle.",
+   "facts": [
+    {
+     "label": "Course",
+     "value": "First under the lining, then deeper in the septum, then under the lining again",
+     "source": "H74"
+    },
+    {
+     "label": "Crosses by",
+     "value": "The moderator band, which leads to the anterior papillary muscle",
+     "source": "H74"
+    },
+    {
+     "label": "Blood supply",
+     "value": "Mostly septal branches of the anterior interventricular artery",
+     "source": "H74"
+    }
+   ],
+   "sources": [
+    "H74"
+   ]
+  },
+  "subendocardial-branches": {
+   "summary": "A net of fine fibers under the inner lining of both ventricles. It brings the signal from the bundle branches to the papillary muscles and to the muscle around the apex, so that the ventricles contract together.",
+   "facts": [
+    {
+     "label": "Speed",
+     "value": "2.3 meters a second in the bundle and its branches, 0.75 in the muscle of the ventricles",
+     "source": "H82"
+    },
+    {
+     "label": "Lies",
+     "value": "On the inner surface of both ventricles; some strands run free across the hollow",
+     "source": "H77"
+    },
+    {
+     "label": "Own rate",
+     "value": "Usually below 50 beats a minute when the ventricles set their own pace",
+     "source": "H83"
+    }
+   ],
+   "sources": [
+    "H77",
+    "H82"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "H1",
+   "title": "How the Heart Works: How Blood Flows through the Heart",
+   "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+   "licence": "\"Unless noted otherwise, information posted on the NHLBI website within the nhlbi.nih.gov domain is in the public domain\" (nhlbi.nih.gov/about/contact/trademark-branding-and-logo). The videos on the page are copyright Nucleus Medical Media and are not used",
+   "credit": "National Heart, Lung, and Blood Institute, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H2",
+   "title": "SEER Training Modules: Structure of the Heart",
+   "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/structure.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H3",
+   "title": "Gray's Anatomy, 1918 edition, page 534: the left ventricle",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/534/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H4",
+   "title": "Effect of sex, age and body measurements on heart weight, atrial, ventricular, valvular and sub-epicardial fat measurements of the normal heart (Cardiovascular Pathology, 2023)",
+   "url": "https://openaccess.sgul.ac.uk/id/eprint/115017/",
+   "licence": "CC BY 4.0",
+   "credit": "Joseph David Westaby, Emelia Zullo, Luciana Morais Bicalho, Robert Henry Anderson, Mary Noelle Sheppard; read in the St George's, University of London repository",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H5",
+   "title": "Reference ranges (\"normal values\") for cardiovascular magnetic resonance (CMR) in adults and children: 2020 update (Journal of Cardiovascular Magnetic Resonance, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7734766/",
+   "licence": "CC BY 4.0",
+   "credit": "N Kawel-Boehm, SJ Hetzel, B Ambale-Venkatesh, G Captur, CJ Francois, M Jerosch-Herold, M Salerno, SD Teague, E Valsangiacomo-Buechel, RJ van der Geest, DA Bluemke",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H6",
+   "title": "SEER Training Modules: Heart",
+   "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H7",
+   "title": "Comparative Anatomy of Mitral and Tricuspid Valve: What Can the Interventionlist Learn From the Surgeon (Frontiers in Cardiovascular Medicine, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6033960/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "A Pozzoli, M Zuber, M Reisman, F Maisano, M Taramasso",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H8",
+   "title": "Gray's Anatomy, 1918 edition, page 528: the front and underside of the heart",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/528/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H9",
+   "title": "Multimodality Imaging of the Anatomy of Tricuspid Valve (Journal of Cardiovascular Development and Disease, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8469874/",
+   "licence": "CC BY 4.0",
+   "credit": "SA Schlossbauer, FF Faletra, VL Paiocchi, LA Leo, G Franciosi, M Bonanni, G Angelini, AG Pavon, E Ferrari, SY Ho, RT Hahn",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H10",
+   "title": "Gray's Anatomy, 1918 edition, page 531: the right ventricle",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/531/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H11",
+   "title": "Medical Subject Headings (MeSH) 2027: Aorta",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D001011",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H12",
+   "title": "SEER Training Modules: Circulatory Pathways",
+   "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/pathways.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H13",
+   "title": "StatPearls: Anatomy, Thorax, Heart Great Vessels",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547680/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Omar A. Bamalan, Felix Jozsa, Michael P. Soos; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H14",
+   "title": "Reference Values for Cardiac and Aortic Magnetic Resonance Imaging in Healthy, Young Caucasian Adults (PLoS One, 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5061387/",
+   "licence": "CC BY 4.0",
+   "credit": "AL Eikendal, ML Bots, C Haaring, T Saam, RJ van der Geest, JJ Westenberg, HM den Ruijter, IE Hoefer, T Leiner",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H15",
+   "title": "Gray's Anatomy, 1918 edition, page 545: the pulmonary arteries and the rising aorta",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/545/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H16",
+   "title": "SEER Training Modules: Classification & Structure of Blood Vessels",
+   "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/classification.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H17",
+   "title": "Medical Subject Headings (MeSH) 2027: Atrial Appendage",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D020517",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H18",
+   "title": "Gray's Anatomy, 1918 edition, page 529: the right atrium",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/529/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H19",
+   "title": "Anatomic, histologic, and mechanical features of the right atrium: implications for leadless atrial pacemaker implantation (Europace, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10473833/",
+   "licence": "CC BY 4.0",
+   "credit": "M O'Connor, U Barbero, DB Kramer, A Lee, A Hua, T Ismail, KP McCarthy, S Niederer, CA Rinaldi, V Markides, JD Clarke, S Babu-Narayan, SY Ho, T Wong",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H20",
+   "title": "Anatomy of Mitral Valve Complex as Revealed by Non-Invasive Imaging: Pathological, Surgical and Interventional Implications (Journal of Cardiovascular Development and Disease, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7712333/",
+   "licence": "CC BY 4.0",
+   "credit": "LA Leo, VL Paiocchi, SA Schlossbauer, E Gherbesi, FF Faletra",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H21",
+   "title": "Cardiovascular magnetic resonance reference values of mitral and tricuspid annular dimensions: the UK Biobank cohort (Journal of Cardiovascular Magnetic Resonance, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7788733/",
+   "licence": "CC BY 4.0",
+   "credit": "F Ricci, N Aung, S Gallina, F Zemrak, K Fung, G Bisaccia, JM Paiva, MY Khanji, C Mantini, S Palermi, AM Lee, SK Piechnik, S Neubauer, SE Petersen",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H22",
+   "title": "Age-related changes in aortic and mitral valve thickness: implications for two-dimensional echocardiography based on an autopsy study of 200 normal human hearts (American Journal of Cardiology, 1988)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3414519/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Y Sahasakul, WD Edwards, JM Naessens, AJ Tajik",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H23",
+   "title": "How the Heart Works: How the Heart Beats",
+   "url": "https://www.nhlbi.nih.gov/health/heart/heart-beats",
+   "licence": "\"Unless noted otherwise, information posted on the NHLBI website within the nhlbi.nih.gov domain is in the public domain\" (nhlbi.nih.gov/about/contact/trademark-branding-and-logo). The videos on the page are copyright Nucleus Medical Media and are not used",
+   "credit": "National Heart, Lung, and Blood Institute, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H24",
+   "title": "Medical Subject Headings (MeSH) 2027: Tricuspid Valve",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D014261",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H25",
+   "title": "Reference ranges of tricuspid annulus geometry in healthy adults using a dedicated three-dimensional echocardiography software package (Frontiers in Cardiovascular Medicine, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9513148/",
+   "licence": "CC BY 4.0",
+   "credit": "D Muraru, M Gavazzoni, F Heilbron, DJ Mihalcea, AC Guta, N Radu, G Muscogiuri, M Tomaselli, S Sironi, G Parati, LP Badano",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H26",
+   "title": "Gray's Anatomy, 1918 edition, page 535: the aortic valve and the wall between the ventricles",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/535/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H27",
+   "title": "Gray's Anatomy, 1918 edition, pages 532 and 533: the right ventricle and the pulmonary valve",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/532/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H28",
+   "title": "Gray's Anatomy, 1918 edition, pages 546 and 547: the coronary arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/546/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H29",
+   "title": "Body surface area as a predictor of aortic and pulmonary valve diameter (Journal of Thoracic and Cardiovascular Surgery, 2000)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10788818/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "SB Capps, RC Elkins, DM Fronk",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H30",
+   "title": "StatPearls: Anatomy, Thorax, Heart Pulmonic Valve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547706/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Joshua Henrina Sundjaja, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H31",
+   "title": "Medical Subject Headings (MeSH) 2027: Ventricular Septum",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D054088",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H32",
+   "title": "StatPearls: Anatomy, Thorax, Heart Coronary Arteries (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534790/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ifeanyichukwu Ogobuiro, Chase J. Wehrle, Faiz Tuma; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H33",
+   "title": "Gray's Anatomy, 1918 edition, page 527: the surfaces of the heart",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/527/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H34",
+   "title": "Left atrial anatomy relevant to catheter ablation (Cardiology Research and Practice, 2014)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4095734/",
+   "licence": "CC BY 3.0",
+   "credit": "D Sánchez-Quintana, JR López-Mínguez, Y Macías, JA Cabrera, F Saremi",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H35",
+   "title": "Normal distal pulmonary vein anatomy (PeerJ, 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4715466/",
+   "licence": "CC BY 4.0",
+   "credit": "W Klimek-Piotrowska, MK Hołda, K Piątek, M Koziej, J Hołda",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H36",
+   "title": "Medical Subject Headings (MeSH) 2027: Vena Cava, Superior",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D014683",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H37",
+   "title": "Gray's Anatomy, 1918 edition, page 666: the superior vena cava",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/666/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H38",
+   "title": "StatPearls: Anatomy, Thorax, Heart Left Anterior Descending (LAD) Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482375/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Himanshu Jindal, Adegbenro O. Fakoya; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H39",
+   "title": "Detailed Morphometric Analysis on Left Coronary Artery in the Population of North-East India (Cureus, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10566226/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 3.0; used for facts only, no text copied",
+   "credit": "CP Manpoong, B Saikia, MK Ram, A Sarma, A Malviya",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H40",
+   "title": "Lumen diameter of normal human coronary arteries: influence of age, sex, anatomic variation, and left ventricular hypertrophy or dilation (Circulation, 1992)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1535570/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "JT Dodge, BG Brown, EL Bolson, HT Dodge",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H41",
+   "title": "StatPearls: Anatomy, Thorax, Heart Right Coronary Arteries (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537357/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Anthony Saxton, Raheel Chaudhry, Biagio Manna; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H42",
+   "title": "Coronary Arteries: Normal Anatomy With Historical Notes and Embryology of Main Stems (Frontiers in Cardiovascular Medicine, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200569/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "G Thiene, C Frescura, M Padalino, C Basso, S Rizzo",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H43",
+   "title": "Medical Subject Headings (MeSH) 2027: Epicardial Adipose Tissue",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D000095543",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H44",
+   "title": "Epicardial adipose tissue as a metabolically active visceral fat depot: an emerging target in cardiovascular disease (Frontiers in Cardiovascular Medicine, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13457019/",
+   "licence": "CC BY 4.0",
+   "credit": "I Rojas-Bergés, RM Villamil-Galván, S Salgado-López, S Obregón-Rosas, J Granados-Montiel",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H45",
+   "title": "Medical Subject Headings (MeSH) 2027: Chordae Tendineae",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D002815",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H46",
+   "title": "Mechanics and Microstructure of the Atrioventricular Heart Valve Chordae Tendineae: A Review (Bioengineering, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7148526/",
+   "licence": "CC BY 4.0",
+   "credit": "CJ Ross, J Zheng, L Ma, Y Wu, CH Lee",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H47",
+   "title": "Anatomical and biometric study of the mitral valve apparatus: application in valve repair surgery (Journal of Cardiothoracic Surgery, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10105398/",
+   "licence": "CC BY 4.0",
+   "credit": "M Barry, M Gun, Y Hun-Chabry, M Harmouche, J Peltier, T Caus, E Havet",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H48",
+   "title": "Characterization of biomechanical properties of aged human and ovine mitral valve chordae tendineae (Journal of the Mechanical Behavior of Biomedical Materials, 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5058331/",
+   "licence": "No open licence; the PMC file says it is available for text mining and fair use; used for facts only, no text copied",
+   "credit": "K Zuo, T Pham, K Li, C Martin, Z He, W Sun",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H49",
+   "title": "Medical Subject Headings (MeSH) 2027: Papillary Muscles",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D010210",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H50",
+   "title": "StatPearls: Anatomy, Thorax, Heart Papillary Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557802/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Natalie L. Rich, Yusuf S. Khan; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H51",
+   "title": "Gray's Anatomy, 1918 edition, page 530: the openings of the right atrium",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/530/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H52",
+   "title": "StatPearls: Anatomy, Thorax, Heart",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470256/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ibraheem Rehman, Afzal Rehman; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H53",
+   "title": "StatPearls: Anatomy, Thorax, Heart Fossa Ovalis",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538432/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mary-Tiffany A. Oduah, Piyush Sharma, Kristen N. Brown; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H54",
+   "title": "Medical Subject Headings (MeSH) 2027: Foramen Ovale",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D054085",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H55",
+   "title": "Incidence and size of patent foramen ovale during the first 10 decades of life: an autopsy study of 965 normal hearts (Mayo Clinic Proceedings, 1984)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6694427/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "PT Hagen, DG Scholz, WD Edwards",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H56",
+   "title": "StatPearls: Anatomy, Thorax, Heart Left Atrial Appendage",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK553218/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Yingyot Arora, Felix Jozsa, Michael P. Soos; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H57",
+   "title": "Anatomy of the normal left atrial appendage: a quantitative study of age-related changes in 500 autopsy hearts: implications for echocardiographic examination (Circulation, 1997)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9386182/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "JP Veinot, PJ Harrity, F Gentile, BK Khandheria, KR Bailey, JT Eickholt, JB Seward, AJ Tajik, WD Edwards",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H58",
+   "title": "Gray's Anatomy, 1918 edition, pages 642 and 643: the pulmonary veins and the veins of the heart",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/642/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H59",
+   "title": "Medical Subject Headings (MeSH) 2027: Vena Cava, Inferior",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D014682",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H60",
+   "title": "Gray's Anatomy, 1918 edition, page 678: the inferior vena cava",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/678/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H61",
+   "title": "Clinical Anatomy of the Cavotricuspid Isthmus and Terminal Crest (PLoS One, 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5040420/",
+   "licence": "CC BY 4.0",
+   "credit": "W Klimek-Piotrowska, MK Hołda, M Koziej, J Hołda, K Piątek, K Tyrak, F Bolechała",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H62",
+   "title": "Gray's Anatomy, 1918 edition, page 548: the branches of the arch of the aorta",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/548/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H63",
+   "title": "Medical Subject Headings (MeSH) 2027: Brachiocephalic Trunk",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D016122",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H64",
+   "title": "A systematic review and meta-analysis of variations in branching patterns of the adult aortic arch (Journal of Vascular Surgery, 2018)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28865978/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "P Popieluszko, BM Henry, B Sanna, WC Hsieh, K Saganiak, PA Pękala, JA Walocha, KA Tomaszewski",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H65",
+   "title": "Branching patterns of the left coronary artery: a systematic review and meta-analysis (Folia Morphologica, 2026)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41257502/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "R Baukhages, M Spano, T Abbasi, C Bengson, E Jones, AW Beger",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H66",
+   "title": "Morphometry of the Great Cardiac Vein in Cadaveric Hearts of South Indian Origin (Cureus, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8948444/",
+   "licence": "CC BY 3.0",
+   "credit": "V Kulkarni, G Ht, TH Lokanathan",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H67",
+   "title": "StatPearls: Anatomy, Thorax, Heart Veins",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK549786/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Julia H. Miao, Amgad N. Makaryus; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H68",
+   "title": "Peculiarities in coronary sinus anatomy: implications for successful cannulation from an autoptic study (Europace, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8576278/",
+   "licence": "CC BY 4.0",
+   "credit": "S Sławek-Szmyt, K Szmyt, C Żaba, M Grygier, M Lesiak, A Araszkiewicz",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H69",
+   "title": "Medical Subject Headings (MeSH) 2027: Coronary Sinus",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D054326",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H70",
+   "title": "Assessment of the coronary venous system using 256-slice computed tomography (PLoS One, 2014)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4121327/",
+   "licence": "CC BY 4.0",
+   "credit": "C Sun, Y Pan, H Wang, J Li, P Nie, X Wang, H Ma, F Huo",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "H71",
+   "title": "Gray's Anatomy, 1918 edition, page 537: the muscle fibers of the heart and the atrioventricular bundle",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/537/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "H72",
+   "title": "StatPearls: Physiology, Sinoatrial Node (summary at PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29083608/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tanner J. Jefferies, Marjorie V. Launico; Copyright © 2026, StatPearls Publishing LLC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "H73",
+   "title": "StatPearls: Junctional Rhythm (summary at PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29939537/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Yamama Hafeez, Kamille Wollard, Shamai A. Grossman; Copyright © 2026, StatPearls Publishing LLC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "H74",
+   "title": "StatPearls: Right Bundle Branch Block (summary at PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29939649/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Michael Mollod, Anas Abu Jad, Mary Hicks; Copyright © 2026, StatPearls Publishing LLC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "H75",
+   "title": "StatPearls: Left Bundle Branch Block (summary at PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29489192/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "D. Scherbak, P. Shams, G. J. Hicks; Copyright © 2024, StatPearls Publishing LLC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "H76",
+   "title": "Sinus node revisited in the era of electroanatomical mapping and catheter ablation (Heart, 2005; summary at PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15657230/",
+   "licence": "Copyright of the publisher; the abstract was read at PubMed, for facts only",
+   "credit": "D. Sánchez-Quintana, J. A. Cabrera, J. Farré, V. Climent, R. H. Anderson, S. Y. Ho",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "H77",
+   "title": "High resolution 3-dimensional imaging of the human cardiac conduction system from microanatomy to mathematical modeling (Scientific Reports, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5543124/",
+   "licence": "CC BY 4.0",
+   "credit": "R. S. Stephenson, A. Atkinson, P. Kottas, F. Perde, F. Jafarzadeh, M. Bateman, P. A. Iaizzo, J. Zhao, H. Zhang, R. H. Anderson, J. C. Jarvis, H. Dobrzynski",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "H78",
+   "title": "The arterial blood supply of the conducting system in normal human hearts (Surgical and Radiologic Anatomy, 2003; summary at PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12819949/",
+   "licence": "Copyright of the publisher; the abstract was read at PubMed, for facts only",
+   "credit": "C. Futami, K. Tanuma, Y. Tanuma, T. Saito",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "H79",
+   "title": "An anatomy-guided whole-heart framework for computational modelling of the complete human cardiac conduction system (Frontiers in Cardiovascular Medicine, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13727475/",
+   "licence": "CC BY 4.0",
+   "credit": "Kariman, Augustin, Schrotter, Gsell, Vigmond, Plank",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "H80",
+   "title": "The Atrioventricular Conduction Axis and its Implications for Permanent Pacing (Arrhythmia & Electrophysiology Review, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8576516/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Cabrera, Anderson, Porta-Sánchez, Macías, Cano, Spicer, Sánchez-Quintana",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "H81",
+   "title": "SEER Training Modules: Physiology of the Heart",
+   "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/physiology.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "H82",
+   "title": "The infrahisian conduction system and endocavitary cardiac structures: relevance for the invasive electrophysiologist (Journal of Interventional Cardiac Electrophysiology, 2014)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4456398/",
+   "licence": "Copyright of the publisher; used for facts only, no text copied",
+   "credit": "Syed, Hai, Lachman, DeSimone, Asirvatham",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "H83",
+   "title": "StatPearls: Idioventricular Rhythm (summary at PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32119407/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "M. K. Gangwani, S. Nagalli; Copyright © 2023, StatPearls Publishing LLC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "H84",
+   "title": "Sinoatrial node sympathovagal balance and intrinsic heart rate at rest: no difference between young healthy women and men (American Journal of Physiology, Heart and Circulatory Physiology, 2026; summary at PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41651447/",
+   "licence": "Copyright of the publisher; the abstract was read at PubMed, for facts only",
+   "credit": "L. Bergfeldt, F. Vahedi",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "H85",
+   "title": "The normal range and determinants of the intrinsic heart rate in man (Cardiovascular Research, 2000; summary at PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10728332/",
+   "licence": "Copyright of the publisher; the abstract was read at PubMed, for facts only",
+   "credit": "T. Opthof",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "H86",
+   "title": "Anatomy of the septal perforating arteries of the heart (Anatomy & Cell Biology, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773898/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Sung Deuk Kim",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "H87",
+   "title": "Gray's Anatomy, 1918 edition, page 540: the circulation before birth",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/540/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  }
+ ]
+}

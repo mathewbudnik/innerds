@@ -1,0 +1,42 @@
+{
+ "basilar-membrane": {
+  "azimuth": -30,
+  "elevation": -60
+ },
+ "cochlea": {
+  "azimuth": -30,
+  "elevation": -60
+ },
+ "cochlea-front": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "covering-membrane": {
+  "azimuth": -30,
+  "elevation": 60
+ },
+ "ear-cartilage-front": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "eardrum": {
+  "azimuth": -30,
+  "elevation": -30
+ },
+ "hearing-nerve": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "hearing-organ-slice": {
+  "azimuth": 30,
+  "elevation": -60
+ },
+ "stapedius": {
+  "azimuth": 30,
+  "elevation": -30
+ },
+ "temporal-bone": {
+  "azimuth": -150,
+  "elevation": 0
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "about": "The second reading of the texts beside this file. ok: nothing to say. remark: something was corrected, reworded or noted.",
+ "checked_on": "2026-12-29",
+ "entries": {
+  "testis": "remark",
+  "seminiferous-tubules": "remark",
+  "rete-testis": "ok",
+  "epididymis": "remark",
+  "sperm-duct": "remark",
+  "ejaculatory-duct": "remark",
+  "urethra": "remark",
+  "seminal-vesicle": "remark",
+  "prostate-outer-zone": "ok",
+  "prostate-central-zone": "remark",
+  "prostate-transition-zone": "remark",
+  "prostate-front": "remark",
+  "bulbourethral-glands": "ok",
+  "corpora-cavernosa": "ok",
+  "corpus-spongiosum": "remark",
+  "glans": "remark",
+  "cremaster": "remark",
+  "testicular-artery": "ok",
+  "testicular-veins": "remark",
+  "penile-vessels": "remark",
+  "bladder": "ok",
+  "rectum": "remark",
+  "pelvic-floor": "remark",
+  "pelvis": "remark",
+  "deep-arteries": "remark",
+  "sperm-duct-end": "remark",
+  "urethra-penis": "remark"
+ }
+}

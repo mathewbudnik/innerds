@@ -1,0 +1,1304 @@
+[
+ {
+  "id": "thoracolumbar-fascia",
+  "name": "Thoracolumbar fascia",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "It follows this body's own back muscles and spines, but its outline and its even thickness of 1.6 mm come from descriptions, and only the outer of its layers is modeled.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "On average 1.6 mm on one side and 1.9 mm on the other in 46 weightlifters, half of whom had back pain",
+    "source": "fascia-ultrasound-2025"
+   },
+   {
+    "label": "What it does",
+    "value": "Wraps the deep muscles of the back and gives latissimus dorsi much of its origin",
+    "source": "gray-1918"
+   }
+  ],
+  "sources": [
+   "fascia-ultrasound-2025",
+   "gray-1918",
+   "bodyparts3d",
+   "back-fascia-2026"
+  ]
+ },
+ {
+  "id": "left-latissimus-dorsi",
+  "name": "Left latissimus dorsi",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Laid from its published attachments onto these bones; at about 9 mm it is thinner than measured in living people, and its slips from the lowest ribs are left out.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "About 13 mm at rest in 44 healthy adults",
+    "source": "latissimus-ultrasound-2019"
+   },
+   {
+    "label": "Tendon",
+    "value": "About 48 mm wide and 56 mm long at the humerus",
+    "source": "latissimus-tendon-2026"
+   },
+   {
+    "label": "What it does",
+    "value": "Draws the arm to the body, back and inwards; with the hands fixed overhead it lifts the trunk, as in a chin-up",
+    "source": "statpearls-latissimus"
+   }
+  ],
+  "sources": [
+   "latissimus-ultrasound-2019",
+   "latissimus-tendon-2026",
+   "statpearls-latissimus",
+   "bodyparts3d",
+   "gray-1918",
+   "latissimus-fascicles-1998"
+  ]
+ },
+ {
+  "id": "right-latissimus-dorsi",
+  "name": "Right latissimus dorsi",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Laid from its published attachments onto these bones; at about 9 mm it is thinner than measured in living people, and its slips from the lowest ribs are left out.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "About 13 mm at rest in 44 healthy adults",
+    "source": "latissimus-ultrasound-2019"
+   },
+   {
+    "label": "Tendon",
+    "value": "About 48 mm wide and 56 mm long at the humerus",
+    "source": "latissimus-tendon-2026"
+   },
+   {
+    "label": "What it does",
+    "value": "Draws the arm to the body, back and inwards; with the hands fixed overhead it lifts the trunk, as in a chin-up",
+    "source": "statpearls-latissimus"
+   }
+  ],
+  "sources": [
+   "latissimus-ultrasound-2019",
+   "latissimus-tendon-2026",
+   "statpearls-latissimus",
+   "bodyparts3d",
+   "gray-1918",
+   "latissimus-fascicles-1998"
+  ]
+ },
+ {
+  "id": "left-external-oblique",
+  "name": "Left external oblique",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "The body's own sculpted shape, cut along the linea semilunaris; its bundles were made slightly deeper, its inner face, slips and free borders were redrawn, and at 3.5 to 4 mm at the side it is thinner than measured.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "On average 5.4 mm in 75 men",
+    "source": "belly-wall-ultrasound-2016"
+   },
+   {
+    "label": "Origin",
+    "value": "Eight fleshy slips from the lower eight ribs",
+    "source": "gray-1918"
+   },
+   {
+    "label": "What it does",
+    "value": "Together with the internal oblique it bends the spine sideways and turns it",
+    "source": "statpearls-belly-wall"
+   }
+  ],
+  "sources": [
+   "belly-wall-ultrasound-2016",
+   "gray-1918",
+   "statpearls-belly-wall",
+   "bodyparts3d",
+   "statpearls-semilunar-line"
+  ]
+ },
+ {
+  "id": "right-external-oblique",
+  "name": "Right external oblique",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "The body's own sculpted shape, cut along the linea semilunaris; its bundles were made slightly deeper, its inner face, slips and free borders were redrawn, and at 3.5 to 4 mm at the side it is thinner than measured.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "On average 5.7 mm in 75 men",
+    "source": "belly-wall-ultrasound-2016"
+   },
+   {
+    "label": "Origin",
+    "value": "Eight fleshy slips from the lower eight ribs",
+    "source": "gray-1918"
+   },
+   {
+    "label": "What it does",
+    "value": "Together with the internal oblique it bends the spine sideways and turns it",
+    "source": "statpearls-belly-wall"
+   }
+  ],
+  "sources": [
+   "belly-wall-ultrasound-2016",
+   "gray-1918",
+   "statpearls-belly-wall",
+   "bodyparts3d",
+   "statpearls-semilunar-line"
+  ]
+ },
+ {
+  "id": "left-rectus-abdominis",
+  "name": "Left rectus abdominis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its front keeps the bellies and furrows sculpted in the original body; its thickness, back and ends are modeled from descriptions. The bands are shown on the front only, and the sheath is left out.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "On average 10.4 mm in 75 men",
+    "source": "belly-wall-ultrasound-2016"
+   },
+   {
+    "label": "Bands",
+    "value": "Thirty of 32 bodies had three pairs of tendinous bands across the muscle; the other two had four",
+    "source": "rectus-bands-2018"
+   },
+   {
+    "label": "How deep the bands go",
+    "value": "Only 18% of them run through the whole thickness",
+    "source": "rectus-bands-2018"
+   }
+  ],
+  "sources": [
+   "belly-wall-ultrasound-2016",
+   "rectus-bands-2018",
+   "bodyparts3d",
+   "gray-1918",
+   "statpearls-semilunar-line",
+   "statpearls-rectus-sheath",
+   "belly-wall-ct-2020",
+   "rectus-bands-2015",
+   "rectus-bands-review-2018"
+  ]
+ },
+ {
+  "id": "right-rectus-abdominis",
+  "name": "Right rectus abdominis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its front keeps the bellies and furrows sculpted in the original body; its thickness, back and ends are modeled from descriptions. The bands are shown on the front only, and the sheath is left out.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "On average 10.3 mm in 75 men",
+    "source": "belly-wall-ultrasound-2016"
+   },
+   {
+    "label": "Bands",
+    "value": "Thirty of 32 bodies had three pairs of tendinous bands across the muscle; the other two had four",
+    "source": "rectus-bands-2018"
+   },
+   {
+    "label": "How deep the bands go",
+    "value": "Only 18% of them run through the whole thickness",
+    "source": "rectus-bands-2018"
+   }
+  ],
+  "sources": [
+   "belly-wall-ultrasound-2016",
+   "rectus-bands-2018",
+   "bodyparts3d",
+   "gray-1918",
+   "statpearls-semilunar-line",
+   "statpearls-rectus-sheath",
+   "belly-wall-ct-2020",
+   "rectus-bands-2015",
+   "rectus-bands-review-2018"
+  ]
+ },
+ {
+  "id": "left-internal-oblique",
+  "name": "Left internal oblique",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "A sheet at the published attachments: about 7 mm thick at the flank, a little less than measured, but only 3 to 4 mm further forward, where the intestine of the original body lies against the wall and still overlaps it by up to 4 mm.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "On average 8.5 mm in 75 men",
+    "source": "belly-wall-ultrasound-2016"
+   },
+   {
+    "label": "Fiber direction",
+    "value": "Up and towards the middle, at right angles to the external oblique",
+    "source": "statpearls-belly-wall"
+   }
+  ],
+  "sources": [
+   "belly-wall-ultrasound-2016",
+   "statpearls-belly-wall",
+   "bodyparts3d",
+   "gray-1918",
+   "statpearls-rectus-sheath",
+   "statpearls-conjoint-tendon",
+   "belly-wall-fibres-2005",
+   "back-fascia-2026"
+  ]
+ },
+ {
+  "id": "right-internal-oblique",
+  "name": "Right internal oblique",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "A sheet at the published attachments: about 7 mm thick at the flank, a little less than measured, but only 3 to 4 mm further forward, where the intestine of the original body lies against the wall and still overlaps it by up to 4 mm.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "On average 8.9 mm in 75 men",
+    "source": "belly-wall-ultrasound-2016"
+   },
+   {
+    "label": "Fiber direction",
+    "value": "Up and towards the middle, at right angles to the external oblique",
+    "source": "statpearls-belly-wall"
+   }
+  ],
+  "sources": [
+   "belly-wall-ultrasound-2016",
+   "statpearls-belly-wall",
+   "bodyparts3d",
+   "gray-1918",
+   "statpearls-rectus-sheath",
+   "statpearls-conjoint-tendon",
+   "belly-wall-fibres-2005",
+   "back-fascia-2026"
+  ]
+ },
+ {
+  "id": "left-transversus-abdominis",
+  "name": "Left transversus abdominis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "A sheet at the published attachments, thinner than measured: about 3 mm at the flank and 1 mm further forward, where it overlaps the colon and loops of small intestine by up to 5.5 mm, because they lie against the abdominal wall in the original body.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "On average 3.8 mm in 75 men",
+    "source": "belly-wall-ultrasound-2016"
+   },
+   {
+    "label": "Fiber direction",
+    "value": "Straight across the abdomen",
+    "source": "statpearls-belly-wall"
+   },
+   {
+    "label": "Place",
+    "value": "The innermost of the three flat abdominal muscles",
+    "source": "gray-1918"
+   }
+  ],
+  "sources": [
+   "belly-wall-ultrasound-2016",
+   "statpearls-belly-wall",
+   "gray-1918",
+   "bodyparts3d",
+   "statpearls-rectus-sheath",
+   "statpearls-conjoint-tendon",
+   "belly-wall-fibres-2005"
+  ]
+ },
+ {
+  "id": "right-transversus-abdominis",
+  "name": "Right transversus abdominis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "A sheet at the published attachments, thinner than measured: about 3 mm at the flank and 1 mm further forward, where it overlaps the colon and loops of small intestine by up to 5.5 mm, because they lie against the abdominal wall in the original body.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "On average 4.5 mm in 75 men",
+    "source": "belly-wall-ultrasound-2016"
+   },
+   {
+    "label": "Fiber direction",
+    "value": "Straight across the abdomen",
+    "source": "statpearls-belly-wall"
+   },
+   {
+    "label": "Place",
+    "value": "The innermost of the three flat abdominal muscles",
+    "source": "gray-1918"
+   }
+  ],
+  "sources": [
+   "belly-wall-ultrasound-2016",
+   "statpearls-belly-wall",
+   "gray-1918",
+   "bodyparts3d",
+   "statpearls-rectus-sheath",
+   "statpearls-conjoint-tendon",
+   "belly-wall-fibres-2005"
+  ]
+ },
+ {
+  "id": "left-quadratus-lumborum",
+  "name": "Left quadratus lumborum",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its course and its slips to the spine come from descriptions, and its size follows a published volume; the exact shape in between is a judgment.",
+  "facts": [
+   {
+    "label": "Volume",
+    "value": "About 33 cm³ a side on average (65 cm³ for both) in 410 patients with osteoporosis",
+    "source": "back-muscles-3d-2026"
+   },
+   {
+    "label": "Fiber length",
+    "value": "On average 8.5 cm in the upper part and 5.6 cm in the lower part, in five bodies",
+    "source": "trunk-fibre-lengths-2001"
+   },
+   {
+    "label": "Where it pulls",
+    "value": "About half of its bundles act on the twelfth rib, the rest on the lumbar spine",
+    "source": "quadratus-bundles-2008"
+   }
+  ],
+  "sources": [
+   "back-muscles-3d-2026",
+   "trunk-fibre-lengths-2001",
+   "quadratus-bundles-2008",
+   "bodyparts3d",
+   "gray-1918",
+   "statpearls-quadratus"
+  ]
+ },
+ {
+  "id": "right-quadratus-lumborum",
+  "name": "Right quadratus lumborum",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its course and its slips to the spine come from descriptions, and its size follows a published volume; the exact shape in between is a judgment.",
+  "facts": [
+   {
+    "label": "Volume",
+    "value": "About 33 cm³ a side on average (65 cm³ for both) in 410 patients with osteoporosis",
+    "source": "back-muscles-3d-2026"
+   },
+   {
+    "label": "Fiber length",
+    "value": "On average 8.5 cm in the upper part and 5.6 cm in the lower part, in five bodies",
+    "source": "trunk-fibre-lengths-2001"
+   },
+   {
+    "label": "Where it pulls",
+    "value": "About half of its bundles act on the twelfth rib, the rest on the lumbar spine",
+    "source": "quadratus-bundles-2008"
+   }
+  ],
+  "sources": [
+   "back-muscles-3d-2026",
+   "trunk-fibre-lengths-2001",
+   "quadratus-bundles-2008",
+   "bodyparts3d",
+   "gray-1918",
+   "statpearls-quadratus"
+  ]
+ },
+ {
+  "id": "left-masseter",
+  "name": "Left masseter",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Laid from its published attachments onto this skull. Its volume (18 cm³) fits the published averages, but at up to 17 mm it is thicker than a relaxed muscle in the studies.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "On average 9.7 mm relaxed and 15.1 mm clenched in 20 young men",
+    "source": "masseter-ultrasound-1991"
+   },
+   {
+    "label": "What it does",
+    "value": "Lifts the mandible with force and closes the mouth",
+    "source": "statpearls-masseter"
+   }
+  ],
+  "sources": [
+   "masseter-ultrasound-1991",
+   "statpearls-masseter",
+   "bodyparts3d",
+   "gray-1918",
+   "masseter-ultrasound-2001",
+   "chewing-muscles-ct-2026",
+   "chewing-muscles-mri-2009"
+  ]
+ },
+ {
+  "id": "right-masseter",
+  "name": "Right masseter",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Laid from its published attachments onto this skull. Its volume (18 cm³) fits the published averages, but at up to 17 mm it is thicker than a relaxed muscle in the studies.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "On average 9.7 mm relaxed and 15.1 mm clenched in 20 young men",
+    "source": "masseter-ultrasound-1991"
+   },
+   {
+    "label": "What it does",
+    "value": "Lifts the mandible with force and closes the mouth",
+    "source": "statpearls-masseter"
+   }
+  ],
+  "sources": [
+   "masseter-ultrasound-1991",
+   "statpearls-masseter",
+   "bodyparts3d",
+   "gray-1918",
+   "masseter-ultrasound-2001",
+   "chewing-muscles-ct-2026",
+   "chewing-muscles-mri-2009"
+  ]
+ },
+ {
+  "id": "left-temporalis",
+  "name": "Left temporalis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "It fills the space between this skull and its skin, about 19 to 20 cm³: thick in front and only 1 to 2 mm at the back, where skin and ear leave no more room. The upper edge was placed on the temporal line by eye, and the fascia over it is left out.",
+  "facts": [
+   {
+    "label": "Volume",
+    "value": "Shrank from about 20 to 16 cm³ within ten years in 93 healthy adults",
+    "source": "chewing-muscles-ct-2026"
+   },
+   {
+    "label": "Course",
+    "value": "Its tendon passes under the zygomatic arch to the front spur of the mandible, the coronoid process",
+    "source": "gray-1918"
+   },
+   {
+    "label": "What it does",
+    "value": "Lifts the mandible together with masseter and medial pterygoid",
+    "source": "statpearls-medial-pterygoid"
+   }
+  ],
+  "sources": [
+   "chewing-muscles-ct-2026",
+   "gray-1918",
+   "statpearls-medial-pterygoid",
+   "bodyparts3d"
+  ]
+ },
+ {
+  "id": "right-temporalis",
+  "name": "Right temporalis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "It fills the space between this skull and its skin, about 19 to 20 cm³: thick in front and only 1 to 2 mm at the back, where skin and ear leave no more room. The upper edge was placed on the temporal line by eye, and the fascia over it is left out.",
+  "facts": [
+   {
+    "label": "Volume",
+    "value": "Shrank from about 20 to 16 cm³ within ten years in 93 healthy adults",
+    "source": "chewing-muscles-ct-2026"
+   },
+   {
+    "label": "Course",
+    "value": "Its tendon passes under the zygomatic arch to the front spur of the mandible, the coronoid process",
+    "source": "gray-1918"
+   },
+   {
+    "label": "What it does",
+    "value": "Lifts the mandible together with masseter and medial pterygoid",
+    "source": "statpearls-medial-pterygoid"
+   }
+  ],
+  "sources": [
+   "chewing-muscles-ct-2026",
+   "gray-1918",
+   "statpearls-medial-pterygoid",
+   "bodyparts3d"
+  ]
+ },
+ {
+  "id": "left-lateral-pterygoid",
+  "name": "Left lateral pterygoid",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its two heads are one piece with a furrow between them, at about 40% of the published volume, which is the space the original shapes leave.",
+  "facts": [
+   {
+    "label": "What it does",
+    "value": "The only one of the four muscles of mastication that helps to open the mouth",
+    "source": "statpearls-lateral-pterygoid"
+   },
+   {
+    "label": "Two heads",
+    "value": "The lower is about three times the size of the upper",
+    "source": "statpearls-lateral-pterygoid"
+   },
+   {
+    "label": "Volume",
+    "value": "On average 9.5 cm³ in 12 young adults",
+    "source": "chewing-muscles-mri-2009"
+   }
+  ],
+  "sources": [
+   "statpearls-lateral-pterygoid",
+   "chewing-muscles-mri-2009",
+   "bodyparts3d",
+   "gray-1918"
+  ]
+ },
+ {
+  "id": "right-lateral-pterygoid",
+  "name": "Right lateral pterygoid",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its two heads are one piece with a furrow between them, at about 40% of the published volume, which is the space the original shapes leave.",
+  "facts": [
+   {
+    "label": "What it does",
+    "value": "The only one of the four muscles of mastication that helps to open the mouth",
+    "source": "statpearls-lateral-pterygoid"
+   },
+   {
+    "label": "Two heads",
+    "value": "The lower is about three times the size of the upper",
+    "source": "statpearls-lateral-pterygoid"
+   },
+   {
+    "label": "Volume",
+    "value": "On average 10.2 cm³ in 12 young adults",
+    "source": "chewing-muscles-mri-2009"
+   }
+  ],
+  "sources": [
+   "statpearls-lateral-pterygoid",
+   "chewing-muscles-mri-2009",
+   "bodyparts3d",
+   "gray-1918"
+  ]
+ },
+ {
+  "id": "left-medial-pterygoid",
+  "name": "Left medial pterygoid",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Drawn at little more than half of the published volume, because the pharyngeal muscles and the mandible of the original body leave it only a narrow gap.",
+  "facts": [
+   {
+    "label": "What it does",
+    "value": "Lifts the mandible together with masseter and temporalis",
+    "source": "statpearls-medial-pterygoid"
+   },
+   {
+    "label": "Volume",
+    "value": "On average 8.7 cm³ in 12 young adults",
+    "source": "chewing-muscles-mri-2009"
+   }
+  ],
+  "sources": [
+   "statpearls-medial-pterygoid",
+   "chewing-muscles-mri-2009",
+   "bodyparts3d",
+   "gray-1918"
+  ]
+ },
+ {
+  "id": "right-medial-pterygoid",
+  "name": "Right medial pterygoid",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Drawn at little more than half of the published volume, because the pharyngeal muscles and the mandible of the original body leave it only a narrow gap.",
+  "facts": [
+   {
+    "label": "What it does",
+    "value": "Lifts the mandible together with masseter and temporalis",
+    "source": "statpearls-medial-pterygoid"
+   },
+   {
+    "label": "Volume",
+    "value": "On average 8.9 cm³ in 12 young adults",
+    "source": "chewing-muscles-mri-2009"
+   }
+  ],
+  "sources": [
+   "statpearls-medial-pterygoid",
+   "chewing-muscles-mri-2009",
+   "bodyparts3d",
+   "gray-1918"
+  ]
+ },
+ {
+  "id": "epicranial-aponeurosis",
+  "name": "Epicranial aponeurosis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its edges over the temples and its even thickness of 0.8 mm are a judgment, as no measurements were found.",
+  "facts": [
+   {
+    "label": "Place",
+    "value": "The third of the scalp's five layers",
+    "source": "statpearls-scalp"
+   },
+   {
+    "label": "What it does",
+    "value": "Joins the frontal and occipital bellies over the top of the head",
+    "source": "statpearls-scalp"
+   }
+  ],
+  "sources": [
+   "statpearls-scalp",
+   "bodyparts3d",
+   "gray-1918",
+   "statpearls-nuchal-lines"
+  ]
+ },
+ {
+  "id": "left-frontal-belly-of-occipitofrontalis",
+  "name": "Left frontal belly of occipitofrontalis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Drawn about 0.6 mm thick, more than was measured, so that it can be seen; its outline comes from descriptions.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "On average 0.35 mm in men and 0.25 mm in women",
+    "source": "forehead-ultrasound-2025"
+   },
+   {
+    "label": "Attachment",
+    "value": "None to bone: it blends with the muscles round the eyes and the nose",
+    "source": "gray-1918"
+   }
+  ],
+  "sources": [
+   "forehead-ultrasound-2025",
+   "gray-1918",
+   "bodyparts3d",
+   "statpearls-scalp"
+  ]
+ },
+ {
+  "id": "right-frontal-belly-of-occipitofrontalis",
+  "name": "Right frontal belly of occipitofrontalis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Drawn about 0.6 mm thick, more than was measured, so that it can be seen; its outline comes from descriptions.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "On average 0.35 mm in men and 0.25 mm in women",
+    "source": "forehead-ultrasound-2025"
+   },
+   {
+    "label": "Attachment",
+    "value": "None to bone: it blends with the muscles round the eyes and the nose",
+    "source": "gray-1918"
+   }
+  ],
+  "sources": [
+   "forehead-ultrasound-2025",
+   "gray-1918",
+   "bodyparts3d",
+   "statpearls-scalp"
+  ]
+ },
+ {
+  "id": "left-occipital-belly-of-occipitofrontalis",
+  "name": "Left occipital belly of occipitofrontalis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its size and place follow published averages; its thickness of about 1 mm is a judgment, as no measurement was found.",
+  "facts": [
+   {
+    "label": "Size",
+    "value": "About 61 mm wide and 32 mm high, and mostly not alike on the two sides",
+    "source": "occipital-belly-2015"
+   },
+   {
+    "label": "Nerve",
+    "value": "The posterior auricular nerve, first branch of the facial nerve outside the skull",
+    "source": "occipital-belly-2015"
+   }
+  ],
+  "sources": [
+   "occipital-belly-2015",
+   "bodyparts3d",
+   "gray-1918",
+   "statpearls-scalp",
+   "statpearls-nuchal-lines"
+  ]
+ },
+ {
+  "id": "right-occipital-belly-of-occipitofrontalis",
+  "name": "Right occipital belly of occipitofrontalis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its size and place follow published averages; its thickness of about 1 mm is a judgment, as no measurement was found.",
+  "facts": [
+   {
+    "label": "Size",
+    "value": "About 61 mm wide and 32 mm high, and mostly not alike on the two sides",
+    "source": "occipital-belly-2015"
+   },
+   {
+    "label": "Nerve",
+    "value": "The posterior auricular nerve, first branch of the facial nerve outside the skull",
+    "source": "occipital-belly-2015"
+   }
+  ],
+  "sources": [
+   "occipital-belly-2015",
+   "bodyparts3d",
+   "gray-1918",
+   "statpearls-scalp",
+   "statpearls-nuchal-lines"
+  ]
+ },
+ {
+  "id": "left-orbicularis-oculi",
+  "name": "Left orbicularis oculi",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Seated between this skull and its skin; over the lids it ends about 2 mm short of their edges, and at about 1.1 mm it is thinner than measured round the eye.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "About 1.6 mm round the eye in 52 adults",
+    "source": "eye-ring-ultrasound-2025"
+   },
+   {
+    "label": "In the upper lid",
+    "value": "About 0.7 mm in 16 people",
+    "source": "upper-lid-ultrasound-2007"
+   },
+   {
+    "label": "What it does",
+    "value": "Closes the eyelids and helps the tears to drain",
+    "source": "statpearls-orbicularis-oculi"
+   }
+  ],
+  "sources": [
+   "eye-ring-ultrasound-2025",
+   "upper-lid-ultrasound-2007",
+   "statpearls-orbicularis-oculi",
+   "bodyparts3d",
+   "gray-1918",
+   "eye-ring-side-2022",
+   "eye-ring-origin-2015"
+  ]
+ },
+ {
+  "id": "right-orbicularis-oculi",
+  "name": "Right orbicularis oculi",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Seated between this skull and its skin; over the lids it ends about 2 mm short of their edges, and at about 1.1 mm it is thinner than measured round the eye.",
+  "facts": [
+   {
+    "label": "Thickness",
+    "value": "About 1.6 mm round the eye in 52 adults",
+    "source": "eye-ring-ultrasound-2025"
+   },
+   {
+    "label": "In the upper lid",
+    "value": "About 0.7 mm in 16 people",
+    "source": "upper-lid-ultrasound-2007"
+   },
+   {
+    "label": "What it does",
+    "value": "Closes the eyelids and helps the tears to drain",
+    "source": "statpearls-orbicularis-oculi"
+   }
+  ],
+  "sources": [
+   "eye-ring-ultrasound-2025",
+   "upper-lid-ultrasound-2007",
+   "statpearls-orbicularis-oculi",
+   "bodyparts3d",
+   "gray-1918",
+   "eye-ring-side-2022",
+   "eye-ring-origin-2015"
+  ]
+ },
+ {
+  "id": "orbicularis-oris",
+  "name": "Orbicularis oris",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Drawn as one even ring that closes to a slit of about 2 mm along the line between the lips; its layers, and the fibers it shares with the muscles that run into it, are not shown.",
+  "facts": [
+   {
+    "label": "Make-up",
+    "value": "Not a simple ring: many of its fibers come in from the other muscles of the face",
+    "source": "gray-1918"
+   },
+   {
+    "label": "Thickness",
+    "value": "In the middle of the upper lip at least 2.9 mm for the outer layer and 1.1 mm for the deep one",
+    "source": "upper-lip-ultrasound-2015"
+   },
+   {
+    "label": "What it does",
+    "value": "Its deep fibers draw the mouth shut",
+    "source": "statpearls-orbicularis-oris"
+   }
+  ],
+  "sources": [
+   "gray-1918",
+   "upper-lip-ultrasound-2015",
+   "statpearls-orbicularis-oris",
+   "bodyparts3d",
+   "face-muscle-imaging-2026",
+   "mouth-corner-layers-2024",
+   "lip-margin-2007"
+  ]
+ },
+ {
+  "id": "left-buccinator",
+  "name": "Left buccinator",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Laid between this body's gingiva, jaws and mouth; its thickness of about 1.5 mm is a judgment, as no measurement was found.",
+  "facts": [
+   {
+    "label": "What it does",
+    "value": "Presses the cheeks against the teeth, so that food stays between them",
+    "source": "gray-1918"
+   },
+   {
+    "label": "Name",
+    "value": "Also called the trumpeter's muscle, because it blows air out through the lips",
+    "source": "statpearls-buccinator"
+   },
+   {
+    "label": "Opening",
+    "value": "The duct of the parotid gland passes through it",
+    "source": "statpearls-buccinator"
+   }
+  ],
+  "sources": [
+   "gray-1918",
+   "statpearls-buccinator",
+   "bodyparts3d"
+  ]
+ },
+ {
+  "id": "right-buccinator",
+  "name": "Right buccinator",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Laid between this body's gingiva, jaws and mouth; its thickness of about 1.5 mm is a judgment, as no measurement was found.",
+  "facts": [
+   {
+    "label": "What it does",
+    "value": "Presses the cheeks against the teeth, so that food stays between them",
+    "source": "gray-1918"
+   },
+   {
+    "label": "Name",
+    "value": "Also called the trumpeter's muscle, because it blows air out through the lips",
+    "source": "statpearls-buccinator"
+   },
+   {
+    "label": "Opening",
+    "value": "The duct of the parotid gland passes through it",
+    "source": "statpearls-buccinator"
+   }
+  ],
+  "sources": [
+   "gray-1918",
+   "statpearls-buccinator",
+   "bodyparts3d"
+  ]
+ },
+ {
+  "id": "left-levator-labii-superioris",
+  "name": "Left levator labii superioris",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its ends were placed on this face, which makes it longer (40 mm) than the published average and wider at its origin.",
+  "facts": [
+   {
+    "label": "Size",
+    "value": "On average 25 mm long, 16 mm wide at its origin and 3.6 mm thick in 20 half faces",
+    "source": "levator-labii-1997"
+   },
+   {
+    "label": "What it does",
+    "value": "Lifts the upper lip and turns it outwards, above all in a smile",
+    "source": "statpearls-levator-labii"
+   }
+  ],
+  "sources": [
+   "levator-labii-1997",
+   "statpearls-levator-labii",
+   "bodyparts3d",
+   "gray-1918",
+   "mouth-corner-layers-2024"
+  ]
+ },
+ {
+  "id": "right-levator-labii-superioris",
+  "name": "Right levator labii superioris",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its ends were placed on this face, which makes it longer (40 mm) than the published average and wider at its origin.",
+  "facts": [
+   {
+    "label": "Size",
+    "value": "On average 25 mm long, 16 mm wide at its origin and 3.6 mm thick in 20 half faces",
+    "source": "levator-labii-1997"
+   },
+   {
+    "label": "What it does",
+    "value": "Lifts the upper lip and turns it outwards, above all in a smile",
+    "source": "statpearls-levator-labii"
+   }
+  ],
+  "sources": [
+   "levator-labii-1997",
+   "statpearls-levator-labii",
+   "bodyparts3d",
+   "gray-1918",
+   "mouth-corner-layers-2024"
+  ]
+ },
+ {
+  "id": "left-zygomaticus-minor",
+  "name": "Left zygomaticus minor",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its course comes from descriptions; its width and thickness are a judgment.",
+  "facts": [
+   {
+    "label": "Not everyone has it",
+    "value": "Missing or hardly developed in 9% of 54 half faces",
+    "source": "zygomaticus-minor-2014"
+   },
+   {
+    "label": "Where it ends",
+    "value": "In the upper lip, and in 28% also at the side of the nose",
+    "source": "zygomaticus-minor-2014"
+   }
+  ],
+  "sources": [
+   "zygomaticus-minor-2014",
+   "bodyparts3d",
+   "gray-1918",
+   "statpearls-face"
+  ]
+ },
+ {
+  "id": "right-zygomaticus-minor",
+  "name": "Right zygomaticus minor",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its course comes from descriptions; its width and thickness are a judgment.",
+  "facts": [
+   {
+    "label": "Not everyone has it",
+    "value": "Missing or hardly developed in 9% of 54 half faces",
+    "source": "zygomaticus-minor-2014"
+   },
+   {
+    "label": "Where it ends",
+    "value": "In the upper lip, and in 28% also at the side of the nose",
+    "source": "zygomaticus-minor-2014"
+   }
+  ],
+  "sources": [
+   "zygomaticus-minor-2014",
+   "bodyparts3d",
+   "gray-1918",
+   "statpearls-face"
+  ]
+ },
+ {
+  "id": "left-zygomaticus-major",
+  "name": "Left zygomaticus major",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its ends were placed on this face, which makes it longer (50 mm) than the published average; its origin sits a few millimeters higher than published.",
+  "facts": [
+   {
+    "label": "Size",
+    "value": "On average 42 mm long, 6 mm wide at the zygomatic bone and 4 mm at the mouth in 75 older patients",
+    "source": "zygomaticus-major-ct-2026"
+   },
+   {
+    "label": "What it does",
+    "value": "Draws the corner of the mouth up and outwards in a smile",
+    "source": "statpearls-face"
+   }
+  ],
+  "sources": [
+   "zygomaticus-major-ct-2026",
+   "statpearls-face",
+   "bodyparts3d",
+   "gray-1918",
+   "zygomaticus-origin-2005",
+   "face-muscle-imaging-2026"
+  ]
+ },
+ {
+  "id": "right-zygomaticus-major",
+  "name": "Right zygomaticus major",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its ends were placed on this face, which makes it longer (50 mm) than the published average; its origin sits a few millimeters higher than published.",
+  "facts": [
+   {
+    "label": "Size",
+    "value": "On average 42 mm long, 6 mm wide at the zygomatic bone and 4 mm at the mouth in 75 older patients",
+    "source": "zygomaticus-major-ct-2026"
+   },
+   {
+    "label": "What it does",
+    "value": "Draws the corner of the mouth up and outwards in a smile",
+    "source": "statpearls-face"
+   }
+  ],
+  "sources": [
+   "zygomaticus-major-ct-2026",
+   "statpearls-face",
+   "bodyparts3d",
+   "gray-1918",
+   "zygomaticus-origin-2005",
+   "face-muscle-imaging-2026"
+  ]
+ },
+ {
+  "id": "left-depressor-anguli-oris",
+  "name": "Left depressor anguli oris",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its origin is drawn 35 mm wide, a little narrower than measured, and passes through the upper edge of this body's platysma, with which it blends in life.",
+  "facts": [
+   {
+    "label": "Origin",
+    "value": "About 39 mm wide along the mandible, beginning 17 mm from the middle",
+    "source": "depressor-anguli-2021"
+   },
+   {
+    "label": "Where it ends",
+    "value": "In a knot of muscle about 10 mm outside and 10 mm below the corner of the mouth",
+    "source": "depressor-anguli-2021"
+   }
+  ],
+  "sources": [
+   "depressor-anguli-2021",
+   "bodyparts3d",
+   "gray-1918",
+   "mouth-corner-knot-2014",
+   "mouth-corner-layers-2024",
+   "depressor-anguli-ultrasound-2024"
+  ]
+ },
+ {
+  "id": "right-depressor-anguli-oris",
+  "name": "Right depressor anguli oris",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "Its origin is drawn 35 mm wide, a little narrower than measured, and passes through the upper edge of this body's platysma, with which it blends in life.",
+  "facts": [
+   {
+    "label": "Origin",
+    "value": "About 39 mm wide along the mandible, beginning 17 mm from the middle",
+    "source": "depressor-anguli-2021"
+   },
+   {
+    "label": "Where it ends",
+    "value": "In a knot of muscle about 10 mm outside and 10 mm below the corner of the mouth",
+    "source": "depressor-anguli-2021"
+   }
+  ],
+  "sources": [
+   "depressor-anguli-2021",
+   "bodyparts3d",
+   "gray-1918",
+   "mouth-corner-knot-2014",
+   "mouth-corner-layers-2024",
+   "depressor-anguli-ultrasound-2024"
+  ]
+ },
+ {
+  "id": "left-mentalis",
+  "name": "Left mentalis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "It stops about 7 mm short of the skin, because the fine slips that cross the fat of the chin are not drawn.",
+  "facts": [
+   {
+    "label": "Size",
+    "value": "On average 18 mm long, 11 mm wide and 4 mm thick",
+    "source": "mentalis-2021"
+   },
+   {
+    "label": "One muscle or two",
+    "value": "The two sides were separate in 39% and merged in 48% of 44 half faces",
+    "source": "mentalis-2021"
+   }
+  ],
+  "sources": [
+   "mentalis-2021",
+   "bodyparts3d",
+   "gray-1918",
+   "mentalis-review-2023"
+  ]
+ },
+ {
+  "id": "right-mentalis",
+  "name": "Right mentalis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "It stops about 7 mm short of the skin, because the fine slips that cross the fat of the chin are not drawn.",
+  "facts": [
+   {
+    "label": "Size",
+    "value": "On average 18 mm long, 11 mm wide and 4 mm thick",
+    "source": "mentalis-2021"
+   },
+   {
+    "label": "One muscle or two",
+    "value": "The two sides were separate in 39% and merged in 48% of 44 half faces",
+    "source": "mentalis-2021"
+   }
+  ],
+  "sources": [
+   "mentalis-2021",
+   "bodyparts3d",
+   "gray-1918",
+   "mentalis-review-2023"
+  ]
+ }
+]

@@ -1,0 +1,708 @@
+{
+ "parts": {
+  "cochlea": {
+   "triangles": 5890,
+   "min_mm": [
+    -2.8,
+    -5.6,
+    -5.3
+   ],
+   "max_mm": [
+    3.0,
+    1.6,
+    2.6
+   ],
+   "size_mm": [
+    5.8,
+    7.2,
+    7.9
+   ],
+   "length_mm": 8.0
+  },
+  "vestibule": {
+   "triangles": 4647,
+   "min_mm": [
+    -4.8,
+    -1.6,
+    -3.1
+   ],
+   "max_mm": [
+    0.5,
+    5.6,
+    4.6
+   ],
+   "size_mm": [
+    5.3,
+    7.2,
+    7.7
+   ],
+   "length_mm": 8.0
+  },
+  "semicircular-canals": {
+   "triangles": 11549,
+   "min_mm": [
+    -8.2,
+    -0.8,
+    -3.3
+   ],
+   "max_mm": [
+    1.1,
+    10.7,
+    9.5
+   ],
+   "size_mm": [
+    9.3,
+    11.5,
+    12.8
+   ],
+   "length_mm": 12.9
+  },
+  "cochlea-front": {
+   "triangles": 3411,
+   "min_mm": [
+    0.4,
+    -5.9,
+    -5.2
+   ],
+   "max_mm": [
+    5.6,
+    -1.0,
+    2.7
+   ],
+   "size_mm": [
+    5.2,
+    4.9,
+    7.9
+   ],
+   "length_mm": 7.9
+  },
+  "vestibule-front": {
+   "triangles": 6040,
+   "min_mm": [
+    -3.6,
+    -1.5,
+    -2.8
+   ],
+   "max_mm": [
+    1.3,
+    4.8,
+    4.9
+   ],
+   "size_mm": [
+    4.9,
+    6.3,
+    7.7
+   ],
+   "length_mm": 7.8
+  },
+  "semicircular-canals-front": {
+   "triangles": 11920,
+   "min_mm": [
+    -8.0,
+    -1.0,
+    -3.2
+   ],
+   "max_mm": [
+    1.6,
+    10.5,
+    9.5
+   ],
+   "size_mm": [
+    9.6,
+    11.5,
+    12.7
+   ],
+   "length_mm": 12.8
+  },
+  "cochlear-ducts": {
+   "triangles": 5053,
+   "min_mm": [
+    -2.4,
+    -5.3,
+    -4.9
+   ],
+   "max_mm": [
+    2.8,
+    1.5,
+    2.2
+   ],
+   "size_mm": [
+    5.2,
+    6.9,
+    7.1
+   ],
+   "length_mm": 7.2
+  },
+  "hearing-organ": {
+   "triangles": 1616,
+   "min_mm": [
+    -2.6,
+    -5.2,
+    -4.8
+   ],
+   "max_mm": [
+    2.3,
+    -0.0,
+    2.1
+   ],
+   "size_mm": [
+    4.9,
+    5.1,
+    6.9
+   ],
+   "length_mm": 6.8
+  },
+  "cochlear-ducts-front": {
+   "triangles": 3035,
+   "min_mm": [
+    0.6,
+    -5.5,
+    -4.8
+   ],
+   "max_mm": [
+    5.2,
+    -1.3,
+    2.3
+   ],
+   "size_mm": [
+    4.6,
+    4.3,
+    7.1
+   ],
+   "length_mm": 7.1
+  },
+  "hearing-organ-front": {
+   "triangles": 1858,
+   "min_mm": [
+    0.7,
+    -5.3,
+    -4.7
+   ],
+   "max_mm": [
+    5.0,
+    -2.1,
+    2.1
+   ],
+   "size_mm": [
+    4.3,
+    3.2,
+    6.8
+   ],
+   "length_mm": 6.5
+  },
+  "soft-canals": {
+   "triangles": 10015,
+   "min_mm": [
+    -7.1,
+    0.1,
+    -2.5
+   ],
+   "max_mm": [
+    0.8,
+    9.9,
+    8.8
+   ],
+   "size_mm": [
+    7.9,
+    9.8,
+    11.2
+   ],
+   "length_mm": 11.4
+  },
+  "utricle-saccule": {
+   "triangles": 5629,
+   "min_mm": [
+    -2.8,
+    -0.5,
+    -2.3
+   ],
+   "max_mm": [
+    0.5,
+    4.0,
+    2.9
+   ],
+   "size_mm": [
+    3.3,
+    4.5,
+    5.2
+   ],
+   "length_mm": 5.9
+  },
+  "stirrup": {
+   "triangles": 7038,
+   "min_mm": [
+    -5.1,
+    -1.1,
+    -1.2
+   ],
+   "max_mm": [
+    -1.4,
+    1.9,
+    1.0
+   ],
+   "size_mm": [
+    3.7,
+    3.0,
+    2.2
+   ],
+   "length_mm": 3.7
+  },
+  "anvil": {
+   "triangles": 7444,
+   "min_mm": [
+    -9.9,
+    -3.2,
+    -1.8
+   ],
+   "max_mm": [
+    -5.0,
+    1.1,
+    3.9
+   ],
+   "size_mm": [
+    4.9,
+    4.3,
+    5.8
+   ],
+   "length_mm": 6.7
+  },
+  "hammer": {
+   "triangles": 7388,
+   "min_mm": [
+    -8.7,
+    -4.8,
+    -4.0
+   ],
+   "max_mm": [
+    -4.6,
+    -2.2,
+    4.0
+   ],
+   "size_mm": [
+    4.1,
+    2.6,
+    8.1
+   ],
+   "length_mm": 8.6
+  },
+  "eardrum": {
+   "triangles": 6234,
+   "min_mm": [
+    -10.8,
+    -7.7,
+    -9.1
+   ],
+   "max_mm": [
+    -2.3,
+    1.7,
+    0.2
+   ],
+   "size_mm": [
+    8.5,
+    9.4,
+    9.3
+   ],
+   "length_mm": 11.9
+  },
+  "hearing-tube": {
+   "triangles": 2570,
+   "min_mm": [
+    -3.9,
+    -30.8,
+    -30.0
+   ],
+   "max_mm": [
+    22.8,
+    -4.6,
+    -0.6
+   ],
+   "size_mm": [
+    26.8,
+    26.2,
+    29.4
+   ],
+   "length_mm": 41.9
+  },
+  "tensor-tympani": {
+   "triangles": 1118,
+   "min_mm": [
+    -6.7,
+    -16.1,
+    -10.1
+   ],
+   "max_mm": [
+    9.9,
+    -3.4,
+    0.3
+   ],
+   "size_mm": [
+    16.7,
+    12.7,
+    10.4
+   ],
+   "length_mm": 22.5
+  },
+  "stapedius": {
+   "triangles": 210,
+   "min_mm": [
+    -6.4,
+    -0.0,
+    -2.4
+   ],
+   "max_mm": [
+    -4.3,
+    4.4,
+    -0.4
+   ],
+   "size_mm": [
+    2.1,
+    4.4,
+    2.0
+   ],
+   "length_mm": 4.8
+  },
+  "hearing-nerve": {
+   "triangles": 694,
+   "min_mm": [
+    1.9,
+    -2.3,
+    -1.4
+   ],
+   "max_mm": [
+    15.8,
+    2.9,
+    0.7
+   ],
+   "size_mm": [
+    13.9,
+    5.2,
+    2.1
+   ],
+   "length_mm": 14.3
+  },
+  "balance-nerve": {
+   "triangles": 2966,
+   "min_mm": [
+    -3.9,
+    -0.8,
+    -3.1
+   ],
+   "max_mm": [
+    15.8,
+    4.2,
+    3.7
+   ],
+   "size_mm": [
+    19.7,
+    5.0,
+    6.7
+   ],
+   "length_mm": 20.0
+  },
+  "facial-nerve": {
+   "triangles": 1730,
+   "min_mm": [
+    -8.4,
+    -4.5,
+    -13.7
+   ],
+   "max_mm": [
+    15.8,
+    6.0,
+    4.0
+   ],
+   "size_mm": [
+    24.2,
+    10.5,
+    17.6
+   ],
+   "length_mm": 28.8
+  },
+  "chorda-tympani": {
+   "triangles": 978,
+   "min_mm": [
+    -9.5,
+    -7.5,
+    -12.5
+   ],
+   "max_mm": [
+    -3.6,
+    5.4,
+    0.4
+   ],
+   "size_mm": [
+    5.8,
+    13.0,
+    12.8
+   ],
+   "length_mm": 16.6
+  },
+  "ear-canal": {
+   "triangles": 3843,
+   "min_mm": [
+    -26.9,
+    -0.5,
+    -11.7
+   ],
+   "max_mm": [
+    -3.9,
+    3.5,
+    4.3
+   ],
+   "size_mm": [
+    23.1,
+    4.0,
+    16.0
+   ],
+   "length_mm": 25.8
+  },
+  "ear-canal-front": {
+   "triangles": 3005,
+   "min_mm": [
+    -26.5,
+    -0.5,
+    23.1
+   ],
+   "max_mm": [
+    -2.6,
+    7.1,
+    38.9
+   ],
+   "size_mm": [
+    23.9,
+    7.7,
+    15.8
+   ],
+   "length_mm": 25.6
+  },
+  "ear-cartilage": {
+   "triangles": 6469,
+   "min_mm": [
+    -57.9,
+    -11.5,
+    -15.5
+   ],
+   "max_mm": [
+    -24.7,
+    19.4,
+    35.8
+   ],
+   "size_mm": [
+    33.2,
+    30.9,
+    51.3
+   ],
+   "length_mm": 53.4
+  },
+  "outer-ear": {
+   "triangles": 9558,
+   "min_mm": [
+    -59.2,
+    -13.8,
+    -22.9
+   ],
+   "max_mm": [
+    -26.0,
+    22.0,
+    37.7
+   ],
+   "size_mm": [
+    33.3,
+    35.8,
+    60.6
+   ],
+   "length_mm": 63.2
+  },
+  "ear-cartilage-front": {
+   "triangles": 794,
+   "min_mm": [
+    -27.5,
+    -0.5,
+    26.8
+   ],
+   "max_mm": [
+    -19.7,
+    5.9,
+    38.0
+   ],
+   "size_mm": [
+    7.8,
+    6.4,
+    11.2
+   ],
+   "length_mm": 12.4
+  },
+  "hearing-organ-slice": {
+   "triangles": 2524,
+   "min_mm": [
+    -41.6,
+    -6.0,
+    -201.9
+   ],
+   "max_mm": [
+    -6.3,
+    14.0,
+    -173.4
+   ],
+   "size_mm": [
+    35.3,
+    20.0,
+    28.5
+   ],
+   "length_mm": 36.9
+  },
+  "basilar-membrane": {
+   "triangles": 7046,
+   "min_mm": [
+    -6.6,
+    -6.0,
+    -191.0
+   ],
+   "max_mm": [
+    43.2,
+    14.1,
+    -190.0
+   ],
+   "size_mm": [
+    49.8,
+    20.1,
+    1.0
+   ],
+   "length_mm": 49.8
+  },
+  "inner-hair-cells": {
+   "triangles": 3893,
+   "min_mm": [
+    -5.8,
+    -5.5,
+    -184.4
+   ],
+   "max_mm": [
+    -0.4,
+    13.5,
+    -174.9
+   ],
+   "size_mm": [
+    5.4,
+    19.0,
+    9.5
+   ],
+   "length_mm": 19.0
+  },
+  "outer-hair-cells": {
+   "triangles": 6634,
+   "min_mm": [
+    7.4,
+    -6.3,
+    -185.5
+   ],
+   "max_mm": [
+    21.5,
+    14.3,
+    -171.0
+   ],
+   "size_mm": [
+    14.1,
+    20.5,
+    14.5
+   ],
+   "length_mm": 20.5
+  },
+  "supporting-cells": {
+   "triangles": 40238,
+   "min_mm": [
+    -17.9,
+    -6.3,
+    -190.7
+   ],
+   "max_mm": [
+    42.9,
+    14.3,
+    -167.8
+   ],
+   "size_mm": [
+    60.8,
+    20.6,
+    22.8
+   ],
+   "length_mm": 60.9
+  },
+  "hearing-fibers": {
+   "triangles": 14854,
+   "min_mm": [
+    -41.6,
+    -6.1,
+    -198.8
+   ],
+   "max_mm": [
+    20.4,
+    13.5,
+    -182.2
+   ],
+   "size_mm": [
+    62.0,
+    19.5,
+    16.6
+   ],
+   "length_mm": 64.1
+  },
+  "covering-membrane": {
+   "triangles": 692,
+   "min_mm": [
+    -28.3,
+    -5.8,
+    -174.7
+   ],
+   "max_mm": [
+    22.4,
+    13.8,
+    -167.1
+   ],
+   "size_mm": [
+    50.6,
+    19.6,
+    7.6
+   ],
+   "length_mm": 51.0
+  },
+  "temporal-bone-front": {
+   "triangles": 44832,
+   "min_mm": [
+    -26.7,
+    -0.5,
+    16.0
+   ],
+   "max_mm": [
+    14.6,
+    11.6,
+    39.8
+   ],
+   "size_mm": [
+    41.3,
+    12.1,
+    23.8
+   ],
+   "length_mm": 46.3
+  },
+  "temporal-bone": {
+   "triangles": 76291,
+   "min_mm": [
+    -29.8,
+    -0.6,
+    -12.6
+   ],
+   "max_mm": [
+    17.4,
+    21.0,
+    13.4
+   ],
+   "size_mm": [
+    47.1,
+    21.6,
+    26.0
+   ],
+   "length_mm": 51.6
+  }
+ },
+ "triangles": 329706
+}

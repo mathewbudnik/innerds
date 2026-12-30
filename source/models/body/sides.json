@@ -1,0 +1,1550 @@
+{
+ "aorta": {
+  "azimuth": -180,
+  "elevation": 0
+ },
+ "aorta-of-the-belly": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "appendix": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "atlas": {
+  "azimuth": -60,
+  "elevation": -30
+ },
+ "axis": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "azygos-veins": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "brachiocephalic-artery": {
+  "azimuth": -180,
+  "elevation": 0
+ },
+ "brain-arteries": {
+  "azimuth": 60,
+  "elevation": 30
+ },
+ "cerebellum": {
+  "azimuth": -120,
+  "elevation": -30
+ },
+ "colon-bands": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "coronary-arteries": {
+  "azimuth": 60,
+  "elevation": -30
+ },
+ "descending-colon": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "diaphragm": {
+  "azimuth": -30,
+  "elevation": 0
+ },
+ "distal-phalanx-of-left-little-toe": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "distal-phalanx-of-left-ring-finger": {
+  "azimuth": 0,
+  "elevation": 30
+ },
+ "distal-phalanx-of-left-second-toe": {
+  "azimuth": 0,
+  "elevation": -30
+ },
+ "distal-phalanx-of-left-third-toe": {
+  "azimuth": 0,
+  "elevation": -60
+ },
+ "distal-phalanx-of-right-big-toe": {
+  "azimuth": 0,
+  "elevation": -60
+ },
+ "distal-phalanx-of-right-fourth-toe": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "distal-phalanx-of-right-little-finger": {
+  "azimuth": 150,
+  "elevation": -30
+ },
+ "distal-phalanx-of-right-little-toe": {
+  "azimuth": 30,
+  "elevation": -30
+ },
+ "distal-phalanx-of-right-ring-finger": {
+  "azimuth": 0,
+  "elevation": 30
+ },
+ "distal-phalanx-of-right-second-toe": {
+  "azimuth": 0,
+  "elevation": 30
+ },
+ "duodenum": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "eighth-thoracic-vertebra": {
+  "azimuth": -120,
+  "elevation": -30
+ },
+ "eleventh-thoracic-vertebra": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "fifth-thoracic-vertebra": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "first-lumbar-vertebra": {
+  "azimuth": 60,
+  "elevation": -30
+ },
+ "fourth-cervical-vertebra": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "fourth-thoracic-vertebra": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "gallbladder": {
+  "azimuth": 30,
+  "elevation": -30
+ },
+ "hyoid-bone": {
+  "azimuth": -30,
+  "elevation": -30
+ },
+ "hypothalamus": {
+  "azimuth": 0,
+  "elevation": -30
+ },
+ "inferior-vena-cava": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "left-abducens-nerve": {
+  "azimuth": -30,
+  "elevation": -30
+ },
+ "left-abductor-hallucis": {
+  "azimuth": -30,
+  "elevation": -30
+ },
+ "left-accessory-nerve": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-achilles-tendon": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "left-acromioclavicular-ligament": {
+  "azimuth": 60,
+  "elevation": 60
+ },
+ "left-alar-ligament": {
+  "azimuth": -180,
+  "elevation": 0
+ },
+ "left-anconeus": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "left-anterior-cruciate-ligament": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "left-anterior-talofibular-ligament": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "left-anterior-tibiofibular-ligament": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "left-armpit-lymph-nodes": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-axillary-artery": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "left-biceps-femoris": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "left-brachial-artery": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "left-buccinator": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-calcaneofibular-ligament": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-calcaneus": {
+  "azimuth": -30,
+  "elevation": 0
+ },
+ "left-coracoacromial-ligament": {
+  "azimuth": 0,
+  "elevation": 30
+ },
+ "left-cuboid-bone": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-deltoid-ligament": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "left-depressor-anguli-oris": {
+  "azimuth": 0,
+  "elevation": -30
+ },
+ "left-epicranial-aponeurosis": {
+  "azimuth": 90,
+  "elevation": 30
+ },
+ "left-extensor-carpi-radialis-longus": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-extensor-carpi-ulnaris": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "left-extensor-digiti-minimi": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "left-extensor-digitorum": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "left-extensor-digitorum-brevis": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-extensor-digitorum-longus": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-extensor-hallucis-brevis": {
+  "azimuth": 60,
+  "elevation": 30
+ },
+ "left-extensor-pollicis-brevis": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "left-extensor-retinaculum": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "left-external-carotid-artery": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-external-oblique": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-eye-socket-nerves": {
+  "azimuth": -30,
+  "elevation": 0
+ },
+ "left-face-veins": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-facial-nerve": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "left-fibula": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-fibular-artery": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-fibular-collateral-ligament": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-fibularis-brevis": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "left-fibularis-longus": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-fibularis-tertius": {
+  "azimuth": 60,
+  "elevation": 30
+ },
+ "left-fifth-metatarsal-bone": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-first-metatarsal-bone": {
+  "azimuth": 30,
+  "elevation": 30
+ },
+ "left-flexor-carpi-ulnaris": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "left-flexor-hallucis-brevis": {
+  "azimuth": -120,
+  "elevation": -60
+ },
+ "left-foot-abductor-digiti-minimi": {
+  "azimuth": 30,
+  "elevation": -60
+ },
+ "left-foot-arteries": {
+  "azimuth": 90,
+  "elevation": 30
+ },
+ "left-foot-dorsal-interossei": {
+  "azimuth": 60,
+  "elevation": 60
+ },
+ "left-foot-flexor-digiti-minimi-brevis": {
+  "azimuth": -30,
+  "elevation": -60
+ },
+ "left-foot-lumbricals": {
+  "azimuth": 0,
+  "elevation": -60
+ },
+ "left-foot-opponens-digiti-minimi": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "left-foot-sesamoids": {
+  "azimuth": 0,
+  "elevation": -60
+ },
+ "left-foot-veins": {
+  "azimuth": 60,
+  "elevation": 30
+ },
+ "left-fourth-metatarsal-bone": {
+  "azimuth": 90,
+  "elevation": 30
+ },
+ "left-gastrocnemius": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "left-glenohumeral-capsule": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "left-gluteus-maximus": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "left-gluteus-medius": {
+  "azimuth": 120,
+  "elevation": 30
+ },
+ "left-greater-occipital-nerve": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-hand-dorsal-interossei": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "left-hand-veins": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "left-hip-bone": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "left-iliac-veins": {
+  "azimuth": -60,
+  "elevation": -30
+ },
+ "left-iliotibial-tract": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-infrapatellar-bursa": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "left-intermediate-cuneiform-bone": {
+  "azimuth": 0,
+  "elevation": 60
+ },
+ "left-internal-pudendal-artery": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "left-ischiofemoral-ligament": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "left-jaw-disc": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-lacrimal-bone": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-lateral-cuneiform-bone": {
+  "azimuth": 90,
+  "elevation": 30
+ },
+ "left-lateral-meniscus": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "left-latissimus-dorsi": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "left-leg-membrane": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "left-long-plantar-ligament": {
+  "azimuth": -30,
+  "elevation": -30
+ },
+ "left-lower-lobe": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-lumbar-spinal-nerves": {
+  "azimuth": 120,
+  "elevation": 30
+ },
+ "left-lung-arteries": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "left-lung-veins": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "left-masseter": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-maxilla": {
+  "azimuth": 30,
+  "elevation": 30
+ },
+ "left-medial-cuneiform-bone": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "left-neck-arteries": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "left-obturator-artery": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-obturator-membrane": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "left-occipital-belly-of-occipitofrontalis": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "left-opponens-pollicis": {
+  "azimuth": 30,
+  "elevation": 30
+ },
+ "left-parietal-bone": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-pelvic-arteries": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-phrenic-nerve": {
+  "azimuth": -30,
+  "elevation": 0
+ },
+ "left-plantar-aponeurosis": {
+  "azimuth": 0,
+  "elevation": -60
+ },
+ "left-plantar-calcaneonavicular-ligament": {
+  "azimuth": -60,
+  "elevation": -30
+ },
+ "left-popliteal-vein": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-posterior-cruciate-ligament": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "left-posterior-sacroiliac-ligament": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "left-posterior-talofibular-ligament": {
+  "azimuth": -150,
+  "elevation": 30
+ },
+ "left-posterior-tibiofibular-ligament": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "left-pudendal-nerve": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-radial-collateral-ligament": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-radial-nerve": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-renal-vein": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "left-rib-03": {
+  "azimuth": 30,
+  "elevation": 30
+ },
+ "left-rib-05": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-rib-08": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-rib-09": {
+  "azimuth": -30,
+  "elevation": 0
+ },
+ "left-rib-10": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "left-rib-11": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "left-sacrotuberous-ligament": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "left-scapula": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "left-semimembranosus": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "left-semitendinosus": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "left-small-saphenous-vein": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "left-sphenomandibular-ligament": {
+  "azimuth": -90,
+  "elevation": -30
+ },
+ "left-sternocleidomastoid": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-stylomandibular-ligament": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-subacromial-bursa": {
+  "azimuth": 30,
+  "elevation": 30
+ },
+ "left-subclavian-artery": {
+  "azimuth": -150,
+  "elevation": 30
+ },
+ "left-sublingual-gland": {
+  "azimuth": -30,
+  "elevation": -60
+ },
+ "left-submandibular-gland": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-talus": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "left-temporal-bone": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-temporalis": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-temporomandibular-ligament": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-third-metatarsal-bone": {
+  "azimuth": -90,
+  "elevation": -30
+ },
+ "left-tibial-collateral-ligament": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "left-trapezius": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "left-triceps-brachii": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-triquetral": {
+  "azimuth": 30,
+  "elevation": 30
+ },
+ "left-ulnar-artery": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "left-ulnar-collateral-ligament": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "left-vestibulocochlear-nerve": {
+  "azimuth": 120,
+  "elevation": -60
+ },
+ "left-wrist-disc": {
+  "azimuth": 150,
+  "elevation": -30
+ },
+ "ligamenta-flava": {
+  "azimuth": -150,
+  "elevation": -30
+ },
+ "mandible": {
+  "azimuth": 90,
+  "elevation": -30
+ },
+ "middle-phalanx-of-left-fourth-toe": {
+  "azimuth": -30,
+  "elevation": -30
+ },
+ "middle-phalanx-of-left-little-toe": {
+  "azimuth": 0,
+  "elevation": -60
+ },
+ "middle-phalanx-of-left-middle-finger": {
+  "azimuth": -120,
+  "elevation": -30
+ },
+ "middle-phalanx-of-left-second-toe": {
+  "azimuth": 0,
+  "elevation": 60
+ },
+ "middle-phalanx-of-left-third-toe": {
+  "azimuth": -30,
+  "elevation": -30
+ },
+ "middle-phalanx-of-right-fourth-toe": {
+  "azimuth": 0,
+  "elevation": 60
+ },
+ "middle-phalanx-of-right-index-finger": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "middle-phalanx-of-right-little-toe": {
+  "azimuth": 0,
+  "elevation": 30
+ },
+ "middle-phalanx-of-right-middle-finger": {
+  "azimuth": -150,
+  "elevation": -30
+ },
+ "middle-phalanx-of-right-second-toe": {
+  "azimuth": -60,
+  "elevation": 30
+ },
+ "middle-phalanx-of-right-third-toe": {
+  "azimuth": 30,
+  "elevation": 30
+ },
+ "navicular-bone-of-left-foot": {
+  "azimuth": 0,
+  "elevation": 30
+ },
+ "navicular-bone-of-right-foot": {
+  "azimuth": 0,
+  "elevation": 30
+ },
+ "nerves-of-the-heart": {
+  "azimuth": 0,
+  "elevation": -30
+ },
+ "ninth-thoracic-vertebra": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "nuchal-ligament": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "occipital-bone": {
+  "azimuth": -180,
+  "elevation": 0
+ },
+ "optic-nerves": {
+  "azimuth": -30,
+  "elevation": -60
+ },
+ "pancreas": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "parathyroid-glands": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "pharynx": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "pineal-gland": {
+  "azimuth": -90,
+  "elevation": 30
+ },
+ "prostate": {
+  "azimuth": 0,
+  "elevation": 30
+ },
+ "proximal-phalanx-of-left-fourth-toe": {
+  "azimuth": 0,
+  "elevation": 30
+ },
+ "proximal-phalanx-of-left-little-toe": {
+  "azimuth": -30,
+  "elevation": -30
+ },
+ "proximal-phalanx-of-left-second-toe": {
+  "azimuth": -30,
+  "elevation": 30
+ },
+ "proximal-phalanx-of-left-third-toe": {
+  "azimuth": 0,
+  "elevation": 30
+ },
+ "proximal-phalanx-of-right-big-toe": {
+  "azimuth": 30,
+  "elevation": -30
+ },
+ "proximal-phalanx-of-right-fourth-toe": {
+  "azimuth": 0,
+  "elevation": 30
+ },
+ "proximal-phalanx-of-right-little-toe": {
+  "azimuth": 0,
+  "elevation": 60
+ },
+ "proximal-phalanx-of-right-second-toe": {
+  "azimuth": 30,
+  "elevation": -60
+ },
+ "proximal-phalanx-of-right-third-toe": {
+  "azimuth": 30,
+  "elevation": -30
+ },
+ "pubic-symphysis": {
+  "azimuth": 0,
+  "elevation": -30
+ },
+ "pulmonary-trunk": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "rib-arteries": {
+  "azimuth": -150,
+  "elevation": -30
+ },
+ "right-abducens-nerve": {
+  "azimuth": 30,
+  "elevation": -30
+ },
+ "right-abductor-hallucis": {
+  "azimuth": 60,
+  "elevation": -30
+ },
+ "right-abductor-pollicis-longus": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-accessory-nerve": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "right-achilles-tendon": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "right-alar-ligament": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "right-anconeus": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "right-anterior-cruciate-ligament": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "right-anterior-talofibular-ligament": {
+  "azimuth": -30,
+  "elevation": 0
+ },
+ "right-anterior-tibiofibular-ligament": {
+  "azimuth": -30,
+  "elevation": 0
+ },
+ "right-axillary-artery": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "right-biceps-femoris": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-brachial-artery": {
+  "azimuth": -30,
+  "elevation": 0
+ },
+ "right-brachial-plexus": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "right-buccinator": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-calcaneofibular-ligament": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "right-calcaneus": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-capitate": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "right-cervical-spinal-nerves": {
+  "azimuth": -90,
+  "elevation": 30
+ },
+ "right-chest-lymph-nodes": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "right-coracoacromial-ligament": {
+  "azimuth": 0,
+  "elevation": 30
+ },
+ "right-cuboid-bone": {
+  "azimuth": -90,
+  "elevation": 30
+ },
+ "right-deltoid-ligament": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "right-epicranial-aponeurosis": {
+  "azimuth": -90,
+  "elevation": 30
+ },
+ "right-extensor-carpi-radialis-brevis": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-extensor-carpi-radialis-longus": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-extensor-carpi-ulnaris": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "right-extensor-digitorum": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "right-extensor-digitorum-brevis": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "right-extensor-digitorum-longus": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-extensor-hallucis-brevis": {
+  "azimuth": 30,
+  "elevation": 30
+ },
+ "right-extensor-pollicis-brevis": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-extensor-retinaculum": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "right-external-carotid-artery": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-eye-socket-nerves": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "right-face-veins": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-facial-nerve": {
+  "azimuth": -30,
+  "elevation": 30
+ },
+ "right-femoral-artery": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-fibula": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-fibular-artery": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-fibular-collateral-ligament": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-fibularis-brevis": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-fibularis-longus": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-fibularis-tertius": {
+  "azimuth": -60,
+  "elevation": 30
+ },
+ "right-fifth-metatarsal-bone": {
+  "azimuth": 60,
+  "elevation": -30
+ },
+ "right-first-metatarsal-bone": {
+  "azimuth": -30,
+  "elevation": 30
+ },
+ "right-flexor-carpi-ulnaris": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "right-flexor-digitorum-brevis": {
+  "azimuth": 0,
+  "elevation": -60
+ },
+ "right-flexor-hallucis-brevis": {
+  "azimuth": 120,
+  "elevation": -30
+ },
+ "right-foot-abductor-digiti-minimi": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-foot-dorsal-interossei": {
+  "azimuth": -60,
+  "elevation": 30
+ },
+ "right-foot-flexor-digiti-minimi-brevis": {
+  "azimuth": 30,
+  "elevation": -60
+ },
+ "right-foot-lumbricals": {
+  "azimuth": 30,
+  "elevation": -60
+ },
+ "right-foot-opponens-digiti-minimi": {
+  "azimuth": 120,
+  "elevation": -60
+ },
+ "right-foot-sesamoids": {
+  "azimuth": 0,
+  "elevation": -60
+ },
+ "right-foot-veins": {
+  "azimuth": 60,
+  "elevation": -30
+ },
+ "right-fourth-metatarsal-bone": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "right-gastrocnemius": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "right-glossopharyngeal-nerve": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-gluteal-arteries": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-gluteus-maximus": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "right-gracilis": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "right-greater-occipital-nerve": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "right-hand-dorsal-interossei": {
+  "azimuth": -180,
+  "elevation": 0
+ },
+ "right-hip-bone": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-iliac-veins": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-iliotibial-tract": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-infrapatellar-bursa": {
+  "azimuth": -120,
+  "elevation": 30
+ },
+ "right-infraspinatus": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "right-intermediate-cuneiform-bone": {
+  "azimuth": 0,
+  "elevation": 60
+ },
+ "right-internal-pudendal-artery": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-ischiofemoral-ligament": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "right-jaw-disc": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-lacrimal-bone": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-lateral-cuneiform-bone": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "right-lateral-meniscus": {
+  "azimuth": -150,
+  "elevation": 30
+ },
+ "right-latissimus-dorsi": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "right-leg-membrane": {
+  "azimuth": -30,
+  "elevation": 0
+ },
+ "right-long-plantar-ligament": {
+  "azimuth": 30,
+  "elevation": -30
+ },
+ "right-lower-lobe": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "right-masseter": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "right-maxilla": {
+  "azimuth": -30,
+  "elevation": 0
+ },
+ "right-medial-cuneiform-bone": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "right-medial-meniscus": {
+  "azimuth": -180,
+  "elevation": 0
+ },
+ "right-neck-arteries": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-obturator-artery": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "right-obturator-membrane": {
+  "azimuth": -30,
+  "elevation": -30
+ },
+ "right-occipital-belly-of-occipitofrontalis": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-olfactory-nerve": {
+  "azimuth": 0,
+  "elevation": 30
+ },
+ "right-opponens-pollicis": {
+  "azimuth": -60,
+  "elevation": 30
+ },
+ "right-palatine-bone": {
+  "azimuth": 120,
+  "elevation": -30
+ },
+ "right-parietal-bone": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "right-parotid-gland": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "right-pelvic-arteries": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "right-pisiform": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "right-plantar-aponeurosis": {
+  "azimuth": 0,
+  "elevation": -60
+ },
+ "right-plantar-calcaneonavicular-ligament": {
+  "azimuth": 0,
+  "elevation": -60
+ },
+ "right-posterior-cruciate-ligament": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "right-posterior-sacroiliac-ligament": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "right-posterior-talofibular-ligament": {
+  "azimuth": 150,
+  "elevation": 30
+ },
+ "right-posterior-tibial-artery": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "right-posterior-tibiofibular-ligament": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "right-radial-collateral-ligament": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-radial-nerve": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "right-renal-vein": {
+  "azimuth": -30,
+  "elevation": -30
+ },
+ "right-rib-03": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-rib-05": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-rib-07": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-rib-08": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-rib-09": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-rib-10": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "right-rib-11": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-sacrotuberous-ligament": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "right-scaphoid": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "right-scapula": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "right-second-metacarpal-bone": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "right-semimembranosus": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "right-semitendinosus": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "right-shoulder-arteries": {
+  "azimuth": -30,
+  "elevation": 0
+ },
+ "right-sphenomandibular-ligament": {
+  "azimuth": 90,
+  "elevation": -30
+ },
+ "right-sternocleidomastoid": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-stylomandibular-ligament": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "right-subacromial-bursa": {
+  "azimuth": -60,
+  "elevation": 30
+ },
+ "right-subclavian-artery": {
+  "azimuth": -30,
+  "elevation": 0
+ },
+ "right-sublingual-gland": {
+  "azimuth": 60,
+  "elevation": -60
+ },
+ "right-submandibular-gland": {
+  "azimuth": -30,
+  "elevation": 0
+ },
+ "right-talus": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "right-tear-gland": {
+  "azimuth": -30,
+  "elevation": 30
+ },
+ "right-temporal-bone": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-temporalis": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-temporomandibular-ligament": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "right-teres-minor": {
+  "azimuth": -120,
+  "elevation": -60
+ },
+ "right-third-metatarsal-bone": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "right-thoracic-spinal-nerves": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "right-tibial-collateral-ligament": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "right-trapezius": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "right-trapezoid": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "right-triceps-brachii": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "right-trigeminal-nerve": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-triquetral": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "right-ulnar-collateral-ligament": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "right-ureter": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "right-vastus-lateralis": {
+  "azimuth": -30,
+  "elevation": 0
+ },
+ "right-vestibulocochlear-nerve": {
+  "azimuth": -120,
+  "elevation": -30
+ },
+ "right-wrist-disc": {
+  "azimuth": -150,
+  "elevation": -30
+ },
+ "sacrum": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "seventh-cervical-vertebra": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "seventh-thoracic-vertebra": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "sixth-thoracic-vertebra": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "soft-palate": {
+  "azimuth": 30,
+  "elevation": 30
+ },
+ "spinal-discs": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "supraspinous-ligament": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "tenth-thoracic-vertebra": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "testicular-arteries": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "third-cervical-vertebra": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "third-lumbar-vertebra": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "third-thoracic-vertebra": {
+  "azimuth": 90,
+  "elevation": 30
+ },
+ "thoracolumbar-fascia": {
+  "azimuth": -150,
+  "elevation": 0
+ },
+ "tongue": {
+  "azimuth": 0,
+  "elevation": -60
+ },
+ "transverse-ligament-of-atlas": {
+  "azimuth": -150,
+  "elevation": -30
+ },
+ "vena-cava-of-the-chest": {
+  "azimuth": 60,
+  "elevation": 60
+ },
+ "vena-cava-of-the-liver": {
+  "azimuth": -180,
+  "elevation": 0
+ },
+ "venous-sinuses": {
+  "azimuth": -120,
+  "elevation": 0
+ },
+ "vomer": {
+  "azimuth": 150,
+  "elevation": -30
+ },
+ "left-multifidus": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-multifidus": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-erector-spinae": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-erector-spinae": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-splenius": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-splenius": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-semispinalis": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-semispinalis": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-rhomboid-major": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-rhomboid-major": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-rhomboid-minor": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-rhomboid-minor": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-serratus-posterior-superior": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-serratus-posterior-superior": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-serratus-posterior-inferior": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-serratus-posterior-inferior": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-levator-scapulae": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-levator-scapulae": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "posterior-longitudinal-ligament": {
+  "azimuth": 180,
+  "elevation": 0
+ }
+}

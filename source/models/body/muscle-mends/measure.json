@@ -1,0 +1,8188 @@
+{
+ "summary": {
+  "new objects": 12,
+  "triangles of new objects": 29980,
+  "moved shapes": 46,
+  "their triangles, now and before": [195460, 196520],
+  "new objects closed and turned outward": true,
+  "edges of new objects through their own piece": {
+   "inner-intercostal-muscles": 0,
+   "left-erector-spinae": 0,
+   "left-extensor-digitorum": 0,
+   "left-extensor-digitorum-brevis": 0,
+   "left-foot-dorsal-interossei": 0,
+   "left-multifidus": 0,
+   "linea-alba": 0,
+   "right-erector-spinae": 0,
+   "right-extensor-digitorum": 0,
+   "right-extensor-digitorum-brevis": 0,
+   "right-foot-dorsal-interossei": 0,
+   "right-multifidus": 0
+  },
+  "moved shapes that are open, and were before": {},
+  "points outside the skin, new and moved": [0, 1],
+  "points in the layer of the skin: now, before": {
+   "left-extensor-digitorum": [6, 0, -0.63],
+   "right-extensor-digitorum": [25, 0, -0.94],
+   "FJ1573": [57, 235, -0.77],
+   "FJ1558": [427, 412, -1.37],
+   "nerves:left-cervical-plexus": [38, 24, -0.76],
+   "FJ1595": [68, 245, -0.79],
+   "FJ1587": [540, 419, -1.05],
+   "nerves:right-cervical-plexus": [31, 22, -0.85],
+   "FJ1434M": [15, 61, -0.63],
+   "FJ1434": [38, 97, -1.16],
+   "FJ2119": [46, 46, -0.97],
+   "FJ2174": [39, 39, -0.96],
+   "FJ1510M": [26, 6, -0.79],
+   "FJ1492M": [36, 68, -1.0],
+   "FJ1510": [3, 9, -0.08],
+   "FJ1493": [5, 4, -0.35],
+   "FJ1492": [82, 84, -1.1]
+  },
+  "shapes another piece moves too": {
+   "head-vessels": [],
+   "pelvis-vessels": [],
+   "joints-lower": [],
+   "joints-upper": [],
+   "belly": [],
+   "head-mends": []
+  },
+  "not measured yet": [],
+  "about the overlaps": "taken at points strewn 1.5 mm apart on both surfaces: the same overlap can differ by some tenths of a millimeter between two versions of a shape"
+ },
+ "overlaps of new objects, worst first (mm, with, where, part)": [
+  [
+   3.73,
+   "left-foot-arteries",
+   [112, -153, -40],
+   "left-foot-dorsal-interossei"
+  ],
+  [
+   3.69,
+   "right-foot-arteries",
+   [-112, -152, -40],
+   "right-foot-dorsal-interossei"
+  ],
+  [
+   3.65,
+   "left-foot-veins",
+   [114, -155, -40],
+   "left-foot-dorsal-interossei"
+  ],
+  [
+   3.64,
+   "right-foot-veins",
+   [-114, -156, -40],
+   "right-foot-dorsal-interossei"
+  ],
+  [
+   2.87,
+   "fifth-lumbar-vertebra",
+   [24, -39, 926],
+   "left-multifidus"
+  ],
+  [
+   2.82,
+   "sacrum",
+   [-19, -26, 891],
+   "right-multifidus"
+  ],
+  [
+   2.73,
+   "left-erector-spinae",
+   [31, -48, 963],
+   "left-multifidus"
+  ],
+  [
+   2.69,
+   "twelfth-thoracic-vertebra",
+   [1, -28, 1056],
+   "left-erector-spinae"
+  ],
+  [
+   2.6,
+   "fifth-lumbar-vertebra",
+   [-25, -39, 926],
+   "right-multifidus"
+  ],
+  [
+   2.59,
+   "sacrum",
+   [18, -27, 891],
+   "left-multifidus"
+  ],
+  [
+   2.45,
+   "twelfth-thoracic-vertebra",
+   [-2, -29, 1056],
+   "right-erector-spinae"
+  ],
+  [
+   2.41,
+   "right-erector-spinae",
+   [-20, -38, 1076],
+   "right-multifidus"
+  ],
+  [
+   2.39,
+   "fifth-lumbar-vertebra",
+   [-3, -23, 930],
+   "right-erector-spinae"
+  ],
+  [
+   2.38,
+   "fourth-lumbar-vertebra",
+   [1, -29, 952],
+   "left-erector-spinae"
+  ],
+  [
+   2.38,
+   "fifth-lumbar-vertebra",
+   [1, -23, 928],
+   "left-erector-spinae"
+  ],
+  [
+   2.33,
+   "right-thoracic-spinal-nerves",
+   [-21, -14, 1240],
+   "right-multifidus"
+  ],
+  [
+   2.32,
+   "first-lumbar-vertebra",
+   [2, -34, 1020],
+   "left-erector-spinae"
+  ],
+  [
+   2.28,
+   "fourth-lumbar-vertebra",
+   [-14, -45, 955],
+   "right-multifidus"
+  ],
+  [
+   2.27,
+   "first-lumbar-vertebra",
+   [-4, -34, 1020],
+   "right-erector-spinae"
+  ],
+  [
+   2.22,
+   "third-lumbar-vertebra",
+   [-3, -34, 972],
+   "right-erector-spinae"
+  ],
+  [
+   2.22,
+   "sternum",
+   [16, -168, 1287],
+   "inner-intercostal-muscles"
+  ],
+  [
+   2.15,
+   "fourth-lumbar-vertebra",
+   [20, -49, 954],
+   "left-multifidus"
+  ],
+  [
+   2.13,
+   "right-rib-01",
+   [-37, -70, 1361],
+   "inner-intercostal-muscles"
+  ],
+  [
+   2.02,
+   "fourth-lumbar-vertebra",
+   [-3, -30, 953],
+   "right-erector-spinae"
+  ],
+  [
+   2.01,
+   "third-lumbar-vertebra",
+   [2, -34, 971],
+   "left-erector-spinae"
+  ],
+  [
+   1.98,
+   "left-thoracic-spinal-nerves",
+   [17, -27, 1311],
+   "left-multifidus"
+  ],
+  [
+   1.96,
+   "left-semispinalis",
+   [4, -25, 1339],
+   "left-multifidus"
+  ],
+  [
+   1.92,
+   "right-semispinalis",
+   [-7, -32, 1357],
+   "right-multifidus"
+  ],
+  [
+   1.87,
+   "right-rectus-abdominis",
+   [-9, -195, 961],
+   "linea-alba"
+  ],
+  [
+   1.83,
+   "left-rectus-abdominis",
+   [7, -194, 953],
+   "linea-alba"
+  ],
+  [
+   1.66,
+   "sacrum",
+   [7, 2, 856],
+   "left-erector-spinae"
+  ],
+  [
+   1.65,
+   "left-lumbar-spinal-nerves",
+   [20, -51, 1003],
+   "left-multifidus"
+  ],
+  [
+   1.65,
+   "deep-spine-muscles",
+   [-20, -22, 1290],
+   "right-multifidus"
+  ],
+  [
+   1.59,
+   "deep-spine-muscles",
+   [5, -44, 1433],
+   "left-multifidus"
+  ],
+  [
+   1.53,
+   "tenth-thoracic-vertebra",
+   [-7, -26, 1116],
+   "right-multifidus"
+  ],
+  [
+   1.52,
+   "left-hip-bone",
+   [36, -11, 898],
+   "left-multifidus"
+  ],
+  [
+   1.48,
+   "right-serratus-posterior-superior",
+   [-4, -25, 1370],
+   "right-multifidus"
+  ],
+  [
+   1.46,
+   "proximal-phalanx-of-right-index-finger",
+   [-294, -137, 720],
+   "right-extensor-digitorum"
+  ],
+  [
+   1.43,
+   "right-intercostal-nerves",
+   [-36, -153, 1293],
+   "inner-intercostal-muscles"
+  ],
+  [
+   1.42,
+   "sternum",
+   [-1, -206, 1166],
+   "linea-alba"
+  ],
+  [
+   1.41,
+   "tenth-thoracic-vertebra",
+   [5, -26, 1115],
+   "left-multifidus"
+  ],
+  [
+   1.38,
+   "right-lumbar-spinal-nerves",
+   [-28, -43, 948],
+   "right-multifidus"
+  ],
+  [
+   1.38,
+   "right-extensor-digitorum-longus",
+   [-123, -194, -53],
+   "right-extensor-digitorum-brevis"
+  ],
+  [
+   1.35,
+   "second-lumbar-vertebra",
+   [16, -53, 1029],
+   "left-multifidus"
+  ],
+  [
+   1.35,
+   "left-intercostal-nerves",
+   [34, -156, 1293],
+   "inner-intercostal-muscles"
+  ],
+  [
+   1.33,
+   "third-lumbar-vertebra",
+   [-20, -55, 1002],
+   "right-multifidus"
+  ],
+  [
+   1.33,
+   "rib-cartilages",
+   [38, -178, 1258],
+   "inner-intercostal-muscles"
+  ],
+  [
+   1.32,
+   "left-extensor-digitorum-longus",
+   [123, -194, -53],
+   "left-extensor-digitorum-brevis"
+  ],
+  [
+   1.29,
+   "sixth-thoracic-vertebra",
+   [0, -6, 1216],
+   "left-multifidus"
+  ],
+  [
+   1.28,
+   "seventh-thoracic-vertebra",
+   [0, -6, 1183],
+   "left-multifidus"
+  ],
+  [
+   1.28,
+   "right-suboccipital-muscles",
+   [-4, -39, 1439],
+   "right-multifidus"
+  ],
+  [
+   1.28,
+   "left-rib-02",
+   [47, -156, 1288],
+   "inner-intercostal-muscles"
+  ],
+  [
+   1.27,
+   "left-hand-veins",
+   [246, -131, 727],
+   "left-extensor-digitorum"
+  ],
+  [
+   1.24,
+   "first-thoracic-vertebra",
+   [-2, -23, 1353],
+   "right-multifidus"
+  ],
+  [
+   1.23,
+   "right-hand-veins",
+   [-245, -131, 727],
+   "right-extensor-digitorum"
+  ],
+  [
+   1.23,
+   "left-rib-03",
+   [96, -112, 1287],
+   "inner-intercostal-muscles"
+  ],
+  [
+   1.22,
+   "third-lumbar-vertebra",
+   [18, -55, 1003],
+   "left-multifidus"
+  ],
+  [
+   1.22,
+   "seventh-cervical-vertebra",
+   [2, -29, 1367],
+   "left-multifidus"
+  ],
+  [
+   1.22,
+   "left-rib-01",
+   [44, -72, 1357],
+   "inner-intercostal-muscles"
+  ],
+  [
+   1.22,
+   "first-lumbar-vertebra",
+   [16, -46, 1056],
+   "left-multifidus"
+  ],
+  [
+   1.22,
+   "first-lumbar-vertebra",
+   [-5, -34, 1023],
+   "right-multifidus"
+  ],
+  [
+   1.2,
+   "eighth-thoracic-vertebra",
+   [-2, -6, 1157],
+   "right-multifidus"
+  ],
+  [
+   1.19,
+   "left-first-metatarsal-bone",
+   [93, -137, -33],
+   "left-foot-dorsal-interossei"
+  ],
+  [
+   1.18,
+   "sixth-cervical-vertebra",
+   [3, -52, 1390],
+   "left-multifidus"
+  ],
+  [
+   1.18,
+   "right-rib-03",
+   [-82, -55, 1321],
+   "inner-intercostal-muscles"
+  ],
+  [
+   1.17,
+   "third-thoracic-vertebra",
+   [17, -41, 1330],
+   "left-multifidus"
+  ],
+  [
+   1.17,
+   "right-second-metatarsal-bone",
+   [-105, -145, -36],
+   "right-foot-dorsal-interossei"
+  ],
+  [
+   1.16,
+   "fifth-cervical-vertebra",
+   [-19, -65, 1410],
+   "right-multifidus"
+  ],
+  [
+   1.14,
+   "right-pectoralis-minor",
+   [-77, -152, 1266],
+   "inner-intercostal-muscles"
+  ],
+  [
+   1.13,
+   "sacrum",
+   [-8, 2, 856],
+   "right-erector-spinae"
+  ],
+  [
+   1.13,
+   "right-brachial-plexus",
+   [-31, -71, 1354],
+   "inner-intercostal-muscles"
+  ],
+  [
+   1.13,
+   "fifth-thoracic-vertebra",
+   [-7, -17, 1264],
+   "right-multifidus"
+  ],
+  [
+   1.12,
+   "twelfth-thoracic-vertebra",
+   [18, -38, 1087],
+   "left-multifidus"
+  ],
+  [
+   1.12,
+   "spine-ligaments",
+   [0, -34, 998],
+   "left-erector-spinae"
+  ],
+  [
+   1.12,
+   "right-rib-02",
+   [-44, -158, 1287],
+   "inner-intercostal-muscles"
+  ],
+  [
+   1.12,
+   "eighth-thoracic-vertebra",
+   [0, -5, 1158],
+   "left-multifidus"
+  ],
+  [
+   1.11,
+   "spine-ligaments",
+   [-1, -33, 996],
+   "right-erector-spinae"
+  ],
+  [
+   1.11,
+   "second-lumbar-vertebra",
+   [-3, -45, 1002],
+   "right-multifidus"
+  ],
+  [
+   1.09,
+   "right-hip-bone",
+   [-36, -12, 898],
+   "right-multifidus"
+  ],
+  [
+   1.08,
+   "ninth-thoracic-vertebra",
+   [-2, -10, 1131],
+   "right-multifidus"
+  ],
+  [
+   1.06,
+   "seventh-cervical-vertebra",
+   [-4, -38, 1371],
+   "right-multifidus"
+  ],
+  [
+   1.06,
+   "proximal-phalanx-of-left-ring-finger",
+   [247, -146, 705],
+   "left-extensor-digitorum"
+  ],
+  [
+   1.06,
+   "left-multifidus",
+   [5, -25, 1077],
+   "left-erector-spinae"
+  ],
+  [
+   1.05,
+   "right-fourth-metatarsal-bone",
+   [-127, -149, -50],
+   "right-foot-dorsal-interossei"
+  ],
+  [
+   1.05,
+   "left-ankle-retinacula",
+   [97, -76, -29],
+   "left-extensor-digitorum-brevis"
+  ],
+  [
+   1.04,
+   "twelfth-thoracic-vertebra",
+   [-5, -36, 1059],
+   "right-multifidus"
+  ],
+  [
+   1.04,
+   "right-ankle-retinacula",
+   [-96, -75, -30],
+   "right-extensor-digitorum-brevis"
+  ],
+  [
+   1.04,
+   "left-second-metatarsal-bone",
+   [104, -147, -38],
+   "left-foot-dorsal-interossei"
+  ],
+  [
+   1.04,
+   "eleventh-thoracic-vertebra",
+   [6, -34, 1090],
+   "left-multifidus"
+  ],
+  [
+   1.04,
+   "eleventh-thoracic-vertebra",
+   [-7, -33, 1089],
+   "right-multifidus"
+  ],
+  [
+   1.03,
+   "third-thoracic-vertebra",
+   [-19, -40, 1331],
+   "right-multifidus"
+  ],
+  [
+   1.03,
+   "right-third-metatarsal-bone",
+   [-114, -142, -45],
+   "right-foot-dorsal-interossei"
+  ],
+  [
+   1.03,
+   "right-foot-veins",
+   [-120, -111, -24],
+   "right-extensor-digitorum-brevis"
+  ],
+  [
+   1.03,
+   "proximal-phalanx-of-left-index-finger",
+   [292, -139, 707],
+   "left-extensor-digitorum"
+  ],
+  [
+   1.03,
+   "ninth-thoracic-vertebra",
+   [0, -10, 1131],
+   "left-multifidus"
+  ],
+  [
+   1.03,
+   "left-calcaneus",
+   [99, -80, -26],
+   "left-extensor-digitorum-brevis"
+  ],
+  [
+   1.02,
+   "right-splenius",
+   [-4, -25, 1370],
+   "right-multifidus"
+  ],
+  [
+   1.01,
+   "right-erector-spinae",
+   [2, -8, 1188],
+   "left-multifidus"
+  ],
+  [
+   1.01,
+   "proximal-phalanx-of-right-little-finger",
+   [-231, -142, 724],
+   "right-extensor-digitorum"
+  ],
+  [
+   1.01,
+   "fourth-thoracic-vertebra",
+   [17, -31, 1309],
+   "left-multifidus"
+  ],
+  [
+   1.0,
+   "second-thoracic-vertebra",
+   [17, -51, 1351],
+   "left-multifidus"
+  ],
+  [
+   1.0,
+   "second-thoracic-vertebra",
+   [-20, -51, 1353],
+   "right-multifidus"
+  ],
+  [
+   0.99,
+   "left-transversus-thoracis",
+   [5, -207, 1166],
+   "linea-alba"
+  ],
+  [
+   0.99,
+   "fourth-thoracic-vertebra",
+   [-2, -5, 1281],
+   "right-multifidus"
+  ],
+  [
+   0.98,
+   "right-transversus-thoracis",
+   [-4, -207, 1166],
+   "linea-alba"
+  ],
+  [
+   0.98,
+   "right-chest-wall-veins",
+   [-39, -69, 1350],
+   "inner-intercostal-muscles"
+  ],
+  [
+   0.98,
+   "left-foot-veins",
+   [119, -113, -24],
+   "left-extensor-digitorum-brevis"
+  ],
+  [
+   0.97,
+   "right-calcaneus",
+   [-98, -75, -34],
+   "right-extensor-digitorum-brevis"
+  ],
+  [
+   0.97,
+   "outer-intercostal-muscles",
+   [45, -151, 1292],
+   "inner-intercostal-muscles"
+  ],
+  [
+   0.97,
+   "left-fourth-metatarsal-bone",
+   [128, -152, -54],
+   "left-foot-dorsal-interossei"
+  ],
+  [
+   0.97,
+   "fifth-thoracic-vertebra",
+   [0, -4, 1245],
+   "left-multifidus"
+  ],
+  [
+   0.96,
+   "right-hand-arteries",
+   [-294, -136, 721],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.96,
+   "left-extensor-digiti-minimi",
+   [231, -138, 729],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.96,
+   "deep-spine-muscles",
+   [-3, -34, 1014],
+   "right-erector-spinae"
+  ],
+  [
+   0.95,
+   "right-extensor-digiti-minimi",
+   [-230, -138, 729],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.95,
+   "proximal-phalanx-of-left-third-toe",
+   [136, -184, -61],
+   "left-foot-dorsal-interossei"
+  ],
+  [
+   0.94,
+   "sixth-cervical-vertebra",
+   [-18, -64, 1392],
+   "right-multifidus"
+  ],
+  [
+   0.93,
+   "sixth-thoracic-vertebra",
+   [-1, -4, 1220],
+   "right-multifidus"
+  ],
+  [
+   0.92,
+   "seventh-thoracic-vertebra",
+   [-5, -14, 1200],
+   "right-multifidus"
+  ],
+  [
+   0.91,
+   "rib-arteries",
+   [94, -95, 1308],
+   "inner-intercostal-muscles"
+  ],
+  [
+   0.89,
+   "right-transversus-thoracis",
+   [-42, -158, 1287],
+   "inner-intercostal-muscles"
+  ],
+  [
+   0.89,
+   "right-multifidus",
+   [-6, -19, 902],
+   "right-erector-spinae"
+  ],
+  [
+   0.89,
+   "left-suboccipital-muscles",
+   [2, -40, 1439],
+   "left-multifidus"
+  ],
+  [
+   0.89,
+   "axis",
+   [-5, -46, 1441],
+   "right-multifidus"
+  ],
+  [
+   0.88,
+   "left-third-metatarsal-bone",
+   [118, -149, -47],
+   "left-foot-dorsal-interossei"
+  ],
+  [
+   0.88,
+   "left-chest-wall-veins",
+   [83, -72, 1329],
+   "inner-intercostal-muscles"
+  ],
+  [
+   0.88,
+   "fourth-cervical-vertebra",
+   [3, -47, 1409],
+   "left-multifidus"
+  ],
+  [
+   0.87,
+   "right-foot-arteries",
+   [-105, -95, -26],
+   "right-extensor-digitorum-brevis"
+  ],
+  [
+   0.87,
+   "right-fifth-metatarsal-bone",
+   [-126, -125, -49],
+   "right-foot-dorsal-interossei"
+  ],
+  [
+   0.85,
+   "proximal-phalanx-of-right-ring-finger",
+   [-246, -152, 695],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.85,
+   "fourth-cervical-vertebra",
+   [-4, -48, 1409],
+   "right-multifidus"
+  ],
+  [
+   0.85,
+   "first-thoracic-vertebra",
+   [6, -42, 1357],
+   "left-multifidus"
+  ],
+  [
+   0.84,
+   "right-fifth-metacarpal-bone",
+   [-233, -136, 734],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.84,
+   "left-pectoralis-major",
+   [33, -179, 1258],
+   "inner-intercostal-muscles"
+  ],
+  [
+   0.83,
+   "right-hand-dorsal-interossei",
+   [-240, -140, 726],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.83,
+   "left-serratus-posterior-inferior",
+   [2, -33, 971],
+   "left-erector-spinae"
+  ],
+  [
+   0.83,
+   "left-fifth-metatarsal-bone",
+   [135, -138, -54],
+   "left-foot-dorsal-interossei"
+  ],
+  [
+   0.82,
+   "fifth-cervical-vertebra",
+   [18, -65, 1408],
+   "left-multifidus"
+  ],
+  [
+   0.81,
+   "spine-ligaments",
+   [-5, -35, 996],
+   "right-multifidus"
+  ],
+  [
+   0.81,
+   "right-pectoralis-major",
+   [-32, -179, 1257],
+   "inner-intercostal-muscles"
+  ],
+  [
+   0.81,
+   "proximal-phalanx-of-right-second-toe",
+   [-112, -189, -57],
+   "right-foot-dorsal-interossei"
+  ],
+  [
+   0.81,
+   "proximal-phalanx-of-left-little-finger",
+   [226, -151, 708],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.81,
+   "axis",
+   [3, -40, 1436],
+   "left-multifidus"
+  ],
+  [
+   0.79,
+   "right-first-metatarsal-bone",
+   [-94, -151, -42],
+   "right-foot-dorsal-interossei"
+  ],
+  [
+   0.78,
+   "third-cervical-vertebra",
+   [-5, -50, 1425],
+   "right-multifidus"
+  ],
+  [
+   0.77,
+   "third-cervical-vertebra",
+   [2, -46, 1423],
+   "left-multifidus"
+  ],
+  [
+   0.75,
+   "left-hand-lumbricals",
+   [252, -150, 699],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.74,
+   "proximal-phalanx-of-left-middle-finger",
+   [272, -137, 718],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.73,
+   "right-fourth-metacarpal-bone",
+   [-247, -133, 727],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.71,
+   "right-hand-lumbricals",
+   [-230, -150, 710],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.71,
+   "proximal-phalanx-of-left-second-toe",
+   [124, -192, -58],
+   "left-foot-dorsal-interossei"
+  ],
+  [
+   0.7,
+   "right-trapezius",
+   [-1, -3, 1247],
+   "right-multifidus"
+  ],
+  [
+   0.7,
+   "left-hand-arteries",
+   [296, -136, 718],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.7,
+   "left-foot-arteries",
+   [108, -96, -31],
+   "left-extensor-digitorum-brevis"
+  ],
+  [
+   0.69,
+   "proximal-phalanx-of-right-middle-finger",
+   [-273, -136, 719],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.69,
+   "middle-phalanx-of-left-middle-finger",
+   [273, -158, 683],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.69,
+   "left-foot-plantar-interossei",
+   [113, -146, -41],
+   "left-foot-dorsal-interossei"
+  ],
+  [
+   0.69,
+   "left-extensor-hallucis-brevis",
+   [103, -98, -19],
+   "left-extensor-digitorum-brevis"
+  ],
+  [
+   0.68,
+   "second-lumbar-vertebra",
+   [1, -34, 998],
+   "left-erector-spinae"
+  ],
+  [
+   0.68,
+   "middle-phalanx-of-left-little-finger",
+   [225, -160, 696],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.68,
+   "left-cuboid-bone",
+   [101, -84, -32],
+   "left-extensor-digitorum-brevis"
+  ],
+  [
+   0.66,
+   "left-second-metacarpal-bone",
+   [281, -133, 721],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.65,
+   "right-hand-palmar-interossei",
+   [-280, -140, 718],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.65,
+   "left-hand-dorsal-interossei",
+   [240, -139, 725],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.65,
+   "distal-phalanx-of-right-little-finger",
+   [-222, -173, 685],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.64,
+   "right-second-metacarpal-bone",
+   [-282, -132, 722],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.64,
+   "right-foot-plantar-interossei",
+   [-126, -151, -51],
+   "right-foot-dorsal-interossei"
+  ],
+  [
+   0.64,
+   "right-cuboid-bone",
+   [-102, -84, -34],
+   "right-extensor-digitorum-brevis"
+  ],
+  [
+   0.64,
+   "middle-phalanx-of-left-index-finger",
+   [299, -154, 683],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.64,
+   "distal-phalanx-of-right-middle-finger",
+   [-277, -182, 660],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.64,
+   "deep-spine-muscles",
+   [2, -34, 1015],
+   "left-erector-spinae"
+  ],
+  [
+   0.63,
+   "left-common-fibular-nerve",
+   [113, -191, -58],
+   "left-foot-dorsal-interossei"
+  ],
+  [
+   0.63,
+   "distal-phalanx-of-left-middle-finger",
+   [277, -182, 661],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.62,
+   "proximal-phalanx-of-right-third-toe",
+   [-136, -184, -61],
+   "right-foot-dorsal-interossei"
+  ],
+  [
+   0.62,
+   "middle-phalanx-of-right-index-finger",
+   [-299, -153, 684],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.62,
+   "left-brachial-plexus",
+   [29, -71, 1355],
+   "inner-intercostal-muscles"
+  ],
+  [
+   0.61,
+   "distal-phalanx-of-right-ring-finger",
+   [-250, -183, 669],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.6,
+   "middle-phalanx-of-right-ring-finger",
+   [-245, -159, 688],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.6,
+   "left-fourth-metacarpal-bone",
+   [248, -132, 728],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.6,
+   "left-fifth-metacarpal-bone",
+   [232, -135, 734],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.6,
+   "distal-phalanx-of-left-index-finger",
+   [307, -174, 670],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.59,
+   "right-serratus-posterior-inferior",
+   [1, -34, 984],
+   "left-erector-spinae"
+  ],
+  [
+   0.59,
+   "distal-phalanx-of-left-little-finger",
+   [222, -172, 685],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.58,
+   "right-common-fibular-nerve",
+   [-113, -191, -57],
+   "right-foot-dorsal-interossei"
+  ],
+  [
+   0.58,
+   "middle-phalanx-of-left-ring-finger",
+   [248, -171, 675],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.56,
+   "distal-phalanx-of-left-ring-finger",
+   [249, -183, 669],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.55,
+   "middle-phalanx-of-right-little-finger",
+   [-225, -156, 700],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.55,
+   "left-fibularis-tertius",
+   [108, -93, -21],
+   "left-extensor-digitorum-brevis"
+  ],
+  [
+   0.55,
+   "distal-phalanx-of-right-index-finger",
+   [-307, -173, 670],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.53,
+   "right-third-metacarpal-bone",
+   [-263, -133, 723],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.53,
+   "proximal-phalanx-of-right-fourth-toe",
+   [-146, -170, -61],
+   "right-foot-dorsal-interossei"
+  ],
+  [
+   0.52,
+   "left-third-metacarpal-bone",
+   [263, -133, 723],
+   "left-extensor-digitorum"
+  ],
+  [
+   0.51,
+   "proximal-phalanx-of-left-fourth-toe",
+   [146, -171, -62],
+   "left-foot-dorsal-interossei"
+  ],
+  [
+   0.51,
+   "middle-phalanx-of-right-middle-finger",
+   [-271, -158, 682],
+   "right-extensor-digitorum"
+  ],
+  [
+   0.5,
+   "right-fibularis-tertius",
+   [-108, -93, -21],
+   "right-extensor-digitorum-brevis"
+  ]
+ ],
+ "overlaps of moved shapes that have grown by more than 0.3 mm (now, before, with, where, part, shape)": [
+  [
+   5.61,
+   4.93,
+   "bladder",
+   [-1, -128, 817],
+   "ileum",
+   "FJ2590"
+  ],
+  [
+   5.48,
+   4.63,
+   "bladder",
+   [-1, -128, 817],
+   "ileum",
+   "FJ2591"
+  ],
+  [
+   4.56,
+   3.38,
+   "right-femoral-vein",
+   [-35, -131, 817],
+   "ileum",
+   "FJ2592"
+  ],
+  [
+   4.03,
+   3.36,
+   "occipital-bone",
+   [-2, -9, 1502],
+   "right-trapezius",
+   "FJ1521"
+  ],
+  [
+   3.73,
+   0,
+   "left-foot-dorsal-interossei",
+   [112, -153, -40],
+   "left-foot-arteries",
+   "FJ2095"
+  ],
+  [
+   3.72,
+   3.36,
+   "left-rib-12",
+   [40, -38, 1066],
+   "left-erector-spinae",
+   "FJ1535M"
+  ],
+  [
+   3.69,
+   0,
+   "right-foot-dorsal-interossei",
+   [-112, -152, -40],
+   "right-foot-arteries",
+   "FJ2204"
+  ],
+  [
+   3.65,
+   0,
+   "left-foot-dorsal-interossei",
+   [114, -155, -40],
+   "left-foot-veins",
+   "FJ2119"
+  ],
+  [
+   3.64,
+   0,
+   "right-foot-dorsal-interossei",
+   [-114, -156, -40],
+   "right-foot-veins",
+   "FJ2174"
+  ],
+  [
+   3.58,
+   2.69,
+   "occipital-bone",
+   [4, -7, 1503],
+   "left-trapezius",
+   "FJ1521M"
+  ],
+  [
+   3.47,
+   3.05,
+   "right-rib-12",
+   [-41, -39, 1066],
+   "right-erector-spinae",
+   "FJ1535"
+  ],
+  [
+   2.93,
+   2.29,
+   "right-femoral-vein",
+   [-35, -130, 818],
+   "ileum",
+   "FJ2593"
+  ],
+  [
+   2.64,
+   1.7,
+   "right-iliac-veins",
+   [-38, -129, 814],
+   "ileum",
+   "FJ2592"
+  ],
+  [
+   2.64,
+   0,
+   "left-multifidus",
+   [31, -48, 963],
+   "left-erector-spinae",
+   "FJ1535M"
+  ],
+  [
+   2.41,
+   0,
+   "right-multifidus",
+   [-33, -49, 961],
+   "right-erector-spinae",
+   "FJ1535"
+  ],
+  [
+   2.38,
+   0,
+   "left-multifidus",
+   [21, -29, 936],
+   "left-erector-spinae",
+   "FJ1527M"
+  ],
+  [
+   2.11,
+   0,
+   "right-multifidus",
+   [-21, -30, 940],
+   "right-erector-spinae",
+   "FJ1527"
+  ],
+  [
+   2.01,
+   0,
+   "left-iliac-lymph-nodes",
+   [28, -134, 817],
+   "ileum",
+   "FJ2589"
+  ],
+  [
+   1.61,
+   0,
+   "right-greater-occipital-nerve",
+   [-26, -38, 1461],
+   "right-semispinalis",
+   "FJ1538"
+  ],
+  [
+   1.61,
+   0,
+   "left-greater-occipital-nerve",
+   [25, -39, 1459],
+   "left-semispinalis",
+   "FJ1538M"
+  ],
+  [
+   1.57,
+   0,
+   "left-iliac-veins",
+   [36, -137, 821],
+   "ileum",
+   "FJ2589"
+  ],
+  [
+   1.4,
+   0,
+   "right-popliteal-vein",
+   [-67, -106, 322],
+   "right-sartorius",
+   "FJ1434"
+  ],
+  [
+   1.4,
+   0,
+   "left-popliteal-vein",
+   [66, -106, 321],
+   "left-sartorius",
+   "FJ1434M"
+  ],
+  [
+   1.27,
+   0.59,
+   "right-extensor-carpi-radialis-brevis",
+   [-250, -66, 940],
+   "right-extensor-digitorum",
+   "FJ1492"
+  ],
+  [
+   1.26,
+   0,
+   "right-gluteus-maximus",
+   [-37, -19, 892],
+   "right-erector-spinae",
+   "FJ1535"
+  ],
+  [
+   1.26,
+   0,
+   "left-gluteus-maximus",
+   [37, -19, 892],
+   "left-erector-spinae",
+   "FJ1535M"
+  ],
+  [
+   1.22,
+   0,
+   "left-hand-sesamoids",
+   [297, -151, 767],
+   "left-flexor-pollicis-brevis",
+   "FJ1469M"
+  ],
+  [
+   1.17,
+   0.61,
+   "left-gracilis",
+   [68, -100, 292],
+   "left-sartorius",
+   "FJ1434M"
+  ],
+  [
+   1.16,
+   0.53,
+   "right-hand-sesamoids",
+   [-296, -152, 767],
+   "right-flexor-pollicis-brevis",
+   "FJ1469"
+  ],
+  [
+   1.15,
+   0,
+   "left-foot-arteries",
+   [92, -135, -18],
+   "left-common-fibular-nerve",
+   "nerves:left-common-fibular-nerve"
+  ],
+  [
+   1.04,
+   0,
+   "right-medial-cuneiform-bone",
+   [-93, -138, -21],
+   "right-common-fibular-nerve",
+   "nerves:right-common-fibular-nerve"
+  ],
+  [
+   1.03,
+   0,
+   "left-medial-cuneiform-bone",
+   [92, -139, -22],
+   "left-common-fibular-nerve",
+   "nerves:left-common-fibular-nerve"
+  ],
+  [
+   1.02,
+   0,
+   "right-multifidus",
+   [-4, -25, 1370],
+   "right-splenius",
+   "FJ1545"
+  ],
+  [
+   1.01,
+   0.64,
+   "right-gracilis",
+   [-68, -100, 293],
+   "right-sartorius",
+   "FJ1434"
+  ],
+  [
+   1.01,
+   0,
+   "proximal-phalanx-of-left-thumb",
+   [308, -152, 765],
+   "left-abductor-pollicis-brevis",
+   "FJ1483M"
+  ],
+  [
+   0.97,
+   0,
+   "right-foot-arteries",
+   [-93, -134, -18],
+   "right-common-fibular-nerve",
+   "nerves:right-common-fibular-nerve"
+  ],
+  [
+   0.96,
+   0,
+   "left-quadratus-lumborum",
+   [39, -42, 1059],
+   "left-erector-spinae",
+   "FJ1535M"
+  ],
+  [
+   0.95,
+   0,
+   "right-iliac-veins",
+   [-37, -130, 815],
+   "ileum",
+   "FJ2593"
+  ],
+  [
+   0.94,
+   0,
+   "proximal-phalanx-of-left-thumb",
+   [304, -153, 763],
+   "left-flexor-pollicis-brevis",
+   "FJ1469M"
+  ],
+  [
+   0.91,
+   0,
+   "right-scapula",
+   [-95, -47, 1325],
+   "right-omohyoid",
+   "FJ1586"
+  ],
+  [
+   0.88,
+   0,
+   "right-neck-lymph-nodes",
+   [-35, -39, 1456],
+   "right-trapezius",
+   "FJ1521"
+  ],
+  [
+   0.88,
+   0,
+   "proximal-phalanx-of-right-thumb",
+   [-304, -154, 763],
+   "right-flexor-pollicis-brevis",
+   "FJ1469"
+  ],
+  [
+   0.88,
+   0,
+   "proximal-phalanx-of-right-thumb",
+   [-309, -152, 765],
+   "right-abductor-pollicis-brevis",
+   "FJ1483"
+  ],
+  [
+   0.87,
+   0,
+   "right-iliac-lymph-nodes",
+   [-31, -127, 813],
+   "ileum",
+   "FJ2592"
+  ],
+  [
+   0.87,
+   0,
+   "right-deltoid",
+   [-154, -117, 1311],
+   "right-platysma",
+   "FJ1587"
+  ],
+  [
+   0.87,
+   0,
+   "right-cephalic-vein",
+   [-139, -130, 1295],
+   "right-platysma",
+   "FJ1587"
+  ],
+  [
+   0.86,
+   0,
+   "left-scapula",
+   [94, -46, 1326],
+   "left-omohyoid",
+   "FJ1565"
+  ],
+  [
+   0.82,
+   0,
+   "right-median-nerve",
+   [-303, -155, 765],
+   "right-flexor-pollicis-brevis",
+   "FJ1514"
+  ],
+  [
+   0.82,
+   0,
+   "left-foot-veins",
+   [94, -183, -42],
+   "left-extensor-hallucis-longus",
+   "FJ1408M"
+  ],
+  [
+   0.78,
+   0,
+   "right-second-metacarpal-bone",
+   [-291, -139, 732],
+   "right-hand-lumbricals",
+   "FJ1510"
+  ],
+  [
+   0.78,
+   0,
+   "left-tibia",
+   [69, -100, 294],
+   "left-sartorius",
+   "FJ1434M"
+  ],
+  [
+   0.76,
+   0,
+   "right-sternocleidomastoid",
+   [-24, -108, 1397],
+   "right-omohyoid",
+   "FJ1586"
+  ],
+  [
+   0.75,
+   0,
+   "right-tibia",
+   [-70, -102, 301],
+   "right-sartorius",
+   "FJ1434"
+  ],
+  [
+   0.69,
+   0,
+   "portal-vein",
+   [3, -123, 825],
+   "ileum",
+   "FJ2590"
+  ],
+  [
+   0.68,
+   0,
+   "superior-mesenteric-artery",
+   [-31, -124, 826],
+   "ileum",
+   "FJ2593"
+  ],
+  [
+   0.68,
+   0,
+   "right-extensor-carpi-ulnaris",
+   [-230, -52, 1049],
+   "right-extensor-digitorum",
+   "FJ1492"
+  ],
+  [
+   0.67,
+   0,
+   "right-quadratus-lumborum",
+   [-39, -42, 1059],
+   "right-erector-spinae",
+   "FJ1535"
+  ],
+  [
+   0.67,
+   0,
+   "portal-vein",
+   [40, -140, 843],
+   "ileum",
+   "FJ2589"
+  ],
+  [
+   0.67,
+   0,
+   "left-radial-nerve",
+   [247, -105, 807],
+   "left-extensor-digitorum",
+   "FJ1492M"
+  ],
+  [
+   0.66,
+   0,
+   "left-second-metacarpal-bone",
+   [290, -140, 732],
+   "left-hand-lumbricals",
+   "FJ1510M"
+  ],
+  [
+   0.65,
+   0,
+   "left-semispinalis",
+   [21, -48, 1428],
+   "left-splenius",
+   "FJ1545M"
+  ],
+  [
+   0.62,
+   0,
+   "left-neck-lymph-nodes",
+   [39, -50, 1438],
+   "left-trapezius",
+   "FJ1521M"
+  ],
+  [
+   0.62,
+   0,
+   "left-extensor-digitorum-brevis",
+   [117, -161, -37],
+   "left-foot-veins",
+   "FJ2119"
+  ],
+  [
+   0.61,
+   0,
+   "superior-mesenteric-artery",
+   [-5, -123, 827],
+   "ileum",
+   "FJ2591"
+  ],
+  [
+   0.61,
+   0,
+   "right-shoulder-arteries",
+   [-52, -89, 1394],
+   "right-cervical-plexus",
+   "nerves:right-cervical-plexus"
+  ],
+  [
+   0.59,
+   0,
+   "proximal-phalanx-of-left-middle-finger",
+   [274, -141, 721],
+   "left-hand-lumbricals",
+   "FJ1510M"
+  ],
+  [
+   0.59,
+   0,
+   "left-foot-dorsal-interossei",
+   [113, -191, -58],
+   "left-common-fibular-nerve",
+   "nerves:left-common-fibular-nerve"
+  ],
+  [
+   0.59,
+   0,
+   "left-deltoid",
+   [156, -112, 1321],
+   "left-platysma",
+   "FJ1558"
+  ],
+  [
+   0.58,
+   0,
+   "right-leg-lymph-vessels",
+   [-80, -149, -24],
+   "right-common-fibular-nerve",
+   "nerves:right-common-fibular-nerve"
+  ],
+  [
+   0.58,
+   0,
+   "left-sternocleidomastoid",
+   [22, -109, 1398],
+   "left-omohyoid",
+   "FJ1565"
+  ],
+  [
+   0.58,
+   0,
+   "left-omohyoid",
+   [22, -109, 1398],
+   "left-sternocleidomastoid",
+   "FJ1573"
+  ],
+  [
+   0.57,
+   0,
+   "right-serratus-anterior",
+   [-84, -72, 1344],
+   "right-omohyoid",
+   "FJ1586"
+  ],
+  [
+   0.56,
+   0,
+   "distal-phalanx-of-right-big-toe",
+   [-114, -219, -60],
+   "right-extensor-hallucis-longus",
+   "FJ1408"
+  ],
+  [
+   0.55,
+   0,
+   "right-omohyoid",
+   [-24, -107, 1396],
+   "right-sternocleidomastoid",
+   "FJ1595"
+  ],
+  [
+   0.55,
+   0,
+   "left-extensor-digiti-minimi",
+   [231, -131, 736],
+   "left-extensor-digitorum",
+   "FJ1492M"
+  ],
+  [
+   0.54,
+   0,
+   "right-foot-dorsal-interossei",
+   [-113, -191, -57],
+   "right-common-fibular-nerve",
+   "nerves:right-common-fibular-nerve"
+  ],
+  [
+   0.52,
+   0,
+   "right-extensor-digitorum-brevis",
+   [-130, -140, -41],
+   "right-foot-veins",
+   "FJ2174"
+  ],
+  [
+   0.52,
+   0,
+   "proximal-phalanx-of-left-ring-finger",
+   [247, -150, 698],
+   "left-extensor-digitorum",
+   "FJ1492M"
+  ],
+  [
+   0.51,
+   0,
+   "right-multifidus",
+   [-22, -59, 1401],
+   "right-semispinalis",
+   "FJ1538"
+  ],
+  [
+   0.51,
+   0,
+   "right-anconeus",
+   [-228, -50, 1050],
+   "right-extensor-digitorum",
+   "FJ1492"
+  ],
+  [
+   0.51,
+   0,
+   "left-hand-dorsal-interossei",
+   [261, -121, 748],
+   "left-extensor-digitorum",
+   "FJ1492M"
+  ],
+  [
+   0.5,
+   0,
+   "left-ulna",
+   [237, -105, 850],
+   "left-extensor-indicis",
+   "FJ1493M"
+  ]
+ ],
+ "sizes": {
+  "multifidus_size": {
+   "second lumbar to third, z 1007": {
+    "left and right, cm2": [4.16, 4.16],
+    "share of the disc, %": [30, 30],
+    "published": "about 32 % of the disc (liu2024)"
+   },
+   "third lumbar to fourth, z 973": {
+    "left and right, cm2": [4.15, 4.05],
+    "share of the disc, %": [37, 36],
+    "published": "about 40 %"
+   },
+   "fourth lumbar to fifth, z 943": {
+    "left and right, cm2": [4.94, 4.8],
+    "share of the disc, %": [45, 43],
+    "published": "about 58 %; 5.2 +- 3.7 cm2 (varol2023lumbar)"
+   },
+   "fifth lumbar to sacrum, z 909": {
+    "left and right, cm2": [4.23, 4.08],
+    "share of the disc, %": [43, 41],
+    "published": "about 78 %"
+   },
+   "neck, z 1400": {
+    "left and right, cm2": [0.92, 0.81],
+    "published": "1.28 +- 0.35 cm2 together with the short rotators (varol2023neck)"
+   },
+   "neck, z 1418": {
+    "left and right, cm2": [0.84, 0.95],
+    "published": "1.28 +- 0.35 cm2 together with the short rotators (varol2023neck)"
+   },
+   "neck, z 1435": {
+    "left and right, cm2": [0.82, 1.02],
+    "published": "1.28 +- 0.35 cm2 together with the short rotators (varol2023neck)"
+   },
+   "left: lowest starts, z (the fourth opening of the sacrum lies at 839)": [841.51, 842.9, 852.64, 867.64, 867.78, 870.6],
+   "left: bundles that start in the hip bone": 1,
+   "right: lowest starts, z (the fourth opening of the sacrum lies at 839)": [841.21, 842.91, 852.52, 867.66, 867.87, 870.72],
+   "right: bundles that start in the hip bone": 1,
+   "empty room inside the outline of the bundles, % of the muscle, at z (left)": {
+    "875": 77,
+    "909": 26,
+    "943": 13,
+    "973": 21,
+    "1007": 35,
+    "1040": 12,
+    "1100": 32,
+    "1200": 23,
+    "1300": 36,
+    "1418": 45,
+    "1432": 29
+   }
+  },
+  "erector_size": {
+   "left": {
+    "contact with sacrum, hip bone and the vertebrae L4 and L5, mm2: longissimus now, before, and the tendon": [
+     [55.44, 11.47, 0.68, 0.0],
+     [481.9, 0.0, 221.59, 612.87],
+     [212.48, 0.0, 54.72, 97.38]
+    ],
+    "lowest point of longissimus now, before, and of the tendon": [849.04, 849.04, 856.0],
+    "multifidus bare from behind, cm2 in z 850 to 870, 870 to 890 ... 1090 to 1110": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.03, 0.0, 0.0, 0.5, 1.64]
+   },
+   "right": {
+    "contact with sacrum, hip bone and the vertebrae L4 and L5, mm2: longissimus now, before, and the tendon": [
+     [51.4, 9.44, 0.81, 0.0],
+     [651.45, 0.0, 307.24, 689.55],
+     [133.01, 0.0, 53.32, 105.31]
+    ],
+    "lowest point of longissimus now, before, and of the tendon": [849.04, 849.04, 856.0],
+    "multifidus bare from behind, cm2 in z 850 to 870, 870 to 890 ... 1090 to 1110": [0.0, 0.0, 0.0, 0.0, 0.0, 0.01, 0.0, 0.0, 0.03, 0.0, 0.0, 0.45, 1.69]
+   }
+  },
+  "linea_size": {
+   "length along its curve": 405.02,
+   "published length": "262 to 375 (martonovich2026)",
+   "at heights": {
+    "z 1120, above the navel": {
+     "width": 18.44,
+     "gap between the straight muscles": 14.27,
+     "mean thickness": 2.8,
+     "its front behind (+) the front of the inner edges of the muscles": -0.84,
+     "from its side to the muscle, left and right": [-1.26, -1.32]
+    },
+    "z 1060, above the navel": {
+     "width": 20.09,
+     "gap between the straight muscles": 15.84,
+     "mean thickness": 2.92,
+     "its front behind (+) the front of the inner edges of the muscles": -0.55,
+     "from its side to the muscle, left and right": [-1.33, -1.4]
+    },
+    "z 1000, above the navel": {
+     "width": 20.81,
+     "gap between the straight muscles": 16.65,
+     "mean thickness": 2.95,
+     "its front behind (+) the front of the inner edges of the muscles": -1.38,
+     "from its side to the muscle, left and right": [-1.01, -1.31]
+    },
+    "z 958, at the navel": {
+     "width": 20.0,
+     "gap between the straight muscles": 15.76,
+     "mean thickness": 4.0,
+     "its front behind (+) the front of the inner edges of the muscles": -1.43,
+     "from its side to the muscle, left and right": [-1.88, -1.61]
+    },
+    "z 900, below the navel": {
+     "width": 16.99,
+     "gap between the straight muscles": 11.65,
+     "mean thickness": 2.54,
+     "its front behind (+) the front of the inner edges of the muscles": -1.58,
+     "from its side to the muscle, left and right": [-1.22, -1.28]
+    },
+    "z 850, below the navel": {
+     "width": 12.16,
+     "gap between the straight muscles": 7.37,
+     "mean thickness": 2.55,
+     "its front behind (+) the front of the inner edges of the muscles": -3.24,
+     "from its side to the muscle, left and right": [-1.17, -1.22]
+    },
+    "z 830, below the navel": {
+     "width": 11.33,
+     "gap between the straight muscles": 6.84,
+     "mean thickness": 3.67,
+     "its front behind (+) the front of the inner edges of the muscles": -2.69,
+     "from its side to the muscle, left and right": [-1.18, -1.06]
+    },
+    "z 812, above the pubic joint": {
+     "width": 14.17,
+     "gap between the straight muscles": 11.07,
+     "mean thickness": 3.02,
+     "its front behind (+) the front of the inner edges of the muscles": -3.57,
+     "from its side to the muscle, left and right": [-0.6, -0.63]
+    }
+   },
+   "published": "width 15 to 16 above, 19 to 23 at the navel, 5 to 6 below (hubner2024); thickness 3, 1.5 to 5 (woxnerud2023)"
+  },
+  "ribs_size": {
+   "thickness beside the breastbone, space 1": 3.41,
+   "thickness beside the breastbone, space 2": 3.4,
+   "published": "second space 4.2 (wallbridge2018)",
+   "lung seen from in front in the first two rib spaces, between the bones and the outer rib muscles, cm2: before, now": [16.76, 0.0]
+  },
+  "nape_order": {
+   "before": {
+    "of so many lines through trapezius": 9634,
+    "met before trapezius: suboccipital muscles, bone or multifidus": 300,
+    "semispinalis": 0,
+    "splenius": 0,
+    "semispinalis before splenius": 2,
+    "suboccipital muscles or bone before semispinalis": 1380
+   },
+   "now": {
+    "of so many lines through trapezius": 9634,
+    "met before trapezius: suboccipital muscles, bone or multifidus": 0,
+    "semispinalis": 0,
+    "splenius": 0,
+    "semispinalis before splenius": 0,
+    "suboccipital muscles or bone before semispinalis": 29
+   }
+  },
+  "platysma_size": {
+   "left, now: from the outer to the inner end, [along the sheet, as seen from in front]": [
+    [73.09, 54.0],
+    [80.91, 59.5],
+    [77.31, 59.5],
+    [69.2, 57.5],
+    [52.96, 43.5]
+   ],
+   "left, before: from the outer to the inner end, [along the sheet, as seen from in front]": [
+    [0, 0],
+    [0, 0],
+    [0, 0],
+    [0.72, 0.5],
+    [1.17, 1.0]
+   ],
+   "right, now: from the outer to the inner end, [along the sheet, as seen from in front]": [
+    [72.3, 52.0],
+    [82.56, 60.0],
+    [77.88, 60.0],
+    [69.7, 58.0],
+    [54.99, 45.0]
+   ],
+   "right, before: from the outer to the inner end, [along the sheet, as seen from in front]": [
+    [0, 0],
+    [0, 0],
+    [0.6, 0.5],
+    [3.5, 2.0],
+    [3.34, 2.5]
+   ],
+   "published": "83.6 +- 19.1, 80.1 +- 14.0, 74.8 +- 14.5, 67.2 +- 13.7, 54.6 +- 7.1 from the outer to the inner end (kim2023)"
+  },
+  "platysma_cover": {
+   "left: mm2 seen before it, by how much at most, where": {
+    "left-cervical-plexus": [
+     216.5,
+     8.0,
+     [69, -93, 1376]
+    ],
+    "left-deltoid": [
+     10.25,
+     7.84,
+     [163, -101, 1336]
+    ],
+    "left-sternocleidomastoid": [
+     7.25,
+     0.47,
+     [37, -112, 1409]
+    ],
+    "left-external-jugular-vein": [
+     5.75,
+     0.81,
+     [50, -96, 1407]
+    ],
+    "left-pectoralis-major": [
+     3.0,
+     0.93,
+     [81, -179, 1274]
+    ],
+    "left-intercostal-nerves": [
+     2.0,
+     7.23,
+     [33, -182, 1292]
+    ]
+   },
+   "right: mm2 seen before it, by how much at most, where": {
+    "right-cervical-plexus": [
+     214.75,
+     7.97,
+     [75, -113, 1353]
+    ],
+    "right-deltoid": [
+     12.0,
+     7.88,
+     [164, -102, 1334]
+    ],
+    "right-pectoralis-major": [
+     6.75,
+     0.95,
+     [121, -147, 1285]
+    ],
+    "right-external-jugular-vein": [
+     3.0,
+     0.56,
+     [51, -97, 1401]
+    ],
+    "right-intercostal-nerves": [
+     2.0,
+     7.73,
+     [34, -183, 1292]
+    ],
+    "right-cephalic-vein": [
+     2.0,
+     2.09,
+     [142, -129, 1296]
+    ]
+   }
+  },
+  "feet_size": {
+   "left-foot-dorsal-interossei, cm3 from the inner side outward": [4.15, 3.49, 2.53, 2.37],
+   "left-extensor-digitorum-brevis, cm3 from the inner side outward": [5.59, 0.12, 0.11, 0.11],
+   "right-foot-dorsal-interossei, cm3 from the inner side outward": [4.18, 3.44, 2.54, 2.35],
+   "right-extensor-digitorum-brevis, cm3 from the inner side outward": [5.54, 0.12, 0.11, 0.1],
+   "published": "first dorsal interosseous 4.0; extensor digitorum brevis 7.7, in one woman (franettovich2021)"
+  },
+  "nerve_of_the_instep": {
+   "left, before: nerve above the tendon, mm2 and mm at most": [1.64, 2.24],
+   "left, now: nerve above the tendon, mm2 and mm at most": [0, 0],
+   "right, before: nerve above the tendon, mm2 and mm at most": [2.69, 3.24],
+   "right, now: nerve above the tendon, mm2 and mm at most": [0, 0]
+  },
+  "sartorius_size": {
+   "left: length of its hold in the shin bone": 31.25,
+   "left: least distance from the shin bone in each 10 mm of height from z 260 to 340, now and before": [
+    [null, -0.7, -0.59, -0.58, -0.52, 0.32, 0.45, 2.52],
+    [null, 9.66, 9.11, 8.09, 6.94, 6.15, 5.83, 7.28]
+   ],
+   "left: its section at z 360, 340, 320 and 310, cm2, now and before": [
+    [0.44, 0.45, 0.73, 0.52],
+    [0.53, 0.57, 0.97, 0.74]
+   ],
+   "left: gracilis and semitendinosus seen outside it from the inner side below z 400, mm2 and mm at most, now and before": [
+    {},
+    {}
+   ],
+   "right: length of its hold in the shin bone": 31.13,
+   "right: least distance from the shin bone in each 10 mm of height from z 260 to 340, now and before": [
+    [null, -0.64, -0.58, -0.59, -0.54, 0.27, 0.28, 2.3],
+    [null, 9.3, 8.56, 7.77, 6.73, 5.67, 5.45, 7.02]
+   ],
+   "right: its section at z 360, 340, 320 and 310, cm2, now and before": [
+    [0.43, 0.44, 0.74, 0.52],
+    [0.53, 0.57, 0.97, 0.74]
+   ],
+   "right: gracilis and semitendinosus seen outside it from the inner side below z 400, mm2 and mm at most, now and before": [
+    {},
+    {}
+   ],
+   "published": "32, 26 to 37 (lee2014)"
+  },
+  "fingers_cover": {
+   "left index": {
+    "of its outer face in bone, mm2": 3.13,
+    "least distance of its outer face from bone": -0.35
+   },
+   "left middle": {
+    "of its outer face in bone, mm2": 2.97,
+    "least distance of its outer face from bone": -0.36
+   },
+   "left ring": {
+    "of its outer face in bone, mm2": 2.34,
+    "least distance of its outer face from bone": -0.4
+   },
+   "left little": {
+    "of its outer face in bone, mm2": 3.71,
+    "least distance of its outer face from bone": -0.27
+   },
+   "right index": {
+    "of its outer face in bone, mm2": 1.72,
+    "least distance of its outer face from bone": -0.38
+   },
+   "right middle": {
+    "of its outer face in bone, mm2": 2.5,
+    "least distance of its outer face from bone": -0.64
+   },
+   "right ring": {
+    "of its outer face in bone, mm2": 5.17,
+    "least distance of its outer face from bone": -0.28
+   },
+   "right little": {
+    "of its outer face in bone, mm2": 3.4,
+    "least distance of its outer face from bone": -0.22
+   }
+  }
+ },
+ "new objects": {
+  "inner-intercostal-muscles": {
+   "what": "new object",
+   "part": "inner-intercostal-muscles",
+   "kind": "muscle",
+   "triangles": 4000,
+   "pieces": 4,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.002,
+   "edges, all": 6000,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 26.52,
+   "skin": {
+    "nearest to the skin": 12.13,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "ends, mm from the bone (below 0 inside)": {
+    "upper ends": [-1.09, -2.13, -0.89, -0.8],
+    "lower ends": [-1.05, -1.0, -1.08, -1.18]
+   },
+   "overlaps over 0.5 mm, worst first": [
+    [
+     2.22,
+     "sternum",
+     [16, -168, 1287]
+    ],
+    [
+     2.13,
+     "right-rib-01",
+     [-37, -70, 1361]
+    ],
+    [
+     1.43,
+     "right-intercostal-nerves",
+     [-36, -153, 1293]
+    ],
+    [
+     1.35,
+     "left-intercostal-nerves",
+     [34, -156, 1293]
+    ],
+    [
+     1.33,
+     "rib-cartilages",
+     [38, -178, 1258]
+    ],
+    [
+     1.28,
+     "left-rib-02",
+     [47, -156, 1288]
+    ],
+    [
+     1.23,
+     "left-rib-03",
+     [96, -112, 1287]
+    ],
+    [
+     1.22,
+     "left-rib-01",
+     [44, -72, 1357]
+    ],
+    [
+     1.18,
+     "right-rib-03",
+     [-82, -55, 1321]
+    ],
+    [
+     1.14,
+     "right-pectoralis-minor",
+     [-77, -152, 1266]
+    ],
+    [
+     1.13,
+     "right-brachial-plexus",
+     [-31, -71, 1354]
+    ],
+    [
+     1.12,
+     "right-rib-02",
+     [-44, -158, 1287]
+    ],
+    [
+     0.98,
+     "right-chest-wall-veins",
+     [-39, -69, 1350]
+    ],
+    [
+     0.97,
+     "outer-intercostal-muscles",
+     [45, -151, 1292]
+    ],
+    [
+     0.91,
+     "rib-arteries",
+     [94, -95, 1308]
+    ],
+    [
+     0.89,
+     "right-transversus-thoracis",
+     [-42, -158, 1287]
+    ],
+    [
+     0.88,
+     "left-chest-wall-veins",
+     [83, -72, 1329]
+    ],
+    [
+     0.84,
+     "left-pectoralis-major",
+     [33, -179, 1258]
+    ],
+    [
+     0.81,
+     "right-pectoralis-major",
+     [-32, -179, 1257]
+    ],
+    [
+     0.62,
+     "left-brachial-plexus",
+     [29, -71, 1355]
+    ]
+   ]
+  },
+  "left-erector-spinae": {
+   "what": "new object",
+   "part": "left-erector-spinae",
+   "kind": "tendon",
+   "triangles": 956,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0405,
+   "edges, all": 1434,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 7.74,
+   "skin": {
+    "nearest to the skin": 11.23,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "ends, mm from the bone (below 0 inside)": {
+    "inner border, on the crest of the sacrum and the spines of the lumbar vertebrae 5 to 1": [-1.66, -2.2, -1.79, -1.86, -0.5, -2.32]
+   },
+   "overlaps over 0.5 mm, worst first": [
+    [
+     2.69,
+     "twelfth-thoracic-vertebra",
+     [1, -28, 1056]
+    ],
+    [
+     2.38,
+     "fourth-lumbar-vertebra",
+     [1, -29, 952]
+    ],
+    [
+     2.38,
+     "fifth-lumbar-vertebra",
+     [1, -23, 928]
+    ],
+    [
+     2.32,
+     "first-lumbar-vertebra",
+     [2, -34, 1020]
+    ],
+    [
+     2.01,
+     "third-lumbar-vertebra",
+     [2, -34, 971]
+    ],
+    [
+     1.66,
+     "sacrum",
+     [7, 2, 856]
+    ],
+    [
+     1.12,
+     "spine-ligaments",
+     [0, -34, 998]
+    ],
+    [
+     1.06,
+     "left-multifidus",
+     [5, -25, 1077]
+    ],
+    [
+     0.83,
+     "left-serratus-posterior-inferior",
+     [2, -33, 971]
+    ],
+    [
+     0.68,
+     "second-lumbar-vertebra",
+     [1, -34, 998]
+    ],
+    [
+     0.64,
+     "deep-spine-muscles",
+     [2, -34, 1015]
+    ],
+    [
+     0.59,
+     "right-serratus-posterior-inferior",
+     [1, -34, 984]
+    ]
+   ]
+  },
+  "left-extensor-digitorum": {
+   "what": "new object",
+   "part": "left-extensor-digitorum",
+   "kind": "tendon",
+   "triangles": 1856,
+   "pieces": 4,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0248,
+   "edges, all": 2784,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 2.17,
+   "skin": {
+    "nearest to the skin": -0.63,
+    "points in the layer": 6,
+    "points outside": 0
+   },
+   "ends, mm from the bone (below 0 inside)": {
+    "end tendons, in the last bones of the fingers": {
+     "little": [-0.57, -0.53],
+     "ring": [-0.56, -0.53],
+     "middle": [-0.63, -0.44],
+     "index": [-0.6, -0.51]
+    }
+   },
+   "overlaps over 0.5 mm, worst first": [
+    [
+     1.27,
+     "left-hand-veins",
+     [246, -131, 727]
+    ],
+    [
+     1.06,
+     "proximal-phalanx-of-left-ring-finger",
+     [247, -146, 705]
+    ],
+    [
+     1.03,
+     "proximal-phalanx-of-left-index-finger",
+     [292, -139, 707]
+    ],
+    [
+     0.96,
+     "left-extensor-digiti-minimi",
+     [231, -138, 729]
+    ],
+    [
+     0.81,
+     "proximal-phalanx-of-left-little-finger",
+     [226, -151, 708]
+    ],
+    [
+     0.75,
+     "left-hand-lumbricals",
+     [252, -150, 699]
+    ],
+    [
+     0.74,
+     "proximal-phalanx-of-left-middle-finger",
+     [272, -137, 718]
+    ],
+    [
+     0.7,
+     "left-hand-arteries",
+     [296, -136, 718]
+    ],
+    [
+     0.69,
+     "middle-phalanx-of-left-middle-finger",
+     [273, -158, 683]
+    ],
+    [
+     0.68,
+     "middle-phalanx-of-left-little-finger",
+     [225, -160, 696]
+    ],
+    [
+     0.66,
+     "left-second-metacarpal-bone",
+     [281, -133, 721]
+    ],
+    [
+     0.65,
+     "left-hand-dorsal-interossei",
+     [240, -139, 725]
+    ],
+    [
+     0.64,
+     "middle-phalanx-of-left-index-finger",
+     [299, -154, 683]
+    ],
+    [
+     0.63,
+     "distal-phalanx-of-left-middle-finger",
+     [277, -182, 661]
+    ],
+    [
+     0.6,
+     "left-fourth-metacarpal-bone",
+     [248, -132, 728]
+    ],
+    [
+     0.6,
+     "left-fifth-metacarpal-bone",
+     [232, -135, 734]
+    ],
+    [
+     0.6,
+     "distal-phalanx-of-left-index-finger",
+     [307, -174, 670]
+    ],
+    [
+     0.59,
+     "distal-phalanx-of-left-little-finger",
+     [222, -172, 685]
+    ],
+    [
+     0.58,
+     "middle-phalanx-of-left-ring-finger",
+     [248, -171, 675]
+    ],
+    [
+     0.56,
+     "distal-phalanx-of-left-ring-finger",
+     [249, -183, 669]
+    ],
+    [
+     0.52,
+     "left-third-metacarpal-bone",
+     [263, -133, 723]
+    ]
+   ]
+  },
+  "left-extensor-digitorum-brevis": {
+   "what": "new object",
+   "part": "left-extensor-digitorum-brevis",
+   "kind": "muscle",
+   "triangles": 742,
+   "pieces": 4,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.1054,
+   "edges, all": 1113,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 56,
+   "volume, cm3": 5.93,
+   "skin": {
+    "nearest to the skin": 1.82,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "ends, mm from the bone (below 0 inside)": {
+    "rear end of the belly, on the heel bone": [-0.14],
+    "rear ends of the tendons, in the belly": [-1.97, -1.95, -1.93],
+    "front ends, in the long tendons of toes 2, 3, 4": [-1.17, -0.48, -0.75]
+   },
+   "overlaps over 0.5 mm, worst first": [
+    [
+     1.32,
+     "left-extensor-digitorum-longus",
+     [123, -194, -53]
+    ],
+    [
+     1.05,
+     "left-ankle-retinacula",
+     [97, -76, -29]
+    ],
+    [
+     1.03,
+     "left-calcaneus",
+     [99, -80, -26]
+    ],
+    [
+     0.98,
+     "left-foot-veins",
+     [119, -113, -24]
+    ],
+    [
+     0.7,
+     "left-foot-arteries",
+     [108, -96, -31]
+    ],
+    [
+     0.69,
+     "left-extensor-hallucis-brevis",
+     [103, -98, -19]
+    ],
+    [
+     0.68,
+     "left-cuboid-bone",
+     [101, -84, -32]
+    ],
+    [
+     0.55,
+     "left-fibularis-tertius",
+     [108, -93, -21]
+    ]
+   ]
+  },
+  "left-foot-dorsal-interossei": {
+   "what": "new object",
+   "part": "left-foot-dorsal-interossei",
+   "kind": "muscle",
+   "triangles": 1080,
+   "pieces": 4,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0004,
+   "edges, all": 1620,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 109,
+   "volume, cm3": 12.54,
+   "skin": {
+    "nearest to the skin": 6.23,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "ends, mm from the bone (below 0 inside)": {
+    "head on the inner neighbor": [-0.52, -0.57, -0.56, -0.57],
+    "head on the outer neighbor": [-0.49, -0.53, -0.64, -0.49],
+    "front ends, on the first bones of toes 2, 2, 3, 4": [-0.61, -0.71, -0.77, -0.51]
+   },
+   "overlaps over 0.5 mm, worst first": [
+    [
+     3.73,
+     "left-foot-arteries",
+     [112, -153, -40]
+    ],
+    [
+     3.65,
+     "left-foot-veins",
+     [114, -155, -40]
+    ],
+    [
+     1.19,
+     "left-first-metatarsal-bone",
+     [93, -137, -33]
+    ],
+    [
+     1.04,
+     "left-second-metatarsal-bone",
+     [104, -147, -38]
+    ],
+    [
+     0.97,
+     "left-fourth-metatarsal-bone",
+     [128, -152, -54]
+    ],
+    [
+     0.95,
+     "proximal-phalanx-of-left-third-toe",
+     [136, -184, -61]
+    ],
+    [
+     0.88,
+     "left-third-metatarsal-bone",
+     [118, -149, -47]
+    ],
+    [
+     0.83,
+     "left-fifth-metatarsal-bone",
+     [135, -138, -54]
+    ],
+    [
+     0.71,
+     "proximal-phalanx-of-left-second-toe",
+     [124, -192, -58]
+    ],
+    [
+     0.69,
+     "left-foot-plantar-interossei",
+     [113, -146, -41]
+    ],
+    [
+     0.63,
+     "left-common-fibular-nerve",
+     [113, -191, -58]
+    ],
+    [
+     0.51,
+     "proximal-phalanx-of-left-fourth-toe",
+     [146, -171, -62]
+    ]
+   ]
+  },
+  "left-multifidus": {
+   "what": "new object",
+   "part": "left-multifidus",
+   "kind": "muscle",
+   "triangles": 7896,
+   "pieces": 70,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.022,
+   "edges, all": 11844,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 3771,
+   "volume, cm3": 116.98,
+   "skin": {
+    "nearest to the skin": 8.51,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "ends, mm from the bone (below 0 inside)": {
+    "upper ends, on spines": [-0.97, -0.97, -0.98, -1.2, -0.96, -1.01, -0.98, -0.95, -1.01, -0.93, -0.97, -0.94, -0.99, -0.92, -1.1, -1.1, -1.13, -1.01, -1.08, -0.64, -0.9, -1.02, -0.89, -0.91, -0.97, -0.92, -0.99, -1.22, -0.88, -0.86, -0.92, -0.94, -0.85, -0.88, -0.96, -0.84, -0.97, -0.88, -0.82, -0.82, -0.82, -0.81, -0.87, -0.81, -0.8, -0.89, -0.79, -0.83, -0.78, -0.78, -0.78, -0.77, -0.78, -0.78, -0.85, -0.79, -0.78, -0.75, -0.74, -0.98, -0.78, -0.73, -0.89, -0.76, -0.77, -0.76, -0.75, -0.78, -0.73, -0.76],
+    "lower ends, on vertebrae, sacrum and hip bone": [-2.02, -1.13, -1.12, -1.12, -1.22, -1.04, -1.14, -1.08, -2.43, -1.16, -1.11, -1.07, -1.38, -0.99, -1.52, -1.42, -1.16, -1.08, -0.96, -1.33, -1.22, -1.35, -1.05, -1.03, -1.26, -1.18, -1.08, -1.12, -1.08, -1.05, -0.95, -1.02, -0.94, -0.87, -0.93, -0.86, -0.92, -0.86, -0.91, -0.85, -0.9, -0.84, -1.02, -0.84, -1.01, -1.03, -1.01, -1.03, -0.81, -1.02, -0.8, -0.93, -0.8, -0.95, -1.04, -1.0, -1.05, -1.0, -0.98, -0.78, -0.77, -0.82, -0.82, -0.78, -0.77, -0.77, -0.82, -0.77, -0.81, -0.77]
+   },
+   "overlaps over 0.5 mm, worst first": [
+    [
+     2.87,
+     "fifth-lumbar-vertebra",
+     [24, -39, 926]
+    ],
+    [
+     2.73,
+     "left-erector-spinae",
+     [31, -48, 963]
+    ],
+    [
+     2.59,
+     "sacrum",
+     [18, -27, 891]
+    ],
+    [
+     2.15,
+     "fourth-lumbar-vertebra",
+     [20, -49, 954]
+    ],
+    [
+     1.98,
+     "left-thoracic-spinal-nerves",
+     [17, -27, 1311]
+    ],
+    [
+     1.96,
+     "left-semispinalis",
+     [4, -25, 1339]
+    ],
+    [
+     1.65,
+     "left-lumbar-spinal-nerves",
+     [20, -51, 1003]
+    ],
+    [
+     1.59,
+     "deep-spine-muscles",
+     [5, -44, 1433]
+    ],
+    [
+     1.52,
+     "left-hip-bone",
+     [36, -11, 898]
+    ],
+    [
+     1.41,
+     "tenth-thoracic-vertebra",
+     [5, -26, 1115]
+    ],
+    [
+     1.35,
+     "second-lumbar-vertebra",
+     [16, -53, 1029]
+    ],
+    [
+     1.29,
+     "sixth-thoracic-vertebra",
+     [0, -6, 1216]
+    ],
+    [
+     1.28,
+     "seventh-thoracic-vertebra",
+     [0, -6, 1183]
+    ],
+    [
+     1.22,
+     "third-lumbar-vertebra",
+     [18, -55, 1003]
+    ],
+    [
+     1.22,
+     "seventh-cervical-vertebra",
+     [2, -29, 1367]
+    ],
+    [
+     1.22,
+     "first-lumbar-vertebra",
+     [16, -46, 1056]
+    ],
+    [
+     1.18,
+     "sixth-cervical-vertebra",
+     [3, -52, 1390]
+    ],
+    [
+     1.17,
+     "third-thoracic-vertebra",
+     [17, -41, 1330]
+    ],
+    [
+     1.12,
+     "twelfth-thoracic-vertebra",
+     [18, -38, 1087]
+    ],
+    [
+     1.12,
+     "eighth-thoracic-vertebra",
+     [0, -5, 1158]
+    ],
+    [
+     1.04,
+     "eleventh-thoracic-vertebra",
+     [6, -34, 1090]
+    ],
+    [
+     1.03,
+     "ninth-thoracic-vertebra",
+     [0, -10, 1131]
+    ],
+    [
+     1.01,
+     "right-erector-spinae",
+     [2, -8, 1188]
+    ],
+    [
+     1.01,
+     "fourth-thoracic-vertebra",
+     [17, -31, 1309]
+    ],
+    [
+     1.0,
+     "second-thoracic-vertebra",
+     [17, -51, 1351]
+    ],
+    [
+     0.97,
+     "fifth-thoracic-vertebra",
+     [0, -4, 1245]
+    ],
+    [
+     0.89,
+     "left-suboccipital-muscles",
+     [2, -40, 1439]
+    ],
+    [
+     0.88,
+     "fourth-cervical-vertebra",
+     [3, -47, 1409]
+    ],
+    [
+     0.85,
+     "first-thoracic-vertebra",
+     [6, -42, 1357]
+    ],
+    [
+     0.82,
+     "fifth-cervical-vertebra",
+     [18, -65, 1408]
+    ],
+    [
+     0.81,
+     "axis",
+     [3, -40, 1436]
+    ],
+    [
+     0.77,
+     "third-cervical-vertebra",
+     [2, -46, 1423]
+    ]
+   ]
+  },
+  "linea-alba": {
+   "what": "new object",
+   "part": "linea-alba",
+   "kind": "tendon",
+   "triangles": 920,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.5226,
+   "edges, all": 1380,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 18.87,
+   "skin": {
+    "nearest to the skin": 0.3,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "ends, mm from the bone (below 0 inside)": {
+    "upper end, on the breastbone": [-1.04],
+    "lower end, on the pubic bones and the disc between them": [0.15]
+   },
+   "overlaps over 0.5 mm, worst first": [
+    [
+     1.87,
+     "right-rectus-abdominis",
+     [-9, -195, 961]
+    ],
+    [
+     1.83,
+     "left-rectus-abdominis",
+     [7, -194, 953]
+    ],
+    [
+     1.42,
+     "sternum",
+     [-1, -206, 1166]
+    ],
+    [
+     0.99,
+     "left-transversus-thoracis",
+     [5, -207, 1166]
+    ],
+    [
+     0.98,
+     "right-transversus-thoracis",
+     [-4, -207, 1166]
+    ]
+   ]
+  },
+  "right-erector-spinae": {
+   "what": "new object",
+   "part": "right-erector-spinae",
+   "kind": "tendon",
+   "triangles": 956,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0455,
+   "edges, all": 1434,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 7.35,
+   "skin": {
+    "nearest to the skin": 10.85,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "ends, mm from the bone (below 0 inside)": {
+    "inner border, on the crest of the sacrum and the spines of the lumbar vertebrae 5 to 1": [-1.13, -2.34, -1.71, -1.78, -0.01, -2.27]
+   },
+   "overlaps over 0.5 mm, worst first": [
+    [
+     2.45,
+     "twelfth-thoracic-vertebra",
+     [-2, -29, 1056]
+    ],
+    [
+     2.39,
+     "fifth-lumbar-vertebra",
+     [-3, -23, 930]
+    ],
+    [
+     2.27,
+     "first-lumbar-vertebra",
+     [-4, -34, 1020]
+    ],
+    [
+     2.22,
+     "third-lumbar-vertebra",
+     [-3, -34, 972]
+    ],
+    [
+     2.02,
+     "fourth-lumbar-vertebra",
+     [-3, -30, 953]
+    ],
+    [
+     1.13,
+     "sacrum",
+     [-8, 2, 856]
+    ],
+    [
+     1.11,
+     "spine-ligaments",
+     [-1, -33, 996]
+    ],
+    [
+     0.96,
+     "deep-spine-muscles",
+     [-3, -34, 1014]
+    ],
+    [
+     0.89,
+     "right-multifidus",
+     [-6, -19, 902]
+    ]
+   ]
+  },
+  "right-extensor-digitorum": {
+   "what": "new object",
+   "part": "right-extensor-digitorum",
+   "kind": "tendon",
+   "triangles": 1856,
+   "pieces": 4,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0446,
+   "edges, all": 2784,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 2.4,
+   "skin": {
+    "nearest to the skin": -0.94,
+    "points in the layer": 25,
+    "points outside": 0
+   },
+   "ends, mm from the bone (below 0 inside)": {
+    "end tendons, in the last bones of the fingers": {
+     "little": [-0.65, -0.14],
+     "ring": [-0.58, -0.45],
+     "middle": [-0.64, -0.44],
+     "index": [-0.55, -0.43]
+    }
+   },
+   "overlaps over 0.5 mm, worst first": [
+    [
+     1.46,
+     "proximal-phalanx-of-right-index-finger",
+     [-294, -137, 720]
+    ],
+    [
+     1.23,
+     "right-hand-veins",
+     [-245, -131, 727]
+    ],
+    [
+     1.01,
+     "proximal-phalanx-of-right-little-finger",
+     [-231, -142, 724]
+    ],
+    [
+     0.96,
+     "right-hand-arteries",
+     [-294, -136, 721]
+    ],
+    [
+     0.95,
+     "right-extensor-digiti-minimi",
+     [-230, -138, 729]
+    ],
+    [
+     0.85,
+     "proximal-phalanx-of-right-ring-finger",
+     [-246, -152, 695]
+    ],
+    [
+     0.84,
+     "right-fifth-metacarpal-bone",
+     [-233, -136, 734]
+    ],
+    [
+     0.83,
+     "right-hand-dorsal-interossei",
+     [-240, -140, 726]
+    ],
+    [
+     0.73,
+     "right-fourth-metacarpal-bone",
+     [-247, -133, 727]
+    ],
+    [
+     0.71,
+     "right-hand-lumbricals",
+     [-230, -150, 710]
+    ],
+    [
+     0.69,
+     "proximal-phalanx-of-right-middle-finger",
+     [-273, -136, 719]
+    ],
+    [
+     0.65,
+     "right-hand-palmar-interossei",
+     [-280, -140, 718]
+    ],
+    [
+     0.65,
+     "distal-phalanx-of-right-little-finger",
+     [-222, -173, 685]
+    ],
+    [
+     0.64,
+     "right-second-metacarpal-bone",
+     [-282, -132, 722]
+    ],
+    [
+     0.64,
+     "distal-phalanx-of-right-middle-finger",
+     [-277, -182, 660]
+    ],
+    [
+     0.62,
+     "middle-phalanx-of-right-index-finger",
+     [-299, -153, 684]
+    ],
+    [
+     0.61,
+     "distal-phalanx-of-right-ring-finger",
+     [-250, -183, 669]
+    ],
+    [
+     0.6,
+     "middle-phalanx-of-right-ring-finger",
+     [-245, -159, 688]
+    ],
+    [
+     0.55,
+     "middle-phalanx-of-right-little-finger",
+     [-225, -156, 700]
+    ],
+    [
+     0.55,
+     "distal-phalanx-of-right-index-finger",
+     [-307, -173, 670]
+    ],
+    [
+     0.53,
+     "right-third-metacarpal-bone",
+     [-263, -133, 723]
+    ],
+    [
+     0.51,
+     "middle-phalanx-of-right-middle-finger",
+     [-271, -158, 682]
+    ]
+   ]
+  },
+  "right-extensor-digitorum-brevis": {
+   "what": "new object",
+   "part": "right-extensor-digitorum-brevis",
+   "kind": "muscle",
+   "triangles": 742,
+   "pieces": 4,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.1054,
+   "edges, all": 1113,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 63,
+   "volume, cm3": 5.88,
+   "skin": {
+    "nearest to the skin": 2.37,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "ends, mm from the bone (below 0 inside)": {
+    "rear end of the belly, on the heel bone": [-0.36],
+    "rear ends of the tendons, in the belly": [-2.0, -1.92, -1.95],
+    "front ends, in the long tendons of toes 2, 3, 4": [-1.38, -0.64, -0.66]
+   },
+   "overlaps over 0.5 mm, worst first": [
+    [
+     1.38,
+     "right-extensor-digitorum-longus",
+     [-123, -194, -53]
+    ],
+    [
+     1.04,
+     "right-ankle-retinacula",
+     [-96, -75, -30]
+    ],
+    [
+     1.03,
+     "right-foot-veins",
+     [-120, -111, -24]
+    ],
+    [
+     0.97,
+     "right-calcaneus",
+     [-98, -75, -34]
+    ],
+    [
+     0.87,
+     "right-foot-arteries",
+     [-105, -95, -26]
+    ],
+    [
+     0.64,
+     "right-cuboid-bone",
+     [-102, -84, -34]
+    ],
+    [
+     0.5,
+     "right-fibularis-tertius",
+     [-108, -93, -21]
+    ]
+   ]
+  },
+  "right-foot-dorsal-interossei": {
+   "what": "new object",
+   "part": "right-foot-dorsal-interossei",
+   "kind": "muscle",
+   "triangles": 1080,
+   "pieces": 4,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0002,
+   "edges, all": 1620,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 99,
+   "volume, cm3": 12.5,
+   "skin": {
+    "nearest to the skin": 7.61,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "ends, mm from the bone (below 0 inside)": {
+    "head on the inner neighbor": [-0.53, -0.61, -0.52, -0.52],
+    "head on the outer neighbor": [-0.62, -0.57, -0.72, -0.54],
+    "front ends, on the first bones of toes 2, 2, 3, 4": [-0.7, -0.64, -0.62, -0.53]
+   },
+   "overlaps over 0.5 mm, worst first": [
+    [
+     3.69,
+     "right-foot-arteries",
+     [-112, -152, -40]
+    ],
+    [
+     3.64,
+     "right-foot-veins",
+     [-114, -156, -40]
+    ],
+    [
+     1.17,
+     "right-second-metatarsal-bone",
+     [-105, -145, -36]
+    ],
+    [
+     1.05,
+     "right-fourth-metatarsal-bone",
+     [-127, -149, -50]
+    ],
+    [
+     1.03,
+     "right-third-metatarsal-bone",
+     [-114, -142, -45]
+    ],
+    [
+     0.87,
+     "right-fifth-metatarsal-bone",
+     [-126, -125, -49]
+    ],
+    [
+     0.81,
+     "proximal-phalanx-of-right-second-toe",
+     [-112, -189, -57]
+    ],
+    [
+     0.79,
+     "right-first-metatarsal-bone",
+     [-94, -151, -42]
+    ],
+    [
+     0.64,
+     "right-foot-plantar-interossei",
+     [-126, -151, -51]
+    ],
+    [
+     0.62,
+     "proximal-phalanx-of-right-third-toe",
+     [-136, -184, -61]
+    ],
+    [
+     0.58,
+     "right-common-fibular-nerve",
+     [-113, -191, -57]
+    ],
+    [
+     0.53,
+     "proximal-phalanx-of-right-fourth-toe",
+     [-146, -170, -61]
+    ]
+   ]
+  },
+  "right-multifidus": {
+   "what": "new object",
+   "part": "right-multifidus",
+   "kind": "muscle",
+   "triangles": 7896,
+   "pieces": 70,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.027,
+   "edges, all": 11844,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 3918,
+   "volume, cm3": 112.28,
+   "skin": {
+    "nearest to the skin": 8.63,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "ends, mm from the bone (below 0 inside)": {
+    "upper ends, on spines": [-0.97, -1.0, -0.98, -1.04, -0.96, -0.96, -1.11, -0.96, -1.02, -0.92, -1.04, -0.99, -1.05, -0.92, -1.08, -1.22, -1.07, -0.93, -0.9, -0.77, -0.9, -0.89, -0.89, -0.92, -0.88, -0.94, -0.88, -1.17, -0.95, -0.88, -1.04, -0.94, -0.85, -0.84, -0.84, -0.86, -0.92, -0.93, -0.82, -0.83, -0.91, -0.81, -0.84, -0.82, -0.91, -0.86, -0.91, -0.79, -0.78, -0.78, -0.78, -0.77, -0.84, -0.77, -0.93, -0.78, -0.75, -0.78, -0.74, -0.74, -0.75, -0.79, -0.88, -0.75, -0.72, -0.78, -0.88, -0.88, -0.89, -0.87],
+    "lower ends, on vertebrae, sacrum and hip bone": [-2.06, -1.13, -1.02, -1.18, -1.3, -1.09, -1.14, -1.08, -2.71, -1.22, -1.13, -1.0, -1.35, -1.47, -1.13, -1.73, -1.37, -1.58, -1.06, -1.34, -1.33, -1.01, -1.16, -1.03, -1.21, -1.03, -1.14, -1.03, -1.01, -1.02, -1.02, -1.02, -1.01, -0.96, -1.0, -0.96, -0.92, -0.95, -0.92, -0.95, -0.91, -0.95, -0.81, -0.93, -0.8, -0.82, -0.79, -0.81, -0.83, -0.8, -0.83, -0.8, -0.82, -0.8, -0.99, -0.82, -1.03, -1.01, -1.01, -0.74, -0.74, -0.86, -0.86, -0.96, -0.91, -1.16, -0.83, -0.8, -0.83, -0.79]
+   },
+   "overlaps over 0.5 mm, worst first": [
+    [
+     2.82,
+     "sacrum",
+     [-19, -26, 891]
+    ],
+    [
+     2.6,
+     "fifth-lumbar-vertebra",
+     [-25, -39, 926]
+    ],
+    [
+     2.41,
+     "right-erector-spinae",
+     [-20, -38, 1076]
+    ],
+    [
+     2.33,
+     "right-thoracic-spinal-nerves",
+     [-21, -14, 1240]
+    ],
+    [
+     2.28,
+     "fourth-lumbar-vertebra",
+     [-14, -45, 955]
+    ],
+    [
+     1.92,
+     "right-semispinalis",
+     [-7, -32, 1357]
+    ],
+    [
+     1.65,
+     "deep-spine-muscles",
+     [-20, -22, 1290]
+    ],
+    [
+     1.53,
+     "tenth-thoracic-vertebra",
+     [-7, -26, 1116]
+    ],
+    [
+     1.48,
+     "right-serratus-posterior-superior",
+     [-4, -25, 1370]
+    ],
+    [
+     1.38,
+     "right-lumbar-spinal-nerves",
+     [-28, -43, 948]
+    ],
+    [
+     1.33,
+     "third-lumbar-vertebra",
+     [-20, -55, 1002]
+    ],
+    [
+     1.28,
+     "right-suboccipital-muscles",
+     [-4, -39, 1439]
+    ],
+    [
+     1.24,
+     "first-thoracic-vertebra",
+     [-2, -23, 1353]
+    ],
+    [
+     1.22,
+     "first-lumbar-vertebra",
+     [-5, -34, 1023]
+    ],
+    [
+     1.2,
+     "eighth-thoracic-vertebra",
+     [-2, -6, 1157]
+    ],
+    [
+     1.16,
+     "fifth-cervical-vertebra",
+     [-19, -65, 1410]
+    ],
+    [
+     1.13,
+     "fifth-thoracic-vertebra",
+     [-7, -17, 1264]
+    ],
+    [
+     1.11,
+     "second-lumbar-vertebra",
+     [-3, -45, 1002]
+    ],
+    [
+     1.09,
+     "right-hip-bone",
+     [-36, -12, 898]
+    ],
+    [
+     1.08,
+     "ninth-thoracic-vertebra",
+     [-2, -10, 1131]
+    ],
+    [
+     1.06,
+     "seventh-cervical-vertebra",
+     [-4, -38, 1371]
+    ],
+    [
+     1.04,
+     "twelfth-thoracic-vertebra",
+     [-5, -36, 1059]
+    ],
+    [
+     1.04,
+     "eleventh-thoracic-vertebra",
+     [-7, -33, 1089]
+    ],
+    [
+     1.03,
+     "third-thoracic-vertebra",
+     [-19, -40, 1331]
+    ],
+    [
+     1.02,
+     "right-splenius",
+     [-4, -25, 1370]
+    ],
+    [
+     1.0,
+     "second-thoracic-vertebra",
+     [-20, -51, 1353]
+    ],
+    [
+     0.99,
+     "fourth-thoracic-vertebra",
+     [-2, -5, 1281]
+    ],
+    [
+     0.94,
+     "sixth-cervical-vertebra",
+     [-18, -64, 1392]
+    ],
+    [
+     0.93,
+     "sixth-thoracic-vertebra",
+     [-1, -4, 1220]
+    ],
+    [
+     0.92,
+     "seventh-thoracic-vertebra",
+     [-5, -14, 1200]
+    ],
+    [
+     0.89,
+     "axis",
+     [-5, -46, 1441]
+    ],
+    [
+     0.85,
+     "fourth-cervical-vertebra",
+     [-4, -48, 1409]
+    ],
+    [
+     0.81,
+     "spine-ligaments",
+     [-5, -35, 996]
+    ],
+    [
+     0.78,
+     "third-cervical-vertebra",
+     [-5, -50, 1425]
+    ],
+    [
+     0.7,
+     "right-trapezius",
+     [-1, -3, 1247]
+    ]
+   ]
+  }
+ },
+ "moved shapes": {
+  "FJ1538M": {
+   "what": "moved shape",
+   "part": "left-semispinalis",
+   "triangles": 2300,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0,
+   "edges, all": 3450,
+   "edges through its own piece": 55,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 7.13,
+   "before": {
+    "triangles": 1912,
+    "pieces": 1,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 0.0002,
+    "edges, all": 2868,
+    "edges through its own piece": 64,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 7.17
+   },
+   "farthest point from the old shape, mm": 10.89,
+   "skin": {
+    "nearest to the skin": 5.37,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 6.0,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.67,
+     1.89,
+     "occipital-bone",
+     [23, -19, 1493]
+    ],
+    [
+     1.61,
+     0,
+     "left-greater-occipital-nerve",
+     [25, -39, 1459]
+    ],
+    [
+     1.57,
+     3.14,
+     "left-trapezius",
+     [14, -28, 1461]
+    ],
+    [
+     1.47,
+     4.64,
+     "left-suboccipital-muscles",
+     [13, -19, 1488]
+    ],
+    [
+     0.84,
+     0.88,
+     "deep-spine-muscles",
+     [23, -58, 1377]
+    ],
+    [
+     0.53,
+     0.9,
+     "sixth-cervical-vertebra",
+     [24, -64, 1391]
+    ]
+   ],
+   "overlaps that are gone": [
+    [2.25, "third-cervical-vertebra"],
+    [1.6, "fourth-cervical-vertebra"],
+    [1.09, "fifth-cervical-vertebra"],
+    [0.86, "left-splenius"]
+   ]
+  },
+  "FJ1538": {
+   "what": "moved shape",
+   "part": "right-semispinalis",
+   "triangles": 2300,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0,
+   "edges, all": 3450,
+   "edges through its own piece": 55,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 7.1,
+   "before": {
+    "triangles": 1912,
+    "pieces": 1,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 0.0002,
+    "edges, all": 2868,
+    "edges through its own piece": 64,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 7.17
+   },
+   "farthest point from the old shape, mm": 10.39,
+   "skin": {
+    "nearest to the skin": 5.98,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 7.08,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.79,
+     1.81,
+     "occipital-bone",
+     [-27, -21, 1491]
+    ],
+    [
+     1.61,
+     0,
+     "right-greater-occipital-nerve",
+     [-26, -38, 1461]
+    ],
+    [
+     1.48,
+     3.06,
+     "right-trapezius",
+     [-15, -28, 1460]
+    ],
+    [
+     1.46,
+     4.73,
+     "right-suboccipital-muscles",
+     [-14, -20, 1488]
+    ],
+    [
+     0.88,
+     0.92,
+     "sixth-cervical-vertebra",
+     [-23, -64, 1391]
+    ],
+    [
+     0.8,
+     0.76,
+     "deep-spine-muscles",
+     [-23, -59, 1378]
+    ],
+    [
+     0.67,
+     0.89,
+     "seventh-cervical-vertebra",
+     [-23, -59, 1378]
+    ],
+    [
+     0.51,
+     0,
+     "right-multifidus",
+     [-22, -59, 1401]
+    ]
+   ],
+   "overlaps that are gone": [
+    [2.5, "third-cervical-vertebra"],
+    [2.21, "fourth-cervical-vertebra"],
+    [1.65, "fifth-cervical-vertebra"]
+   ]
+  },
+  "FJ1545M": {
+   "what": "moved shape",
+   "part": "left-splenius",
+   "triangles": 7808,
+   "pieces": 5,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0002,
+   "edges, all": 11712,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 26.05,
+   "before": {
+    "triangles": 7808,
+    "pieces": 5,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0002,
+    "edges, all": 11712,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 26.04
+   },
+   "farthest point from the old shape, mm": 6.83,
+   "skin": {
+    "nearest to the skin": 0.72,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 0.72,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     3.88,
+     3.69,
+     "left-serratus-posterior-superior",
+     [11, -30, 1370]
+    ],
+    [
+     3.02,
+     3.13,
+     "seventh-cervical-vertebra",
+     [0, -25, 1373]
+    ],
+    [
+     2.99,
+     2.97,
+     "left-sternocleidomastoid",
+     [55, -53, 1490]
+    ],
+    [
+     2.73,
+     2.68,
+     "left-rhomboid-major",
+     [6, -8, 1328]
+    ],
+    [
+     2.68,
+     2.54,
+     "left-erector-spinae",
+     [8, -31, 1383]
+    ],
+    [
+     2.2,
+     2.18,
+     "left-rhomboid-minor",
+     [4, -28, 1381]
+    ],
+    [
+     2.16,
+     2.11,
+     "right-splenius",
+     [-2, -32, 1391]
+    ],
+    [
+     2.11,
+     2.18,
+     "sixth-cervical-vertebra",
+     [3, -30, 1387]
+    ],
+    [
+     1.78,
+     1.81,
+     "spine-ligaments",
+     [2, -19, 1361]
+    ],
+    [
+     1.67,
+     1.51,
+     "left-levator-scapulae",
+     [33, -57, 1408]
+    ],
+    [
+     1.61,
+     1.65,
+     "right-rhomboid-major",
+     [1, -17, 1359]
+    ],
+    [
+     1.45,
+     1.38,
+     "nuchal-ligament",
+     [0, -27, 1380]
+    ],
+    [
+     1.28,
+     1.29,
+     "left-external-carotid-artery",
+     [49, -47, 1489]
+    ],
+    [
+     1.27,
+     2.88,
+     "left-trapezius",
+     [1, -11, 1341]
+    ],
+    [
+     1.18,
+     1.18,
+     "left-temporal-bone",
+     [58, -59, 1494]
+    ],
+    [
+     1.13,
+     1.08,
+     "right-rhomboid-minor",
+     [-1, -27, 1380]
+    ],
+    [
+     1.09,
+     1.11,
+     "right-serratus-posterior-superior",
+     [-2, -17, 1357]
+    ],
+    [
+     1.06,
+     1.61,
+     "deep-spine-muscles",
+     [4, -29, 1380]
+    ],
+    [
+     1.05,
+     1.12,
+     "right-trapezius",
+     [0, -11, 1345]
+    ],
+    [
+     0.65,
+     0,
+     "left-semispinalis",
+     [21, -48, 1428]
+    ]
+   ],
+   "overlaps that are gone": [
+    [2.58, "left-greater-occipital-nerve"],
+    [1.8, "fifth-cervical-vertebra"],
+    [1.01, "left-suboccipital-muscles"]
+   ]
+  },
+  "FJ1545": {
+   "what": "moved shape",
+   "part": "right-splenius",
+   "triangles": 7808,
+   "pieces": 5,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0002,
+   "edges, all": 11712,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 26.04,
+   "before": {
+    "triangles": 7808,
+    "pieces": 5,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0002,
+    "edges, all": 11712,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 26.04
+   },
+   "farthest point from the old shape, mm": 6.72,
+   "skin": {
+    "nearest to the skin": 2.05,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 2.05,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     3.78,
+     3.69,
+     "right-serratus-posterior-superior",
+     [-13, -30, 1370]
+    ],
+    [
+     3.7,
+     3.67,
+     "seventh-cervical-vertebra",
+     [-1, -25, 1371]
+    ],
+    [
+     3.54,
+     3.54,
+     "right-sternocleidomastoid",
+     [-56, -52, 1492]
+    ],
+    [
+     2.74,
+     2.68,
+     "right-rhomboid-major",
+     [-6, -8, 1328]
+    ],
+    [
+     2.69,
+     2.49,
+     "right-erector-spinae",
+     [-8, -31, 1383]
+    ],
+    [
+     2.28,
+     2.65,
+     "sixth-cervical-vertebra",
+     [-4, -31, 1387]
+    ],
+    [
+     2.25,
+     2.18,
+     "right-rhomboid-minor",
+     [-4, -29, 1382]
+    ],
+    [
+     2.16,
+     2.11,
+     "left-splenius",
+     [-2, -32, 1391]
+    ],
+    [
+     2.08,
+     2.1,
+     "spine-ligaments",
+     [-4, -20, 1362]
+    ],
+    [
+     1.86,
+     1.71,
+     "nuchal-ligament",
+     [-1, -33, 1391]
+    ],
+    [
+     1.67,
+     1.54,
+     "right-levator-scapulae",
+     [-33, -57, 1408]
+    ],
+    [
+     1.62,
+     1.55,
+     "right-external-carotid-artery",
+     [-50, -48, 1489]
+    ],
+    [
+     1.61,
+     1.65,
+     "left-rhomboid-major",
+     [-1, -17, 1359]
+    ],
+    [
+     1.27,
+     2.75,
+     "right-trapezius",
+     [0, -11, 1341]
+    ],
+    [
+     1.18,
+     1.18,
+     "right-temporal-bone",
+     [-60, -58, 1498]
+    ],
+    [
+     1.12,
+     1.07,
+     "left-trapezius",
+     [0, -11, 1341]
+    ],
+    [
+     1.09,
+     1.11,
+     "left-serratus-posterior-superior",
+     [2, -17, 1357]
+    ],
+    [
+     1.06,
+     1.61,
+     "deep-spine-muscles",
+     [-4, -29, 1380]
+    ],
+    [
+     1.02,
+     0,
+     "right-multifidus",
+     [-4, -25, 1370]
+    ],
+    [
+     0.98,
+     1.07,
+     "left-rhomboid-minor",
+     [2, -28, 1382]
+    ],
+    [
+     0.69,
+     0.73,
+     "first-thoracic-vertebra",
+     [-3, -18, 1352]
+    ],
+    [
+     0.67,
+     2.44,
+     "right-greater-occipital-nerve",
+     [-28, -41, 1457]
+    ],
+    [
+     0.63,
+     0.76,
+     "right-semispinalis",
+     [-21, -48, 1426]
+    ],
+    [
+     0.59,
+     0.59,
+     "occipital-bone",
+     [-48, -47, 1491]
+    ],
+    [
+     0.52,
+     1.85,
+     "fifth-cervical-vertebra",
+     [-4, -36, 1396]
+    ]
+   ],
+   "overlaps that are gone": []
+  },
+  "FJ1521M": {
+   "what": "moved shape",
+   "part": "left-trapezius",
+   "triangles": 7094,
+   "pieces": 2,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0001,
+   "edges, all": 10641,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 71.81,
+   "before": {
+    "triangles": 7094,
+    "pieces": 2,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 0.0001,
+    "edges, all": 10641,
+    "edges through its own piece": 2,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 78.03
+   },
+   "farthest point from the old shape, mm": 10.19,
+   "skin": {
+    "nearest to the skin": 1.42,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 3.85,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     5.37,
+     5.4,
+     "left-clavicle",
+     [114, -64, 1347]
+    ],
+    [
+     3.58,
+     2.69,
+     "occipital-bone",
+     [4, -7, 1503]
+    ],
+    [
+     3.58,
+     3.73,
+     "left-accessory-nerve",
+     [51, -67, 1386]
+    ],
+    [
+     3.46,
+     3.46,
+     "left-shoulder-arteries",
+     [78, -65, 1361]
+    ],
+    [
+     3.22,
+     3.09,
+     "right-trapezius",
+     [2, -22, 1390]
+    ],
+    [
+     2.57,
+     2.69,
+     "nuchal-ligament",
+     [1, -29, 1400]
+    ],
+    [
+     2.23,
+     2.14,
+     "left-brachial-plexus",
+     [79, -87, 1351]
+    ],
+    [
+     2.1,
+     2.75,
+     "spine-ligaments",
+     [1, -29, 1398]
+    ],
+    [
+     1.77,
+     2.22,
+     "left-greater-occipital-nerve",
+     [23, -13, 1493]
+    ],
+    [
+     1.43,
+     3.06,
+     "left-semispinalis",
+     [14, -28, 1460]
+    ],
+    [
+     0.62,
+     0,
+     "left-neck-lymph-nodes",
+     [39, -50, 1438]
+    ]
+   ],
+   "overlaps that are gone": [
+    [4.25, "left-platysma"],
+    [3.78, "left-suboccipital-muscles"],
+    [3.39, "axis"],
+    [3.14, "left-neck-arteries"],
+    [2.78, "left-splenius"],
+    [2.75, "left-erector-spinae"],
+    [2.01, "deep-spine-muscles"],
+    [1.99, "third-cervical-vertebra"],
+    [1.81, "right-suboccipital-muscles"],
+    [0.98, "right-splenius"]
+   ]
+  },
+  "FJ1521": {
+   "what": "moved shape",
+   "part": "right-trapezius",
+   "triangles": 7094,
+   "pieces": 2,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0001,
+   "edges, all": 10641,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 71.82,
+   "before": {
+    "triangles": 7094,
+    "pieces": 2,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 0.0001,
+    "edges, all": 10641,
+    "edges through its own piece": 2,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 78.02
+   },
+   "farthest point from the old shape, mm": 10.14,
+   "skin": {
+    "nearest to the skin": 2.21,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 4.62,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     5.51,
+     5.49,
+     "right-clavicle",
+     [-111, -65, 1346]
+    ],
+    [
+     4.03,
+     3.36,
+     "occipital-bone",
+     [-2, -9, 1502]
+    ],
+    [
+     3.82,
+     3.8,
+     "right-accessory-nerve",
+     [-52, -66, 1385]
+    ],
+    [
+     3.45,
+     3.46,
+     "right-shoulder-arteries",
+     [-78, -65, 1361]
+    ],
+    [
+     3.22,
+     3.09,
+     "left-trapezius",
+     [2, -22, 1390]
+    ],
+    [
+     2.85,
+     3.02,
+     "nuchal-ligament",
+     [-1, -28, 1398]
+    ],
+    [
+     2.56,
+     2.82,
+     "spine-ligaments",
+     [-1, -28, 1399]
+    ],
+    [
+     2.38,
+     2.4,
+     "right-brachial-plexus",
+     [-83, -86, 1350]
+    ],
+    [
+     1.7,
+     2.29,
+     "right-greater-occipital-nerve",
+     [-25, -15, 1490]
+    ],
+    [
+     1.62,
+     3.04,
+     "right-semispinalis",
+     [-14, -28, 1460]
+    ],
+    [
+     0.88,
+     0,
+     "right-neck-lymph-nodes",
+     [-35, -39, 1456]
+    ]
+   ],
+   "overlaps that are gone": [
+    [4.21, "right-platysma"],
+    [3.88, "right-suboccipital-muscles"],
+    [3.29, "axis"],
+    [3.18, "right-neck-arteries"],
+    [2.81, "right-splenius"],
+    [2.72, "right-erector-spinae"],
+    [2.51, "third-cervical-vertebra"],
+    [2.01, "deep-spine-muscles"],
+    [1.76, "left-suboccipital-muscles"],
+    [0.98, "left-splenius"]
+   ]
+  },
+  "FJ2588": {
+   "what": "moved shape",
+   "part": "ileum",
+   "triangles": 266,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 1.1917,
+   "edges, all": 399,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 15.0,
+   "before": {
+    "triangles": 266,
+    "pieces": 1,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 1.1417,
+    "edges, all": 399,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 15.33
+   },
+   "farthest point from the old shape, mm": 3.03,
+   "skin": {
+    "nearest to the skin": 15.93,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 15.86,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     0.89,
+     0.82,
+     "superior-mesenteric-artery",
+     [42, -144, 853]
+    ],
+    [
+     0.79,
+     2.15,
+     "left-transversus-abdominis",
+     [51, -159, 853]
+    ]
+   ],
+   "overlaps that are gone": []
+  },
+  "FJ2589": {
+   "what": "moved shape",
+   "part": "ileum",
+   "triangles": 326,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.9263,
+   "edges, all": 489,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 17.44,
+   "before": {
+    "triangles": 326,
+    "pieces": 1,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 1.2654,
+    "edges, all": 489,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 20.15
+   },
+   "farthest point from the old shape, mm": 6.3,
+   "skin": {
+    "nearest to the skin": 22.32,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 18.64,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     4.71,
+     4.88,
+     "testicular-arteries",
+     [42, -142, 830]
+    ],
+    [
+     2.86,
+     2.95,
+     "testicular-veins",
+     [42, -142, 828]
+    ],
+    [
+     2.01,
+     0,
+     "left-iliac-lymph-nodes",
+     [28, -134, 817]
+    ],
+    [
+     1.57,
+     0,
+     "left-iliac-veins",
+     [36, -137, 821]
+    ],
+    [
+     0.9,
+     0.81,
+     "superior-mesenteric-artery",
+     [30, -138, 836]
+    ],
+    [
+     0.67,
+     0,
+     "portal-vein",
+     [40, -140, 843]
+    ]
+   ],
+   "overlaps that are gone": [
+    [5.45, "left-transversus-abdominis"],
+    [4.81, "left-rectus-abdominis"],
+    [3.13, "left-internal-oblique"],
+    [1.68, "left-lumbar-plexus"]
+   ]
+  },
+  "FJ2590": {
+   "what": "moved shape",
+   "part": "ileum",
+   "triangles": 184,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 1.3621,
+   "edges, all": 276,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 9.26,
+   "before": {
+    "triangles": 184,
+    "pieces": 1,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 1.3621,
+    "edges, all": 276,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 10.84
+   },
+   "farthest point from the old shape, mm": 5.26,
+   "skin": {
+    "nearest to the skin": "over 25",
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": "over 25",
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     5.61,
+     4.93,
+     "bladder",
+     [-1, -128, 817]
+    ],
+    [
+     0.69,
+     0,
+     "portal-vein",
+     [3, -123, 825]
+    ]
+   ],
+   "overlaps that are gone": [
+    [4.37, "left-rectus-abdominis"],
+    [1.32, "linea-alba"],
+    [0.78, "right-rectus-abdominis"]
+   ]
+  },
+  "FJ2591": {
+   "what": "moved shape",
+   "part": "ileum",
+   "triangles": 226,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 1.2278,
+   "edges, all": 339,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 11.74,
+   "before": {
+    "triangles": 226,
+    "pieces": 1,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 1.2213,
+    "edges, all": 339,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 13.42
+   },
+   "farthest point from the old shape, mm": 6.59,
+   "skin": {
+    "nearest to the skin": "over 25",
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": "over 25",
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     5.48,
+     4.63,
+     "bladder",
+     [-1, -128, 817]
+    ],
+    [
+     0.61,
+     0,
+     "superior-mesenteric-artery",
+     [-5, -123, 827]
+    ]
+   ],
+   "overlaps that are gone": [
+    [4.78, "right-rectus-abdominis"],
+    [2.25, "left-rectus-abdominis"],
+    [1.55, "linea-alba"]
+   ]
+  },
+  "FJ2592": {
+   "what": "moved shape",
+   "part": "ileum",
+   "triangles": 236,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 1.4468,
+   "edges, all": 354,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 11.9,
+   "before": {
+    "triangles": 236,
+    "pieces": 1,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 1.4468,
+    "edges, all": 354,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 12.83
+   },
+   "farthest point from the old shape, mm": 4.31,
+   "skin": {
+    "nearest to the skin": "over 25",
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": "over 25",
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     4.56,
+     3.38,
+     "right-femoral-vein",
+     [-35, -131, 817]
+    ],
+    [
+     2.64,
+     1.7,
+     "right-iliac-veins",
+     [-38, -129, 814]
+    ],
+    [
+     0.87,
+     0,
+     "right-iliac-lymph-nodes",
+     [-31, -127, 813]
+    ]
+   ],
+   "overlaps that are gone": [
+    [4.0, "right-transversus-abdominis"],
+    [3.65, "right-rectus-abdominis"],
+    [3.26, "right-internal-oblique"]
+   ]
+  },
+  "FJ2593": {
+   "what": "moved shape",
+   "part": "ileum",
+   "triangles": 262,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 1.0694,
+   "edges, all": 393,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 8.58,
+   "before": {
+    "triangles": 262,
+    "pieces": 1,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 1.08,
+    "edges, all": 393,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 9.1
+   },
+   "farthest point from the old shape, mm": 3.53,
+   "skin": {
+    "nearest to the skin": "over 25",
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": "over 25",
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     2.93,
+     2.29,
+     "right-femoral-vein",
+     [-35, -130, 818]
+    ],
+    [
+     0.95,
+     0,
+     "right-iliac-veins",
+     [-37, -130, 815]
+    ],
+    [
+     0.68,
+     0,
+     "superior-mesenteric-artery",
+     [-31, -124, 826]
+    ]
+   ],
+   "overlaps that are gone": [
+    [2.57, "right-transversus-abdominis"],
+    [1.71, "right-rectus-abdominis"],
+    [1.56, "right-internal-oblique"]
+   ]
+  },
+  "FJ1573": {
+   "what": "moved shape",
+   "part": "left-sternocleidomastoid",
+   "triangles": 10224,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0008,
+   "edges, all": 15336,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 44.92,
+   "before": {
+    "triangles": 10224,
+    "pieces": 1,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 0.0008,
+    "edges, all": 15336,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 47.06
+   },
+   "farthest point from the old shape, mm": 4.24,
+   "skin": {
+    "nearest to the skin": -0.77,
+    "points in the layer": 57,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": -1.04,
+    "points in the layer": 235,
+    "points outside": 59
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     9.19,
+     9.24,
+     "sternum",
+     [4, -149, 1310]
+    ],
+    [
+     4.83,
+     4.83,
+     "left-accessory-nerve",
+     [43, -82, 1442]
+    ],
+    [
+     2.99,
+     2.97,
+     "left-splenius",
+     [55, -53, 1490]
+    ],
+    [
+     2.43,
+     2.37,
+     "left-clavicle",
+     [13, -140, 1330]
+    ],
+    [
+     1.73,
+     1.64,
+     "left-jugular-vein",
+     [32, -94, 1418]
+    ],
+    [
+     1.25,
+     1.44,
+     "left-cervical-plexus",
+     [53, -63, 1469]
+    ],
+    [
+     1.05,
+     1.05,
+     "left-temporal-bone",
+     [52, -54, 1495]
+    ],
+    [
+     0.83,
+     0.86,
+     "left-external-jugular-vein",
+     [38, -119, 1352]
+    ],
+    [
+     0.8,
+     0.8,
+     "occipital-bone",
+     [54, -38, 1500]
+    ],
+    [
+     0.66,
+     3.41,
+     "left-platysma",
+     [27, -119, 1393]
+    ],
+    [
+     0.61,
+     0.61,
+     "left-face-veins",
+     [33, -98, 1440]
+    ],
+    [
+     0.58,
+     0,
+     "left-omohyoid",
+     [22, -109, 1398]
+    ]
+   ],
+   "overlaps that are gone": []
+  },
+  "FJ1558": {
+   "what": "moved shape",
+   "part": "left-platysma",
+   "triangles": 13086,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0095,
+   "edges, all": 19629,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 49.69,
+   "before": {
+    "triangles": 13396,
+    "pieces": 1,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 0.0234,
+    "edges, all": 20094,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 39.92
+   },
+   "farthest point from the old shape, mm": 75.06,
+   "skin": {
+    "nearest to the skin": -1.37,
+    "points in the layer": 427,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": -1.29,
+    "points in the layer": 412,
+    "points outside": 451
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     5.1,
+     5.31,
+     "left-masseter",
+     [48, -124, 1461]
+    ],
+    [
+     2.1,
+     2.16,
+     "left-facial-nerve",
+     [40, -108, 1440]
+    ],
+    [
+     1.87,
+     1.97,
+     "left-face-veins",
+     [38, -114, 1440]
+    ],
+    [
+     1.76,
+     1.68,
+     "left-facial-artery",
+     [39, -127, 1441]
+    ],
+    [
+     1.73,
+     1.58,
+     "left-cervical-plexus",
+     [55, -95, 1386]
+    ],
+    [
+     1.54,
+     1.61,
+     "right-platysma",
+     [1, -127, 1354]
+    ],
+    [
+     1.05,
+     0.89,
+     "mandible",
+     [41, -116, 1445]
+    ],
+    [
+     0.94,
+     1.03,
+     "left-depressor-anguli-oris",
+     [28, -154, 1437]
+    ],
+    [
+     0.66,
+     3.41,
+     "left-sternocleidomastoid",
+     [27, -119, 1393]
+    ],
+    [
+     0.66,
+     1.96,
+     "left-pectoralis-major",
+     [47, -186, 1277]
+    ],
+    [
+     0.62,
+     1.58,
+     "left-shoulder-arteries",
+     [55, -92, 1382]
+    ],
+    [
+     0.6,
+     2.74,
+     "left-external-jugular-vein",
+     [50, -95, 1408]
+    ],
+    [
+     0.59,
+     0,
+     "left-deltoid",
+     [156, -112, 1321]
+    ]
+   ],
+   "overlaps that are gone": [
+    [4.19, "left-trapezius"],
+    [3.7, "left-clavicle"],
+    [3.57, "left-subclavian-artery"],
+    [1.41, "left-shoulder-veins"],
+    [1.24, "left-omohyoid"],
+    [1.23, "left-brachial-plexus"],
+    [0.88, "left-neck-lymph-nodes"]
+   ]
+  },
+  "nerves:left-cervical-plexus": {
+   "what": "moved shape",
+   "part": "left-cervical-plexus",
+   "triangles": 1572,
+   "pieces": 12,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0234,
+   "edges, all": 2358,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 266,
+   "volume, cm3": 1.11,
+   "before": {
+    "triangles": 1270,
+    "pieces": 12,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 0.0157,
+    "edges, all": 1905,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 307,
+    "volume, cm3": 1.03
+   },
+   "farthest point from the old shape, mm": 4.4,
+   "skin": {
+    "nearest to the skin": -0.76,
+    "points in the layer": 38,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": -0.76,
+    "points in the layer": 24,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.94,
+     2.02,
+     "left-parotid-gland",
+     [53, -89, 1466]
+    ],
+    [
+     1.77,
+     1.53,
+     "left-platysma",
+     [55, -95, 1386]
+    ],
+    [
+     1.48,
+     1.48,
+     "left-deep-neck-flexors",
+     [34, -74, 1474]
+    ],
+    [
+     1.3,
+     1.42,
+     "left-sternocleidomastoid",
+     [54, -63, 1472]
+    ],
+    [
+     1.01,
+     1.01,
+     "deep-spine-muscles",
+     [32, -70, 1458]
+    ],
+    [
+     0.99,
+     0.99,
+     "left-cervical-spinal-nerves",
+     [26, -65, 1460]
+    ],
+    [
+     0.92,
+     0.92,
+     "left-phrenic-nerve",
+     [27, -76, 1441]
+    ],
+    [
+     0.9,
+     0.9,
+     "left-sympathetic-trunk",
+     [27, -76, 1441]
+    ],
+    [
+     0.69,
+     0.69,
+     "left-scalenes",
+     [26, -75, 1441]
+    ],
+    [
+     0.69,
+     0.69,
+     "left-greater-occipital-nerve",
+     [27, -65, 1460]
+    ],
+    [
+     0.63,
+     0.56,
+     "left-erector-spinae",
+     [33, -76, 1457]
+    ],
+    [
+     0.59,
+     0.59,
+     "left-splenius",
+     [26, -76, 1441]
+    ]
+   ],
+   "overlaps that are gone": []
+  },
+  "FJ1595": {
+   "what": "moved shape",
+   "part": "right-sternocleidomastoid",
+   "triangles": 10332,
+   "pieces": 2,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.001,
+   "edges, all": 15498,
+   "edges through its own piece": 2,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 44.87,
+   "before": {
+    "triangles": 10332,
+    "pieces": 2,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 0.001,
+    "edges, all": 15498,
+    "edges through its own piece": 2,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 47.06
+   },
+   "farthest point from the old shape, mm": 4.36,
+   "skin": {
+    "nearest to the skin": -0.79,
+    "points in the layer": 68,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": -1.37,
+    "points in the layer": 245,
+    "points outside": 64
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     9.07,
+     9.1,
+     "sternum",
+     [-5, -148, 1310]
+    ],
+    [
+     4.66,
+     4.66,
+     "right-accessory-nerve",
+     [-45, -82, 1442]
+    ],
+    [
+     3.54,
+     3.54,
+     "right-splenius",
+     [-56, -52, 1492]
+    ],
+    [
+     2.52,
+     2.47,
+     "right-clavicle",
+     [-15, -141, 1330]
+    ],
+    [
+     1.9,
+     1.85,
+     "right-jugular-vein",
+     [-34, -94, 1421]
+    ],
+    [
+     1.42,
+     1.42,
+     "right-pectoralis-major",
+     [-15, -149, 1308]
+    ],
+    [
+     1.36,
+     1.56,
+     "right-cervical-plexus",
+     [-56, -62, 1474]
+    ],
+    [
+     1.32,
+     1.31,
+     "right-external-jugular-vein",
+     [-39, -119, 1353]
+    ],
+    [
+     1.15,
+     1.15,
+     "right-temporal-bone",
+     [-54, -55, 1495]
+    ],
+    [
+     0.7,
+     3.35,
+     "right-platysma",
+     [-44, -100, 1440]
+    ],
+    [
+     0.69,
+     0.91,
+     "occipital-bone",
+     [-55, -39, 1500]
+    ],
+    [
+     0.62,
+     0.62,
+     "right-face-veins",
+     [-35, -98, 1440]
+    ],
+    [
+     0.55,
+     0,
+     "right-omohyoid",
+     [-24, -107, 1396]
+    ]
+   ],
+   "overlaps that are gone": []
+  },
+  "FJ1587": {
+   "what": "moved shape",
+   "part": "right-platysma",
+   "triangles": 12996,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0175,
+   "edges, all": 19494,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 49.87,
+   "before": {
+    "triangles": 13780,
+    "pieces": 1,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 0.0146,
+    "edges, all": 20670,
+    "edges through its own piece": 2,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 40.3
+   },
+   "farthest point from the old shape, mm": 72.23,
+   "skin": {
+    "nearest to the skin": -1.05,
+    "points in the layer": 540,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": -1.52,
+    "points in the layer": 419,
+    "points outside": 476
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     5.19,
+     5.24,
+     "right-masseter",
+     [-50, -119, 1466]
+    ],
+    [
+     1.93,
+     2.26,
+     "right-facial-nerve",
+     [-41, -108, 1440]
+    ],
+    [
+     1.93,
+     2.06,
+     "right-face-veins",
+     [-40, -113, 1440]
+    ],
+    [
+     1.79,
+     1.69,
+     "right-facial-artery",
+     [-41, -127, 1441]
+    ],
+    [
+     1.66,
+     1.47,
+     "right-cervical-plexus",
+     [-56, -93, 1386]
+    ],
+    [
+     1.57,
+     1.62,
+     "left-platysma",
+     [2, -126, 1357]
+    ],
+    [
+     0.92,
+     1.01,
+     "right-depressor-anguli-oris",
+     [-28, -155, 1435]
+    ],
+    [
+     0.92,
+     1.01,
+     "mandible",
+     [-39, -122, 1442]
+    ],
+    [
+     0.91,
+     1.45,
+     "right-shoulder-arteries",
+     [-59, -93, 1375]
+    ],
+    [
+     0.87,
+     0,
+     "right-deltoid",
+     [-154, -117, 1311]
+    ],
+    [
+     0.87,
+     0,
+     "right-cephalic-vein",
+     [-139, -130, 1295]
+    ],
+    [
+     0.83,
+     3.35,
+     "right-sternocleidomastoid",
+     [-44, -100, 1440]
+    ],
+    [
+     0.68,
+     1.82,
+     "right-pectoralis-major",
+     [-120, -147, 1284]
+    ],
+    [
+     0.67,
+     0.58,
+     "right-parotid-gland",
+     [-47, -108, 1454]
+    ],
+    [
+     0.58,
+     2.76,
+     "right-external-jugular-vein",
+     [-51, -95, 1418]
+    ]
+   ],
+   "overlaps that are gone": [
+    [4.07, "right-trapezius"],
+    [3.7, "right-clavicle"],
+    [1.21, "right-brachial-plexus"],
+    [1.19, "right-shoulder-veins"],
+    [1.13, "right-omohyoid"],
+    [0.8, "right-subclavian-artery"],
+    [0.58, "right-neck-lymph-nodes"]
+   ]
+  },
+  "nerves:right-cervical-plexus": {
+   "what": "moved shape",
+   "part": "right-cervical-plexus",
+   "triangles": 1558,
+   "pieces": 12,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0234,
+   "edges, all": 2337,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 280,
+   "volume, cm3": 1.11,
+   "before": {
+    "triangles": 1256,
+    "pieces": 12,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 0.0156,
+    "edges, all": 1884,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 299,
+    "volume, cm3": 1.02
+   },
+   "farthest point from the old shape, mm": 3.17,
+   "skin": {
+    "nearest to the skin": -0.85,
+    "points in the layer": 31,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": -0.69,
+    "points in the layer": 22,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     2.17,
+     2.1,
+     "right-parotid-gland",
+     [-54, -90, 1465]
+    ],
+    [
+     1.66,
+     1.51,
+     "right-platysma",
+     [-56, -93, 1386]
+    ],
+    [
+     1.36,
+     1.46,
+     "right-sternocleidomastoid",
+     [-56, -62, 1474]
+    ],
+    [
+     1.22,
+     1.22,
+     "deep-spine-muscles",
+     [-24, -73, 1441]
+    ],
+    [
+     1.19,
+     1.19,
+     "right-deep-neck-flexors",
+     [-34, -75, 1474]
+    ],
+    [
+     0.98,
+     0.98,
+     "right-cervical-spinal-nerves",
+     [-28, -65, 1460]
+    ],
+    [
+     0.94,
+     0.94,
+     "right-scalenes",
+     [-27, -75, 1442]
+    ],
+    [
+     0.93,
+     0.93,
+     "right-phrenic-nerve",
+     [-27, -76, 1441]
+    ],
+    [
+     0.8,
+     0.81,
+     "right-sympathetic-trunk",
+     [-27, -80, 1426]
+    ],
+    [
+     0.8,
+     0.71,
+     "right-erector-spinae",
+     [-23, -73, 1441]
+    ],
+    [
+     0.74,
+     0.81,
+     "right-splenius",
+     [-27, -75, 1441]
+    ],
+    [
+     0.61,
+     0,
+     "right-shoulder-arteries",
+     [-52, -89, 1394]
+    ],
+    [
+     0.58,
+     0.58,
+     "right-greater-occipital-nerve",
+     [-28, -65, 1460]
+    ]
+   ],
+   "overlaps that are gone": []
+  },
+  "FJ1408M": {
+   "what": "moved shape",
+   "part": "left-extensor-hallucis-longus",
+   "triangles": 1668,
+   "pieces": 3,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0,
+   "edges, all": 2502,
+   "edges through its own piece": 8,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 7.5,
+   "before": {
+    "triangles": 1668,
+    "pieces": 3,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0,
+    "edges, all": 2502,
+    "edges through its own piece": 8,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 7.34
+   },
+   "farthest point from the old shape, mm": 13.25,
+   "skin": {
+    "nearest to the skin": 1.54,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 3.43,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.82,
+     1.9,
+     "left-tibialis-anterior",
+     [99, -75, 139]
+    ],
+    [
+     1.32,
+     1.15,
+     "left-extensor-hallucis-brevis",
+     [93, -174, -39]
+    ],
+    [
+     1.02,
+     1.13,
+     "left-flexor-hallucis-longus",
+     [99, -67, 120]
+    ],
+    [
+     0.89,
+     0.8,
+     "left-great-saphenous-vein",
+     [82, -140, -17]
+    ],
+    [
+     0.82,
+     0,
+     "left-foot-veins",
+     [94, -183, -42]
+    ],
+    [
+     0.77,
+     0.77,
+     "left-fibula",
+     [105, -68, 210]
+    ],
+    [
+     0.55,
+     0.55,
+     "left-leg-membrane",
+     [94, -67, 87]
+    ]
+   ],
+   "overlaps that are gone": [],
+   "end, mm from distal-phalanx-of-left-big-toe (below 0 inside): now, before": [-0.31, 7.34]
+  },
+  "FJ1483M": {
+   "what": "moved shape",
+   "part": "left-abductor-pollicis-brevis",
+   "triangles": 744,
+   "pieces": 4,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0,
+   "edges, all": 1116,
+   "edges through its own piece": 8,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 1.8,
+   "before": {
+    "triangles": 744,
+    "pieces": 4,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0,
+    "edges, all": 1116,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 1.82
+   },
+   "farthest point from the old shape, mm": 10.2,
+   "skin": {
+    "nearest to the skin": 2.35,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 1.72,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.38,
+     1.38,
+     "left-opponens-pollicis",
+     [270, -136, 803]
+    ],
+    [
+     1.28,
+     1.28,
+     "left-hand-arteries",
+     [268, -128, 806]
+    ],
+    [
+     1.24,
+     1.24,
+     "left-flexor-retinaculum",
+     [268, -130, 806]
+    ],
+    [
+     1.01,
+     0,
+     "proximal-phalanx-of-left-thumb",
+     [308, -152, 765]
+    ],
+    [
+     0.75,
+     0.67,
+     "left-flexor-pollicis-brevis",
+     [299, -153, 771]
+    ],
+    [
+     0.69,
+     0.69,
+     "left-trapezium",
+     [269, -131, 805]
+    ]
+   ],
+   "overlaps that are gone": [],
+   "end, mm from proximal-phalanx-of-left-thumb (below 0 inside): now, before": [-0.65, 4.97]
+  },
+  "FJ1514M": {
+   "what": "moved shape",
+   "part": "left-flexor-pollicis-brevis",
+   "triangles": 724,
+   "pieces": 15,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0,
+   "edges, all": 1086,
+   "edges through its own piece": 3,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 1.04,
+   "before": {
+    "triangles": 724,
+    "pieces": 15,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0,
+    "edges, all": 1086,
+    "edges through its own piece": 3,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 0.96
+   },
+   "farthest point from the old shape, mm": 9.09,
+   "skin": {
+    "nearest to the skin": 4.2,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 4.44,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.01,
+     0.8,
+     "left-abductor-pollicis-brevis",
+     [300, -154, 769]
+    ],
+    [
+     0.86,
+     0.86,
+     "left-opponens-pollicis",
+     [267, -140, 794]
+    ],
+    [
+     0.86,
+     0.86,
+     "left-flexor-retinaculum",
+     [263, -138, 797]
+    ]
+   ],
+   "overlaps that are gone": [
+    [0.72, "left-hand-sesamoids"],
+    [0.52, "left-palmaris-longus"]
+   ],
+   "end, mm from proximal-phalanx-of-left-thumb (below 0 inside): now, before": [-0.32, 3.1]
+  },
+  "FJ1469M": {
+   "what": "moved shape",
+   "part": "left-flexor-pollicis-brevis",
+   "triangles": 714,
+   "pieces": 12,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0,
+   "edges, all": 1071,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 0.94,
+   "before": {
+    "triangles": 714,
+    "pieces": 12,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0,
+    "edges, all": 1071,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 0.85
+   },
+   "farthest point from the old shape, mm": 10.35,
+   "skin": {
+    "nearest to the skin": 4.07,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 7.34,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.48,
+     1.46,
+     "left-hand-veins",
+     [266, -133, 787]
+    ],
+    [
+     1.47,
+     1.5,
+     "left-median-nerve",
+     [279, -140, 779]
+    ],
+    [
+     1.22,
+     0,
+     "left-hand-sesamoids",
+     [297, -151, 767]
+    ],
+    [
+     1.2,
+     1.2,
+     "left-flexor-carpi-radialis",
+     [268, -133, 787]
+    ],
+    [
+     0.94,
+     0,
+     "proximal-phalanx-of-left-thumb",
+     [304, -153, 763]
+    ],
+    [
+     0.7,
+     0.7,
+     "left-trapezoid",
+     [268, -127, 793]
+    ],
+    [
+     0.61,
+     0.61,
+     "left-hand-arteries",
+     [268, -136, 787]
+    ],
+    [
+     0.59,
+     0.57,
+     "left-flexor-digitorum-profundus",
+     [261, -131, 789]
+    ]
+   ],
+   "overlaps that are gone": [
+    [0.8, "left-flexor-pollicis-longus"]
+   ],
+   "end, mm from proximal-phalanx-of-left-thumb (below 0 inside): now, before": [-0.84, 3.01]
+  },
+  "FJ1565": {
+   "what": "moved shape",
+   "part": "left-omohyoid",
+   "triangles": 4240,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0075,
+   "edges, all": 6360,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 3.89,
+   "before": {
+    "triangles": 5358,
+    "pieces": 1,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 0.0075,
+    "edges, all": 8037,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 4.92
+   },
+   "farthest point from the old shape, mm": 8.53,
+   "skin": {
+    "nearest to the skin": 7.93,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 7.93,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     2.42,
+     2.29,
+     "left-jugular-vein",
+     [30, -99, 1374]
+    ],
+    [
+     1.77,
+     1.77,
+     "left-scalenes",
+     [41, -95, 1367]
+    ],
+    [
+     1.67,
+     1.67,
+     "left-neck-lymph-nodes",
+     [26, -102, 1380]
+    ],
+    [
+     1.59,
+     1.59,
+     "left-carotid-artery",
+     [26, -102, 1378]
+    ],
+    [
+     1.51,
+     1.37,
+     "left-brachial-plexus",
+     [74, -79, 1351]
+    ],
+    [
+     1.02,
+     0.97,
+     "left-serratus-anterior",
+     [82, -73, 1344]
+    ],
+    [
+     0.95,
+     0.95,
+     "left-phrenic-nerve",
+     [36, -99, 1371]
+    ],
+    [
+     0.86,
+     0,
+     "left-scapula",
+     [94, -46, 1326]
+    ],
+    [
+     0.8,
+     0.8,
+     "left-thyrohyoid",
+     [15, -115, 1424]
+    ],
+    [
+     0.77,
+     9.78,
+     "left-supraspinatus",
+     [93, -44, 1327]
+    ],
+    [
+     0.72,
+     0.72,
+     "left-neck-arteries",
+     [34, -98, 1375]
+    ],
+    [
+     0.58,
+     0,
+     "left-sternocleidomastoid",
+     [22, -109, 1398]
+    ]
+   ],
+   "overlaps that are gone": [
+    [1.15, "left-platysma"]
+   ],
+   "end, mm from left-scapula (below 0 inside): now, before": [-0.9, 4.68]
+  },
+  "FJ1434M": {
+   "what": "moved shape",
+   "part": "left-sartorius",
+   "triangles": 3444,
+   "pieces": 13,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0,
+   "edges, all": 5166,
+   "edges through its own piece": 17,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 68.91,
+   "before": {
+    "triangles": 3444,
+    "pieces": 13,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0001,
+    "edges, all": 5166,
+    "edges through its own piece": 20,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 70.24
+   },
+   "farthest point from the old shape, mm": 10.79,
+   "skin": {
+    "nearest to the skin": -0.63,
+    "points in the layer": 15,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": -1.0,
+    "points in the layer": 61,
+    "points outside": 50
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     5.91,
+     5.91,
+     "left-rectus-femoris",
+     [102, -123, 741]
+    ],
+    [
+     4.42,
+     4.42,
+     "left-hip-bone",
+     [128, -132, 889]
+    ],
+    [
+     2.55,
+     2.55,
+     "left-vastus-medialis",
+     [52, -127, 544]
+    ],
+    [
+     2.09,
+     2.56,
+     "left-femoral-nerve",
+     [25, -89, 407]
+    ],
+    [
+     1.9,
+     1.86,
+     "left-femoral-artery",
+     [42, -123, 592]
+    ],
+    [
+     1.4,
+     0,
+     "left-popliteal-vein",
+     [66, -106, 321]
+    ],
+    [
+     1.17,
+     0.61,
+     "left-gracilis",
+     [68, -100, 292]
+    ],
+    [
+     0.88,
+     0.88,
+     "left-iliacus",
+     [121, -123, 880]
+    ],
+    [
+     0.78,
+     0,
+     "left-tibia",
+     [69, -100, 294]
+    ]
+   ],
+   "overlaps that are gone": [],
+   "end, mm from left-tibia (below 0 inside): now, before": [-0.7, 5.02]
+  },
+  "FJ1408": {
+   "what": "moved shape",
+   "part": "right-extensor-hallucis-longus",
+   "triangles": 1668,
+   "pieces": 3,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0,
+   "edges, all": 2502,
+   "edges through its own piece": 8,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 7.5,
+   "before": {
+    "triangles": 1668,
+    "pieces": 3,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0,
+    "edges, all": 2502,
+    "edges through its own piece": 8,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 7.34
+   },
+   "farthest point from the old shape, mm": 12.78,
+   "skin": {
+    "nearest to the skin": 2.56,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 2.69,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.82,
+     1.82,
+     "right-tibialis-anterior",
+     [-99, -75, 139]
+    ],
+    [
+     1.13,
+     0.99,
+     "right-flexor-hallucis-longus",
+     [-99, -67, 121]
+    ],
+    [
+     0.75,
+     0.75,
+     "right-fibula",
+     [-100, -66, 110]
+    ],
+    [
+     0.74,
+     0.78,
+     "right-common-fibular-nerve",
+     [-83, -97, 17]
+    ],
+    [
+     0.73,
+     0.78,
+     "right-great-saphenous-vein",
+     [-83, -142, -19]
+    ],
+    [
+     0.66,
+     1.15,
+     "right-extensor-hallucis-brevis",
+     [-95, -178, -41]
+    ],
+    [
+     0.6,
+     1.02,
+     "right-leg-membrane",
+     [-94, -67, 71]
+    ],
+    [
+     0.56,
+     0,
+     "distal-phalanx-of-right-big-toe",
+     [-114, -219, -60]
+    ]
+   ],
+   "overlaps that are gone": [],
+   "end, mm from distal-phalanx-of-right-big-toe (below 0 inside): now, before": [-0.56, 7.34]
+  },
+  "FJ1483": {
+   "what": "moved shape",
+   "part": "right-abductor-pollicis-brevis",
+   "triangles": 744,
+   "pieces": 4,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0,
+   "edges, all": 1116,
+   "edges through its own piece": 7,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 1.79,
+   "before": {
+    "triangles": 744,
+    "pieces": 4,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0,
+    "edges, all": 1116,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 1.82
+   },
+   "farthest point from the old shape, mm": 9.76,
+   "skin": {
+    "nearest to the skin": 2.1,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 1.57,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.38,
+     1.38,
+     "right-opponens-pollicis",
+     [-270, -136, 803]
+    ],
+    [
+     1.34,
+     1.33,
+     "right-hand-arteries",
+     [-268, -128, 807]
+    ],
+    [
+     1.22,
+     1.29,
+     "right-flexor-retinaculum",
+     [-266, -132, 805]
+    ],
+    [
+     0.96,
+     0.96,
+     "right-trapezium",
+     [-269, -131, 805]
+    ],
+    [
+     0.88,
+     0,
+     "proximal-phalanx-of-right-thumb",
+     [-309, -152, 765]
+    ]
+   ],
+   "overlaps that are gone": [
+    [0.61, "right-flexor-pollicis-brevis"]
+   ],
+   "end, mm from proximal-phalanx-of-right-thumb (below 0 inside): now, before": [-0.62, 4.99]
+  },
+  "FJ1514": {
+   "what": "moved shape",
+   "part": "right-flexor-pollicis-brevis",
+   "triangles": 724,
+   "pieces": 15,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0,
+   "edges, all": 1086,
+   "edges through its own piece": 3,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 1.03,
+   "before": {
+    "triangles": 724,
+    "pieces": 15,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0,
+    "edges, all": 1086,
+    "edges through its own piece": 3,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 0.96
+   },
+   "farthest point from the old shape, mm": 8.18,
+   "skin": {
+    "nearest to the skin": 4.22,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 4.22,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     0.86,
+     0.86,
+     "right-flexor-retinaculum",
+     [-263, -138, 797]
+    ],
+    [
+     0.85,
+     0.85,
+     "right-opponens-pollicis",
+     [-266, -140, 794]
+    ],
+    [
+     0.82,
+     0,
+     "right-median-nerve",
+     [-303, -155, 765]
+    ]
+   ],
+   "overlaps that are gone": [
+    [0.91, "right-hand-sesamoids"],
+    [0.55, "right-abductor-pollicis-brevis"]
+   ],
+   "end, mm from proximal-phalanx-of-right-thumb (below 0 inside): now, before": [-0.28, 3.16]
+  },
+  "FJ1469": {
+   "what": "moved shape",
+   "part": "right-flexor-pollicis-brevis",
+   "triangles": 714,
+   "pieces": 12,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0,
+   "edges, all": 1071,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 0.94,
+   "before": {
+    "triangles": 714,
+    "pieces": 12,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0,
+    "edges, all": 1071,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 0.85
+   },
+   "farthest point from the old shape, mm": 9.38,
+   "skin": {
+    "nearest to the skin": 5.35,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 7.37,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.49,
+     1.5,
+     "right-median-nerve",
+     [-279, -140, 779]
+    ],
+    [
+     1.3,
+     1.4,
+     "right-flexor-carpi-radialis",
+     [-268, -133, 787]
+    ],
+    [
+     1.26,
+     1.26,
+     "right-hand-veins",
+     [-265, -133, 787]
+    ],
+    [
+     1.16,
+     0.53,
+     "right-hand-sesamoids",
+     [-296, -152, 767]
+    ],
+    [
+     0.88,
+     0,
+     "proximal-phalanx-of-right-thumb",
+     [-304, -154, 763]
+    ],
+    [
+     0.61,
+     0.87,
+     "right-hand-arteries",
+     [-268, -136, 787]
+    ],
+    [
+     0.57,
+     0.65,
+     "right-flexor-digitorum-profundus",
+     [-261, -131, 789]
+    ],
+    [
+     0.54,
+     0.78,
+     "right-flexor-pollicis-longus",
+     [-301, -152, 763]
+    ]
+   ],
+   "overlaps that are gone": [],
+   "end, mm from proximal-phalanx-of-right-thumb (below 0 inside): now, before": [-0.31, 3.0]
+  },
+  "FJ1586": {
+   "what": "moved shape",
+   "part": "right-omohyoid",
+   "triangles": 4378,
+   "pieces": 2,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0005,
+   "edges, all": 6567,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 3.92,
+   "before": {
+    "triangles": 5414,
+    "pieces": 2,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0005,
+    "edges, all": 8121,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 4.94
+   },
+   "farthest point from the old shape, mm": 9.41,
+   "skin": {
+    "nearest to the skin": 7.98,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 7.98,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.88,
+     1.88,
+     "right-jugular-vein",
+     [-32, -98, 1376]
+    ],
+    [
+     1.78,
+     1.78,
+     "right-scalenes",
+     [-42, -95, 1367]
+    ],
+    [
+     1.54,
+     1.57,
+     "right-brachial-plexus",
+     [-73, -79, 1351]
+    ],
+    [
+     1.22,
+     1.22,
+     "right-carotid-artery",
+     [-26, -100, 1380]
+    ],
+    [
+     0.91,
+     0,
+     "right-scapula",
+     [-95, -47, 1325]
+    ],
+    [
+     0.76,
+     0,
+     "right-sternocleidomastoid",
+     [-24, -108, 1397]
+    ],
+    [
+     0.71,
+     0.71,
+     "right-phrenic-nerve",
+     [-37, -100, 1371]
+    ],
+    [
+     0.68,
+     0.68,
+     "right-thyrohyoid",
+     [-16, -114, 1423]
+    ],
+    [
+     0.62,
+     0.62,
+     "right-neck-arteries",
+     [-35, -98, 1375]
+    ],
+    [
+     0.61,
+     9.97,
+     "right-supraspinatus",
+     [-92, -44, 1327]
+    ],
+    [
+     0.57,
+     0,
+     "right-serratus-anterior",
+     [-84, -72, 1344]
+    ]
+   ],
+   "overlaps that are gone": [
+    [1.11, "right-platysma"]
+   ],
+   "end, mm from right-scapula (below 0 inside): now, before": [-0.91, 5.33]
+  },
+  "FJ1434": {
+   "what": "moved shape",
+   "part": "right-sartorius",
+   "triangles": 3444,
+   "pieces": 13,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0,
+   "edges, all": 5166,
+   "edges through its own piece": 17,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 68.67,
+   "before": {
+    "triangles": 3444,
+    "pieces": 13,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0001,
+    "edges, all": 5166,
+    "edges through its own piece": 20,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 70.23
+   },
+   "farthest point from the old shape, mm": 11.29,
+   "skin": {
+    "nearest to the skin": -1.16,
+    "points in the layer": 38,
+    "points outside": 1
+   },
+   "skin, before": {
+    "nearest to the skin": -1.16,
+    "points in the layer": 97,
+    "points outside": 64
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     5.89,
+     5.91,
+     "right-rectus-femoris",
+     [-102, -123, 740]
+    ],
+    [
+     4.38,
+     4.38,
+     "right-hip-bone",
+     [-128, -132, 889]
+    ],
+    [
+     2.55,
+     2.55,
+     "right-vastus-medialis",
+     [-52, -127, 544]
+    ],
+    [
+     2.43,
+     2.53,
+     "right-femoral-nerve",
+     [-30, -94, 396]
+    ],
+    [
+     1.81,
+     1.82,
+     "right-femoral-artery",
+     [-42, -125, 592]
+    ],
+    [
+     1.4,
+     0,
+     "right-popliteal-vein",
+     [-67, -106, 322]
+    ],
+    [
+     1.01,
+     0.64,
+     "right-gracilis",
+     [-68, -100, 293]
+    ],
+    [
+     0.88,
+     0.88,
+     "right-iliacus",
+     [-121, -123, 880]
+    ],
+    [
+     0.75,
+     0,
+     "right-tibia",
+     [-70, -102, 301]
+    ]
+   ],
+   "overlaps that are gone": [],
+   "end, mm from right-tibia (below 0 inside): now, before": [-0.65, 5.47]
+  },
+  "FJ2119": {
+   "what": "moved shape",
+   "part": "left-foot-veins",
+   "triangles": 1914,
+   "pieces": 4,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0018,
+   "edges, all": 2871,
+   "edges through its own piece": 3,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 0.21,
+   "before": {
+    "triangles": 1920,
+    "pieces": 7,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0,
+    "edges, all": 2880,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 0.21
+   },
+   "farthest point from the old shape, mm": 5.42,
+   "skin": {
+    "nearest to the skin": -0.97,
+    "points in the layer": 46,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": -0.96,
+    "points in the layer": 46,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     3.65,
+     0,
+     "left-foot-dorsal-interossei",
+     [114, -155, -40]
+    ],
+    [
+     2.24,
+     2.24,
+     "left-adductor-hallucis",
+     [99, -150, -50]
+    ],
+    [
+     1.24,
+     1.24,
+     "left-foot-plantar-interossei",
+     [112, -147, -44]
+    ],
+    [
+     0.89,
+     0.89,
+     "left-fourth-metatarsal-bone",
+     [120, -136, -46]
+    ],
+    [
+     0.73,
+     0.73,
+     "left-foot-arteries",
+     [118, -123, -52]
+    ],
+    [
+     0.62,
+     0,
+     "left-extensor-digitorum-brevis",
+     [117, -161, -37]
+    ]
+   ],
+   "overlaps that are gone": []
+  },
+  "FJ2095": {
+   "what": "moved shape",
+   "part": "left-foot-arteries",
+   "triangles": 1028,
+   "pieces": 4,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0067,
+   "edges, all": 1542,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 0.12,
+   "before": {
+    "triangles": 1044,
+    "pieces": 10,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0,
+    "edges, all": 1566,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 0.12
+   },
+   "farthest point from the old shape, mm": 1.62,
+   "skin": {
+    "nearest to the skin": 12.36,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 12.16,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     3.73,
+     0,
+     "left-foot-dorsal-interossei",
+     [112, -153, -40]
+    ],
+    [
+     1.79,
+     1.79,
+     "left-adductor-hallucis",
+     [110, -124, -49]
+    ],
+    [
+     1.36,
+     1.38,
+     "left-foot-plantar-interossei",
+     [117, -135, -47]
+    ],
+    [
+     0.57,
+     0.57,
+     "left-foot-veins",
+     [122, -126, -51]
+    ]
+   ],
+   "overlaps that are gone": []
+  },
+  "nerves:left-common-fibular-nerve": {
+   "what": "moved shape",
+   "part": "left-common-fibular-nerve",
+   "triangles": 1440,
+   "pieces": 12,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0235,
+   "edges, all": 2160,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 297,
+   "volume, cm3": 4.97,
+   "before": {
+    "triangles": 1312,
+    "pieces": 12,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 0.0152,
+    "edges, all": 1968,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 275,
+    "volume, cm3": 4.95
+   },
+   "farthest point from the old shape, mm": 5.35,
+   "skin": {
+    "nearest to the skin": 0.14,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 0.14,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     4.2,
+     4.22,
+     "left-extensor-digitorum-longus",
+     [109, -77, 308]
+    ],
+    [
+     3.8,
+     3.77,
+     "left-fibularis-longus",
+     [116, -66, 318]
+    ],
+    [
+     2.82,
+     2.82,
+     "left-sciatic-nerve",
+     [74, -66, 473]
+    ],
+    [
+     1.99,
+     1.99,
+     "left-tibialis-anterior",
+     [105, -82, 285]
+    ],
+    [
+     1.52,
+     1.52,
+     "left-sural-nerve",
+     [107, -43, 388]
+    ],
+    [
+     1.38,
+     1.38,
+     "left-tibial-nerve",
+     [76, -66, 466]
+    ],
+    [
+     1.25,
+     1.26,
+     "left-leg-membrane",
+     [93, -77, 169]
+    ],
+    [
+     1.15,
+     0,
+     "left-foot-arteries",
+     [92, -135, -18]
+    ],
+    [
+     1.06,
+     1.22,
+     "left-lower-leg-veins",
+     [105, -80, 302]
+    ],
+    [
+     1.03,
+     0,
+     "left-medial-cuneiform-bone",
+     [92, -139, -22]
+    ],
+    [
+     0.87,
+     0.64,
+     "left-anterior-tibial-artery",
+     [104, -80, 279]
+    ],
+    [
+     0.62,
+     0.71,
+     "left-foot-veins",
+     [127, -154, -36]
+    ],
+    [
+     0.61,
+     0.69,
+     "left-ankle-retinacula",
+     [98, -107, 1]
+    ],
+    [
+     0.59,
+     0,
+     "left-foot-dorsal-interossei",
+     [113, -191, -58]
+    ],
+    [
+     0.5,
+     1.07,
+     "left-extensor-hallucis-brevis",
+     [93, -140, -22]
+    ]
+   ],
+   "overlaps that are gone": [
+    [0.68, "left-great-saphenous-vein"]
+   ]
+  },
+  "FJ2174": {
+   "what": "moved shape",
+   "part": "right-foot-veins",
+   "triangles": 1982,
+   "pieces": 4,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0006,
+   "edges, all": 2973,
+   "edges through its own piece": 3,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 0.21,
+   "before": {
+    "triangles": 1982,
+    "pieces": 4,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 0.0008,
+    "edges, all": 2973,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 0.21
+   },
+   "farthest point from the old shape, mm": 5.55,
+   "skin": {
+    "nearest to the skin": -0.96,
+    "points in the layer": 39,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": -0.96,
+    "points in the layer": 39,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     3.64,
+     0,
+     "right-foot-dorsal-interossei",
+     [-114, -156, -40]
+    ],
+    [
+     2.23,
+     2.23,
+     "right-adductor-hallucis",
+     [-99, -150, -50]
+    ],
+    [
+     1.27,
+     1.28,
+     "right-foot-plantar-interossei",
+     [-112, -146, -44]
+    ],
+    [
+     1.02,
+     1.03,
+     "right-fourth-metatarsal-bone",
+     [-121, -137, -46]
+    ],
+    [
+     0.7,
+     0.67,
+     "right-foot-arteries",
+     [-99, -154, -47]
+    ],
+    [
+     0.57,
+     0.57,
+     "right-tibial-nerve",
+     [-111, -114, -57]
+    ],
+    [
+     0.52,
+     0,
+     "right-extensor-digitorum-brevis",
+     [-130, -140, -41]
+    ]
+   ],
+   "overlaps that are gone": [
+    [0.6, "right-common-fibular-nerve"]
+   ]
+  },
+  "FJ2204": {
+   "what": "moved shape",
+   "part": "right-foot-arteries",
+   "triangles": 970,
+   "pieces": 4,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0011,
+   "edges, all": 1455,
+   "edges through its own piece": 4,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 0.11,
+   "before": {
+    "triangles": 1002,
+    "pieces": 13,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0,
+    "edges, all": 1503,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 0.11
+   },
+   "farthest point from the old shape, mm": 1.04,
+   "skin": {
+    "nearest to the skin": 12.84,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 12.61,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     3.69,
+     0,
+     "right-foot-dorsal-interossei",
+     [-112, -152, -40]
+    ],
+    [
+     1.89,
+     1.89,
+     "right-adductor-hallucis",
+     [-110, -124, -49]
+    ],
+    [
+     1.36,
+     1.36,
+     "right-foot-plantar-interossei",
+     [-112, -145, -43]
+    ],
+    [
+     0.59,
+     0.59,
+     "right-foot-veins",
+     [-118, -123, -52]
+    ]
+   ],
+   "overlaps that are gone": []
+  },
+  "nerves:right-common-fibular-nerve": {
+   "what": "moved shape",
+   "part": "right-common-fibular-nerve",
+   "triangles": 1430,
+   "pieces": 12,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0234,
+   "edges, all": 2145,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 292,
+   "volume, cm3": 4.94,
+   "before": {
+    "triangles": 1302,
+    "pieces": 12,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 0.0152,
+    "edges, all": 1953,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 279,
+    "volume, cm3": 4.92
+   },
+   "farthest point from the old shape, mm": 4.7,
+   "skin": {
+    "nearest to the skin": 0.06,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 0.06,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     4.02,
+     3.99,
+     "right-extensor-digitorum-longus",
+     [-109, -78, 305]
+    ],
+    [
+     3.64,
+     3.59,
+     "right-fibularis-longus",
+     [-116, -66, 322]
+    ],
+    [
+     2.8,
+     2.8,
+     "right-sciatic-nerve",
+     [-75, -66, 472]
+    ],
+    [
+     1.83,
+     1.74,
+     "right-tibialis-anterior",
+     [-91, -79, 71]
+    ],
+    [
+     1.52,
+     1.52,
+     "right-sural-nerve",
+     [-111, -44, 380]
+    ],
+    [
+     1.28,
+     1.37,
+     "right-tibial-nerve",
+     [-77, -66, 465]
+    ],
+    [
+     1.25,
+     1.25,
+     "right-leg-membrane",
+     [-93, -77, 170]
+    ],
+    [
+     1.04,
+     0,
+     "right-medial-cuneiform-bone",
+     [-93, -138, -21]
+    ],
+    [
+     0.97,
+     0,
+     "right-foot-arteries",
+     [-93, -134, -18]
+    ],
+    [
+     0.86,
+     0.86,
+     "right-lower-leg-veins",
+     [-108, -80, 301]
+    ],
+    [
+     0.74,
+     0.89,
+     "right-extensor-hallucis-longus",
+     [-83, -97, 17]
+    ],
+    [
+     0.63,
+     0.58,
+     "right-anterior-tibial-artery",
+     [-105, -80, 282]
+    ],
+    [
+     0.58,
+     0,
+     "right-leg-lymph-vessels",
+     [-80, -149, -24]
+    ],
+    [
+     0.54,
+     0,
+     "right-foot-dorsal-interossei",
+     [-113, -191, -57]
+    ]
+   ],
+   "overlaps that are gone": [
+    [1.38, "right-extensor-hallucis-brevis"],
+    [0.68, "right-foot-veins"]
+   ]
+  },
+  "FJ1510M": {
+   "what": "moved shape",
+   "part": "left-hand-lumbricals",
+   "triangles": 2692,
+   "pieces": 4,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0001,
+   "edges, all": 4038,
+   "edges through its own piece": 12,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 2.05,
+   "before": {
+    "triangles": 2668,
+    "pieces": 35,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0,
+    "edges, all": 4002,
+    "edges through its own piece": 19,
+    "edges through another of its pieces": 15,
+    "volume, cm3": 2.31
+   },
+   "farthest point from the old shape, mm": 5.11,
+   "skin": {
+    "nearest to the skin": -0.79,
+    "points in the layer": 26,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": -0.35,
+    "points in the layer": 6,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.36,
+     1.41,
+     "left-hand-veins",
+     [273, -142, 734]
+    ],
+    [
+     1.33,
+     1.32,
+     "left-hand-palmar-interossei",
+     [254, -135, 743]
+    ],
+    [
+     1.16,
+     1.19,
+     "left-median-nerve",
+     [273, -143, 734]
+    ],
+    [
+     1.09,
+     1.21,
+     "left-hand-arteries",
+     [238, -135, 763]
+    ],
+    [
+     0.99,
+     1.02,
+     "left-hand-dorsal-interossei",
+     [292, -137, 731]
+    ],
+    [
+     0.88,
+     1.17,
+     "left-extensor-digitorum",
+     [297, -142, 701]
+    ],
+    [
+     0.66,
+     0,
+     "left-second-metacarpal-bone",
+     [290, -140, 732]
+    ],
+    [
+     0.66,
+     0.82,
+     "left-flexor-digitorum-profundus",
+     [262, -131, 762]
+    ],
+    [
+     0.6,
+     0.6,
+     "left-hand-opponens-digiti-minimi",
+     [240, -135, 774]
+    ],
+    [
+     0.6,
+     0.6,
+     "left-flexor-digitorum-superficialis",
+     [249, -138, 744]
+    ],
+    [
+     0.59,
+     0,
+     "proximal-phalanx-of-left-middle-finger",
+     [274, -141, 721]
+    ],
+    [
+     0.54,
+     1.22,
+     "left-palmaris-longus",
+     [288, -138, 741]
+    ]
+   ],
+   "overlaps that are gone": []
+  },
+  "FJ1493M": {
+   "what": "moved shape",
+   "part": "left-extensor-indicis",
+   "triangles": 598,
+   "pieces": 5,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0002,
+   "edges, all": 897,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 2.82,
+   "before": {
+    "triangles": 720,
+    "pieces": 5,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0002,
+    "edges, all": 1080,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 3.02
+   },
+   "farthest point from the old shape, mm": 1.51,
+   "skin": {
+    "nearest to the skin": 0.12,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": -0.16,
+    "points in the layer": 2,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.27,
+     1.17,
+     "left-extensor-digitorum",
+     [255, -106, 810]
+    ],
+    [
+     0.95,
+     0.89,
+     "left-hand-arteries",
+     [265, -112, 788]
+    ],
+    [
+     0.92,
+     0.92,
+     "left-extensor-carpi-ulnaris",
+     [235, -99, 844]
+    ],
+    [
+     0.72,
+     0.72,
+     "left-extensor-carpi-radialis-brevis",
+     [266, -113, 785]
+    ],
+    [
+     0.68,
+     0.89,
+     "left-hand-veins",
+     [282, -128, 725]
+    ],
+    [
+     0.63,
+     0.63,
+     "left-radius",
+     [252, -108, 814]
+    ],
+    [
+     0.5,
+     0,
+     "left-ulna",
+     [237, -105, 850]
+    ]
+   ],
+   "overlaps that are gone": [
+    [0.6, "proximal-phalanx-of-left-index-finger"]
+   ]
+  },
+  "FJ1492M": {
+   "what": "moved shape",
+   "part": "left-extensor-digitorum",
+   "triangles": 4712,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0035,
+   "edges, all": 7068,
+   "edges through its own piece": 2,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 28.53,
+   "before": {
+    "triangles": 4294,
+    "pieces": 1,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 0.0013,
+    "edges, all": 6441,
+    "edges through its own piece": 11,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 29.12
+   },
+   "farthest point from the old shape, mm": 1.82,
+   "skin": {
+    "nearest to the skin": -1.0,
+    "points in the layer": 36,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": -1.02,
+    "points in the layer": 68,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.53,
+     1.49,
+     "left-abductor-pollicis-longus",
+     [251, -83, 883]
+    ],
+    [
+     1.27,
+     1.27,
+     "left-hand-veins",
+     [287, -126, 727]
+    ],
+    [
+     1.24,
+     1.16,
+     "left-extensor-indicis",
+     [254, -105, 813]
+    ],
+    [
+     1.22,
+     1.15,
+     "left-hand-arteries",
+     [243, -113, 785]
+    ],
+    [
+     0.98,
+     1.02,
+     "left-extensor-pollicis-longus",
+     [254, -100, 825]
+    ],
+    [
+     0.89,
+     0.91,
+     "proximal-phalanx-of-left-middle-finger",
+     [270, -149, 696]
+    ],
+    [
+     0.87,
+     0.87,
+     "left-hamate",
+     [245, -114, 787]
+    ],
+    [
+     0.82,
+     0.82,
+     "left-extensor-carpi-ulnaris",
+     [229, -53, 1053]
+    ],
+    [
+     0.67,
+     0,
+     "left-radial-nerve",
+     [247, -105, 807]
+    ],
+    [
+     0.6,
+     0.58,
+     "left-extensor-carpi-radialis-brevis",
+     [250, -68, 935]
+    ],
+    [
+     0.55,
+     0,
+     "left-extensor-digiti-minimi",
+     [231, -131, 736]
+    ],
+    [
+     0.52,
+     0,
+     "proximal-phalanx-of-left-ring-finger",
+     [247, -150, 698]
+    ],
+    [
+     0.51,
+     0,
+     "left-hand-dorsal-interossei",
+     [261, -121, 748]
+    ]
+   ],
+   "overlaps that are gone": [
+    [1.2, "left-hand-lumbricals"],
+    [1.07, "left-third-metacarpal-bone"],
+    [0.95, "middle-phalanx-of-left-ring-finger"]
+   ]
+  },
+  "FJ1510": {
+   "what": "moved shape",
+   "part": "right-hand-lumbricals",
+   "triangles": 2670,
+   "pieces": 4,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.0,
+   "edges, all": 4005,
+   "edges through its own piece": 12,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 2.05,
+   "before": {
+    "triangles": 2668,
+    "pieces": 35,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0,
+    "edges, all": 4002,
+    "edges through its own piece": 19,
+    "edges through another of its pieces": 15,
+    "volume, cm3": 2.31
+   },
+   "farthest point from the old shape, mm": 4.42,
+   "skin": {
+    "nearest to the skin": -0.08,
+    "points in the layer": 3,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": -0.52,
+    "points in the layer": 9,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.38,
+     1.42,
+     "right-hand-veins",
+     [-273, -142, 735]
+    ],
+    [
+     1.29,
+     1.29,
+     "right-hand-palmar-interossei",
+     [-254, -135, 744]
+    ],
+    [
+     1.17,
+     1.16,
+     "right-median-nerve",
+     [-273, -143, 734]
+    ],
+    [
+     1.1,
+     1.1,
+     "right-hand-arteries",
+     [-238, -135, 763]
+    ],
+    [
+     0.93,
+     1.02,
+     "right-hand-dorsal-interossei",
+     [-295, -139, 724]
+    ],
+    [
+     0.78,
+     0,
+     "right-second-metacarpal-bone",
+     [-291, -139, 732]
+    ],
+    [
+     0.6,
+     0.6,
+     "right-hand-opponens-digiti-minimi",
+     [-240, -135, 774]
+    ],
+    [
+     0.6,
+     1.08,
+     "right-extensor-digitorum",
+     [-229, -148, 712]
+    ],
+    [
+     0.58,
+     0.69,
+     "right-flexor-digitorum-profundus",
+     [-263, -132, 760]
+    ],
+    [
+     0.57,
+     0.62,
+     "right-palmaris-longus",
+     [-285, -139, 743]
+    ],
+    [
+     0.51,
+     0.51,
+     "right-flexor-digitorum-superficialis",
+     [-249, -138, 744]
+    ]
+   ],
+   "overlaps that are gone": [
+    [0.6, "proximal-phalanx-of-right-ring-finger"]
+   ]
+  },
+  "FJ1493": {
+   "what": "moved shape",
+   "part": "right-extensor-indicis",
+   "triangles": 596,
+   "pieces": 5,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0002,
+   "edges, all": 894,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 2.82,
+   "before": {
+    "triangles": 720,
+    "pieces": 5,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0002,
+    "edges, all": 1080,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 3.02
+   },
+   "farthest point from the old shape, mm": 1.55,
+   "skin": {
+    "nearest to the skin": -0.35,
+    "points in the layer": 5,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": -0.93,
+    "points in the layer": 4,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.21,
+     1.31,
+     "right-extensor-digitorum",
+     [-256, -107, 808]
+    ],
+    [
+     0.96,
+     0.96,
+     "right-extensor-carpi-ulnaris",
+     [-236, -99, 845]
+    ],
+    [
+     0.89,
+     0.92,
+     "right-hand-arteries",
+     [-265, -112, 788]
+    ],
+    [
+     0.86,
+     0.69,
+     "right-hand-veins",
+     [-284, -128, 725]
+    ],
+    [
+     0.72,
+     0.73,
+     "right-extensor-carpi-radialis-brevis",
+     [-266, -113, 785]
+    ],
+    [
+     0.6,
+     0.6,
+     "right-radius",
+     [-252, -108, 814]
+    ],
+    [
+     0.59,
+     0.59,
+     "right-ulna",
+     [-236, -102, 859]
+    ]
+   ],
+   "overlaps that are gone": [
+    [0.96, "right-second-metacarpal-bone"],
+    [0.5, "right-forearm-membrane"]
+   ]
+  },
+  "FJ1492": {
+   "what": "moved shape",
+   "part": "right-extensor-digitorum",
+   "triangles": 4702,
+   "pieces": 1,
+   "closed": true,
+   "turned outward": true,
+   "smallest triangle, mm2": 0.003,
+   "edges, all": 7053,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 28.52,
+   "before": {
+    "triangles": 4294,
+    "pieces": 1,
+    "closed": true,
+    "turned outward": true,
+    "smallest triangle, mm2": 0.0013,
+    "edges, all": 6441,
+    "edges through its own piece": 11,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 29.12
+   },
+   "farthest point from the old shape, mm": 1.81,
+   "skin": {
+    "nearest to the skin": -1.1,
+    "points in the layer": 82,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": -0.99,
+    "points in the layer": 84,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     1.54,
+     1.49,
+     "right-abductor-pollicis-longus",
+     [-251, -83, 882]
+    ],
+    [
+     1.28,
+     1.2,
+     "right-hand-arteries",
+     [-243, -113, 785]
+    ],
+    [
+     1.27,
+     1.36,
+     "right-hand-veins",
+     [-287, -126, 727]
+    ],
+    [
+     1.27,
+     0.59,
+     "right-extensor-carpi-radialis-brevis",
+     [-250, -66, 940]
+    ],
+    [
+     1.15,
+     1.16,
+     "right-extensor-indicis",
+     [-256, -107, 807]
+    ],
+    [
+     0.96,
+     0.96,
+     "right-hamate",
+     [-245, -114, 787]
+    ],
+    [
+     0.96,
+     1.04,
+     "right-extensor-pollicis-longus",
+     [-254, -100, 828]
+    ],
+    [
+     0.9,
+     1.2,
+     "proximal-phalanx-of-right-index-finger",
+     [-298, -147, 694]
+    ],
+    [
+     0.86,
+     1.6,
+     "proximal-phalanx-of-right-middle-finger",
+     [-268, -138, 713]
+    ],
+    [
+     0.68,
+     0,
+     "right-extensor-carpi-ulnaris",
+     [-230, -52, 1049]
+    ],
+    [
+     0.51,
+     0,
+     "right-anconeus",
+     [-228, -50, 1050]
+    ]
+   ],
+   "overlaps that are gone": [
+    [1.38, "right-hand-lumbricals"]
+   ]
+  },
+  "FJ1535M": {
+   "what": "moved shape",
+   "part": "left-erector-spinae",
+   "triangles": 15052,
+   "pieces": 9,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0004,
+   "edges, all": 22578,
+   "edges through its own piece": 26,
+   "edges through another of its pieces": 17,
+   "volume, cm3": 111.38,
+   "before": {
+    "triangles": 15052,
+    "pieces": 9,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0004,
+    "edges, all": 22578,
+    "edges through its own piece": 47,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 112.48
+   },
+   "farthest point from the old shape, mm": 31.19,
+   "skin": {
+    "nearest to the skin": 15.2,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 15.2,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     3.94,
+     3.94,
+     "left-rib-08",
+     [60, -11, 1181]
+    ],
+    [
+     3.72,
+     3.36,
+     "left-rib-12",
+     [40, -38, 1066]
+    ],
+    [
+     3.61,
+     3.61,
+     "left-rib-07",
+     [65, -11, 1211]
+    ],
+    [
+     2.84,
+     2.75,
+     "left-serratus-posterior-superior",
+     [38, -22, 1320]
+    ],
+    [
+     2.64,
+     0,
+     "left-multifidus",
+     [31, -48, 963]
+    ],
+    [
+     2.63,
+     2.72,
+     "left-serratus-posterior-inferior",
+     [21, -17, 1078]
+    ],
+    [
+     2.37,
+     2.37,
+     "deep-spine-muscles",
+     [49, -8, 1145]
+    ],
+    [
+     2.12,
+     2.0,
+     "left-rhomboid-major",
+     [56, -3, 1215]
+    ],
+    [
+     2.07,
+     2.07,
+     "left-rib-03",
+     [34, -39, 1332]
+    ],
+    [
+     1.94,
+     1.94,
+     "left-rib-10",
+     [57, -14, 1121]
+    ],
+    [
+     1.59,
+     1.59,
+     "twelfth-thoracic-vertebra",
+     [18, -40, 1083]
+    ],
+    [
+     1.5,
+     1.5,
+     "left-rib-04",
+     [58, -26, 1304]
+    ],
+    [
+     1.32,
+     1.32,
+     "seventh-thoracic-vertebra",
+     [32, -13, 1223]
+    ],
+    [
+     1.31,
+     5.5,
+     "sacrum",
+     [44, -38, 920]
+    ],
+    [
+     1.31,
+     1.31,
+     "left-rib-06",
+     [66, -6, 1237]
+    ],
+    [
+     1.26,
+     0,
+     "left-gluteus-maximus",
+     [37, -19, 892]
+    ],
+    [
+     1.14,
+     1.14,
+     "left-rib-09",
+     [58, -11, 1146]
+    ],
+    [
+     1.04,
+     3.63,
+     "first-lumbar-vertebra",
+     [20, -48, 1055]
+    ],
+    [
+     1.03,
+     1.03,
+     "left-rib-02",
+     [52, -56, 1350]
+    ],
+    [
+     1.02,
+     1.02,
+     "second-lumbar-vertebra",
+     [21, -58, 1025]
+    ],
+    [
+     0.98,
+     0.98,
+     "left-rib-05",
+     [61, -18, 1278]
+    ],
+    [
+     0.96,
+     0,
+     "left-quadratus-lumborum",
+     [39, -42, 1059]
+    ],
+    [
+     0.95,
+     0.95,
+     "outer-intercostal-muscles",
+     [45, -70, 1360]
+    ],
+    [
+     0.83,
+     0.83,
+     "left-rib-11",
+     [43, -21, 1091]
+    ],
+    [
+     0.8,
+     0.8,
+     "left-rib-01",
+     [43, -70, 1361]
+    ],
+    [
+     0.68,
+     3.01,
+     "left-lumbar-spinal-nerves",
+     [24, -53, 970]
+    ],
+    [
+     0.62,
+     0.62,
+     "left-serratus-anterior",
+     [63, -11, 1274]
+    ]
+   ],
+   "overlaps that are gone": [
+    [4.43, "fifth-lumbar-vertebra"],
+    [3.0, "third-lumbar-vertebra"],
+    [2.66, "fourth-lumbar-vertebra"],
+    [1.74, "spine-ligaments"],
+    [0.82, "right-erector-spinae"],
+    [0.52, "sixth-thoracic-vertebra"]
+   ]
+  },
+  "FJ1527M": {
+   "what": "moved shape",
+   "part": "left-erector-spinae",
+   "triangles": 15872,
+   "pieces": 15,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0001,
+   "edges, all": 23808,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 46.43,
+   "before": {
+    "triangles": 15872,
+    "pieces": 15,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0001,
+    "edges, all": 23808,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 52.19
+   },
+   "farthest point from the old shape, mm": 4.23,
+   "skin": {
+    "nearest to the skin": 9.13,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 9.13,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     3.76,
+     3.76,
+     "left-scapula",
+     [93, -3, 1196]
+    ],
+    [
+     3.45,
+     3.4,
+     "left-serratus-posterior-inferior",
+     [60, -9, 1072]
+    ],
+    [
+     2.69,
+     2.69,
+     "left-serratus-anterior",
+     [97, -12, 1172]
+    ],
+    [
+     2.61,
+     3.1,
+     "left-gluteus-maximus",
+     [41, -10, 891]
+    ],
+    [
+     2.56,
+     2.56,
+     "left-rib-09",
+     [89, -19, 1130]
+    ],
+    [
+     2.52,
+     2.74,
+     "sacrum",
+     [13, -7, 834]
+    ],
+    [
+     2.38,
+     0,
+     "left-multifidus",
+     [21, -29, 936]
+    ],
+    [
+     2.37,
+     2.37,
+     "left-subscapularis",
+     [92, -17, 1234]
+    ],
+    [
+     2.25,
+     2.84,
+     "left-hip-bone",
+     [37, -9, 897]
+    ],
+    [
+     2.02,
+     2.02,
+     "left-rib-10",
+     [81, -20, 1103]
+    ],
+    [
+     1.76,
+     1.71,
+     "left-shoulder-arteries",
+     [93, -7, 1184]
+    ],
+    [
+     1.69,
+     1.81,
+     "left-iliac-veins",
+     [19, -7, 838]
+    ],
+    [
+     1.49,
+     1.49,
+     "thoracolumbar-fascia",
+     [17, 8, 860]
+    ],
+    [
+     1.48,
+     1.48,
+     "left-rib-06",
+     [92, -18, 1234]
+    ],
+    [
+     1.44,
+     1.43,
+     "outer-intercostal-muscles",
+     [97, -15, 1181]
+    ],
+    [
+     1.44,
+     1.44,
+     "left-infraspinatus",
+     [97, -9, 1223]
+    ],
+    [
+     1.09,
+     1.09,
+     "left-teres-major",
+     [97, -5, 1208]
+    ],
+    [
+     0.8,
+     0.8,
+     "inner-intercostal-muscles",
+     [97, -17, 1183]
+    ]
+   ],
+   "overlaps that are gone": []
+  },
+  "FJ1535": {
+   "what": "moved shape",
+   "part": "right-erector-spinae",
+   "triangles": 15052,
+   "pieces": 9,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0004,
+   "edges, all": 22578,
+   "edges through its own piece": 26,
+   "edges through another of its pieces": 17,
+   "volume, cm3": 111.55,
+   "before": {
+    "triangles": 15052,
+    "pieces": 9,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0004,
+    "edges, all": 22578,
+    "edges through its own piece": 47,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 112.47
+   },
+   "farthest point from the old shape, mm": 31.21,
+   "skin": {
+    "nearest to the skin": 14.6,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 14.6,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     4.01,
+     4.01,
+     "right-rib-08",
+     [-61, -11, 1181]
+    ],
+    [
+     3.47,
+     3.05,
+     "right-rib-12",
+     [-41, -39, 1066]
+    ],
+    [
+     3.41,
+     3.41,
+     "right-rib-07",
+     [-65, -11, 1211]
+    ],
+    [
+     2.93,
+     2.77,
+     "right-serratus-posterior-superior",
+     [-38, -21, 1319]
+    ],
+    [
+     2.63,
+     2.72,
+     "right-serratus-posterior-inferior",
+     [-21, -17, 1078]
+    ],
+    [
+     2.41,
+     0,
+     "right-multifidus",
+     [-33, -49, 961]
+    ],
+    [
+     2.37,
+     2.39,
+     "deep-spine-muscles",
+     [-49, -8, 1145]
+    ],
+    [
+     2.19,
+     3.96,
+     "first-lumbar-vertebra",
+     [-20, -48, 1055]
+    ],
+    [
+     2.08,
+     2.08,
+     "right-rib-03",
+     [-34, -40, 1333]
+    ],
+    [
+     2.04,
+     2.04,
+     "twelfth-thoracic-vertebra",
+     [-19, -40, 1083]
+    ],
+    [
+     1.96,
+     1.99,
+     "right-rhomboid-major",
+     [-57, -3, 1216]
+    ],
+    [
+     1.7,
+     1.7,
+     "right-rib-10",
+     [-57, -14, 1121]
+    ],
+    [
+     1.64,
+     1.64,
+     "right-rib-01",
+     [-43, -70, 1362]
+    ],
+    [
+     1.51,
+     1.99,
+     "second-lumbar-vertebra",
+     [-21, -53, 1025]
+    ],
+    [
+     1.43,
+     1.43,
+     "seventh-thoracic-vertebra",
+     [-34, -13, 1224]
+    ],
+    [
+     1.38,
+     1.38,
+     "right-rib-04",
+     [-58, -26, 1304]
+    ],
+    [
+     1.31,
+     1.31,
+     "right-rib-02",
+     [-52, -56, 1350]
+    ],
+    [
+     1.27,
+     1.27,
+     "right-rib-06",
+     [-66, -6, 1237]
+    ],
+    [
+     1.26,
+     0,
+     "right-gluteus-maximus",
+     [-37, -19, 892]
+    ],
+    [
+     1.18,
+     5.45,
+     "sacrum",
+     [-44, -38, 918]
+    ],
+    [
+     0.96,
+     1.0,
+     "fourth-thoracic-vertebra",
+     [-34, -26, 1309]
+    ],
+    [
+     0.95,
+     0.95,
+     "outer-intercostal-muscles",
+     [-45, -70, 1360]
+    ],
+    [
+     0.79,
+     0.79,
+     "right-rib-05",
+     [-61, -18, 1278]
+    ],
+    [
+     0.67,
+     0,
+     "right-quadratus-lumborum",
+     [-39, -42, 1059]
+    ],
+    [
+     0.65,
+     0.65,
+     "right-rib-09",
+     [-58, -11, 1146]
+    ],
+    [
+     0.62,
+     0.63,
+     "right-serratus-anterior",
+     [-63, -11, 1274]
+    ],
+    [
+     0.59,
+     0.59,
+     "right-semispinalis",
+     [-20, -40, 1083]
+    ]
+   ],
+   "overlaps that are gone": [
+    [5.24, "fifth-lumbar-vertebra"],
+    [3.78, "fourth-lumbar-vertebra"],
+    [3.17, "third-lumbar-vertebra"],
+    [2.33, "spine-ligaments"],
+    [1.98, "right-lumbar-spinal-nerves"],
+    [0.82, "left-erector-spinae"]
+   ]
+  },
+  "FJ1527": {
+   "what": "moved shape",
+   "part": "right-erector-spinae",
+   "triangles": 15872,
+   "pieces": 15,
+   "closed": true,
+   "turned outward": false,
+   "smallest triangle, mm2": 0.0001,
+   "edges, all": 23808,
+   "edges through its own piece": 0,
+   "edges through another of its pieces": 0,
+   "volume, cm3": 46.43,
+   "before": {
+    "triangles": 15872,
+    "pieces": 15,
+    "closed": true,
+    "turned outward": false,
+    "smallest triangle, mm2": 0.0001,
+    "edges, all": 23808,
+    "edges through its own piece": 0,
+    "edges through another of its pieces": 0,
+    "volume, cm3": 52.19
+   },
+   "farthest point from the old shape, mm": 4.25,
+   "skin": {
+    "nearest to the skin": 8.79,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "skin, before": {
+    "nearest to the skin": 8.79,
+    "points in the layer": 0,
+    "points outside": 0
+   },
+   "overlaps over 0.5 mm, worst first: now, before": [
+    [
+     3.75,
+     3.75,
+     "right-scapula",
+     [-93, -3, 1196]
+    ],
+    [
+     3.32,
+     3.32,
+     "right-rib-09",
+     [-89, -19, 1130]
+    ],
+    [
+     3.27,
+     3.32,
+     "right-serratus-posterior-inferior",
+     [-60, -9, 1073]
+    ],
+    [
+     3.14,
+     3.63,
+     "sacrum",
+     [-13, -7, 833]
+    ],
+    [
+     2.69,
+     2.69,
+     "right-serratus-anterior",
+     [-97, -12, 1172]
+    ],
+    [
+     2.61,
+     3.1,
+     "right-gluteus-maximus",
+     [-41, -10, 891]
+    ],
+    [
+     2.53,
+     2.53,
+     "right-rib-10",
+     [-82, -21, 1103]
+    ],
+    [
+     2.37,
+     2.37,
+     "right-subscapularis",
+     [-92, -17, 1234]
+    ],
+    [
+     2.36,
+     2.36,
+     "right-rib-06",
+     [-92, -18, 1234]
+    ],
+    [
+     2.16,
+     2.55,
+     "right-hip-bone",
+     [-37, -9, 897]
+    ],
+    [
+     2.11,
+     0,
+     "right-multifidus",
+     [-21, -30, 940]
+    ],
+    [
+     1.81,
+     1.73,
+     "right-shoulder-arteries",
+     [-93, -7, 1184]
+    ],
+    [
+     1.48,
+     1.43,
+     "outer-intercostal-muscles",
+     [-97, -15, 1181]
+    ],
+    [
+     1.44,
+     1.44,
+     "right-infraspinatus",
+     [-97, -9, 1223]
+    ],
+    [
+     1.21,
+     1.25,
+     "thoracolumbar-fascia",
+     [-32, 3, 888]
+    ],
+    [
+     1.09,
+     1.09,
+     "right-teres-major",
+     [-97, -5, 1208]
+    ],
+    [
+     1.04,
+     1.04,
+     "right-rib-07",
+     [-102, -19, 1188]
+    ],
+    [
+     0.8,
+     0.8,
+     "inner-intercostal-muscles",
+     [-97, -17, 1183]
+    ]
+   ],
+   "overlaps that are gone": []
+  }
+ }
+}

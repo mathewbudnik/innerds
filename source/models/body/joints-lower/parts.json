@@ -1,0 +1,1152 @@
+[
+ {
+  "id": "pubic-symphysis",
+  "name": "Pubic symphysis",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "The source body has no disc here, so this one fills the gap between the two bones, which is wider here than in most people, and the small hollow often found inside it is not shown.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "stolarczyk2021",
+   "becker2010",
+   "sp-pelvis"
+  ]
+ },
+ {
+  "id": "left-patellar-ligament",
+  "name": "Left patellar ligament",
+  "systems": [
+   "skeletal",
+   "muscular"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "In the source body this band was part of the thigh muscles, so it was drawn anew after published sizes, and its exact width and thickness are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "aithal2021",
+   "basso2001",
+   "sp-patella"
+  ]
+ },
+ {
+  "id": "right-patellar-ligament",
+  "name": "Right patellar ligament",
+  "systems": [
+   "skeletal",
+   "muscular"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "In the source body this band was part of the thigh muscles, so it was drawn anew after published sizes, and its exact width and thickness are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "aithal2021",
+   "basso2001",
+   "sp-patella"
+  ]
+ },
+ {
+  "id": "left-obturator-membrane",
+  "name": "Left obturator membrane",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no membrane here, so its outline follows the rim of the opening, and its thickness and the size of the gap at the top are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "nyangoh2015",
+   "jo2016"
+  ]
+ },
+ {
+  "id": "right-obturator-membrane",
+  "name": "Right obturator membrane",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no membrane here, so its outline follows the rim of the opening, and its thickness and the size of the gap at the top are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "nyangoh2015",
+   "jo2016"
+  ]
+ },
+ {
+  "id": "left-plantar-aponeurosis",
+  "name": "Left plantar aponeurosis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no such sheet, so it was laid under the short toe flexor after published sizes, and its thin inner and outer parts are left out.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "chen2014",
+   "stecco2013",
+   "sp-foot-fascia"
+  ]
+ },
+ {
+  "id": "right-plantar-aponeurosis",
+  "name": "Right plantar aponeurosis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no such sheet, so it was laid under the short toe flexor after published sizes, and its thin inner and outer parts are left out.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "chen2014",
+   "stecco2013",
+   "sp-foot-fascia"
+  ]
+ },
+ {
+  "id": "left-ankle-retinacula",
+  "name": "Left ankle bands (retinacula)",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no such bands, so they were drawn tightly over its tendons, and their edges, which fade into the wrapping of the leg in life, are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "stecco2010",
+   "abuhijleh2007",
+   "numkarunarunrote2007",
+   "pirri2024",
+   "extensor2025",
+   "banu2024",
+   "zeng2022",
+   "zhang2024",
+   "sun2024",
+   "bruechert2026",
+   "dangintawat2019a",
+   "dangintawat2019b"
+  ]
+ },
+ {
+  "id": "right-ankle-retinacula",
+  "name": "Right ankle bands (retinacula)",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no such bands, so they were drawn tightly over its tendons, and their edges, which fade into the wrapping of the leg in life, are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "stecco2010",
+   "abuhijleh2007",
+   "numkarunarunrote2007",
+   "pirri2024",
+   "extensor2025",
+   "banu2024",
+   "zeng2022",
+   "zhang2024",
+   "sun2024",
+   "bruechert2026",
+   "dangintawat2019a",
+   "dangintawat2019b"
+  ]
+ },
+ {
+  "id": "left-deltoid-ligament",
+  "name": "Left deltoid ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so this one was laid between the places on the bones that the literature gives, as one sheet without a line between its four parts.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "golano2010",
+   "lim2025",
+   "fujimoto2020",
+   "sp-ankle"
+  ]
+ },
+ {
+  "id": "left-anterior-talofibular-ligament",
+  "name": "Left anterior talofibular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so this band was laid between the places on the bones that the literature gives, and its width is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "golano2010",
+   "yang2021",
+   "tanaka2024",
+   "sp-ankle"
+  ]
+ },
+ {
+  "id": "left-calcaneofibular-ligament",
+  "name": "Left calcaneofibular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so this band was laid between the places on the bones that the literature gives, and its width is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "golano2010",
+   "tanaka2024",
+   "sp-ankle"
+  ]
+ },
+ {
+  "id": "left-posterior-talofibular-ligament",
+  "name": "Left posterior talofibular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so this band was laid between the places on the bones that the literature gives, and its width is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "golano2010",
+   "sp-ankle"
+  ]
+ },
+ {
+  "id": "left-anterior-tibiofibular-ligament",
+  "name": "Left anterior tibiofibular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so this band was laid between the places on the bones that the literature gives, and its width is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "golano2010",
+   "yuen2017",
+   "sp-syndesmosis"
+  ]
+ },
+ {
+  "id": "left-posterior-tibiofibular-ligament",
+  "name": "Left posterior tibiofibular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so this band was laid between the places on the bones that the literature gives, and its width is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "golano2010",
+   "yuen2017",
+   "sp-syndesmosis"
+  ]
+ },
+ {
+  "id": "left-posterior-cruciate-ligament",
+  "name": "Left posterior cruciate ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no cruciate ligaments, so this one follows published measurements, is about a fifth shorter than most, and the twist of its fibers is simplified.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "hubmap-knee",
+   "winkler2021",
+   "gali2013",
+   "sp-pcl"
+  ]
+ },
+ {
+  "id": "left-anterior-cruciate-ligament",
+  "name": "Left anterior cruciate ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no cruciate ligaments, so this one follows published measurements, and the twist of its fibers is simplified.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "hubmap-knee",
+   "sp-acl",
+   "runer2023"
+  ]
+ },
+ {
+  "id": "left-tibial-collateral-ligament",
+  "name": "Left tibial collateral ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no collateral ligaments, so its course and width follow published measurements; a long outer band and a short deep one are shown, and the thin wide part in front of the deep one is left out.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "hubmap-knee",
+   "laprade2007",
+   "laprade2026",
+   "sp-mcl"
+  ]
+ },
+ {
+  "id": "left-fibular-collateral-ligament",
+  "name": "Left fibular collateral ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no collateral ligaments, so its course and width follow published measurements.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "hubmap-knee",
+   "laprade2003",
+   "figueroa2021",
+   "shetty2021",
+   "chaware2021",
+   "chappell2014",
+   "meister2000"
+  ]
+ },
+ {
+  "id": "left-medial-meniscus",
+  "name": "Medial meniscus of the left knee",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "The source body has no menisci, so this one was fitted between its bones after a detailed knee of another man and published sizes, and the narrow gaps above and below it are where the joint cartilage would lie, which is not shown.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "hubmap-knee",
+   "beeler2020",
+   "hamdan2020",
+   "barnes2026",
+   "johannsen2012",
+   "laprade2014",
+   "sp-medial-meniscus"
+  ]
+ },
+ {
+  "id": "left-lateral-meniscus",
+  "name": "Lateral meniscus of the left knee",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "The source body has no menisci, so this one was fitted between its bones after a detailed knee of another man and published sizes, and the narrow gaps above and below it are where the joint cartilage would lie, which is not shown.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "hubmap-knee",
+   "beeler2020",
+   "hamdan2020",
+   "barnes2026",
+   "perelli2022",
+   "laprade2014",
+   "sp-lateral-meniscus"
+  ]
+ },
+ {
+  "id": "left-sacrospinous-ligament",
+  "name": "Left sacrospinous ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so its course follows Gray’s Anatomy and its size published averages.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "hammer2009",
+   "sp-pelvis"
+  ]
+ },
+ {
+  "id": "left-sacrotuberous-ligament",
+  "name": "Left sacrotuberous ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so its course follows Gray’s Anatomy and its size published averages.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "aldabe2019",
+   "hammer2009",
+   "sp-pelvis"
+  ]
+ },
+ {
+  "id": "left-iliofemoral-ligament",
+  "name": "Left iliofemoral ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so where this band begins and ends follows published descriptions, and its edges, which blend into the capsule in life, are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "ng2019",
+   "telleria2014",
+   "tamaki2020",
+   "wagner2012",
+   "sp-hip",
+   "karunaseelan2026"
+  ]
+ },
+ {
+  "id": "left-pubofemoral-ligament",
+  "name": "Left pubofemoral ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so where this band begins and ends follows published descriptions, and its edges, which blend into the capsule in life, are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "ng2019",
+   "telleria2014",
+   "tamaki2020",
+   "wagner2012",
+   "sp-hip"
+  ]
+ },
+ {
+  "id": "left-ischiofemoral-ligament",
+  "name": "Left ischiofemoral ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so where this band begins and ends follows published descriptions, and its edges, which blend into the capsule in life, are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "ng2019",
+   "telleria2014",
+   "tamaki2020",
+   "wagner2012",
+   "sp-hip"
+  ]
+ },
+ {
+  "id": "left-hip-joint-capsule",
+  "name": "Capsule of the left hip joint",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no capsule here, so its edges follow published descriptions, and it is drawn thinner beneath the three ligaments that strengthen it.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "ng2019",
+   "telleria2014",
+   "dambrosi2021",
+   "sp-hip"
+  ]
+ },
+ {
+  "id": "left-plantar-calcaneonavicular-ligament",
+  "name": "Left plantar calcaneonavicular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligament here, so it was fitted between its calcaneus and its navicular bone after measurements on 62 feet, as one band where dissections tell three.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "santiago2019",
+   "ajoy2023",
+   "taniguchi2003",
+   "mengiardi2016"
+  ]
+ },
+ {
+  "id": "left-inguinal-ligament",
+  "name": "Left inguinal ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no separate ligament here, so it was drawn along the lower edge of its external oblique muscle between the two bony points that Gray names, and its width is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "jo2016",
+   "sarna2020"
+  ]
+ },
+ {
+  "id": "left-anterior-sacroiliac-ligament",
+  "name": "Left anterior sacroiliac ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligament here, so it was laid over the front of the joint after Gray’s description, and its edges and thickness are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "steinke2010"
+  ]
+ },
+ {
+  "id": "left-posterior-sacroiliac-ligament",
+  "name": "Left posterior sacroiliac ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligament here, so its short and its long band were laid between the places that Gray names, with lengths and thickness checked against ultrasound measurements; their widths are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "legoff2011",
+   "moore2010",
+   "steinke2010"
+  ]
+ },
+ {
+  "id": "left-ligament-of-head-of-femur",
+  "name": "Ligament of the head of the left femur",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligament here, so it was fitted between the pit in the head of its femur and the notch of the socket after measurements on 229 hips and on scans, and its width is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "perumal2019",
+   "chang2015",
+   "perumal2017"
+  ]
+ },
+ {
+  "id": "left-suprapatellar-bursa",
+  "name": "Left suprapatellar bursa",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "The source body has no bursa here, so it was fitted into the free space in front of its femur after sizes measured by ultrasound; the opening into the knee joint that most people have is not shown.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "martino1992"
+  ]
+ },
+ {
+  "id": "left-prepatellar-bursa",
+  "name": "Left prepatellar bursa",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "The source body has no bursa here, so it was laid over the front of its patella after the mean sizes in nine knees, as one flat sac where most knees have two or three layers.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "aguiar2007",
+   "dye2003"
+  ]
+ },
+ {
+  "id": "left-infrapatellar-bursa",
+  "name": "Left deep infrapatellar bursa",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "The source body has no bursa here, so it was fitted into the narrow pocket between its patellar ligament and its tibia; it is as high as the mean on scans of living knees, but thinner, and much smaller than bursae that were filled for scans.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "viegas2007",
+   "laprade1998",
+   "aydingoz2004"
+  ]
+ },
+ {
+  "id": "right-deltoid-ligament",
+  "name": "Right deltoid ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so this one was laid between the places on the bones that the literature gives, as one sheet without a line between its four parts.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "golano2010",
+   "lim2025",
+   "fujimoto2020",
+   "sp-ankle"
+  ]
+ },
+ {
+  "id": "right-anterior-talofibular-ligament",
+  "name": "Right anterior talofibular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so this band was laid between the places on the bones that the literature gives, and its width is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "golano2010",
+   "yang2021",
+   "tanaka2024",
+   "sp-ankle"
+  ]
+ },
+ {
+  "id": "right-calcaneofibular-ligament",
+  "name": "Right calcaneofibular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so this band was laid between the places on the bones that the literature gives, and its width is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "golano2010",
+   "tanaka2024",
+   "sp-ankle"
+  ]
+ },
+ {
+  "id": "right-posterior-talofibular-ligament",
+  "name": "Right posterior talofibular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so this band was laid between the places on the bones that the literature gives, and its width is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "golano2010",
+   "sp-ankle"
+  ]
+ },
+ {
+  "id": "right-anterior-tibiofibular-ligament",
+  "name": "Right anterior tibiofibular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so this band was laid between the places on the bones that the literature gives, and its width is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "golano2010",
+   "yuen2017",
+   "sp-syndesmosis"
+  ]
+ },
+ {
+  "id": "right-posterior-tibiofibular-ligament",
+  "name": "Right posterior tibiofibular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so this band was laid between the places on the bones that the literature gives, and its width is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "golano2010",
+   "yuen2017",
+   "sp-syndesmosis"
+  ]
+ },
+ {
+  "id": "right-anterior-cruciate-ligament",
+  "name": "Right anterior cruciate ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no cruciate ligaments, so this one follows published measurements, and the twist of its fibers is simplified.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "hubmap-knee",
+   "sp-acl",
+   "runer2023"
+  ]
+ },
+ {
+  "id": "right-posterior-cruciate-ligament",
+  "name": "Right posterior cruciate ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no cruciate ligaments, so this one follows published measurements, is about a fifth shorter than most, and the twist of its fibers is simplified.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "hubmap-knee",
+   "winkler2021",
+   "gali2013",
+   "sp-pcl"
+  ]
+ },
+ {
+  "id": "right-fibular-collateral-ligament",
+  "name": "Right fibular collateral ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no collateral ligaments, so its course and width follow published measurements.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "hubmap-knee",
+   "laprade2003",
+   "figueroa2021",
+   "shetty2021",
+   "chaware2021",
+   "chappell2014",
+   "meister2000"
+  ]
+ },
+ {
+  "id": "right-tibial-collateral-ligament",
+  "name": "Right tibial collateral ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no collateral ligaments, so its course and width follow published measurements; a long outer band and a short deep one are shown, and the thin wide part in front of the deep one is left out.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "hubmap-knee",
+   "laprade2007",
+   "laprade2026",
+   "sp-mcl"
+  ]
+ },
+ {
+  "id": "right-lateral-meniscus",
+  "name": "Lateral meniscus of the right knee",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "The source body has no menisci, so this one was fitted between its bones after a detailed knee of another man and published sizes, and the narrow gaps above and below it are where the joint cartilage would lie, which is not shown.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "hubmap-knee",
+   "beeler2020",
+   "hamdan2020",
+   "barnes2026",
+   "perelli2022",
+   "laprade2014",
+   "sp-lateral-meniscus"
+  ]
+ },
+ {
+  "id": "right-medial-meniscus",
+  "name": "Medial meniscus of the right knee",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "The source body has no menisci, so this one was fitted between its bones after a detailed knee of another man and published sizes, and the narrow gaps above and below it are where the joint cartilage would lie, which is not shown.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "hubmap-knee",
+   "beeler2020",
+   "hamdan2020",
+   "barnes2026",
+   "johannsen2012",
+   "laprade2014",
+   "sp-medial-meniscus"
+  ]
+ },
+ {
+  "id": "right-sacrospinous-ligament",
+  "name": "Right sacrospinous ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so its course follows Gray’s Anatomy and its size published averages.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "hammer2009",
+   "sp-pelvis"
+  ]
+ },
+ {
+  "id": "right-sacrotuberous-ligament",
+  "name": "Right sacrotuberous ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so its course follows Gray’s Anatomy and its size published averages.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "aldabe2019",
+   "hammer2009",
+   "sp-pelvis"
+  ]
+ },
+ {
+  "id": "right-iliofemoral-ligament",
+  "name": "Right iliofemoral ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so where this band begins and ends follows published descriptions, and its edges, which blend into the capsule in life, are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "ng2019",
+   "telleria2014",
+   "tamaki2020",
+   "wagner2012",
+   "sp-hip",
+   "karunaseelan2026"
+  ]
+ },
+ {
+  "id": "right-pubofemoral-ligament",
+  "name": "Right pubofemoral ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so where this band begins and ends follows published descriptions, and its edges, which blend into the capsule in life, are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "ng2019",
+   "telleria2014",
+   "tamaki2020",
+   "wagner2012",
+   "sp-hip"
+  ]
+ },
+ {
+  "id": "right-ischiofemoral-ligament",
+  "name": "Right ischiofemoral ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligaments here, so where this band begins and ends follows published descriptions, and its edges, which blend into the capsule in life, are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "ng2019",
+   "telleria2014",
+   "tamaki2020",
+   "wagner2012",
+   "sp-hip"
+  ]
+ },
+ {
+  "id": "right-hip-joint-capsule",
+  "name": "Capsule of the right hip joint",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no capsule here, so its edges follow published descriptions, and it is drawn thinner beneath the three ligaments that strengthen it.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "ng2019",
+   "telleria2014",
+   "dambrosi2021",
+   "sp-hip"
+  ]
+ },
+ {
+  "id": "right-plantar-calcaneonavicular-ligament",
+  "name": "Right plantar calcaneonavicular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligament here, so it was fitted between its calcaneus and its navicular bone after measurements on 62 feet, as one band where dissections tell three.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "santiago2019",
+   "ajoy2023",
+   "taniguchi2003",
+   "mengiardi2016"
+  ]
+ },
+ {
+  "id": "right-inguinal-ligament",
+  "name": "Right inguinal ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no separate ligament here, so it was drawn along the lower edge of its external oblique muscle between the two bony points that Gray names, and its width is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "jo2016",
+   "sarna2020"
+  ]
+ },
+ {
+  "id": "right-anterior-sacroiliac-ligament",
+  "name": "Right anterior sacroiliac ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligament here, so it was laid over the front of the joint after Gray’s description, and its edges and thickness are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "steinke2010"
+  ]
+ },
+ {
+  "id": "right-posterior-sacroiliac-ligament",
+  "name": "Right posterior sacroiliac ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligament here, so its short and its long band were laid between the places that Gray names, with lengths and thickness checked against ultrasound measurements; their widths are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "legoff2011",
+   "moore2010",
+   "steinke2010"
+  ]
+ },
+ {
+  "id": "right-ligament-of-head-of-femur",
+  "name": "Ligament of the head of the right femur",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The source body has no ligament here, so it was fitted between the pit in the head of its femur and the notch of the socket after measurements on 229 hips and on scans, and its width is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "perumal2019",
+   "chang2015",
+   "perumal2017"
+  ]
+ },
+ {
+  "id": "right-suprapatellar-bursa",
+  "name": "Right suprapatellar bursa",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "The source body has no bursa here, so it was fitted into the free space in front of its femur after sizes measured by ultrasound; the opening into the knee joint that most people have is not shown.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "martino1992"
+  ]
+ },
+ {
+  "id": "right-prepatellar-bursa",
+  "name": "Right prepatellar bursa",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "The source body has no bursa here, so it was laid over the front of its patella after the mean sizes in nine knees, as one flat sac where most knees have two or three layers.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "aguiar2007",
+   "dye2003"
+  ]
+ },
+ {
+  "id": "right-infrapatellar-bursa",
+  "name": "Right deep infrapatellar bursa",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "The source body has no bursa here, so it was fitted into the narrow pocket between its patellar ligament and its tibia; it is as high as the mean on scans of living knees, but thinner, and much smaller than bursae that were filled for scans.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "viegas2007",
+   "laprade1998",
+   "aydingoz2004"
+  ]
+ }
+]

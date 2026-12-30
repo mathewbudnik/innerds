@@ -1,0 +1,922 @@
+[
+ {
+  "id": "gray",
+  "title": "Gray's Anatomy of the Human Body, 20th edition, 1918",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "Skin areas, muscle branches and organ plexuses, by page, with its plates 784, 797, 798, 801, 802, 811 to 814, 820, 825, 826, 830, 831 and 834",
+  "checked": "2026-12-23",
+  "credit": "Henry Gray, edited by Warren H. Lewis",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-occipital",
+  "title": "Anatomy, Head and Neck, Occipital Nerves (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK542213/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the greater occipital nerve",
+  "credit": "Yu M, Wang SM",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-lfcn",
+  "title": "Anatomy, Bony Pelvis and Lower Limb: Lateral Femoral Cutaneous Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK532301/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the lateral femoral cutaneous nerve and what happens when it is pinched",
+  "credit": "Garg DR, Li D, Bordoni B",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-spinalnerves",
+  "title": "Neuroanatomy, Spinal Nerves (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK542218/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Number of spinal nerves and where each leaves the spine",
+  "credit": "Kaiser JT, Lugo-Pico JG",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-mandibular",
+  "title": "Anatomy, Head and Neck, Mandibular Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK507820/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the mandibular nerve",
+  "credit": "Ghatak RN, Helwany M, Ginglen JG",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-lumbarplexus",
+  "title": "Anatomy, Back, Lumbar Plexus (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK545137/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "The lumbar plexus and its branches",
+  "credit": "Singh O, Al Khalili Y",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-pudendal",
+  "title": "Anatomy, Abdomen and Pelvis, Pudendal Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK554736/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the pudendal nerve and what it does",
+  "credit": "Kinter KJ, Newton BW",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-femoral",
+  "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Femoral Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK556065/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course and branches of the femoral nerve",
+  "credit": "Refai NA, Black AC, Tadi P",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-saphenous",
+  "title": "Anatomy, Bony Pelvis and Lower Limb: Saphenous Nerve, Artery, and Vein (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK541045/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the saphenous nerve",
+  "credit": "Mathew K, Varacallo MA",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-intercostal",
+  "title": "Anatomy, Thorax, Intercostal Nerves (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK538238/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the intercostal nerves and their order below the rib",
+  "credit": "Glenesk NL, Rahman S, Lopez PP",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "bodyparts3d",
+  "title": "BodyParts3D 4.0, (c) The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "licence": "CC BY 4.0",
+  "used_for": "The bones, vessels, muscles, brain stem and skin that every nerve was fitted to",
+  "checked": "2026-12-23",
+  "credit": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-comfib",
+  "title": "Anatomy, Bony Pelvis and Lower Limb: Calf Common Peroneal Nerve (Common Fibular Nerve) (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK532968/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the common fibular nerve and what happens when it is injured",
+  "credit": "Hardin JM, Devendra S",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-sural",
+  "title": "Anatomy, Bony Pelvis and Lower Limb: Sural Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK546638/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the sural nerve and its use as a graft",
+  "credit": "Miniato MA, Nedeff N",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-maxillary",
+  "title": "Anatomy, Head and Neck, Maxillary Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK542277/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the maxillary nerve",
+  "credit": "Shafique S, Das JM",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-abdwallnerves",
+  "title": "Anatomy, Anterolateral Abdominal Wall Nerves (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK556034/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Nerves of the belly wall",
+  "credit": "Kudzinskas A, Cunha B",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "corniani-saal",
+  "title": "Tactile innervation densities across the whole body (Journal of Neurophysiology, 2020)",
+  "url": "https://doi.org/10.1152/jn.00313.2020",
+  "licence": "CC BY 4.0",
+  "credit": "Corniani G, Saal HP",
+  "used_for": "How closely the ends of the twigs lie in each region of the skin (Table 1)",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "arm-skin",
+  "title": "Anatomy, Shoulder and Upper Limb, Cutaneous Innervation (StatPearls)",
+  "url": "https://europepmc.org/article/MED/31424833",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Baglien P, Varacallo MA",
+  "used_for": "Skin areas of the arm",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "hand-skin",
+  "title": "Anatomy, Shoulder and Upper Limb, Hand Cutaneous Innervation (StatPearls)",
+  "url": "https://europepmc.org/article/MED/31334967",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Rapp FA, Soos MP",
+  "used_for": "Skin areas of the hand",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "medial-forearm",
+  "title": "Anatomy, Medial Antebrachial Cutaneous Nerve (StatPearls)",
+  "url": "https://europepmc.org/article/MED/31869102",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Ballard T, Black AC, Smith T",
+  "used_for": "Skin of the inner forearm",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "medial-arm",
+  "title": "Anatomy, Shoulder and Upper Limb, Medial Brachial Cutaneous Nerve (StatPearls)",
+  "url": "https://europepmc.org/article/MED/30969651",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Thomas K, Sajjad H, Bordoni B",
+  "used_for": "Skin of the inner upper arm",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "cervical-nerves",
+  "title": "Anatomy, Head and Neck: Cervical Nerves (StatPearls)",
+  "url": "https://europepmc.org/article/MED/30844163",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Waxenbaum JA, Reddy V, Bordoni B",
+  "used_for": "Skin of the neck and shoulder",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "genitofemoral",
+  "title": "Anatomy, Abdomen and Pelvis: Genitofemoral Nerve (StatPearls)",
+  "url": "https://europepmc.org/article/MED/28613484",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Gupton M, Varacallo MA",
+  "used_for": "Skin of the groin and scrotum",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "ilioinguinal",
+  "title": "Ilioinguinal Neuralgia (StatPearls)",
+  "url": "https://europepmc.org/article/MED/30855844",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Elsakka KM, Das JM, Leslie SW and others",
+  "used_for": "Skin of the groin and the root of the penis",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "penis-nerve",
+  "title": "Anatomy, Abdomen and Pelvis, Penis Dorsal Nerve (StatPearls)",
+  "url": "https://europepmc.org/article/MED/30247841",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Weech D, Ameer MA, Ashurst JV",
+  "used_for": "Skin of the penis",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "foot-nerves",
+  "title": "Anatomy, Bony Pelvis and Lower Limb, Foot Nerves (StatPearls)",
+  "url": "https://europepmc.org/article/MED/30725977",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Tang A, Bordoni B",
+  "used_for": "Skin areas of the foot and sole",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "back-thigh",
+  "title": "Origin, course, and distribution of the posterior femoral cutaneous nerve and the spatial relationship among its branches (Anatomical science international, 2023)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10366308/",
+  "licence": "CC BY",
+  "credit": "Jiamjunyasiri A, Tsutsumi M, Muro S and others",
+  "used_for": "Skin of the back of the thigh, the lower buttock and the outer part of the skin between the legs",
+  "checked": "2026-12-24",
+  "accessed": "2026-12-24"
+ },
+ {
+  "id": "supraorbital-block",
+  "title": "Supraorbital Nerve Block (StatPearls)",
+  "url": "https://europepmc.org/article/MED/30725622",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Napier A, Dua A, Taylor A",
+  "used_for": "Skin of the forehead",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-greater-splanchnic",
+  "title": "Anatomy, Thorax, Greater Splanchnic Nerves (StatPearls)",
+  "url": "https://europepmc.org/article/MED/29763202",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Ehrhardt JD, Weber C, Carey FJ and others",
+  "used_for": "Greater splanchnic nerve: fifth to ninth thoracic ganglion to the celiac ganglion",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-splanchnic",
+  "title": "Anatomy, Abdomen and Pelvis, Splanchnic Nerves (StatPearls)",
+  "url": "https://europepmc.org/article/MED/32809339",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Sharabi AF, Carey FJ",
+  "used_for": "Lesser, lowest, lumbar, sacral and pelvic splanchnic nerves",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-hypogastric",
+  "title": "Anatomy, Abdomen and Pelvis: Inferior Hypogastric Plexus (StatPearls)",
+  "url": "https://europepmc.org/article/MED/33620788",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Yoham AL, Bordoni B",
+  "used_for": "Pelvic plexus: shape, place, what it reaches",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-lungs",
+  "title": "Anatomy, Thorax, Lungs (StatPearls)",
+  "url": "https://europepmc.org/article/MED/29262068",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Chaudhry R, Omole AE, Bordoni B",
+  "used_for": "Nerves of the lungs",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-liver",
+  "title": "Anatomy, Abdomen and Pelvis: Liver (StatPearls)",
+  "url": "https://europepmc.org/article/MED/29763190",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Vernon H, Wehrle CJ, Alia VSK and others",
+  "used_for": "Nerves of the liver",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-gullet",
+  "title": "Anatomy, Thorax, Esophagus (StatPearls)",
+  "url": "https://europepmc.org/article/MED/29494119",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Omole AE, Bordoni B",
+  "used_for": "Nerves of the esophagus",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-stomach",
+  "title": "Anatomy, Abdomen and Pelvis: Stomach (StatPearls)",
+  "url": "https://europepmc.org/article/MED/29493959",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Chaudhry SR, Liman MNP, Omole AE and others",
+  "used_for": "Nerves of the stomach",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-small-bowel",
+  "title": "Anatomy, Abdomen and Pelvis, Small Intestine (StatPearls)",
+  "url": "https://europepmc.org/article/MED/29083773",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Collins JT, Nguyen A, Omole AE and others",
+  "used_for": "Nerves of the small bowel and what they do",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-pancreas",
+  "title": "Anatomy, Abdomen and Pelvis, Pancreas (StatPearls)",
+  "url": "https://europepmc.org/article/MED/30422507",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Talathi SS, Omole AE, Young M",
+  "used_for": "Nerves of the pancreas",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-spleen",
+  "title": "Anatomy, Abdomen and Pelvis, Spleen (StatPearls)",
+  "url": "https://europepmc.org/article/MED/29489170",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Omole AE, Launico MV",
+  "used_for": "Nerves of the spleen",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-celiac-ganglia",
+  "title": "Anatomy, Abdomen and Pelvis: Celiac Ganglia (StatPearls)",
+  "url": "https://europepmc.org/article/MED/30844156",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Candal R, Reddy V, Samra NS",
+  "used_for": "Celiac ganglia: place, size, what they do",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-kidney",
+  "title": "Anatomy, Retroperitoneum: Nerve Supply to the Kidneys (StatPearls)",
+  "url": "https://europepmc.org/article/MED/29083631",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Ofumwengbe O, Leslie SW",
+  "used_for": "Nerves of the kidneys",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-sigmoid",
+  "title": "Anatomy, Abdomen and Pelvis: Sigmoid Colon (StatPearls)",
+  "url": "https://europepmc.org/article/MED/31751014",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Omole AE, Sajjad H",
+  "used_for": "Nerves of the sigmoid colon",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-bladder",
+  "title": "Anatomy, Abdomen and Pelvis: Bladder (StatPearls)",
+  "url": "https://europepmc.org/article/MED/30285360",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Shermadou ES, Rahman S, Leslie SW",
+  "used_for": "Nerves of the bladder and what they do",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-scrotum",
+  "title": "Anatomy, Abdomen and Pelvis, Scrotum (StatPearls)",
+  "url": "https://europepmc.org/article/MED/31751083",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Garcia RA, Sajjad H",
+  "used_for": "Skin of the scrotum, front and back",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-testes",
+  "title": "Anatomy, Abdomen and Pelvis: Testes (StatPearls)",
+  "url": "https://europepmc.org/article/MED/29261881",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Tiwana MS, Leslie SW",
+  "used_for": "Nerves of the testis",
+  "checked": "2026-12-24",
+  "accessed": "2026-12-24"
+ },
+ {
+  "id": "sp-ovary",
+  "title": "Anatomy, Abdomen and Pelvis, Ovary (StatPearls)",
+  "url": "https://europepmc.org/article/MED/31424771",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Gibson E, Mahdy H",
+  "used_for": "Nerves of the ovary",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-uterus",
+  "title": "Anatomy, Abdomen and Pelvis: Uterus (StatPearls)",
+  "url": "https://europepmc.org/article/MED/29262069",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Ameer MA, Peterson DC",
+  "used_for": "Nerves of the uterus",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "cluneal",
+  "title": "Superior Cluneal Nerve Entrapment: An Additional Consideration in Low Back Pain (Journal of orthopaedic case reports, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13162110/",
+  "licence": "CC BY-NC",
+  "credit": "Muluk SY",
+  "used_for": "Skin of the buttock from the upper lumbar nerves",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "lateral-branch",
+  "title": "Anatomical Study of the Lateral Cutaneous Branch of the Intercostal Nerves in the Intramuscular Portion (Cureus, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13198931/",
+  "licence": "CC BY",
+  "credit": "Huttin G, Mari R, Challita R and others",
+  "used_for": "Where the side branches of the rib nerves come to the surface",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "foot-top",
+  "title": "Variable patterns of the cutaneous innervation of the dorsum of the foot and its clinical implication (Annals of medicine and surgery (2012), 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8178099/",
+  "licence": "CC BY-NC-ND",
+  "credit": "Cheredath A, Ankolekar VH, Sylvan D Souza A",
+  "used_for": "Skin of the top of the foot",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "heart-review",
+  "title": "Asymmetry and Heterogeneity: Part and Parcel in Cardiac Autonomic Innervation and Function (Frontiers in physiology, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8481575/",
+  "licence": "CC BY",
+  "credit": "Zandstra TE, Notenboom RGE, Wink J and others",
+  "used_for": "Nerves of the heart: what they do, ganglia on the heart",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "liver-2025",
+  "title": "Liver Innervation in Health and Disease: Neuroimmune-Neurovascular Interface and Future Therapeutic Implications (Biomedicines, 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12730312/",
+  "licence": "CC BY",
+  "credit": "Trucas M, Barry D, Conroy MJ and others",
+  "used_for": "Nerves inside the liver follow its arteries",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "superficial-fascia",
+  "title": "The Human Superficial Fascia: A Narrative Review (International journal of molecular sciences, 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11818326/",
+  "licence": "CC BY",
+  "credit": "Fede C, Clair C, Pirri C and others",
+  "used_for": "How skin nerves lie in the fat under the skin",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "adductor-entry",
+  "title": "Localizing motor entry points of adductor muscles of thigh for motor point procedures in the treatment of adductor spasticity (Anatomy & cell biology, 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11663516/",
+  "licence": "CC BY-NC",
+  "credit": "Albert AM, Magimairaj HP, Lakshmanan J and others",
+  "used_for": "Where the nerves enter the adductors of the thigh",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "latissimus-entry",
+  "title": "Intramuscular Neural Arborization of the Latissimus Dorsi Muscle: Application of Botulinum Neurotoxin Injection in Flap Reconstruction (Toxins, 2022)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8878018/",
+  "licence": "CC BY",
+  "credit": "Yi KH, Lee HJ, Lee HJ and others",
+  "used_for": "Where the nerve enters latissimus dorsi",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "rhomboid-entry",
+  "title": "Intramuscular Neural Distribution of Rhomboid Muscles: Evaluation for Botulinum Toxin Injection Using Modified Sihler's Method (Toxins, 2020)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7291336/",
+  "licence": "CC BY",
+  "credit": "Yi KH, Lee HJ, Choi YJ and others",
+  "used_for": "Where the nerve enters the rhomboids",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "supraspinatus-entry",
+  "title": "Intramuscular Innervation of the Supraspinatus Muscle Assessed Using Sihler's Staining: Potential Application in Myofascial Pain Syndrome (Toxins, 2022)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9143847/",
+  "licence": "CC BY",
+  "credit": "Lee HJ, Lee JH, Yi KH and others",
+  "used_for": "Where the nerve enters supraspinatus",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sartorius-entry",
+  "title": "Anatomical locations of the motor endplates of sartorius muscle for botulinum toxin injections in treatment of muscle spasticity (Surgical and radiologic anatomy, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8354843/",
+  "licence": "not stated; read for facts only",
+  "credit": "Yi KH, Lee JH, Lee DK and others",
+  "used_for": "Where the nerve enters sartorius",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "popliteus-entry",
+  "title": "Shape and innervation of popliteus muscle (Anatomy & cell biology, 2010)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2998787/",
+  "licence": "CC BY-NC",
+  "credit": "Hwang K, Lee KM, Han SH and others",
+  "used_for": "Where the nerve enters popliteus",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "masseter-entry",
+  "title": "Anatomical Study of the Innervation of the Masseter Muscle and Its Correlation with Myofascial Trigger Points (Journal of pain research, 2020)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719441/",
+  "licence": "CC BY-NC",
+  "credit": "Procópio Pinheiro R, Gaubeur MA, Itezerote AM and others",
+  "used_for": "Where the nerve enters the masseter",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "mylohyoid-nerve",
+  "title": "Anatomy, Head and Neck, Mylohyoid Nerve (StatPearls)",
+  "url": "https://europepmc.org/article/MED/31536253",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Nguyen JD, Duong H",
+  "used_for": "Nerve to the mylohyoid: where it leaves and how it runs",
+  "checked": "2026-12-24",
+  "accessed": "2026-12-24"
+ },
+ {
+  "id": "zygomatic",
+  "title": "Endoscopic Anatomy of the Zygomatic Nerve: Implications for the Endoscopic Transmaxillary Approach (Journal of neurological surgery. Part B, Skull base, 2022)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9324306/",
+  "licence": "not stated; read for facts only",
+  "credit": "Xu Y, Nunez MA, Mohyeldin A and others",
+  "used_for": "Where the zygomatic nerve leaves the maxillary nerve and enters the eye socket",
+  "checked": "2026-12-24",
+  "accessed": "2026-12-24"
+ },
+ {
+  "id": "third-occipital",
+  "title": "Anatomical study of the third occipital nerve and its potential role in occipital headache/neck pain following midline dissections of the craniocervical junction (Journal of neurosurgery. Spine, 2011)",
+  "url": "https://europepmc.org/article/MED/21495817",
+  "licence": "not stated; only the abstract was read, for facts",
+  "credit": "Tubbs RS, Mortazavi MM, Loukas M and others",
+  "used_for": "Where the back branch of C3 comes to the skin",
+  "checked": "2026-12-24",
+  "accessed": "2026-12-24"
+ },
+ {
+  "id": "back-branches",
+  "title": "Upper thoracic dorsal rami: anatomic study of their medial cutaneous branches (Surgical and radiologic anatomy, 1991)",
+  "url": "https://europepmc.org/article/MED/1925910",
+  "licence": "not stated; only the abstract was read, for facts",
+  "credit": "Maigne JY, Maigne R, Guérin-Surville H",
+  "used_for": "Where the back branches of the upper thoracic nerves come to the skin",
+  "checked": "2026-12-24",
+  "accessed": "2026-12-24"
+ },
+ {
+  "id": "obturator-skin-2026",
+  "title": "The Cutaneous Branch of the Obturator Nerve: Common Finding or a Rarity Worthy of Note (Clinical anatomy (New York, N.Y.), 2026)",
+  "url": "https://europepmc.org/article/MED/41575060",
+  "licence": "not stated; only the abstract was read, for facts",
+  "credit": "Fuchssteiner C, Stigger T, Gruber GM and others",
+  "used_for": "Skin branch of the obturator nerve on the inner thigh: in how few bodies it is found; not drawn",
+  "checked": "2026-12-24",
+  "accessed": "2026-12-24"
+ },
+ {
+  "id": "obturator-skin-2025",
+  "title": "Cadaveric study of the obturator nerve: frequency of skin innervation and the optimal site for blocking the cutaneous branch (Regional anesthesia and pain medicine, 2026)",
+  "url": "https://europepmc.org/article/MED/39971389",
+  "licence": "not stated; only the abstract was read, for facts",
+  "credit": "Jessen C, Moriggl B, Hörmann R and others",
+  "used_for": "Skin branch of the obturator nerve on the inner thigh: in how few bodies it is found; not drawn",
+  "checked": "2026-12-24",
+  "accessed": "2026-12-24"
+ },
+ {
+  "id": "obturator-skin-2002",
+  "title": "An evaluation of the cutaneous distribution after obturator nerve block (Anesthesia and analgesia, 2002)",
+  "url": "https://europepmc.org/article/MED/11812716",
+  "licence": "not stated; only the abstract was read, for facts",
+  "credit": "Bouaziz H, Vial F, Jochum D and others",
+  "used_for": "Skin branch of the obturator nerve on the inner thigh: in how few bodies it is found; not drawn",
+  "checked": "2026-12-24",
+  "accessed": "2026-12-24"
+ },
+ {
+  "id": "sp-thoracodorsal",
+  "title": "Anatomy, Thorax, Thoracodorsal Nerves (StatPearls)",
+  "url": "https://europepmc.org/article/MED/30969583",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Chu B, Bordoni B",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-medial-pectoral",
+  "title": "Anatomy, Thorax, Medial Pectoral Nerves (StatPearls)",
+  "url": "https://europepmc.org/article/MED/32310519",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Maldonado KA, Launico MV",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-dorsal-scapular",
+  "title": "Anatomy, Shoulder and Upper Limb, Dorsal Scapular Nerve (StatPearls)",
+  "url": "https://europepmc.org/article/MED/29083775",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Bishop KN, Varacallo MA",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-superior-gluteal",
+  "title": "Anatomy, Abdomen and Pelvis: Superior Gluteal Nerve (StatPearls)",
+  "url": "https://europepmc.org/article/MED/30571029",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Lung K, Lui F",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-inferior-gluteal",
+  "title": "Anatomy, Abdomen and Pelvis: Inferior Gluteal Nerve (StatPearls)",
+  "url": "https://europepmc.org/article/MED/30422479",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Merryman J, Asuka E, Asuka E and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-posterior-auricular",
+  "title": "Anatomy, Head and Neck, Posterior Auricular Nerve (StatPearls)",
+  "url": "https://europepmc.org/article/MED/31334963",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Cowan PT, Munakomi S",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-scalp",
+  "title": "Anatomy, Head and Neck, Scalp (StatPearls)",
+  "url": "https://europepmc.org/article/MED/31855392",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Tajran J, Das JM",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "sp-lumbarspinal-archived",
+  "title": "Anatomy, Back: Lumbar Spinal Nerves (Archived) (StatPearls)",
+  "url": "https://europepmc.org/article/MED/30855906",
+  "licence": "CC BY-NC-ND 4.0",
+  "credit": "Basit H, Reddy V, Varacallo MA",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "pectoralis-entry",
+  "title": "Localization of nerve entry points and the center of intramuscular nerve-dense regions in the adult pectoralis major and pectoralis minor and its significance in blocking muscle spasticity (Journal of anatomy, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8546509/",
+  "licence": "CC BY-NC-ND",
+  "credit": "Li Y, Wang M, Tang S and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "pelvic-wall-entry",
+  "title": "Division of neuromuscular compartments and localization of the center of the intramuscular nerve-dense region in pelvic wall muscles based on Sihler's staining (Anatomical science international, 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10771363/",
+  "licence": "CC BY",
+  "credit": "Hu X, Wang M, He X and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "radial-branches",
+  "title": "The Branching and Innervation Pattern of the Radial Nerve in the Forearm: Clarifying the Literature and Understanding Variations and Their Clinical Implications (Diagnostics (Basel, Switzerland), 2020)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7345276/",
+  "licence": "CC BY",
+  "credit": "Sawyer FK, Stefanik JJ, Lufler RS",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "forearm-entry",
+  "title": "Localisation of the centre of the highest region of muscle spindle abundance of anterior forearm muscles (Journal of anatomy, 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11021685/",
+  "licence": "CC BY-NC-ND",
+  "credit": "Zhou J, Jia F, Chen P and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "splenius-entry",
+  "title": "Optimal target localization for botulinum toxin A in treating splenius muscles dystonia based on the distribution of intramuscular nerves and spindles (Anatomical science international, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12804200/",
+  "licence": "CC BY",
+  "credit": "He X, Wen S, Liu X and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "suboccipital-entry",
+  "title": "Localization of the Center of the Intramuscular Nerve Dense Region of the Suboccipital Muscles: An Anatomical Study (Frontiers in neurology, 2022)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9019081/",
+  "licence": "CC BY",
+  "credit": "Wang J, Li Y, Wang M and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "hip-adductors-children",
+  "title": "Hip Adductor Intramuscular Nerve Distribution Pattern of Children: A Guide for BTX-A Treatment to Muscle Spasticity in Cerebral Palsy (Frontiers in neurology, 2019)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6587062/",
+  "licence": "CC BY",
+  "credit": "Yan Y, Fu X, Xie X and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "pectoralis-minor-entry",
+  "title": "Ideal Injection Points for Botulinum Neurotoxin for Pectoralis Minor Syndrome: A Cadaveric Study (Toxins, 2023)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10610843/",
+  "licence": "CC BY",
+  "credit": "Lee JH, Lee HJ, Yi KH and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "leg-nerve-model",
+  "title": "Anatomically based lower limb nerve model for electrical stimulation (Biomedical engineering online, 2007)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2228306/",
+  "licence": "CC BY",
+  "credit": "Kim JH, Davidson JB, Röhrle O and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "spindle-regions",
+  "title": "The highest region of muscle spindle abundance should be the optimal target of botulinum toxin A injection to block muscle spasms in rats (Frontiers in neurology, 2023)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9996071/",
+  "licence": "CC BY",
+  "credit": "Yu J, Li Y, Yang L and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "gluteus-entry",
+  "title": "Intramuscular Neural Distribution of the Gluteus Maximus Muscle: Diagnostic Electromyography and Injective Treatments (Diagnostics (Basel, Switzerland), 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10813873/",
+  "licence": "CC BY",
+  "credit": "Yi KH, Kim DC, Lee S and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "gastrocnemius-entry",
+  "title": "Intramuscular Neural Distribution of the Gastrocnemius for Botulinum Neurotoxin Injection: Application to Cosmetic Calf Shaping (Yonsei medical journal, 2023)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10375242/",
+  "licence": "CC BY-NC",
+  "credit": "Yi KH, Park HJ, Kim JH and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "soleus-entry",
+  "title": "Intramuscular neural distribution of the soleus for botulinum neurotoxin injection: application to spasticity (Scientific reports, 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12770594/",
+  "licence": "CC BY-NC-ND",
+  "credit": "Yi KH, Hu H, Hwang SO and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "tibialis-posterior-entry",
+  "title": "Location of motor branches of tibialis posterior muscle and its relation in treatment of spastic equinovarus foot: a cadaveric study (Brazilian journal of anesthesiology (Elsevier), 2022)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9373678/",
+  "licence": "CC BY-NC-ND",
+  "credit": "Gao ZY, Li L, Song JF and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "triceps-entry",
+  "title": "Triceps Motor Branch Anatomy for Nerve Transfer: A Cadaveric and Light-Sheet Microscopy Study (Microsurgery, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13817656/",
+  "licence": "CC BY",
+  "credit": "Tarnawski-Español GJ, Ripoll Lorenzo J, Álvarez Román JD and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "thenar-entry",
+  "title": "Anatomical roadmap of the thenar motor branches: key insights for distal nerve transfers (The Journal of hand surgery, European volume, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216568/",
+  "licence": "CC BY",
+  "credit": "Kwee E, Hundepool CA, Power DM and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "vastus-lateralis-entry",
+  "title": "Intramuscular neural distribution of the vastus lateralis informs effective and safe botulinum neurotoxin injection (Scientific reports, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12886935/",
+  "licence": "CC BY-NC-ND",
+  "credit": "Yi KH, Hu H, Hwang SO and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "femoral-branches",
+  "title": "The Relative Location of the Major Femoral Nerve Motor Branches in the Thigh (Cureus, 2019)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6420329/",
+  "licence": "CC BY",
+  "credit": "Page BJ, Mrowczynski OD, Payne RA and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ },
+ {
+  "id": "celiac-variants",
+  "title": "The celiac ganglia and trunk: an assessment of anatomical variants and their clinical relevance (Journal of medicine and life, 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11891612/",
+  "licence": "CC BY",
+  "credit": "Morgos DT, Eftimie LG, Nicolae H and others",
+  "used_for": "Read for comparison; no number of it stands on the map",
+  "checked": "2026-12-23",
+  "accessed": "2026-12-23"
+ }
+]

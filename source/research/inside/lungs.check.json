@@ -1,0 +1,31 @@
+{
+ "about": "The second reading of the texts beside this file. ok: nothing to say. remark: something was corrected, reworded or noted.",
+ "checked_on": "2026-12-29",
+ "entries": {
+  "right-upper-lobe": "ok",
+  "right-middle-lobe": "remark",
+  "right-lower-lobe": "ok",
+  "left-upper-lobe": "remark",
+  "left-lower-lobe": "remark",
+  "hilum": "remark",
+  "apical-segment": "remark",
+  "posterior-segment": "remark",
+  "anterior-segment": "remark",
+  "superior-lingular-segment": "remark",
+  "inferior-lingular-segment": "remark",
+  "lateral-segment": "remark",
+  "medial-segment": "remark",
+  "superior-segment": "remark",
+  "medial-basal-segment": "remark",
+  "anterior-basal-segment": "remark",
+  "lateral-basal-segment": "remark",
+  "posterior-basal-segment": "remark",
+  "trachea": "ok",
+  "carina": "remark",
+  "main-bronchus": "remark",
+  "lobar-bronchi": "remark",
+  "segmental-bronchi": "remark",
+  "lung-arteries": "ok",
+  "lung-veins": "remark"
+ }
+}

@@ -1,0 +1,1213 @@
+{
+ "parts": {
+  "iliofemoral-ligament": {
+   "summary": "A thick band across the front of the hip joint, shaped like an upside down Y. It is often called the strongest ligament in the body. It draws tight as the leg swings back.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The coxal bone, at the anterior inferior iliac spine, to the front of the femur",
+     "source": "LL27"
+    },
+    {
+     "label": "Limits",
+     "value": "Swinging the leg back and turning it outward",
+     "source": "LL1"
+    },
+    {
+     "label": "Standing",
+     "value": "Its pull helps you stand upright with little work from the muscles",
+     "source": "LL1"
+    },
+    {
+     "label": "Also called",
+     "value": "Y ligament, for its two arms with a thinner part between them",
+     "source": "LL27"
+    },
+    {
+     "label": "Dislocation",
+     "value": "About 90 percent of hip dislocations go backward; its strength in front helps explain why",
+     "source": "LL1"
+    }
+   ],
+   "sources": [
+    "LL1",
+    "LL2",
+    "LL27"
+   ]
+  },
+  "pubofemoral-ligament": {
+   "summary": "A band at the lower front of the hip joint, from the pubic part of the coxal bone toward the femur. It keeps the leg from swinging too far out to the side.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The pubic part of the coxal bone to the capsule around the joint",
+     "source": "LL27"
+    },
+    {
+     "label": "Limits",
+     "value": "Swinging the leg out to the side and back",
+     "source": "LL1"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Its lower end blends with the deep side of the iliofemoral ligament beside it",
+     "source": "LL27"
+    }
+   ],
+   "sources": [
+    "LL1",
+    "LL2",
+    "LL27"
+   ]
+  },
+  "ischiofemoral-ligament": {
+   "summary": "A band at the back of the hip joint. It starts on the ischium, below and behind the socket, and winds around the joint toward the femur.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The rim of the hip socket, at the back, to the front of the femur",
+     "source": "LL1"
+    },
+    {
+     "label": "Limits",
+     "value": "Turning the thigh inward",
+     "source": "LL1"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Its fibers blend with the ring-shaped fibers of the joint capsule",
+     "source": "LL27"
+    }
+   ],
+   "sources": [
+    "LL1",
+    "LL27"
+   ]
+  },
+  "hip-joint-capsule": {
+   "summary": "A sleeve of tough tissue that closes the hip joint. It runs from the rim of the socket to the neck of the femur, and three strong ligaments thicken it from outside.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The rim of the hip socket to the femur, around its neck",
+     "source": "LL26"
+    },
+    {
+     "label": "Thickest",
+     "value": "At the top and front, where the joint takes the most load",
+     "source": "LL1"
+    },
+    {
+     "label": "Tight when",
+     "value": "The leg is straight; it loosens as the hip bends",
+     "source": "LL2"
+    },
+    {
+     "label": "Strengthened by",
+     "value": "The iliofemoral, pubofemoral and ischiofemoral ligaments",
+     "source": "LL1"
+    }
+   ],
+   "sources": [
+    "LL26",
+    "LL1"
+   ]
+  },
+  "ligament-of-head-of-femur": {
+   "summary": "A short flat band hidden inside the hip joint. It runs from the lower edge of the socket to a small pit in the head of the femur and carries a small artery.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The notch at the lower edge of the hip socket to the pit in the head of the femur",
+     "source": "LL28"
+    },
+    {
+     "label": "Length",
+     "value": "About 22 mm (0.9 in), the average of 229 hips",
+     "source": "LL43"
+    },
+    {
+     "label": "Carries",
+     "value": "A small artery that helps feed the head of the femur in children",
+     "source": "LL2"
+    },
+    {
+     "label": "Holds",
+     "value": "Probably only a second line of support, behind the ligaments of the capsule",
+     "source": "LL1"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "It can be missing: about 3 in 100 in a group of 124 hips from Thailand",
+     "source": "LL43"
+    }
+   ],
+   "sources": [
+    "LL2",
+    "LL28",
+    "LL43"
+   ]
+  },
+  "anterior-talofibular-ligament": {
+   "summary": "A short band at the outer front of the ankle, from the fibula to the talus. It is the weakest of the three outer ankle ligaments and the one that tears most often.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The front edge of the lateral malleolus (fibula) to the talus",
+     "source": "LL32"
+    },
+    {
+     "label": "Limits",
+     "value": "The talus sliding forward and the foot pointing down",
+     "source": "LL5"
+    },
+    {
+     "label": "Length",
+     "value": "12 to 25 mm (0.5 to 1 in), from a review of earlier studies",
+     "source": "LL24"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "The foot rolling inward; about 70 percent of outer ankle sprains involve it",
+     "source": "LL4"
+    }
+   ],
+   "sources": [
+    "LL3",
+    "LL4"
+   ]
+  },
+  "posterior-talofibular-ligament": {
+   "summary": "A strong band at the back of the ankle, from the fibula almost level to the talus. It lies deepest of the three outer ankle ligaments.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "A pit on the inner side of the lateral malleolus (fibula) to the back of the talus",
+     "source": "LL32"
+    },
+    {
+     "label": "Tight when",
+     "value": "The foot is bent up toward the shin",
+     "source": "LL5"
+    },
+    {
+     "label": "Injury",
+     "value": "Rarely torn; it takes a severe injury such as a dislocated ankle",
+     "source": "LL4"
+    }
+   ],
+   "sources": [
+    "LL32",
+    "LL3"
+   ]
+  },
+  "calcaneofibular-ligament": {
+   "summary": "A rounded cord on the outer side of the ankle, from the tip of the fibula down and slightly back to the calcaneus. Tendons of two fibularis muscles cross over it.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The tip of the lateral malleolus (fibula) to the outer side of the calcaneus",
+     "source": "LL32"
+    },
+    {
+     "label": "Limits",
+     "value": "The heel tilting inward",
+     "source": "LL5"
+    },
+    {
+     "label": "Size",
+     "value": "About 20 mm (0.8 in) long and 6 to 8 mm thick",
+     "source": "LL5"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "The foot rolling inward, in the more severe sprains",
+     "source": "LL4"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "The only one of these ligaments that spans two joints, above and below the talus",
+     "source": "LL5"
+    }
+   ],
+   "sources": [
+    "LL32",
+    "LL5"
+   ]
+  },
+  "deltoid-ligament": {
+   "summary": "A strong triangle of ligaments on the inner side of the ankle. It fans out from the tibia to three bones of the foot and keeps the foot from rolling outward.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The medial malleolus (tibia) to the talus, the calcaneus and the navicular bone",
+     "source": "LL3"
+    },
+    {
+     "label": "Limits",
+     "value": "The foot rolling outward",
+     "source": "LL4"
+    },
+    {
+     "label": "Parts",
+     "value": "Usually described as four ligaments, named for the bones they reach",
+     "source": "LL3"
+    },
+    {
+     "label": "Injury",
+     "value": "Seldom hurt alone; it takes great force, often with broken bones as well",
+     "source": "LL4"
+    }
+   ],
+   "sources": [
+    "LL3",
+    "LL4",
+    "LL32"
+   ]
+  },
+  "anterior-tibiofibular-ligament": {
+   "summary": "A flat band across the front of the leg just above the ankle. It ties the lower ends of the tibia and fibula together, so that they keep their grip on the talus.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The lower end of the tibia to the lower end of the fibula, in front",
+     "source": "LL5"
+    },
+    {
+     "label": "Limits",
+     "value": "The two bones being pushed apart or twisted against each other",
+     "source": "LL5"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "The foot being turned outward or bent far up: a high ankle sprain",
+     "source": "LL4"
+    },
+    {
+     "label": "How common",
+     "value": "Behind the so-called high ankle sprain, 1 to 10 of every 100 sprained ankles",
+     "source": "LL4"
+    }
+   ],
+   "sources": [
+    "LL4",
+    "LL5"
+   ]
+  },
+  "posterior-tibiofibular-ligament": {
+   "summary": "A strong band across the back of the leg just above the ankle. Together with its partner in front it ties the lower ends of the tibia and fibula together.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The lower end of the tibia to the lower end of the fibula, behind",
+     "source": "LL5"
+    },
+    {
+     "label": "Limits",
+     "value": "The two bones being pushed apart or twisted against each other",
+     "source": "LL5"
+    },
+    {
+     "label": "Parts",
+     "value": "A surface layer and a deep one, also called the transverse ligament",
+     "source": "LL5"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "A high ankle sprain, much rarer than a sprain of the outer side",
+     "source": "LL4"
+    }
+   ],
+   "sources": [
+    "LL4",
+    "LL5"
+   ]
+  },
+  "plantar-calcaneonavicular-ligament": {
+   "summary": "A broad, thick band under the inner side of the foot, from the calcaneus to the navicular bone. The head of the talus rests on it, so it helps hold up the arch.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The calcaneus to the underside of the navicular bone",
+     "source": "LL33"
+    },
+    {
+     "label": "Also called",
+     "value": "Spring ligament, because it was thought to give the arch its spring",
+     "source": "LL33"
+    },
+    {
+     "label": "Parts",
+     "value": "Three bands, told apart in 48 feet that were dissected",
+     "source": "LL39"
+    },
+    {
+     "label": "Works with",
+     "value": "The tendon of the tibialis posterior, which runs just beneath it",
+     "source": "LL33"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "Failure of the tibialis posterior tendon; the arch of the foot then sinks",
+     "source": "LL38"
+    }
+   ],
+   "sources": [
+    "LL33",
+    "LL37"
+   ]
+  },
+  "sacrotuberous-ligament": {
+   "summary": "A long, flat ligament at the back of the pelvis, from the sacrum and coccyx down to the sit bone. It helps keep the sacrum from tipping forward under the weight of the body.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The sacrum, coccyx and coxal bone to the ischial tuberosity (sit bone)",
+     "source": "LL7"
+    },
+    {
+     "label": "Limits",
+     "value": "The top of the sacrum tipping forward",
+     "source": "LL6"
+    },
+    {
+     "label": "Length",
+     "value": "About 64 mm (2.5 in) in men, 70 mm (2.8 in) in women, averages from 55 bodies",
+     "source": "LL8"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Its lower edge runs on into the tendon of a hamstring, the biceps femoris",
+     "source": "LL7"
+    }
+   ],
+   "sources": [
+    "LL6",
+    "LL7"
+   ]
+  },
+  "sacrospinous-ligament": {
+   "summary": "A thin triangular ligament in the pelvis, in front of the longer sacrotuberous ligament. It runs from the edge of the sacrum and coccyx to a spur on the ischium.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The side of the sacrum and coccyx to the ischial spine",
+     "source": "LL7"
+    },
+    {
+     "label": "Limits",
+     "value": "The top of the sacrum tipping forward",
+     "source": "LL6"
+    },
+    {
+     "label": "Length",
+     "value": "About 38 mm (1.5 in) in men, 46 mm (1.8 in) in women, averages from 55 bodies",
+     "source": "LL8"
+    },
+    {
+     "label": "Openings",
+     "value": "With its longer partner it turns two notches of the coxal bone into holes",
+     "source": "LL7"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "The pudendal nerve runs between the two ligaments and can get trapped there",
+     "source": "LL6"
+    }
+   ],
+   "sources": [
+    "LL6",
+    "LL7"
+   ]
+  },
+  "anterior-sacroiliac-ligament": {
+   "summary": "A thin, broad sheet over the front of the sacroiliac joint, where the spine meets the pelvis. It is a thickened part of the joint capsule, made of many thin bands.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The front of the sacrum to the ilium, along the edge of the joint",
+     "source": "LL34"
+    },
+    {
+     "label": "Often hurt",
+     "value": "The thinnest of the ligaments here, so it is injured most easily; a common source of pain",
+     "source": "LL6"
+    }
+   ],
+   "sources": [
+    "LL6",
+    "LL34"
+   ]
+  },
+  "posterior-sacroiliac-ligament": {
+   "summary": "Strong bands behind the sacroiliac joint, where the spine meets the pelvis. Short ones run almost level, a long one slants down from the ilium to the sacrum.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The back of the sacrum to the rear part of the ilium",
+     "source": "LL34"
+    },
+    {
+     "label": "Limits",
+     "value": "The top of the sacrum tipping backward",
+     "source": "LL6"
+    },
+    {
+     "label": "Length",
+     "value": "Short band about 22 mm (0.9 in), long band about 35 mm (1.4 in); 20 people",
+     "source": "LL42"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "You can feel the long band just below the bony point at the back of the pelvis",
+     "source": "LL6"
+    },
+    {
+     "label": "Deeper down",
+     "value": "The interosseous sacroiliac ligament, not shown here, is the main tie between the bones",
+     "source": "LL6"
+    }
+   ],
+   "sources": [
+    "LL6",
+    "LL34"
+   ]
+  },
+  "inguinal-ligament": {
+   "summary": "A band along the fold of the groin, from the front of the hip to the pubis. It is the thickened lower edge of the flat tendon of the external oblique muscle.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The anterior superior iliac spine to the pubic tubercle",
+     "source": "LL35"
+    },
+    {
+     "label": "Forms",
+     "value": "The floor of the inguinal canal, a passage through the lower abdominal wall",
+     "source": "LL41"
+    },
+    {
+     "label": "Length",
+     "value": "About 13 cm (5 in), worked out from averages in 52 bodies in Kenya",
+     "source": "LL40"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "The femoral artery comes out beneath it; the pulse can be felt just below",
+     "source": "LL41"
+    }
+   ],
+   "sources": [
+    "LL35",
+    "LL41"
+   ]
+  },
+  "anterior-cruciate-ligament": {
+   "summary": "A strong band deep inside the knee that crosses the posterior cruciate ligament. It keeps the tibia from sliding forward and helps control how far the knee twists.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The front of the top of the tibia to the lateral condyle of the femur",
+     "source": "LL30"
+    },
+    {
+     "label": "Limits",
+     "value": "The tibia sliding forward, and twisting of the knee",
+     "source": "LL13"
+    },
+    {
+     "label": "Parts",
+     "value": "Two bundles that share the work, whether the knee is bent or straight",
+     "source": "LL13"
+    },
+    {
+     "label": "Length",
+     "value": "About 36 mm (1.4 in), the average on MRI scans of 157 people in China",
+     "source": "LL15"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "A pivot in sport, most often with no blow to the knee",
+     "source": "LL17"
+    }
+   ],
+   "sources": [
+    "LL13",
+    "LL30"
+   ]
+  },
+  "posterior-cruciate-ligament": {
+   "summary": "The strongest ligament of the knee. It crosses behind the anterior cruciate ligament, deep inside the joint, and keeps the tibia from sliding back.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The back of the top of the tibia to the medial condyle of the femur",
+     "source": "LL30"
+    },
+    {
+     "label": "Limits",
+     "value": "The tibia sliding back, above all when the knee is bent",
+     "source": "LL14"
+    },
+    {
+     "label": "Name",
+     "value": "Cruciate, for the cross that the two ligaments make",
+     "source": "LL14"
+    },
+    {
+     "label": "Strength",
+     "value": "About twice that of the anterior cruciate ligament; it is hurt less often",
+     "source": "LL16"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "A bent knee hitting the dashboard in a crash, or a fall on a bent knee",
+     "source": "LL16"
+    }
+   ],
+   "sources": [
+    "LL14",
+    "LL30"
+   ]
+  },
+  "tibial-collateral-ligament": {
+   "summary": "A broad, flat band on the inner side of the knee, from the femur to the tibia. It keeps the knee from buckling inward.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The medial condyle of the femur to the inner side of the tibia",
+     "source": "LL29"
+    },
+    {
+     "label": "Limits",
+     "value": "The knee buckling inward, and the tibia turning outward",
+     "source": "LL18"
+    },
+    {
+     "label": "Length",
+     "value": "The surface layer averaged 10 cm (4 in) in 10 knees",
+     "source": "LL20"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "A hard twist, or a blow to the outer side of the knee",
+     "source": "LL23"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "It is fixed to the medial meniscus beside it",
+     "source": "LL29"
+    }
+   ],
+   "sources": [
+    "LL18",
+    "LL29"
+   ]
+  },
+  "fibular-collateral-ligament": {
+   "summary": "A narrow, rounded cord on the outer side of the knee, from the femur to the head of the fibula. It keeps the knee from bowing outward.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The lateral condyle of the femur to the head of the fibula",
+     "source": "LL29"
+    },
+    {
+     "label": "Limits",
+     "value": "The knee bowing outward",
+     "source": "LL19"
+    },
+    {
+     "label": "Length",
+     "value": "About 48 mm (1.9 in), the average of 70 knees",
+     "source": "LL21"
+    },
+    {
+     "label": "Strength",
+     "value": "In tests on 10 knees it broke at half the force that the tibial collateral ligament took",
+     "source": "LL22"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Unlike its partner on the inner side, it is not fixed to a meniscus",
+     "source": "LL29"
+    }
+   ],
+   "sources": [
+    "LL19",
+    "LL29"
+   ]
+  },
+  "medial-meniscus": {
+   "summary": "A crescent-shaped pad of tough cartilage on the inner side of the knee, between the femur and the tibia. It spreads the load and soaks up shock.",
+   "facts": [
+    {
+     "label": "Carries",
+     "value": "About half the load on the inner side of the knee",
+     "source": "LL10"
+    },
+    {
+     "label": "Covers",
+     "value": "About 60 percent of the inner joint surface of the tibia",
+     "source": "LL10"
+    },
+    {
+     "label": "Length",
+     "value": "Around the rim about 92 mm (3.6 in), the average of 96 knees",
+     "source": "LL11"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "Twisting under load; it tears more often than the lateral one, perhaps as it moves less",
+     "source": "LL12"
+    },
+    {
+     "label": "Healing",
+     "value": "Best in the outer third, which has a good blood supply",
+     "source": "LL12"
+    }
+   ],
+   "sources": [
+    "LL12",
+    "LL25"
+   ]
+  },
+  "lateral-meniscus": {
+   "summary": "A nearly round pad of tough cartilage on the outer side of the knee, between the femur and the tibia. It spreads the load and soaks up shock.",
+   "facts": [
+    {
+     "label": "Carries",
+     "value": "About 70 percent of the load on the outer side of the knee",
+     "source": "LL10"
+    },
+    {
+     "label": "Covers",
+     "value": "About 80 percent of the outer joint surface of the tibia",
+     "source": "LL10"
+    },
+    {
+     "label": "Length",
+     "value": "Around the rim about 96 mm (3.8 in), the average of 96 knees",
+     "source": "LL11"
+    },
+    {
+     "label": "Moves",
+     "value": "More freely than the medial one, as it is not tied to a collateral ligament",
+     "source": "LL12"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "Twisting under load; it often tears together with the anterior cruciate ligament",
+     "source": "LL9"
+    }
+   ],
+   "sources": [
+    "LL9",
+    "LL10",
+    "LL12"
+   ]
+  },
+  "suprapatellar-bursa": {
+   "summary": "A flat pocket of slippery fluid above the patella, between the femur and the quadriceps muscle. It lets the muscle and its tendon glide over the bone.",
+   "facts": [
+    {
+     "label": "Lies between",
+     "value": "The front of the femur, low down, and the quadriceps",
+     "source": "LL31"
+    },
+    {
+     "label": "Opens into",
+     "value": "The knee joint, in most people",
+     "source": "LL31"
+    },
+    {
+     "label": "Size",
+     "value": "On ultrasound 12 to 44 mm (0.5 to 1.7 in) long, 1 to 4 mm thick; seen in 23 of 50 people",
+     "source": "LL44"
+    }
+   ],
+   "sources": [
+    "LL31",
+    "LL36"
+   ]
+  },
+  "prepatellar-bursa": {
+   "summary": "A flat pocket with a little slippery fluid between the patella and the skin. It lets the skin glide over the bone when the knee bends.",
+   "facts": [
+    {
+     "label": "Lies between",
+     "value": "The front of the patella and the skin",
+     "source": "LL31"
+    },
+    {
+     "label": "Size",
+     "value": "Filled, about 40 mm (1.6 in) across and 3 mm thick, the average of 9 knees",
+     "source": "LL45"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "Much kneeling; the swelling is known as housemaid's knee",
+     "source": "LL46"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "It often has three layers, one behind the other",
+     "source": "LL45"
+    }
+   ],
+   "sources": [
+    "LL31",
+    "LL36",
+    "LL46"
+   ]
+  },
+  "infrapatellar-bursa": {
+   "summary": "A small pocket of slippery fluid below the patella, between the patellar ligament and the tibia. It lets the ligament glide over the bone.",
+   "facts": [
+    {
+     "label": "Lies between",
+     "value": "The patellar ligament and the upper part of the tibia",
+     "source": "LL31"
+    },
+    {
+     "label": "Size",
+     "value": "Filled, about 25 mm (1 in) high and 29 mm (1.1 in) wide, the average of 9 knees",
+     "source": "LL48"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "It has no opening into the knee joint; this held in all 50 knees that were dissected",
+     "source": "LL47"
+    },
+    {
+     "label": "Also called",
+     "value": "The deep one: another bursa can lie in front, just under the skin",
+     "source": "LL48"
+    }
+   ],
+   "sources": [
+    "LL31",
+    "LL36",
+    "LL47"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "LL1",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Hip",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526019/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Roland Glenister, Sandeep Sharma; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL2",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Hip Joint",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470555/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Maks Gold, Akul Munjal, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL3",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Ankle Joint",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545158/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Daniel Manganaro, Khalid Alsayouri; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL4",
+   "title": "StatPearls: Acute Ankle Sprain",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459212/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Rachel Bergman, Daniel Li, Victoria L. Shuman; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL5",
+   "title": "Anatomy of the ankle ligaments: a pictorial essay (Knee Surgery, Sports Traumatology, Arthroscopy, 2010)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2855022/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Golanó P, Vega J, de Leeuw PAJ, Malagelada F, Manzanares MC, Götzens V, van Dijk CN; doi 10.1007/s00167-010-1100-x; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL6",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Sacroiliac Joint",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK507801/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Michael Wong, Margaret A. Sinkler, John Kiel; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL7",
+   "title": "Gray's Anatomy, 1918 edition, page 309: the sacrotuberous and sacrospinous ligaments",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/309/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL8",
+   "title": "The sacrotuberous and the sacrospinous ligament: a virtual reconstruction (Annals of Anatomy, 2009, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19457648/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Hammer N, Steinke H, Slowik V, Josten C, Stadler J, Böhme J, Spanel-Borowski K; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL9",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Knee Lateral Meniscus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519494/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Chandler F. Cox, Asa C. Black, John B. Hubbard; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL10",
+   "title": "The Basic Science of Human Knee Menisci: Structure, Composition, and Function (Sports Health, 2012)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3435920/",
+   "licence": "© 2012 The Author(s), no reuse licence stated; used for facts only, no text copied",
+   "credit": "Fox AJS, Bedi A, Rodeo SA; doi 10.1177/1941738111429419; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL11",
+   "title": "A Cadaveric Study to Define Morphology and Morphometry of Human Knee Menisci in the Region of Central India (Cureus, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10387186/",
+   "licence": "CC BY 3.0; used for facts only, no text copied",
+   "credit": "Chaware P, Kumar B, Patil S, Surya V, Rathinam B, Gandhi K, Patel M; doi 10.7759/cureus.41174; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL12",
+   "title": "StatPearls: Knee Meniscal Tears",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK431067/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Marc A. Raj, Matthew A. Bubnis; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL13",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Knee Anterior Cruciate Ligament",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559233/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Young Hu, Raghavendra Marappa-Ganeshan; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL14",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Knee Posterior Cruciate Ligament",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535416/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Chandler F. Cox, Steven B. Graefe, Asa C. Black, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL15",
+   "title": "Measurement of normal patellar ligament and anterior cruciate ligament by MRI and data analysis (Experimental and Therapeutic Medicine, 2013)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3570255/",
+   "licence": "CC BY-NC 3.0; used for facts only, no text copied",
+   "credit": "Wang H, Hua C, Cui H, Li Y, Qin H, Han D, Yue J, Liang C, Yang R; doi 10.3892/etm.2013.906; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL16",
+   "title": "StatPearls: Posterior Cruciate Ligament Knee Injuries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK430726/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Marc A. Raj, Ahmed Mabrouk, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL17",
+   "title": "StatPearls: Anterior Cruciate Ligament Knee Injury",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499848/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jennifer Evans, Ahmed Mabrouk, Jeffery L. Nielson; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL18",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Knee Medial Collateral Ligament",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK507780/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ahmed Mabrouk, John B. Hubbard; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL19",
+   "title": "StatPearls: Lateral Collateral Ligament Knee Injury",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560847/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Reed J. Yaras, Nicholas O'Neill, Ahmed Mabrouk, Amjad M. Yaish; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL20",
+   "title": "Morphology of the medial collateral ligament of the knee (Journal of Orthopaedic Surgery and Research, 2010)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2954927/",
+   "licence": "CC BY 2.0; used for facts only, no text copied",
+   "credit": "Liu F, Yue B, Gadikota HR, Kozanek M, Liu W, Gill TJ, Rubash HE, Li G; doi 10.1186/1749-799X-5-69; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL21",
+   "title": "Morphometry of the fibular collateral ligament: anatomic study with comprehensive review of the literature (Clinical Anatomy, 2014, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24840861/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Chappell TM, Panchani PN, Moore GD, Tubbs RS, Shoja MM, Loukas M, Kozlowski PB, Khan KH, DiLandro AC, D'Antoni AV; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL22",
+   "title": "Comparative analysis of the structural properties of the collateral ligaments of the human knee (Journal of Orthopaedic and Sports Physical Therapy, 2012, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22030378/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Wilson WT, Deakin AH, Payne AP, Picard F, Wearing SC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL23",
+   "title": "StatPearls: Medial Collateral Ligament Knee Injury",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK431095/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Usker Naqvi, Andrew L. Sherman; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL24",
+   "title": "Anatomy of anterior talofibular ligament and calcaneofibular ligament for minimally invasive surgery: a systematic review (Knee Surgery, Sports Traumatology, Arthroscopy, 2017, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27295109/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Matsui K, Takao M, Tochigi Y, Ozeki S, Glazebrook M; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL25",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Medial Meniscus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537276/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Connor Farrell, Alan G. Shamrock, Asa C. Black, John Kiel; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL26",
+   "title": "Gray's Anatomy, 1918 edition, page 334: the capsule of the hip joint",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/334/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL27",
+   "title": "Gray's Anatomy, 1918 edition, page 335: the ligaments of the hip joint",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/335/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL28",
+   "title": "Gray's Anatomy, 1918 edition, page 336: the ligament of the head of the femur",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/336/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL29",
+   "title": "Gray's Anatomy, 1918 edition, page 341: the collateral ligaments of the knee",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/341/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL30",
+   "title": "Gray's Anatomy, 1918 edition, page 342: the cruciate ligaments",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/342/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL31",
+   "title": "Gray's Anatomy, 1918 edition, page 345: the bursae near the knee joint",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/345/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL32",
+   "title": "Gray's Anatomy, 1918 edition, page 351: the ligaments of the ankle joint",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/351/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL33",
+   "title": "Gray's Anatomy, 1918 edition, pages 355 to 356: the plantar calcaneonavicular ligament",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/355/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL34",
+   "title": "Gray's Anatomy, 1918 edition, pages 307 to 308: the sacroiliac ligaments",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/307/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL35",
+   "title": "Gray's Anatomy, 1918 edition, page 411: the inguinal ligament",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/411/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL36",
+   "title": "Gray's Anatomy, 1918 edition, page 283: mucous sheaths and bursae",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/283/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL37",
+   "title": "Intra and Inter-rater Reliability between Ultrasound Imaging and Caliper Measures to determine Spring Ligament Dimensions in Cadavers (Scientific Reports, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6794374/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Santiago-Nuño F and others; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL38",
+   "title": "Spring Ligament Complex and Posterior Tibial Tendon: MR Anatomy and Findings in Acquired Adult Flatfoot Deformity (Seminars in Musculoskeletal Radiology, 2016, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27077591/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Mengiardi B, Pinto C, Zanetti M; doi 10.1055/s-0036-1580616",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL39",
+   "title": "Anatomy of the spring ligament (Journal of Bone and Joint Surgery, American volume, 2003, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14630849/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Taniguchi A, Tanaka Y, Takakura Y, Kadono K, Maeda M, Yamamoto H; doi 10.2106/00004623-200311000-00018",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL40",
+   "title": "Variations of the Anatomy and Bony Landmarks of Deep Circumflex Iliac Artery (Craniomaxillofacial Trauma and Reconstruction, 2020, abstract)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7797989/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Sarna K and others; doi 10.1177/1943387520958333",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL41",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Inguinal Region (Inguinal Canal)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470204/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Faiz Tuma, Richard A. Lopez, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL42",
+   "title": "Ultrasound assessment of the posterior sacroiliac ligaments (Clinical and Experimental Rheumatology, 2011, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22206650/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Le Goff B, Berthelot JM, Maugars Y",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL43",
+   "title": "Clinical Anatomy of the Ligament of the Head of Femur (Clinical Anatomy, 2019, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30318771/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Perumal V, Techataweewan N, Woodley SJ, Nicholson HD; doi 10.1002/ca.23299",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL44",
+   "title": "The normal aspect of the suprapatellar bursa in echography of the knee (La Radiologia Medica, 1992, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1557543/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Martino F and others",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL45",
+   "title": "The prepatellar bursa: cadaveric investigation of regional anatomy with MRI (American Journal of Roentgenology, 2007, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17377004/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Aguiar RO, Viegas FC, Fernandez RY, Trudell D, Haghighi P, Resnick D; doi 10.2214/AJR.05.1466",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL46",
+   "title": "StatPearls: Prepatellar Bursitis (abstract)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557508/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Rishor-Olney CR, Taqi M, Pozun A; StatPearls Publishing LLC; abstract read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL47",
+   "title": "The anatomy of the deep infrapatellar bursa of the knee (American Journal of Sports Medicine, 1998, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9474413/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "LaPrade RF; doi 10.1177/03635465980260010501",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LL48",
+   "title": "Deep and superficial infrapatellar bursae: cadaveric investigation of regional anatomy (Skeletal Radiology, 2007, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16715242/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Viegas FC, Aguiar RO, Gasparetto E, Marchiori E, Trudell DJ, Haghighi P, Resnick D; doi 10.1007/s00256-006-0142-0",
+   "accessed": "2026-12-29"
+  }
+ ],
+ "removed": {
+  "knee-menisci": [
+   "medial-meniscus",
+   "lateral-meniscus"
+  ],
+  "cruciate-ligaments": [
+   "anterior-cruciate-ligament",
+   "posterior-cruciate-ligament"
+  ],
+  "knee-collateral-ligaments": [
+   "tibial-collateral-ligament",
+   "fibular-collateral-ligament"
+  ],
+  "sacrotuberous-ligaments": [
+   "sacrotuberous-ligament",
+   "sacrospinous-ligament"
+  ],
+  "hip-ligaments": [
+   "iliofemoral-ligament",
+   "pubofemoral-ligament",
+   "ischiofemoral-ligament",
+   "hip-joint-capsule"
+  ],
+  "ankle-ligaments": [
+   "anterior-talofibular-ligament",
+   "posterior-talofibular-ligament",
+   "calcaneofibular-ligament",
+   "deltoid-ligament",
+   "anterior-tibiofibular-ligament",
+   "posterior-tibiofibular-ligament"
+  ]
+ }
+}

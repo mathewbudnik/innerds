@@ -1,0 +1,233 @@
+[
+ {
+  "id": "bodyparts3d",
+  "title": "BodyParts3D 4.0, (c) The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "licence": "CC BY 4.0",
+  "used_for": "The body itself: the mesentery FJ3396 in which the vessels of the small bowel were laid, the trunks they start from and every organ they had to fit; the rectum FJ2571 and the urethra FJ3148 were reshaped from it",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "gray",
+  "title": "Gray's Anatomy of the Human Body, 20th edition, 1918, pages 425 to 429, 605 to 607, 682, 1157, 1183 to 1184 and 1234 to 1235",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "Number, course and arches of the arteries of the small bowel; course of the cystic and short gastric arteries; length and direction of the anal canal; the sphincter, the muscular and fibrous mass between it and the tailbone, the point where the perineal muscles meet, and the superficial transverse muscle; length and widths of the male urethra, its wider stretch in the glans and its upright slit of an opening",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "piersol1919",
+  "title": "Human Anatomy, edited by George A. Piersol, 1919, pages 1656 to 1657",
+  "url": "https://archive.org/details/humananatomyincl19192pier",
+  "licence": "Public domain",
+  "used_for": "Where along the bowel the second and the further rows of arches begin; length of the straight vessels, 3 to 5 cm in the upper part and 1 cm or less in the lower",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "conley2010",
+  "title": "An investigation of human jejunal and ileal arteries (Anatomical science international, 2010)",
+  "url": "https://europepmc.org/article/MED/19488686",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Width of the arteries to the jejunum, 2.2 mm, and to the ileum, 2.0 mm; more arches and shorter, more numerous straight vessels in the ileum",
+  "credit": "Conley D, Hurst PR, Stringer MD",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "jejunal2025",
+  "title": "Jejunal Lymphatic and Vascular Anatomy Defines Surgical Principles for Treatment of Jejunal Tumors (Diseases of the colon and rectum, 2025)",
+  "url": "https://europepmc.org/article/PMC/PMC11999094",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Width of the jejunal arteries, up to 3.3 mm; course of the jejunal veins beside the main artery",
+  "credit": "Vasic T, Stimec MB, Stimec BV and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ileal2025",
+  "title": "Lymphatic and vascular anatomy define surgical principles for bowel-sparing radical treatment of ileal tumors (Surgical endoscopy, 2025)",
+  "url": "https://europepmc.org/article/PMC/PMC11933220",
+  "licence": "CC BY",
+  "used_for": "The ileal arteries leave only the left side of the trunk; number and width of the ileal arteries and veins; the last branches join the ileal branch of the ileocolic artery",
+  "credit": "Vasic T, Stimec M, Stimec BV, Ignjatovic D",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-sma",
+  "title": "StatPearls: Anatomy, Abdomen and Pelvis: Superior Mesenteric Artery",
+  "url": "https://europepmc.org/article/MED/30137844",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Modern check of the branches of the main artery and of their arches",
+  "credit": "Omole AE, Launico MV",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-smv",
+  "title": "StatPearls: Anatomy, Abdomen and Pelvis: Superior Mesenteric Vein",
+  "url": "https://europepmc.org/article/MED/31424746",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Modern check of the veins of the small bowel and of where they end",
+  "credit": "Omole AE, Samra NS",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "veins2013",
+  "title": "Standard imaging techniques for assessment of portal venous system and its tributaries by linear endoscopic ultrasound: a pictorial essay (Endoscopic ultrasound, 2013)",
+  "url": "https://europepmc.org/article/PMC/PMC4062237",
+  "licence": "CC BY-NC-SA 3.0; read for facts only",
+  "used_for": "The veins of the small bowel join the left border of the superior mesenteric vein; the first of them runs behind the artery",
+  "credit": "Rameshbabu CS, Wani ZA, Rai P and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "cystic2016",
+  "title": "Cystic Artery: Morphological Study and Surgical Significance (Anatomy research international, 2016)",
+  "url": "https://europepmc.org/article/PMC/PMC5086348",
+  "licence": "CC BY 4.0",
+  "used_for": "Start of the cystic artery from the right hepatic artery, its length, 2 to 55 mm, and its width, 1 to 5 mm",
+  "credit": "Dandekar U, Dandekar K",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-gallbladder",
+  "title": "StatPearls: Anatomy, Abdomen and Pelvis: Gallbladder",
+  "url": "https://europepmc.org/article/MED/29083749",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Modern check of the course of the cystic artery",
+  "credit": "Jones MW, Boget B, Arbor TC, Young M",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "shortgastric2025",
+  "title": "The Blood Supply of the Stomach: Anatomical and Surgical Considerations (Diagnostics, 2025)",
+  "url": "https://europepmc.org/article/PMC/PMC12651528",
+  "licence": "CC BY 4.0",
+  "used_for": "Number of the short gastric arteries, mostly 4 to 7, and where they start and end",
+  "credit": "Triantafyllou G, Lyros O, Schizas D and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-stomach",
+  "title": "StatPearls: Anatomy, Abdomen and Pelvis: Stomach",
+  "url": "https://europepmc.org/article/MED/29493959",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Modern check of the number of short gastric arteries, 3 to 5",
+  "credit": "Chaudhry SR, Liman MNP, Omole AE, Peterson DC",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-anal",
+  "title": "StatPearls: Anatomy, Abdomen and Pelvis: Anal Canal",
+  "url": "https://europepmc.org/article/MED/32119418",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Length of the anal canal, 2.5 to 4 cm; the bend held by the pelvic floor",
+  "credit": "Ahmed A, Arbor TC, Qureshi WA",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-rectum",
+  "title": "StatPearls: Anatomy, Abdomen and Pelvis, Rectum",
+  "url": "https://europepmc.org/article/MED/30725930",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Modern check of the lower end of the rectum and of its bends",
+  "credit": "Wang YHW, Wiseman J",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "angle2024",
+  "title": "Examination of the Anorectal Angle and Pubococcygeal Line in Adults with Anal Disorders and Defecation Irregularities Using Magnetic Resonance Imaging (Journal of clinical practice and research, 2024)",
+  "url": "https://europepmc.org/article/PMC/PMC12478753",
+  "licence": "CC BY-NC; read for facts only",
+  "used_for": "Angle between rectum and anal canal at rest",
+  "credit": "Kirac SE, Sapmaz HI, Saglam SY",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ultrasound2022",
+  "title": "Assessment of normal anal sphincter anatomy using transanal ultrasonography in healthy Korean volunteers: a retrospective observational study (Journal of Yeungnam medical science, 2022)",
+  "url": "https://europepmc.org/article/PMC/PMC9273142",
+  "licence": "CC BY-NC; read for facts only",
+  "used_for": "Thickness of the outer sphincter 2 cm above the outlet, 5.9 to 8.0 mm in men and 5.9 to 8.4 mm at the sides",
+  "credit": "Shon D, Kim S, Kang SI",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "knowles2008",
+  "title": "Effects of age and gender on three-dimensional endoanal ultrasonography measurements: development of normal ranges (Techniques in coloproctology, 2008)",
+  "url": "https://europepmc.org/article/MED/19018467",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Height of the outer sphincter in front, 2.5 cm in men",
+  "credit": "Knowles AM, Knowles CH, Scott SM, Lunniss PJ",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "williams2001",
+  "title": "Multiplanar anal endosonography: normal anal canal anatomy (Colorectal disease, 2001)",
+  "url": "https://europepmc.org/article/MED/12790984",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Height of the outer sphincter in front, 30 mm",
+  "credit": "Williams AB, Bartram CI, Halligan S and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "wu2018",
+  "title": "Architecture of structures in the urogenital triangle of young adult males; comparison with females (Journal of anatomy, 2018)",
+  "url": "https://europepmc.org/article/PMC/PMC6131961",
+  "licence": "CC BY-NC 4.0; read for facts only",
+  "used_for": "Volume of the perineal body, 0.64 to 1.17 cm3, and of the lower part of the outer sphincter, 5.3 to 10.6 cm3, in three men; how the transverse muscle meets the perineal body",
+  "credit": "Wu Y, Dabhoiwala NF, Hagoort J and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-perineal-body",
+  "title": "StatPearls: Anatomy, Abdomen and Pelvis, Perineal Body",
+  "url": "https://europepmc.org/article/MED/30726030",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Pyramid shape and place of the perineal body in men; the superficial transverse muscle as a thin sheet from the inner side of the sit bone; a thinner figure for the outer sphincter, about 3 mm",
+  "credit": "Bordoni B, Launico MV",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ligament2011",
+  "title": "Anatomical reevaluation of the anococcygeal ligament and its surgical relevance (Diseases of the colon and rectum, 2011)",
+  "url": "https://europepmc.org/article/MED/21228674",
+  "licence": "All rights reserved; only findings from the public abstract used",
+  "used_for": "A band runs from the tailbone to the outer sphincter, much thicker along the middle than at its sides; the paper finds it thinner than the wedge drawn here",
+  "credit": "Kinugasa Y, Arakawa T, Abe S and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "urethra2026a",
+  "title": "Three-dimensional simulation of urine flow in the male lower urinary tract: A modified computational fluid dynamic study (Current urology, 2026)",
+  "url": "https://europepmc.org/article/PMC/PMC13719116",
+  "licence": "CC BY-NC-ND; read for facts only",
+  "used_for": "Width of the urethra in each of its parts",
+  "credit": "Tabei SS, Vaughan B, Baas W",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "urethra2026b",
+  "title": "Biomechanic characterization of normal urethra using uro-dynamic MRI during voiding (International urology and nephrology, 2026)",
+  "url": "https://europepmc.org/article/PMC/PMC13506545",
+  "licence": "CC BY",
+  "used_for": "Lengths of the parts of the urethra; the part in the pelvic floor is always the narrowest",
+  "credit": "Johnson C, Gonzalez-Pereira JP, Kounga M and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "fossa2020",
+  "title": "\"Fossa navicularis\" and \"septum glandis\": A \"flow-control chamber\" for the male urethra? (Medical hypotheses, 2020)",
+  "url": "https://europepmc.org/article/MED/32131035",
+  "licence": "All rights reserved; only findings from the public abstract used",
+  "used_for": "The last stretch of the urethra is wider than the stretch behind it, higher than it is broad, and pressed together from the sides",
+  "credit": "Özbey H, Arlı OT",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "urethra2024",
+  "title": "Dissection of the Male Urethra Demonstrating Its Topographical Specificity (Cureus, 2024)",
+  "url": "https://europepmc.org/article/PMC/PMC11365459",
+  "licence": "CC BY 4.0",
+  "used_for": "The urethra widens where it enters the glans",
+  "credit": "Serbanoiu A, Ion RT, Filipoiu F and others",
+  "checked": "2026-12-27"
+ }
+]

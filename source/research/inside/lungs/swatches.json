@@ -1,0 +1,117 @@
+{
+  "lung_living_child": [
+    {"hex": "#eda7bf", "from": "living-child-lung", "box": [375, 110, 395, 130], "note": "10-year-old, sound lobe, well lit"},
+    {"hex": "#c27a92", "from": "living-child-lung", "box": [395, 120, 425, 145], "note": "same lobe, turning away from the light"},
+    {"hex": "#af6d7a", "from": "living-child-lung", "box": [290, 55, 315, 80], "note": "the swollen diseased segment itself: do not start from it"},
+    {"hex": "#8e4852", "from": "living-child-lung", "box": [270, 135, 305, 160], "note": "sound lobe in half shade"}
+  ],
+  "lung_living_adult_inflated": [
+    {"hex": "#ff9f9b", "from": "living-adult-lung", "box": [355, 165, 395, 205], "note": "blown up with air, clean field between carbon specks"},
+    {"hex": "#f0918c", "from": "living-adult-lung", "box": [505, 375, 545, 415], "note": "blown up with air, lower field"}
+  ],
+  "lung_living_adult_collapsed": [
+    {"hex": "#a4535b", "from": "living-adult-lung", "box": [300, 75, 345, 110], "note": "part without air, dark mauve"},
+    {"hex": "#ad626b", "from": "living-adult-lung", "box": [480, 230, 520, 280], "note": "part without air, nearer the edge"}
+  ],
+  "carbon_living_adult": [
+    {"hex": "#63292b", "from": "living-adult-lung", "box": [265, 101, 271, 106], "note": "blackest line, in the part without air"},
+    {"hex": "#885860", "from": "living-adult-lung", "box": [258, 261, 267, 268], "note": "speck in the pink part"},
+    {"hex": "#c3747b", "from": "living-adult-lung", "box": [246, 359, 258, 365], "note": "short line in the pink part"},
+    {"hex": "#c99da4", "from": "living-adult-lung", "box": [295, 245, 325, 270], "note": "gray-blue haze around the specks"},
+    {"hex": "#bb9091", "from": "living-adult-lung", "box": [420, 350, 445, 375], "note": "gray strip along the border"}
+  ],
+  "lung_fresh": [
+    {"hex": "#d0aea5", "from": "fresh-left-lung", "box": [410, 130, 450, 155], "note": "upper lobe, palest"},
+    {"hex": "#d9b7ae", "from": "fresh-left-lung", "box": [400, 205, 440, 220], "note": "upper lobe, pinker"},
+    {"hex": "#c67a6d", "from": "fresh-left-lung", "box": [600, 420, 640, 450], "note": "lower edge, salmon mottle"},
+    {"hex": "#a87285", "from": "fresh-left-lung", "box": [320, 330, 350, 360], "note": "lower lobe, mauve"},
+    {"hex": "#983340", "from": "fresh-left-lung", "box": [330, 430, 390, 470], "note": "lower lobe, deep red where blood has settled after death"}
+  ],
+  "carbon_fresh": [
+    {"hex": "#937872", "from": "fresh-left-lung", "box": [467, 185, 475, 191], "note": "speck in the upper lobe"},
+    {"hex": "#81625a", "from": "fresh-left-lung", "box": [512, 277, 520, 283], "note": "speck in the upper lobe"}
+  ],
+  "lung_fixed_field": [
+    {"hex": "#a87d80", "from": "fixed-lobules-outside", "box": [330, 245, 380, 300], "note": "field between the lines"},
+    {"hex": "#a68083", "from": "fixed-lobules-outside", "box": [290, 330, 335, 360], "note": "field between the lines"},
+    {"hex": "#a0767b", "from": "fixed-lobules-outside", "box": [345, 375, 380, 400], "note": "field between the lines"}
+  ],
+  "carbon_line_fixed": [
+    {"hex": "#453849", "from": "fixed-lobules-outside", "box": [266, 330, 276, 342], "note": "corner where lines meet"},
+    {"hex": "#4e4257", "from": "fixed-lobules-outside", "box": [356, 352, 372, 360], "note": "corner where lines meet"},
+    {"hex": "#543f4f", "from": "fixed-lobules-outside", "box": [275, 285, 290, 290], "note": "line"},
+    {"hex": "#4e4257", "from": "fixed-lobules-outside", "box": [300, 371, 325, 377], "note": "line"},
+    {"hex": "#685160", "from": "fixed-lobules-outside", "box": [308, 266, 313, 278], "note": "line, thinner"}
+  ],
+  "lobule_without_carbon": [
+    {"hex": "#646996", "from": "fixed-lobules-pale-walls", "box": [450, 330, 500, 380], "note": "field"},
+    {"hex": "#646590", "from": "fixed-lobules-pale-walls", "box": [430, 250, 480, 300], "note": "field"},
+    {"hex": "#8da8dd", "from": "fixed-lobules-pale-walls", "box": [540, 165, 575, 185], "note": "pale wall at a corner, brightest"},
+    {"hex": "#939dc8", "from": "fixed-lobules-pale-walls", "box": [620, 260, 640, 290], "note": "pale wall"},
+    {"hex": "#81a0d6", "from": "fixed-lobules-pale-walls", "box": [500, 485, 560, 500], "note": "pale wall"}
+  ],
+  "cut_face_fixed": [
+    {"hex": "#9f7159", "from": "fixed-cut-face", "box": [560, 240, 610, 290], "note": "sponge"},
+    {"hex": "#896454", "from": "fixed-cut-face", "box": [700, 300, 740, 350], "note": "sponge, darker"},
+    {"hex": "#ab856a", "from": "fixed-cut-face", "box": [350, 170, 390, 210], "note": "sponge, other lobe, lighter"}
+  ],
+  "tube_wall_cut_fixed": [
+    {"hex": "#fdfbd7", "from": "fixed-cut-face", "box": [404, 224, 418, 232], "note": "airway wall in full light, over-exposed: too white"},
+    {"hex": "#fefbdd", "from": "fixed-cut-face", "box": [476, 527, 483, 541], "note": "airway wall, over-exposed: too white"},
+    {"hex": "#f2dcb2", "from": "fixed-cut-face", "box": [650, 554, 655, 566], "note": "wall of the right-hand tube of a pair, not over-exposed: start here"}
+  ],
+  "fissure_lining_fixed": [
+    {"hex": "#c6c0c4", "from": "fixed-cut-face", "box": [470, 256, 480, 268], "note": "wall of the ditch"},
+    {"hex": "#aa979d", "from": "fixed-cut-face", "box": [452, 293, 461, 301], "note": "wall of the ditch"},
+    {"hex": "#b2a9ac", "from": "fixed-cut-face", "box": [517, 248, 523, 256], "note": "wall of the ditch, other side"}
+  ],
+  "fissure_floor_fixed": [
+    {"hex": "#50414a", "from": "fixed-cut-face", "box": [520, 215, 532, 230], "note": "bottom of the ditch, in shadow"}
+  ],
+  "pleura_fixed": [
+    {"hex": "#d0bebe", "from": "fixed-cut-face", "box": [880, 200, 900, 216], "note": "between the carbon dots"},
+    {"hex": "#d2c5be", "from": "fixed-cut-face", "box": [16, 228, 34, 240], "note": "between the carbon dots"}
+  ],
+  "windpipe_cartilage_fresh": [
+    {"hex": "#d0a090", "from": "fresh-windpipe", "box": [400, 480, 450, 505], "note": "bare cartilage at a main bronchus"},
+    {"hex": "#cf9a8c", "from": "fresh-windpipe", "box": [340, 485, 380, 505], "note": "bare cartilage at the fork"},
+    {"hex": "#d0887f", "from": "fresh-windpipe", "box": [250, 186, 290, 202], "note": "ring band under thin red tissue"},
+    {"hex": "#d49088", "from": "fresh-windpipe", "box": [285, 152, 312, 166], "note": "ring band under thin red tissue"}
+  ],
+  "windpipe_outer_tissue_fresh": [
+    {"hex": "#c5474c", "from": "fresh-windpipe", "box": [180, 450, 260, 475], "note": "muted red"},
+    {"hex": "#b00f34", "from": "fresh-windpipe", "box": [345, 250, 390, 300], "note": "deep red"},
+    {"hex": "#ae5e54", "from": "fresh-windpipe", "box": [400, 355, 430, 385], "note": "brown-red side wall"}
+  ],
+  "airway_lining_living": [
+    {"hex": "#da846c", "from": "living-fork-from-above", "box": [340, 30, 380, 60], "note": "top"},
+    {"hex": "#d37653", "from": "living-fork-from-above", "box": [380, 100, 420, 140], "note": "top, warmer"},
+    {"hex": "#d69480", "from": "living-fork-from-above", "box": [230, 480, 270, 520], "note": "bottom, paler"},
+    {"hex": "#d28971", "from": "living-fork-from-above", "box": [140, 480, 180, 520], "note": "bottom"},
+    {"hex": "#b5523e", "from": "living-fork-from-above", "box": [345, 420, 385, 450], "note": "redder zone below the ridge"}
+  ],
+  "airway_ridge_living": [
+    {"hex": "#d49678", "from": "living-fork-from-above", "box": [314, 262, 332, 300], "note": "the ridge between the two openings"},
+    {"hex": "#c69672", "from": "living-fork-from-above", "box": [553, 222, 573, 250], "note": "pale curve where a ring lies under the lining"}
+  ],
+  "airway_deep_living": [
+    {"hex": "#542620", "from": "living-fork-from-above", "box": [80, 260, 110, 290], "note": "deep in the left opening"},
+    {"hex": "#3a1d1a", "from": "living-fork-from-above", "box": [400, 320, 440, 350], "note": "deep in the right opening"}
+  ],
+  "hilum_cut_tubes_fixed": [
+    {"hex": "#624535", "from": "fixed-left-hila", "box": [170, 68, 188, 82], "note": "artery, inside"},
+    {"hex": "#91786a", "from": "fixed-left-hila", "box": [126, 138, 136, 152], "note": "upper vein, inside"},
+    {"hex": "#bfaaa1", "from": "fixed-left-hila", "box": [108, 122, 122, 133], "note": "bronchus, cut edge"},
+    {"hex": "#7a5d4a", "from": "fixed-right-hila", "box": [430, 235, 440, 260], "note": "lower vein, inside"}
+  ],
+  "cast_colors_assigned": [
+    {"hex": "#d7b82b", "from": "cast-three-trees", "box": [545, 250, 575, 290], "note": "airway, windpipe"},
+    {"hex": "#bc2a3c", "from": "cast-three-trees", "box": [770, 268, 777, 274], "note": "red vessel"},
+    {"hex": "#8292d2", "from": "cast-three-trees", "box": [800, 302, 820, 305], "note": "blue vessel"}
+  ],
+  "model_colors_assigned": [
+    {"hex": "#c4272b", "from": "model-artery-vein-bronchus", "box": [385, 60, 395, 80], "note": "artery"},
+    {"hex": "#dee42a", "from": "model-artery-vein-bronchus", "box": [455, 68, 463, 78], "note": "airway"},
+    {"hex": "#2f2bc0", "from": "model-artery-vein-bronchus", "box": [586, 70, 594, 78], "note": "vein"}
+  ]
+}

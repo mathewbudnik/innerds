@@ -1,0 +1,192 @@
+{
+  "note": "Most facts were compared with their sources by a second AI reader. Not yet reviewed by an anatomist.",
+  "subjects": [
+    {
+      "id": "body",
+      "title": "The human body",
+      "kicker": "Life size",
+      "category": "The body",
+      "order": 1,
+      "poster": "body/poster.jpg",
+      "parts": 892,
+      "facts": 3422,
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "heart",
+      "title": "The human heart",
+      "kicker": "A man's heart",
+      "category": "The body",
+      "order": 10,
+      "poster": "heart/poster.jpg",
+      "parts": 39,
+      "facts": 158,
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "brain",
+      "title": "The human brain",
+      "kicker": "Both halves",
+      "category": "The body",
+      "order": 11,
+      "poster": "brain/poster.jpg",
+      "parts": 118,
+      "facts": 250,
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "eye",
+      "title": "The human eye",
+      "kicker": "A left eye",
+      "category": "The body",
+      "order": 12,
+      "poster": "eye/poster.jpg",
+      "parts": 23,
+      "facts": 112,
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ear",
+      "title": "The human ear",
+      "kicker": "A right ear",
+      "category": "The body",
+      "order": 12.5,
+      "poster": "ear/poster.jpg",
+      "parts": 29,
+      "facts": 125,
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "lungs",
+      "title": "The human lungs",
+      "kicker": "Both lungs",
+      "category": "The body",
+      "order": 13,
+      "poster": "lungs/poster.jpg",
+      "parts": 46,
+      "facts": 130,
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "liver",
+      "title": "The human liver",
+      "kicker": "With gallbladder",
+      "category": "The body",
+      "order": 13.4,
+      "poster": "liver/poster.jpg",
+      "parts": 26,
+      "facts": 118,
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "lymph-node",
+      "title": "A human lymph node",
+      "kicker": "Enlarged",
+      "category": "The body",
+      "order": 13.6,
+      "poster": "lymph-node/poster.jpg",
+      "parts": 21,
+      "facts": 85,
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "stomach",
+      "title": "The human stomach",
+      "kicker": "Half full",
+      "category": "The body",
+      "order": 13.7,
+      "poster": "stomach/poster.jpg",
+      "parts": 22,
+      "facts": 88,
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "pancreas",
+      "title": "The human pancreas",
+      "kicker": "In place",
+      "category": "The body",
+      "order": 13.75,
+      "poster": "pancreas/poster.jpg",
+      "parts": 30,
+      "facts": 133,
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "skin",
+      "title": "Human skin",
+      "kicker": "Arm and finger",
+      "category": "The body",
+      "order": 13.8,
+      "poster": "skin/poster.jpg",
+      "parts": 35,
+      "facts": 89,
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "knee",
+      "title": "The human knee",
+      "kicker": "A right knee",
+      "category": "The body",
+      "order": 13.85,
+      "poster": "knee/poster.jpg",
+      "parts": 34,
+      "facts": 141,
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "muscle",
+      "title": "A human muscle",
+      "kicker": "The biceps",
+      "category": "The body",
+      "order": 13.9,
+      "poster": "muscle/poster.jpg",
+      "parts": 31,
+      "facts": 125,
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "kidney",
+      "title": "The human kidney",
+      "kicker": "A left kidney",
+      "category": "The body",
+      "order": 14,
+      "poster": "kidney/poster.jpg",
+      "parts": 13,
+      "facts": 58,
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "female",
+      "title": "Female reproductive organs",
+      "kicker": "",
+      "category": "The body",
+      "order": 15,
+      "poster": "female/poster.jpg",
+      "parts": 46,
+      "facts": 136,
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "female-pelvis",
+      "title": "Female pelvis",
+      "kicker": "Organs in place",
+      "category": "The body",
+      "order": 15.5,
+      "poster": "female-pelvis/poster.jpg",
+      "parts": 45,
+      "facts": 131,
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "male",
+      "title": "Male reproductive organs",
+      "kicker": "",
+      "category": "The body",
+      "order": 16,
+      "poster": "male/poster.jpg",
+      "parts": 46,
+      "facts": 148,
+      "checked": "2026-12-29"
+    }
+  ]
+}

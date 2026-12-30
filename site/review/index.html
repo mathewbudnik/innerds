@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Look over the atlas in 45 minutes</title>
+<style>
+@font-face { font-family: Chivo; font-weight: 300 700; src: url("../vendor/fonts/chivo/chivo-latin.woff2") format("woff2"); }
+:root { color-scheme: light dark; }
+body { max-width: 60rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; font: 1rem/1.5 Chivo, system-ui, sans-serif; overflow-wrap: break-word; }
+h1, h2, h3, h4 { line-height: 1.2; margin: 2em 0 .5em; }
+h1 { margin-top: 1rem; }
+a { color: inherit; }
+.wide { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+th, td { border: 1px solid #8888; padding: .4rem .5rem; text-align: left; vertical-align: top; overflow-wrap: break-word; }
+pre { white-space: pre-wrap; border: 1px solid #8888; padding: .75rem; }
+blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 3px solid #8888; }
+textarea { width: 100%; min-width: 11rem; min-height: 5.5em; box-sizing: border-box; font: inherit; field-sizing: content; }
+.said { display: none; }
+button { font: inherit; padding: .6rem 1rem; }
+@media print {
+  button, .no-print, textarea { display: none; }
+  body { max-width: none; font-size: 10pt; }
+  tr, pre { break-inside: avoid; }
+  /* paper does not scroll: a long address breaks, or the last column would be cut off */
+  td a, td code { overflow-wrap: anywhere; }
+  /* a typed answer in full, as text that can run on to the next page; in the list it stands in a row of its own under the question */
+  .said { display: block; min-height: 3em; white-space: pre-wrap; }
+  .said:not(td > .said) { margin: .5rem 0; border: 1px solid #8888; padding: .4rem .5rem; }
+  table:has(.said), table:has(.said) tbody { display: block; }
+  table:has(.said) tr { display: grid; grid-template-columns: 5rem 1fr 1.4fr; break-inside: auto; }
+  table:has(.said) tr > :last-child { grid-column: 1 / -1; }
+  table:has(.said) tr:first-child > :last-child, table:has(.said) td:last-child:empty { display: none; }
+}
+</style>
+<body>
+<h1>Look over the atlas in 45 minutes</h1>
+<p class="no-print"><a href="../" target="_blank" rel="noopener">The atlas</a>. Nothing you type here is sent or kept. When you are done, print the page or save it as a PDF, and send that. <button type="button" onclick="print()">Print or save</button></p>
+<p>Thank you for doing this. Written on December 29, 2026; numbers may have moved a little since.</p>
+<p><strong>What we ask.</strong> Say where it is wrong, misleading, or fine. &quot;I am not sure&quot; is an answer too. You need not look up anything.</p>
+<p><strong>How.</strong> The names in the table are links that open the page with that part chosen. Each link opens in a new tab; this list stays open. A gray note says what is wrong or drawn on this part. It stands above the facts if the place is wrong, otherwise under <strong>More facts</strong>. &quot;Alone&quot; and &quot;Hide&quot; help you see. Under More, About stand the notes on the whole page. A short answer in the last column is enough; for more there is the <a href="../review/#form">form</a>.</p>
+<p><strong>If you have less time,</strong> do only the four rows marked with ●.</p>
+<div class="wide"><table>
+<tr><th scope="col">Minutes</th><th scope="col">Look at</th><th scope="col">Question</th><th scope="col">Your answer</th></tr>
+<tr><td>0 to 3</td><td><a href="../body/" target="_blank" rel="noopener">Whole body</a>: turn it, tap a part, press More facts, go back</td><td>This is only to learn how it works.</td><td></td></tr>
+<tr><td>3 to 6</td><td>Whole body: <a href="../body/?on=skeletal" target="_blank" rel="noopener">bones</a>, then <a href="../body/?on=muscular" target="_blank" rel="noopener">muscles</a></td><td>Does anything look wrong at first sight?</td><td><textarea rows="3" aria-label="Your answer"></textarea></td></tr>
+<tr><td>6 to 11 ●</td><td>Whole body: <a href="../body/?part=left-hypoglossal-nerve&amp;on=skeletal,nervous&amp;az=150&amp;el=-20" target="_blank" rel="noopener">hypoglossal nerve</a> from behind and below, where it leaves the skull; <a href="../body/?part=left-femoral-artery&amp;on=skeletal,circulatory" target="_blank" rel="noopener">femoral artery</a> from the front, zoom in on its medial circumflex branch at the groin; <a href="../body/?part=left-parotid-gland" target="_blank" rel="noopener">parotid gland</a></td><td>These we know to be wrong. The nerve runs through solid bone, the branch leaves the outer side of its parent, the gland is about a third of its usual size. Can they stay with the note, or must they be put right first?</td><td><textarea rows="3" aria-label="Your answer"></textarea></td></tr>
+<tr><td>11 to 14</td><td>Whole body: <a href="../body/?part=thyroid-gland&amp;on=circulatory,endocrine" target="_blank" rel="noopener">thyroid gland</a> and <a href="../body/?part=left-carotid-artery&amp;on=circulatory,endocrine" target="_blank" rel="noopener">common carotid artery</a>, both from the front; <a href="../body/?part=left-femoral-nerve&amp;on=nervous,digestive" target="_blank" rel="noopener">femoral nerve</a> from the front, zoom in above the groin</td><td>Also wrong: the arteries lie in front of the lower ends of the gland, and the nerve runs through bowel and muscle. Same question.</td><td><textarea rows="3" aria-label="Your answer"></textarea></td></tr>
+<tr><td>14 to 20 ●</td><td>Heart: the <a href="../heart/?part=sinoatrial-node" target="_blank" rel="noopener">conducting system</a>, with the <a href="../heart/?part=atrioventricular-node" target="_blank" rel="noopener">atrioventricular node</a> and the <a href="../heart/?part=atrioventricular-bundle" target="_blank" rel="noopener">bundle</a>; then the <a href="../heart/?part=mitral-valve" target="_blank" rel="noopener">mitral valve</a></td><td>All of this is drawn by rule, not taken from a scan. Are the places right? Its facts were read by a second AI reader only. Please read those of the sinoatrial node, the atrioventricular node and the bundle.</td><td><textarea rows="3" aria-label="Your answer"></textarea></td></tr>
+<tr><td>20 to 21</td><td>Heart: <a href="../heart/?part=posterior-interventricular-artery" target="_blank" rel="noopener">posterior interventricular artery</a></td><td>Two counts stand side by side: from the right in 79% and in 94%. Helpful or confusing?</td><td><textarea rows="3" aria-label="Your answer"></textarea></td></tr>
+<tr><td>21 to 26 ●</td><td>Brain: <a href="../brain/?part=left-subthalamic-nucleus" target="_blank" rel="noopener">subthalamic nucleus and zona incerta</a>, <a href="../brain/?part=fornix" target="_blank" rel="noopener">fornix</a>, <a href="../brain/?part=base-arteries" target="_blank" rel="noopener">cerebral arterial circle</a></td><td>Deep parts carried wrong names in the source and were renamed by us. Are the names right now? Two shapes hold a neighbor as well and say so. The circle is drawn complete, though it often is not. Good enough for students?</td><td><textarea rows="3" aria-label="Your answer"></textarea></td></tr>
+<tr><td>26 to 30</td><td>Knee: <a href="../knee/?part=anterior-cruciate" target="_blank" rel="noopener">anterior cruciate ligament</a>, <a href="../knee/?part=patella" target="_blank" rel="noopener">patella</a>, <a href="../knee/?part=medial-meniscus" target="_blank" rel="noopener">medial meniscus</a></td><td>The ligament stands at 47 degrees seen from the side, against 55 on average, and is one band. The patella comes from another man. It sits higher than on the body map but still fairly low for a knee. Would this mislead?</td><td><textarea rows="3" aria-label="Your answer"></textarea></td></tr>
+<tr><td>30 to 34 ●</td><td>Female pelvis: <a href="../female-pelvis/?part=left-uterosacral-ligament" target="_blank" rel="noopener">uterosacral ligament</a>, <a href="../female-pelvis/?part=left-cardinal-ligament" target="_blank" rel="noopener">cardinal ligament</a>, <a href="../female-pelvis/?part=pelvic-floor" target="_blank" rel="noopener">pelvic floor</a>, <a href="../female-pelvis/?part=uterus" target="_blank" rel="noopener">uterus</a></td><td>The ligaments are about half as long as measured in bodies, the gap in the pelvic floor is a third larger. Is that acceptable if said? Is the pose right?</td><td><textarea rows="3" aria-label="Your answer"></textarea></td></tr>
+<tr><td>34 to 37</td><td>Liver: <a href="../liver/?part=segment-5" target="_blank" rel="noopener">segment 5</a>, <a href="../liver/?part=segment-6" target="_blank" rel="noopener">segment 6</a>, <a href="../liver/?part=hepatic-veins" target="_blank" rel="noopener">hepatic veins</a></td><td>The left hepatic vein runs between segments 2 and 3 here. Segment 5 is small and 6 large. Would you show it so?</td><td><textarea rows="3" aria-label="Your answer"></textarea></td></tr>
+<tr><td>37 to 38</td><td>Any page: one fact you know well</td><td>Is it right?</td><td><textarea rows="3" aria-label="Your answer"></textarea></td></tr>
+<tr><td>38 to 45</td><td>Time to write</td><td>What is the one thing you would change first? Would you send a student here? For what, and for what not?</td><td><textarea rows="3" aria-label="Your answer"></textarea></td></tr>
+</table></div>
+<p><strong>Ten minutes more?</strong> These five are the places where our sources disagree and a teacher's word would settle most:</p>
+<ol>
+<li><a href="../body/?part=pelvic-floor" target="_blank" rel="noopener">Pelvic diaphragm</a>, its nerve: the nerve to the levator ani, mainly S3 and S4, as the sheet says, or also the pudendal nerve?</li>
+<li><a href="../liver/?part=caudate-lobe" target="_blank" rel="noopener">Caudate lobe</a>: does it drain straight into the vena cava, as the sheet says, or mostly into the middle hepatic vein?</li>
+<li><a href="../female-pelvis/?part=left-uterosacral-ligament" target="_blank" rel="noopener">Uterosacral ligament</a>: does it end over the sacrospinous ligament, as MRI showed, or on the sacrum at S2 to S4?</li>
+<li><a href="../muscle/?part=short-head" target="_blank" rel="noopener">Short head of the biceps</a>: does it start fleshy, as the sheet says after a study of five shoulders, or by a flat tendon, as in Gray?</li>
+<li><a href="../pancreas/?part=beta-cells" target="_blank" rel="noopener">Islet of the pancreas</a>: cells mixed, as the sheet says after studies of human islets, or a core of beta cells in a shell?</li>
+</ol>
+<p>The other open points stand in the <a href="../review/full.html" target="_blank" rel="noopener">full list</a>.</p>
+<h2 id="form">Form for remarks</h2>
+<p>One block for each remark. Leave empty what you do not know. A remark with only the first two lines is a good remark.</p>
+<textarea rows="9" aria-label="Remark">Page:            (for example: Knee)
+Part:            (the name on the sheet; or: the whole page)
+What is wrong:
+What is right:
+Source:          (book and page, article, or: my own experience)
+How sure:        certain / fairly sure / only a doubt
+How bad:         teaches something false / misleading / small</textarea><textarea rows="9" aria-label="Remark">Page:            (for example: Knee)
+Part:            (the name on the sheet; or: the whole page)
+What is wrong:
+What is right:
+Source:          (book and page, article, or: my own experience)
+How sure:        certain / fairly sure / only a doubt
+How bad:         teaches something false / misleading / small</textarea><textarea rows="9" aria-label="Remark">Page:            (for example: Knee)
+Part:            (the name on the sheet; or: the whole page)
+What is wrong:
+What is right:
+Source:          (book and page, article, or: my own experience)
+How sure:        certain / fairly sure / only a doubt
+How bad:         teaches something false / misleading / small</textarea>
+<p>For the page as a whole:</p>
+<textarea rows="8" aria-label="Remark">Page and date:
+Names:           right / with the remarks above / not looked at
+Shapes, places:  right / with the remarks above / not looked at
+Facts:           right / with the remarks above / not looked at
+Good for:        (which students, which course)
+Not good for:</textarea>
+<p>About you, only if you want to be named:</p>
+<textarea rows="5" aria-label="Remark">Name, qualification, institution:
+I agree in writing that these stand on the page and in the review status:   yes / no
+Do you have a stake in this atlas or in a competing one?</textarea>
+<p>Send it as an issue at <a href="https://github.com/mathewbudnik/innerds/issues">https://github.com/mathewbudnik/innerds/issues</a>. Issues are public. Without a &quot;yes&quot; your name is not kept with the remarks and not shown anywhere.</p>
+<script>
+addEventListener('beforeprint', () => {
+  for (const box of document.querySelectorAll('textarea')) {
+    if (!box.nextElementSibling?.matches('.said')) box.insertAdjacentHTML('afterend', '<div class="said"></div>');
+    box.nextElementSibling.textContent = box.value;
+  }
+});
+</script>
+</body>
+</html>

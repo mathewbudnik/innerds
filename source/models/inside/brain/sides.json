@@ -1,0 +1,186 @@
+{
+ "base-arteries": {
+  "azimuth": 0,
+  "elevation": -30
+ },
+ "left-angular-gyrus": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-cerebellar-hemisphere": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "left-cuneus": {
+  "azimuth": -150,
+  "elevation": 30
+ },
+ "left-fusiform-gyrus": {
+  "azimuth": 90,
+  "elevation": -30
+ },
+ "left-inferior-olive": {
+  "azimuth": 60,
+  "elevation": 0
+ },
+ "left-nerve-roots": {
+  "azimuth": 60,
+  "elevation": -60
+ },
+ "left-occipital-pole": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "left-olfactory-bulb": {
+  "azimuth": 60,
+  "elevation": -60
+ },
+ "left-orbital-gyri": {
+  "azimuth": 30,
+  "elevation": -30
+ },
+ "left-outer-occipital-gyri": {
+  "azimuth": 150,
+  "elevation": 30
+ },
+ "left-paracentral-lobule": {
+  "azimuth": -150,
+  "elevation": 30
+ },
+ "left-parahippocampal-gyrus": {
+  "azimuth": -60,
+  "elevation": -30
+ },
+ "left-precuneus": {
+  "azimuth": -150,
+  "elevation": 30
+ },
+ "left-straight-gyrus": {
+  "azimuth": -30,
+  "elevation": -30
+ },
+ "left-superior-frontal-gyrus": {
+  "azimuth": 60,
+  "elevation": 60
+ },
+ "left-superior-parietal-lobule": {
+  "azimuth": 150,
+  "elevation": 30
+ },
+ "left-surface-arteries": {
+  "azimuth": 90,
+  "elevation": 30
+ },
+ "medulla": {
+  "azimuth": 60,
+  "elevation": -30
+ },
+ "optic-chiasm": {
+  "azimuth": 30,
+  "elevation": -60
+ },
+ "pituitary-gland": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "pons": {
+  "azimuth": 0,
+  "elevation": 0
+ },
+ "right-angular-gyrus": {
+  "azimuth": -150,
+  "elevation": 30
+ },
+ "right-arachnoid": {
+  "azimuth": -60,
+  "elevation": 30
+ },
+ "right-cerebellar-hemisphere": {
+  "azimuth": -30,
+  "elevation": -30
+ },
+ "right-cuneus": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "right-inferior-frontal-gyrus": {
+  "azimuth": -60,
+  "elevation": 30
+ },
+ "right-inferior-olive": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-inferior-temporal-gyrus": {
+  "azimuth": -90,
+  "elevation": 0
+ },
+ "right-middle-frontal-gyrus": {
+  "azimuth": -30,
+  "elevation": 30
+ },
+ "right-middle-temporal-gyrus": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-nerve-roots": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "right-occipital-pole": {
+  "azimuth": -180,
+  "elevation": 0
+ },
+ "right-orbital-gyri": {
+  "azimuth": 30,
+  "elevation": -60
+ },
+ "right-outer-occipital-gyri": {
+  "azimuth": -180,
+  "elevation": 0
+ },
+ "right-paracentral-lobule": {
+  "azimuth": 120,
+  "elevation": 30
+ },
+ "right-postcentral-gyrus": {
+  "azimuth": -60,
+  "elevation": 30
+ },
+ "right-precentral-gyrus": {
+  "azimuth": -60,
+  "elevation": 30
+ },
+ "right-precuneus": {
+  "azimuth": 150,
+  "elevation": 30
+ },
+ "right-straight-gyrus": {
+  "azimuth": 60,
+  "elevation": -60
+ },
+ "right-superior-frontal-gyrus": {
+  "azimuth": 60,
+  "elevation": 60
+ },
+ "right-superior-parietal-lobule": {
+  "azimuth": -180,
+  "elevation": 0
+ },
+ "right-superior-temporal-gyrus": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "right-supramarginal-gyrus": {
+  "azimuth": -60,
+  "elevation": 30
+ },
+ "right-surface-veins": {
+  "azimuth": 0,
+  "elevation": 30
+ },
+ "right-temporal-pole": {
+  "azimuth": 30,
+  "elevation": 0
+ }
+}

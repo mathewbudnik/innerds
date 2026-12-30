@@ -1,0 +1,210 @@
+[
+ {
+  "id": "model",
+  "title": "Measured on this model",
+  "url": "models/body/head-mends/measure.json",
+  "licence": "CC BY 4.0, like the body it is fitted to",
+  "used_for": "Lengths, widths, depths and distances as they are modeled here",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "bodyparts3d",
+  "title": "BodyParts3D 4.0, is-a element set. Credit: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "licence": "CC BY 4.0",
+  "used_for": "The body itself: every bone, muscle, vessel and gland that the new shapes were laid between, and the front part of the trochlear and oculomotor nerves",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "gray-1918",
+  "title": "Gray H, Lewis WH. Anatomy of the Human Body, 20th edition, 1918",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "public domain",
+  "used_for": "Roots, openings, courses and branches of the cranial nerves I, III, IV, VI, VIII, IX and XII; gray communicating branches of the neck ganglia; submandibular gland and duct; places and size of the parathyroid glands",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "sp-cn1",
+  "title": "StatPearls: Neuroanatomy, Cranial Nerve 1 (Olfactory) (NBK556051)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK556051/",
+  "licence": "CC BY-NC-ND 4.0 (facts only)",
+  "used_for": "Olfactory bulb on the cribriform plate, course of the tract and its end in front of the anterior perforated substance",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "low-2024",
+  "title": "Low VF and others 2024. Visualizing the human olfactory projection and ancillary structures in a 3D reconstruction. Commun Biol",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11549439/",
+  "licence": "CC BY 4.0",
+  "used_for": "Size of the olfactory bulb, about 10 by 3.5 by 2.4 mm",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "sp-cn3",
+  "title": "StatPearls: Neuroanatomy, Cranial Nerve 3 (Oculomotor) (NBK537126)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK537126/",
+  "licence": "CC BY-NC-ND 4.0 (facts only)",
+  "used_for": "Course of the oculomotor nerve between two arteries and through the wall of the cavernous sinus",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "tomala-2026",
+  "title": "Tomala N and others 2026. Course and Branching of the Oculomotor Nerve: A Systematic Review and Clinical Considerations. J Clin Med",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13804763/",
+  "licence": "CC BY 4.0",
+  "used_for": "Width of the oculomotor nerve, 2.7 mm with a spread of 0.6, and the length of its free stretch",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "sp-cn4",
+  "title": "StatPearls: Neuroanatomy, Cranial Nerve 4 (Trochlear) (NBK537244)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK537244/",
+  "licence": "CC BY-NC-ND 4.0 (facts only)",
+  "used_for": "Exit of the trochlear nerve at the back of the brain stem and its way round it",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "koshiishi-2026",
+  "title": "Koshiishi T and others 2026. Visualization of the Trochlear Nerve Using Deep Learning–enhanced 3D T2-weighted MR Imaging at 3T. Magn Reson Med Sci",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13485384/",
+  "licence": "CC BY-NC-ND 4.0 (facts only)",
+  "used_for": "Width of the trochlear nerve, 0.3 to 1 mm",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "sp-cn6",
+  "title": "StatPearls: Neuroanatomy, Cranial Nerve 6 (Abducens) (NBK430711)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK430711/",
+  "licence": "CC BY-NC-ND 4.0 (facts only)",
+  "used_for": "Course of the abducens nerve from the furrow below the pons to the lateral rectus muscle",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "bach-2025",
+  "title": "Bach M, Schmeisser MJ, Schumann S 2025. Morphometric analysis of the abducens nerve in the petroclival region. Front Surg",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12058666/",
+  "licence": "CC BY 4.0",
+  "used_for": "Cross-section of the abducens nerve: 0.67 square mm on average over the 24 nerves of its table 1 (own count), range 0.30 to 1.74",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "sp-cn8",
+  "title": "StatPearls: Neuroanatomy, Cranial Nerve 8 (Vestibulocochlear) (NBK537359)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK537359/",
+  "licence": "CC BY-NC-ND 4.0 (facts only)",
+  "used_for": "Course of the vestibulocochlear nerve and its two divisions",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "reimann-2024",
+  "title": "Reimann K and others 2024. Detection of Reduced Diameter of the Cochlear Nerve in Long-term Deaf Patients Quantified With Semiautomatic Measurement of Nerve Cross-sectional Area Using 3T MRI Data. Otol Neurotol Open",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10962875/",
+  "licence": "CC BY 4.0",
+  "used_for": "Cross-sections of the cochlear and vestibular nerves, 1.23 and 1.78 square mm",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "sp-cn9",
+  "title": "StatPearls: Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal) (NBK539877)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK539877/",
+  "licence": "CC BY-NC-ND 4.0 (facts only)",
+  "used_for": "Course and branches of the glossopharyngeal nerve",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "wang-2016",
+  "title": "Wang C, Kundaria S, Fernandez-Miranda J, Duvvuri U 2016. A description of the anatomy of the glossopharyngeal nerve as encountered in transoral surgery. Laryngoscope",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27312369/",
+  "licence": "abstract read only (facts only)",
+  "used_for": "Width of the trunk of the glossopharyngeal nerve, 1.2 mm with a spread of 0.3, and of its branch to the tongue, 0.6 mm",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "triantafyllou-2025",
+  "title": "Triantafyllou G and others 2025. Morphological variability of the jugular foramen: a comprehensive anatomical-imaging study emphasizing its compartmentalization. Neurosurg Rev",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12185582/",
+  "licence": "CC BY 4.0",
+  "used_for": "Order of vein, sinus and nerves in the jugular foramen",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "sp-cn12",
+  "title": "StatPearls: Neuroanatomy, Cranial Nerve 12 (Hypoglossal) (NBK532869)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK532869/",
+  "licence": "CC BY-NC-ND 4.0 (facts only)",
+  "used_for": "Course of the hypoglossal nerve",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "fenech-2025",
+  "title": "Fenech M and others 2025. Sonographic Anatomy and Imaging of the Extracranial Component of the Hypoglossal Nerve (CNXII). J Med Radiat Sci",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12661075/",
+  "licence": "CC BY 4.0",
+  "used_for": "Cross-section of the hypoglossal nerve in the neck, 1.9 to 2.1 square mm, and its place beside the vessels",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "guarna-2023",
+  "title": "Guarna M and others 2023. Hypoglossal canal: an osteological and morphometric study on a collection of dried skulls in an Italian population: clinical implications. Eur J Med Res",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10631005/",
+  "licence": "CC BY 4.0",
+  "used_for": "Length of the hypoglossal canal, 8.5 mm, and width of its mouths, about 6 mm",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "delaey-2017",
+  "title": "Delaey P and others 2017. Specific branches of hypoglossal nerve to genioglossus muscle as a potential target of selective neurostimulation in obstructive sleep apnea: anatomical and morphometric study. Surg Radiol Anat",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5406428/",
+  "licence": "CC BY 4.0",
+  "used_for": "Branches of the hypoglossal nerve to the genioglossus muscle",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "mitsuoka-2017",
+  "title": "Mitsuoka K, Kikutani T, Sato I 2017. Morphological relationship between the superior cervical ganglion and cervical nerves in Japanese cadaver donors. Brain Behav",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5318372/",
+  "licence": "CC BY 4.0",
+  "used_for": "Level of the upper neck ganglion and its links with the upper cervical nerves",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "sp-submandibular",
+  "title": "StatPearls: Anatomy, Head and Neck, Submandibular Gland (NBK542272)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK542272/",
+  "licence": "CC BY-NC-ND 4.0 (facts only)",
+  "used_for": "The two lobes of the submandibular gland round the back edge of the mylohyoid muscle; duct about 5 cm long and 1.5 mm wide, opening beside the frenulum of the tongue",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "sp-sublingual",
+  "title": "StatPearls: Anatomy, Head and Neck, Sublingual Gland (NBK535426)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK535426/",
+  "licence": "CC BY-NC-ND 4.0 (facts only)",
+  "used_for": "Place of the sublingual gland above the mylohyoid muscle, between the mandible and the genioglossus muscle",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "wang-2020",
+  "title": "Wang YP and others 2020. Measurement of the weight and volume of submandibular gland in vitro. Beijing Da Xue Xue Bao Yi Xue Ban",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33550346/",
+  "licence": "abstract read only (facts only)",
+  "used_for": "Volume of the submandibular gland, 11.55 cubic cm with a spread of 2.41",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "chiardi-2025",
+  "title": "Chiardi I and others 2025. Ultrasound detection of normal parathyroid glands: detection rate, topographic anatomy, and the role of underlying thyroid disease. Front Endocrinol",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12286828/",
+  "licence": "CC BY 4.0",
+  "used_for": "Size of normal parathyroid glands, 4.8 by 3.3 by 2.8 mm in the middle of the range",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "sherman-1990",
+  "title": "Sherman JL, Nassaux PY, Citrin CM 1990. Measurements of the normal cervical spinal cord on MR imaging. AJNR Am J Neuroradiol",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/2107721/",
+  "licence": "abstract read only (facts only)",
+  "used_for": "Width and depth of the spinal cord at the second cervical vertebra, 12.4 by 8.8 mm",
+  "checked": "2026-12-28"
+ }
+]

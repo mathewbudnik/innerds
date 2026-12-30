@@ -1,0 +1,10 @@
+{
+ "hilum-fat-front": {
+  "azimuth": 0,
+  "elevation": -60
+ },
+ "mantle-zone": {
+  "azimuth": 150,
+  "elevation": 0
+ }
+}

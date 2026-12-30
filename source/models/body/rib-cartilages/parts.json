@@ -1,0 +1,18 @@
+[
+ {
+  "id": "rib-cartilages",
+  "name": "Rib cartilages",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "The cartilages of ribs 8 to 12 are not in the source body. They were modeled after the description in Gray’s Anatomy, so their exact course and length are approximate.",
+  "facts": [],
+  "sources": [
+   "gray127",
+   "patel2023"
+  ],
+  "in_place_of": []
+ }
+]

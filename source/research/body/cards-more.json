@@ -1,0 +1,805 @@
+{
+ "about": "Cards of word groups that are no muscle groups: the id of the group in study.json, a title, \"kind\" (the line under it), ids and facts. models/body/make_manifest.py puts them among the \"cards\" of the manifest.",
+ "groups": {
+  "autonomic-nerves": {
+   "title": "Autonomic nerves",
+   "kind": "Sympathetic and parasympathetic",
+   "ids": [
+    "sympathetic-trunk",
+    "vagus-nerve",
+    "nerves-of-the-heart",
+    "solar-plexus",
+    "nerves-of-the-bowel",
+    "nerves-of-the-pelvis"
+   ],
+   "facts": [
+    {
+     "label": "Sympathetic",
+     "value": "Fight or flight: readies the body for action",
+     "source": "CM1"
+    },
+    {
+     "label": "Parasympathetic",
+     "value": "Rest and digest: calms the body and helps digestion",
+     "source": "CM1"
+    },
+    {
+     "label": "Come from",
+     "value": "Sympathetic: spinal cord, T1 to L2. Parasympathetic: nerves III, VII, IX, X and S2 to S4",
+     "source": "CM1"
+    },
+    {
+     "label": "Relay points",
+     "value": "Sympathetic: beside the spine and the aorta. Parasympathetic: near or in the organs",
+     "source": "CM2"
+    },
+    {
+     "label": "Heart",
+     "value": "Sympathetic: faster and stronger. Parasympathetic: slower",
+     "source": "CM1"
+    },
+    {
+     "label": "Airways",
+     "value": "Sympathetic: wider. Parasympathetic: narrower",
+     "source": "CM1"
+    },
+    {
+     "label": "Intestine",
+     "value": "Sympathetic: slower. Parasympathetic: more active",
+     "source": "CM1"
+    },
+    {
+     "label": "Pupil",
+     "value": "Sympathetic: wider, for far sight. Parasympathetic: narrower, for near sight",
+     "source": "CM1"
+    },
+    {
+     "label": "Bladder",
+     "value": "Sympathetic: holds the urine. Parasympathetic: empties the bladder",
+     "source": "CM1"
+    }
+   ]
+  },
+  "cranial-nerves": {
+   "title": "Cranial nerves",
+   "kind": "Twelve pairs, I to XII",
+   "ids": [
+    "olfactory-nerve",
+    "optic-nerves",
+    "eye-socket-nerves",
+    "trigeminal-nerve",
+    "abducens-nerve",
+    "facial-nerve",
+    "vestibulocochlear-nerve",
+    "glossopharyngeal-nerve",
+    "vagus-nerve",
+    "accessory-nerve",
+    "hypoglossal-nerve"
+   ],
+   "facts": [
+    {
+     "label": "I",
+     "value": "Olfactory nerve: smell. Cribriform plate of the ethmoid",
+     "source": "CM3"
+    },
+    {
+     "label": "II",
+     "value": "Optic nerve: sight. Optic canal",
+     "source": "CM3"
+    },
+    {
+     "label": "III",
+     "value": "Oculomotor nerve: moves eye and upper eyelid, narrows the pupil. Superior orbital fissure",
+     "source": "CM3"
+    },
+    {
+     "label": "IV",
+     "value": "Trochlear nerve: superior oblique of the eye. Superior orbital fissure",
+     "source": "CM3"
+    },
+    {
+     "label": "V",
+     "value": "Trigeminal nerve: feels the face, moves the muscles of mastication",
+     "source": "CM3"
+    },
+    {
+     "label": "V, openings",
+     "value": "V1: superior orbital fissure. V2: foramen rotundum. V3: foramen ovale",
+     "source": "CM28"
+    },
+    {
+     "label": "VI",
+     "value": "Abducens nerve: lateral rectus of the eye. Superior orbital fissure",
+     "source": "CM3"
+    },
+    {
+     "label": "VII",
+     "value": "Facial nerve: facial expression, taste. Internal acoustic meatus, stylomastoid foramen",
+     "source": "CM29"
+    },
+    {
+     "label": "VIII",
+     "value": "Vestibulocochlear nerve: hearing and balance. Internal acoustic meatus",
+     "source": "CM3"
+    },
+    {
+     "label": "IX",
+     "value": "Glossopharyngeal nerve: pharynx, taste at the back of the tongue. Jugular foramen",
+     "source": "CM3"
+    },
+    {
+     "label": "X",
+     "value": "Vagus nerve: soft palate, pharynx, larynx, heart, lungs, intestine. Jugular foramen",
+     "source": "CM3"
+    },
+    {
+     "label": "XI",
+     "value": "Accessory nerve: sternocleidomastoid and trapezius. Jugular foramen",
+     "source": "CM3"
+    },
+    {
+     "label": "XII",
+     "value": "Hypoglossal nerve: muscles of the tongue. Hypoglossal canal",
+     "source": "CM3"
+    }
+   ]
+  },
+  "spinal-nerves": {
+   "title": "Spinal nerves",
+   "kind": "31 pairs, with dermatomes and myotomes",
+   "ids": [
+    "cervical-spinal-nerves",
+    "thoracic-spinal-nerves",
+    "lumbar-spinal-nerves",
+    "sacral-spinal-nerves"
+   ],
+   "facts": [
+    {
+     "label": "Pairs",
+     "value": "8 cervical, 12 thoracic, 5 lumbar, 5 sacral and 1 coccygeal",
+     "source": "CM4"
+    },
+    {
+     "label": "Anterior root",
+     "value": "Also called ventral root: carries signals out to the muscles",
+     "source": "CM4"
+    },
+    {
+     "label": "Posterior root",
+     "value": "Also called dorsal root: brings feeling in; its ganglion holds the cell bodies",
+     "source": "CM4"
+    },
+    {
+     "label": "Dermatome",
+     "value": "The area of skin that one spinal nerve feels",
+     "source": "CM5"
+    },
+    {
+     "label": "Skin of C5",
+     "value": "Outer side of the upper arm",
+     "source": "CM6"
+    },
+    {
+     "label": "Skin, C6 to T1",
+     "value": "C6 thumb, C7 middle finger, C8 little finger, T1 inner side of the arm and forearm",
+     "source": "CM5"
+    },
+    {
+     "label": "Skin of the trunk",
+     "value": "T4 at the nipples, T10 at the umbilicus",
+     "source": "CM5"
+    },
+    {
+     "label": "Skin, L3 to S1",
+     "value": "L3 inner knee; L4 front of knee, inner ankle; L5 top of the foot; S1 outer ankle",
+     "source": "CM5"
+    },
+    {
+     "label": "Myotome",
+     "value": "The muscles that one spinal nerve moves",
+     "source": "CM4"
+    },
+    {
+     "label": "Muscles, C5 to T1",
+     "value": "C5 deltoid, biceps; C6 wrist extensors; C7 triceps; C8 finger flexors; T1 interossei",
+     "source": "CM7"
+    },
+    {
+     "label": "Muscles, L2 to L4",
+     "value": "Bend the hip and draw the thigh inward",
+     "source": "CM8"
+    },
+    {
+     "label": "Muscles, L4 to S1",
+     "value": "L4 straightens the knee; L5 lifts the foot and the great toe; S1 works the gastrocnemius",
+     "source": "CM9"
+    }
+   ]
+  },
+  "nose": {
+   "title": "Nose",
+   "kind": "The nasal cavity and the bones around it",
+   "ids": [
+    "nasal-bone",
+    "nose-cartilages",
+    "ethmoid",
+    "vomer",
+    "inferior-nasal-concha",
+    "maxilla",
+    "palatine-bone"
+   ],
+   "facts": [
+    {
+     "label": "Does",
+     "value": "Warms, moistens and filters the air",
+     "source": "CM10"
+    },
+    {
+     "label": "Floor",
+     "value": "The hard palate",
+     "source": "CM10"
+    },
+    {
+     "label": "Roof",
+     "value": "In its middle, the cribriform plate of the ethmoid",
+     "source": "CM10"
+    },
+    {
+     "label": "Septum",
+     "value": "Septal cartilage in front, the ethmoid and the vomer behind",
+     "source": "CM10"
+    },
+    {
+     "label": "Outer wall",
+     "value": "Superior, middle and inferior nasal conchae, with a passage (meatus) below each",
+     "source": "CM10"
+    },
+    {
+     "label": "Regions",
+     "value": "Vestibule at the nostril, olfactory region for smell at the top, respiratory region",
+     "source": "CM10"
+    },
+    {
+     "label": "Opens into",
+     "value": "The nasopharynx, through the two choanae",
+     "source": "CM10"
+    },
+    {
+     "label": "Blood from",
+     "value": "Sphenopalatine artery, from the maxillary artery, and others",
+     "source": "CM10"
+    }
+   ]
+  },
+  "mouth": {
+   "title": "Mouth",
+   "kind": "The oral cavity and what stands in it",
+   "ids": [
+    "tongue",
+    "gums",
+    "upper-teeth",
+    "lower-teeth",
+    "soft-palate",
+    "palatine-tonsil",
+    "sublingual-gland",
+    "submandibular-gland",
+    "parotid-gland"
+   ],
+   "facts": [
+    {
+     "label": "Vestibule",
+     "value": "The gap between the lips and cheeks outside and the teeth inside",
+     "source": "CM11"
+    },
+    {
+     "label": "Oral cavity proper",
+     "value": "The space within the teeth, mostly filled by the tongue",
+     "source": "CM11"
+    },
+    {
+     "label": "Roof",
+     "value": "Hard palate in front, soft palate with the uvula behind",
+     "source": "CM11"
+    },
+    {
+     "label": "Floor",
+     "value": "Mylohyoid",
+     "source": "CM11"
+    },
+    {
+     "label": "Opens into",
+     "value": "The pharynx, through the isthmus of the fauces",
+     "source": "CM30"
+    },
+    {
+     "label": "Blood from",
+     "value": "Branches of the external carotid artery",
+     "source": "CM11"
+    },
+    {
+     "label": "Feeling",
+     "value": "Branches of the maxillary nerve (V2) and the mandibular nerve (V3)",
+     "source": "CM11"
+    },
+    {
+     "label": "Taste",
+     "value": "Front two thirds of the tongue: chorda tympani, a branch of the facial nerve",
+     "source": "CM11"
+    }
+   ]
+  },
+  "paranasal-sinuses": {
+   "title": "Paranasal sinuses",
+   "kind": "Air spaces in the bones around the nose",
+   "ids": [
+    "frontal-bone",
+    "ethmoid",
+    "sphenoid-bone",
+    "maxilla"
+   ],
+   "facts": [
+    {
+     "label": "Number",
+     "value": "Four pairs: frontal, ethmoid, sphenoid and maxillary, named after their bones",
+     "source": "CM12"
+    },
+    {
+     "label": "Largest",
+     "value": "Maxillary sinus, about 15 mL in adults",
+     "source": "CM12"
+    },
+    {
+     "label": "Middle meatus",
+     "value": "Drains the frontal, the maxillary and the front ethmoid sinuses",
+     "source": "CM12"
+    },
+    {
+     "label": "Superior meatus",
+     "value": "Drains the back ethmoid sinuses",
+     "source": "CM12"
+    },
+    {
+     "label": "Sphenoid sinus",
+     "value": "Opens at the back of the roof of the nose",
+     "source": "CM10"
+    },
+    {
+     "label": "Does",
+     "value": "Not settled: perhaps a lighter skull, a fuller voice, a buffer against blows",
+     "source": "CM12"
+    }
+   ]
+  },
+  "long-bones": {
+   "title": "Parts of a long bone",
+   "kind": "Shown by six bones of the arm and leg",
+   "ids": [
+    "femur",
+    "tibia",
+    "fibula",
+    "humerus",
+    "radius",
+    "ulna"
+   ],
+   "facts": [
+    {
+     "label": "Diaphysis",
+     "value": "The shaft",
+     "source": "CM13"
+    },
+    {
+     "label": "Epiphysis",
+     "value": "The end, which most often forms a joint",
+     "source": "CM13"
+    },
+    {
+     "label": "Metaphysis",
+     "value": "Between shaft and end; in children it holds the growth plate",
+     "source": "CM13"
+    },
+    {
+     "label": "Growth plate",
+     "value": "Epiphyseal plate: cartilage in which the bone grows longer, until after puberty",
+     "source": "CM13"
+    },
+    {
+     "label": "Periosteum",
+     "value": "The covering of the bone, which brings it vessels and nerves",
+     "source": "CM13"
+    },
+    {
+     "label": "Medullary cavity",
+     "value": "The hollow of the shaft, which holds yellow bone marrow",
+     "source": "CM13"
+    },
+    {
+     "label": "Red bone marrow",
+     "value": "Makes blood cells; in long bones it lies mainly in the ends",
+     "source": "CM13"
+    }
+   ]
+  },
+  "abdominal-regions": {
+   "title": "Regions of the abdomen",
+   "kind": "Four quadrants or nine regions",
+   "ids": [
+    "liver",
+    "gallbladder",
+    "stomach",
+    "spleen",
+    "pancreas",
+    "duodenum",
+    "jejunum",
+    "ileum",
+    "appendix",
+    "ascending-colon",
+    "transverse-colon",
+    "descending-colon",
+    "kidney",
+    "bladder"
+   ],
+   "facts": [
+    {
+     "label": "Four quadrants",
+     "value": "Right and left, upper and lower: two lines cross at the umbilicus",
+     "source": "CM14"
+    },
+    {
+     "label": "Nine regions",
+     "value": "Two level lines and two upright ones make three rows of three",
+     "source": "CM14"
+    },
+    {
+     "label": "Upper row",
+     "value": "Right hypochondriac, epigastric, left hypochondriac region",
+     "source": "CM15"
+    },
+    {
+     "label": "Middle row",
+     "value": "Right lumbar, umbilical, left lumbar region",
+     "source": "CM15"
+    },
+    {
+     "label": "Lower row",
+     "value": "Right iliac (inguinal), hypogastric (pubic), left iliac (inguinal) region",
+     "source": "CM15"
+    },
+    {
+     "label": "Right upper",
+     "value": "Most of the liver",
+     "source": "CM31"
+    },
+    {
+     "label": "Also right upper",
+     "value": "Gallbladder",
+     "source": "CM16"
+    },
+    {
+     "label": "Left upper",
+     "value": "Spleen, in the left hypochondriac region",
+     "source": "CM17"
+    },
+    {
+     "label": "Right lower",
+     "value": "Appendix and cecum",
+     "source": "CM18"
+    }
+   ]
+  },
+  "fetal-circulation": {
+   "title": "Circulation before birth",
+   "kind": "Three detours that close after birth",
+   "ids": [
+    "heart",
+    "aorta",
+    "pulmonary-trunk",
+    "inferior-vena-cava",
+    "liver",
+    "pelvic-arteries"
+   ],
+   "facts": [
+    {
+     "label": "Oxygen from",
+     "value": "The placenta, not the lungs",
+     "source": "CM19"
+    },
+    {
+     "label": "Umbilical cord",
+     "value": "One vein brings blood rich in oxygen; two arteries take blood back",
+     "source": "CM19"
+    },
+    {
+     "label": "Ductus venosus",
+     "value": "Leads blood past the liver into the inferior vena cava",
+     "source": "CM19"
+    },
+    {
+     "label": "Foramen ovale",
+     "value": "Opening from the right atrium to the left atrium",
+     "source": "CM19"
+    },
+    {
+     "label": "Ductus arteriosus",
+     "value": "Leads from the pulmonary artery to the aorta, past the lungs",
+     "source": "CM19"
+    },
+    {
+     "label": "First breaths",
+     "value": "The lungs open, the pressures change and the foramen ovale closes",
+     "source": "CM20"
+    },
+    {
+     "label": "What remains",
+     "value": "Ligamentum arteriosum, ligamentum venosum, round ligament of the liver (ligamentum teres)",
+     "source": "CM21"
+    }
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "CM1",
+   "title": "StatPearls: Physiology, Autonomic Nervous System",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538516/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tyler LeBouef, Zachary Yaker, Lacey Whited; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM2",
+   "title": "StatPearls: Anatomy, Autonomic Nervous System",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539845/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Joshua A. Waxenbaum, Vamsi Reddy, Joe M. Das; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "CM3",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470353/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "James Sonne, Adekunle E. Omole, Wilfredo Lopez-Ojeda; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM4",
+   "title": "StatPearls: Neuroanatomy, Spinal Nerves",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542218/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Joshua T. Kaiser, Julian G. Lugo-Pico; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "CM5",
+   "title": "StatPearls: Anatomy, Skin, Dermatomes",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535401/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Patrick A. Whitman, Marjorie V. Launico, Oluwaseun O. Adigun; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "CM6",
+   "title": "C5-Predominant Segmental Zoster Paresis Presenting With Right Shoulder Abduction Weakness Before Cutaneous Eruption: A Case Report (Cureus, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13654623/",
+   "licence": "CC BY 4.0",
+   "credit": "R. Miyakawa, Y. Matsui, T. Shimizu",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM7",
+   "title": "StatPearls: Cervical Radiculopathy",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441828/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Konstantinos Margetis, Warren Magnus, Fassil B. Mesfin; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM8",
+   "title": "StatPearls: Anatomy, Back: Lumbar Spinal Nerves (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538322/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hajira Basit, Vamsi Reddy, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "CM9",
+   "title": "StatPearls: Lumbosacral Radiculopathy (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK430837/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Christopher E. Alexander, Luke J. Weisbrod, Matthew A. Varacallo; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM10",
+   "title": "StatPearls: Anatomy, Head and Neck, Nasal Cavity",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544232/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "John L. Sobiesk, Sunil Munakomi; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM11",
+   "title": "StatPearls: Anatomy, Head and Neck, Oral Cavity (Mouth)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545271/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Payvand Kamrani, Nazia M. Sadiq; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM12",
+   "title": "StatPearls: Anatomy, Head and Neck, Nose Paranasal Sinuses",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499826/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Zachary J. Cappello, Katrina Minutello, Arthur B. Dublin; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM13",
+   "title": "StatPearls: Anatomy, Bones",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537199/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Paul T. Cowan, Marjorie V. Launico, Preet Kahai; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM14",
+   "title": "StatPearls: Abdominal Examination",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459220/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jennifer Goldin, Shreya Sodhani; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM15",
+   "title": "Gray's Anatomy, 1918 edition, page 1149: the regions of the abdomen",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1149/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM16",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Gallbladder",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459288/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mark W. Jones, Bradley Boget, Tafline C. Arbor, Michael Young; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "CM31",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Liver",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK500014/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hamilton Vernon, Chase J. Wehrle, Valentine Sampson K. Alia, Anup Kasi; Copyright © 2026, StatPearls Publishing LLC; abstract read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM17",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Spleen",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482235/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Marjorie V. Launico; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "CM18",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Appendix",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459205/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bonnie D. Hodge, Sarang Kashyap, Arshia Khorasani-Zadeh; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "CM19",
+   "title": "StatPearls: Embryology, Fetal Circulation",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537149/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Makenna Marty, Forshing Lui; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM20",
+   "title": "StatPearls: Physiology, Fetal Circulation",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539710/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kailey Remien, Sapan H. Majmundar; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM21",
+   "title": "Gray's Anatomy, 1918 edition, page 542: changes in the vessels at birth",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/542/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM22",
+   "title": "Gray's Anatomy, 1918 edition, page 34: the terms of position",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/34/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM23",
+   "title": "Gray's Anatomy, 1918 edition, page 286: the movements of joints",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/286/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM24",
+   "title": "Gray's Anatomy, 1918 edition, page 287: circumduction and rotation",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/287/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM27",
+   "title": "Gray's Anatomy, 1918 edition, page 330: the movements of the thumb",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/330/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM28",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 5 (Trigeminal)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482283/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Trevor Huff, Luke J. Weisbrod, Daniel T. Daly; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM29",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 7 (Facial) (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526119/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Dominika Dulak, Imama A. Naqvi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM30",
+   "title": "Gray's Anatomy, 1918 edition, page 1110: the mouth",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1110/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU93",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Forearm Compartments",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539784/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Zayed L Fazal, Ayesha M Hafeez, Margaret A Sinkler, Abdul Arain; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU95",
+   "title": "StatPearls: Anatomy, Head and Neck: Cervical Spine",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557516/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sajedur Rahman, Joe M Das; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU96",
+   "title": "StatPearls: Anatomy, Thorax, Scapula",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538319/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mohammed A Miniato, Andrew Mudreac, Judith Borger; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU98",
+   "title": "Enhanced joint energy transfer potential by the biarticular gastrocnemii muscles during perturbed walking",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12354497/",
+   "licence": "CC BY 4.0",
+   "credit": "Theodorakis C, Bohm S, Epro G, Mersmann F, Werth J, Karamanidis K, Arampatzis A; European Journal of Applied Physiology, 2025",
+   "accessed": "2026-12-29"
+  }
+ ]
+}

@@ -1,0 +1,2954 @@
+{
+ "id": "muscle",
+ "category": "The body",
+ "model": "model.glb",
+ "environment": "../env/studio_small_08_1k.hdr",
+ "environmentIntensity": 0.7,
+ "autoRotate": false,
+ "scale": "Life size",
+ "liftLabel": "Look inside",
+ "keyLight": {
+  "azimuth": -34,
+  "elevation": 38,
+  "intensity": 2.2,
+  "color": "#fff3e6",
+  "follow": true
+ },
+ "order": 13.9,
+ "title": "A human muscle",
+ "kicker": "The biceps",
+ "liftTo": 1,
+ "blurb": "The muscle at the front of the upper arm. It bends the elbow and, once the elbow is bent, turns the palm up with more power than any other. Go down inside it, step by step, to the filaments that slide past each other when it pulls.",
+ "camera": {
+  "azimuth": 37,
+  "elevation": 8,
+  "fov": 24
+ },
+ "apartView": {
+  "azimuth": 37,
+  "elevation": 14
+ },
+ "context": 0.05,
+ "tissue": {
+  "belly": {
+   "strands": [
+    1.5,
+    0.32
+   ],
+   "second": "#cfb49b",
+   "glint": [
+    0.12,
+    0.06,
+    0.05
+   ]
+  },
+  "cut": {
+   "strands": [
+    0.6,
+    0.2
+   ],
+   "second": "#c08a80",
+   "glint": [
+    0.05,
+    0.03,
+    0.03
+   ]
+  },
+  "sheet": {
+   "strands": [
+    0.7,
+    0.25
+   ],
+   "second": "#a99a8c",
+   "glint": [
+    0.1,
+    0.09,
+    0.08
+   ]
+  },
+  "seam": {
+   "mottle": 0.1,
+   "over": 1,
+   "relief": 0.05,
+   "fine": 0.3
+  },
+  "film": {
+   "clear": [
+    0.015,
+    0.3
+   ],
+   "mottle": 0,
+   "over": 5,
+   "relief": 0.03,
+   "fine": 1.5
+  },
+  "nerve": {
+   "strands": [
+    1.1,
+    0.4
+   ],
+   "second": "#f3e3b4",
+   "glint": [
+    0.09,
+    0.08,
+    0.05
+   ]
+  },
+  "fibers": {
+   "strands": [
+    3.2,
+    0.8
+   ],
+   "second": "#cfa594",
+   "glint": [
+    0.08,
+    0.05,
+    0.04
+   ]
+  },
+  "fibercut": {
+   "strands": [
+    1.6,
+    0.5
+   ],
+   "second": "#cfa594",
+   "glint": [
+    0.04,
+    0.03,
+    0.03
+   ]
+  },
+  "perimysium": {
+   "strands": [
+    2.2,
+    0.6
+   ],
+   "second": "#dcbbab",
+   "glint": [
+    0.12,
+    0.11,
+    0.1
+   ]
+  },
+  "capillary": {
+   "second": "#5b4fa0",
+   "strands": [
+    2,
+    0.6
+   ],
+   "glint": [
+    0.05,
+    0.04,
+    0.04
+   ]
+  },
+  "capsule": {
+   "mottle": 0.08,
+   "over": 5,
+   "relief": 0.1,
+   "fine": 1.2
+  },
+  "thinfiber": {
+   "strands": [
+    1.2,
+    0.4
+   ],
+   "second": "#e0b0a0",
+   "glint": [
+    0.05,
+    0.04,
+    0.04
+   ]
+  },
+  "stripes": {
+   "strands": [
+    1.6,
+    0.5
+   ],
+   "second": "#ffffff",
+   "glint": [
+    0.05,
+    0.05,
+    0.05
+   ]
+  },
+  "rodcut": {
+   "mottle": 0.25,
+   "over": 1.0,
+   "relief": 0.05,
+   "fine": 0.5
+  },
+  "nucleus": {
+   "mottle": 0.18,
+   "over": 2.0,
+   "relief": 0.08,
+   "fine": 0.8
+  },
+  "membrane": {
+   "mottle": 0.1,
+   "over": 5,
+   "relief": 0.1,
+   "fine": 1.3
+  },
+  "rod": {
+   "strands": [
+    1.6,
+    0.5
+   ],
+   "second": "#ffffff",
+   "glint": [
+    0.05,
+    0.05,
+    0.05
+   ]
+  },
+  "rodend": {
+   "mottle": 0,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.5
+  },
+  "store": {
+   "mottle": 0.1,
+   "over": 4,
+   "relief": 0.06,
+   "fine": 0.9
+  },
+  "mito": {
+   "mottle": 0.16,
+   "over": 2.2,
+   "relief": 0.12,
+   "fine": 0.8
+  },
+  "thick": {
+   "strands": [
+    1.4,
+    0.4
+   ],
+   "second": "#c96a5c",
+   "glint": [
+    0.07,
+    0.05,
+    0.05
+   ]
+  },
+  "heads": {
+   "mottle": 0.08,
+   "over": 1.6,
+   "relief": 0.06,
+   "fine": 0.6
+  },
+  "thin": {
+   "strands": [
+    2,
+    0.6
+   ],
+   "second": "#ffffff",
+   "glint": [
+    0.03,
+    0.03,
+    0.03
+   ]
+  },
+  "zdisc": {
+   "mottle": 0.08,
+   "over": 2,
+   "relief": 0.06,
+   "fine": 0.6
+  },
+  "mline": {
+   "mottle": 0.06,
+   "over": 2,
+   "relief": 0.04,
+   "fine": 0.6
+  },
+  "titin": {
+   "mottle": 0.06,
+   "over": 2,
+   "relief": 0.04,
+   "fine": 0.6
+  },
+  "spot": {
+   "mottle": 0.06,
+   "over": 2,
+   "relief": 0.04,
+   "fine": 0.6
+  },
+  "line": {
+   "mottle": 0,
+   "over": 2,
+   "relief": 0,
+   "fine": 1
+  },
+  "plate": {
+   "mottle": 0.1,
+   "over": 2.4,
+   "relief": 0.1,
+   "fine": 0.8
+  },
+  "speck": {
+   "clear": [
+    0,
+    0
+   ]
+  }
+ },
+ "notes": [
+  "This is the right biceps of BodyParts3D, the man the whole body map shows, at rest and with the elbow a little bent. Its two bellies and the path of the tendon of its long head are his. It is a strong arm: the two heads together measure about 13.6 square centimeters across, between the averages of untrained men (10.8) and trained ones (18.4) (C34). Its ends were rebuilt from measurements, because in the scan the short head is a thin cord at the shoulder, the distal tendon is short and thick, and the bicipital aponeurosis is missing.",
+  "Rebuilt sizes: the short head is a strap 24 mm wide and 6 mm thick 2 cm below the bone, under an aponeurosis (a flat sheet of tendon) 117 mm long (C2). The distal tendon is 8 mm wide and 3 mm thick (C14). The bicipital aponeurosis is 50 mm long and up to 23 mm wide (C18). The tendon of the long head is 6.6 mm wide at the joint and about 6 by 4 mm in its groove (C10).",
+  "Beside the life size muscle stand four enlarged steps. The fascicle, a bundle of muscle fibers, is enlarged 190 times and is 1.2 mm wide in life. The muscle fiber is enlarged 2,300 times (0.087 mm wide), the myofibrils 38,000 times (0.001 mm each) and the sarcomere 58,000 times (0.0036 mm long). A small copy with a lighter spot and thin lines shows where each piece comes from.",
+  "The sarcomere is drawn ten times too thick for its length, so that you can look between the filaments.",
+  "Drawn by rule, not taken from one person: the fascicles on the bellies and on the cut face, the vessels in the epimysium, and everything in the four enlarged steps. Sizes and numbers follow measurements; the exact place of each fiber, vessel and nucleus does not.",
+  "Drawn thicker than in life, so that you can see them: the epimysium, the pale seams on the cut face (S2), the capillaries (C28), the membrane of the muscle fiber, the transverse tubules (C47) and titin.",
+  "Fewer than in life: the enlarged fascicle has 146 fibers, all cut to a short length, one striped rod in the fiber stands for 30 to 40 myofibrils (C34), a thick filament has 108 myosin heads instead of nearly 600 (C52), and the thin filaments have fewer beads.",
+  "The colors of muscle and tendon follow photographs of fresh muscle (S4, C2). From the single fiber down the colors are a code, because these parts are too small to show a color in life. Red and blue vessels and the yellow nerve are a code too.",
+  "At rest the sarcomere is 0.0036 mm long, as measured in the living biceps with the elbow nearly straight (C8). Most textbooks show it shorter. At work it is drawn at 0.0026 mm, where the thin filaments from both sides just meet; that was worked out from their length (C51). The filaments keep their length, and only their overlap grows. The last stop shows one sarcomere alone; the muscle beside it does not shorten. The heads at rest fade out there and the heads at work fade in, in place of the real movement.",
+  "Measured in people, but not in the biceps: the width of a fascicle (C24), the sleeves around fascicles (forearm, S2), the capillaries and the nuclei (thigh, C28, C38), the neuromuscular junction (leg, C40), the mitochondria (hamstrings, C49), the length of the filaments (forearm, C51) and the lines of the M line (shin, C60). The net of tubules follows a tracing in a thigh muscle (S6), the spindle an old textbook (S1).",
+  "Not measured in people: the width of the tubules (rats, C47), the number of myosin heads on a thick filament (a model of frog muscle, C52), its bare middle (rabbits and mice, S3) and the six threads of titin (frogs, C61).",
+  "Nerve and vessels run where textbooks and dissections put them (C4, C21, C23, S7, S8). Their widths are by eye. A second artery to the lower part of the muscle and a third to the top of the short head are left out.",
+  "Also left out: skin and fat, the muscles behind and beside the biceps, and the lower half of the forearm.",
+  "The descriptions were written from named sources, and a second reader compared most of them with those sources. Both are AI agents. No physician or teacher has looked at this page yet."
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "A Text-Book of Histology, Including Microscopic Technic (1904), page 175: muscle spindles",
+   "url": "https://archive.org/details/textbookofhistol00bh",
+   "licence": "Public domain in the United States (published 1904); the archive page states no licence; used for sizes, courses and colors only; no text or picture copied",
+   "credit": "Böhm, Davidoff, Huber, 1904",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S2",
+   "title": "Intramuscular connective tissue differences in spastic and control muscle: a mechanical and histological study (PLoS ONE, 2014)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4076209/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for sizes, courses and colors only; no text or picture copied",
+   "credit": "de Bruin M, Smeulders MJ, Kreulen M, Huijing PA, Jaspers RT",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S3",
+   "title": "The Axial Alignment of Titin on the Muscle Thick Filament Supports Its Role as a Molecular Ruler (Journal of Molecular Biology, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7427331/",
+   "licence": "CC BY 4.0 (as the article states); used for sizes, courses and colors only; no text or picture copied",
+   "credit": "Bennett P, Rees M, Gautel M",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S4",
+   "title": "Procedures for obtaining muscle physiology parameters during a gracilis free-functioning muscle transfer (Scientific Reports, 2022): the color of fresh muscle in Fig. 17",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9005531/",
+   "licence": "CC BY 4.0 (as the article states); used for sizes, courses and colors only; no text or picture copied",
+   "credit": "Persad LS, Ates F, Evertz LQ, Litchy WJ, Lieber RL, Kaufman KR, Shin AY",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S5",
+   "title": "Human skeletal muscle tissue 3, electron picture (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:Human_skeletal_muscle_tissue_3_-_TEM.jpg",
+   "licence": "Public domain, released by the author (Louisa Howard, Dartmouth), as the Commons page states; used for sizes, courses and colors only; no text or picture copied",
+   "credit": "Louisa Howard, Dartmouth Electron Microscope Facility, public domain",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S6",
+   "title": "Human skeletal muscle plasmalemma alters its structure to change its Ca2+-handling following heavy-load resistance exercise (Nature Communications, 2017): the net of tubules in Fig. 1",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5316829/",
+   "licence": "CC BY 4.0 (as the article states); used for sizes, courses and colors only; no text or picture copied",
+   "credit": "Cully TR, Murphy RM, Roberts L, Raastad T, Fassett RG, Coombes JS, Jayasinghe I, Launikonis BS",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S7",
+   "title": "Surgical outcomes following nerve transfers in upper brachial plexus injuries (Indian Journal of Plastic Surgery, 2009)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2845356/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 2.0; used for sizes, courses and colors only; no text or picture copied",
+   "credit": "Bhandari PS, Sadhotra LP, Bhargava P, Bath AS",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S8",
+   "title": "Cunningham's Manual of Practical Anatomy (1920), pages 99 to 107: the front of the arm",
+   "url": "https://archive.org/details/cunninghamsmanua01cunnrich",
+   "licence": "Public domain in the United States (published 1920); the archive page marks it as not in copyright; used for sizes, courses and colors only; no text or picture copied",
+   "credit": "Cunningham DJ, 1920",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C1",
+   "title": "SEER Training Modules: Structure of Skeletal Muscle",
+   "url": "https://training.seer.cancer.gov/anatomy/muscular/structure.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C2",
+   "title": "The anatomy of the short head of biceps: not a tendon (International Journal of Shoulder Surgery, 2009)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2878700/",
+   "licence": "Creative Commons Attribution 2.0 (CC BY 2.0)",
+   "credit": "James C. I. Crichton, Lennard Funk; doi 10.4103/0973-6042.63209",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C3",
+   "title": "Acute complete and partial distal biceps tendon ruptures: what have we learned? A review (EFORT Open Reviews, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8559565/",
+   "licence": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)",
+   "credit": "Pieter Caekebeke, Joris Duerinckx, Roger van Riet; doi 10.1302/2058-5241.6.200145",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C4",
+   "title": "Gray's Anatomy, 1918 edition, page 443: the biceps and its long tendon",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/443/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C6",
+   "title": "Anatomy, Shoulder and Upper Limb, Biceps Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519538/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Manpreet S. Tiwana, Matthew Charlick, Matthew A. Varacallo; StatPearls Publishing LLC, 2024",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C7",
+   "title": "The distal biceps tendon: footprint and relevant clinical anatomy (Journal of Hand Surgery, 2007), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17923307/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "George S. Athwal, Scott P. Steinmann, Damian M. Rispoli; doi 10.1016/j.jhsa.2007.05.027",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C8",
+   "title": "Serial sarcomere number is substantially decreased within the paretic biceps brachii in chronic hemiparetic stroke (bioRxiv preprint, 2020; later published in PNAS, 2021)",
+   "url": "https://www.biorxiv.org/content/10.1101/2020.03.12.989525v1.full",
+   "licence": "All rights reserved by the authors (bioRxiv lists no reuse licence); used for facts only, no text copied",
+   "credit": "Amy N. Adkins, Julius P. A. Dewald, Lindsay Garmirian, Christa M. Nelson, Wendy M. Murray; doi 10.1101/2020.03.12.989525",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C9",
+   "title": "Anatomy, Shoulder and Upper Limb, Musculocutaneous Nerve (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534199/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Sohil S. Desai, Tafline C. Arbor, Matthew A. Varacallo; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C10",
+   "title": "Anatomy of the biceps tendon: implications for restoring physiological length-tension relation during biceps tenodesis with interference screw fixation (Arthroscopy, 2012), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22925883/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "P. J. Denard, X. Dai, B. T. Hanypsiak, S. S. Burkhart; doi 10.1016/j.arthro.2012.04.143",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C11",
+   "title": "The structure and vascularization of the biceps brachii long head tendon (Annals of Anatomy, 1994), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8304595/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "I. Kolts, B. Tillmann, R. Lüllmann-Rauch; doi 10.1016/s0940-9602(11)80420-6",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C12",
+   "title": "Biceps Tendon Rupture (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513235/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Prashanth Anand, Ahmed Mabrouk, Ke-Vin Chang; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C13",
+   "title": "Gray's Anatomy, 1918 edition, page 376: vessels of muscle, tendons and aponeuroses",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/376/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C14",
+   "title": "High-resolution ultrasound in the assessment of the distal biceps brachii tendinous complex (Skeletal Radiology, 2019), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30187110/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "M. Blasi, J. De la Fuente, A. Pérez-Bellmunt, O. Zabalza, S. Martínez, O. Casasayas, M. Miguel-Pérez; doi 10.1007/s00256-018-3043-0",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C15",
+   "title": "Cadaveric study of insertional anatomy of distal biceps tendon and its relationship to the dynamic proximal radioulnar space (Journal of Hand Surgery, 2017), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28052833/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "D. N. Bhatia, V. Kandhari, B. DasGupta; doi 10.1016/j.jhsa.2016.11.004",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C16",
+   "title": "Anatomy of the distal biceps tendon: an in vivo 3-T magnetic resonance imaging study (Journal of Shoulder and Elbow Surgery, 2022), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34973425/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "A. B. Boyle, J. Uri Ke, A. Ragg, S. B. M. MacLean; doi 10.1016/j.jse.2021.11.015",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C17",
+   "title": "Gray's Anatomy, 1918 edition, page 444: the biceps at the elbow",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/444/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C18",
+   "title": "Bicipital aponeurosis. Anatomical study and clinical implications (Revista Brasileira de Ortopedia, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5771790/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Edie Benedito Caetano, Luiz Angelo Vieira, Tyago Araújo Almeida, Luis Andres Montero Gonzales, José Eduardo de Bona, Thais Mayor Simonatto; doi 10.1016/j.rboe.2017.11.014",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C19",
+   "title": "Anatomy, Shoulder and Upper Limb, Elbow Cubital Fossa (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459250/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Kanwal Naveen S. Bains, Sarah L. Lappin; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C20",
+   "title": "Neuroanatomy, Spinal Cord Myotatic Reflex (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551629/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Pradip R. Chauhan, Adekunle E. Omole; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C21",
+   "title": "Anatomical study of the musculocutaneous nerve branching pattern: application for selective neurectomy in the treatment of elbow flexors spasticity (Surgical and Radiologic Anatomy, 2015), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25193328/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "A. Cambon-Binder, C. Leclercq; doi 10.1007/s00276-014-1371-x",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C22",
+   "title": "Optimal axon counts for brachial plexus nerve transfers to restore elbow flexion (Plastic and Reconstructive Surgery, 2015), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25539320/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "J. J. Schreiber, D. J. Byun, M. M. Khair, L. Rosenblatt, S. K. Lee, S. W. Wolfe; doi 10.1097/prs.0000000000000795",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C23",
+   "title": "On the arterial supply in the human biceps brachii muscle (Okajimas Folia Anatomica Japonica, 1993), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8469520/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "T. Kanbayashi, T. Takafuji, Y. Sato; doi 10.2535/ofaj1936.69.6_289",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C24",
+   "title": "Three-dimensional structure of the human myosin thick filament: clinical implications (Global Cardiology Science and Practice, 2013)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3963759/",
+   "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+   "credit": "Hind A. AL-Khayat; doi 10.5339/gcsp.2013.36",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C25",
+   "title": "Gray's Anatomy, 1918 edition, page 373: the structure of voluntary muscle",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/373/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C26",
+   "title": "Muscle fiber number in biceps brachii in bodybuilders and control subjects (Journal of Applied Physiology, 1984), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6520032/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "J. D. MacDougall, D. G. Sale, S. E. Alway, J. R. Sutton; doi 10.1152/jappl.1984.57.5.1399",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C27",
+   "title": "Histology, Capillary (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546578/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Luke Godwin, Muhammad Ali Tariq, Jonathan S. Crane; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C28",
+   "title": "Fine structure of the human skeletal muscle capillary. A morphometric analysis (International Journal of Microcirculation, 1988), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3350624/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "A. Gidlöf, D. H. Lewis, F. Hammersen",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C29",
+   "title": "Just How Small Is \"Nano\"? (National Nanotechnology Initiative)",
+   "url": "https://www.nano.gov/about-nanotechnology/just-how-small-is-nano/",
+   "licence": "\"Pursuant to federal law, government-produced materials appearing on this site are not copyright protected.\" (nano.gov/copyrightinfo)",
+   "credit": "National Nanotechnology Coordination Office, United States",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C30",
+   "title": "Muscle fiber hypertrophy, hyperplasia, and capillary density in college men after resistance training (Journal of Applied Physiology, 1996), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8941522/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "G. E. McCall, W. C. Byrnes, A. Dickinson, P. M. Pattany, S. J. Fleck; doi 10.1152/jappl.1996.81.5.2004",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C31",
+   "title": "Muscle spindle function in healthy and diseased muscle (Skeletal Muscle, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7788844/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Stephan Kröger, Bridgette Watkins; doi 10.1186/s13395-020-00258-x",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C33",
+   "title": "Physiology, Deep Tendon Reflexes (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK562238/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Freddie Y. Rodriguez-Beato, Orlando De Jesus; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C34",
+   "title": "Long-Term Resistance Trained Human Muscles Have More Fibers, More Myofibrils, and Tighter Myofilament Packing Than Untrained (Medicine and Science in Sports and Exercise, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11419278/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Sumiaki Maeo, Thomas G. Balshaw, Benjamin März, Zhaoxia Zhou, Bill Haug, Neil R. W. Martin, Nicola Maffulli, Jonathan P. Folland; doi 10.1249/MSS.0000000000003495",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C35",
+   "title": "Physiology, Skeletal Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537139/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Christopher McCuller, Rishita Jessu, Avery L. Callahan; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C36",
+   "title": "Physiology, Skeletal Muscle Contraction (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559006/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Steven Pham, Yana Puckett; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C37",
+   "title": "MedlinePlus Genetics: What is a cell?",
+   "url": "https://medlineplus.gov/genetics/understanding/basics/cell/",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" Summaries on Genetics pages are listed as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C38",
+   "title": "Myonuclear content regulates cell size with similar scaling properties in mice and humans (Nature Communications, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7722898/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Kenth-Arne Hansson, Einar Eftestøl, Jo C. Bruusgaard, Inga Juvkam, Alyssa W. Cramer, Anders Malthe-Sørenssen, Douglas P. Millay, Kristian Gundersen; doi 10.1038/s41467-020-20057-8",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C39",
+   "title": "Physiology, Neuromuscular Junction (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470413/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Bassem Khalil, Komal Marwaha, Pradeep C. Bollu; StatPearls Publishing LLC, 2025",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C40",
+   "title": "Comparative anatomy of the mammalian neuromuscular junction (Journal of Anatomy, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7542190/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Ines Boehm, Abrar Alhindi, Ana S. Leite, Chandra Logie, Alyssa Gibbs, Thomas H. Gillingwater, Ross A. Jones and others; doi 10.1111/joa.13260",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C41",
+   "title": "Cellular and Molecular Anatomy of the Human Neuromuscular Junction (Cell Reports, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723673/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Ross A. Jones, Carl Harrison, Samantha L. Eaton, Maica Llavero Hurtado and others; doi 10.1016/j.celrep.2017.11.008",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C42",
+   "title": "Histology, Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537195/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Nicholas J. Campbell, Christopher V. Maani; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C43",
+   "title": "MedlinePlus Genetics: RYR1 gene",
+   "url": "https://medlineplus.gov/genetics/gene/ryr1/",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" Summaries on Genetics pages are listed as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C44",
+   "title": "Three-dimensional architecture of sarcoplasmic reticulum and T-system in human skeletal muscle (The Anatomical Record, 1987), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2443041/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "K. Hayashi, R. G. Miller, K. W. Brownell; doi 10.1002/ar.1092180308",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C45",
+   "title": "Physiology, Muscle Contraction (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537140/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Matthew C. Gash, Patricia F. Kandle, Ian V. Murray, Matthew A. Varacallo; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C46",
+   "title": "T-tubule biogenesis and triad formation in skeletal muscle and implication in human diseases (Skeletal Muscle, 2011)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156648/",
+   "licence": "Creative Commons Attribution 2.0 (CC BY 2.0)",
+   "credit": "Lama Al-Qusairi, Jocelyn Laporte; doi 10.1186/2044-5040-1-26",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C47",
+   "title": "Revealing T-Tubules in Striated Muscle with New Optical Super-Resolution Microscopy Techniques (European Journal of Translational Myology, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4748971/",
+   "licence": "Creative Commons Attribution-NonCommercial 3.0 (CC BY-NC 3.0)",
+   "credit": "Isuru D. Jayasinghe, Alexander H. Clowsley, Michelle Munro, Yufeng Hou, David J. Crossman, Christian Soeller; doi 10.4081/ejtm.2015.4747",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C48",
+   "title": "Mitochondria (Talking Glossary of Genomic and Genetic Terms)",
+   "url": "https://www.genome.gov/genetics-glossary/Mitochondria",
+   "licence": "Text on NHGRI websites is in the public domain unless otherwise indicated; \"Courtesy: National Human Genome Research Institute\" is asked for (genome.gov/about-nhgri/Policies-Guidance/Copyright)",
+   "credit": "Courtesy: National Human Genome Research Institute (genome.gov)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C49",
+   "title": "Quantitative 3D Mapping of the Human Skeletal Muscle Mitochondrial Network (Cell Reports, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6513570/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Amy E. Vincent, Kathryn White, Tracey Davey, Jonathan Philips, Doug M. Turnbull, Martin Picard and others; doi 10.1016/j.celrep.2019.01.010",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C50",
+   "title": "Ultra-high-resolution scanning electron microscopy of mitochondria and sarcoplasmic reticulum arrangement in human red, white, and intermediate muscle fibers (The Anatomical Record, 1997), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9185987/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "T. Ogata, Y. Yamasaki; doi 10.1002/(sici)1097-0185(199706)248:2<214::aid-ar8>3.0.co;2-s",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C51",
+   "title": "In vivo measurement of human wrist extensor muscle sarcomere length changes (Journal of Neurophysiology, 1994), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8201427/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "R. L. Lieber, G. J. Loren, J. Fridén; doi 10.1152/jn.1994.71.3.874",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C52",
+   "title": "Myosin Cross-Bridge Behaviour in Contracting Muscle: The T1 Curve of Huxley and Simmons (1971) Revisited (International Journal of Molecular Sciences, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6801930/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Carlo Knupp, John M. Squire; doi 10.3390/ijms20194892",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C53",
+   "title": "Distinct distributions of myosin motor conformations during contraction of slow and fast skeletal muscle (The Journal of Physiology, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13178522/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Cameron Hill, Michaeljohn Kalakoutis, Alice Arcidiacono, Yanhong Wang, Emma Smith, Elisabetta Brunello, Luca Fusi, Malcolm Irving; doi 10.1113/JP290232",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C54",
+   "title": "Postmortem Changes (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539741/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Rutwik Shedge, Muhammad Zubair; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C55",
+   "title": "Thin-filament length correlates with fiber type in human skeletal muscle (American Journal of Physiology, Cell Physiology, 2012), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22075691/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "D. S. Gokhin, N. E. Kim, S. A. Lewis, H. R. Hoenecke, D. D. D'Lima, V. M. Fowler; doi 10.1152/ajpcell.00299.2011",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C56",
+   "title": "The vertebrate muscle Z-disc: sarcomere anchor for structure and signalling (Journal of Muscle Research and Cell Motility, 2009)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2799012/",
+   "licence": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)",
+   "credit": "Pradeep K. Luther; doi 10.1007/s10974-009-9189-6",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C57",
+   "title": "MedlinePlus Genetics: TTN gene",
+   "url": "https://medlineplus.gov/genetics/gene/ttn/",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" Summaries on Genetics pages are listed as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C58",
+   "title": "Ultrastructural fiber typing in normal and diseased human muscle (Journal of the Neurological Sciences, 1975), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/124767/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "C. M. Payne, L. Z. Stern, R. G. Curless, L. K. Hannapel; doi 10.1016/0022-510x(75)90190-2",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C59",
+   "title": "The molecular basis for sarcomere organization in vertebrate skeletal muscle (Cell, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8054911/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Zhexin Wang, Michael Grange, Thorsten Wagner, Ay Lin Kho, Mathias Gautel, Stefan Raunser; doi 10.1016/j.cell.2021.02.047",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C60",
+   "title": "Z- and M-band appearance in different histochemically defined types of human skeletal muscle fibers (Journal of Histochemistry and Cytochemistry, 1982), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7054271/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "M. Sjöström, S. Kidman, K. H. Larsén, K. A. Angquist; doi 10.1177/30.1.7054271",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C61",
+   "title": "Titin activates myosin filaments in skeletal muscle by switching from an extensible spring to a mechanical rectifier (PNAS, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9992839/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Caterina Squarci, Pasquale Bianco, Massimo Reconditi, Irene Pertici, Marco Caremani, Marco Linari and others; doi 10.1073/pnas.2219346120",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C62",
+   "title": "Modifications of Titin Contribute to the Progression of Cardiomyopathy and Represent a Therapeutic Target for Treatment of Heart Failure (Journal of Clinical Medicine, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7564493/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Charles Tharp, Luisa Mestroni, Matthew Taylor; doi 10.3390/jcm9092770",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C63",
+   "title": "PEVK extension of human soleus muscle titin revealed by immunolabeling with the anti-titin antibody 9D10 (Journal of Structural Biology, 1998), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9724620/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "K. Trombitás, M. Greaser, G. French, H. Granzier; doi 10.1006/jsbi.1998.3984",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C64",
+   "title": "Anatomy, Shoulder and Upper Limb, Humerus (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534821/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Evan Mostafa, Onyebuchi Imonugo, Matthew A. Varacallo; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C65",
+   "title": "Anatomy, Shoulder and Upper Limb, Forearm Radius (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544512/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Michael M. Bair, Anoosh Zafar Gondal; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C66",
+   "title": "An allometric analysis of the number of muscle spindles in mammalian skeletal muscles (Journal of Anatomy, 2006), appendix; the human counts there are from Voss (1971)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2100235/",
+   "licence": "No open licence: \"© 2006 The Author Journal compilation © 2006 Anatomical Society of Great Britain and Ireland\"; used for facts only, no text copied",
+   "credit": "Robert W. Banks; doi 10.1111/j.1469-7580.2006.00558.x",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C67",
+   "title": "Anatomy, Thorax, Scapula (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538319/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Mohammed A. Miniato, Andrew Mudreac, Judith Borger; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C68",
+   "title": "A Systematic Review of the Optimal Management of Pediatric Distal Radius Displacement Fractures: Open Reduction and Internal Fixation Versus Cast Placement (Cureus, 2024); used only for which side the radius is on",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11390139/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Brandon Krumbach, Christopher R. Meretsky, Andreas Polychronis, Anthony T. Schiuma; doi 10.7759/cureus.66696",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "C69",
+   "title": "Nonuniform shortening in the biceps brachii during elbow flexion (Journal of Applied Physiology, 2002), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12015351/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "G. P. Pappas, D. S. Asakawa, S. L. Delp, F. E. Zajac, J. E. Drace; doi 10.1152/japplphysiol.00843.2001",
+   "accessed": "2026-12-27"
+  }
+ ],
+ "checked": "2026-12-29",
+ "groups": [
+  {
+   "id": "heads-at-work",
+   "name": "Myosin heads at work",
+   "appears": "at-work"
+  },
+  {
+   "id": "at-work",
+   "name": "At work",
+   "appears": "one-sarcomere",
+   "view": {
+    "azimuth": 37,
+    "elevation": 8,
+    "on": [
+     "z-discs",
+     "z-discs-lower",
+     "thick-filaments",
+     "myofibrils-copy"
+    ],
+    "names": [
+     "m-line",
+     "heads-work",
+     "thin-filaments",
+     "z-discs",
+     "thick-filaments",
+     "titin-upper"
+    ]
+   }
+  },
+  {
+   "id": "heads-at-rest",
+   "name": "Myosin heads at rest",
+   "appears": "one-sarcomere",
+   "clears": "at-work"
+  },
+  {
+   "id": "one-sarcomere",
+   "name": "One sarcomere",
+   "appears": true,
+   "view": {
+    "azimuth": 37,
+    "elevation": 8,
+    "on": [
+     "z-discs",
+     "z-discs-lower",
+     "thick-filaments",
+     "myofibrils-copy"
+    ],
+    "names": [
+     "m-line",
+     "thick-filaments",
+     "z-discs",
+     "thin-filaments",
+     "titin-upper",
+     "heads-rest"
+    ]
+   }
+  },
+  {
+   "id": "myofibrils",
+   "name": "Myofibrils",
+   "appears": true,
+   "clears": "one-sarcomere",
+   "view": {
+    "azimuth": 37,
+    "elevation": 14,
+    "on": [
+     "myofibrils",
+     "calcium-store",
+     "transverse-tubules",
+     "mitochondria",
+     "fiber-copy"
+    ],
+    "names": [
+     "myofibrils",
+     "calcium-store",
+     "transverse-tubules",
+     "mitochondria"
+    ]
+   }
+  },
+  {
+   "id": "one-fiber",
+   "name": "One muscle fiber",
+   "appears": true,
+   "clears": "myofibrils",
+   "view": {
+    "azimuth": 37,
+    "elevation": 16,
+    "on": [
+     "fiber",
+     "fiber-nuclei",
+     "motor-end-plate",
+     "fascicles-copy"
+    ],
+    "names": [
+     "fiber",
+     "fiber-nuclei",
+     "motor-end-plate"
+    ]
+   }
+  },
+  {
+   "id": "the-bundle-enlarged",
+   "name": "Fascicle, enlarged",
+   "appears": "one-bundle",
+   "clears": "one-fiber"
+  },
+  {
+   "id": "one-bundle",
+   "name": "One fascicle",
+   "view": {
+    "azimuth": 37,
+    "elevation": 26,
+    "on": [
+     "short-head",
+     "fascicles"
+    ],
+    "names": [
+     "fascicles",
+     "muscle-spindle",
+     "muscle-capillaries",
+     "short-head"
+    ]
+   }
+  },
+  {
+   "id": "the-two-heads",
+   "name": "The two heads",
+   "view": {
+    "azimuth": 12,
+    "elevation": 8,
+    "on": [
+     "long-head",
+     "short-head",
+     "short-head-upper",
+     "long-head-tendon",
+     "elbow-tendon",
+     "muscle-nerve",
+     "muscle-vessels"
+    ],
+    "names": [
+     "short-head-upper",
+     "long-head",
+     "muscle-nerve",
+     "muscle-vessels",
+     "elbow-tendon",
+     "side-sheet",
+     "long-head-tendon",
+     "short-head-sheet"
+    ]
+   }
+  },
+  {
+   "id": "around-it",
+   "name": "Bones around it"
+  }
+ ],
+ "systems": [
+  {
+   "id": "whole-muscle",
+   "name": "Whole muscle",
+   "detail": "life size"
+  },
+  {
+   "id": "bundle",
+   "name": "Fascicle",
+   "detail": "1.2 mm wide"
+  },
+  {
+   "id": "fiber",
+   "name": "Muscle fiber",
+   "detail": "0.09 mm wide"
+  },
+  {
+   "id": "myofibrils",
+   "name": "Myofibrils",
+   "detail": "0.001 mm wide each"
+  },
+  {
+   "id": "sarcomere",
+   "name": "Sarcomere",
+   "detail": "0.0036 mm long"
+  }
+ ],
+ "parts": [
+  {
+   "id": "long-head",
+   "name": "Long head of the biceps brachii",
+   "short": "Long head",
+   "group": "the-two-heads",
+   "status": "reconstruction",
+   "summary": "The outer of the two bellies, hanging from the tendon that arches over the ball of the humerus. Its grip on the radius, the forearm bone on the thumb side, suits it best for turning the palm up.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "The rim at the top of the shoulder socket, by way of its long tendon",
+     "source": "C6"
+    },
+    {
+     "label": "Ends at",
+     "value": "A bump on the radius, just above the short head's spot",
+     "source": "C7"
+    },
+    {
+     "label": "Joins short head",
+     "value": "The two can be split apart to within about 7.5 cm (3 in) of the elbow joint",
+     "source": "C4"
+    },
+    {
+     "label": "Bundle length",
+     "value": "About 14 cm (5.6 in) with the elbow nearly straight, in 4 healthy adults",
+     "source": "C8"
+    },
+    {
+     "label": "Nerve",
+     "value": "Musculocutaneous nerve",
+     "source": "C9"
+    }
+   ],
+   "sources": [
+    "C3",
+    "C4",
+    "C68"
+   ],
+   "label": true,
+   "systems": [
+    "whole-muscle"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": 0,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "short-head",
+   "name": "Short head of the biceps brachii",
+   "short": "Short head",
+   "group": "the-two-heads",
+   "status": "reconstruction",
+   "summary": "The inner belly, a fleshy strap. It starts at the hook on the front of the scapula, where its muscle fibers are fixed straight to the bone. Earlier descriptions gave it a tendon there.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the elbow, with better leverage than the long head",
+     "source": "C3"
+    },
+    {
+     "label": "Main elbow bender",
+     "value": "Not the biceps but the brachialis, the muscle lying behind it",
+     "source": "C9"
+    },
+    {
+     "label": "Size at the top",
+     "value": "About 24 mm wide and 6 mm thick (1 by 0.2 in), in 5 shoulders after death",
+     "source": "C2"
+    },
+    {
+     "label": "Ends at",
+     "value": "A bump on the radius, just below the long head's spot",
+     "source": "C7"
+    },
+    {
+     "label": "Close neighbor",
+     "value": "Near the bone its fibers cannot be told from those of the coracobrachialis",
+     "source": "C2"
+    }
+   ],
+   "sources": [
+    "C2",
+    "C3",
+    "C67"
+   ],
+   "note": "Cut in two here so that you can look inside; in life it is one piece. The pale seams between the fascicles are drawn three to seven times wider than they are. The 24 mm at its top were measured 2 cm below the tip of the bone, with the muscle pressed flat (C2). Nearer the bone it is drawn narrower, as wide as the tip it sits on.",
+   "label": true,
+   "systems": [
+    "whole-muscle"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "turn": [
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    15.0,
+    [
+     -0.18304,
+     -0.08778,
+     1.1075
+    ]
+   ]
+  },
+  {
+   "id": "elbow-tendon",
+   "name": "Distal tendon of the biceps brachii",
+   "also": [
+    "distal biceps tendon"
+   ],
+   "find": [
+    "tendon at the elbow"
+   ],
+   "short": "Distal tendon",
+   "group": "the-two-heads",
+   "status": "reconstruction",
+   "summary": "Both heads end here, in a thin sheet inside the lower third of the muscle and a tendon that grips the radius, the forearm bone on the thumb side. Palm down, the tendon lies wrapped around that bone; its pull rolls the palm up.",
+   "facts": [
+    {
+     "label": "Strongest at",
+     "value": "Turning the palm up: with the elbow bent, no muscle has more power for it",
+     "source": "C6"
+    },
+    {
+     "label": "Length",
+     "value": "9.2 cm (3.6 in) on average, in 11 elbows after death",
+     "source": "C15"
+    },
+    {
+     "label": "Width",
+     "value": "8.4 mm (0.33 in); the sheet inside the muscle is 40 mm (1.6 in) wide (50 elbows)",
+     "source": "C14"
+    },
+    {
+     "label": "Two strands",
+     "value": "Leave the belly apart in 91% of elbows, then mostly merge before the bone (MRI)",
+     "source": "C16"
+    },
+    {
+     "label": "If it tears",
+     "value": "Without repair, turning the palm up loses 40% of its strength, bending 30%",
+     "source": "C12"
+    }
+   ],
+   "sources": [
+    "C14",
+    "C69",
+    "C3",
+    "C68"
+   ],
+   "note": "Two lengths have been measured: 6.5 cm on scans of 106 living elbows (C16), 9.2 cm in 11 elbows after death (C15). Drawn here it is free of muscle for about 6.6 cm, which fits the shorter figure; above that it goes on as a sheet inside the muscle. In most people the two strands merge before they reach the bone (C16). Here they stay apart, so that you can follow each one: the one from the long head ends higher, the one from the short head lower. The sheet inside the muscle shows only where the two heads touch, so it looks narrower than it is.",
+   "label": true,
+   "systems": [
+    "whole-muscle"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "long-head-tendon",
+   "name": "Tendon of the long head",
+   "short": "Long head tendon",
+   "group": "the-two-heads",
+   "status": "reconstruction",
+   "summary": "Starts at the top edge of the shoulder socket, arches over the ball of the humerus inside the joint, then runs down a groove in that bone. It slides in the groove whenever the arm moves.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 10 cm (3.9 in) to the first muscle fibers, in 21 shoulders after death",
+     "source": "C10"
+    },
+    {
+     "label": "Diameter",
+     "value": "6.6 mm (0.26 in) at the edge of the joint, just over 5 mm farther down",
+     "source": "C10"
+    },
+    {
+     "label": "Sliding side",
+     "value": "Partly like cartilage, and much poorer in blood vessels than the rest of the tendon",
+     "source": "C11"
+    },
+    {
+     "label": "If it tears",
+     "value": "The muscle can bunch up into a ball at mid arm, known as a Popeye deformity",
+     "source": "C6"
+    },
+    {
+     "label": "After a tear",
+     "value": "As a rule the elbow and shoulder keep their strength in the long run",
+     "source": "C12"
+    }
+   ],
+   "sources": [
+    "C4",
+    "C6",
+    "C64"
+   ],
+   "note": "About 12 cm long here: its path over the bones is that of the man the body map shows.",
+   "label": true,
+   "systems": [
+    "whole-muscle"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "side-sheet",
+   "name": "Bicipital aponeurosis",
+   "also": [
+    "lacertus fibrosus"
+   ],
+   "group": "the-two-heads",
+   "status": "reconstruction",
+   "summary": "A thin fan that leaves the tendon at the elbow and spreads toward the inner side of the forearm, into the wrap around the muscles there. It covers the arm's main artery and the median nerve and helps steady the tendon.",
+   "facts": [
+    {
+     "label": "Also called",
+     "value": "Lacertus fibrosus",
+     "source": "C18"
+    },
+    {
+     "label": "Size",
+     "value": "4.5 to 6.2 cm long (1.8 to 2.4 in) and 0.5 to 2.6 cm wide, in 60 arms",
+     "source": "C18"
+    },
+    {
+     "label": "Comes from",
+     "value": "Mostly the short head's side; 2 of the 60 arms had no such sheet",
+     "source": "C18"
+    },
+    {
+     "label": "Old nickname",
+     "value": "The 'grace of God' tendon: it shielded the artery when blood was let there",
+     "source": "C19"
+    },
+    {
+     "label": "If tendon tears",
+     "value": "When this sheet tears as well, the muscle draws back up the arm",
+     "source": "C3"
+    }
+   ],
+   "sources": [
+    "C17",
+    "C18",
+    "C3",
+    "C14"
+   ],
+   "note": "Drawn by rule at a middling size, 5 cm long. It ends in threads here because the fascia of the forearm, into which it runs, is left out.",
+   "label": true,
+   "systems": [
+    "whole-muscle"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "muscle-sheath",
+   "name": "Epimysium",
+   "find": [
+    "sheath of the muscle"
+   ],
+   "group": "the-two-heads",
+   "status": "reconstruction",
+   "summary": "The outer wrap around the whole muscle, made of connective tissue. Alone, the soft fibers could not take the strain of their own pull; this wrap and the finer sleeves inside it hold and shield them.",
+   "facts": [
+    {
+     "label": "Sleeves within",
+     "value": "The perimysium around each bundle, the endomysium around each fiber",
+     "source": "C1"
+    },
+    {
+     "label": "Reaches inward",
+     "value": "Walls that branch off it run inward and sort the fibers into bundles",
+     "source": "C1"
+    },
+    {
+     "label": "Past the flesh",
+     "value": "It runs on and becomes the tendon, as a cord or a flat sheet",
+     "source": "C1"
+    },
+    {
+     "label": "At the shoulder",
+     "value": "Over the short head it merges straight into the membrane of the bone (5 shoulders)",
+     "source": "C2"
+    },
+    {
+     "label": "Next layer out",
+     "value": "Fascia, the wrapping that lies between one muscle and the next",
+     "source": "C1"
+    }
+   ],
+   "sources": [
+    "C1"
+   ],
+   "note": "The clear film around the muscle. Drawn 0.3 mm thick; we found no measurement for the biceps. Its fine vessels are drawn by rule. Above and below it thins out on the flesh here; in life it runs on, down into the tendon and up to the bone (C1, C2). It is left open at the back, where nerve and vessels go in.",
+   "label": true,
+   "systems": [
+    "whole-muscle"
+   ],
+   "explode": [
+    -0.01,
+    0.0,
+    0.0
+   ],
+   "turn": [
+    [
+     0.25952,
+     -0.0648,
+     0.96356
+    ],
+    -100,
+    [
+     -0.21494,
+     -0.07552,
+     1.125
+    ]
+   ],
+   "view": {
+    "azimuth": -30,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "myofibrils-copy",
+   "name": "Small copy of the myofibrils",
+   "group": "one-sarcomere",
+   "status": "schematic",
+   "summary": "Thousands of thin rods that fill the fiber and shorten when it pulls. Each is only about a hundredth as thick as a hair, and their light and dark bands give the muscle its stripes.",
+   "facts": [
+    {
+     "label": "In one fiber",
+     "value": "About 8,800 in untrained men's biceps, by estimate; the true figure is lower",
+     "source": "C34"
+    },
+    {
+     "label": "Length",
+     "value": "Each one is as long as the whole fiber",
+     "source": "C24"
+    },
+    {
+     "label": "Built of",
+     "value": "Short units called sarcomeres, about 40,000 in a row along the long head",
+     "source": "C8"
+    },
+    {
+     "label": "Stripes",
+     "value": "The dark bands hold the thick filaments; the light bands have only thin ones",
+     "source": "C42"
+    },
+    {
+     "label": "With training",
+     "value": "About 13,100 per fiber in men with years of lifting, by the same estimate",
+     "source": "C34"
+    }
+   ],
+   "sources": [
+    "C34",
+    "C29",
+    "C24"
+   ],
+   "note": "A small copy of the myofibrils, to show where the sarcomere beside it comes from. Its thin lines end where the upper Z disc stands at rest, so that you can see how far it moves.",
+   "label": false,
+   "systems": [
+    "whole-muscle"
+   ],
+   "rides": "short-head"
+  },
+  {
+   "id": "short-head-sheet",
+   "name": "Aponeurosis of the short head",
+   "find": [
+    "front sheet"
+   ],
+   "short": "Aponeurosis",
+   "group": "one-bundle",
+   "status": "reconstruction",
+   "summary": "A flat sheet of tendon down the front of the short head, where a cord might be expected. It starts from the same hook of bone as the muscle and, farther down, its strands sink into the flesh.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 11.7 cm (4.6 in) on average; 9.8 to 12.3 cm in 5 shoulders after death",
+     "source": "C2"
+    },
+    {
+     "label": "Thickness",
+     "value": "About a quarter of the head's depth near the bone; the rest is muscle",
+     "source": "C2"
+    },
+    {
+     "label": "Bare edge",
+     "value": "It leaves the inner edge of the muscle uncovered",
+     "source": "C2"
+    },
+    {
+     "label": "Such sheets",
+     "value": "Called aponeuroses: tendon spread out flat, with hardly any blood vessels in it",
+     "source": "C13"
+    }
+   ],
+   "sources": [
+    "C2"
+   ],
+   "label": true,
+   "systems": [
+    "whole-muscle"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.055
+   ],
+   "rides": "myofibrils-copy"
+  },
+  {
+   "id": "short-head-upper",
+   "name": "Short head of the biceps brachii",
+   "short": "Short head",
+   "pieceOf": "short-head",
+   "group": "one-bundle",
+   "status": "reconstruction",
+   "summary": "The inner belly, a fleshy strap. It starts at the hook on the front of the scapula, where its muscle fibers are fixed straight to the bone. Earlier descriptions gave it a tendon there.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the elbow, with better leverage than the long head",
+     "source": "C3"
+    },
+    {
+     "label": "Main elbow bender",
+     "value": "Not the biceps but the brachialis, the muscle lying behind it",
+     "source": "C9"
+    },
+    {
+     "label": "Size at the top",
+     "value": "About 24 mm wide and 6 mm thick (1 by 0.2 in), in 5 shoulders after death",
+     "source": "C2"
+    },
+    {
+     "label": "Ends at",
+     "value": "A bump on the radius, just below the long head's spot",
+     "source": "C7"
+    },
+    {
+     "label": "Close neighbor",
+     "value": "Near the bone its fibers cannot be told from those of the coracobrachialis",
+     "source": "C2"
+    }
+   ],
+   "sources": [
+    "C2",
+    "C3",
+    "C67"
+   ],
+   "note": "Cut in two here so that you can look inside; in life it is one piece. The pale seams between the fascicles are drawn three to seven times wider than they are. The 24 mm at its top were measured 2 cm below the tip of the bone, with the muscle pressed flat (C2). Nearer the bone it is drawn narrower, as wide as the tip it sits on.",
+   "label": true,
+   "systems": [
+    "whole-muscle"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.055
+   ],
+   "rides": "myofibrils-copy"
+  },
+  {
+   "id": "muscle-nerve",
+   "name": "Musculocutaneous nerve",
+   "find": [
+    "nerve of the muscle"
+   ],
+   "group": "the-two-heads",
+   "status": "reconstruction",
+   "summary": "The part of the musculocutaneous nerve that runs between the biceps and the muscle behind it, the brachialis. Its branches carry the signal to pull into both heads, and news of stretch back to the spinal cord.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Cervical nerves C5 to C7; the fibers for the biceps come from C5 and C6",
+     "source": "C9"
+    },
+    {
+     "label": "Branches",
+     "value": "One to five serve the biceps; the first leaves about 37% of the way down the arm",
+     "source": "C21"
+    },
+    {
+     "label": "Nerve fibers",
+     "value": "About 1,800 in the branch to the biceps, on average in 10 dissected specimens",
+     "source": "C22"
+    },
+    {
+     "label": "Goes on to",
+     "value": "The brachialis, then the skin on the outer side of the forearm",
+     "source": "C9"
+    },
+    {
+     "label": "Pinched higher up",
+     "value": "The biceps weakens and wastes, and the outer forearm loses feeling",
+     "source": "C9"
+    }
+   ],
+   "sources": [
+    "C9",
+    "C20"
+   ],
+   "note": "Its width is drawn by eye, and its yellow is a code: in a living arm it is pinkish. Above and below it is cut off here. In life it comes through the muscle beside the short head and runs on into the forearm.",
+   "label": true,
+   "unlined": true,
+   "systems": [
+    "whole-muscle"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": -180,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "muscle-vessels",
+   "name": "Brachial vessels and muscular branch",
+   "find": [
+    "artery and veins of the muscle"
+   ],
+   "short": "Brachial vessels",
+   "group": "the-two-heads",
+   "status": "reconstruction",
+   "summary": "A branch of the brachial artery, the arm's main artery, with veins beside it. It enters close to where the nerve gives off a branch and feeds both heads, all but their lower part.",
+   "facts": [
+    {
+     "label": "Lower part",
+     "value": "Fed by a second branch, which in about 6 of 10 arms serves other muscles too",
+     "source": "C23"
+    },
+    {
+     "label": "Top of short head",
+     "value": "Also fed, in 9 of 10 arms, by a branch of the axillary artery (50 arms)",
+     "source": "C23"
+    },
+    {
+     "label": "Veins",
+     "value": "In muscles, as a rule, at least one runs along with the artery",
+     "source": "C1"
+    },
+    {
+     "label": "Inside",
+     "value": "Arteries and veins stay in the walls between bundles; only capillaries run among fibers",
+     "source": "C13"
+    }
+   ],
+   "sources": [
+    "C23",
+    "C9",
+    "C1"
+   ],
+   "note": "Only the main artery of the muscle is drawn. The wide vessels are the brachial artery and its two veins, cut off at the armpit and the elbow; the artery follows the scan, the veins are laid beside it. All widths are by eye.",
+   "label": true,
+   "unlined": true,
+   "systems": [
+    "whole-muscle"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": -180,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "fascicles",
+   "name": "Muscle fascicles",
+   "find": [
+    "bundles of fibers"
+   ],
+   "short": "Fascicle",
+   "group": "the-bundle-enlarged",
+   "status": "schematic",
+   "summary": "Muscle fibers do not lie loose: they are packed in bundles, each in a sleeve of its own. Blood vessels and nerves reach them through the walls between the bundles. One bundle is enlarged here.",
+   "facts": [
+    {
+     "label": "Sleeve",
+     "value": "The perimysium, around each one",
+     "source": "C1"
+    },
+    {
+     "label": "Width",
+     "value": "1 to 2 mm (0.04 to 0.08 in), a general figure, not measured in the biceps",
+     "source": "C24"
+    },
+    {
+     "label": "Length",
+     "value": "About 14 cm (5.6 in) in the long head, with the elbow nearly straight",
+     "source": "C8"
+    },
+    {
+     "label": "Shape",
+     "value": "Angular rods lying side by side that lean toward each other near the tendon",
+     "source": "C25"
+    },
+    {
+     "label": "Not all is fiber",
+     "value": "About 13% of the biceps is connective and other tissue that cannot pull",
+     "source": "C26"
+    }
+   ],
+   "sources": [
+    "C1"
+   ],
+   "note": "Enlarged 190 times. In life this fascicle is 1.2 mm wide. The fascicles on the cut face are life size. One of them is lighter: that is the one enlarged.",
+   "label": true,
+   "systems": [
+    "bundle"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "muscle-spindle",
+   "name": "Muscle spindle",
+   "group": "the-bundle-enlarged",
+   "status": "schematic",
+   "summary": "A sensor that reports how far and how fast the muscle is being stretched. After a sudden stretch its nerve ending alerts the spinal cord, which at once makes the same muscle pull back, whether we want it or not.",
+   "facts": [
+    {
+     "label": "In one biceps",
+     "value": "320 by one count; such counts were made mostly in newborns, often in a single body",
+     "source": "C66"
+    },
+    {
+     "label": "Inside",
+     "value": "8 to 20 thin muscle fibers in a capsule filled with fluid",
+     "source": "C31"
+    },
+    {
+     "label": "Nerve ending",
+     "value": "In people it winds unevenly around the thin fibers; in cats and mice, in a neat spiral",
+     "source": "C31"
+    },
+    {
+     "label": "Reflex hammer",
+     "value": "A tap on the elbow tendon stretches the biceps, and the elbow bends by itself",
+     "source": "C33"
+    },
+    {
+     "label": "Without this sense",
+     "value": "People born without the sense of body position cannot balance with their eyes closed",
+     "source": "C31"
+    }
+   ],
+   "sources": [
+    "C31",
+    "C20"
+   ],
+   "note": "Enlarged 190 times. In life it is about 0.16 mm wide. Its capsule is opened to show the thin fibers, and its ends are cut off.",
+   "label": true,
+   "systems": [
+    "bundle"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "muscle-capillaries",
+   "name": "Capillaries",
+   "group": "the-bundle-enlarged",
+   "status": "schematic",
+   "summary": "The finest blood vessels, with an opening less than a tenth as wide as a hair. They run along the fibers and are joined by frequent rungs, like ladders. Oxygen and nutrients pass out through their thin walls.",
+   "facts": [
+    {
+     "label": "Around a fiber",
+     "value": "About 5 in the biceps; about 6 after 12 weeks of hard lifting (10 men)",
+     "source": "C30"
+    },
+    {
+     "label": "Opening",
+     "value": "About 5 by 4 thousandths of a millimeter, in thigh muscle",
+     "source": "C28"
+    },
+    {
+     "label": "Wall",
+     "value": "A single layer of flat cells",
+     "source": "C27"
+    },
+    {
+     "label": "Lets through",
+     "value": "Water and tiny molecules slip through; bigger ones often need a carrier",
+     "source": "C27"
+    },
+    {
+     "label": "Takes away",
+     "value": "Waste from the tissue, such as carbon dioxide",
+     "source": "C27"
+    }
+   ],
+   "sources": [
+    "C13",
+    "C27",
+    "C28",
+    "C29"
+   ],
+   "note": "Enlarged 190 times. Drawn about twice as thick as they are. Red fading into blue is a code for the way the blood runs.",
+   "label": true,
+   "systems": [
+    "bundle"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "fiber",
+   "name": "Muscle fiber",
+   "also": [
+    "muscle cell"
+   ],
+   "group": "one-fiber",
+   "status": "schematic",
+   "summary": "A single muscle cell: a tube about as thick as a hair that can be many centimeters long. Its membrane carries the signal to pull; inside, it is packed with rods that do the work.",
+   "facts": [
+    {
+     "label": "In one biceps",
+     "value": "Very roughly 200,000 in untrained men, an estimate that runs high",
+     "source": "C34"
+    },
+    {
+     "label": "Width",
+     "value": "About 0.09 mm, worked out from the area of fibers from 13 untrained men",
+     "source": "C34"
+    },
+    {
+     "label": "Membrane",
+     "value": "The sarcolemma; its outer coat, made of sugars, merges with the strands of the tendon",
+     "source": "C35"
+    },
+    {
+     "label": "Slow and fast",
+     "value": "Slow fibers tire late and suit posture; fast ones suit sprints and lifting",
+     "source": "C35"
+    },
+    {
+     "label": "With training",
+     "value": "Years of lifting go with thicker fibers; whether lifting also adds new ones is disputed",
+     "source": "C34"
+    }
+   ],
+   "sources": [
+    "C34",
+    "C29",
+    "C35",
+    "C36"
+   ],
+   "note": "Enlarged 2,300 times. In life it is 0.087 mm wide. Its membrane is drawn far thicker than it is. Each striped rod stands for 30 to 40 myofibrils. The colors are a code.",
+   "label": true,
+   "systems": [
+    "fiber"
+   ]
+  },
+  {
+   "id": "fiber-nuclei",
+   "name": "Nuclei of the muscle fiber",
+   "short": "Nuclei",
+   "group": "one-fiber",
+   "status": "schematic",
+   "summary": "Control centers of the cell, which hold its DNA. No cell in the body is bigger than a muscle fiber, and one nucleus is thought to be too few for so much space, so each fiber has a great many, just under its membrane.",
+   "facts": [
+    {
+     "label": "How many",
+     "value": "About 154 per millimeter of fiber, in the thighs of 7 young men",
+     "source": "C38"
+    },
+    {
+     "label": "In a long fiber",
+     "value": "One of 42 cm (17 in) in the sartorius of the thigh may have over 40,000",
+     "source": "C38"
+    },
+    {
+     "label": "Each one serves",
+     "value": "On average a piece of fiber the size of a cube 0.025 mm wide (thigh)",
+     "source": "C38"
+    },
+    {
+     "label": "A rare trait",
+     "value": "Few kinds of cells in the body hold many nuclei in one shared space",
+     "source": "C38"
+    }
+   ],
+   "sources": [
+    "C37",
+    "C38",
+    "C35"
+   ],
+   "note": "Enlarged 2,300 times. The violet is a code. The membrane is turned down so that you can see them.",
+   "label": true,
+   "systems": [
+    "fiber"
+   ]
+  },
+  {
+   "id": "motor-end-plate",
+   "name": "Neuromuscular junction",
+   "also": [
+    "motor end plate"
+   ],
+   "group": "one-fiber",
+   "status": "schematic",
+   "summary": "Where a nerve fiber meets the muscle fiber. When a signal arrives, the nerve lets out a messenger, acetylcholine. The patches on the muscle side catch it and start a new signal, and the fiber pulls.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 0.036 mm across, on average, in muscles from 21 lower legs",
+     "source": "C40"
+    },
+    {
+     "label": "Shape",
+     "value": "About four coin-like patches in people; in a mouse more like a pretzel",
+     "source": "C40"
+    },
+    {
+     "label": "Gap",
+     "value": "Nerve and muscle stay about 50 millionths of a millimeter apart",
+     "source": "C39"
+    },
+    {
+     "label": "With age",
+     "value": "No wear seen in the legs of 20 people aged 34 to 92; in mice it breaks down with age",
+     "source": "C41"
+    },
+    {
+     "label": "Botulinum toxin",
+     "value": "Stops the nerve from letting out the messenger, so the muscle goes limp",
+     "source": "C36"
+    }
+   ],
+   "sources": [
+    "C36",
+    "C39"
+   ],
+   "note": "Enlarged 2,300 times. Size and shape are those measured in muscles of the leg.",
+   "label": true,
+   "systems": [
+    "fiber"
+   ]
+  },
+  {
+   "id": "myofibrils",
+   "name": "Myofibrils",
+   "group": "myofibrils",
+   "status": "schematic",
+   "summary": "Thousands of thin rods that fill the fiber and shorten when it pulls. Each is only about a hundredth as thick as a hair, and their light and dark bands give the muscle its stripes.",
+   "facts": [
+    {
+     "label": "In one fiber",
+     "value": "About 8,800 in untrained men's biceps, by estimate; the true figure is lower",
+     "source": "C34"
+    },
+    {
+     "label": "Length",
+     "value": "Each one is as long as the whole fiber",
+     "source": "C24"
+    },
+    {
+     "label": "Built of",
+     "value": "Short units called sarcomeres, about 40,000 in a row along the long head",
+     "source": "C8"
+    },
+    {
+     "label": "Stripes",
+     "value": "The dark bands hold the thick filaments; the light bands have only thin ones",
+     "source": "C42"
+    },
+    {
+     "label": "With training",
+     "value": "About 13,100 per fiber in men with years of lifting, by the same estimate",
+     "source": "C34"
+    }
+   ],
+   "sources": [
+    "C34",
+    "C29",
+    "C24"
+   ],
+   "note": "Enlarged 38,000 times. Seven of the thousands in a fiber, two sarcomeres tall. The colors are a code; the pattern follows an electron picture (S5).",
+   "label": true,
+   "systems": [
+    "myofibrils"
+   ]
+  },
+  {
+   "id": "calcium-store",
+   "name": "Sarcoplasmic reticulum",
+   "find": [
+    "calcium store"
+   ],
+   "group": "myofibrils",
+   "status": "schematic",
+   "summary": "A lacy sleeve of flat sacs and tubes around every myofibril, where calcium is kept. A signal opens its gates, calcium pours out and the filaments start to pull. Pumps draw it back in, and the muscle lets go.",
+   "facts": [
+    {
+     "label": "Calcium outside it",
+     "value": "Rises about tenfold in the cell fluid when the gates open",
+     "source": "C35"
+    },
+    {
+     "label": "Speed",
+     "value": "Calcium stays out for only a fraction of a second before it is pumped back",
+     "source": "C45"
+    },
+    {
+     "label": "Shape",
+     "value": "Flat sacs at the edges of the dark band, a collar with holes over its middle",
+     "source": "C44"
+    },
+    {
+     "label": "Faulty gates",
+     "value": "With some gene changes, certain anesthetics can cause rigid muscles and high fever",
+     "source": "C43"
+    }
+   ],
+   "sources": [
+    "C43",
+    "C44",
+    "C45",
+    "C35"
+   ],
+   "note": "Enlarged 38,000 times. Taken off one myofibril in front and slipped halfway down another. Green is a code.",
+   "label": true,
+   "systems": [
+    "myofibrils"
+   ]
+  },
+  {
+   "id": "transverse-tubules",
+   "name": "Transverse tubules",
+   "also": [
+    "T tubules"
+   ],
+   "group": "myofibrils",
+   "status": "schematic",
+   "summary": "Here the fiber's outer membrane dips inward and runs straight across it as fine nets of tubes. They carry the signal from the surface into the depth, so that calcium is let out everywhere at the same moment.",
+   "facts": [
+    {
+     "label": "Also called",
+     "value": "T tubules",
+     "source": "C36"
+    },
+    {
+     "label": "Place",
+     "value": "At both edges of each dark band, so every sarcomere has two nets",
+     "source": "C47"
+    },
+    {
+     "label": "In people",
+     "value": "The nets lie at those same edges, joined here and there by a lengthwise tube",
+     "source": "C44"
+    },
+    {
+     "label": "Width",
+     "value": "In rats, flattened: about 38 by 132 millionths of a millimeter (estimate)",
+     "source": "C47"
+    },
+    {
+     "label": "If misshapen",
+     "value": "Seen in some forms of centronuclear myopathy, a disease that weakens muscles",
+     "source": "C46"
+    }
+   ],
+   "sources": [
+    "C36",
+    "C44",
+    "C46"
+   ],
+   "note": "Enlarged 38,000 times. Drawn a little more than twice as thick as measured. They have the color of the membrane because they are part of it.",
+   "label": true,
+   "systems": [
+    "myofibrils"
+   ]
+  },
+  {
+   "id": "mitochondria",
+   "name": "Mitochondria",
+   "group": "myofibrils",
+   "status": "schematic",
+   "summary": "Small power plants between the myofibrils. They make most of the cell's fuel, ATP. The filaments need it for every pull, and the pumps that put calcium back need it so that the muscle can relax.",
+   "facts": [
+    {
+     "label": "Place",
+     "value": "In pairs beside the Z discs, between the myofibrils",
+     "source": "C49"
+    },
+    {
+     "label": "Share of fiber",
+     "value": "About 2.6% of its volume, in hamstring samples from 8 healthy adults",
+     "source": "C49"
+    },
+    {
+     "label": "Red and white",
+     "value": "Long and thin in white fibers, short and stubby in red ones",
+     "source": "C50"
+    },
+    {
+     "label": "Lengthwise",
+     "value": "Only about 3% span a whole sarcomere; in mice about 19% do",
+     "source": "C49"
+    },
+    {
+     "label": "Own genes",
+     "value": "They carry small chromosomes of their own, as a rule inherited only from the mother",
+     "source": "C48"
+    }
+   ],
+   "sources": [
+    "C48",
+    "C36",
+    "C35"
+   ],
+   "note": "Enlarged 38,000 times. Rust is a code. In life they branch more.",
+   "label": true,
+   "systems": [
+    "myofibrils"
+   ]
+  },
+  {
+   "id": "thick-filaments",
+   "name": "Thick filaments",
+   "also": [
+    "myosin filaments"
+   ],
+   "group": "one-sarcomere",
+   "status": "schematic",
+   "summary": "Ropes of myosin with rows of small heads. The heads grip the thin filaments, swing, let go and grip again, hauling them toward the middle. The thick filament itself keeps its length.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "1.66 thousandths of a millimeter (forearm muscle); 600 in a row make 1 mm",
+     "source": "C51"
+    },
+    {
+     "label": "Heads",
+     "value": "Nearly 600, or 294 on each half (figure from a model of frog muscle)",
+     "source": "C52"
+    },
+    {
+     "label": "At work at once",
+     "value": "In a pull about 10% of heads hold on in slow muscle, 25% in fast (rats, mice)",
+     "source": "C53"
+    },
+    {
+     "label": "After death",
+     "value": "Without fuel the heads cannot let go; the body is fully stiff by about 12 hours",
+     "source": "C54"
+    },
+    {
+     "label": "Around each one",
+     "value": "Six thin filaments",
+     "source": "C24"
+    }
+   ],
+   "sources": [
+    "C24"
+   ],
+   "note": "Enlarged 58,000 times along the filaments and 580,000 times across, so everything looks ten times too thick for its length.",
+   "label": true,
+   "systems": [
+    "sarcomere"
+   ]
+  },
+  {
+   "id": "thin-filaments",
+   "name": "Thin filaments",
+   "also": [
+    "actin filaments"
+   ],
+   "group": "at-work",
+   "status": "schematic",
+   "summary": "Two twisted strands of actin with a guard on top, so thin that it takes 10,000 side by side to match the thickness of a sheet of paper. When calcium arrives, the guard moves aside and the myosin heads can grip.",
+   "facts": [
+    {
+     "label": "The guard",
+     "value": "Tropomyosin covers the gripping spots; troponin takes up calcium and shifts it",
+     "source": "C36"
+    },
+    {
+     "label": "In a pull",
+     "value": "Slides in between the thick filaments and keeps its length",
+     "source": "C24"
+    },
+    {
+     "label": "Length",
+     "value": "1.30 thousandths of a millimeter, in a human forearm muscle",
+     "source": "C51"
+    },
+    {
+     "label": "Not all alike",
+     "value": "1.19 to 1.37 in samples of shoulder and chest muscle, so lengths do vary",
+     "source": "C55"
+    },
+    {
+     "label": "Fixed at",
+     "value": "One end is tied into the Z disc; the rest reaches in among the thick filaments",
+     "source": "C56"
+    }
+   ],
+   "sources": [
+    "C45",
+    "C24",
+    "C29"
+   ],
+   "note": "Enlarged 58,000 times along the filaments and 580,000 times across, so everything looks ten times too thick for its length. They have fewer beads and turns than in life.",
+   "label": true,
+   "systems": [
+    "sarcomere"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.02827
+   ]
+  },
+  {
+   "id": "z-discs",
+   "name": "Z discs",
+   "also": [
+    "Z lines"
+   ],
+   "short": "Z disc",
+   "group": "at-work",
+   "status": "schematic",
+   "summary": "The end walls of a sarcomere, the basic unit that shortens. Thin filaments from both sides are tied into this net. When the muscle pulls, the two discs draw closer together, and each passes the force on to the next unit.",
+   "facts": [
+    {
+     "label": "Apart at rest",
+     "value": "3.6 thousandths of a millimeter in the living biceps, arm nearly straight",
+     "source": "C8"
+    },
+    {
+     "label": "In one millimeter",
+     "value": "About 280 sarcomeres in a row, at that length",
+     "source": "C8"
+    },
+    {
+     "label": "Thickness",
+     "value": "In people 95 millionths of a millimeter in slow fibers, about 70 in fast ones",
+     "source": "C58"
+    },
+    {
+     "label": "Tied by",
+     "value": "Short rods of a protein, alpha-actinin",
+     "source": "C56"
+    },
+    {
+     "label": "Seen end on",
+     "value": "The net looks like small squares or a basket weave",
+     "source": "C56"
+    }
+   ],
+   "sources": [
+    "C56",
+    "C24",
+    "C57"
+   ],
+   "note": "Enlarged 58,000 times along the filaments and 580,000 times across, so everything looks ten times too thick for its length. Ivory is a code. On the myofibrils the same discs are the dark lines in the light bands.",
+   "label": true,
+   "systems": [
+    "sarcomere"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.02827
+   ]
+  },
+  {
+   "id": "m-line",
+   "name": "M line",
+   "group": "one-sarcomere",
+   "status": "schematic",
+   "summary": "Fine cross links at the very middle of the sarcomere. They hold the thick filaments side by side and even out the strain when the heads pull harder on one half than on the other.",
+   "facts": [
+    {
+     "label": "Width",
+     "value": "89 millionths of a millimeter in slow fibers, 79 or 60 in the two fast kinds",
+     "source": "C58"
+    },
+    {
+     "label": "Pattern",
+     "value": "Five fine lines in slow fibers; in fast ones the outer two are faint (shin)",
+     "source": "C60"
+    },
+    {
+     "label": "No heads here",
+     "value": "The middle of a thick filament is bare, so nothing grips at this point",
+     "source": "C24"
+    },
+    {
+     "label": "Titin ends here",
+     "value": "The springy thread that starts at the Z disc is fixed at this line",
+     "source": "C59"
+    }
+   ],
+   "sources": [
+    "C59"
+   ],
+   "note": "Enlarged 58,000 times along the filaments and 580,000 times across, so everything looks ten times too thick for its length. Violet is a code.",
+   "label": true,
+   "systems": [
+    "sarcomere"
+   ]
+  },
+  {
+   "id": "titin-upper",
+   "name": "Titin",
+   "short": "Titin",
+   "group": "at-work",
+   "status": "schematic",
+   "summary": "A springy thread from the Z disc along the thick filament to the M line. It steadies the sarcomere and lets a resting muscle stretch and spring back. No larger protein is known.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About a thousandth of a millimeter, but elastic; one spans half a sarcomere",
+     "source": "C56"
+    },
+    {
+     "label": "Building blocks",
+     "value": "27,000 to 33,000 amino acids strung together",
+     "source": "C62"
+    },
+    {
+     "label": "Number",
+     "value": "Six to each half of a thick filament",
+     "source": "C61"
+    },
+    {
+     "label": "Stretch",
+     "value": "In calf muscle one springy part grew more than fivefold when drawn out",
+     "source": "C63"
+    },
+    {
+     "label": "If faulty",
+     "value": "Changes in its gene can weaken the muscles or the heart",
+     "source": "C57"
+    }
+   ],
+   "sources": [
+    "C57",
+    "C61",
+    "C62"
+   ],
+   "note": "Enlarged 58,000 times along the filaments and 580,000 times across, so everything looks ten times too thick for its length. Drawn thicker than it is. The filament in the middle has all six threads on each half, the others have one.",
+   "label": true,
+   "systems": [
+    "sarcomere"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "squeeze": [
+    [
+     0,
+     0,
+     1
+    ],
+    0.4669,
+    [
+     -0.013,
+     0.041,
+     1.20794
+    ]
+   ]
+  },
+  {
+   "id": "heads-rest",
+   "name": "Myosin heads, at rest",
+   "short": "Myosin heads",
+   "group": "heads-at-rest",
+   "status": "schematic",
+   "summary": "The gripping arms of the thick filaments. In a resting muscle most of them lie folded back along their own filament, out of reach of the thin ones, and the muscle uses little energy.",
+   "facts": [
+    {
+     "label": "At rest",
+     "value": "Folded back in a spiral pattern on the thick filament (rats and mice)",
+     "source": "C53"
+    },
+    {
+     "label": "Number",
+     "value": "Nearly 600 on each filament (figure from a model of frog muscle)",
+     "source": "C52"
+    }
+   ],
+   "sources": [
+    "C53"
+   ],
+   "note": "Enlarged 58,000 times along the filaments and 580,000 times across, so everything looks ten times too thick for its length. The small heads that stand out from the thick filaments. At rest, as here, they lie back along their filament and hold on to nothing. Only 108 of the nearly 600 are drawn.",
+   "label": true,
+   "systems": [
+    "sarcomere"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "heads-work",
+   "name": "Myosin heads, at work",
+   "short": "Myosin heads",
+   "group": "heads-at-work",
+   "status": "schematic",
+   "summary": "The same heads in a pull. They reach across to the thin filaments, grip, swing, let go and grip again, and so haul the thin filaments toward the middle.",
+   "facts": [
+    {
+     "label": "At work at once",
+     "value": "In a pull about 10% of heads hold on in slow muscle, 25% in fast (rats, mice)",
+     "source": "C53"
+    },
+    {
+     "label": "Held back",
+     "value": "Even in a full pull 70% stay folded away in slow muscle, 30% in fast (rats, mice)",
+     "source": "C53"
+    },
+    {
+     "label": "After death",
+     "value": "Without fuel the heads cannot let go; the body is fully stiff by about 12 hours",
+     "source": "C54"
+    }
+   ],
+   "sources": [
+    "C24",
+    "C53"
+   ],
+   "note": "Enlarged 58,000 times along the filaments and 580,000 times across, so everything looks ten times too thick for its length. The same heads in a pull: they reach across and hold on to the thin filaments. On the page they fade in where the resting ones fade out; in life each head swings over. Only 108 of the nearly 600 are drawn, and all of them hold on; in a real pull only some do at a time.",
+   "label": true,
+   "systems": [
+    "whole-muscle"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "short-head-foot",
+   "name": "Short head of the biceps brachii",
+   "short": "Short head",
+   "pieceOf": "short-head",
+   "group": "the-two-heads",
+   "status": "reconstruction",
+   "summary": "The inner belly, a fleshy strap. It starts at the hook on the front of the scapula, where its muscle fibers are fixed straight to the bone. Earlier descriptions gave it a tendon there.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the elbow, with better leverage than the long head",
+     "source": "C3"
+    },
+    {
+     "label": "Main elbow bender",
+     "value": "Not the biceps but the brachialis, the muscle lying behind it",
+     "source": "C9"
+    },
+    {
+     "label": "Size at the top",
+     "value": "About 24 mm wide and 6 mm thick (1 by 0.2 in), in 5 shoulders after death",
+     "source": "C2"
+    },
+    {
+     "label": "Ends at",
+     "value": "A bump on the radius, just below the long head's spot",
+     "source": "C7"
+    },
+    {
+     "label": "Close neighbor",
+     "value": "Near the bone its fibers cannot be told from those of the coracobrachialis",
+     "source": "C2"
+    }
+   ],
+   "sources": [
+    "C2",
+    "C3",
+    "C67"
+   ],
+   "note": "Cut in two here so that you can look inside; in life it is one piece. The pale seams between the fascicles are drawn three to seven times wider than they are. The 24 mm at its top were measured 2 cm below the tip of the bone, with the muscle pressed flat (C2). Nearer the bone it is drawn narrower, as wide as the tip it sits on.",
+   "label": false,
+   "systems": [
+    "whole-muscle"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "muscle-sheath-inner",
+   "name": "Epimysium",
+   "find": [
+    "sheath of the muscle"
+   ],
+   "pieceOf": "muscle-sheath",
+   "group": "the-two-heads",
+   "status": "reconstruction",
+   "summary": "The outer wrap around the whole muscle, made of connective tissue. Alone, the soft fibers could not take the strain of their own pull; this wrap and the finer sleeves inside it hold and shield them.",
+   "facts": [
+    {
+     "label": "Sleeves within",
+     "value": "The perimysium around each bundle, the endomysium around each fiber",
+     "source": "C1"
+    },
+    {
+     "label": "Reaches inward",
+     "value": "Walls that branch off it run inward and sort the fibers into bundles",
+     "source": "C1"
+    },
+    {
+     "label": "Past the flesh",
+     "value": "It runs on and becomes the tendon, as a cord or a flat sheet",
+     "source": "C1"
+    },
+    {
+     "label": "At the shoulder",
+     "value": "Over the short head it merges straight into the membrane of the bone (5 shoulders)",
+     "source": "C2"
+    },
+    {
+     "label": "Next layer out",
+     "value": "Fascia, the wrapping that lies between one muscle and the next",
+     "source": "C1"
+    }
+   ],
+   "sources": [
+    "C1"
+   ],
+   "note": "The clear film around the muscle. Drawn 0.3 mm thick; we found no measurement for the biceps. Its fine vessels are drawn by rule. Above and below it thins out on the flesh here; in life it runs on, down into the tendon and up to the bone (C1, C2). It is left open at the back, where nerve and vessels go in.",
+   "label": false,
+   "systems": [
+    "whole-muscle"
+   ],
+   "explode": [
+    0.006,
+    0.0,
+    0.0
+   ],
+   "turn": [
+    [
+     0.13352,
+     -0.01023,
+     0.99099
+    ],
+    100,
+    [
+     -0.17942,
+     -0.08053,
+     1.125
+    ]
+   ],
+   "rides": "myofibrils-copy"
+  },
+  {
+   "id": "arm-bones",
+   "name": "Humerus, scapula, radius and ulna",
+   "find": [
+    "bones of the arm"
+   ],
+   "group": "around-it",
+   "status": "reconstruction",
+   "summary": "The scapula, the humerus, the radius (the forearm bone on the thumb side) and the ulna. The biceps hangs from the scapula and pulls on the radius. As a rule it has no hold on the humerus.",
+   "facts": [
+    {
+     "label": "Hangs from",
+     "value": "A bump above the shoulder socket (long head) and the hook in front (short head)",
+     "source": "C67"
+    },
+    {
+     "label": "Pulls on",
+     "value": "A bump on the radius, just below the elbow",
+     "source": "C65"
+    },
+    {
+     "label": "Humerus",
+     "value": "Has a groove near its top that the tendon of the long head runs through",
+     "source": "C64"
+    },
+    {
+     "label": "Palm down",
+     "value": "The lower end of the radius crosses over the ulna; palm up, the two uncross",
+     "source": "C65"
+    },
+    {
+     "label": "Bending",
+     "value": "A ring of ligament ties radius and ulna together, so both swing at the elbow",
+     "source": "C65"
+    }
+   ],
+   "sources": [
+    "C67",
+    "C65",
+    "C64",
+    "C68"
+   ],
+   "note": "Shown only in part: the outer third of the scapula, the humerus, and the upper halves of the radius and the ulna. They stand around as thin glass, and as bone when you choose Whole muscle.",
+   "ghost": true,
+   "systems": [
+    "whole-muscle"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "fascicles-copy",
+   "name": "Small copy of the fascicle",
+   "group": "one-fiber",
+   "status": "schematic",
+   "summary": "Muscle fibers do not lie loose: they are packed in bundles, each in a sleeve of its own. Blood vessels and nerves reach them through the walls between the bundles. One bundle is enlarged here.",
+   "facts": [
+    {
+     "label": "Sleeve",
+     "value": "The perimysium, around each one",
+     "source": "C1"
+    },
+    {
+     "label": "Width",
+     "value": "1 to 2 mm (0.04 to 0.08 in), a general figure, not measured in the biceps",
+     "source": "C24"
+    },
+    {
+     "label": "Length",
+     "value": "About 14 cm (5.6 in) in the long head, with the elbow nearly straight",
+     "source": "C8"
+    },
+    {
+     "label": "Shape",
+     "value": "Angular rods lying side by side that lean toward each other near the tendon",
+     "source": "C25"
+    },
+    {
+     "label": "Not all is fiber",
+     "value": "About 13% of the biceps is connective and other tissue that cannot pull",
+     "source": "C26"
+    }
+   ],
+   "sources": [
+    "C1"
+   ],
+   "note": "A small copy of the fascicle, to show where the fiber beside it comes from.",
+   "label": false,
+   "systems": [
+    "fiber"
+   ]
+  },
+  {
+   "id": "fiber-copy",
+   "name": "Small copy of the muscle fiber",
+   "group": "myofibrils",
+   "status": "schematic",
+   "summary": "A single muscle cell: a tube about as thick as a hair that can be many centimeters long. Its membrane carries the signal to pull; inside, it is packed with rods that do the work.",
+   "facts": [
+    {
+     "label": "In one biceps",
+     "value": "Very roughly 200,000 in untrained men, an estimate that runs high",
+     "source": "C34"
+    },
+    {
+     "label": "Width",
+     "value": "About 0.09 mm, worked out from the area of fibers from 13 untrained men",
+     "source": "C34"
+    },
+    {
+     "label": "Membrane",
+     "value": "The sarcolemma; its outer coat, made of sugars, merges with the strands of the tendon",
+     "source": "C35"
+    },
+    {
+     "label": "Slow and fast",
+     "value": "Slow fibers tire late and suit posture; fast ones suit sprints and lifting",
+     "source": "C35"
+    },
+    {
+     "label": "With training",
+     "value": "Years of lifting go with thicker fibers; whether lifting also adds new ones is disputed",
+     "source": "C34"
+    }
+   ],
+   "sources": [
+    "C34",
+    "C29",
+    "C35",
+    "C36"
+   ],
+   "note": "A small copy of the fiber, to show where the myofibrils beside it come from.",
+   "label": false,
+   "systems": [
+    "myofibrils"
+   ]
+  },
+  {
+   "id": "thin-filaments-lower",
+   "name": "Thin filaments",
+   "also": [
+    "actin filaments"
+   ],
+   "pieceOf": "thin-filaments",
+   "group": "at-work",
+   "status": "schematic",
+   "summary": "Two twisted strands of actin with a guard on top, so thin that it takes 10,000 side by side to match the thickness of a sheet of paper. When calcium arrives, the guard moves aside and the myosin heads can grip.",
+   "facts": [
+    {
+     "label": "The guard",
+     "value": "Tropomyosin covers the gripping spots; troponin takes up calcium and shifts it",
+     "source": "C36"
+    },
+    {
+     "label": "In a pull",
+     "value": "Slides in between the thick filaments and keeps its length",
+     "source": "C24"
+    },
+    {
+     "label": "Length",
+     "value": "1.30 thousandths of a millimeter, in a human forearm muscle",
+     "source": "C51"
+    },
+    {
+     "label": "Not all alike",
+     "value": "1.19 to 1.37 in samples of shoulder and chest muscle, so lengths do vary",
+     "source": "C55"
+    },
+    {
+     "label": "Fixed at",
+     "value": "One end is tied into the Z disc; the rest reaches in among the thick filaments",
+     "source": "C56"
+    }
+   ],
+   "sources": [
+    "C45",
+    "C24",
+    "C29"
+   ],
+   "note": "Enlarged 58,000 times along the filaments and 580,000 times across, so everything looks ten times too thick for its length. They have fewer beads and turns than in life.",
+   "label": false,
+   "systems": [
+    "sarcomere"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.02827
+   ]
+  },
+  {
+   "id": "z-discs-lower",
+   "name": "Z discs",
+   "also": [
+    "Z lines"
+   ],
+   "short": "Z disc",
+   "pieceOf": "z-discs",
+   "group": "at-work",
+   "status": "schematic",
+   "summary": "The end walls of a sarcomere, the basic unit that shortens. Thin filaments from both sides are tied into this net. When the muscle pulls, the two discs draw closer together, and each passes the force on to the next unit.",
+   "facts": [
+    {
+     "label": "Apart at rest",
+     "value": "3.6 thousandths of a millimeter in the living biceps, arm nearly straight",
+     "source": "C8"
+    },
+    {
+     "label": "In one millimeter",
+     "value": "About 280 sarcomeres in a row, at that length",
+     "source": "C8"
+    },
+    {
+     "label": "Thickness",
+     "value": "In people 95 millionths of a millimeter in slow fibers, about 70 in fast ones",
+     "source": "C58"
+    },
+    {
+     "label": "Tied by",
+     "value": "Short rods of a protein, alpha-actinin",
+     "source": "C56"
+    },
+    {
+     "label": "Seen end on",
+     "value": "The net looks like small squares or a basket weave",
+     "source": "C56"
+    }
+   ],
+   "sources": [
+    "C56",
+    "C24",
+    "C57"
+   ],
+   "note": "Enlarged 58,000 times along the filaments and 580,000 times across, so everything looks ten times too thick for its length. Ivory is a code. On the myofibrils the same discs are the dark lines in the light bands.",
+   "label": false,
+   "systems": [
+    "sarcomere"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.02827
+   ]
+  },
+  {
+   "id": "titin-lower",
+   "name": "Titin",
+   "short": "Titin",
+   "pieceOf": "titin-upper",
+   "group": "at-work",
+   "status": "schematic",
+   "summary": "A springy thread from the Z disc along the thick filament to the M line. It steadies the sarcomere and lets a resting muscle stretch and spring back. No larger protein is known.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About a thousandth of a millimeter, but elastic; one spans half a sarcomere",
+     "source": "C56"
+    },
+    {
+     "label": "Building blocks",
+     "value": "27,000 to 33,000 amino acids strung together",
+     "source": "C62"
+    },
+    {
+     "label": "Number",
+     "value": "Six to each half of a thick filament",
+     "source": "C61"
+    },
+    {
+     "label": "Stretch",
+     "value": "In calf muscle one springy part grew more than fivefold when drawn out",
+     "source": "C63"
+    },
+    {
+     "label": "If faulty",
+     "value": "Changes in its gene can weaken the muscles or the heart",
+     "source": "C57"
+    }
+   ],
+   "sources": [
+    "C57",
+    "C61",
+    "C62"
+   ],
+   "note": "Enlarged 58,000 times along the filaments and 580,000 times across, so everything looks ten times too thick for its length. Drawn thicker than it is. The filament in the middle has all six threads on each half, the others have one.",
+   "label": false,
+   "systems": [
+    "sarcomere"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "squeeze": [
+    [
+     0,
+     0,
+     1
+    ],
+    0.4669,
+    [
+     -0.013,
+     0.041,
+     1.11206
+    ]
+   ]
+  },
+  {
+   "id": "titin",
+   "name": "Titin",
+   "group": "one-sarcomere",
+   "status": "schematic",
+   "summary": "A springy thread from the Z disc along the thick filament to the M line. It steadies the sarcomere and lets a resting muscle stretch and spring back. No larger protein is known.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About a thousandth of a millimeter, but elastic; one spans half a sarcomere",
+     "source": "C56"
+    },
+    {
+     "label": "Building blocks",
+     "value": "27,000 to 33,000 amino acids strung together",
+     "source": "C62"
+    },
+    {
+     "label": "Number",
+     "value": "Six to each half of a thick filament",
+     "source": "C61"
+    },
+    {
+     "label": "Stretch",
+     "value": "In calf muscle one springy part grew more than fivefold when drawn out",
+     "source": "C63"
+    },
+    {
+     "label": "If faulty",
+     "value": "Changes in its gene can weaken the muscles or the heart",
+     "source": "C57"
+    }
+   ],
+   "sources": [
+    "C57",
+    "C61",
+    "C62"
+   ],
+   "note": "Enlarged 58,000 times along the filaments and 580,000 times across, so everything looks ten times too thick for its length. Drawn thicker than it is. The filament in the middle has all six threads on each half, the others have one.",
+   "label": false,
+   "systems": [
+    "sarcomere"
+   ]
+  }
+ ],
+ "credits": [
+  "Bellies, tendon paths and bones after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html); the ends rebuilt, painted. Everything else modeled for this page."
+ ]
+}

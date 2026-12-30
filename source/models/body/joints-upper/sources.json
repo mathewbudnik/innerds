@@ -1,0 +1,650 @@
+[
+ {
+  "id": "gray287",
+  "title": "Gray’s Anatomy, 1918 edition, pages 287 to 291: the ligaments of the vertebral column",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "course, ends and layers of the anterior and posterior longitudinal, supraspinous and nuchal ligaments and of the ligamenta flava",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "gray298",
+  "title": "Gray’s Anatomy, 1918 edition, page 298: the articular disc of the jaw joint",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "shape of the disc of the jaw joint",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "gray315",
+  "title": "Gray’s Anatomy, 1918 edition, pages 315 to 318: the joints of the shoulder",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "attachments and course of the ligaments between clavicle, coracoid and acromion, of the capsule and of the coracohumeral ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "gray322",
+  "title": "Gray’s Anatomy, 1918 edition, pages 322 to 326: the elbow joint and the lower joint between radius and ulna",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "attachments of the ligaments of the elbow, of the annular ligament and of the disc of the wrist",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "gray458",
+  "title": "Gray’s Anatomy, 1918 edition, pages 277 and 458 to 462: the dorsal carpal ligament and the muscles and sesamoid bones of the thumb",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "course and attachments of the extensor retinaculum and place of the sesamoid bones of the thumb",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "panjabi1991",
+  "title": "Quantitative anatomy of cervical spine ligaments. Part II. Middle and lower cervical spine (Journal of Spinal Disorders, 1991; abstract)",
+  "url": "https://europepmc.org/article/MED/1802158",
+  "licence": "Abstract read for facts only",
+  "used_for": "width of the anterior longitudinal ligament in the neck",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "thoracic2025",
+  "title": "Transversely isotropic hyperelastic laws for 2D FEM modeling of human thoracic spine ligaments (Scientific Reports, 2025)",
+  "url": "https://europepmc.org/article/PMC/PMC12606164",
+  "licence": "CC BY 4.0",
+  "used_for": "width and thickness of the anterior longitudinal and supraspinous ligaments in the chest",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "all1998",
+  "title": "The difference in anatomy of the lumbar anterior longitudinal ligament in young African-Americans and Scandinavians (Archives of Physical Medicine and Rehabilitation, 1998; abstract)",
+  "url": "https://europepmc.org/article/MED/9862297",
+  "licence": "Abstract read for facts only",
+  "used_for": "width of the anterior longitudinal ligament in the loins",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sacral2017",
+  "title": "First sacral nerve and anterior longitudinal ligament anatomy: clinical applications during sacrocolpopexy (American Journal of Obstetrics and Gynecology, 2017; abstract)",
+  "url": "https://europepmc.org/article/MED/28709584",
+  "licence": "Abstract read for facts only",
+  "used_for": "thickness of the anterior longitudinal ligament at the sacrum",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sacral2016",
+  "title": "Critical anatomy relative to the sacral suture: a postoperative imaging study after robotic sacrocolpopexy (Female Pelvic Medicine and Reconstructive Surgery, 2016; abstract)",
+  "url": "https://europepmc.org/article/MED/26680566",
+  "licence": "Abstract read for facts only",
+  "used_for": "thickness of the anterior longitudinal ligament at the sacrum",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "craniocervical2026",
+  "title": "CT evaluation of pediatric craniocervical distraction injuries: a comprehensive review of morphometric parameters and practical applications (Pediatric Radiology, 2026)",
+  "url": "https://europepmc.org/article/PMC/PMC13134998",
+  "licence": "CC BY 4.0",
+  "used_for": "how the anterior longitudinal ligament goes on upward to the first neck vertebra and the skull",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "interspinous2021",
+  "title": "Anatomy of the lumbar interspinous ligament: findings relevant to epidural insertion using loss of resistance (Regional Anesthesia and Pain Medicine, 2021; abstract)",
+  "url": "https://europepmc.org/article/MED/34686581",
+  "licence": "Abstract read for facts only",
+  "used_for": "width of the ligaments between and behind the lumbar spines",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "johnson2002",
+  "title": "Regional differences within the human supraspinous and interspinous ligaments: a sheet plastination study (European Spine Journal, 2002; abstract)",
+  "url": "https://europepmc.org/article/MED/12194001",
+  "licence": "Abstract read for facts only",
+  "used_for": "make-up of the supraspinous ligament along the back",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "mercer2003",
+  "title": "Clinical anatomy of ligamentum nuchae (Clinical Anatomy, 2003; abstract)",
+  "url": "https://europepmc.org/article/MED/14566894",
+  "licence": "Abstract read for facts only",
+  "used_for": "the two parts of the nuchal ligament, a cord behind and a thin midline sheet, and their firm ends at the skull and the seventh neck vertebra",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "johnson2000",
+  "title": "The fine connective tissue architecture of the human ligamentum nuchae (Spine, 2000; abstract)",
+  "url": "https://europepmc.org/article/MED/10647153",
+  "licence": "Abstract read for facts only",
+  "used_for": "attachments of the nuchal ligament at the sixth and seventh neck vertebrae",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "coracoacromial2019",
+  "title": "Geometric morphology of the coracoacromial ligament: a cadaveric study (BioMed Research International, 2019)",
+  "url": "https://europepmc.org/article/PMC/PMC6387732",
+  "licence": "CC BY 4.0",
+  "used_for": "lengths, widths and thickness of the coracoacromial ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "coracoacromial2009",
+  "title": "Biomechanical study on proximally based conjoined tendon transfer for coracoacromial ligament reconstruction as anterosuperior restraint of shoulder (Chinese Journal of Reparative and Reconstructive Surgery, 2009; abstract)",
+  "url": "https://europepmc.org/article/MED/20073313",
+  "licence": "Abstract read for facts only",
+  "used_for": "lengths, widths and thickness of the coracoacromial ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "clavicle2022",
+  "title": "Qualitative and quantitative anatomic descriptions of the coracoclavicular and acromioclavicular ligaments: a systematic review (Arthroscopy, Sports Medicine, and Rehabilitation, 2022)",
+  "url": "https://europepmc.org/article/PMC/PMC9402469",
+  "licence": "CC BY-NC-ND 4.0, used for facts only",
+  "used_for": "places and sizes of the attachments of the conoid, trapezoid and acromioclavicular ligaments",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "rios2007",
+  "title": "Anatomy of the clavicle and coracoid process for reconstruction of the coracoclavicular ligaments (American Journal of Sports Medicine, 2007; abstract)",
+  "url": "https://europepmc.org/article/MED/17293463",
+  "licence": "Abstract read for facts only",
+  "used_for": "distances of the conoid and trapezoid ligaments from the end of the clavicle",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "momma2018",
+  "title": "Anatomic analysis of the whole articular capsule of the shoulder joint, with reference to the capsular attachment and thickness (Journal of Experimental Orthopaedics, 2018)",
+  "url": "https://europepmc.org/article/PMC/PMC5992113",
+  "licence": "CC BY 4.0",
+  "used_for": "attachments of the shoulder capsule",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "capsule2023",
+  "title": "The throwing shoulder in youth elite handball: adaptions of inferior but not anterior capsule thickness differ between the two sexes (Research in Sports Medicine, 2023; abstract)",
+  "url": "https://europepmc.org/article/MED/34176387",
+  "licence": "Abstract read for facts only",
+  "used_for": "thickness of the shoulder capsule in front and below",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "capsule2021",
+  "title": "Increased posterior shoulder capsule thickness in youth elite handball players: a sonographic investigation (Journal of Shoulder and Elbow Surgery, 2021; abstract)",
+  "url": "https://europepmc.org/article/MED/32807372",
+  "licence": "Abstract read for facts only",
+  "used_for": "thickness of the shoulder capsule behind",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "capsule2018",
+  "title": "Ultrasound measurements of axillary recess capsule thickness in unilateral frozen shoulder: study of correlation with MRI measurements (Skeletal Radiology, 2018; abstract)",
+  "url": "https://europepmc.org/article/MED/29770850",
+  "licence": "Abstract read for facts only",
+  "used_for": "thickness of the fold of the capsule in the armpit",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "coracohumeral2020",
+  "title": "Optimal cut-off value of the coracohumeral ligament area as a morphological parameter to confirm frozen shoulder (Journal of Korean Medical Science, 2020; abstract)",
+  "url": "https://europepmc.org/article/PMC/PMC7167408",
+  "licence": "CC BY-NC 4.0, used for facts only",
+  "used_for": "thickness and cross-section of the coracohumeral ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "coracohumeral2025",
+  "title": "The coracohumeral ligament and its fascicles: an anatomic study (Journal of Functional Morphology and Kinesiology, 2025)",
+  "url": "https://europepmc.org/article/PMC/PMC12101240",
+  "licence": "CC BY 4.0",
+  "used_for": "course of the coracohumeral ligament, and how far it merges with the tendons on either side of it",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "camp2018",
+  "title": "Quantitative anatomic analysis of the medial ulnar collateral ligament complex of the elbow (Orthopaedic Journal of Sports Medicine, 2018)",
+  "url": "https://europepmc.org/article/PMC/PMC5888833",
+  "licence": "CC BY-NC-ND 4.0, used for facts only",
+  "used_for": "sizes and attachments of the three parts of the ulnar collateral ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ucl2018",
+  "title": "Understanding the medial ulnar collateral ligament of the elbow: review of native ligament anatomy and function (World Journal of Orthopedics, 2018)",
+  "url": "https://europepmc.org/article/PMC/PMC6033709",
+  "licence": "CC BY-NC 4.0, used for facts only",
+  "used_for": "origin, length and width of the front bundle of the ulnar collateral ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ucl2005",
+  "title": "Anatomical dimensions of anterior bundle of ulnar collateral ligament and its role in elbow stability (Folia Medica, 2005; abstract)",
+  "url": "https://europepmc.org/article/MED/16152772",
+  "licence": "Abstract read for facts only",
+  "used_for": "length and width of the front bundle of the ulnar collateral ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "morrey1985",
+  "title": "Functional anatomy of the ligaments of the elbow (Clinical Orthopaedics and Related Research, 1985; abstract)",
+  "url": "https://europepmc.org/article/MED/4064425",
+  "licence": "Abstract read for facts only",
+  "used_for": "the rear part of the outer ligament, which goes to the ulna",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "annular2018",
+  "title": "The annular ligament revisited (Journal of Shoulder and Elbow Surgery, 2018; abstract)",
+  "url": "https://europepmc.org/article/MED/28993111",
+  "licence": "Abstract read for facts only",
+  "used_for": "height of the annular ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "tfcc2025",
+  "title": "Triangular fibrocartilage complex: an anatomical and medical illustration study (Clinical Anatomy, 2025)",
+  "url": "https://europepmc.org/article/PMC/PMC11925136",
+  "licence": "CC BY-NC-ND 4.0, used for facts only",
+  "used_for": "length and width of the disc of the wrist",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "tfcc2025b",
+  "title": "Relationships between age, gender, ulnar variance and triangular fibrocartilage disc on high-resolution MRI in asymptomatic adults’ wrist (Journal of Orthopaedic Surgery and Research, 2025)",
+  "url": "https://europepmc.org/article/PMC/PMC11863456",
+  "licence": "CC BY-NC-ND 4.0, used for facts only",
+  "used_for": "thickness of the disc of the wrist",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "retinaculum2026",
+  "title": "Radial- versus ulnar-based extensor retinaculum reconstruction for extensor carpi ulnaris instability: a cadaveric study (Journal of Wrist Surgery, 2026; abstract)",
+  "url": "https://europepmc.org/article/MED/42179700",
+  "licence": "Abstract read for facts only",
+  "used_for": "length and height of the extensor retinaculum",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "retinaculum2013",
+  "title": "Extensor retinaculum of the wrist: gross anatomical correlation with MR imaging after ultrasound-guided tenography (Skeletal Radiology, 2013; abstract)",
+  "url": "https://europepmc.org/article/MED/24085470",
+  "licence": "Abstract read for facts only",
+  "used_for": "height and thickness of the extensor retinaculum",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "septa2006",
+  "title": "An anatomic and biomechanic study of the wrist extensor retinaculum septa and tendon compartments (Journal of Hand Surgery, 2006; abstract)",
+  "url": "https://europepmc.org/article/MED/16843147",
+  "licence": "Abstract read for facts only",
+  "used_for": "the partitions of the six tunnels, which are not shown",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sesamoid2025",
+  "title": "Morphological and topographic analysis of the sesamoid bones of the hand: a radiographic institution-based descriptive cross-sectional study (JPRAS Open, 2025)",
+  "url": "https://europepmc.org/article/PMC/PMC12863041",
+  "licence": "CC BY 4.0",
+  "used_for": "how often the two sesamoid bones of the thumb are there, and their size",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "jaw2022",
+  "title": "Morphological changes of TMJ disc in surgically treated ADDwoR patients: a retrospective study (BMC Oral Health, 2022)",
+  "url": "https://europepmc.org/article/PMC/PMC9526344",
+  "licence": "CC BY 4.0",
+  "used_for": "length, width and section of a healthy disc of the jaw joint",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "jaw2023",
+  "title": "Temporomandibular joint: from anatomy to internal derangement (Radiologia Brasileira, 2023)",
+  "url": "https://europepmc.org/article/PMC/PMC10165975",
+  "licence": "CC BY 4.0",
+  "used_for": "shape of the disc of the jaw joint, thin in the middle between a front and a rear band",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "jaw1996",
+  "title": "Morphometric investigation of condylar cartilage and disc thickness in the human temporomandibular joint (Journal of Oral Pathology and Medicine, 1996; abstract)",
+  "url": "https://europepmc.org/article/MED/8835815",
+  "licence": "Abstract read for facts only",
+  "used_for": "the disc of the jaw joint grows thinner toward its outer side",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "jaw2019",
+  "title": "In vivo prediction of temporomandibular joint disc thickness and position changes for different jaw positions (Journal of Anatomy, 2019; abstract)",
+  "url": "https://europepmc.org/article/MED/30786005",
+  "licence": "Abstract read for facts only",
+  "used_for": "thickness of the disc of the jaw joint",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "gray445",
+  "title": "Gray’s Anatomy, 1918 edition, page 445: the spaces between the muscles at the back of the shoulder",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "the axillary nerve passes below the capsule of the shoulder",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "axillary2004",
+  "title": "Determining the relationship of the axillary nerve to the shoulder joint capsule from an arthroscopic perspective (Journal of Bone and Joint Surgery, American volume, 2004; abstract)",
+  "url": "https://europepmc.org/article/MED/15466721",
+  "licence": "Abstract read for facts only",
+  "used_for": "distances of the axillary nerve from the rim of the socket and from the lower part of the capsule",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "rcl2014",
+  "title": "Radial collateral ligament of the elbow: sonographic characterization with cadaveric dissection correlation and magnetic resonance arthrography (Journal of Ultrasound in Medicine, 2014; abstract)",
+  "url": "https://europepmc.org/article/MED/24866611",
+  "licence": "Abstract read for facts only",
+  "used_for": "length of the hold of the radial collateral ligament on the humerus",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "lucl2019",
+  "title": "The lateral collateral ligament complex of the elbow: quantitative anatomic analysis of the lateral ulnar collateral, radial collateral, and annular ligaments (Journal of Shoulder and Elbow Surgery, 2019; abstract)",
+  "url": "https://europepmc.org/article/MED/30527739",
+  "licence": "Abstract read for facts only",
+  "used_for": "places of the two ends of the outer ligament that goes to the ulna",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "lucl2017",
+  "title": "Reinvestigation of the morphological characteristics of the lateral ulnar collateral ligament in humans (Okajimas Folia Anatomica Japonica, 2017; abstract)",
+  "url": "https://europepmc.org/article/MED/28637998",
+  "licence": "Abstract read for facts only",
+  "used_for": "widths of the two ends of the outer ligament that goes to the ulna, and its course over the head of the radius",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "lucl2013",
+  "title": "Anatomical parameters in the lateral ulnar collateral ligament reconstruction: a cadaver study (Revista Brasileira de Ortopedia, 2013; abstract)",
+  "url": "https://europepmc.org/article/PMC/PMC6565991",
+  "licence": "CC BY-NC-ND, used for facts only",
+  "used_for": "where the foot of the outer ligament lies on the ulna, measured from the head of the radius",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "lucl2014",
+  "title": "Characterization of the supinator tubercle for lateral ulnar collateral ligament reconstruction (Orthopaedic Journal of Sports Medicine, 2014; abstract)",
+  "url": "https://europepmc.org/article/PMC/PMC4555592",
+  "licence": "CC BY-NC-ND, used for facts only",
+  "used_for": "place of the supinator tubercle of the ulna",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "retinaculum2022",
+  "title": "Topographic localization of the extensor retinaculum: a cadaveric study (Bulletin of the Hospital for Joint Disease, 2022; abstract)",
+  "url": "https://europepmc.org/article/MED/35643478",
+  "licence": "Abstract read for facts only",
+  "used_for": "how far the extensor retinaculum reaches above and below the tips of radius and ulna",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "retinaculum2024",
+  "title": "Anatomic location of the first dorsal extensor compartment for surgical De-Quervain’s tenosynovitis release: a cadaveric study (World Journal of Orthopedics, 2024)",
+  "url": "https://europepmc.org/article/PMC/PMC11045463",
+  "licence": "CC BY-NC 4.0, used for facts only",
+  "used_for": "height of the extensor retinaculum and the branch of the radial nerve that crosses it",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "retinaculum2008",
+  "title": "Anatomic landmarks for the first dorsal compartment (Eplasty, 2008)",
+  "url": "https://europepmc.org/article/PMC/PMC2586286",
+  "licence": "CC BY 2.0",
+  "used_for": "height of the extensor retinaculum on the thumb side",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "retinaculum2025",
+  "title": "Sonographic anatomy and imaging of the triangular fibrocartilage complex and the distal radio-ulnar joint (Australasian Journal of Ultrasound in Medicine, 2025)",
+  "url": "https://europepmc.org/article/PMC/PMC12209593",
+  "licence": "CC BY 4.0",
+  "used_for": "the extensor retinaculum roofs the groove of the ulna without holding on to that bone",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ecu2010",
+  "title": "Ulnar-sided wrist pain. II. Clinical imaging and treatment (Skeletal Radiology, 2010)",
+  "url": "https://europepmc.org/article/PMC/PMC2904904",
+  "licence": "CC BY-NC, used for facts only",
+  "used_for": "the tunnel of the extensor carpi ulnaris at the end of the ulna",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "thumb2026",
+  "title": "Anatomical study of the radial side of thumb metacarpophalangeal joint: the joint capsule and flexor pollicis brevis muscle (Journal of Hand Surgery, European volume, 2026)",
+  "url": "https://europepmc.org/article/PMC/PMC12946208",
+  "licence": "CC BY-NC 4.0, used for facts only",
+  "used_for": "the short flexor of the thumb ends in the outer sesamoid bone, the capsule and the first bone of the thumb",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "thumb2023",
+  "title": "Ultrasound of the palmar aspect of the hand: normal anatomy and clinical applications of intrinsic muscles imaging (Journal of Ultrasonography, 2023)",
+  "url": "https://europepmc.org/article/PMC/PMC10508329",
+  "licence": "CC BY-NC-ND 4.0, used for facts only",
+  "used_for": "the short flexor and the adductor of the thumb hold the two sesamoid bones and end on the first bone of the thumb",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "jawspace2015",
+  "title": "Assessment of optimal condylar position with cone-beam computed tomography in south Indian female population (Journal of Pharmacy and Bioallied Sciences, 2015)",
+  "url": "https://europepmc.org/article/PMC/PMC4439648",
+  "licence": "CC BY-NC-SA 3.0, used for facts only",
+  "used_for": "width of the space between the head of the jaw and the skull",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "gray293",
+  "title": "Gray’s Anatomy, 1918 edition, pages 293 to 296: the joints of the atlas with the axis and the skull",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "ends and course of the transverse ligament of the atlas and of the alar ligaments",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "gray297",
+  "title": "Gray’s Anatomy, 1918 edition, pages 297 to 298: the ligaments of the jaw joint",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "ends and course of the three ligaments of the jaw",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "gray319",
+  "title": "Gray’s Anatomy, 1918 edition, pages 319 to 320: the glenoid labrum and the bursae of the shoulder",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "section and place of the labrum, place of the bursa",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "pllneck1994",
+  "title": "Microsurgical anatomy of the lower cervical spine and cord (Kubo and others, Neurosurgery, 1994)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/8052389/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "width of the posterior longitudinal ligament in the neck: about 10 mm at the discs, 5 mm at the bodies",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "plllumbar2018",
+  "title": "Morphometric study of the lumbar posterior longitudinal ligament (Lee and others, J Korean Neurosurg Soc, 2018)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5769844/",
+  "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+  "used_for": "width of the central band and of the fan at each lumbar disc",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "plllumbar2018b",
+  "title": "Morphometric study of the posterior longitudinal ligament at the lumbar spine (Salaud and others, Surg Radiol Anat, 2018)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/29288395/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "width of the band behind the lumbar bodies: 7.8 mm at the first, 1.9 mm at the fifth",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "flavaneck2017",
+  "title": "Anatomical analysis of human ligamentum flavum in the cervical spine (Rahmani and others, J Orthop Sci, 2017)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28811142/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "attachments, height and lateral reach in the neck",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "flavaneck2025",
+  "title": "Comprehensive review of the cervical ligamenta flava (Mortell and others, Surg Radiol Anat, 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11961527/",
+  "licence": "CC BY 4.0",
+  "used_for": "attachments and thickness in the neck",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "flavaneck2021",
+  "title": "Prognostic value of cervical ligamentum flavum thickness (Jeong and others, Medicine, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8389973/",
+  "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+  "used_for": "thickness between the sixth and seventh cervical vertebrae in healthy people: 1.41 mm, SD 0.24",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "flavalumbar2008",
+  "title": "An anatomical study of the human lumbar ligamentum flavum (Abdel-Meguid, Neurosciences, 2008)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21063279/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "height 14 to 22, width 11 to 23 and thickness 3.5 to 6 mm in the lower back",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "tla2013",
+  "title": "High resolution MRI of the transverse ligament of the atlas in healthy adolescents (Chen and others, J Cent South Univ Med Sci, 2013)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24164875/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "length 20.4, height 7.3 and thickness 2.1 mm",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "tla1998",
+  "title": "The effect of translation of the C1-C2 on the spinal canal (Ebraheim and others, Clin Orthop Relat Res, 1998)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9646766/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "thickness of the transverse ligament: 2.91 mm, SD 0.69",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "alar2007",
+  "title": "3D morphometry of the transverse and alar ligaments in the occipito-atlanto-axial complex (Cattrysse and others, Clin Anat, 2007)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17948286/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "length of the transverse and of the alar ligaments",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "alar1987",
+  "title": "Functional anatomy of the alar ligaments (Dvorak and Panjabi, Spine, 1987)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3589810/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "length 10 to 13 mm and cross-section 3 by 6 mm",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "alar2013",
+  "title": "Revisiting the clinical anatomy of the alar ligaments (Osmotherly and others, Eur Spine J, 2013)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3540300/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "places of the ends on the dens and the condyles",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "labrum2026",
+  "title": "In vivo 3-dimensional glenohumeral joint geometry based upon MRI and CT (Kelly and others, Arthroscopy, 2026)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42108079/",
+  "licence": "CC BY; abstract read",
+  "used_for": "the labrum is deepest, thickest and tallest at the top",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "labrum2020",
+  "title": "Anatomic analysis of the attachment of the posteroinferior labrum and capsule to the glenoid (Koga and others, Arthroscopy, 2020)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32622803/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "how the lower labrum takes hold of the socket and its neck",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "labrum2009",
+  "title": "The anatomy of the glenoid labrum: a comparison between human and dog (Sager and others, Comp Med, 2009)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2771608/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "form and tissue of the labrum",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "bursa2022",
+  "title": "The morphology of the subacromial and related shoulder bursae (Kennedy and others, J Anat, 2022)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/34865216/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "roof, floor and extent of the bursa",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "bursa1998",
+  "title": "Useful boundaries of the subacromial bursa (Beals and others, Arthroscopy, 1998)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9681537/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "how far the bursa reaches: at least 20 mm beyond the front outer corner of the acromion, under its front half",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "bursa2017",
+  "title": "Clinical anatomy of the subacromial and related shoulder bursae: a review (Kennedy and others, Clin Anat, 2017)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28033656/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "names and parts of the bursa",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "tmj2022",
+  "title": "Structure-function relationships of TMJ lateral capsule-ligament complex (Hill and others, J Biomech, 2022)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8724391/",
+  "licence": "Free full text; used for facts only, no text copied",
+  "used_for": "layers and course of the lateral ligament of the jaw joint",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "spheno2007",
+  "title": "Macroscopic anatomy of the sphenomandibular ligament (Shiozaki and others, Cranio, 2007)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17696031/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "forms and ends of the sphenomandibular ligament",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "spheno2010",
+  "title": "Anatomical relationships within the human pterygomandibular space (Khoury and others, Clin Anat, 2010)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20949494/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "the ligament lies on the inner side of the nerve and vessels to the lower teeth",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "spheno2017",
+  "title": "Duplication of the sphenomandibular ligament (Simonds and others, Cureus, 2017)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5736166/",
+  "licence": "CC BY 4.0",
+  "used_for": "course and neighbors of the sphenomandibular ligament",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "jawbands2011",
+  "title": "Manual therapy of the mandibular accessory ligaments (Cuccia and others, J Am Osteopath Assoc, 2011)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/21357496/",
+  "licence": "Abstract on PubMed; used for facts only, no text copied",
+  "used_for": "sizes of the accessory ligaments of the jaw are hardly published",
+  "checked": "2026-12-29"
+ }
+]

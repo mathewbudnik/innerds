@@ -1,0 +1,461 @@
+[
+ {
+  "id": "right-carotid-artery",
+  "name": "Right carotid artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The original body has only the lowest and the topmost stretch of this artery in the right place; its course up the neck, its widening, its fork and its way through the closed bony canal at the base of the skull were modeled from descriptions.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "krejza-2006",
+   "manta-2024",
+   "tudose-2026",
+   "thomas-2005",
+   "yokoya-2026",
+   "baz-2021",
+   "zhan-2022"
+  ],
+  "in_place_of": [
+   "FJ3564",
+   "FJ1682"
+  ]
+ },
+ {
+  "id": "left-carotid-artery",
+  "name": "Left carotid artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The original body has only the lowest and the topmost stretch of this artery in the right place; its course up the neck, its widening, its fork and its way through the closed bony canal at the base of the skull were modeled from descriptions.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "krejza-2006",
+   "manta-2024",
+   "tudose-2026",
+   "thomas-2005",
+   "yokoya-2026",
+   "baz-2021",
+   "zhan-2022"
+  ],
+  "in_place_of": [
+   "FJ3483",
+   "FJ1682M"
+  ]
+ },
+ {
+  "id": "right-external-carotid-artery",
+  "name": "Right external carotid artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "Modeled from descriptions and published average widths, because the original body lacks this artery; the smaller of its side branches are left out, and in life the order in which they leave varies.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "sasikumar-2023",
+   "ozgur-2009",
+   "dinca-2026",
+   "cavalcanti-2009",
+   "muthana-2023",
+   "wang-2023",
+   "shimizu-2007",
+   "wen-2026",
+   "kawai-2016",
+   "thomas-2005"
+  ]
+ },
+ {
+  "id": "left-external-carotid-artery",
+  "name": "Left external carotid artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "Modeled from descriptions and published average widths, because the original body lacks this artery; the smaller of its side branches are left out, and in life the order in which they leave varies.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "sasikumar-2023",
+   "ozgur-2009",
+   "dinca-2026",
+   "cavalcanti-2009",
+   "muthana-2023",
+   "wang-2023",
+   "shimizu-2007",
+   "wen-2026",
+   "kawai-2016",
+   "thomas-2005"
+  ]
+ },
+ {
+  "id": "right-facial-artery",
+  "name": "Right facial artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "Modeled from descriptions and published average widths, because the original body has no arteries of the face; its windings and branches differ from person to person and from side to side.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "metilda-2024",
+   "pourani-2025",
+   "pistoia-2023"
+  ]
+ },
+ {
+  "id": "left-facial-artery",
+  "name": "Left facial artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "Modeled from descriptions and published average widths, because the original body has no arteries of the face; its windings and branches differ from person to person and from side to side.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "metilda-2024",
+   "pourani-2025",
+   "pistoia-2023"
+  ]
+ },
+ {
+  "id": "right-superficial-temporal-artery",
+  "name": "Right superficial temporal artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "Modeled from descriptions and published average widths, because the original body has no arteries of the scalp; the place of its fork and the paths of its branches vary.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "nguyen-2026",
+   "salman-2026",
+   "koziej-2019"
+  ]
+ },
+ {
+  "id": "left-superficial-temporal-artery",
+  "name": "Left superficial temporal artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "Modeled from descriptions and published average widths, because the original body has no arteries of the scalp; the place of its fork and the paths of its branches vary.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "nguyen-2026",
+   "salman-2026",
+   "koziej-2019"
+  ]
+ },
+ {
+  "id": "right-maxillary-artery",
+  "name": "Right maxillary artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "Modeled from descriptions and published average widths; it is drawn on the outer side of the lateral pterygoid muscle, as in most people, most of its small branches are left out, and three of them run through solid bone where the canals of this skull are closed.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "schonegg-2022",
+   "lovasz-2023",
+   "akpinar-2026",
+   "oz-2022",
+   "senol-2025",
+   "sarikaya-2026",
+   "piagkou-2025",
+   "li-2020",
+   "zhou-2026"
+  ]
+ },
+ {
+  "id": "left-maxillary-artery",
+  "name": "Left maxillary artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "Modeled from descriptions and published average widths; it is drawn on the outer side of the lateral pterygoid muscle, as in most people, most of its small branches are left out, and three of them run through solid bone where the canals of this skull are closed.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "schonegg-2022",
+   "lovasz-2023",
+   "akpinar-2026",
+   "oz-2022",
+   "senol-2025",
+   "sarikaya-2026",
+   "piagkou-2025",
+   "li-2020",
+   "zhou-2026"
+  ]
+ },
+ {
+  "id": "vertebral-arteries",
+  "name": "Vertebral and basilar arteries",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The first stretch of each vertebral artery, from the artery under the clavicle to the opening in the sixth cervical vertebra, is missing in the original body and was modeled to fit, so its exact course is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "pu-2025"
+  ],
+  "in_place_of": [
+   "FJ1725",
+   "FJ1725M",
+   "FJ1672",
+   "FJ1844"
+  ]
+ },
+ {
+  "id": "right-neck-arteries",
+  "name": "Right lower neck arteries",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "In the original body the artery to the lower part of the thyroid gland stops at the side of the neck; it was led on behind the carotid artery to the gland after descriptions, so that part of its course is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "qu-2001"
+  ],
+  "in_place_of": [
+   "FJ2209"
+  ]
+ },
+ {
+  "id": "left-neck-arteries",
+  "name": "Left lower neck arteries",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "In the original body the artery to the lower part of the thyroid gland stops at the side of the neck; it was led on behind the carotid artery to the gland after descriptions, so that part of its course is approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "qu-2001"
+  ],
+  "in_place_of": [
+   "FJ2210"
+  ]
+ },
+ {
+  "id": "right-jugular-vein",
+  "name": "Right internal jugular vein",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "vein",
+  "status": "schematic",
+  "note": "The original body has only a short stub of this vein at the bottom of the neck; its whole course up to the base of the skull was modeled from descriptions, on the outer side of the carotid artery and slightly behind it, so its course and width are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "vanzandwijk-2022",
+   "dinca-2025",
+   "yokoya-2026",
+   "qin-2010",
+   "turba-2005",
+   "goswami-2025"
+  ],
+  "in_place_of": [
+   "FJ3585"
+  ]
+ },
+ {
+  "id": "left-jugular-vein",
+  "name": "Left internal jugular vein",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "vein",
+  "status": "schematic",
+  "note": "The original body has only a short stub of this vein at the bottom of the neck; its whole course up to the base of the skull was modeled from descriptions, on the outer side of the carotid artery and slightly behind it, so its course and width are approximate.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "vanzandwijk-2022",
+   "dinca-2025",
+   "yokoya-2026",
+   "qin-2010",
+   "turba-2005",
+   "goswami-2025"
+  ],
+  "in_place_of": [
+   "FJ3485"
+  ]
+ },
+ {
+  "id": "right-external-jugular-vein",
+  "name": "Right external jugular vein",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "vein",
+  "status": "schematic",
+  "note": "Modeled from descriptions, together with the vein behind the ear and the vein at the front of the neck; it is drawn narrower than the published average of 9 mm, because this body leaves only 7 to 10 mm between the neck muscle and the surface of the skin, and all three vary a great deal in life.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "rusu-2023",
+   "stickle-1997",
+   "nakamura-2025",
+   "kim-2024"
+  ]
+ },
+ {
+  "id": "left-external-jugular-vein",
+  "name": "Left external jugular vein",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "vein",
+  "status": "schematic",
+  "note": "Modeled from descriptions, together with the vein behind the ear and the vein at the front of the neck; it is drawn narrower than the published average of 9 mm, because this body leaves only 7 to 10 mm between the neck muscle and the surface of the skin, and all three vary a great deal in life.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "rusu-2023",
+   "stickle-1997",
+   "nakamura-2025",
+   "kim-2024"
+  ]
+ },
+ {
+  "id": "right-face-veins",
+  "name": "Veins of the right face",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "vein",
+  "status": "schematic",
+  "note": "Modeled from descriptions and a few published widths, because the original body has no veins of the face; how these veins join one another differs from person to person.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "pistoia-2023",
+   "siwetz-2023",
+   "patel-2021",
+   "silawal-2026",
+   "nguyen-2026",
+   "iwanaga-2022",
+   "nokovitch-2021"
+  ]
+ },
+ {
+  "id": "left-face-veins",
+  "name": "Veins of the left face",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "vein",
+  "status": "schematic",
+  "note": "Modeled from descriptions and a few published widths, because the original body has no veins of the face; how these veins join one another differs from person to person.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "pistoia-2023",
+   "siwetz-2023",
+   "patel-2021",
+   "silawal-2026",
+   "nguyen-2026",
+   "iwanaga-2022",
+   "nokovitch-2021"
+  ]
+ },
+ {
+  "id": "venous-sinuses",
+  "name": "Venous sinuses of the brain",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "vein",
+  "status": "schematic",
+  "note": "Modeled against the inside of this body's own skull and between the parts of its brain; the widths are published averages or, where none was found, estimates beside their neighbors.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "kamasak-2026",
+   "boddu-2018",
+   "paudel-2024",
+   "juskys-2022",
+   "colasurdo-2026",
+   "tsutsumi-2021",
+   "hou-2021",
+   "bruno-2017",
+   "matur-2026",
+   "zhan-2022"
+  ]
+ },
+ {
+  "id": "brain-veins",
+  "name": "Veins of the brain",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "vein",
+  "status": "schematic",
+  "note": "Only the main veins are drawn, laid on the surface of this body's own brain after descriptions; the number, the paths and the widths of the surface veins differ in every person.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "juskys-2022",
+   "hou-2021",
+   "chin-2026",
+   "brannigan-2024",
+   "ozkal-2025",
+   "tubbs-2007",
+   "naidoo-2021"
+  ]
+ }
+]

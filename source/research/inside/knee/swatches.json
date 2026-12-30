@@ -1,0 +1,684 @@
+{
+ "cartilage-femur-living": [
+  {
+   "hex": "#dbe2d9",
+   "from": "medial-compartment-living-saseendar2025",
+   "box": [
+    205,
+    40,
+    265,
+    75
+   ],
+   "note": "medial condyle, panel A, best lit without glare"
+  },
+  {
+   "hex": "#948b83",
+   "from": "medial-compartment-living-saseendar2025",
+   "box": [
+    450,
+    62,
+    530,
+    85
+   ],
+   "note": "medial condyle, panel B"
+  },
+  {
+   "hex": "#756e68",
+   "from": "medial-compartment-living-saseendar2025",
+   "box": [
+    90,
+    75,
+    140,
+    105
+   ],
+   "note": "same condyle, turned from the light"
+  },
+  {
+   "hex": "#eee6d5",
+   "from": "fat-pad-living-park2025",
+   "box": [
+    1680,
+    1340,
+    1760,
+    1420
+   ],
+   "note": "condyle beside the fat pad, half shade"
+  },
+  {
+   "hex": "#726753",
+   "from": "fat-pad-living-park2025",
+   "box": [
+    1690,
+    990,
+    1760,
+    1030
+   ],
+   "note": "upper edge of the condyle, half shade"
+  },
+  {
+   "hex": "#d6e5e7",
+   "from": "fat-pad-living-park2025",
+   "box": [
+    1820,
+    1180,
+    1900,
+    1260
+   ],
+   "note": "faces the lamp: the blue-white gloss"
+  }
+ ],
+ "cartilage-tibia-living": [
+  {
+   "hex": "#8b867e",
+   "from": "medial-compartment-living-saseendar2025",
+   "box": [
+    540,
+    262,
+    640,
+    285
+   ],
+   "note": "medial plateau, panel B"
+  },
+  {
+   "hex": "#6c655f",
+   "from": "medial-compartment-living-saseendar2025",
+   "box": [
+    70,
+    250,
+    115,
+    275
+   ],
+   "note": "medial plateau, panel A, less light"
+  }
+ ],
+ "cartilage-femur-fixed": [
+  {
+   "hex": "#c2ac8f",
+   "from": "menisci-on-tibia-lobo2025",
+   "box": [
+    1000,
+    330,
+    1160,
+    470
+   ],
+   "note": "lateral condyle, Thiel: peach, not for life"
+  },
+  {
+   "hex": "#927d62",
+   "from": "menisci-on-tibia-lobo2025",
+   "box": [
+    900,
+    500,
+    1020,
+    620
+   ],
+   "note": "same, lower"
+  }
+ ],
+ "cartilage-tibia-fixed": [
+  {
+   "hex": "#85664a",
+   "from": "menisci-on-tibia-lobo2025",
+   "box": [
+    440,
+    1500,
+    560,
+    1640
+   ],
+   "note": "medial plateau, Thiel"
+  },
+  {
+   "hex": "#816746",
+   "from": "menisci-on-tibia-lobo2025",
+   "box": [
+    1020,
+    1180,
+    1110,
+    1280
+   ],
+   "note": "lateral plateau inside the ring, Thiel"
+  }
+ ],
+ "cartilage-patella-fixed": [
+  {
+   "hex": "#e8bfba",
+   "from": "patella-back-fixed-edama2022",
+   "box": [
+    75,
+    55,
+    100,
+    85
+   ],
+   "note": "patella A, medial part, formalin"
+  },
+  {
+   "hex": "#d6a49a",
+   "from": "patella-back-fixed-edama2022",
+   "box": [
+    125,
+    75,
+    150,
+    100
+   ],
+   "note": "patella A, lateral part"
+  }
+ ],
+ "meniscus-living": [
+  {
+   "hex": "#978d81",
+   "from": "medial-compartment-living-saseendar2025",
+   "box": [
+    560,
+    135,
+    680,
+    205
+   ],
+   "note": "back horn, medial meniscus, panel B"
+  },
+  {
+   "hex": "#928b84",
+   "from": "medial-compartment-living-saseendar2025",
+   "box": [
+    540,
+    205,
+    660,
+    222
+   ],
+   "note": "same, near the inner edge"
+  },
+  {
+   "hex": "#62584d",
+   "from": "medial-compartment-living-saseendar2025",
+   "box": [
+    215,
+    205,
+    300,
+    235
+   ],
+   "note": "back horn, panel A, less light"
+  }
+ ],
+ "meniscus-fixed": [
+  {
+   "hex": "#8b7864",
+   "from": "menisci-on-tibia-lobo2025",
+   "box": [
+    1330,
+    1180,
+    1390,
+    1250
+   ],
+   "note": "lateral meniscus, body near the rim, Thiel"
+  },
+  {
+   "hex": "#9a8875",
+   "from": "menisci-on-tibia-lobo2025",
+   "box": [
+    230,
+    1700,
+    330,
+    1800
+   ],
+   "note": "medial meniscus, front part"
+  },
+  {
+   "hex": "#d0bbab",
+   "from": "menisci-on-tibia-lobo2025",
+   "box": [
+    330,
+    1180,
+    420,
+    1230
+   ],
+   "note": "medial meniscus, back part"
+  }
+ ],
+ "anterior-cruciate-living": [
+  {
+   "hex": "#d9ced4",
+   "from": "anterior-cruciate-living-arthroscopist",
+   "box": [
+    205,
+    345,
+    240,
+    380
+   ],
+   "note": "lower bundle, blue-white, close to the brightest the camera can show"
+  },
+  {
+   "hex": "#d9c7c8",
+   "from": "anterior-cruciate-living-arthroscopist",
+   "box": [
+    200,
+    280,
+    250,
+    310
+   ],
+   "note": "middle, under thin synovium"
+  },
+  {
+   "hex": "#cbc2cb",
+   "from": "anterior-cruciate-living-arthroscopist",
+   "box": [
+    150,
+    310,
+    200,
+    350
+   ],
+   "note": "edge turned from the light"
+  }
+ ],
+ "synovium-on-ligament-living": [
+  {
+   "hex": "#cfa8a1",
+   "from": "anterior-cruciate-living-arthroscopist",
+   "box": [
+    215,
+    130,
+    265,
+    150
+   ],
+   "note": "pink cover near the upper end"
+  },
+  {
+   "hex": "#cb9399",
+   "from": "anterior-cruciate-living-arthroscopist",
+   "box": [
+    250,
+    172,
+    262,
+    186
+   ],
+   "note": "reddest spot"
+  },
+  {
+   "hex": "#e3c4ae",
+   "from": "anterior-cruciate-living-arthroscopist",
+   "box": [
+    360,
+    90,
+    420,
+    120
+   ],
+   "note": "beige fold beside it"
+  }
+ ],
+ "synovium-living": [
+  {
+   "hex": "#b49199",
+   "from": "capsule-inside-living-vittone2023",
+   "box": [
+    440,
+    130,
+    470,
+    150
+   ],
+   "note": "knee B, irritated"
+  },
+  {
+   "hex": "#8a5554",
+   "from": "capsule-inside-living-vittone2023",
+   "box": [
+    520,
+    80,
+    560,
+    95
+   ],
+   "note": "knee B, dense vessels"
+  },
+  {
+   "hex": "#bbaeb0",
+   "from": "capsule-inside-living-vittone2023",
+   "box": [
+    200,
+    60,
+    230,
+    80
+   ],
+   "note": "knee A, calm, bluish pink"
+  },
+  {
+   "hex": "#b48777",
+   "from": "fat-pad-living-park2025",
+   "box": [
+    130,
+    1440,
+    230,
+    1500
+   ],
+   "note": "pink cover of the fat pad"
+  }
+ ],
+ "capsule-inside-living": [
+  {
+   "hex": "#d1bfb1",
+   "from": "capsule-inside-living-vittone2023",
+   "box": [
+    170,
+    150,
+    195,
+    175
+   ],
+   "note": "knee A, fiber bundles"
+  },
+  {
+   "hex": "#cec1bb",
+   "from": "capsule-inside-living-vittone2023",
+   "box": [
+    210,
+    190,
+    250,
+    215
+   ],
+   "note": "knee A, lower"
+  },
+  {
+   "hex": "#896a6c",
+   "from": "capsule-inside-living-vittone2023",
+   "box": [
+    600,
+    150,
+    625,
+    165
+   ],
+   "note": "knee B, fibers between the vessels"
+  }
+ ],
+ "synovial-vessels-living": [
+  {
+   "hex": "#ae8c99",
+   "from": "capsule-inside-living-vittone2023",
+   "box": [
+    209,
+    83,
+    214,
+    86
+   ],
+   "note": "single small vessel, knee A"
+  },
+  {
+   "hex": "#8d5058",
+   "from": "capsule-inside-living-vittone2023",
+   "box": [
+    517,
+    96,
+    521,
+    99
+   ],
+   "note": "single vessel, knee B"
+  }
+ ],
+ "fat-pad-living": [
+  {
+   "hex": "#bd9740",
+   "from": "fat-pad-living-park2025",
+   "box": [
+    1430,
+    1290,
+    1500,
+    1350
+   ],
+   "note": "bare fat, deep yellow"
+  },
+  {
+   "hex": "#ad9a49",
+   "from": "fat-pad-living-park2025",
+   "box": [
+    1580,
+    1080,
+    1640,
+    1140
+   ],
+   "note": "bare fat, light"
+  },
+  {
+   "hex": "#f2dd8f",
+   "from": "fat-pad-living-park2025",
+   "box": [
+    790,
+    1260,
+    870,
+    1310
+   ],
+   "note": "fat under thin synovium, panel E"
+  },
+  {
+   "hex": "#966b48",
+   "from": "fat-pad-living-park2025",
+   "box": [
+    60,
+    1260,
+    120,
+    1330
+   ],
+   "note": "fat under synovium, panel D, orange pink"
+  }
+ ],
+ "fat-fresh": [
+  {
+   "hex": "#e5c054",
+   "from": "popliteal-vessels-fresh-kim2024",
+   "box": [
+    1640,
+    370,
+    1680,
+    400
+   ],
+   "note": "fat of the hollow of the knee"
+  },
+  {
+   "hex": "#bc9530",
+   "from": "patella-front-fresh-biz2022",
+   "box": [
+    380,
+    490,
+    440,
+    530
+   ],
+   "note": "fat under the skin"
+  }
+ ],
+ "patella-front-fresh": [
+  {
+   "hex": "#d3b48a",
+   "from": "patella-front-fresh-biz2022",
+   "box": [
+    1120,
+    280,
+    1200,
+    310
+   ],
+   "note": "fiber sheet over the bone"
+  },
+  {
+   "hex": "#caa88e",
+   "from": "patella-front-fresh-biz2022",
+   "box": [
+    1070,
+    380,
+    1110,
+    410
+   ],
+   "note": "pink patch"
+  }
+ ],
+ "retinaculum-fresh": [
+  {
+   "hex": "#c3bbad",
+   "from": "patella-front-fresh-biz2022",
+   "box": [
+    500,
+    330,
+    560,
+    370
+   ],
+   "note": "lateral retinaculum held up, thin and grayish white"
+  },
+  {
+   "hex": "#c1bba8",
+   "from": "patella-front-fresh-biz2022",
+   "box": [
+    560,
+    400,
+    600,
+    440
+   ],
+   "note": "same, thinnest part, grayer"
+  }
+ ],
+ "patellar-ligament-fresh": [
+  {
+   "hex": "#d1c395",
+   "from": "patella-front-fresh-biz2022",
+   "box": [
+    1150,
+    1035,
+    1230,
+    1070
+   ],
+   "note": "near the tuberosity"
+  },
+  {
+   "hex": "#a49262",
+   "from": "patella-front-fresh-biz2022",
+   "box": [
+    1040,
+    900,
+    1120,
+    940
+   ],
+   "note": "middle"
+  }
+ ],
+ "patellar-ligament-fixed": [
+  {
+   "hex": "#d7adab",
+   "from": "patella-back-fixed-edama2022",
+   "box": [
+    95,
+    150,
+    115,
+    175
+   ],
+   "note": "fiber strands, specimen A"
+  },
+  {
+   "hex": "#e8d2d3",
+   "from": "patella-back-fixed-edama2022",
+   "box": [
+    315,
+    155,
+    340,
+    175
+   ],
+   "note": "specimen B"
+  }
+ ],
+ "tibial-collateral-fixed": [
+  {
+   "hex": "#c9bead",
+   "from": "tibial-collateral-fixed-kikuchi2025",
+   "box": [
+    80,
+    126,
+    92,
+    140
+   ],
+   "note": "long part, specimen a"
+  },
+  {
+   "hex": "#c6b397",
+   "from": "tibial-collateral-fixed-kikuchi2025",
+   "box": [
+    265,
+    120,
+    280,
+    145
+   ],
+   "note": "specimen b"
+  }
+ ],
+ "popliteal-vein-fresh": [
+  {
+   "hex": "#c48b9e",
+   "from": "popliteal-vessels-fresh-kim2024",
+   "box": [
+    1500,
+    418,
+    1536,
+    432
+   ],
+   "note": "wall, collapsed and pale"
+  },
+  {
+   "hex": "#9c506e",
+   "from": "popliteal-vessels-fresh-kim2024",
+   "box": [
+    1495,
+    462,
+    1530,
+    470
+   ],
+   "note": "fold with blood shining through"
+  }
+ ],
+ "tibial-nerve-fresh": [
+  {
+   "hex": "#ddb598",
+   "from": "popliteal-vessels-fresh-kim2024",
+   "box": [
+    1200,
+    300,
+    1300,
+    320
+   ],
+   "note": "pale pink white cord"
+  },
+  {
+   "hex": "#dfb5a1",
+   "from": "popliteal-vessels-fresh-kim2024",
+   "box": [
+    500,
+    215,
+    560,
+    235
+   ],
+   "note": "same, other knee"
+  }
+ ],
+ "bone-cut-fixed": [
+  {
+   "hex": "#a36a5a",
+   "from": "patella-back-fixed-edama2022",
+   "box": [
+    80,
+    225,
+    105,
+    245
+   ],
+   "note": "spongy bone of the tuberosity, specimen A"
+  },
+  {
+   "hex": "#cfa390",
+   "from": "patella-back-fixed-edama2022",
+   "box": [
+    325,
+    230,
+    345,
+    250
+   ],
+   "note": "same, specimen B"
+  },
+  {
+   "hex": "#b65a20",
+   "from": "femur-cut-fixed-morales2022",
+   "box": [
+    330,
+    420,
+    420,
+    500
+   ],
+   "note": "spongy bone of the condyle; colorant, too orange"
+  }
+ ]
+}

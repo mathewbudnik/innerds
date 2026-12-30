@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credits, licences and what has been checked</title>
+<style>
+@font-face { font-family: Chivo; font-weight: 300 700; src: url("../vendor/fonts/chivo/chivo-latin.woff2") format("woff2"); }
+:root { color-scheme: light dark; }
+body { max-width: 60rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; font: 1rem/1.5 Chivo, system-ui, sans-serif; overflow-wrap: break-word; }
+h1, h2, h3, h4 { line-height: 1.2; margin: 2em 0 .5em; }
+h1 { margin-top: 1rem; }
+a { color: inherit; }
+.wide { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+th, td { border: 1px solid #8888; padding: .4rem .5rem; text-align: left; vertical-align: top; overflow-wrap: break-word; }
+pre { white-space: pre-wrap; border: 1px solid #8888; padding: .75rem; }
+blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 3px solid #8888; }
+textarea { width: 100%; min-width: 11rem; min-height: 5.5em; box-sizing: border-box; font: inherit; field-sizing: content; }
+.said { display: none; }
+button { font: inherit; padding: .6rem 1rem; }
+@media print {
+  button, .no-print, textarea { display: none; }
+  body { max-width: none; font-size: 10pt; }
+  tr, pre { break-inside: avoid; }
+  /* paper does not scroll: a long address breaks, or the last column would be cut off */
+  td a, td code { overflow-wrap: anywhere; }
+  /* a typed answer in full, as text that can run on to the next page; in the list it stands in a row of its own under the question */
+  .said { display: block; min-height: 3em; white-space: pre-wrap; }
+  .said:not(td > .said) { margin: .5rem 0; border: 1px solid #8888; padding: .4rem .5rem; }
+  table:has(.said), table:has(.said) tbody { display: block; }
+  table:has(.said) tr { display: grid; grid-template-columns: 5rem 1fr 1.4fr; break-inside: auto; }
+  table:has(.said) tr > :last-child { grid-column: 1 / -1; }
+  table:has(.said) tr:first-child > :last-child, table:has(.said) td:last-child:empty { display: none; }
+}
+</style>
+<body>
+<h1>Credits, licences and what has been checked</h1>
+<p><a href="../">Back to the atlas</a></p>
+<ul><li><a href="#review-status">What has been checked</a></li><li><a href="#known-gaps">What we know to be wrong or missing</a></li><li><a href="#credits">Credits: whose shapes, pictures and code these are</a></li><li><a href="#licence">Licence of the models and texts</a></li><li><a href="#code">Licence of the code</a></li><li><a href="#accessibility">Accessibility</a></li><li><a href="#help">Report a mistake, help to make it better</a></li><li><a href="../review/">For teachers of anatomy: look it over in 45 minutes</a></li></ul>
+<h2 id="review-status">What has been checked</h2>
+<p><strong>Not yet reviewed by an anatomist. Not yet tried with students.</strong></p>
+<div class="wide"><table>
+<tr><th scope="col">Page</th><th scope="col">Facts</th><th scope="col">Read by a second reader</th><th scope="col">Only the abstract read</th><th scope="col">From Gray 1918</th><th scope="col">Reviewed by an anatomist</th><th scope="col">Tried with students</th></tr>
+<tr><td>The human body</td><td>3422</td><td>yes, 2026-12-29</td><td>125</td><td>1352</td><td>not yet</td><td>not yet</td></tr>
+<tr><td>The human brain</td><td>250</td><td>yes, 2026-12-29</td><td>2</td><td>1</td><td>not yet</td><td>not yet</td></tr>
+<tr><td>The human ear</td><td>125</td><td>yes, 2026-12-27</td><td>9</td><td>20</td><td>not yet</td><td>not yet</td></tr>
+<tr><td>The human eye</td><td>112</td><td>yes, 2026-12-23</td><td>0</td><td>8</td><td>not yet</td><td>not yet</td></tr>
+<tr><td>Female reproductive organs</td><td>136</td><td>yes, 2026-12-29</td><td>33</td><td>11</td><td>not yet</td><td>not yet</td></tr>
+<tr><td>Female pelvis</td><td>131</td><td>yes, 2026-12-29</td><td>32</td><td>12</td><td>not yet</td><td>not yet</td></tr>
+<tr><td>The human heart</td><td>158</td><td>yes, 2026-12-29</td><td>18</td><td>20</td><td>not yet</td><td>not yet</td></tr>
+<tr><td>The human kidney</td><td>58</td><td>yes, 2026-12-29</td><td>0</td><td>6</td><td>not yet</td><td>not yet</td></tr>
+<tr><td>The human knee</td><td>141</td><td>yes, 2026-12-28</td><td>26</td><td>29</td><td>not yet</td><td>not yet</td></tr>
+<tr><td>The human liver</td><td>118</td><td>yes, 2026-12-29</td><td>22</td><td>10</td><td>not yet</td><td>not yet</td></tr>
+<tr><td>The human lungs</td><td>130</td><td>yes, 2026-12-29</td><td>0</td><td>9</td><td>not yet</td><td>not yet</td></tr>
+<tr><td>A human lymph node</td><td>85</td><td>yes, 2026-12-29</td><td>18</td><td>14</td><td>not yet</td><td>not yet</td></tr>
+<tr><td>Male reproductive organs</td><td>148</td><td>yes, 2026-12-29</td><td>23</td><td>22</td><td>not yet</td><td>not yet</td></tr>
+<tr><td>A human muscle</td><td>125</td><td>yes, 2026-12-29</td><td>25</td><td>4</td><td>not yet</td><td>not yet</td></tr>
+<tr><td>The human pancreas</td><td>133</td><td>yes, 2026-12-28</td><td>31</td><td>30</td><td>not yet</td><td>not yet</td></tr>
+<tr><td>Human skin</td><td>89</td><td>yes, 2026-12-29</td><td>19</td><td>0</td><td>not yet</td><td>not yet</td></tr>
+<tr><td>The human stomach</td><td>88</td><td>yes, 2026-12-29</td><td>22</td><td>12</td><td>not yet</td><td>not yet</td></tr>
+</table></div>
+<h3 id="review-statuswhat-the-words-mean">What the words mean</h3>
+<p><strong>Facts.</strong> A fact has a label, a value and a named source. Facts of parts, joints, landmarks, spaces and muscle groups are counted; left and right share theirs. All pages together have 5,449: 5,127 from named sources, and 322 on the whole body about the model itself, nearly all of them sizes a script measured on it.</p>
+<p><strong>Second reader.</strong> Someone other than the writer opened the source and compared it with the fact. Writers and second readers were AI agents. No physician or teacher has looked at the facts yet. The date is that of the newest reading on the page; other facts of the page may have been read earlier. This is a check of the texts against their sources. It is not a review by an expert, and we do not call it one.</p>
+<p><strong>Open.</strong> Facts without a record of such a reading: 0. A fact counts as open as soon as it is new, reworded or rests on another source, until a second reader has compared it. The record of what was read is kept fact by fact in <code>source/research/release/facts-read.json</code>.</p>
+<p><strong>Only the abstract.</strong> For about 410 facts only the abstract of the paper could be read, not the paper itself. The licence line of the source, or its title, says so.</p>
+<p><strong>Gray 1918.</strong> About 1,560 facts rest on Gray's Anatomy of 1918. Most anatomy has not changed since then, but ages, lengths and shares may have.</p>
+<p><strong>Anatomist.</strong> An expert has gone through the page: names, shapes, facts. When that has happened it will say here who, when, which version and what was looked at, with their written consent:</p>
+<blockquote>
+<p>Reviewed by [name, qualification, institution] on [date], version [version]: names, shapes, facts. Open points: [link].</p>
+</blockquote>
+<p>If the page changes later, the line gets the words &quot;changed since this review&quot;.</p>
+<p><strong>Students.</strong> Students have done the five tasks of <a href="../review/students.html">review/students.md</a> while someone watched.</p>
+<h3 id="review-statushow-much-comes-from-a-scan">How much comes from a scan</h3>
+<p>A part can say that it is not a true copy of a real one. This is how many do:</p>
+<div class="wide"><table>
+<tr><th scope="col">Page</th><th scope="col">Parts</th><th scope="col">Schematic</th><th scope="col">Approximate</th><th scope="col">Reconstruction</th><th scope="col">Partly modeled</th><th scope="col">False color</th><th scope="col">No mark</th></tr>
+<tr><td>The human body</td><td>892</td><td>274</td><td>5</td><td>0</td><td>42</td><td>0</td><td>571</td></tr>
+<tr><td>The human brain</td><td>118</td><td>12</td><td>101</td><td>0</td><td>0</td><td>5</td><td>0</td></tr>
+<tr><td>The human ear</td><td>29</td><td>9</td><td>10</td><td>10</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>The human eye</td><td>23</td><td>0</td><td>0</td><td>23</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Female reproductive organs</td><td>46</td><td>0</td><td>0</td><td>46</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Female pelvis</td><td>45</td><td>0</td><td>0</td><td>45</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>The human heart</td><td>39</td><td>8</td><td>25</td><td>6</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>The human kidney</td><td>13</td><td>0</td><td>0</td><td>13</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>The human knee</td><td>34</td><td>7</td><td>0</td><td>27</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>The human liver</td><td>26</td><td>6</td><td>15</td><td>0</td><td>0</td><td>5</td><td>0</td></tr>
+<tr><td>The human lungs</td><td>46</td><td>4</td><td>17</td><td>0</td><td>0</td><td>25</td><td>0</td></tr>
+<tr><td>A human lymph node</td><td>21</td><td>6</td><td>5</td><td>10</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Male reproductive organs</td><td>46</td><td>16</td><td>2</td><td>28</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>A human muscle</td><td>31</td><td>21</td><td>0</td><td>10</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>The human pancreas</td><td>30</td><td>0</td><td>0</td><td>30</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Human skin</td><td>35</td><td>0</td><td>14</td><td>21</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>The human stomach</td><td>22</td><td>6</td><td>0</td><td>16</td><td>0</td><td>0</td><td>0</td></tr>
+</table></div>
+<ul>
+<li><strong>Schematic:</strong> a drawing that explains, not a likeness.</li>
+<li><strong>Approximate:</strong> the size or the place does not come from a measured drawing.</li>
+<li><strong>Reconstruction:</strong> built from published sizes or descriptions.</li>
+<li><strong>Partly modeled:</strong> a piece of the shape was added or redrawn by us. The note says which.</li>
+<li><strong>False color:</strong> the color is a code.</li>
+<li><strong>No mark:</strong> no part of the page's making says otherwise. On the whole body the shape follows a scan, but it may have been joined, smoothed, moved, cut or colored by us.</li>
+</ul>
+<p>What is wrong or missing is listed page by page in <a href="../licences/#known-gaps">KNOWN-GAPS.md</a>.</p>
+<h3 id="review-statusfor-programs">For programs</h3>
+<p><code>site/review.json</code> holds the same data for each page. <code>tools/build_review.mjs</code> writes it and explains every field in its head. In short: <code>facts</code>; <code>measured</code>; <code>abstract_only</code>; <code>gray_1918</code>; <code>second_reader</code> with <code>done</code>, <code>date</code> and <code>open</code>; <code>anatomist</code> and <code>students</code>, both <code>null</code> until it has happened.</p>
+<h2 id="known-gaps">What we know to be wrong or missing</h2>
+<p>As of December 29, 2026. For each page: first what is wrong, then what is drawn or chosen, then what is missing. What is not listed was not noticed, or nobody looked. No anatomist has gone through the pages yet. Sizes were measured on the models by script and may have moved a little since.</p>
+<p>If you find something that is not here, please tell us: <a href="../licences/#help">CONTRIBUTING.md</a>.</p>
+<h3 id="known-gapswhole-body">Whole body</h3>
+<p><strong>Wrong, or far from the usual</strong></p>
+<ul>
+<li>The common carotid arteries lie in front of the lower ends of the thyroid gland. They should lie beside and behind it.</li>
+<li>Above the groin the femoral nerve runs through bowel and muscle: up to about 13 mm deep in the descending colon on the left, about 10 mm in psoas major.</li>
+<li>Below the knee the tibial nerve cuts into the calf muscles, up to about 1 cm.</li>
+<li>The hypoglossal nerve runs through solid bone, because the canal for it is closed in this skull. Arteries of the head do the same in four canals, and some sacral nerves in the sacrum.</li>
+<li>The azygos vein lies up to about 5 mm inside some thoracic vertebrae.</li>
+<li>The parotid glands are about a third of the usual size, the submandibular glands about half.</li>
+<li>The medial circumflex femoral artery leaves the outer side of its parent.</li>
+<li>The external jugular vein is 5.6 mm wide; 9.3 mm is usual. The superior vena cava is short, about 3.5 cm.</li>
+<li>One deep vein runs beside each artery of the arm. Usually there are two.</li>
+<li>The middle rectal arteries are drawn on both sides, although most people have none or only one.</li>
+<li>The pubic disc is too wide (about 13 mm in front; 3 to 6 is usual). The lateral meniscus is about 18 percent too wide, the posterior cruciate ligament about a fifth too short, multifidus too thin at the lower back.</li>
+<li>The lowest tendon of the adductor magnus ends about 7 mm short of the adductor tubercle.</li>
+<li>The popliteal artery forks low: the anterior tibial artery leaves it about 5 cm below the head of the fibula; 3 cm is usual. The inferior vena cava begins in front of L4, one vertebra high.</li>
+<li>The front of the olfactory tract hangs free under the frontal lobe.</li>
+<li>The left lower lobe of the lung is larger than the upper. CT studies find them about equal.</li>
+<li>The sigmoid colon is short and bends only once. The urethra measures 169 mm; 175 to 222 is usual.</li>
+<li>In places a deep part shows as a small chip through the one above it, and vessels or nerves dip a few millimeters into a neighbor.</li>
+</ul>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>The body is one man's. The lungs come from another man and were bent to fit.</li>
+<li>Nerves, nearly all ligaments, joint capsules, joint discs, tendon ends, the thyroid, the salivary glands, the lower rib cartilages and many vessels of the face, neck and pelvis are drawn from descriptions and published sizes. They show the usual course, not this man's.</li>
+<li>Where the source had a vessel or a small muscle on one side only, the other side is its mirror image.</li>
+<li>The number of fine nerves and of small vessels to the bowel is far lower than in life.</li>
+</ul>
+<p><strong>Missing</strong></p>
+<ul>
+<li>A woman's whole body, breast, wisdom teeth.</li>
+<li>Quiz: questions about facts exist for this page only. Their wrong answers are true facts of other parts; Claude, an AI model, read them all to take out those that would also be right. No teacher has. Skin, reproductive organs and the anal region are not asked here.</li>
+<li>Labrum of the hip, ligaments of the finger joints, most bursae, tendon sheaths.</li>
+<li>Pleura, pericardium and peritoneum with its folds: no shape of the linings of chest and abdomen.</li>
+<li>A map of the skin by spinal nerve (dermatomes).</li>
+<li>Ansa cervicalis, pectoral, thoracodorsal and splanchnic nerves, and others.</li>
+<li>Small branches of the vessels of throat, teeth, tongue, thyroid, cerebellum and scalp.</li>
+</ul>
+<h3 id="known-gapsbrain">Brain</h3>
+<p><strong>Wrong, or far from the usual</strong></p>
+<ul>
+<li>A few shapes of the source have sizes that do not fit measured brains. They were kept, and their sheets say so.</li>
+</ul>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>The shapes go back to an atlas made from the brain of one woman. The two halves are mirror images, the right one pushed about by a few millimeters.</li>
+<li>Sixteen shapes carried a name in the source that did not fit. We renamed them.</li>
+<li>Three shapes hold a neighbor as well, and their names say so: subthalamic nucleus with zona incerta, fornix with mammillothalamic tract, postcentral gyrus with parietal operculum.</li>
+<li>The arterial circle is drawn complete. In many people a part of it is thin or missing.</li>
+<li>Vessels, arachnoid mater, folia of the cerebellum, nerve roots, olfactory bulbs and pituitary gland are drawn.</li>
+</ul>
+<p><strong>Missing:</strong> dura mater, choroid plexus, septum pellucidum, seven pairs of cranial nerves.</p>
+<h3 id="known-gapsheart">Heart</h3>
+<p><strong>Wrong, or far from the usual</strong></p>
+<ul>
+<li>The walls are thicker than in life, as they are after death. The front wall of the right ventricle measures 4.0 mm; 2.8 is the average.</li>
+<li>The rings of the mitral and tricuspid valves are wide, the left atrium and its auricle small.</li>
+</ul>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>The conducting system is drawn by rule. A scan does not show it.</li>
+<li>Valve leaflets, chordae tendineae, papillary muscles, trabeculae and the windings of the coronary vessels are drawn by rule.</li>
+<li>All four valves are shut at once. In life they never are.</li>
+</ul>
+<p><strong>Missing:</strong> moderator band, pericardium, fibrous skeleton.</p>
+<h3 id="known-gapslungs">Lungs</h3>
+<p><strong>Wrong, or far from the usual</strong></p>
+<ul>
+<li>The outline is that of a full breath in, the volume inside only that of a breath out (2.5 liters).</li>
+<li>Right segments 4 and 5 are about one and a half times too large.</li>
+<li>Both main bronchi slope alike. In most people the right one is steeper.</li>
+</ul>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>The borders of the segments were cut by the nearest branch. All fine twigs and cartilage plates are drawn by rule.</li>
+</ul>
+<p><strong>Missing:</strong> the alveoli, and the pleura except round the root of each lung.</p>
+<h3 id="known-gapsliver">Liver</h3>
+<p><strong>Wrong, or far from the usual</strong></p>
+<ul>
+<li>The left hepatic vein runs between segments 2 and 3 here.</li>
+<li>Segment 5 is small and segment 6 large.</li>
+<li>The falciform ligament is attached along 133 mm; 83 is the average. The gallbladder holds only 14 mL.</li>
+<li>The central vein of the lobule is drawn about twice as wide as it is.</li>
+</ul>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>All borders of the segments, all branches beyond the first forks, the bare area and the ligaments.</li>
+</ul>
+<h3 id="known-gapskidney">Kidney</h3>
+<p><strong>Wrong, or far from the usual</strong></p>
+<ul>
+<li>The pyramids take up about half the room measured on scans (21 cm³ against 41).</li>
+<li>The renal sinus is narrow.</li>
+</ul>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>The whole inside, from measurements: nine minor calyces, eleven pyramids. The capsule lifts off as one shell.</li>
+</ul>
+<h3 id="known-gapsstomach">Stomach</h3>
+<p><strong>Wrong, or far from the usual</strong></p>
+<ul>
+<li>The lesser curvature is short, 12 cm. The sheet names 20 cm, measured in living people by MRI; in men after death it was 28.</li>
+<li>The fundus is low (5.4 cm above the inlet; 6 to 10 is usual). The folds stand twice as far apart as measured, and the wall is a little thick.</li>
+</ul>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>The course of the three muscle layers, the branches of the vessels and the twigs of the vagus nerve.</li>
+</ul>
+<p><strong>Missing:</strong> lymph nodes in the fat along the curvatures.</p>
+<h3 id="known-gapspancreas">Pancreas</h3>
+<p><strong>Wrong, or far from the usual</strong></p>
+<ul>
+<li>The gland is small (52 cm³ against 72 on average) and its duct short (14.5 cm against 16.5).</li>
+<li>The folds of the duodenum are low.</li>
+</ul>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>Lobules, side branches, small vessels and the loops of the splenic artery.</li>
+</ul>
+<h3 id="known-gapseye">Eye</h3>
+<p><strong>Wrong, or far from the usual</strong></p>
+<ul>
+<li>The superior oblique lies at the edge of what has been measured.</li>
+</ul>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>The curves of the muscles between their ends, ciliary body, zonular fibers, trabecular meshwork.</li>
+<li>Iris and retina come from photographs of two people. Vessels beyond the edge of the picture are drawn.</li>
+</ul>
+<h3 id="known-gapsear">Ear</h3>
+<p><strong>Wrong, or far from the usual</strong></p>
+<ul>
+<li>The bony semicircular canals are 1.1 to 1.6 mm wide; 0.8 is usual.</li>
+</ul>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>One ear made from several people. The inside of the cochlea, the slice with the hair cells, the nerves, the auditory tube and the small muscles are drawn from published sizes.</li>
+</ul>
+<p><strong>Missing:</strong> ligaments of the ossicles, geniculate ganglion, endolymphatic duct.</p>
+<h3 id="known-gapsknee">Knee</h3>
+<p><strong>Wrong, or far from the usual</strong></p>
+<ul>
+<li>The anterior cruciate ligament is too flat seen from the side (47 degrees; 55 is the average).</li>
+<li>The infrapatellar fat pad is narrow (49 mm against 75).</li>
+<li>The patella comes from another man. It sits higher than on the body map, but still fairly low for a knee, within the healthy range.</li>
+</ul>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>Each cruciate ligament is one band. In life one can tell two bundles.</li>
+<li>Everything but the bones: cartilage, menisci, ligaments, capsule.</li>
+</ul>
+<h3 id="known-gapsmuscle-biceps">Muscle (biceps)</h3>
+<p><strong>Wrong, or far from the usual</strong></p>
+<ul>
+<li>The sheet of tendon inside the muscle is 22 mm wide; 40 was measured.</li>
+<li>In the enlarged views the seams between bundles are 3 to 7 times too wide, and the sarcomere is drawn too thick on purpose.</li>
+</ul>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>One artery stands for several. Many microscopic sizes were measured in other muscles or in animals.</li>
+</ul>
+<h3 id="known-gapsskin">Skin</h3>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>Everything. Two blocks of skin, built from published sizes and not from a scan.</li>
+</ul>
+<p><strong>Missing:</strong> Merkel and Ruffini endings, stratum lucidum, lymph vessels.</p>
+<h3 id="known-gapslymph-node">Lymph node</h3>
+<p><strong>Wrong, or far from the usual</strong></p>
+<ul>
+<li>The venules and the cells of the follicle are two to three times too large.</li>
+</ul>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>Everything. No node was scanned. Many figures come from mice, rats and sheep, and are marked.</li>
+</ul>
+<h3 id="known-gapsmale-reproductive-organs">Male reproductive organs</h3>
+<p><strong>Wrong, or far from the usual</strong></p>
+<ul>
+<li>The urethra is 18 cm long, below the average.</li>
+</ul>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>Tilt and height of the testes. The tints of the prostate's zones are a code.</li>
+</ul>
+<p><strong>Missing:</strong> the appendix of the testis.</p>
+<h3 id="known-gapsfemale-reproductive-organs">Female reproductive organs</h3>
+<p><strong>Wrong, or far from the usual</strong></p>
+<ul>
+<li>The uterosacral and cardinal ligaments are too small, about half to two thirds of the measured length.</li>
+<li>The wall of the vagina is too thick (3 to 5 mm against 2 to 3).</li>
+<li>The organs are spread wider than the pelvis behind them, and the bladder stands above the pubic bones.</li>
+</ul>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>The organs are spread out as in a book, not as they lie in life. The page &quot;Female pelvis&quot; shows them in place.</li>
+</ul>
+<p><strong>Missing:</strong> the labia and the skin.</p>
+<h3 id="known-gapsfemale-pelvis">Female pelvis</h3>
+<p><strong>Wrong, or far from the usual</strong></p>
+<ul>
+<li>The uterosacral and cardinal ligaments are about half as long as in dissections.</li>
+<li>The gap in the pelvic floor is a third larger than the average.</li>
+<li>The ureter passes 17 mm from the cervix; 23 is the average.</li>
+</ul>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>The places of ovaries, tubes, bladder, urethra, rectum, clitoris and vestibular bulbs.</li>
+<li>The sizes come from women who were lying down. Only the pelvis was turned upright.</li>
+</ul>
+<p><strong>Missing:</strong> the loops of bowel that lie on the uterus, most of the fat, the skin.</p>
+<h3 id="known-gapssports">Sports</h3>
+<p><strong>Drawn or chosen by us</strong></p>
+<ul>
+<li>Each ranking comes from one study or one review. Studies differ in whom they followed and in what they counted as an injury, so the sports cannot be compared with each other, nor women with men in soccer.</li>
+<li>The studies count by region of the body. Which bones, ligaments and muscles light up for a region is our choice.</li>
+<li>The muscles at work come from small studies of single movements. They are not a full list of the muscles a sport uses.</li>
+<li>For the shoulder in college swimmers the text and the table of the study disagree for women (31.3% and 36.8%). We use the table.</li>
+<li>The signs of an injury, its severity and when to get help come from pages of the NHS in the United Kingdom, written for the public, and from single studies. The times until athletes were back come from elite or college athletes with medical staff, so they do not foretell anybody's own recovery. No physician has read these texts. The lists of warning signs are shortened.</li>
+<li>One AI reader wrote and checked the signs, basketball, and four injuries: iliotibial band syndrome, bone stress injury, plantar fasciitis and concussion. No second reader has compared them with their sources yet.</li>
+<li>Not every injury has a line on how serious it can be, because we found no source we could read for it.</li>
+</ul>
+<p><strong>Missing:</strong> all sports but running, soccer, basketball and swimming. For several papers on college sports in the United States our second reader could open only the abstract.</p>
+<h3 id="known-gapssources-and-tests">Sources and tests</h3>
+<ul>
+<li>For some facts only the abstract of a paper could be read, and many rest on Gray's Anatomy of 1918 alone. <a href="../licences/#review-status">REVIEW-STATUS.md</a> gives the numbers.</li>
+<li>The atlas has not been tried on a real phone.</li>
+</ul>
+<h2 id="credits">Attribution</h2>
+<p>Written by <code>tools/build_release.mjs</code> from the pages themselves and from the list of sources kept with the project. Do not edit it by hand.</p>
+<p>CC BY 4.0 means <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a> throughout. HRA is the Human Reference Atlas of the HuBMAP consortium. None of the people and institutions named here has reviewed or endorsed this atlas.</p>
+<h3 id="creditsshapes">Shapes</h3>
+<div class="wide"><table>
+<tr><th scope="col">Source</th><th scope="col">Where used</th><th scope="col">Licence</th><th scope="col">Credit line</th><th scope="col">Changes</th><th scope="col">Address</th></tr>
+<tr><td>BodyParts3D 4.0</td><td>body (most shapes); kidney, knee, liver, lungs, male, muscle, pancreas, stomach (outlines, places, courses); eye (places only)</td><td>CC BY 4.0. An older site of the project still names CC BY-SA 2.1 Japan: see LICENSE-MODELS.md</td><td>&quot;BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International&quot;</td><td>joined, thinned, smoothed, moved, cut, painted; on organ pages mostly remodeled after it</td><td><a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html</a></td></tr>
+<tr><td>HRA lung, male, v1.4</td><td>body, lungs</td><td>CC BY 4.0</td><td>Browne, Kristen, and Heidi Schlehlein. 2024. &quot;3D Reference Organ for Lung, Male v1.4.&quot; <a href="https://doi.org/10.48539/HBM532.KLZD.394">https://doi.org/10.48539/HBM532.KLZD.394</a></td><td>bent to fit the chest of another man, painted</td><td><a href="https://cdn.humanatlas.io/digital-objects/ref-organ/lung-male/v1.4/metadata.json">https://cdn.humanatlas.io/digital-objects/ref-organ/lung-male/v1.4/metadata.json</a></td></tr>
+<tr><td>HRA heart, male, v1.3</td><td>heart</td><td>CC BY 4.0</td><td>Browne, Kristen, and Heidi Schlehlein. 2024. &quot;3D Reference Organ for Heart, Male v1.3.&quot; <a href="https://doi.org/10.48539/HBM564.WKNG.249">https://doi.org/10.48539/HBM564.WKNG.249</a></td><td>valves shut, walls cut, fat laid on, painted</td><td><a href="https://cdn.humanatlas.io/digital-objects/ref-organ/heart-male/v1.3/metadata.json">https://cdn.humanatlas.io/digital-objects/ref-organ/heart-male/v1.3/metadata.json</a></td></tr>
+<tr><td>HRA blood vasculature, male, v1.3</td><td>heart</td><td>CC BY 4.0</td><td>Browne, Kristen, and Heidi Schlehlein. 2024. &quot;3D Reference Organ for Blood Vasculature, Male v1.3.&quot; <a href="https://doi.org/10.48539/HBM473.XTPP.725">https://doi.org/10.48539/HBM473.XTPP.725</a></td><td>thin vessels rebuilt as tubes, coronary vessels widened</td><td><a href="https://cdn.humanatlas.io/digital-objects/ref-organ/blood-vasculature-male/v1.3/metadata.json">https://cdn.humanatlas.io/digital-objects/ref-organ/blood-vasculature-male/v1.3/metadata.json</a></td></tr>
+<tr><td>HRA brain, male, v1.4</td><td>brain</td><td>CC BY 4.0</td><td>Browne, Kristen, and Heidi Schlehlein. 2024. &quot;3D Reference Organ for Brain, Male v1.4.&quot; <a href="https://doi.org/10.48539/HBM538.NKCT.649">https://doi.org/10.48539/HBM538.NKCT.649</a></td><td>rebuilt, cut, painted</td><td><a href="https://cdn.humanatlas.io/digital-objects/ref-organ/brain-male/v1.4/metadata.json">https://cdn.humanatlas.io/digital-objects/ref-organ/brain-male/v1.4/metadata.json</a></td></tr>
+<tr><td>HRA knee, male, right, v1.2</td><td>knee (patella, joint surfaces)</td><td>CC BY 4.0</td><td>Browne, Kristen. 2024. &quot;3D Reference Organ for Knee, Male, Right v1.2.&quot; <a href="https://doi.org/10.48539/HBM984.JRHT.838">https://doi.org/10.48539/HBM984.JRHT.838</a></td><td>fitted to other bones, remodeled</td><td><a href="https://cdn.humanatlas.io/digital-objects/ref-organ/knee-male-right/v1.2/metadata.json">https://cdn.humanatlas.io/digital-objects/ref-organ/knee-male-right/v1.2/metadata.json</a></td></tr>
+<tr><td>HRA kidney, male, left, v1.3</td><td>kidney (outline)</td><td>CC BY 4.0</td><td>Browne, Kristen, and Heidi Schlehlein. 2024. &quot;3D Reference Organ for Kidney, Male, Left v1.3.&quot; <a href="https://doi.org/10.48539/HBM759.JKKF.434">https://doi.org/10.48539/HBM759.JKKF.434</a></td><td>outline kept, inside modeled</td><td><a href="https://cdn.humanatlas.io/digital-objects/ref-organ/kidney-male-left/v1.3/metadata.json">https://cdn.humanatlas.io/digital-objects/ref-organ/kidney-male-left/v1.3/metadata.json</a></td></tr>
+<tr><td>HRA pelvis, female, v1.3</td><td>female, female-pelvis (bones)</td><td>CC BY 4.0</td><td>Browne, Kristen, and Heidi Schlehlein. 2024. &quot;3D Reference Organ for Pelvis, Female v1.3.&quot; <a href="https://doi.org/10.48539/HBM853.VCFM.778">https://doi.org/10.48539/HBM853.VCFM.778</a></td><td>bones cut, thinned, painted</td><td><a href="https://cdn.humanatlas.io/digital-objects/ref-organ/pelvis-female/v1.3/metadata.json">https://cdn.humanatlas.io/digital-objects/ref-organ/pelvis-female/v1.3/metadata.json</a></td></tr>
+<tr><td>HRA urinary bladder, female, v1.2</td><td>female (outline)</td><td>CC BY 4.0</td><td>Browne, Kristen, and Heidi Schlehlein. 2024. &quot;3D Reference Organ for Urinary Bladder, Female v1.2.&quot; <a href="https://doi.org/10.48539/HBM595.LMKX.573">https://doi.org/10.48539/HBM595.LMKX.573</a></td><td>outline only, remodeled</td><td><a href="https://cdn.humanatlas.io/digital-objects/ref-organ/urinary-bladder-female/v1.2/metadata.json">https://cdn.humanatlas.io/digital-objects/ref-organ/urinary-bladder-female/v1.2/metadata.json</a></td></tr>
+<tr><td>HRA prostate, male, v1.2</td><td>male (zones)</td><td>CC BY 4.0</td><td>Browne, Kristen, and Heidi Schlehlein. 2024. &quot;3D Reference Organ for Prostate, Male v1.2.&quot; <a href="https://doi.org/10.48539/HBM545.CTNV.442">https://doi.org/10.48539/HBM545.CTNV.442</a></td><td>zones fitted into a modeled gland</td><td><a href="https://cdn.humanatlas.io/digital-objects/ref-organ/prostate-male/v1.2/metadata.json">https://cdn.humanatlas.io/digital-objects/ref-organ/prostate-male/v1.2/metadata.json</a></td></tr>
+<tr><td>HRA library as a whole</td><td>all HRA rows above</td><td>&quot;All CCF 3D reference objects are released under Attribution 4.0&quot;</td><td>Browne, Schlehlein, Herr, Quardokus, Bueckle, Börner. 2024. &quot;HuBMAP CCF 3D Reference Object Library.&quot; <a href="https://humanatlas.io/3d-reference-library">https://humanatlas.io/3d-reference-library</a></td><td></td><td><a href="https://hubmapconsortium.github.io/ccf/pages/ccf-3d-reference-library.html">https://hubmapconsortium.github.io/ccf/pages/ccf-3d-reference-library.html</a></td></tr>
+<tr><td>Allen Human Reference Atlas, 3D, 2020 (under the HRA brain)</td><td>brain</td><td>CC BY 4.0 since 2022-09-01</td><td>Ding S.-L. and others (2020). &quot;Allen Human Reference Atlas – 3D, 2020,&quot; RRID:SCR_017764, version 1.0.0. © 2019 Allen Institute for Brain Science. Also cite Ding and others 2016, doi 10.1002/cne.24080</td><td>came to us through the HRA, which mirrored and resized it</td><td><a href="https://community.brain-map.org/t/allen-human-reference-atlas-3d-2020-new/405">https://community.brain-map.org/t/allen-human-reference-atlas-3d-2020-new/405</a></td></tr>
+<tr><td>ICBM 152 2009 template (under the Allen atlas)</td><td>brain, at third hand</td><td>own short licence: any purpose, if the copyright notice stays in all copies</td><td>&quot;Copyright (C) 1993–2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University&quot;</td><td>none by us; no file of it is here</td><td><a href="https://www.bic.mni.mcgill.ca/ServicesAtlases/ICBM152NLin2009">https://www.bic.mni.mcgill.ca/ServicesAtlases/ICBM152NLin2009</a></td></tr>
+<tr><td>Visible Human Project (under the other HRA organs)</td><td>body and lungs (lung), heart, knee, kidney, female, female-pelvis, male</td><td>no licence needed since 2019; terms and conditions</td><td>&quot;Courtesy of the U.S. National Library of Medicine&quot;</td><td>came to us through the HRA</td><td><a href="https://www.nlm.nih.gov/research/visible/getting_data.html">https://www.nlm.nih.gov/research/visible/getting_data.html</a></td></tr>
+<tr><td>OpenEar library, specimen ZETA</td><td>ear: bone, ear bones, eardrum, inner ear; the look of cut bone comes from its CT</td><td>CC BY 4.0</td><td>D. Sieber and others, The OpenEar library of 3D models of the human temporal bone, Scientific Data 2019;6:180297</td><td>turned to the head, thinned, cut, painted</td><td><a href="https://zenodo.org/records/1473724">https://zenodo.org/records/1473724</a></td></tr>
+<tr><td>temporal-bone-atlas (OpenEar repacked)</td><td>ear: the copy that was downloaded</td><td>code MIT; data stay CC BY 4.0 (its README; no LICENSE file)</td><td>&quot;attribute when distributing packs made from it&quot;</td><td>none beyond the row above</td><td><a href="https://github.com/geemod01/temporal-bone-atlas">https://github.com/geemod01/temporal-bone-atlas</a></td></tr>
+<tr><td>FABIAN head-related transfer function data base</td><td>ear: the shell</td><td>CC BY 4.0 for versions 4 and 5. <strong>Versions 1 to 3 were CC BY-NC-SA 4.0</strong></td><td>F. Brinkmann and others, TU Berlin 2017, doi 10.14279/depositonce-5718.5</td><td>right ear cut out, given a thickness</td><td><a href="https://depositonce.tu-berlin.de/items/3b423df7-a764-4ce1-9065-4e6034bba759">https://depositonce.tu-berlin.de/items/3b423df7-a764-4ce1-9065-4e6034bba759</a></td></tr>
+<tr><td>IE-Map</td><td>ear: soft canals and sacs</td><td>CC BY 4.0</td><td>S.-A. Ahmadi and others, Scientific Reports 2021;11:3293</td><td>turned, scaled, bent to fit</td><td><a href="https://github.com/pydsgz/IEMap">https://github.com/pydsgz/IEMap</a></td></tr>
+<tr><td>David and others 2016</td><td>ear: the original of those soft shapes</td><td>CC BY 4.0</td><td>R. David and others, Scientific Reports 2016;6:32772</td><td>as above</td><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5015051/">https://pmc.ncbi.nlm.nih.gov/articles/PMC5015051/</a></td></tr>
+<tr><td>Gray's Anatomy, 20th ed., 1918</td><td>body: skin areas of the nerves (plates 784, 811 to 814, 825, 826, 830, 831 and others) and the pale middle of the diaphragm (figure 391); brain: arteries at the base, grooves of the brainstem; ear: outline of the oval window, cells of the spiral organ (figure 918, plates 915, 930, 931); eye: front edge of the retina (figure 875); kidney: openings of the papillae; knee: bump of the tibia, the two tips between the joint surfaces, front edges of the cartilage (figures 347, 349)</td><td>public domain in the United States; elsewhere the term may differ</td><td>none asked; named here</td><td>drawn anew after the plates, by hand or by rule; no plate is shown</td><td><a href="https://archive.org/details/anatomyofhumanbo1918gray">https://archive.org/details/anatomyofhumanbo1918gray</a></td></tr>
+<tr><td>Piersol (editor), Human Anatomy, 1907</td><td>liver: the lobule (figure 1444) and the lining of the gallbladder (figure 1453); female, female-pelvis: fringes of the uterine tubes; pancreas: lobules (figure 1461); kidney, lymph-node, skin, stomach: arrangement and sizes</td><td>public domain in the United States; elsewhere the term may differ</td><td>none asked; named here</td><td>drawn anew by rule</td><td><a href="https://archive.org/details/humananatomyincl00pierrich">https://archive.org/details/humananatomyincl00pierrich</a></td></tr>
+<tr><td>Cunningham, 1902 and 1920; Sobotta, 1903 and 1906</td><td>brain: arteries at the base, teeth of the dentate nucleus (Cunningham 1920); liver: outline of the bare area (Cunningham 1902); lymph-node: sizes (Sobotta 1903); pancreas: ducts (Sobotta 1906)</td><td>public domain in the United States; elsewhere the term may differ</td><td>none asked; named here</td><td>drawn anew by rule</td><td>listed under the sources of the four pages</td></tr>
+<tr><td>Published measurements</td><td>everything else; all of lymph-node and skin</td><td>sizes and courses are used, no picture or text</td><td>each page's <code>sources</code></td><td></td><td>each page's <code>sources</code></td></tr>
+</table></div>
+<h3 id="creditspictures-and-light">Pictures and light</h3>
+<div class="wide"><table>
+<tr><th scope="col">Source</th><th scope="col">Where used</th><th scope="col">Licence</th><th scope="col">Credit line</th><th scope="col">Changes</th><th scope="col">Address</th></tr>
+<tr><td>&quot;Green iris&quot; by Lizapopova143</td><td>eye: <strong>pixels</strong> of the iris, also visible in <code>eye/poster.jpg</code></td><td>CC BY 4.0</td><td>Lizapopova143, &quot;Green iris&quot;, CC BY 4.0, via Wikimedia Commons</td><td>cut out, unrolled, recolored</td><td><a href="https://commons.wikimedia.org/wiki/File:Green_iris.jpg">https://commons.wikimedia.org/wiki/File:Green_iris.jpg</a></td></tr>
+<tr><td>High-Resolution Fundus Image Database, picture 12_h</td><td>eye: <strong>pixels</strong> of the retina, and its vessels</td><td>CC BY 4.0</td><td>A. Budai and others 2013, doi 10.1155/2013/154860</td><td>light evened out, vessels carried on beyond the edge</td><td><a href="https://www5.cs.fau.de/research/data/fundus-images/">https://www5.cs.fau.de/research/data/fundus-images/</a></td></tr>
+<tr><td>Fundus photograph of a normal left eye, Mikael Häggström</td><td>eye: guide for the even light</td><td>CC0</td><td>none needed</td><td>only its light was used</td><td><a href="https://commons.wikimedia.org/wiki/File:Fundus_photograph_of_normal_left_eye.jpg">https://commons.wikimedia.org/wiki/File:Fundus_photograph_of_normal_left_eye.jpg</a></td></tr>
+<tr><td>&quot;Corazón Humano preparado para canular&quot; by Alexperf</td><td>heart: colors measured, no pixels</td><td>CC BY 3.0 (also GFDL)</td><td>Alexperf, CC BY 3.0, via Wikimedia Commons</td><td>colors read off</td><td><a href="https://commons.wikimedia.org/wiki/File:Coraz%C3%B3n_Humano_preparado_para_canular.JPG">https://commons.wikimedia.org/wiki/File:Coraz%C3%B3n_Humano_preparado_para_canular.JPG</a></td></tr>
+<tr><td>All other pictures inside the glb files</td><td>all pages but body, which has none</td><td>made here by each page's <code>paint.py</code></td><td></td><td></td><td><code>models/inside/&lt;page&gt;/paint.py</code></td></tr>
+<tr><td>Studio Small 08 by Sergej Majboroda</td><td><code>site/env/</code>, light on all pages</td><td>CC0</td><td>none needed</td><td>none</td><td><a href="https://polyhaven.com/a/studio_small_08">https://polyhaven.com/a/studio_small_08</a> and <a href="https://polyhaven.com/license">https://polyhaven.com/license</a></td></tr>
+</table></div>
+<p>The pictures of the pages (<code>poster.jpg</code>) show our own models, so the credits of the page hold for them too.</p>
+<h3 id="creditscode-typeface-and-terms">Code, typeface and terms</h3>
+<div class="wide"><table>
+<tr><th scope="col">Source</th><th scope="col">Where used</th><th scope="col">Licence</th><th scope="col">Credit line</th><th scope="col">Changes</th><th scope="col">Address</th></tr>
+<tr><td>three.js r188</td><td><code>site/vendor/three/</code></td><td>MIT</td><td>&quot;Copyright © 2010-2026 three.js authors&quot;, with the full MIT text</td><td>none known</td><td><a href="https://github.com/mrdoob/three.js/blob/r188/LICENSE">https://github.com/mrdoob/three.js/blob/r188/LICENSE</a></td></tr>
+<tr><td>Draco decoder</td><td><code>site/vendor/three/examples/jsm/libs/draco/</code></td><td>Apache License 2.0</td><td>a copy of the licence must go along</td><td>none known</td><td><a href="https://github.com/google/draco/blob/master/LICENSE">https://github.com/google/draco/blob/master/LICENSE</a></td></tr>
+<tr><td>meshoptimizer decoder</td><td><code>…/libs/meshopt_decoder.module.js</code></td><td>MIT</td><td>&quot;Copyright (c) 2016-2026 Arseny Kapoulkine&quot;, with the full MIT text</td><td>none known</td><td><a href="https://github.com/zeux/meshoptimizer">https://github.com/zeux/meshoptimizer</a></td></tr>
+<tr><td>earcut 3.0.2, inside three.js</td><td><code>site/vendor/three/build/three.core.js</code> (from line 34743), on all pages</td><td>ISC</td><td>&quot;Copyright (c) 2024, Mapbox&quot;, with the full ISC text</td><td>none known</td><td><a href="https://github.com/mapbox/earcut/blob/v3.0.2/LICENSE">https://github.com/mapbox/earcut/blob/v3.0.2/LICENSE</a></td></tr>
+<tr><td>Tabler Icons 3.64.0</td><td>the signs on the buttons: <code>ICON</code> in <code>site/kit/atlas.js</code>, and the arrow in <code>site/about/about.css</code></td><td>MIT</td><td>&quot;Copyright (c) 2020-2026 Paweł Kuna&quot;, with the full MIT text</td><td>none: the paths as they are</td><td><a href="https://github.com/tabler/tabler-icons/blob/v3.64.0/LICENSE">https://github.com/tabler/tabler-icons/blob/v3.64.0/LICENSE</a></td></tr>
+<tr><td>meshoptimizer simplifier</td><td>only <code>source/</code>: the scripts that thin the models need it</td><td>MIT</td><td>&quot;Copyright (c) 2016-2026 Arseny Kapoulkine&quot;, with the full MIT text</td><td>none known</td><td><a href="https://github.com/zeux/meshoptimizer">https://github.com/zeux/meshoptimizer</a></td></tr>
+<tr><td>Chivo</td><td><code>site/vendor/fonts/chivo/</code></td><td>SIL Open Font License 1.1</td><td>&quot;Copyright 2019 The Chivo Project Authors&quot;; <code>OFL.txt</code> must stay beside it</td><td>none; Google's two subsets</td><td><a href="https://github.com/google/fonts/tree/main/ofl/chivo">https://github.com/google/fonts/tree/main/ofl/chivo</a></td></tr>
+<tr><td>Medical Subject Headings (MeSH) 2027</td><td>texts of body; cited on heart, female, female-pelvis</td><td>terms of the U.S. National Library of Medicine</td><td>name the library, claim no endorsement, name the version</td><td>terms and facts used in our own words</td><td><a href="https://www.nlm.nih.gov/databases/download/terms_and_conditions_mesh.html">https://www.nlm.nih.gov/databases/download/terms_and_conditions_mesh.html</a></td></tr>
+<tr><td>Terminologia Anatomica 2 (FIPAT)</td><td>names of the parts</td><td>PDFs CC BY-ND 4.0; the publisher calls single terms public domain</td><td>none asked for single terms</td><td>names only</td><td><a href="https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Front-Matter.pdf">https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Front-Matter.pdf</a></td></tr>
+</table></div>
+<p>The licence texts are in <code>licences/</code> and beside the files they belong to.</p>
+<h3 id="creditspage-by-page">Page by page</h3>
+<p>The credits as each page shows them under More, About. The sources of the facts, with address and licence, stand on the page too and in its <code>manifest.json</code>; facts and sizes were taken from them, put in our own words, and no picture was taken from a modern paper or book. Some shapes were drawn anew after plates of old books; the table &quot;Shapes&quot; names them.</p>
+<h4 id="creditsthe-human-body-body">The human body (<code>body</code>)</h4>
+<p>Shapes and pictures from: BodyParts3D, HRA lung, old drawings, measurements.</p>
+<ul>
+<li>Shapes: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html</a>). Joined, thinned, smoothed at the groin and painted for this page.</li>
+<li>Lungs: Browne, Kristen, and Heidi Schlehlein. 2024. &quot;3D Reference Organ for Lung, Male v1.4.&quot; <a href="https://doi.org/10.48539/HBM532.KLZD.394">https://doi.org/10.48539/HBM532.KLZD.394</a> HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human Male, courtesy of the U.S. National Library of Medicine. Changed: bent to fit this chest, painted.</li>
+<li>Skin areas of the nerves and the pale middle of the diaphragm drawn after plates in Gray's Anatomy, 20th edition, 1918.</li>
+<li>Terms: Medical Subject Headings (MeSH), 2027 version, courtesy of the U.S. National Library of Medicine, which has not reviewed or endorsed this page.</li>
+<li>Facts: 1344 sources, listed on the page.</li>
+</ul>
+<h4 id="creditsthe-human-brain-brain">The human brain (<code>brain</code>)</h4>
+<p>Shapes and pictures from: HRA brain, Allen atlas, old drawings, measurements.</p>
+<ul>
+<li>Shapes: Browne, Kristen, and Heidi Schlehlein. 2024. &quot;3D Reference Organ for Brain, Male v1.4.&quot; <a href="https://doi.org/10.48539/HBM538.NKCT.649">https://doi.org/10.48539/HBM538.NKCT.649</a> HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Based on the Allen Human Reference Atlas – 3D, 2020, © 2019 Allen Institute for Brain Science, S.-L. Ding and others, RRID:SCR_017764, CC BY 4.0, <a href="https://community.brain-map.org/t/allen-human-reference-atlas-3d-2020-new/405">https://community.brain-map.org/t/allen-human-reference-atlas-3d-2020-new/405</a>. Changed: set straight, grooves opened, some names put right, cut, painted. Arteries at the base and some details of the brainstem and cerebellum drawn by rule after Gray's Anatomy, 20th edition, 1918, and Cunningham's Manual of Practical Anatomy, 1920.</li>
+<li>Facts: 145 sources, listed on the page.</li>
+</ul>
+<h4 id="creditsthe-human-ear-ear">The human ear (<code>ear</code>)</h4>
+<p>Shapes and pictures from: OpenEar, FABIAN, IE-Map, David 2016, old drawings, measurements.</p>
+<ul>
+<li>Lighting: Sergej Majboroda, Poly Haven (CC0)</li>
+<li>Bone, ear bones, eardrum and inner ear: D. Sieber and others, The OpenEar library of 3D models of the human temporal bone based on computed tomography and micro-slicing, Scientific Data 2019;6:180297, specimen ZETA, <a href="https://zenodo.org/records/1473724">https://zenodo.org/records/1473724</a>, CC BY 4.0, repacked by geemod01/temporal-bone-atlas; turned to the position of the head and changed for this project. Shell: F. Brinkmann and others, The FABIAN head-related transfer function data base, TU Berlin 2017, <a href="https://doi.org/10.14279/depositonce-5718.5">https://doi.org/10.14279/depositonce-5718.5</a>, CC BY 4.0; right ear cut out, given a thickness and changed. Soft canals and sacs after S.-A. Ahmadi and others, IE-Map, Scientific Reports 2021;11:3293, <a href="https://github.com/pydsgz/IEMap">https://github.com/pydsgz/IEMap</a>, and R. David and others, Scientific Reports 2016;6:32772, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5015051/">https://pmc.ncbi.nlm.nih.gov/articles/PMC5015051/</a>, both CC BY 4.0; turned, scaled and bent to fit. Outline of the oval window and cells of the spiral organ drawn after plates in Gray's Anatomy, 20th edition, 1918.</li>
+<li>Facts: 81 sources, listed on the page.</li>
+</ul>
+<h4 id="creditsthe-human-eye-eye">The human eye (<code>eye</code>)</h4>
+<p>Shapes and pictures from: BodyParts3D, Green iris, Fundus Image Database, one CC0 photograph, old drawings, measurements.</p>
+<ul>
+<li>Modeled from published measurements; places of the ring of tendon, the pulley, the lid lifter, the start of the inferior oblique and the tear gland with the help of BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html</a>); iris after &quot;Green iris&quot; by Lizapopova143, via Wikimedia Commons, <a href="https://commons.wikimedia.org/wiki/File:Green_iris.jpg">https://commons.wikimedia.org/wiki/File:Green_iris.jpg</a>, CC BY 4.0, cut out, unrolled and recolored; back of the eye after picture 12_h of the High-Resolution Fundus Image Database, A. Budai and others 2013, <a href="https://doi.org/10.1155/2013/154860">https://doi.org/10.1155/2013/154860</a>, <a href="https://www5.cs.fau.de/research/data/fundus-images/">https://www5.cs.fau.de/research/data/fundus-images/</a>, CC BY 4.0, its light evened out after a CC0 photograph by Mikael Häggström and its vessels carried on beyond its edge</li>
+<li>Facts: 72 sources, listed on the page.</li>
+</ul>
+<h4 id="creditsfemale-reproductive-organs-female">Female reproductive organs (<code>female</code>)</h4>
+<p>Shapes and pictures from: HRA pelvis, HRA bladder, old drawings, measurements.</p>
+<ul>
+<li>Terms: Medical Subject Headings (MeSH), 2027 version, courtesy of the U.S. National Library of Medicine, which has not reviewed or endorsed this page.</li>
+<li>Bones: Browne, Kristen, and Heidi Schlehlein. 2024. &quot;3D Reference Organ for Pelvis, Female v1.3.&quot; <a href="https://doi.org/10.48539/HBM853.VCFM.778">https://doi.org/10.48539/HBM853.VCFM.778</a> Outline of the bladder: Browne, Kristen, and Heidi Schlehlein. 2024. &quot;3D Reference Organ for Urinary Bladder, Female v1.2.&quot; <a href="https://doi.org/10.48539/HBM595.LMKX.573">https://doi.org/10.48539/HBM595.LMKX.573</a> Both HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human data, courtesy of the U.S. National Library of Medicine. Changed: bones cut, thinned and painted; the bladder modeled anew inside its outline. Uterus, tubes, ovaries, vagina, clitoris, ligaments and vessels modeled from published measurements, the fringes of the tubes after a plate in Human Anatomy, edited by G. A. Piersol, 1907.</li>
+<li>Facts: 90 sources, listed on the page.</li>
+</ul>
+<h4 id="creditsfemale-pelvis-female-pelvis">Female pelvis (<code>female-pelvis</code>)</h4>
+<p>Shapes and pictures from: HRA pelvis, old drawings, measurements.</p>
+<ul>
+<li>Terms: Medical Subject Headings (MeSH), 2027 version, courtesy of the U.S. National Library of Medicine, which has not reviewed or endorsed this page.</li>
+<li>Bones: Browne, Kristen, and Heidi Schlehlein. 2024. &quot;3D Reference Organ for Pelvis, Female v1.3.&quot; <a href="https://doi.org/10.48539/HBM853.VCFM.778">https://doi.org/10.48539/HBM853.VCFM.778</a> HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human data, courtesy of the U.S. National Library of Medicine. Changed: tilted upright, cut, thinned and painted. All organs modeled from published measurements, the fringes of the tubes after a plate in Human Anatomy, edited by G. A. Piersol, 1907.</li>
+<li>Facts: 100 sources, listed on the page.</li>
+</ul>
+<h4 id="creditsthe-human-heart-heart">The human heart (<code>heart</code>)</h4>
+<p>Shapes and pictures from: HRA heart, HRA blood vasculature, colors from Alexperf's photograph, measurements.</p>
+<ul>
+<li>Lighting: Sergej Majboroda, Poly Haven (CC0)</li>
+<li>Color of muscle and fat measured in: Alexperf, 'Corazón Humano preparado para canular', Wikimedia Commons, <a href="https://commons.wikimedia.org/wiki/File:Coraz%C3%B3n_Humano_preparado_para_canular.JPG">https://commons.wikimedia.org/wiki/File:Coraz%C3%B3n_Humano_preparado_para_canular.JPG</a>, CC BY 3.0</li>
+<li>Terms: Medical Subject Headings (MeSH), 2027 version, courtesy of the U.S. National Library of Medicine, which has not reviewed or endorsed this page.</li>
+<li>Shapes: Browne, Kristen, and Heidi Schlehlein. 2024. '3D Reference Organ for Heart, Male v1.3.' <a href="https://doi.org/10.48539/HBM564.WKNG.249">https://doi.org/10.48539/HBM564.WKNG.249</a> and '3D Reference Organ for Blood Vasculature, Male v1.3.' <a href="https://doi.org/10.48539/HBM473.XTPP.725">https://doi.org/10.48539/HBM473.XTPP.725</a>. HuBMAP CCF 3D Reference Object Library. CC BY 4.0. Made from the Visible Human Male, courtesy of the U.S. National Library of Medicine. Changed: valves shut, walls cut, thin vessels rebuilt as round tubes, coronary vessels widened, fat laid on, surfaces painted.</li>
+<li>Facts: 87 sources, listed on the page.</li>
+</ul>
+<h4 id="creditsthe-human-kidney-kidney">The human kidney (<code>kidney</code>)</h4>
+<p>Shapes and pictures from: HRA kidney, BodyParts3D, old drawings, measurements.</p>
+<ul>
+<li>Outline: Browne, Kristen, and Heidi Schlehlein. 2024. &quot;3D Reference Organ for Kidney, Male, Left v1.3.&quot; <a href="https://doi.org/10.48539/HBM759.JKKF.434">https://doi.org/10.48539/HBM759.JKKF.434</a> HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human Male, courtesy of the U.S. National Library of Medicine. Changed: made a little narrower and thinner, rounder at the lower end, painted. Place, tilt and course of the ureter after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html</a>). The inside and the adrenal gland modeled from published measurements.</li>
+<li>Facts: 44 sources, listed on the page.</li>
+</ul>
+<h4 id="creditsthe-human-knee-knee">The human knee (<code>knee</code>)</h4>
+<p>Shapes and pictures from: BodyParts3D, HRA knee, old drawings, measurements.</p>
+<ul>
+<li>Femur, tibia, fibula and the courses of ligaments, vessels and nerve after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html</a>). Patella and the outlines of the joint surfaces after Browne, Kristen. 2024. &quot;3D Reference Organ for Knee, Male, Right v1.2.&quot; <a href="https://doi.org/10.48539/HBM984.JRHT.838">https://doi.org/10.48539/HBM984.JRHT.838</a> HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human Male, courtesy of the U.S. National Library of Medicine. Both changed: reshaped, scaled to fit each other, painted. A few outlines at the ends of the bones after Gray's Anatomy, 20th edition, 1918. Everything else modeled for this page.</li>
+<li>Facts: 76 sources, listed on the page.</li>
+</ul>
+<h4 id="creditsthe-human-liver-liver">The human liver (<code>liver</code>)</h4>
+<p>Shapes and pictures from: BodyParts3D, old drawings, measurements.</p>
+<ul>
+<li>Liver, gallbladder, ducts and large vessels after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html</a>); cut, smoothed, rebuilt in part and painted. The lobule drawn by rule after figure 1444 of Human Anatomy, edited by G. A. Piersol, 1907.</li>
+<li>Facts: 80 sources, listed on the page.</li>
+</ul>
+<h4 id="creditsthe-human-lungs-lungs">The human lungs (<code>lungs</code>)</h4>
+<p>Shapes and pictures from: BodyParts3D, HRA lung, measurements.</p>
+<ul>
+<li>Bronchi, lung arteries and lung veins after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html</a>); rebuilt as smooth tubes and painted. Lobes: Browne, Kristen, and Heidi Schlehlein. 2024. &quot;3D Reference Organ for Lung, Male v1.4.&quot; <a href="https://doi.org/10.48539/HBM532.KLZD.394">https://doi.org/10.48539/HBM532.KLZD.394</a> HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human Male, courtesy of the U.S. National Library of Medicine. Changed: scaled and bent to fit this chest, the fissures moved, painted. Trachea, cartilage, the pleura round the root and the finest twigs modeled from published measurements.</li>
+<li>Facts: 47 sources, listed on the page.</li>
+</ul>
+<h4 id="creditsa-human-lymph-node-lymph-node">A human lymph node (<code>lymph-node</code>)</h4>
+<p>Shapes and pictures from: old drawings, measurements.</p>
+<ul>
+<li>Modeled for this page from published measurements of human lymph nodes.</li>
+<li>Facts: 41 sources, listed on the page.</li>
+</ul>
+<h4 id="creditsmale-reproductive-organs-male">Male reproductive organs (<code>male</code>)</h4>
+<p>Shapes and pictures from: BodyParts3D, HRA prostate, measurements.</p>
+<ul>
+<li>Modeled from published measurements. Places and courses of the organs, penis, pelvis and floor muscles after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html</a>); changed. Zones of the prostate: Browne, Kristen, and Heidi Schlehlein. 2024. &quot;3D Reference Organ for Prostate, Male v1.2.&quot; <a href="https://doi.org/10.48539/HBM545.CTNV.442">https://doi.org/10.48539/HBM545.CTNV.442</a> HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human Male, courtesy of the U.S. National Library of Medicine. Changed: fitted into a modeled gland, tinted.</li>
+<li>Facts: 91 sources, listed on the page.</li>
+</ul>
+<h4 id="creditsa-human-muscle-muscle">A human muscle (<code>muscle</code>)</h4>
+<p>Shapes and pictures from: BodyParts3D, measurements.</p>
+<ul>
+<li>Bellies, tendon paths and bones after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html</a>); the ends rebuilt, painted. Everything else modeled for this page.</li>
+<li>Facts: 75 sources, listed on the page.</li>
+</ul>
+<h4 id="creditsthe-human-pancreas-pancreas">The human pancreas (<code>pancreas</code>)</h4>
+<p>Shapes and pictures from: BodyParts3D, old drawings, measurements.</p>
+<ul>
+<li>Outline of the gland, course of the duodenum, ducts and large vessels after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html</a>); remodeled and painted. Everything else modeled for this page.</li>
+<li>Facts: 70 sources, listed on the page.</li>
+</ul>
+<h4 id="creditshuman-skin-skin">Human skin (<code>skin</code>)</h4>
+<p>Shapes and pictures from: old drawings, measurements.</p>
+<ul>
+<li>Modeled for this page from published measurements of human skin.</li>
+<li>Facts: 73 sources, listed on the page.</li>
+</ul>
+<h4 id="creditsthe-human-stomach-stomach">The human stomach (<code>stomach</code>)</h4>
+<p>Shapes and pictures from: BodyParts3D, old drawings, measurements.</p>
+<ul>
+<li>Outline after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (<a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html</a>); remodeled and painted. Everything else modeled for this page.</li>
+<li>Facts: 91 sources, listed on the page.</li>
+</ul>
+<h2 id="licence">Licence of the models and texts</h2>
+<p>The models, the pictures of the pages, the descriptions, the facts in our words, the lists and the quiz of Innerds are licensed under the <strong>Creative Commons Attribution 4.0 International License (CC BY 4.0)</strong>.</p>
+<ul>
+<li>In short: <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a></li>
+<li>In full: <a href="https://creativecommons.org/licenses/by/4.0/legalcode.en">https://creativecommons.org/licenses/by/4.0/legalcode.en</a></li>
+</ul>
+<p>You may copy, change and share them, also for money, if you give credit, link to the licence and say what you changed.</p>
+<p><strong>Credit line:</strong></p>
+<blockquote>
+<p>Mathew Budnik, Innerds, version 1.0, <a href="https://innerds.pages.dev/">https://innerds.pages.dev/</a>, CC BY 4.0 (<a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a>)</p>
+</blockquote>
+<p>If you take a model, give the credits of its page as well. They are in <a href="../licences/#credits">ATTRIBUTION.md</a>, and every model carries them inside the file (<code>asset.copyright</code>).</p>
+<h3 id="licencewhat-stays-under-others-terms">What stays under others' terms</h3>
+<p>This licence covers only what was made for this atlas. These parts belong to others:</p>
+<div class="wide"><table>
+<tr><th scope="col">What</th><th scope="col">Terms</th></tr>
+<tr><td>Shapes from BodyParts3D, the Human Reference Atlas, the Allen Human Reference Atlas, OpenEar, FABIAN and IE-Map</td><td>CC BY 4.0, with their own credit lines</td></tr>
+<tr><td>Two photographs on the eye page (iris, back of the eye)</td><td>CC BY 4.0, with their own credit lines</td></tr>
+<tr><td>What the sports pages say about the signs of an injury and when to get help, where the NHS is named as the source: adapted from pages of nhs.uk, in our own words</td><td>Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a></td></tr>
+<tr><td>The light, Studio Small 08 by Poly Haven</td><td>CC0, free for any use</td></tr>
+<tr><td>Old plates that some shapes were drawn after (Gray 1918, Piersol 1907, Cunningham 1902 and 1920, Sobotta 1903 and 1906)</td><td>public domain in the United States; elsewhere this was not checked</td></tr>
+<tr><td>three.js, earcut (inside three.js), the Draco decoder, meshoptimizer</td><td>MIT, ISC, Apache 2.0, MIT; texts in <code>licences/</code></td></tr>
+<tr><td>The typeface Chivo</td><td>SIL Open Font License 1.1; text beside the files</td></tr>
+<tr><td>The code of this atlas</td><td>MIT, see <a href="../licences/#code">LICENSE</a></td></tr>
+</table></div>
+<p><strong>BodyParts3D is offered under two licences.</strong> The archive that our files come from, <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html">https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html</a>, states CC BY 4.0 (updated 2025-02-27). The older site of the project, <a href="https://lifesciencedb.jp/bp3d/info/license/index.html">https://lifesciencedb.jp/bp3d/info/license/index.html</a>, still names CC BY-SA 2.1 Japan, which asks that changed copies are shared under the same terms, and points to the archive for the details. We follow the archive. Both pages were read on December 29, 2026. We have not asked the makers yet. If you want to be certain before you reuse these shapes, ask the Database Center for Life Science.</p>
+<p><strong>The two photographs of eyes.</strong> Their licences allow the use. Whether the two people in them agreed is not known to us: the page of the iris says nothing about it, and the page of the retina was not read for it. Some other colors of the eye were measured in photographs under share-alike licences; no such photograph is part of the atlas.</p>
+<p>The papers and books behind the facts are not part of the atlas. Facts and sizes were taken from them, in our own words. No picture was taken from a modern paper or book. Each has its own licence, named on the page.</p>
+<p>The names of the makers of these sources do not mean that they endorse the atlas.</p>
+<h3 id="licenceno-warranty">No warranty</h3>
+<p>The models and texts come as they are. They are for learning, not for medical decisions.</p>
+<h2 id="code">Licence of the code</h2>
+<pre>MIT License
+
+Copyright (c) 2026 Mathew Budnik
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+</pre>
+<h2 id="accessibility">Accessibility</h2>
+<p>We want everybody to be able to use the atlas. The aim is WCAG 2.2, level AA. We do not claim to have reached it: nobody has audited the whole atlas, and nobody who depends on it has tried it yet.</p>
+<p>Something in your way? <a href="https://github.com/mathewbudnik/innerds/issues">Open an issue</a>.</p>
+<h3 id="accessibilitywhat-was-tested">What was tested</h3>
+<p>On December 29, 2026, by script and by looking at pictures of the screen, in Chrome 159 on a Mac:</p>
+<ul>
+<li>The five main tasks on the whole body, in windows of 390 by 844 (phone) and 1440 by 900 (computer): once with single taps, once with the keyboard alone.</li>
+<li>The heart and the body with the Tab key, in windows of 320 by 568, 390 by 844, 844 by 390, 720 by 450 and 1440 by 900: at rest, with a part chosen, with the menu open, pulled apart, and at the start of a quiz.</li>
+<li>The heart and the body in colors like those of a high contrast mode, without 3D graphics, and with less motion (the heart only).</li>
+<li>The other organ pages: only that each opens in a window of 360 by 640 and shows the facts of one part.</li>
+</ul>
+<p>A few pages were also opened in WebKit, the engine of Safari: the heart, and the body with one part.</p>
+<p><strong>Not tested:</strong> a real phone or tablet, a screen reader (VoiceOver, TalkBack, NVDA, JAWS), voice control, switch control, Windows, the Safari app, and Firefox.</p>
+<h3 id="accessibilitywhat-works">What works</h3>
+<ul>
+<li><strong>Keyboard.</strong> All five main tasks can be done with the keyboard alone: find a part, see one system, look underneath a muscle, read the facts, start a quiz. In the windows above, every control that the Tab key reached was in sight and had a visible outline. Only the model itself lies mostly behind the panel of a part in the smallest one. When a button goes away after it is used, the keyboard goes on from the model or from the button that opened the panel.</li>
+</ul>
+<p>| Key | Does | |---|---| | <code>/</code> | search | | arrows, <code>+</code>, <code>-</code> | turn and zoom, once the model has the focus | | <code>H</code> | hide the chosen part | | <code>A</code> | show it alone | | <code>U</code>, or Ctrl or Cmd with <code>Z</code> | undo | | <code>0</code> | reset | | <code>Esc</code> | back |</p>
+<ul>
+<li><strong>Single taps.</strong> The same five tasks need no pinch and no drag. There are buttons to turn and zoom.</li>
+<li><strong>Another way than the picture.</strong> The search finds the parts by name, so nobody has to hit a small shape. The facts are plain text.</li>
+<li><strong>Large targets.</strong> With a finger, on a phone upright or on its side, buttons, rows and the slider are at least 44 pixels each way. Links inside a text and the links to sources are lower, about 37 to 43 pixels, and the word beside a title, such as &quot;Approximate&quot;, is 20.</li>
+<li><strong>Contrast.</strong> The lowest contrast we measured for text on the panels of the heart and the body is 5.7 to 1. AA asks for 4.5 to 1. Names on the model stand on a dark ground that lets the picture through. In eight views of the heart, the brain, the knee, the skin and the body, the lowest value at the brightest point behind a name was 4.9 to 1.</li>
+<li><strong>Zoom.</strong> At 200 percent on a computer, and in a window 320 pixels wide, nothing scrolls sideways and no button lies on top of another one that can still be used.</li>
+<li><strong>Calm motion.</strong> If your system asks for less motion, parts jump to their places and do not glide.</li>
+<li><strong>Labels.</strong> Controls have names, and the search field is marked as a combobox. A line for screen readers tells what was chosen, hidden, pulled apart or reset, and when the model is ready. The slider gives its place in words, such as &quot;Left ventricle, 5 of 5&quot;. How this sounds was not tested.</li>
+<li><strong>High contrast mode.</strong> The controls take the colors of the system, and what is chosen has a frame. Seen in Chrome's imitation of it, not in Windows itself.</li>
+<li><strong>Without 3D graphics.</strong> If the browser cannot draw the model, a message says so. The search and the facts of every part still work.</li>
+<li><strong>When something is missing.</strong> If a file cannot be loaded, or a link asks for a part that does not exist, the page says so.</li>
+</ul>
+<h3 id="accessibilitywhat-does-not-work-or-not-well">What does not work, or not well</h3>
+<ul>
+<li><strong>The quiz by keyboard.</strong> Questions of the kind &quot;Tap the left ventricle&quot; can only be answered by pointing at the model. With the keyboard you can only ask for the answer (&quot;Show me&quot;). Questions with four answers to choose from work, and &quot;Find it&quot; can be turned off when you put a quiz together.</li>
+<li><strong>The model itself says nothing.</strong> A screen reader hears its name and how to turn it, not its shape or where a part lies next to another.</li>
+<li><strong>Large zoom in a small window.</strong> At 400 percent the buttons to turn and zoom are away (the keys still work), and the model is tiny. At 200 percent, while the whole body lies apart in its systems, the search and the menu are away until you put it back.</li>
+<li><strong>A very small phone on its side.</strong> At 568 by 320 the search field shows only a letter or two until you tap it.</li>
+<li><strong>Text size.</strong> The text follows the zoom of the browser, not a larger standard font set in the browser.</li>
+<li><strong>Rows on the computer</strong> are 36 pixels high. That is above the 24 that AA asks for and below the 44 we keep for fingers.</li>
+<li><strong>Colors.</strong> Some views tell arteries, veins and systems apart by color. The names say it too, but colors were not checked for color blindness.</li>
+<li><strong>No light version.</strong> The background is always dark, except in a high contrast mode, where the panels take the colors of the system.</li>
+<li><strong>It needs JavaScript.</strong> Without it, only the home page, the page about the atlas and the page of credits and licences can be read.</li>
+</ul>
+<p>This page tells what was seen on the day above. When the viewer changes, test again and change the date.</p>
+<h2 id="help">Help to make it better</h2>
+<p>The most useful thing you can send is a mistake you found. <a href="https://github.com/mathewbudnik/innerds/issues">Open an issue</a>; you need a free GitHub account for that. The questions in <a href="../review/#form">review/form.md</a> help, but a plain message is fine. What we already know to be wrong is in <a href="../licences/#known-gaps">KNOWN-GAPS.md</a>.</p>
+<h3 id="helprules-for-facts">Rules for facts</h3>
+<ol>
+<li><strong>Every fact has a source.</strong> A page a reader can open, with the exact place. A textbook in your memory is a good reason to look, but not a source.</li>
+<li><strong>Prefer good and recent.</strong> Studies that measured people first, then current open reviews, then old books. If only an old book has it, say so.</li>
+<li><strong>Take facts, not sentences.</strong> Write in your own words. Much of what we read may not be copied.</li>
+<li><strong>Where sources disagree, say so.</strong> Give the range, or the value you chose and why.</li>
+<li><strong>Say what was not measured in people.</strong> Animals, other muscles, models: name them.</li>
+<li><strong>A second reader checks it.</strong> Someone else opens the source and compares. Their name or role and the day go into the log beside the text (<code>.check.json</code>). Without a log the fact counts as open.</li>
+<li><strong>Off limits:</strong> sources that forbid this use. Right now these include one large open textbook that bars use with AI tools and the encyclopedia of a health site that allows personal viewing only. Ask before you use a source whose terms you have not read.</li>
+</ol>
+<h3 id="helprules-for-shapes">Rules for shapes</h3>
+<ul>
+<li>Say where a shape comes from and under which licence. Only CC BY, CC0 or public domain. Nothing with &quot;share alike&quot;, &quot;noncommercial&quot; or &quot;no derivatives&quot;.</li>
+<li>Mark what is not from a scan: <code>reconstruction</code>, <code>approximate</code> or <code>schematic</code>. Say in the part's note what you decided yourself.</li>
+<li>Compare sizes with published ones and write down where they miss.</li>
+</ul>
+<h3 id="helprules-for-words">Rules for words</h3>
+<ul>
+<li>The anatomical name in English, one name for each part, the same on every page. Everyday names go under &quot;Also called&quot;. The rule is in <code>source/research/names/RULE.md</code>.</li>
+<li>American spelling. Short sentences. Explain a hard word where it first stands.</li>
+<li>No advice to patients. No promise about grades.</li>
+</ul>
+<h3 id="helpcode">Code</h3>
+<p>Plain JavaScript, no build step, no new library without a talk first. After a change run the checks named in source/BUILD.md.</p>
+<h3 id="helpai-tools">AI tools</h3>
+<p>You may use them. Say so, check the result yourself, and never let a tool be its own second reader.</p>
+<h3 id="helplicence-of-what-you-send">Licence of what you send</h3>
+<p>By sending something you agree that it is shared under the licences of the atlas: MIT for code, CC BY 4.0 for models and texts. You must have the right to share it. If you want to be named, say how. Otherwise you are not.</p>
+<h3 id="helpbe-kind">Be kind</h3>
+<p>Say what is wrong with the work, not with the person.</p>
+<h2 id="texts">Licence texts of the code of others</h2>
+<ul><li><a href="../vendor/three/LICENSE">vendor/three/LICENSE</a></li><li><a href="../vendor/three/examples/jsm/libs/draco/LICENSE">vendor/three/examples/jsm/libs/draco/LICENSE</a></li><li><a href="../vendor/three/examples/jsm/libs/meshopt_decoder.LICENSE">vendor/three/examples/jsm/libs/meshopt_decoder.LICENSE</a></li><li><a href="../vendor/three/build/earcut.LICENSE">vendor/three/build/earcut.LICENSE</a></li><li><a href="../vendor/tabler/LICENSE">vendor/tabler/LICENSE</a></li><li><a href="../vendor/fonts/chivo/OFL.txt">vendor/fonts/chivo/OFL.txt</a></li></ul>
+</body>
+</html>

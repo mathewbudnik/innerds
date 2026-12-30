@@ -1,0 +1,374 @@
+{
+ "muscle-living": [
+  {
+   "hex": "#541b1e",
+   "from": "muscle-strings-living-abing2022",
+   "box": [
+    450,
+    204,
+    545,
+    236
+   ],
+   "note": "In life. Bare dark strings, no glint."
+  },
+  {
+   "hex": "#732e27",
+   "from": "muscle-strings-living-abing2022",
+   "box": [
+    270,
+    8,
+    430,
+    62
+   ],
+   "note": "In life. Same muscle, better lit, under a very thin film."
+  },
+  {
+   "hex": "#4f1418",
+   "from": "biceps-under-sheath-living-bhandari2009",
+   "box": [
+    130,
+    112,
+    166,
+    128
+   ],
+   "note": "In life. Muscle in the shade under the lifted belly."
+  }
+ ],
+ "muscle-fresh": [
+  {
+   "hex": "#783840",
+   "from": "whole-muscle-fresh-persad2022",
+   "box": [
+    112,
+    24,
+    205,
+    40
+   ],
+   "note": "Just taken out, middle of the belly, seen through its sheath."
+  },
+  {
+   "hex": "#520414",
+   "from": "whole-muscle-fresh-persad2022",
+   "box": [
+    20,
+    49,
+    90,
+    55
+   ],
+   "note": "Just taken out, lower edge of the belly without sheen."
+  },
+  {
+   "hex": "#743b30",
+   "from": "short-head-sheet-and-muscle-fresh-crichton2009",
+   "box": [
+    126,
+    268,
+    176,
+    300
+   ],
+   "note": "Fresh-frozen short head of the biceps, bare muscle beside the sheet."
+  }
+ ],
+ "sheath-living": [
+  {
+   "hex": "#904c52",
+   "from": "biceps-under-sheath-living-bhandari2009",
+   "box": [
+    128,
+    60,
+    180,
+    84
+   ],
+   "note": "In life. Whole-muscle sheath where it is thickest and whitish."
+  },
+  {
+   "hex": "#7a1d1e",
+   "from": "biceps-under-sheath-living-bhandari2009",
+   "box": [
+    150,
+    28,
+    206,
+    50
+   ],
+   "note": "In life. Same sheath where the red muscle shows through."
+  },
+  {
+   "hex": "#673035",
+   "from": "muscle-strings-living-abing2022",
+   "box": [
+    505,
+    166,
+    632,
+    194
+   ],
+   "note": "In life. Edge of a thin film over dark muscle."
+  }
+ ],
+ "front-sheet-fresh": [
+  {
+   "hex": "#c4a48d",
+   "from": "short-head-sheet-and-muscle-fresh-crichton2009",
+   "box": [
+    215,
+    262,
+    264,
+    300
+   ],
+   "note": "Fresh-frozen, pearly sheet over the short head, grayer because muscle lies under it."
+  },
+  {
+   "hex": "#cfb49b",
+   "from": "short-head-sheet-and-muscle-fresh-crichton2009",
+   "box": [
+    136,
+    58,
+    182,
+    92
+   ],
+   "note": "Fresh-frozen, same sheet near the bone, cream."
+  },
+  {
+   "hex": "#ecc391",
+   "from": "short-head-strap-fresh-crichton2009",
+   "box": [
+    212,
+    300,
+    246,
+    420
+   ],
+   "note": "Fresh-frozen, same strap in warm light."
+  }
+ ],
+ "tendon-fresh": [
+  {
+   "hex": "#dc996b",
+   "from": "elbow-tendon-fresh-qawasmi2025",
+   "box": [
+    262,
+    12,
+    294,
+    92
+   ],
+   "note": "Fresh elbow, biceps tendon at the bend."
+  },
+  {
+   "hex": "#ae4e51",
+   "from": "whole-muscle-fresh-persad2022",
+   "box": [
+    225,
+    21,
+    245,
+    24
+   ],
+   "note": "Just taken out: strip of tendon running up on the belly, still full of blood. Only 60 pixels."
+  },
+  {
+   "hex": "#cd695a",
+   "from": "elbow-tendon-fresh-qawasmi2025",
+   "box": [
+    330,
+    180,
+    362,
+    232
+   ],
+   "note": "Fresh elbow, the side sheet (bicipital aponeurosis)."
+  }
+ ],
+ "nerve-living": [
+  {
+   "hex": "#b0585c",
+   "from": "biceps-under-sheath-living-bhandari2009",
+   "box": [
+    216,
+    251,
+    262,
+    256
+   ],
+   "note": "In life. A main nerve of the arm beside the thinner motor nerve, no burnt glint."
+  },
+  {
+   "hex": "#d87a5f",
+   "from": "nerves-and-vessels-living-jackson2026",
+   "box": [
+    238,
+    60,
+    250,
+    130
+   ],
+   "note": "In life. Nerve held by the blue loop, warm red light."
+  },
+  {
+   "hex": "#9a3c46",
+   "from": "biceps-under-sheath-living-bhandari2009",
+   "box": [
+    105,
+    177,
+    150,
+    183
+   ],
+   "note": "In life. Thinner nerve to the arm muscles, in its red film."
+  }
+ ],
+ "fat-fresh": [
+  {
+   "hex": "#cd9061",
+   "from": "short-head-sheet-and-muscle-fresh-crichton2009",
+   "box": [
+    16,
+    310,
+    84,
+    344
+   ],
+   "note": "Fresh-frozen fat, for the seam where vessels enter."
+  }
+ ],
+ "section-dyes": [
+  {
+   "hex": "#db5545",
+   "from": "bundles-in-section-debruin2014",
+   "box": [
+    366,
+    302,
+    392,
+    318
+   ],
+   "note": "DYE (Sirius red): sheath between bundles. Not a color in life."
+  },
+  {
+   "hex": "#e6dfa3",
+   "from": "bundles-in-section-debruin2014",
+   "box": [
+    440,
+    335,
+    560,
+    420
+   ],
+   "note": "DYE: fibers. Not a color in life."
+  },
+  {
+   "hex": "#99638e",
+   "from": "spindle-section-marinho2009",
+   "box": [
+    1185,
+    1080,
+    1240,
+    1130
+   ],
+   "note": "DYE (H&E): fiber inside the spindle. Not a color in life."
+  },
+  {
+   "hex": "#91748b",
+   "from": "spindle-section-marinho2009",
+   "box": [
+    770,
+    1180,
+    900,
+    1260
+   ],
+   "note": "DYE (H&E): capsule of the spindle. Not a color in life."
+  }
+ ],
+ "electron-gray": [
+  {
+   "hex": "#6f6f6f",
+   "from": "fiber-electron-micrograph-howard",
+   "box": [
+    560,
+    1000,
+    660,
+    1080
+   ],
+   "note": "GRAY of an electron picture: A band (thick filaments)."
+  },
+  {
+   "hex": "#848484",
+   "from": "fiber-electron-micrograph-howard",
+   "box": [
+    374,
+    520,
+    424,
+    640
+   ],
+   "note": "GRAY: lighter middle of the A band (H zone)."
+  },
+  {
+   "hex": "#959595",
+   "from": "fiber-electron-micrograph-howard",
+   "box": [
+    584,
+    520,
+    680,
+    580
+   ],
+   "note": "GRAY: I band (thin filaments only)."
+  },
+  {
+   "hex": "#050505",
+   "from": "fiber-electron-micrograph-howard",
+   "box": [
+    720,
+    520,
+    740,
+    600
+   ],
+   "note": "GRAY: Z disc."
+  },
+  {
+   "hex": "#8b8b8b",
+   "from": "fiber-electron-micrograph-howard",
+   "box": [
+    925,
+    1316,
+    960,
+    1338
+   ],
+   "note": "GRAY: mitochondrion."
+  }
+ ],
+ "filament-code-colors": [
+  {
+   "hex": "#768ac6",
+   "from": "filaments-in-place-wang2021",
+   "box": [
+    60,
+    420,
+    66,
+    432
+   ],
+   "note": "CODE chosen by the authors, not a color in life: tropomyosin strand."
+  },
+  {
+   "hex": "#4b893c",
+   "from": "filaments-in-place-wang2021",
+   "box": [
+    234,
+    464,
+    247,
+    472
+   ],
+   "note": "CODE, not a color in life: thin filament (actin), flat cut face."
+  },
+  {
+   "hex": "#deca30",
+   "from": "filaments-in-place-wang2021",
+   "box": [
+    70,
+    440,
+    84,
+    448
+   ],
+   "note": "CODE, not a color in life: myosin head."
+  },
+  {
+   "hex": "#e2b2be",
+   "from": "filaments-in-place-wang2021",
+   "box": [
+    148,
+    440,
+    165,
+    452
+   ],
+   "note": "CODE, not a color in life: shaft of the thick filament."
+  }
+ ]
+}

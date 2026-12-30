@@ -1,0 +1,18 @@
+[
+ {
+  "id": "gray127",
+  "title": "Gray’s Anatomy, 1918 edition, page 127: the costal cartilages",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "shape, course and joins of the cartilages of ribs 8 to 12",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "patel2023",
+  "title": "Anatomy of the anterior ribs and the composition of the costal margin: a cadaver study (Journal of Trauma and Acute Care Surgery, 2023; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/37982795/",
+  "licence": "Abstract read for facts only",
+  "used_for": "how often the eighth to tenth cartilages end free",
+  "checked": "2026-12-27"
+ }
+]

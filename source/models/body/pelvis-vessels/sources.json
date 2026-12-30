@@ -1,0 +1,270 @@
+[
+ {
+  "id": "bodyparts3d",
+  "title": "BodyParts3D 4.0, (c) The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "licence": "CC BY 4.0",
+  "used_for": "The bones, vessels, muscles and organs that every artery was fitted to; the centre lines and widths of the common, external iliac and femoral arteries",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "gray",
+  "title": "Gray's Anatomy of the Human Body, 20th edition, 1918",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "Course, branches and neighbours of every artery here; code [G] in arteries.py",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-internal-iliac",
+  "title": "Anatomy, Abdomen and Pelvis: Internal Iliac Arteries (StatPearls, 2023)",
+  "url": "https://europepmc.org/article/MED/30725996",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Where the internal iliac artery divides, its neighbours and the branches of each division; code [II]",
+  "credit": "Zaunbrecher N, Arbor TC, Samra NS",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ci-meta",
+  "title": "The anatomy of the common iliac artery: a meta-analysis based on 5785 cases (Anatomical science international, 2025)",
+  "url": "https://europepmc.org/article/PMC/PMC11725543",
+  "licence": "CC BY",
+  "used_for": "Width of the common iliac artery, to see that this body needs no scaling",
+  "credit": "Koziej M, Toppich J, Wilk J and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ii-meta",
+  "title": "The anatomy of the internal iliac artery: a meta-analysis (Folia morphologica, 2024)",
+  "url": "https://europepmc.org/article/MED/38512006",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Length and width of the internal iliac artery; code [IIA]",
+  "credit": "Koziej M, Toppich J, Wilk J and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "pd-cta",
+  "title": "Exploring the Branching Pattern of the Posterior Division of the Internal Iliac Artery: An Analysis Based on 75 Computed Tomography Angiographies (International urogynecology journal, 2024)",
+  "url": "https://europepmc.org/article/PMC/PMC11638384",
+  "licence": "CC BY",
+  "used_for": "Back division: width, order, places and widths of iliolumbar, lateral sacral and superior gluteal arteries; code [PD]",
+  "credit": "Hajdyła P, Ostrowski P, Bonczar M and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ad-cta",
+  "title": "The anatomy of the anterior division of the internal iliac artery: a computed tomography angiography analysis (Surgical and radiologic anatomy, 2025)",
+  "url": "https://europepmc.org/article/MED/39873786",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Front division: width, first and last branch; code [AD]",
+  "credit": "Hajdyła P, Bonczar M, Ostrowski P and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sg-cta",
+  "title": "The superior gluteal artery and the posterior division of the internal iliac artery: an analysis of their complete anatomy (Folia morphologica, 2024)",
+  "url": "https://europepmc.org/article/MED/37957934",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Length and width of the superior gluteal artery; code [SG]",
+  "credit": "Gabryszuk K, Gliwa J, Dziedzic M and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ig-cta",
+  "title": "The inferior gluteal artery anatomy: a detailed analysis with implications for plastic and reconstructive surgery (Folia morphologica, 2024)",
+  "url": "https://europepmc.org/article/MED/37144850",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Origin, length and width of the inferior gluteal artery; code [IG]",
+  "credit": "Gabryszuk K, Bonczar M, Ostrowski P and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ob-cta",
+  "title": "Exploring the Topography of the Obturator Artery and Corona Mortis: a Detailed Analysis with Surgical Implications (International urogynecology journal, 2024)",
+  "url": "https://europepmc.org/article/PMC/PMC11150310",
+  "licence": "CC BY",
+  "used_for": "Origin, width, division and end branches of the obturator artery; code [OB]",
+  "credit": "Konarska-Włosińska M, Ostrowski P, Del Carmen Yika A and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "kendir",
+  "title": "The location of the obturator nerve: a three-dimensional description of the obturator canal (Surgical and radiologic anatomy, 2008)",
+  "url": "https://europepmc.org/article/MED/18478175",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Order of nerve, artery and vein at the obturator canal and its distance from the midline; code [KEN]",
+  "credit": "Kendir S, Akkaya T, Comert A and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-obturator-hernia",
+  "title": "Obturator Hernia (StatPearls, 2025)",
+  "url": "https://europepmc.org/article/MED/32119416",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Second source for the nerve lying uppermost in the obturator canal, where Gray 1918 has the artery above it",
+  "credit": "McMahon K, Patel PJ",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "il-meta",
+  "title": "The complete anatomy of the iliolumbar artery: a meta-analysis with clinical implications (Folia morphologica, 2024)",
+  "url": "https://europepmc.org/article/MED/38757495",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Width of the iliolumbar artery and the way to its division; code [IL]",
+  "credit": "Hajdyła P, Plutecki D, Nasser A and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "il-cadaver",
+  "title": "Morphometry of the iliolumbar artery and the iliolumbar veins and their correlations with the lumbosacral trunk and the obturator nerve (Journal of clinical and diagnostic research, 2013)",
+  "url": "https://europepmc.org/article/PMC/PMC3616548",
+  "licence": "Free to read, no open licence; only figures used",
+  "used_for": "How the iliolumbar artery lies to the obturator nerve and lumbosacral trunk; code [IL]",
+  "credit": "Teli CG, Kate NN, Kothandaraman U",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ip-cta",
+  "title": "A pilot retrospective CT angio study of the internal pudendal arteries in male bodies (Journal of plastic surgery and hand surgery, 2022)",
+  "url": "https://europepmc.org/article/MED/34010105",
+  "licence": "CC BY-NC-ND",
+  "used_for": "Width of the internal pudendal artery at three places and its length; code [IP]",
+  "credit": "Selvaggi G, Manner K, Sakinis A, Olausson M",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ip-review",
+  "title": "The internal pudendal artery: a narrative review of proximal origin, accessory supply, distal branches and clinical anatomy (Surgical and radiologic anatomy, 2026)",
+  "url": "https://europepmc.org/article/MED/42934367",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Inferior gluteal and internal pudendal arteries usually share a trunk",
+  "credit": "Rusu MC, Brezean I",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ra-first",
+  "title": "First cutaneous branch of the internal pudendal artery: an anatomical basis for the so-called gluteal fold flap (Okajimas folia anatomica Japonica, 2001)",
+  "url": "https://europepmc.org/article/MED/11552287",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Width of the first branch of the internal pudendal artery to the skin, with which the inferior rectal artery is compared, since no width was found for that artery itself",
+  "credit": "Hashimoto I, Murakami G, Nakanishi H and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "pe-women",
+  "title": "Anatomic study of the superficial perineal neurovascular pedicle: implications in vulvoperineal flap design (Plastic and reconstructive surgery, 1997)",
+  "url": "https://europepmc.org/article/MED/8982192",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Inside width of the superficial perineal artery in women, the only one found",
+  "credit": "Giraldo F, Mora MJ, Solano A and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "mr-cadaver",
+  "title": "Morphology of the middle rectal arteries. A study of 30 cadaveric dissections (Surgical and radiologic anatomy, 1986)",
+  "url": "https://europepmc.org/article/MED/3107146",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Width and length of the middle rectal artery, how often it is there, and where it enters the rectum; code [MR]",
+  "credit": "DiDio LJ, Diaz-Franco C, Schemainda R, Bezerra AJ",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "mr-review",
+  "title": "The Middle Rectal Artery: Revisited Anatomy and Surgical Implications of a Neglected Blood Vessel (Diseases of the colon and rectum, 2023)",
+  "url": "https://europepmc.org/article/MED/36630321",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "How often the middle rectal artery is there on one or both sides, where it springs from, its range of widths; code [MR]",
+  "credit": "Heinze T, Fletcher J, Miskovic D and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "pr-meta",
+  "title": "The complete anatomy of the prostatic artery: a meta-analysis based on 7421 arteries (Folia morphologica, 2024)",
+  "url": "https://europepmc.org/article/MED/38078735",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Width of the artery to the prostate, the end of the lower bladder artery here; code [PR]",
+  "credit": "Shafarenko K, Bonczar M, Ostrowski P and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sv-dsa",
+  "title": "Detection of the Vesical Arteries Using Three-dimensional Digital Subtraction Angiography Relevant to Intra-arterial Infusion Chemotherapy for Bladder Cancer (Interventional radiology, 2023)",
+  "url": "https://europepmc.org/article/PMC/PMC10359176",
+  "licence": "CC BY-NC 4.0",
+  "used_for": "Where the upper and lower bladder arteries leave the front division; code [SV]",
+  "credit": "Yamamoto K, Yamamoto K, Nakai G and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sv-review",
+  "title": "The superior vesical artery: A review of conflicting definitions and how these could affect invasive procedures (Clinical anatomy, 2023)",
+  "url": "https://europepmc.org/article/MED/37366060",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "The upper bladder arteries as branches of the umbilical artery",
+  "credit": "Hampel GA, Shekhawat D, Chaiyamoon A and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "iv-cadaver",
+  "title": "Anatomical study of the inferior vesical artery: is it specific to the male sex? (Surgical and radiologic anatomy, 2017)",
+  "url": "https://europepmc.org/article/MED/28229186",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "How often men have a lower bladder artery and that it mostly springs from the internal iliac artery",
+  "credit": "de Treigny OM, Roumiguie M, Deudon R and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "mc-origin",
+  "title": "The origin of the medial circumflex femoral artery: a meta-analysis and proposal of a new classification system (PeerJ, 2016)",
+  "url": "https://europepmc.org/article/PMC/PMC4782729",
+  "licence": "CC BY",
+  "used_for": "That the medial circumflex femoral artery mostly springs from the deep femoral artery; code [MF]",
+  "credit": "Tomaszewski KA, Henry BM, Vikse J and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "mc-course",
+  "title": "Anatomy of the medial femoral circumflex artery and its surgical implications (The Journal of bone and joint surgery, British volume, 2000)",
+  "url": "https://europepmc.org/article/MED/10963165",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Course of its deep branch behind the tendon of obturator externus and in front of the gemelli; code [GAU]",
+  "credit": "Gautier E, Ganz K, Krügel N and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "mc-terminal",
+  "title": "The terminal branches of the medial femoral circumflex artery: the arterial supply of the femoral head (The bone & joint journal, 2015)",
+  "url": "https://europepmc.org/article/MED/26330586",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Names of its last branches and where they reach the neck of the femur",
+  "credit": "Lazaro LE, Klinger CE, Sculco PK and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "mc-deep",
+  "title": "Feasibility and reliability of high-resolution phase-contrast quantitative-flow magnetic resonance imaging for assessing femoral head blood flow (Quantitative imaging in medicine and surgery, 2025)",
+  "url": "https://europepmc.org/article/PMC/PMC12397661",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Inside width of the deep branch of the medial circumflex femoral artery; code [DB]",
+  "credit": "Liao Z, Wang Z, Ma C and others",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ms-cadaver",
+  "title": "The median sacral artery in rectal blood supply: A cadaveric study (Clinical anatomy, 2021)",
+  "url": "https://europepmc.org/article/MED/32319711",
+  "licence": "All rights reserved; only figures from the public abstract used",
+  "used_for": "Width of the median sacral artery 20 mm below the fork of the aorta; code [MS]",
+  "credit": "Dimov I, Sobczak S, Grabs D, Nayouf A",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "murray",
+  "title": "Extension of Murray's law using a non-Newtonian model of blood flow (Theoretical biology & medical modelling, 2009)",
+  "url": "https://europepmc.org/article/PMC/PMC2695432",
+  "licence": "CC BY 2.0",
+  "used_for": "The branching law (the cube of a vessel's width is the sum of the cubes of its branches' widths) and its limits in large arteries; code [law]",
+  "credit": "Revellin R, Rousset F, Baud D, Bonjour J",
+  "checked": "2026-12-27"
+ }
+]

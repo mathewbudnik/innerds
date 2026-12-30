@@ -1,0 +1,591 @@
+{
+ "capsule-living": [
+  {
+   "hex": "#dd759a",
+   "from": "outside-living-yu2025",
+   "box": [
+    577,
+    257,
+    602,
+    271
+   ],
+   "note": "glossy patch between fat lobes, lit from above"
+  },
+  {
+   "hex": "#a42230",
+   "from": "outside-living-yu2025",
+   "box": [
+    569,
+    303,
+    589,
+    312
+   ],
+   "note": "lower flank, less light"
+  },
+  {
+   "hex": "#d93a52",
+   "from": "outside-living-yu2025",
+   "box": [
+    632,
+    262,
+    643,
+    274
+   ],
+   "note": "right end, reddest part"
+  }
+ ],
+ "capsule-fresh": [
+  {
+   "hex": "#c4464a",
+   "from": "outside-fresh-haggstrom",
+   "box": [
+    184,
+    110,
+    239,
+    157
+   ],
+   "note": "upper end, well lit; darker specks come from disease"
+  },
+  {
+   "hex": "#882525",
+   "from": "outside-fresh-haggstrom",
+   "box": [
+    138,
+    304,
+    203,
+    368
+   ],
+   "note": "middle, half shade"
+  },
+  {
+   "hex": "#892121",
+   "from": "outside-fresh-haggstrom",
+   "box": [
+    150,
+    400,
+    215,
+    450
+   ],
+   "note": "lower half, half shade"
+  }
+ ],
+ "capsule-flushed": [
+  {
+   "hex": "#c4abb1",
+   "from": "outside-flushed-bikauskaite2021",
+   "box": [
+    80,
+    760,
+    150,
+    840
+   ],
+   "note": "donor kidney with the blood washed out, panel A"
+  },
+  {
+   "hex": "#dbaeaf",
+   "from": "outside-flushed-bikauskaite2021",
+   "box": [
+    600,
+    310,
+    680,
+    350
+   ],
+   "note": "same, near the lower end"
+  }
+ ],
+ "capsule-fixed": [
+  {
+   "hex": "#75675c",
+   "from": "cut-face-fixed-wellcome",
+   "box": [
+    1700,
+    1790,
+    1800,
+    1860
+   ],
+   "note": "outside seen past the cut edge, dark photograph"
+  },
+  {
+   "hex": "#6e655b",
+   "from": "cut-face-fixed-wellcome",
+   "box": [
+    4390,
+    3560,
+    4450,
+    3660
+   ],
+   "note": "outside seen past the cut edge, right half"
+  },
+  {
+   "hex": "#937e73",
+   "from": "hilum-fixed-trivedi2023",
+   "box": [
+    63,
+    426,
+    95,
+    474
+   ],
+   "note": "panel A, brown-grey with fine dark speckle"
+  },
+  {
+   "hex": "#4f5154",
+   "from": "hilum-fixed-trivedi2023",
+   "box": [
+    442,
+    142,
+    489,
+    189
+   ],
+   "note": "panel B, a second kidney, slate grey"
+  }
+ ],
+ "cortex-fresh": [
+  {
+   "hex": "#732f2e",
+   "from": "cut-face-fresh-burlacu2025",
+   "box": [
+    1370,
+    1900,
+    1440,
+    1970
+   ],
+   "note": "lower end, no glare"
+  },
+  {
+   "hex": "#5b2524",
+   "from": "cut-face-fresh-burlacu2025",
+   "box": [
+    500,
+    1530,
+    550,
+    1590
+   ],
+   "note": "left flank, in shade"
+  },
+  {
+   "hex": "#74383a",
+   "from": "cut-face-fresh-burlacu2025",
+   "box": [
+    1800,
+    1570,
+    1860,
+    1640
+   ],
+   "note": "right flank"
+  }
+ ],
+ "cortex-fixed": [
+  {
+   "hex": "#5a4c42",
+   "from": "cut-face-fixed-wellcome",
+   "box": [
+    935,
+    2560,
+    1015,
+    2680
+   ],
+   "note": "left half, outer edge"
+  },
+  {
+   "hex": "#433b36",
+   "from": "cut-face-fixed-wellcome",
+   "box": [
+    1330,
+    2120,
+    1430,
+    2200
+   ],
+   "note": "left half, above"
+  },
+  {
+   "hex": "#423a32",
+   "from": "cut-face-fixed-wellcome",
+   "box": [
+    4050,
+    2300,
+    4150,
+    2400
+   ],
+   "note": "right half"
+  },
+  {
+   "hex": "#413733",
+   "from": "cut-face-fixed-wellcome",
+   "box": [
+    1500,
+    4330,
+    1650,
+    4450
+   ],
+   "note": "left half, below"
+  }
+ ],
+ "column-fixed": [
+  {
+   "hex": "#3f352f",
+   "from": "cut-face-fixed-wellcome",
+   "box": [
+    1250,
+    3180,
+    1500,
+    3350
+   ],
+   "note": "wide column, left half"
+  },
+  {
+   "hex": "#3a332d",
+   "from": "cut-face-fixed-wellcome",
+   "box": [
+    3650,
+    3250,
+    3900,
+    3400
+   ],
+   "note": "the same column, right half"
+  }
+ ],
+ "pyramid-outer-fresh": [
+  {
+   "hex": "#693740",
+   "from": "cut-face-fresh-burlacu2025",
+   "box": [
+    1390,
+    1740,
+    1450,
+    1790
+   ],
+   "note": "purplest pyramid tissue"
+  },
+  {
+   "hex": "#6d2b30",
+   "from": "cut-face-fresh-burlacu2025",
+   "box": [
+    620,
+    1690,
+    660,
+    1740
+   ],
+   "note": "left half"
+  }
+ ],
+ "pyramid-inner-fresh": [
+  {
+   "hex": "#73272b",
+   "from": "cut-face-fresh-burlacu2025",
+   "box": [
+    1600,
+    1630,
+    1640,
+    1670
+   ],
+   "note": "just behind a papilla, streaks run to the tip"
+  }
+ ],
+ "pyramid-outer-fixed": [
+  {
+   "hex": "#323132",
+   "from": "cut-face-fixed-wellcome",
+   "box": [
+    2060,
+    2080,
+    2200,
+    2160
+   ],
+   "note": "upper pyramid, base side"
+  },
+  {
+   "hex": "#323131",
+   "from": "cut-face-fixed-wellcome",
+   "box": [
+    1230,
+    3660,
+    1330,
+    3760
+   ],
+   "note": "middle pyramid, base side"
+  }
+ ],
+ "pyramid-inner-fixed": [
+  {
+   "hex": "#2f2d2e",
+   "from": "cut-face-fixed-wellcome",
+   "box": [
+    2060,
+    2280,
+    2180,
+    2340
+   ],
+   "note": "upper pyramid, tip side"
+  },
+  {
+   "hex": "#352e2c",
+   "from": "cut-face-fixed-wellcome",
+   "box": [
+    1550,
+    3600,
+    1650,
+    3700
+   ],
+   "note": "middle pyramid, tip side"
+  }
+ ],
+ "papilla-living": [
+  {
+   "hex": "#df7a68",
+   "from": "papilla-living-pless2019",
+   "box": [
+    71,
+    106,
+    102,
+    129
+   ],
+   "note": "inside a patient, camera light"
+  },
+  {
+   "hex": "#d37664",
+   "from": "papilla-living-pless2019",
+   "box": [
+    128,
+    62,
+    164,
+    84
+   ],
+   "note": "same papilla, nearer its base"
+  }
+ ],
+ "papilla-fresh": [
+  {
+   "hex": "#642726",
+   "from": "cut-face-fresh-burlacu2025",
+   "box": [
+    1205,
+    1590,
+    1235,
+    1640
+   ],
+   "note": "papilla in its cup"
+  }
+ ],
+ "calyx-living": [
+  {
+   "hex": "#e1ae9e",
+   "from": "papilla-living-pless2019",
+   "box": [
+    18,
+    27,
+    44,
+    49
+   ],
+   "note": "cup wall close to the camera, over-lit"
+  }
+ ],
+ "calyx-fresh": [
+  {
+   "hex": "#996261",
+   "from": "cut-face-fresh-burlacu2025",
+   "box": [
+    1300,
+    1550,
+    1360,
+    1585
+   ],
+   "note": "opened cup, wet lining"
+  },
+  {
+   "hex": "#a16d74",
+   "from": "cut-face-fresh-burlacu2025",
+   "box": [
+    1450,
+    1550,
+    1510,
+    1590
+   ],
+   "note": "opened cup, wet lining"
+  }
+ ],
+ "calyx-fixed": [
+  {
+   "hex": "#696263",
+   "from": "cut-face-fixed-wellcome",
+   "box": [
+    2000,
+    3560,
+    2080,
+    3620
+   ],
+   "note": "lining with fine wrinkles"
+  }
+ ],
+ "pelvis-fixed": [
+  {
+   "hex": "#787379",
+   "from": "cut-face-fixed-wellcome",
+   "box": [
+    3120,
+    3350,
+    3220,
+    3450
+   ],
+   "note": "lining with fine wrinkles"
+  }
+ ],
+ "sinus-fat-fresh": [
+  {
+   "hex": "#c28257",
+   "from": "cut-face-fresh-burlacu2025",
+   "box": [
+    1155,
+    745,
+    1205,
+    795
+   ],
+   "note": "clean fat by the funnel"
+  },
+  {
+   "hex": "#bc8658",
+   "from": "cut-face-fresh-burlacu2025",
+   "box": [
+    1345,
+    905,
+    1395,
+    940
+   ],
+   "note": "clean fat, yellowest part"
+  },
+  {
+   "hex": "#a35f3e",
+   "from": "cut-face-fresh-burlacu2025",
+   "box": [
+    1230,
+    1440,
+    1290,
+    1490
+   ],
+   "note": "lower half"
+  }
+ ],
+ "hilum-fat-fresh": [
+  {
+   "hex": "#fa8565",
+   "from": "outside-fresh-haggstrom",
+   "box": [
+    313,
+    285,
+    333,
+    305
+   ],
+   "note": "fat plug at the hilum, bright light"
+  }
+ ],
+ "sinus-fat-fixed": [
+  {
+   "hex": "#4d372c",
+   "from": "cut-face-fixed-wellcome",
+   "box": [
+    3100,
+    3640,
+    3160,
+    3720
+   ],
+   "note": "granular, right half"
+  },
+  {
+   "hex": "#5d4030",
+   "from": "cut-face-fixed-wellcome",
+   "box": [
+    1680,
+    2880,
+    1740,
+    2940
+   ],
+   "note": "granular, left half"
+  }
+ ],
+ "artery-living": [
+  {
+   "hex": "#f28382",
+   "from": "outside-living-yu2025",
+   "box": [
+    549,
+    351,
+    556,
+    356
+   ],
+   "note": "artery with blood flowing, wall pink; only 7 by 5 pixels, approximate"
+  }
+ ],
+ "pelvis-outside-fixed": [
+  {
+   "hex": "#a59083",
+   "from": "hilum-fixed-trivedi2023",
+   "box": [
+    600,
+    352,
+    616,
+    366
+   ],
+   "note": "panel B, funnel from outside (P)"
+  }
+ ],
+ "ureter-fixed": [
+  {
+   "hex": "#b19a8b",
+   "from": "hilum-fixed-trivedi2023",
+   "box": [
+    618,
+    483,
+    632,
+    494
+   ],
+   "note": "top of the left ureter, preserved, even light"
+  }
+ ],
+ "adrenal-outside-fresh": [
+  {
+   "hex": "#944331",
+   "from": "adrenal-fresh-haggstrom",
+   "box": [
+    560,
+    500,
+    680,
+    580
+   ],
+   "note": "left gland, front, lower ridge"
+  },
+  {
+   "hex": "#b36348",
+   "from": "adrenal-fresh-haggstrom",
+   "box": [
+    340,
+    270,
+    420,
+    330
+   ],
+   "note": "left gland, front, upper lobe"
+  },
+  {
+   "hex": "#6e3428",
+   "from": "adrenal-fresh-haggstrom",
+   "box": [
+    1560,
+    430,
+    1660,
+    500
+   ],
+   "note": "right gland, back, half shade"
+  }
+ ],
+ "adrenal-fat-fresh": [
+  {
+   "hex": "#9d5727",
+   "from": "adrenal-fresh-haggstrom",
+   "box": [
+    2030,
+    420,
+    2080,
+    500
+   ],
+   "note": "fat still stuck to the right gland"
+  }
+ ]
+}

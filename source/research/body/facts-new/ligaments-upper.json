@@ -1,0 +1,816 @@
+{
+ "parts": {
+  "ulnar-collateral-ligament": {
+   "summary": "Three bands on the inner side of the elbow. Two fan out from the medial epicondyle, the bump you can feel there, and the third links two points of the ulna. They keep the forearm from being bent outward.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The medial epicondyle of the humerus to the ulna",
+     "source": "LU1"
+    },
+    {
+     "label": "Limits",
+     "value": "Bending of the forearm outward, away from the body",
+     "source": "LU1"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "Overhead throwing; the operation to rebuild it is known as Tommy John surgery",
+     "source": "LU1"
+    },
+    {
+     "label": "Three bands",
+     "value": "One in front, one behind, and one that runs across from ulna to ulna",
+     "source": "LU1"
+    }
+   ],
+   "sources": [
+    "LU1"
+   ]
+  },
+  "radial-collateral-ligament": {
+   "summary": "The bands on the outer side of the elbow. One ends in the ring around the head of the radius, another runs on to the ulna. Together they keep the two bones of the forearm from twisting out of the joint.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The lateral epicondyle of the humerus to the annular ligament, and to the ulna",
+     "source": "LU1"
+    },
+    {
+     "label": "Limits",
+     "value": "Mostly the forearm twisting out of the joint, and a little bending inward",
+     "source": "LU1"
+    },
+    {
+     "label": "Main steadier",
+     "value": "The band to the ulna, called the lateral ulnar collateral ligament",
+     "source": "LU1"
+    },
+    {
+     "label": "Shared work",
+     "value": "Against bending inward it gives only about 10 percent; the bones do most of the work",
+     "source": "LU1"
+    }
+   ],
+   "sources": [
+    "LU1"
+   ]
+  },
+  "annular-ligament": {
+   "summary": "A ring of tough tissue around the head of the radius. It holds that bone against the ulna, yet lets it spin when you turn the palm up or down.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The ulna to itself: both ends are fixed there, in front of and behind the radius",
+     "source": "LU1"
+    },
+    {
+     "label": "Limits",
+     "value": "The head of the radius moving away from the ulna while the forearm turns",
+     "source": "LU2"
+    },
+    {
+     "label": "Shape",
+     "value": "About four fifths of a circle; the ulna closes the rest",
+     "source": "LU2"
+    },
+    {
+     "label": "In small children",
+     "value": "A pull on the arm can slip the ring over the bone, known as nursemaid's elbow",
+     "source": "LU3"
+    }
+   ],
+   "sources": [
+    "LU2"
+   ]
+  },
+  "coracoclavicular-ligament": {
+   "summary": "Two strong bands that tie the clavicle to the coracoid process, the hook at the front of the scapula. They are the main support of the small joint at the outer end of the clavicle.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The coracoid process of the scapula to the clavicle above it",
+     "source": "LU5"
+    },
+    {
+     "label": "Limits",
+     "value": "The outer end of the clavicle riding up, away from the scapula",
+     "source": "LU5"
+    },
+    {
+     "label": "Two parts",
+     "value": "Medial conoid ligament, almost upright; lateral trapezoid ligament, slanting outward",
+     "source": "LU4"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "Hard impacts and contact sports",
+     "source": "LU4"
+    }
+   ],
+   "sources": [
+    "LU4",
+    "LU5"
+   ]
+  },
+  "coracoacromial-ligament": {
+   "summary": "A strong, three-cornered band between two points of the same bone, the scapula. With them it makes a roof over the shoulder joint.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The coracoid process to the acromion, both parts of the scapula",
+     "source": "LU7"
+    },
+    {
+     "label": "Limits",
+     "value": "The head of the humerus sliding up",
+     "source": "LU6"
+    },
+    {
+     "label": "Under the roof",
+     "value": "The subacromial bursa and the tendon of the supraspinatus",
+     "source": "LU5"
+    }
+   ],
+   "sources": [
+    "LU6",
+    "LU7"
+   ]
+  },
+  "coracohumeral-ligament": {
+   "summary": "A broad band from the coracoid process, the hook of the scapula, to the top of the humerus. It strengthens the upper part of the sleeve around the shoulder joint.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The coracoid process of the scapula to the greater and lesser tubercles of the humerus",
+     "source": "LU5"
+    },
+    {
+     "label": "Limits",
+     "value": "Drawing the arm in toward the body",
+     "source": "LU30"
+    },
+    {
+     "label": "Works with",
+     "value": "The capsule of the shoulder joint, whose top it supports",
+     "source": "LU5"
+    }
+   ],
+   "sources": [
+    "LU8",
+    "LU5"
+   ]
+  },
+  "acromioclavicular-ligament": {
+   "summary": "A short, tight wrapping around the joint between the clavicle and the acromion, the tip of the shoulder. It keeps the two bones from sliding past each other.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The outer end of the clavicle to the acromion of the scapula",
+     "source": "LU5"
+    },
+    {
+     "label": "Limits",
+     "value": "The clavicle sliding forward or backward on the acromion",
+     "source": "LU4"
+    },
+    {
+     "label": "Strongest",
+     "value": "Its upper and rear parts",
+     "source": "LU4"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "A blow to the side of the shoulder",
+     "source": "LU4"
+    }
+   ],
+   "sources": [
+    "LU4",
+    "LU5"
+   ]
+  },
+  "glenohumeral-capsule": {
+   "summary": "The loose sleeve around the shoulder joint. Its slack lets the arm move widely, but also lets the head of the humerus slip out of its shallow socket.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The rim of the shoulder socket on the scapula to the neck of the humerus",
+     "source": "LU5"
+    },
+    {
+     "label": "Built in",
+     "value": "The glenohumeral ligaments, three thicker bands that steady the joint",
+     "source": "LU5"
+    },
+    {
+     "label": "Slips out",
+     "value": "More often than any other joint: up to 45 percent of all dislocations",
+     "source": "LU5"
+    },
+    {
+     "label": "Direction",
+     "value": "About 96 percent of shoulder dislocations go forward",
+     "source": "LU5"
+    },
+    {
+     "label": "Close by",
+     "value": "The axillary nerve, which runs along the lower side",
+     "source": "LU5"
+    }
+   ],
+   "sources": [
+    "LU5"
+   ]
+  },
+  "anterior-longitudinal-ligament": {
+   "summary": "A long, strong strap down the front of the spine. It ties the vertebrae and the discs together and keeps the back from bending too far backward.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The fronts of the vertebrae and discs, from the underside of the skull to the sacrum",
+     "source": "LU9"
+    },
+    {
+     "label": "Limits",
+     "value": "Bending backward",
+     "source": "LU9"
+    },
+    {
+     "label": "Also",
+     "value": "Keeps a slipped disc from pushing out toward the front",
+     "source": "LU9"
+    },
+    {
+     "label": "Longest fibers",
+     "value": "At its surface; they span four or five vertebrae",
+     "source": "LU10"
+    },
+    {
+     "label": "Extra bone",
+     "value": "Along it (DISH), in about 25 percent of men and 15 percent of women from age 50",
+     "source": "LU11"
+    }
+   ],
+   "sources": [
+    "LU9",
+    "LU10"
+   ]
+  },
+  "supraspinous-ligament": {
+   "summary": "A strong cord along the tips of the spinous processes, the points you can feel down the middle of the back. It is stretched when you bend forward.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The spinous processes, from the last cervical to the fourth lumbar vertebra",
+     "source": "LU12"
+    },
+    {
+     "label": "Limits",
+     "value": "Bending forward",
+     "source": "LU14"
+    },
+    {
+     "label": "Layers",
+     "value": "Surface fibers cross three or four vertebrae, the deepest only link neighbors",
+     "source": "LU13"
+    },
+    {
+     "label": "In the neck",
+     "value": "It carries on up to the skull as the nuchal ligament",
+     "source": "LU13"
+    }
+   ],
+   "sources": [
+    "LU12",
+    "LU13"
+   ]
+  },
+  "posterior-longitudinal-ligament": {
+   "summary": "A long band inside the canal of the spine, down the backs of the vertebral bodies, just in front of the spinal cord. It is wide at every disc and narrow in between.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The backs of the vertebral bodies and the discs, from the axis to the sacrum",
+     "source": "LU10"
+    },
+    {
+     "label": "Limits",
+     "value": "Bending forward",
+     "source": "LU14"
+    },
+    {
+     "label": "Also",
+     "value": "Keeps the soft core of a disc from pushing straight back",
+     "source": "LU9"
+    },
+    {
+     "label": "Weak spot",
+     "value": "In the lower back it leaves the upper outer part of each disc uncovered",
+     "source": "LU15"
+    },
+    {
+     "label": "In the neck",
+     "value": "About 10 mm wide at the discs and 5 mm at the bones",
+     "source": "LU16"
+    }
+   ],
+   "sources": [
+    "LU10",
+    "LU9"
+   ]
+  },
+  "ligamenta-flava": {
+   "summary": "Short, stretchy bands between the arches of neighboring vertebrae, lining the back wall of the canal around the spinal cord. When you bend forward they stretch, then help pull you upright again.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The arches of neighboring vertebrae, from the axis to the sacrum",
+     "source": "LU13"
+    },
+    {
+     "label": "Limits",
+     "value": "The arches moving apart as you bend forward",
+     "source": "LU9"
+    },
+    {
+     "label": "Color",
+     "value": "Yellow, from the many elastic fibers; the name means yellow ligaments",
+     "source": "LU17"
+    },
+    {
+     "label": "Thickness",
+     "value": "3.5 to 6 mm in the lower back",
+     "source": "LU18"
+    },
+    {
+     "label": "Along the spine",
+     "value": "Thin in the neck, thicker in the chest, thickest in the lower back",
+     "source": "LU13"
+    }
+   ],
+   "sources": [
+    "LU13",
+    "LU9"
+   ]
+  },
+  "transverse-ligament-of-atlas": {
+   "summary": "A thick, strong band across the ring of the atlas, the top vertebra. It holds the dens, the peg of the axis, in place, so that the head can turn around it.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The left and right sides of the atlas, passing behind the dens",
+     "source": "LU19"
+    },
+    {
+     "label": "Limits",
+     "value": "The atlas sliding forward on the axis",
+     "source": "LU21"
+    },
+    {
+     "label": "Length",
+     "value": "About 21 mm",
+     "source": "LU20"
+    },
+    {
+     "label": "Forms",
+     "value": "The cross-shaped cruciate ligament, with one band going up and one going down",
+     "source": "LU9"
+    }
+   ],
+   "sources": [
+    "LU19",
+    "LU20"
+   ]
+  },
+  "alar-ligament": {
+   "summary": "A short, strong cord from the dens, the peg of the second vertebra, up to the skull. There is one on each side, and they stop the head from turning too far.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The dens of the axis to the inner side of the occipital condyle",
+     "source": "LU22"
+    },
+    {
+     "label": "Limits",
+     "value": "Turning the head and tilting it sideways",
+     "source": "LU23"
+    },
+    {
+     "label": "Length",
+     "value": "About 10 to 13 mm",
+     "source": "LU23"
+    },
+    {
+     "label": "Most stretched",
+     "value": "When the head is turned and bent forward at the same time",
+     "source": "LU23"
+    }
+   ],
+   "sources": [
+    "LU22",
+    "LU23"
+   ]
+  },
+  "glenoid-labrum": {
+   "summary": "A rim of tough cartilage around the shallow socket of the shoulder. It makes the socket deeper for the head of the humerus and protects the edge of the bone.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The edge of the shoulder socket on the scapula, all the way around",
+     "source": "LU24"
+    },
+    {
+     "label": "Shape",
+     "value": "Three-sided in cross section, with a thin, sharp free edge",
+     "source": "LU24"
+    },
+    {
+     "label": "Works with",
+     "value": "The biceps brachii: the tendon of its long head joins the rim at the top",
+     "source": "LU5"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "The shoulder slipping out forward, which can tear off its lower front part",
+     "source": "LU5"
+    }
+   ],
+   "sources": [
+    "LU24",
+    "LU5"
+   ]
+  },
+  "subacromial-bursa": {
+   "summary": "A large, flat cushion with slippery walls between the roof of the shoulder and the tendon below it. It lets the deltoid muscle glide over the joint as the arm moves.",
+   "facts": [
+    {
+     "label": "Lies between",
+     "value": "The acromion and deltoid above, the supraspinatus tendon and joint capsule below",
+     "source": "LU5"
+    },
+    {
+     "label": "Job",
+     "value": "Less rubbing under the deltoid, so that the arm can move farther",
+     "source": "LU5"
+    },
+    {
+     "label": "Fixed to",
+     "value": "The acromion and coracoacromial ligament above, the supraspinatus tendon below",
+     "source": "LU25"
+    },
+    {
+     "label": "Joint space",
+     "value": "Usually has no opening into the shoulder joint",
+     "source": "LU5"
+    }
+   ],
+   "sources": [
+    "LU5",
+    "LU25"
+   ]
+  },
+  "temporomandibular-ligament": {
+   "summary": "A short band on the outer side of the jaw joint, just in front of the ear. It slants down and backward from the zygomatic arch and steadies the joint from the side.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The zygomatic arch to the neck of the mandible",
+     "source": "LU26"
+    },
+    {
+     "label": "Limits",
+     "value": "How far the head of the mandible can move",
+     "source": "LU27"
+    },
+    {
+     "label": "Shape",
+     "value": "Wider at the top than at the bottom",
+     "source": "LU26"
+    },
+    {
+     "label": "Covered by",
+     "value": "The parotid gland, the large salivary gland in the cheek",
+     "source": "LU26"
+    }
+   ],
+   "sources": [
+    "LU26",
+    "LU27"
+   ]
+  },
+  "sphenomandibular-ligament": {
+   "summary": "A thin, flat band on the inner side of the jaw joint. It hangs from the base of the skull and widens on its way down to the inside of the mandible.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The spine of the sphenoid bone to the lingula, a small spur of bone on the mandible",
+     "source": "LU26"
+    },
+    {
+     "label": "Limits",
+     "value": "Too much sliding of the head of the mandible once the mouth is about 10 degrees open",
+     "source": "LU28"
+    },
+    {
+     "label": "Comes from",
+     "value": "Meckel cartilage; the ligament is what remains of it",
+     "source": "LU28"
+    },
+    {
+     "label": "Close by",
+     "value": "The nerve and vessels of the lower teeth run between it and the mandible",
+     "source": "LU26"
+    }
+   ],
+   "sources": [
+    "LU26",
+    "LU28"
+   ]
+  },
+  "stylomandibular-ligament": {
+   "summary": "A thickened strip of the deep cervical fascia, a sheet of tissue in the neck. It runs from the styloid process, a thin spike under the ear, to the back edge of the mandible.",
+   "facts": [
+    {
+     "label": "Joins",
+     "value": "The styloid process of the temporal bone to the angle and back edge of the mandible",
+     "source": "LU29"
+    },
+    {
+     "label": "Limits",
+     "value": "Pushing the mandible too far forward",
+     "source": "LU28"
+    },
+    {
+     "label": "Lies between",
+     "value": "The parotid gland and the submandibular gland",
+     "source": "LU29"
+    }
+   ],
+   "sources": [
+    "LU29",
+    "LU28"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "LU1",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Elbow Collateral Ligaments",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560907/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Michael Downing, Shane R. Sergent; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU2",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Elbow Annular Ligament",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538494/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Brian E. Fliegel, John Ekblad, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU3",
+   "title": "StatPearls: Nursemaid Elbow",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK430777/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Vaishali Benaka Hebbar, Dharshana Krishnaprasadh; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU4",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Acromioclavicular Joint",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499858/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "James La Rose, Vivek Tiwari; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU5",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Glenohumeral Joint",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537018/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Lou-Ren Chang, Prashanth Anand, Matthew A. Varacallo; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU6",
+   "title": "The Coracoacromial Ligament: Anatomy, Function, and Clinical Significance (Orthopaedic Journal of Sports Medicine, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5415041/",
+   "licence": "CC BY-NC-ND 3.0; used for facts only, no text copied",
+   "credit": "Rothenberg A, Gasbarro G, Chlebeck J, Lin A; doi 10.1177/2325967117703398; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU7",
+   "title": "Gray's Anatomy, 1918 edition, page 317: the coracoacromial ligament",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/317/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU8",
+   "title": "Gray's Anatomy, 1918 edition, page 318: the coracohumeral ligament",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/318/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU9",
+   "title": "StatPearls: Anatomy, Back, Cervical Vertebrae",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459200/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Joshua A. Waxenbaum, Vamsi Reddy, Konstantinos Margetis; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU10",
+   "title": "Gray's Anatomy, 1918 edition, page 288: the longitudinal ligaments of the spine",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/288/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU11",
+   "title": "StatPearls: Diffuse Idiopathic Skeletal Hyperostosis",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538204/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "T. David Luo, Matthew A. Varacallo; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU12",
+   "title": "Ultrasound assessment of vertebral ligaments: development and validation of a landmark-based scanning protocol with potential applicability in spondyloarthritis (RMD Open, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13182462/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Rizzo C, Coronel L, Miguel-Perez M, Bong D, Patiño-Galindo JA, Colom M, Padilla-Ortiz DM, Todorov P, Vicente-Rabaneda EF, Alivernini S, Santos-Moreno P, Terslev L, D’Agostino MA, Möller I; doi 10.1136/rmdopen-2026-006846; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU13",
+   "title": "Gray's Anatomy, 1918 edition, page 290: the ligamenta flava and the supraspinal ligament",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/290/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU14",
+   "title": "StatPearls: Anatomy, Back, Lumbar Spine",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557616/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Brett Sassack, Jonathan D. Carrier; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU15",
+   "title": "Morphometric study of the lumbar posterior longitudinal ligament (J Korean Neurosurg Soc, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5769844/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Lee and others",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU16",
+   "title": "Microsurgical anatomy of the lower cervical spine and cord (Neurosurgery, 1994)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8052389/",
+   "licence": "Abstract on PubMed; used for facts only, no text copied",
+   "credit": "Kubo and others",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU17",
+   "title": "Comprehensive review of the cervical ligamenta flava (Surg Radiol Anat, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11961527/",
+   "licence": "CC BY 4.0",
+   "credit": "Mortell and others",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU18",
+   "title": "An anatomical study of the human lumbar ligamentum flavum (Neurosciences, 2008)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21063279/",
+   "licence": "Abstract on PubMed; used for facts only, no text copied",
+   "credit": "Abdel-Meguid",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU19",
+   "title": "Gray's Anatomy, 1918 edition, page 293: the transverse ligament of the atlas",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/293/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU20",
+   "title": "3D morphometry of the transverse and alar ligaments in the occipito-atlanto-axial complex (Clin Anat, 2007)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17948286/",
+   "licence": "Abstract on PubMed; used for facts only, no text copied",
+   "credit": "Cattrysse and others",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU21",
+   "title": "The effect of translation of the C1-C2 on the spinal canal (Clin Orthop Relat Res, 1998)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9646766/",
+   "licence": "Abstract on PubMed; used for facts only, no text copied",
+   "credit": "Ebraheim and others",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU22",
+   "title": "Gray's Anatomy, 1918 edition, page 296: the alar ligaments",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/296/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU23",
+   "title": "Functional anatomy of the alar ligaments (Spine, 1987)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3589810/",
+   "licence": "Abstract on PubMed; used for facts only, no text copied",
+   "credit": "Dvorak and Panjabi",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU24",
+   "title": "Gray's Anatomy, 1918 edition, page 319: the glenoid labrum and the bursae of the shoulder",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/319/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU25",
+   "title": "The morphology of the subacromial and related shoulder bursae (J Anat, 2022)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34865216/",
+   "licence": "Abstract on PubMed; used for facts only, no text copied",
+   "credit": "Kennedy and others",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU26",
+   "title": "Gray's Anatomy, 1918 edition, page 297: the ligaments of the jaw joint",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/297/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU27",
+   "title": "Structure-function relationships of TMJ lateral capsule-ligament complex (J Biomech, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8724391/",
+   "licence": "Free full text; used for facts only, no text copied",
+   "credit": "Hill and others",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU28",
+   "title": "StatPearls: Anatomy, Head and Neck, Temporomandibular Joint",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538486/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bruno Bordoni, Melina Brizuela; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU29",
+   "title": "Gray's Anatomy, 1918 edition, page 298: the stylomandibular ligament",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/298/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "LU30",
+   "title": "Gray's Anatomy, 1918 edition, page 320: the movements of the shoulder joint",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/320/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  }
+ ],
+ "removed": {
+  "elbow-ligaments": [
+   "ulnar-collateral-ligament",
+   "radial-collateral-ligament",
+   "annular-ligament"
+  ],
+  "shoulder-ligaments": [
+   "coracoclavicular-ligament",
+   "coracoacromial-ligament",
+   "coracohumeral-ligament",
+   "acromioclavicular-ligament",
+   "glenohumeral-capsule"
+  ],
+  "spine-ligaments": [
+   "anterior-longitudinal-ligament",
+   "supraspinous-ligament"
+  ]
+ }
+}

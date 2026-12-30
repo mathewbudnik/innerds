@@ -1,0 +1,25 @@
+{
+ "about": "The second reading of the texts beside this file. ok: nothing to say. remark: something was corrected, reworded or noted.",
+ "checked_on": "2026-12-29",
+ "entries": {
+  "caudate-lobe": "remark",
+  "segment-6": "remark",
+  "segment-7": "remark",
+  "segment-8": "remark",
+  "segment-5": "remark",
+  "segment-3": "ok",
+  "segment-2": "remark",
+  "segment-4a": "remark",
+  "segment-4b": "remark",
+  "round-ligament": "remark",
+  "coronary-ligament": "ok",
+  "falciform-ligament": "remark",
+  "gallbladder": "remark",
+  "bile-ducts": "remark",
+  "portal-vein": "remark",
+  "hepatic-artery": "remark",
+  "hepatic-veins": "ok",
+  "vena-cava": "remark",
+  "lobule": "remark"
+ }
+}

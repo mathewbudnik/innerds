@@ -1,0 +1,1370 @@
+{
+ "blurb": "Sperm form in the testes, ripen in the coiled tube behind them and travel up into the pelvis. Glands there add most of the fluid, and the urethra carries the mixture out through the penis.",
+ "blurbSources": [
+  "T1",
+  "T2",
+  "T3"
+ ],
+ "parts": {
+  "testis": {
+   "summary": "An organ shaped like an egg, the source of sperm and of the hormone testosterone. Thin walls running in from its tough white coat divide it into compartments. Coiled tubes fill these and make the sperm; cells between the tubes make the hormone.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 5 cm long and 3 cm across (2 by 1.2 in)",
+     "source": "T1"
+    },
+    {
+     "label": "Weight",
+     "value": "About 20 to 22 g (0.7 to 0.8 oz) on average in white men",
+     "source": "T5"
+    },
+    {
+     "label": "Coat",
+     "value": "0.4 to 0.45 mm thick in young men, more than 0.9 mm in old age",
+     "source": "T5"
+    },
+    {
+     "label": "Temperature",
+     "value": "About 3 °C (5 °F) below the body's, which sperm need in order to form",
+     "source": "T1"
+    },
+    {
+     "label": "Before birth",
+     "value": "Starts out near the kidneys; moves down in the last two months or soon after birth",
+     "source": "T1"
+    }
+   ],
+   "sources": [
+    "T1",
+    "T4",
+    "T5"
+   ]
+  },
+  "seminiferous-tubules": {
+   "summary": "Fine coiled tubes in which sperm form, packed into cone-shaped compartments. The youngest cells sit against the outer wall and each later stage lies nearer the center. New sperm cannot swim yet; the tube wall squeezes in waves to move them on.",
+   "facts": [
+    {
+     "label": "Total length",
+     "value": "About 450 to 600 m (1,500 to 2,000 ft) in each testis, all the tubes added together",
+     "source": "T58"
+    },
+    {
+     "label": "Each tube",
+     "value": "30 to 80 cm (12 to 31 in) long and about 0.2 mm (0.008 in) wide",
+     "source": "T5"
+    },
+    {
+     "label": "Share",
+     "value": "About 80 percent of the volume of the testis",
+     "source": "T5"
+    },
+    {
+     "label": "Compartments",
+     "value": "About 250 in each testis, with 1 to 4 tubes in each",
+     "source": "T1"
+    },
+    {
+     "label": "Time to form",
+     "value": "About 74 days in older studies, 64 (range 42 to 76) in one that tagged new cells",
+     "source": "T6"
+    }
+   ],
+   "sources": [
+    "T1",
+    "T4"
+   ]
+  },
+  "rete-testis": {
+   "summary": "A net of linked channels at the back edge of the testis. The coiled tubes empty into it through short straight pipes, and small ducts lead on to the epididymis. These ducts soak up most of the fluid that carries the sperm.",
+   "facts": [
+    {
+     "label": "Ways in",
+     "value": "About 1,500 straight tubes by one count, each 0.5 to 1 mm long",
+     "source": "T5"
+    },
+    {
+     "label": "Ways out",
+     "value": "6 to 15 coiled ducts, which make up most of the head of the epididymis",
+     "source": "T9"
+    },
+    {
+     "label": "Fluid",
+     "value": "About 90 percent of it is absorbed in the small ducts",
+     "source": "T5"
+    },
+    {
+     "label": "Duct lining",
+     "value": "About a third of its cells have beating hairs, which stir the fluid",
+     "source": "T9"
+    },
+    {
+     "label": "Growing up",
+     "value": "Solid in childhood; the channels open during puberty",
+     "source": "T5"
+    }
+   ],
+   "sources": [
+    "T5",
+    "T7",
+    "T8"
+   ]
+  },
+  "epididymis": {
+   "summary": "A single tube several meters long, folded tightly against the back of the testis. Sperm enter at its head unable to swim or fertilize an egg. They ripen on the way down and are stored in its tail.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "Head 9 to 9.5 mm, body about 4, tail about 5, averages in 248 fertile men (ultrasound)",
+     "source": "T60"
+    },
+    {
+     "label": "Uncoiled",
+     "value": "3 to 6 m (10 to 20 ft); studies disagree because they measured in different ways",
+     "source": "T12"
+    },
+    {
+     "label": "Passage",
+     "value": "2 to 11 days for a sperm to get through",
+     "source": "T13"
+    },
+    {
+     "label": "Parts",
+     "value": "A wide head at the top, a body, and a pointed tail that turns into the ductus deferens",
+     "source": "T14"
+    },
+    {
+     "label": "Position",
+     "value": "Behind the testis; in about 7 percent of men it lies in front",
+     "source": "T15"
+    }
+   ],
+   "sources": [
+    "T2",
+    "T10",
+    "T9"
+   ]
+  },
+  "sperm-duct": {
+   "summary": "A narrow tube with thick, muscular walls that carries sperm from the tail of the epididymis up through the groin into the pelvis. There it crosses the ureter, turns down behind the bladder and ends in a wider stretch near the prostate.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 38 cm (15 in), adding up five stretches measured in 18 bodies",
+     "source": "T18"
+    },
+    {
+     "label": "Wall",
+     "value": "1 to 1.5 mm (0.04 to 0.06 in) of muscle: a ring layer between two lengthwise ones",
+     "source": "T17"
+    },
+    {
+     "label": "Moves sperm by",
+     "value": "Waves of squeezing in its wall",
+     "source": "T2"
+    },
+    {
+     "label": "Wide end",
+     "value": "The ampulla, about 3.6 cm (1.4 in) long",
+     "source": "T18"
+    },
+    {
+     "label": "Runs with",
+     "value": "The vessels and a nerve of the testis, bundled together as the spermatic cord",
+     "source": "T2"
+    }
+   ],
+   "sources": [
+    "T2",
+    "T16",
+    "T17"
+   ]
+  },
+  "sperm-duct-end": {
+   "summary": "The last stretch of the ductus deferens. It crosses in front of the ureter, turns down behind the bladder on the inner side of the seminal vesicle, and widens before it narrows again at the base of the prostate.",
+   "facts": [
+    {
+     "label": "In the pelvis",
+     "value": "About 17 cm (7 in) from the groin to the wide end, measured in 18 bodies",
+     "source": "T18"
+    },
+    {
+     "label": "Wide end",
+     "value": "The ampulla, about 3.6 cm (1.4 in) long",
+     "source": "T18"
+    },
+    {
+     "label": "Whole duct",
+     "value": "About 38 cm (15 in), adding up five stretches measured in 18 bodies",
+     "source": "T18"
+    },
+    {
+     "label": "Becomes",
+     "value": "The ejaculatory duct, once the duct of the seminal vesicle has joined it",
+     "source": "T63"
+    }
+   ],
+   "sources": [
+    "T63",
+    "T16"
+   ]
+  },
+  "ejaculatory-duct": {
+   "summary": "A short, thin tube that starts where the ductus deferens meets the duct of the seminal vesicle. It runs down through the prostate and opens into the urethra, bringing sperm and the fluid of the seminal vesicle with it.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 1.5 cm (0.6 in), measured in 46 specimens from cancer surgery",
+     "source": "T19"
+    },
+    {
+     "label": "Older figure",
+     "value": "About 2 cm (0.8 in), in the 1918 edition of Gray's Anatomy",
+     "source": "T61"
+    },
+    {
+     "label": "Width",
+     "value": "1.1 to 1.2 mm (about 0.05 in)",
+     "source": "T19"
+    },
+    {
+     "label": "Opens",
+     "value": "About 2 mm (0.08 in) to the side of a small pocket, the prostatic utricle",
+     "source": "T19"
+    },
+    {
+     "label": "Surrounded by",
+     "value": "The central zone of the prostate",
+     "source": "T20"
+    }
+   ],
+   "sources": [
+    "T2",
+    "T19",
+    "T25"
+   ]
+  },
+  "urethra": {
+   "summary": "The channel from the bladder to the tip of the penis, shared by urine and semen. It runs through the prostate, crosses the pelvic floor and then takes its longest stretch along the penis. Rings of muscle hold urine back while semen passes.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "21.3 cm (8.4 in) on average in 450 men in Nigeria, from 16.5 to 28 cm (6.5 to 11 in)",
+     "source": "T21"
+    },
+    {
+     "label": "In the prostate",
+     "value": "3 to 4 cm (1.2 to 1.6 in), as a rule the widest stretch",
+     "source": "T22"
+    },
+    {
+     "label": "Pelvic floor part",
+     "value": "1 to 1.5 cm (0.4 to 0.6 in), ringed by the external urethral sphincter",
+     "source": "T22"
+    },
+    {
+     "label": "Sphincters",
+     "value": "Internal: smooth muscle at the bladder; external: skeletal, under conscious control",
+     "source": "T62"
+    },
+    {
+     "label": "Joined by",
+     "value": "First by the ejaculatory and prostate ducts, farther on by the bulbourethral ducts",
+     "source": "T2"
+    }
+   ],
+   "sources": [
+    "T2"
+   ]
+  },
+  "urethra-penis": {
+   "summary": "The last and longest stretch of the urethra. It runs inside the corpus spongiosum, from the bulb of the penis to the opening at the tip of the glans, and carries both urine and semen.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 15 cm (6 in)",
+     "source": "T22"
+    },
+    {
+     "label": "Wider",
+     "value": "In the bulb of the penis, and again in the glans, where it forms the navicular fossa",
+     "source": "T22"
+    },
+    {
+     "label": "Narrowest spot",
+     "value": "The opening at the tip, a slit about 6 mm (0.24 in) long",
+     "source": "T64"
+    },
+    {
+     "label": "Glands",
+     "value": "The bulbourethral glands and many small urethral glands empty into it",
+     "source": "T22"
+    }
+   ],
+   "sources": [
+    "T22",
+    "T64"
+   ]
+  },
+  "seminal-vesicle": {
+   "summary": "A coiled tube with pouches along it, tucked behind the bladder. Its thick fluid holds fructose, a sugar that sperm use as fuel, and a protein that sets semen into a gel. An enzyme from the prostate later loosens the gel.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "3 to 5 cm (1.2 to 2 in) long and about 1 cm (0.4 in) wide",
+     "source": "T23"
+    },
+    {
+     "label": "Uncoiled",
+     "value": "About 10 cm (4 in) long, closed at one end",
+     "source": "T23"
+    },
+    {
+     "label": "Share of semen",
+     "value": "About 55 to 75 percent of the fluid, depending on the method of study",
+     "source": "T24"
+    },
+    {
+     "label": "Fluid",
+     "value": "Slightly alkaline, with fructose, vitamin C and prostaglandins",
+     "source": "T23"
+    },
+    {
+     "label": "Joins",
+     "value": "The wide end of the ductus deferens, which lies along its inner side",
+     "source": "T23"
+    }
+   ],
+   "sources": [
+    "T3",
+    "T23"
+   ]
+  },
+  "prostate-outer-zone": {
+   "summary": "The largest zone of the prostate, covering the back and sides of the gland. It lies right against the rectum, so a doctor can feel it with a finger. Its glands help make the thin, milky fluid the prostate adds to semen.",
+   "facts": [
+    {
+     "label": "Share",
+     "value": "Over 70 percent of the gland tissue, from a study of 500 prostates",
+     "source": "T26"
+    },
+    {
+     "label": "Ducts",
+     "value": "Fan out sideways from the urethra, giving the zone the form of a disc",
+     "source": "T26"
+    },
+    {
+     "label": "Lower tip",
+     "value": "This zone makes up most of it",
+     "source": "T27"
+    },
+    {
+     "label": "Cancer",
+     "value": "About 70 to 75 percent of prostate cancers begin in this zone",
+     "source": "T27"
+    }
+   ],
+   "sources": [
+    "T20",
+    "T25",
+    "T3"
+   ]
+  },
+  "prostate-central-zone": {
+   "summary": "A cone of gland tissue around the two ejaculatory ducts. Its wide end lies at the top of the prostate, just under the bladder, and it narrows to the spot where those ducts open into the urethra.",
+   "facts": [
+    {
+     "label": "Share",
+     "value": "About 25 percent of the gland tissue",
+     "source": "T26"
+    },
+    {
+     "label": "Tissue",
+     "value": "Looks clearly different from the outer zone under a microscope",
+     "source": "T26"
+    },
+    {
+     "label": "On MRI scans",
+     "value": "31 of 32 men aged 25 to 35 had a visible one, against 8 of 23 aged 40 or more (1987)",
+     "source": "T28"
+    }
+   ],
+   "sources": [
+    "T20",
+    "T27",
+    "T26"
+   ]
+  },
+  "prostate-transition-zone": {
+   "summary": "Two small lobes of gland tissue around the urethra, just below the bladder. In young men they take up little of the prostate, but the noncancerous enlargement that often comes with age starts here.",
+   "facts": [
+    {
+     "label": "Share",
+     "value": "About 5 percent of the prostate in young adults",
+     "source": "T27"
+    },
+    {
+     "label": "Neighbors",
+     "value": "The muscular sheet in front; behind, the central zone above and the outer zone below",
+     "source": "T27"
+    },
+    {
+     "label": "Whole prostate",
+     "value": "Doubles in early puberty, then grows again from about age 25 for the rest of life",
+     "source": "T29"
+    },
+    {
+     "label": "Size with age",
+     "value": "The whole prostate: a walnut in the 20s, often a lemon by age 60",
+     "source": "T30"
+    }
+   ],
+   "sources": [
+    "T27",
+    "T25",
+    "T26",
+    "T29"
+   ]
+  },
+  "prostate-front": {
+   "summary": "A sheet of muscle and fibrous tissue that forms the front of the prostate. It has no glands, unlike the zones behind it, and at the top it meets the muscle of the bladder wall.",
+   "facts": [
+    {
+     "label": "Covers",
+     "value": "The entire front, so the three gland zones cannot be seen from that side",
+     "source": "T26"
+    },
+    {
+     "label": "Role",
+     "value": "Support for the rest of the gland",
+     "source": "T20"
+    },
+    {
+     "label": "In front of it",
+     "value": "Veins and loose fat, then the joint of the pubic bones about 2 cm (0.8 in) away",
+     "source": "T31"
+    }
+   ],
+   "sources": [
+    "T26",
+    "T25",
+    "T27"
+   ]
+  },
+  "bulbourethral-glands": {
+   "summary": "A pair of glands about as big as peas, set just below the prostate beside the urethra. They release a slippery, alkaline fluid, which cancels out any acid that urine has left behind in the urethra.",
+   "facts": [
+    {
+     "label": "Share of semen",
+     "value": "Under 1 percent of the fluid, by the figures most often quoted",
+     "source": "T24"
+    },
+    {
+     "label": "Duct",
+     "value": "Just under 2.5 cm (1 in) long; it empties into the part of the urethra in the penis",
+     "source": "T32"
+    },
+    {
+     "label": "With age",
+     "value": "They slowly shrink",
+     "source": "T32"
+    },
+    {
+     "label": "Cowper glands",
+     "value": "Named for William Cowper (1699), though Jean Méry had found them in 1684",
+     "source": "T33"
+    }
+   ],
+   "sources": [
+    "T3",
+    "T22",
+    "T32"
+   ]
+  },
+  "corpora-cavernosa": {
+   "summary": "Two columns of spongy tissue side by side along the top of the penis. When they fill with blood and press their own veins shut, the penis becomes firm. At the back they part into two legs fixed to the coxal bones.",
+   "facts": [
+    {
+     "label": "Joined",
+     "value": "For the front three quarters of their length; then the legs spread apart",
+     "source": "T36"
+    },
+    {
+     "label": "Sheath",
+     "value": "2 mm (0.08 in) thick at rest, stretched to 0.25 mm (0.01 in) when full",
+     "source": "T37"
+    },
+    {
+     "label": "Pressure",
+     "value": "Around 100 mmHg when full of blood",
+     "source": "T35"
+    },
+    {
+     "label": "Wall between",
+     "value": "Solid at the back, but toward the front only a row of upright bands",
+     "source": "T36"
+    },
+    {
+     "label": "Legs",
+     "value": "A muscle, the ischiocavernosus, wraps each one",
+     "source": "T38"
+    }
+   ],
+   "sources": [
+    "T34",
+    "T35",
+    "T36"
+   ]
+  },
+  "corpus-spongiosum": {
+   "summary": "The single lower column of the penis, with the urethra running through it. It also fills with blood, but at a lower pressure than the two columns above. Its back end swells into the bulb and its front end widens into the glans.",
+   "facts": [
+    {
+     "label": "Pressure",
+     "value": "During an erection, about a third of what it is in the upper columns",
+     "source": "T35"
+    },
+    {
+     "label": "Sheath",
+     "value": "Gives more easily than the one around the upper columns, so the pressure stays lower",
+     "source": "T35"
+    },
+    {
+     "label": "Position",
+     "value": "In a wide groove on the underside, between the two upper columns",
+     "source": "T38"
+    },
+    {
+     "label": "Bulb",
+     "value": "Squeezed by the bulbospongiosus muscle, which helps empty the urethra",
+     "source": "T39"
+    }
+   ],
+   "sources": [
+    "T34",
+    "T35",
+    "T36"
+   ]
+  },
+  "glans": {
+   "summary": "The rounded tip of the penis, where the lower column widens and caps the ends of the two upper ones. The urethra opens at its end. The foreskin, a fold of skin, covers it in men who are not circumcised.",
+   "facts": [
+    {
+     "label": "Rim",
+     "value": "The raised edge around its base is called the corona",
+     "source": "T38"
+    },
+    {
+     "label": "Nerve",
+     "value": "Dorsal nerve of the penis, a branch of the pudendal nerve (S2 to S4)",
+     "source": "T35"
+    },
+    {
+     "label": "Nerve endings",
+     "value": "About ten bare nerve tips for every bulb-shaped or other complex ending",
+     "source": "T40"
+    },
+    {
+     "label": "Blood supply",
+     "value": "The dorsal arteries of the penis",
+     "source": "T35"
+    }
+   ],
+   "sources": [
+    "T34",
+    "T36",
+    "T59"
+   ]
+  },
+  "cremaster": {
+   "summary": "Thin loops of muscle that run down around the spermatic cord and over the testis. They tighten in the cold and lift the testis toward the warmth of the body; when they relax it hangs lower.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lifts the testis; stroking the inner thigh sets it off as a reflex on that side",
+     "source": "T41"
+    },
+    {
+     "label": "Starts at",
+     "value": "Internal oblique muscle, the inguinal ligament and the pubic tubercle, a knob on the pubis",
+     "source": "T41"
+    },
+    {
+     "label": "Ends at",
+     "value": "The tunica vaginalis, the membrane around the testis",
+     "source": "T41"
+    },
+    {
+     "label": "Nerve",
+     "value": "Genitofemoral nerve, from L1 and L2",
+     "source": "T41"
+    },
+    {
+     "label": "Name",
+     "value": "From a Greek word for suspender",
+     "source": "T41"
+    }
+   ],
+   "sources": [
+    "T41",
+    "T1",
+    "T42"
+   ]
+  },
+  "testicular-artery": {
+   "summary": "A long, thin artery from the aorta. It starts near the kidneys, where the testis itself first forms, and runs down through the groin in the spermatic cord. There a net of veins surrounds it and cools its blood.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The aorta, on average 3 to 3.5 cm (1.2 to 1.4 in) below the renal arteries",
+     "source": "T43"
+    },
+    {
+     "label": "Supplies",
+     "value": "The testis and the epididymis",
+     "source": "T44"
+    },
+    {
+     "label": "Crosses",
+     "value": "Over the ureter, at the back of the abdomen",
+     "source": "T15"
+    },
+    {
+     "label": "In the scrotum",
+     "value": "Twists and turns before it branches into the testis",
+     "source": "T44"
+    },
+    {
+     "label": "Backup",
+     "value": "The arteries of the ductus deferens and the cremaster also bring blood to the testis",
+     "source": "T15"
+    }
+   ],
+   "sources": [
+    "T15",
+    "T1",
+    "T42",
+    "T43"
+   ]
+  },
+  "testicular-veins": {
+   "summary": "A net of veins that wraps the testicular artery in the spermatic cord and draws heat from its blood. Higher up, the net merges into a single vein, which ends in a different place on each side of the body.",
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The testis and the epididymis",
+     "source": "T45"
+    },
+    {
+     "label": "Merges",
+     "value": "Into three or four veins at the groin, then two, then one",
+     "source": "T45"
+    },
+    {
+     "label": "Ends at",
+     "value": "On the right the inferior vena cava, on the left the left renal vein",
+     "source": "T46"
+    },
+    {
+     "label": "Cooling",
+     "value": "Helps keep the testis 2 to 4 °C (4 to 7 °F) cooler than the inside of the body",
+     "source": "T42"
+    },
+    {
+     "label": "Widened veins",
+     "value": "In about 15 to 20 percent of males; 80 to 90 percent of cases are on the left",
+     "source": "T46"
+    }
+   ],
+   "sources": [
+    "T42",
+    "T15",
+    "T45"
+   ]
+  },
+  "deep-arteries": {
+   "summary": "Two arteries, one down the middle of each upper column of spongy tissue, which they fill with blood.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The internal iliac artery, by way of the internal pudendal artery",
+     "source": "T35"
+    },
+    {
+     "label": "Small branches",
+     "value": "Coiled and narrow at rest; they straighten and widen to let the blood in",
+     "source": "T35"
+    },
+    {
+     "label": "Blood flow",
+     "value": "About 20 to 40 times greater as an erection begins",
+     "source": "T35"
+    }
+   ],
+   "sources": [
+    "T39",
+    "T47",
+    "T35"
+   ]
+  },
+  "penile-vessels": {
+   "summary": "Two arteries along the top of the penis feed the glans and part of the skin. The vein between them drains the glans and the upper columns.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The internal iliac artery, by way of the internal pudendal artery",
+     "source": "T35"
+    },
+    {
+     "label": "Drains",
+     "value": "The vein leads to the net of veins around the prostate",
+     "source": "T35"
+    }
+   ],
+   "sources": [
+    "T39",
+    "T47",
+    "T35"
+   ]
+  },
+  "bladder": {
+   "summary": "A hollow bag of muscle that stores urine. It sits on top of the prostate, behind the pubic bones and in front of the rectum. Folds in its lining smooth out as it fills, and its wall squeezes to empty it.",
+   "facts": [
+    {
+     "label": "Holds",
+     "value": "1.5 to 2 cups (about 350 to 470 mL)",
+     "source": "T50"
+    },
+    {
+     "label": "When empty",
+     "value": "As big as a pear, and shaped like one",
+     "source": "T51"
+    },
+    {
+     "label": "When full",
+     "value": "Rises out of the pelvis into the abdomen",
+     "source": "T49"
+    },
+    {
+     "label": "Openings",
+     "value": "Three, set in a triangle: one from each ureter and one into the urethra",
+     "source": "T48"
+    },
+    {
+     "label": "In childhood",
+     "value": "Lies higher, in the abdomen; it has settled into the pelvis by puberty",
+     "source": "T49"
+    }
+   ],
+   "sources": [
+    "T48",
+    "T20",
+    "T49"
+   ]
+  },
+  "rectum": {
+   "summary": "The stretch of the large intestine just before the anal canal, where stool waits until it leaves the body. It bends with the curve of the sacrum behind it; in a man the prostate, the seminal vesicles and the bladder lie in front.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "12 to 15 cm (5 to 6 in)",
+     "source": "T52"
+    },
+    {
+     "label": "Starts at",
+     "value": "Level with the third segment of the sacrum, where the colon ends",
+     "source": "T52"
+    },
+    {
+     "label": "Folds",
+     "value": "Three reach in from the sides, commonly two from the left and one from the right",
+     "source": "T52"
+    },
+    {
+     "label": "Widest part",
+     "value": "The ampulla, at its lower end, where it meets the pelvic floor",
+     "source": "T52"
+    },
+    {
+     "label": "Prostate",
+     "value": "So close that it can be felt through the front wall",
+     "source": "T52"
+    }
+   ],
+   "sources": [
+    "T52",
+    "T49",
+    "T23"
+   ]
+  },
+  "pelvic-floor": {
+   "summary": "A funnel-shaped sheet of muscle that closes the bottom of the pelvis and holds up the organs above it. The urethra and the anal canal pass through a gap in the middle, and some fibers attach to the prostate.",
+   "facts": [
+    {
+     "label": "Parts",
+     "value": "Puborectalis, pubococcygeus and iliococcygeus, with no sharp borders between them",
+     "source": "T53"
+    },
+    {
+     "label": "Moves",
+     "value": "Raises the pelvic floor; one part loops like a sling around the end of the rectum",
+     "source": "T53"
+    },
+    {
+     "label": "Starts at",
+     "value": "Back of the pubis and a fibrous arch on the side wall of the pelvis",
+     "source": "T53"
+    },
+    {
+     "label": "Ends at",
+     "value": "The coccyx and the seam in front of it",
+     "source": "T53"
+    },
+    {
+     "label": "Nerve",
+     "value": "Nerve to the levator ani, mostly from S3 and S4, with help from the pudendal nerve",
+     "source": "T53"
+    }
+   ],
+   "sources": [
+    "T53",
+    "T54"
+   ]
+  },
+  "pelvis": {
+   "summary": "A ring of bone made of the two coxal bones, the sacrum and the coccyx. It takes the weight from above, passes it to the legs and shields the bladder and rectum. A man's is usually heavier and narrower than a woman's.",
+   "facts": [
+    {
+     "label": "Upper opening",
+     "value": "Most often heart-shaped in men",
+     "source": "T55"
+    },
+    {
+     "label": "Front angle",
+     "value": "Below the pubic bones: about 69 degrees in 50 men, 87 in 50 women (scans from Malaysia)",
+     "source": "T57"
+    },
+    {
+     "label": "Coxal bone",
+     "value": "Three bones grown into one: ilium, ischium and pubis",
+     "source": "T55"
+    },
+    {
+     "label": "Anchors",
+     "value": "The root of the penis, on the arch of the pubic bones",
+     "source": "T34"
+    }
+   ],
+   "sources": [
+    "T55",
+    "T56"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "T1",
+   "title": "SEER Training Modules: Testes",
+   "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/testes.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T2",
+   "title": "SEER Training Modules: Duct System",
+   "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/duct.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T3",
+   "title": "SEER Training Modules: Accessory Glands",
+   "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/glands.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T4",
+   "title": "Histology, Spermatogenesis (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK553142/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Samah H. Suede, Ahmad Malik, Amit Sapra; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T5",
+   "title": "Non-neoplastic diseases of the testis (Urologic Surgical Pathology, 2008)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7339753/",
+   "licence": "Copyright Elsevier; free to read in PubMed Central under the permission of Elsevier's COVID-19 resource centre; used for facts only, no text copied",
+   "credit": "Manuel Nistal, Ricardo Paniagua; editors David G. Bostwick, Liang Cheng",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T6",
+   "title": "Hypogonadotropic Hypogonadism Revisited (Clinics, 2013)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3583156/",
+   "licence": "Creative Commons Attribution-NonCommercial 3.0 (CC BY-NC 3.0)",
+   "credit": "Renato Fraietta, Daniel Suslik Zylberstejn, Sandro C. Esteves",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T7",
+   "title": "Gray's Anatomy, 1918 edition, page 1243: inside of the testis",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1243/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T8",
+   "title": "Gray's Anatomy, 1918 edition, page 1244: rete testis and efferent ducts",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1244/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T9",
+   "title": "Human efferent ductules and epididymis display unique cell lineages with motile and primary cilia (Andrology, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12006893/",
+   "licence": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)",
+   "credit": "Ludovic Vinay, Rex A. Hess, Clémence Belleannée",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T10",
+   "title": "Physiology, Male Reproductive System (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538429/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Purnima Gurung, Ekrem Yetiskul, Ishwarlal Jialal; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T12",
+   "title": "Collective cell dynamics and luminal fluid flow in the epididymis (Andrology, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11278975/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Veronica Lee, Barry T. Hinton, Tsuyoshi Hirashima",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T13",
+   "title": "The Impact of a Very Short Abstinence Period on Conventional Sperm Parameters and Sperm DNA Fragmentation (Journal of Clinical Medicine, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9782170/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Federica Barbagallo, Rossella Cannarella, Andrea Crafa, Claudio Manna, Sandro La Vignera, Rosita A. Condorelli, Aldo E. Calogero",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T14",
+   "title": "Gray's Anatomy, 1918 edition, page 1242: epididymis",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1242/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T15",
+   "title": "Anatomy, Abdomen and Pelvis: Testes (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470201/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Manpreet S. Tiwana, Stephen W. Leslie; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T16",
+   "title": "Gray's Anatomy, 1918 edition, page 1246: sperm duct",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1246/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T17",
+   "title": "Physiological and pharmacological aspects of the vas deferens: an update (Frontiers in Pharmacology, 2013)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3749770/",
+   "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+   "credit": "David S. Koslov, Karl-Erik Andersson",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T18",
+   "title": "Routing research of vas deferens on anatomy and clinical application (Zhonghua Nan Ke Xue, 2006; article in Chinese)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16519146/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Zhu XY, Jiang ZQ, Wan B, Zhong KB, Wen LJ, Zhou QL, Xu SY",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T19",
+   "title": "AB213. Study on the applied anatomy of the ejaculatory duct region (Translational Andrology and Urology, 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4842561/",
+   "licence": "\"All rights reserved\", free to read in PubMed Central; used for facts only, no text copied",
+   "credit": "Yan-Feng Li, Ming-Song Wang, Bo-Jun Li",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T20",
+   "title": "SEER Training Modules: Prostate Cancer, Anatomy",
+   "url": "https://training.seer.cancer.gov/prostate/anatomy/",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T21",
+   "title": "Urethral length and its relationship with anthropometric parameters in adult male Nigerians (BMC Urology, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10648713/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Rufus Wale Ojewola, Moses Adebisi Ogunjimi, Emmanuel Abayomi Animashaun, Michael Olatunji Afolayan, Sixtus Ogbonnia Osi, Emmanuel Ajibola Jeje, Kehinde Habeeb Tijani",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T22",
+   "title": "Histology, Male Urethra (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542238/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Nathan Stoddard, Stephen W. Leslie; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T23",
+   "title": "Anatomy, Abdomen and Pelvis, Seminal Vesicle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499854/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Alastair C. McKay, Nkiruka Odeluga, Jay Jiang, Sandeep Sharma; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T24",
+   "title": "Mechanisms of seminal plasma synthesis and actions on sperm function for advancing reproductive technologies (Journal of Reproduction and Development, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13286712/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Njoroge Enoc Wambugu, Milton Paulo Alfredo Morrombe, Takahiro Yamanaka, Masayuki Shimada",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T25",
+   "title": "Anatomy, Abdomen and Pelvis, Prostate (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK540987/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Omesh Singh, Srinivasa Rao Bolla; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T26",
+   "title": "The zonal anatomy of the prostate (The Prostate, 1981)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7279811/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "McNeal JE",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T27",
+   "title": "Normal 3T MR Anatomy of the Prostate Gland and Surrounding Structures (Advances in Medicine, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6558623/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "K. Sklinda, M. Frączek, B. Mruk, J. Walecki",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T28",
+   "title": "MR imaging of the prostate gland: normal anatomy (American Journal of Roentgenology, 1987)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3491523/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Hricak H, Dooms GC, McNeal JE, Mark AS, Marotti M, Avallone A, Pelzer M, Proctor EC, Tanagho EA",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T29",
+   "title": "Enlarged Prostate (Benign Prostatic Hyperplasia)",
+   "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/enlarged-prostate-benign-prostatic-hyperplasia",
+   "licence": "\"The majority of information on this site is copyright free and can be freely downloaded and reproduced.\" (niddk.nih.gov/copyright)",
+   "credit": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T30",
+   "title": "Understanding Prostate Changes",
+   "url": "https://www.cancer.gov/types/prostate/understanding-prostate-changes",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T31",
+   "title": "Gray's Anatomy, 1918 edition, page 1252: surfaces of the prostate",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1252/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T32",
+   "title": "Gray's Anatomy, 1918 edition, page 1253: bulbourethral glands",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1253/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T33",
+   "title": "Cowper's Syringocele: A Literature Review (Cureus, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9757912/",
+   "licence": "Creative Commons Attribution 3.0 (CC BY 3.0)",
+   "credit": "Saryia Javed, M. Hasaan Shahid, Islam Omar, Sapna Gupta, Anwar Zeb Khan, Adeel Kaiser",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T34",
+   "title": "SEER Training Modules: Penis",
+   "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/penis.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T35",
+   "title": "Physiology, Erection (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513278/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Pranau K. Panchatsharam, Justin Durland, Patrick M. Zito; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T36",
+   "title": "Gray's Anatomy, 1918 edition, page 1248: cavernous bodies of the penis",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1248/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T37",
+   "title": "Penile Fracture (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551618/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Kyle C. Diaz, Stephen W. Leslie, Heather A. Cronovich; StatPearls Publishing LLC, 2024",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T38",
+   "title": "Gray's Anatomy, 1918 edition, page 1249: glans and root of the penis",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1249/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T39",
+   "title": "Anatomy, Abdomen and Pelvis, Penis (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482236/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Peter Sam, Chad A. LaGrange; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T40",
+   "title": "The neuroanatomical basis for the protopathic sensibility of the human glans penis (Brain Research, 1986)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3697758/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Halata Z, Munger BL",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T41",
+   "title": "Cremasteric Reflex (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513348/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Larry B. Mellick, Myles L. Mowery, Mohammed A. Al-Dhahir; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T42",
+   "title": "Hernioplasty and testicular perfusion (SpringerPlus, 2014)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3946107/",
+   "licence": "Creative Commons Attribution 2.0 (CC BY 2.0)",
+   "credit": "Osman Nuri Dilek",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T43",
+   "title": "A cadaveric study of the testicular artery and its clinical significance (Jornal Vascular Brasileiro, 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5829726/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "Sushma R. Kotian, Arvind Kumar Pandey, Supriya Padmashali, Judith Jaison, Sneha Guruprasad Kalthur",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T44",
+   "title": "Gray's Anatomy, 1918 edition, page 1239: vessels of the spermatic cord",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1239/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T45",
+   "title": "Gray's Anatomy, 1918 edition, page 1240: spermatic veins",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1240/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T46",
+   "title": "Varicocele (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK448113/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Stephen W. Leslie, Hussain Sajjad, Larry E. Siref; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T47",
+   "title": "Gray's Anatomy, 1918 edition, page 620: dorsal artery of the penis",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/620/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T48",
+   "title": "SEER Training Modules: Urinary Bladder",
+   "url": "https://training.seer.cancer.gov/anatomy/urinary/components/bladder.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T49",
+   "title": "Anatomy, Abdomen and Pelvis: Bladder (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK531465/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Esra S. Shermadou, Sajedur Rahman, Stephen W. Leslie; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T50",
+   "title": "The Urinary Tract and How It Works",
+   "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works",
+   "licence": "\"The majority of information on this site is copyright free and can be freely downloaded and reproduced.\" (niddk.nih.gov/copyright)",
+   "credit": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T51",
+   "title": "SEER Training Modules: Bladder Cancer, Anatomy",
+   "url": "https://training.seer.cancer.gov/bladder/anatomy/",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T52",
+   "title": "Anatomy, Abdomen and Pelvis, Rectum (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537245/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Yun Hwa W. Wang, Jeffrey Wiseman; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T53",
+   "title": "Anatomy, Abdomen and Pelvis: Levator Ani Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556078/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Supreeth N. Gowda, Adekunle E. Omole, Bruno Bordoni; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T54",
+   "title": "Anatomy, Abdomen and Pelvis: Bones (Ilium, Ischium, and Pubis) (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519524/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Anna M. Wobser, Zachary Adkins, Randy W. Wobser; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T55",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Pelvis Bones (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545204/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Christian Figueroa, Felix Jozsa, Patrick H. Le; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T56",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Pelvic Bones (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551580/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Matthew D. Burgess, Forshing Lui; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T57",
+   "title": "Sex estimation using subpubic angle from reconstructed three-dimensional computed tomography pelvic model in a contemporary Malaysian population (Anatomy & Cell Biology, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7118257/",
+   "licence": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)",
+   "credit": "Siti Hanum Mohd Ali, Normaliza Omar, Mohamed Swarhib Shafie, Nik Azuan Nik Ismail, Helmi Hadi, Faridah Mohd Nor",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "T58",
+   "title": "Anatomical considerations, testicular, and scrotal anatomy of nonobstructive azoospermia patients (Asian Journal of Andrology, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12112932/",
+   "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0), as stated in the article",
+   "credit": "Hao-Cheng Lin, Yan Chen, Yang-Yi Fang, Kai Hong",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "T59",
+   "title": "MedlinePlus: Circumcision",
+   "url": "https://medlineplus.gov/circumcision.html",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" Summaries on health topic pages are listed as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "T60",
+   "title": "The European Academy of Andrology (EAA) ultrasound study on healthy, fertile men: An overview on male genital tract ultrasound reference ranges (Andrology, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9828651/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Francesco Lotti, Francesca Frizza, Giancarlo Balercia, Arcangelo Barbonetti and others, for the European Academy of Andrology",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "T61",
+   "title": "Gray's Anatomy, 1918 edition, page 1247: ejaculatory ducts",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1247/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "T62",
+   "title": "SEER Training Modules: Urethra",
+   "url": "https://training.seer.cancer.gov/anatomy/urinary/components/urethra.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "T63",
+   "title": "Gray's Anatomy, 1918 edition, page 1245: the course of the ductus deferens",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1245/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "T64",
+   "title": "Gray's Anatomy, 1918 edition, page 1235: the parts of the male urethra",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1235/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  }
+ ]
+}

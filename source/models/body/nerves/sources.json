@@ -1,0 +1,972 @@
+[
+ {
+  "id": "bodyparts3d",
+  "title": "BodyParts3D 4.0, (c) The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "licence": "CC BY 4.0",
+  "used_for": "The bones, vessels, muscles, brain stem and skin that every nerve was fitted to",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "gray",
+  "title": "Gray's Anatomy of the Human Body, 20th edition, 1918",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "Course, branches and neighbours of every nerve; paragraph numbers in measure.json count the lines of the scanned text",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "frostell",
+  "title": "A Review of the Segmental Diameter of the Healthy Human Spinal Cord (Frontiers in neurology, 2016)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5179522/",
+  "licence": "CC BY",
+  "used_for": "Width and depth of the spinal cord at every segment and the length of each segment",
+  "credit": "Frostell A, Hakim R, Thelin EP and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "conus-level",
+  "title": "The Level of Conus Medullaris in 629 Healthy Japanese Individuals (Journal of clinical medicine, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8305241/",
+  "licence": "CC BY 4.0",
+  "used_for": "Where the spinal cord ends",
+  "credit": "Nakashima H, Ito K, Katayama Y and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "rootlets-model",
+  "title": "A 3D subject-specific model of the spinal subarachnoid space with anatomically realistic ventral and dorsal spinal cord nerve rootlets (Fluids and barriers of the CNS, 2017)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5738087/",
+  "licence": "CC BY 4.0",
+  "used_for": "Width of the nerve roots below the end of the cord",
+  "credit": "Sass LR, Khani M, Natividad GC and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-cord",
+  "title": "Neuroanatomy, Spinal Cord (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK559056/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Growth of the cord and the spine; number of spinal nerves",
+  "credit": "Khan YS, Lui F",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-cordmorph",
+  "title": "Neuroanatomy, Spinal Cord Morphology (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK545206/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Length of the cord and its segments",
+  "credit": "Ganapathy MK, Reddy V, Tadi P",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-conus",
+  "title": "Neuroanatomy, Conus Medullaris (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK545227/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "The lower end of the cord",
+  "credit": "Nene Y, Jilani TN",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-spinalnerves",
+  "title": "Neuroanatomy, Spinal Nerves (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK542218/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Number of spinal nerves and where each leaves the spine",
+  "credit": "Kaiser JT, Lugo-Pico JG",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-lumbarspinal",
+  "title": "Anatomy, Back: Lumbar Spinal Nerves (Archived) (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK538322/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Lumbar spinal nerves and the cauda equina",
+  "credit": "Basit H, Reddy V, Varacallo MA",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "bp-mri",
+  "title": "Quantitative assessment of brachial plexus MRI for the diagnosis of chronic inflammatory neuropathies (Journal of neurology, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7914242/",
+  "licence": "CC BY 4.0",
+  "used_for": "Width of the fifth to seventh neck nerves at and beyond their ganglion (comparison group of the study)",
+  "credit": "van Rosmalen MHJ, Goedee HS, van der Gijp A and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "drg-loc",
+  "title": "Lumbar dorsal root Ganglia location: an anatomic and MRI assessment (International journal of spine surgery, 2015)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4337191/",
+  "licence": "CC BY-NC-ND 3.0",
+  "used_for": "Width and place of the ganglia of the lumbar nerves",
+  "credit": "Silverstein MP, Romrell LJ, Benzel EC and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "ls-mrn",
+  "title": "MR neurography of lumbosacral nerve roots for differentiating chronic inflammatory demyelinating polyneuropathy from acquired axonal polyneuropathies: a cross-sectional study (Quantitative imaging in medicine and surgery, 2022)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9511419/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Cross-section of the lumbosacral nerve roots",
+  "credit": "Wu F, Wang W, Yang Y and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "s2-pudendal",
+  "title": "Ipsilateral S2 nerve root transfer to pudendal nerve for restoration of external anal and urethral sphincter function: an anatomical study (Scientific reports, 2019)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6768882/",
+  "licence": "CC BY 4.0",
+  "used_for": "Size of the second sacral nerve and of the pudendal nerve",
+  "credit": "Zhu L, Zhou ZB, Shen D and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-phrenic",
+  "title": "Anatomy, Thorax, Phrenic Nerves (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK513325/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the phrenic nerve",
+  "credit": "Oliver KA, Ashurst JV",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "phrenic-diam",
+  "title": "Phrenic Nerve Transfer to Musculocutaneous Nerve: An Anatomical and Histological Study (Life (Basel, Switzerland), 2023)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10532453/",
+  "licence": "CC BY 4.0",
+  "used_for": "Length and width of the phrenic nerve",
+  "credit": "Fochtmann-Frana A, Pretterklieber B, Radtke C and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "phrenic-scalene",
+  "title": "Ultrasound imaging of the phrenic nerve at the scalene muscle level (Medicine, 2023)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10378953/",
+  "licence": "CC BY-NC 4.0",
+  "used_for": "Cross-section of the phrenic nerve in the neck",
+  "credit": "Bedewi MA, Habib YS, Sifey AA and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-brachplex-hn",
+  "title": "Anatomy, Head and Neck: Brachial Plexus (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK531473/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Build of the brachial plexus: roots, trunks, cords",
+  "credit": "Polcaro L, Charlick M, Daly DT",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-brachplex",
+  "title": "Anatomy, Shoulder and Upper Limb, Brachial Plexus (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK500016/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Cords of the brachial plexus and their branches",
+  "credit": "Bayot ML, Nassereddin A, Varacallo MA",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "infraclav-us",
+  "title": "Bilateral Ultrasonographic Mapping and Morphometry of the Infraclavicular Brachial Plexus: A Prospective Multicenter Study (Journal of clinical medicine, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565863/",
+  "licence": "CC BY 4.0",
+  "used_for": "Distance of the three cords from the axillary artery",
+  "credit": "Petrov PP, Dimitrov D, Barbutska D and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-armnerves",
+  "title": "Anatomy, Shoulder and Upper Limb, Arm Nerves (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK547735/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the nerves in the upper arm; the groove behind the humerus",
+  "credit": "Patel M, Varacallo MA",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "bae-upper",
+  "title": "Cross-sectional area reference values for high-resolution ultrasonography of the upper extremity nerves in healthy Asian adults (Medicine, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8104199/",
+  "licence": "CC BY-NC 4.0",
+  "used_for": "Cross-sections of the arm nerves at fixed places, men",
+  "credit": "Bae DW, An JY",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "bedewi-upper",
+  "title": "Estimation of ultrasound reference values for the upper limb peripheral nerves in adults: A cross-sectional study (Medicine, 2017)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5815807/",
+  "licence": "CC BY-ND 4.0",
+  "used_for": "Second look at the cross-sections of the arm nerves",
+  "credit": "Bedewi MA, Abodonya A, Kotb M and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "taiwan-csa",
+  "title": "Cross-Sectional Area Reference Values for Sonography of Peripheral Nerves in Taiwanese Adults (Frontiers in neurology, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8596614/",
+  "licence": "CC BY",
+  "used_for": "Second look at the cross-sections of the arm and leg nerves",
+  "credit": "Hsieh PC, Chang KH, Wu YR and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "brazil-csa",
+  "title": "Ultrasound reference values for peripheral nerve cross-sectional areas and indices in a sample of healthy individuals in Brazil (Radiologia brasileira, 2022)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9743255/",
+  "licence": "CC BY 4.0",
+  "used_for": "Second look at the cross-sections of the arm and leg nerves",
+  "credit": "Voltan G, Bernardes Filho F, Lugão HB and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-musculocut",
+  "title": "Anatomy, Shoulder and Upper Limb, Musculocutaneous Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK534199/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the musculocutaneous nerve and where it enters the coracobrachialis",
+  "credit": "Desai SS, Arbor TC, Arbor TC and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "lacn-transfer",
+  "title": "The feasibility of the lateral antebrachial cutaneous nerve transfer for median sensory restoration: a cadaveric study (Journal of orthopaedic surgery and research, 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12859937/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Width of the outer skin nerve of the forearm",
+  "credit": "Kanchanathepsak T, Rojpitipongsakorn C, Waisayarat J and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-axillary",
+  "title": "Anatomy, Shoulder and Upper Limb, Axillary Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK493212/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course and muscles of the axillary nerve",
+  "credit": "Okwumabua E, Thompson JH",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "axillary-transfer",
+  "title": "Anatomical considerations for nerve transfer in axillary nerve injury (Scientific reports, 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10787799/",
+  "licence": "CC BY 4.0",
+  "used_for": "Width of the axillary nerve and of its divisions",
+  "credit": "Kim SJ, Bang JH, Yang HJ and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "axillary-mri",
+  "title": "Identifying the axillary nerve during shoulder surgery: an anatomic study using advanced imaging (JSES international, 2020)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7738427/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Distance of the axillary nerve from the tip of the shoulder",
+  "credit": "Hachadorian ME, Mitchell BC, Siow MY and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "axillary-dist",
+  "title": "Morphometric analysis of the axillary nerve in relation to the deltopectoral and deltoid-splitting approaches: implications for surgical safe zones (Surgical and radiologic anatomy, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13652905/",
+  "licence": "CC BY 4.0",
+  "used_for": "Second look at the place of the axillary nerve",
+  "credit": "Lottino B, Hohmann E, Naicker J and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-radial",
+  "title": "Anatomy, Shoulder and Upper Limb, Radial Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK534840/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course and muscles of the radial nerve",
+  "credit": "Glover NM, Black AC, Murphy PB",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "radial-humerus",
+  "title": "Quantitative Analysis of the Radial Nerve Pathway Relative to the Humerus Shaft Length: A Cadaveric Study Aimed at Minimizing Nerve Injury in Fracture Treatment (Clinics in orthopedic surgery, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13219995/",
+  "licence": "CC BY-NC 4.0",
+  "used_for": "Where the radial nerve enters and leaves its groove",
+  "credit": "Yon CJ, Kim BS, Son ES and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "pacn-course",
+  "title": "The Course of Posterior Antebrachial Cutaneous Nerve: Anatomical and Sonographic Study with a Clinical Implication (International journal of environmental research and public health, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8345749/",
+  "licence": "CC BY 4.0",
+  "used_for": "Where the back skin nerve of the forearm comes out to the skin above the elbow",
+  "credit": "García-Martínez J, Miguel-Pérez M, Pérez-Bellmunt A and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-median",
+  "title": "Anatomy, Shoulder and Upper Limb, Median Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK448084/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the median nerve, the carpal tunnel and the skin it serves",
+  "credit": "Murphy KA, Ryan N, Fakoya AO",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-ain",
+  "title": "Anatomy, Shoulder and Upper Limb, Forearm Anterior Interosseous Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK532280/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Where the anterior interosseous nerve leaves the median nerve and where it ends",
+  "credit": "Wertheimer A, Kiel J",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-ulnar",
+  "title": "Anatomy, Shoulder and Upper Limb, Ulnar Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK499892/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the ulnar nerve",
+  "credit": "Becker RE, Manna B",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-forearm",
+  "title": "Anatomy, Shoulder and Upper Limb, Forearm Nerves (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK554514/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Skin nerves of the forearm",
+  "credit": "Anderson TB, Bordoni B",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-intercostal",
+  "title": "Anatomy, Thorax, Intercostal Nerves (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK538238/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the intercostal nerves and their order below the rib",
+  "credit": "Glenesk NL, Rahman S, Lopez PP",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "intercostal-diam",
+  "title": "Intercostal Nerve to Long Thoracic Nerve Transfer for the Treatment of Winged Scapula: A Cadaveric Feasibility Study (Cureus, 2017)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5790210/",
+  "licence": "CC BY 3.0",
+  "used_for": "Width of the intercostal nerves and of the long thoracic nerve",
+  "credit": "Louis RG, Whitesides JD, Kollias TF and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "lcb-intercostal",
+  "title": "Anatomical Study of the Lateral Cutaneous Branch of the Intercostal Nerves in the Intramuscular Portion (Cureus, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13198931/",
+  "licence": "CC BY 4.0",
+  "used_for": "Where the side skin branches of the chest nerves begin",
+  "credit": "Huttin G, Mari R, Challita R and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-dermatomes",
+  "title": "Anatomy, Skin, Dermatomes (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK535401/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Which thoracic nerve serves the nipple and which the navel",
+  "credit": "Whitman PA, Launico MV, Adigun OO",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-abdwallnerves",
+  "title": "Anatomy, Anterolateral Abdominal Wall Nerves (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK556034/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Nerves of the belly wall",
+  "credit": "Kudzinskas A, Cunha B",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "ilioinguinal-var",
+  "title": "Anatomical variations of ilioinguinal nerve: A systematic review of the literature (Surgical neurology international, 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11301818/",
+  "licence": "CC BY-NC-SA 4.0",
+  "used_for": "Course of the ilio-inguinal nerve through the groin canal",
+  "credit": "Manolakos K, Zygogiannis K, Manolakos O and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-postabdwall",
+  "title": "Anatomy, Abdomen and Pelvis, Posterior Abdominal Wall Nerves (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK557605/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Nerves of the back wall of the belly",
+  "credit": "Nunn JF, Khan YS",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-lumbarplexus",
+  "title": "Anatomy, Back, Lumbar Plexus (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK545137/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "The lumbar plexus and its branches",
+  "credit": "Singh O, Al Khalili Y",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "lumbar-psoas",
+  "title": "Localization of the Lumbar Plexus in the Psoas Muscle: Considerations for Avoiding Lumbar Plexus Injury during the Transpsoas Approach (Spine surgery and related research, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8026205/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Place of the lumbar plexus inside the psoas muscle",
+  "credit": "Nojiri H, Okuda T, Miyagawa K and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-femoral",
+  "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Femoral Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK556065/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course and branches of the femoral nerve",
+  "credit": "Refai NA, Black AC, Tadi P",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "femoral-saphenous-loc",
+  "title": "Anatomical and anthropometric predictors of femoral and saphenous nerve location for ultrasound guided procedures (Scientific reports, 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12804967/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Second look at the size and depth of the femoral nerve",
+  "credit": "Mogedano-Cruz S, Benítez-Chulia I, González-Fernández L and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-saphenous",
+  "title": "Anatomy, Bony Pelvis and Lower Limb: Saphenous Nerve, Artery, and Vein (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK541045/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the saphenous nerve",
+  "credit": "Mathew K, Varacallo MA",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "bae-lower",
+  "title": "Cross-sectional area reference values for high-resolution ultrasonography of the lower extremity nerves in healthy Korean adults (Medicine, 2022)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9239665/",
+  "licence": "CC BY-NC 4.0",
+  "used_for": "Cross-sections of the leg nerves at fixed places, men",
+  "credit": "Bae DW, An JY",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "bedewi-lower",
+  "title": "Estimation of ultrasound reference values for the lower limb peripheral nerves in adults: A cross-sectional study (Medicine, 2018)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5895347/",
+  "licence": "CC BY-ND 4.0",
+  "used_for": "Second look at the cross-sections of the leg nerves",
+  "credit": "Bedewi MA, Abodonya A, Kotb M and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-obturator",
+  "title": "Anatomy, Abdomen and Pelvis, Obturator Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK551640/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course and muscles of the obturator nerve",
+  "credit": "Koh M, Markovich B",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "obturator-diam",
+  "title": "A Morphometric Study of the Obturator Nerve around the Obturator Foramen (Journal of Korean Neurosurgical Society, 2016)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877552/",
+  "licence": "CC BY-NC 3.0",
+  "used_for": "Where the obturator nerve leaves the pelvis",
+  "credit": "Jo SY, Chang JC, Bae HG and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-lfcn",
+  "title": "Anatomy, Bony Pelvis and Lower Limb: Lateral Femoral Cutaneous Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK532301/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the lateral femoral cutaneous nerve and what happens when it is pinched",
+  "credit": "Garg DR, Li D, Bordoni B",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "lfcn-us",
+  "title": "Ultrasound of the lateral femoral cutaneous nerve in asymptomatic adults (BMC musculoskeletal disorders, 2012)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3552899/",
+  "licence": "CC BY 2.0",
+  "used_for": "Its distance from the front point of the hip bone",
+  "credit": "Zhu J, Zhao Y, Liu F and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-sciatic",
+  "title": "Anatomy, Sciatic Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK482431/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the sciatic nerve",
+  "credit": "Giuffre BA, Black AC, Jeanmonod R",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sciatic-loc",
+  "title": "Assessment in location of sciatic nerve between the ischial tuberosity and the greater trochanter of the femur: A cadaveric study (Heliyon, 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10772174/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Place of the sciatic nerve between the seat bone and the greater trochanter",
+  "credit": "Ma C, Wang X, Li J",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sciatic-bif",
+  "title": "Sciatic Nerve Bifurcation and Anatomical Reference Points: Diagnostic and Clinical Implications (Diagnostics (Basel, Switzerland), 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510813/",
+  "licence": "CC BY 4.0",
+  "used_for": "Where the sciatic nerve divides and how it leaves the pelvis",
+  "credit": "Aydin M, Savaşan C, Yilmaz M and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-tibial",
+  "title": "Anatomy, Bony Pelvis and Lower Limb: Tibial Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK537028/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the tibial nerve and what it does",
+  "credit": "Desai SS, La Rose J",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "tibial-retromal",
+  "title": "Ultrasound Assessment of the Tibial Nerve at the Retromalleolar Level: Influence of Anthropometric Characteristics and Clinical Implications (Clinics and practice, 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12732173/",
+  "licence": "CC BY 4.0",
+  "used_for": "Place and depth of the tibial nerve behind the inner ankle bone",
+  "credit": "Benimeli-Fenollar M, Macián-Romero C, Carbonell-José L and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "tibial-ankle",
+  "title": "Morphometric assessment of tibial nerve and its branches around the ankle (Medicine, 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11018227/",
+  "licence": "CC BY 4.0",
+  "used_for": "Width of the two nerves of the sole and their distance from the ankle bone",
+  "credit": "Kwon J, Park HB, Kwon S and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-foot",
+  "title": "Anatomy, Bony Pelvis and Lower Limb, Foot Nerves (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK537292/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Nerves of the foot",
+  "credit": "Tang A, Bordoni B",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-comfib",
+  "title": "Anatomy, Bony Pelvis and Lower Limb: Calf Common Peroneal Nerve (Common Fibular Nerve) (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK532968/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the common fibular nerve and what happens when it is injured",
+  "credit": "Hardin JM, Devendra S",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "cfn-landmark",
+  "title": "Anatomical Landmarks for Decompression of Common Peroneal Nerve: A Cadaveric study (Plastic and reconstructive surgery. Global open, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13023720/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Where the common fibular nerve crosses the fibula",
+  "credit": "Fongsri W, Chokchaipermpoonphol P, Parinyakhup W and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "cfn-dist",
+  "title": "A reproducible reference point for the common peroneal nerve during surgery at the posterolateral corner of the knee: a cadaveric study (Knee surgery & related research, 2020)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7245813/",
+  "licence": "CC BY 4.0",
+  "used_for": "Second look at where it crosses the fibula",
+  "credit": "Teo HLT, Ang KXM, Loh SYJ",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "cfn-us",
+  "title": "Ultrasound of the common peroneal nerve at the knee: a structured scanning protocol (Journal of ultrasonography, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13136534/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "The common fibular nerve lies close under the skin between the biceps tendon and the outer calf muscle",
+  "credit": "Alyanak B, Dede BT, Bağcıer F and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-deepfib",
+  "title": "Anatomy, Bony Pelvis and Lower Limb: Calf Deep Peroneal Nerve (Deep Fibular Nerve) (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK526033/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the deep fibular nerve",
+  "credit": "Palmisano LL, Launico MV",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-supfib",
+  "title": "Anatomy, Bony Pelvis and Lower Limb: Superficial Peroneal Nerve (Superficial Fibular Nerve) (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK534793/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the superficial fibular nerve",
+  "credit": "Garrett A, Black AC, Launico MV and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-sural",
+  "title": "Anatomy, Bony Pelvis and Lower Limb: Sural Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK546638/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the sural nerve and its use as a graft",
+  "credit": "Miniato MA, Nedeff N",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sural-diam",
+  "title": "Anatomical Variations in the Formation of the Sural Nerve: A Pilot Study in a Sample of Lithuanian Cadavers (Medicina (Kaunas, Lithuania), 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12029134/",
+  "licence": "CC BY 4.0",
+  "used_for": "Width of the sural nerve and of its two roots",
+  "credit": "Airapetian A, Bachmetjev B, Suchomlinov A",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-pudendal",
+  "title": "Anatomy, Abdomen and Pelvis, Pudendal Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK554736/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the pudendal nerve and what it does",
+  "credit": "Kinter KJ, Newton BW",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "pudendal-diam",
+  "title": "Sciatic Nerve to Pudendal Nerve Transfer: Anatomical Feasibility for a New Proposed Technique (Indian journal of plastic surgery, 2019)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6785340/",
+  "licence": "CC BY-NC-ND",
+  "used_for": "Width of the pudendal nerve",
+  "credit": "Agarwal P, Sharma D, Wankhede S and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "pudendal-canal",
+  "title": "Two layers of fascia envelop the pudendal nerve canal: a cadaver study (International journal of colorectal disease, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12956925/",
+  "licence": "CC BY 4.0",
+  "used_for": "Place of the pudendal nerve on the inner side of the obturator internus muscle",
+  "credit": "Chikazawa K, Muro S, Kuwata T and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "crani-mrn",
+  "title": "Morphometric and signal intensity benchmarks of 3D CRANI MR neurography sequence for extraforaminal cranial and occipital nerves visualization: a pilot study (Surgical and radiologic anatomy, 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12479606/",
+  "licence": "CC BY 4.0",
+  "used_for": "Width of the facial, trigeminal and greater occipital nerves",
+  "credit": "Ahmadzai I, Van der Cruyssen F, Shujaat S and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-cn7",
+  "title": "Neuroanatomy, Cranial Nerve 7 (Facial) (Archived) (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK526119/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "What the facial nerve does",
+  "credit": "Dulak D, Naqvi IA",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-facial",
+  "title": "Facial Nerve Anatomy and Clinical Applications (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK554569/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course and branches of the facial nerve",
+  "credit": "Seneviratne SO, Patel BC",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "facial-trunk",
+  "title": "Variations in Facial Nerve Branches and Anatomical Landmarks for Its Trunk Identification: A Pilot Cadaveric Study in the Lithuanian Population (Cureus, 2019)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6901372/",
+  "licence": "CC BY 3.0",
+  "used_for": "Where the trunk of the facial nerve lies and how it divides",
+  "credit": "Stankevicius D, Suchomlinov A",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "frontal-branch",
+  "title": "Topography of the frontal branch of the facial nerve and its clinical implication for temporal direct browplasty (Scientific reports, 2023)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10471615/",
+  "licence": "CC BY 4.0",
+  "used_for": "Course of its branch to the temple",
+  "credit": "Shin KJ, Lee SH, Gil YC and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "mmn",
+  "title": "Intraoperative localization of the marginal mandibular nerve: a landmark study (BMC research notes, 2015)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4549948/",
+  "licence": "CC BY 4.0",
+  "used_for": "Height of its branch along the lower jaw",
+  "credit": "Al-Qahtani K, Mlynarek A, Adamis J and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-cn5",
+  "title": "Neuroanatomy, Cranial Nerve 5 (Trigeminal) (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK482283/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "The trigeminal nerve and its three divisions",
+  "credit": "Huff T, Weisbrod LJ, Daly DT",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-maxillary",
+  "title": "Anatomy, Head and Neck, Maxillary Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK542277/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the maxillary nerve",
+  "credit": "Shafique S, Das JM",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-mandibular",
+  "title": "Anatomy, Head and Neck, Mandibular Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK507820/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the mandibular nerve",
+  "credit": "Ghatak RN, Helwany M, Ginglen JG",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-alveolar",
+  "title": "Anatomy, Head and Neck: Alveolar Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK546712/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the inferior alveolar nerve",
+  "credit": "Nguyen JD, Duong H",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-mental",
+  "title": "Anatomy, Head and Neck, Mental Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK546630/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Where the mental nerve comes out of the jaw",
+  "credit": "Nguyen JD, Duong H",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-lingual",
+  "title": "Anatomy, Head and Neck, Lingual Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK546652/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the lingual nerve",
+  "credit": "Fagan SE, Roy W",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-buccal",
+  "title": "Anatomy, Head and Neck: Buccal Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK560732/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course and width of the buccal nerve",
+  "credit": "Siddik AB, Sapra A",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-auriculotemporal",
+  "title": "Anatomy, Head and Neck: Auriculotemporal Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK544240/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the auriculotemporal nerve",
+  "credit": "Das JM, Breiner MJ",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "lingual-ian",
+  "title": "Anatomical Study of the Lingual Nerve and Inferior Alveolar Nerve in the Pterygomandibular Space: Complications of the Inferior Alveolar Nerve Block (Cureus, 2018)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6175254/",
+  "licence": "CC BY",
+  "used_for": "Width of the lingual and inferior alveolar nerves and the distance between them",
+  "credit": "Iwanaga J, Choi PJ, Vetter M and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "iof",
+  "title": "Morphometric Analysis of the Infraorbital Foramen: The Clinical Relevance (Anatomy research international, 2016)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5220386/",
+  "licence": "CC BY 4.0",
+  "used_for": "Where the infraorbital nerve comes out of the upper jaw",
+  "credit": "Nanayakkara D, Peiris R, Mannapperuma N and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "mental-foramen",
+  "title": "Anatomical and CBCT-Based Evaluation of the Mental Foramen in Korean Adults: Clinical Implications for Implant Surgery and Mental Nerve Block (Diagnostics (Basel, Switzerland), 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12731857/",
+  "licence": "CC BY 4.0",
+  "used_for": "Where the mental nerve comes out of the lower jaw",
+  "credit": "Kim YH, Hur MS",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-cn10",
+  "title": "Neuroanatomy, Cranial Nerve 10 (Vagus Nerve) (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK537171/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the vagus nerve and its branches in the neck",
+  "credit": "Kenny BJ, Bordoni B",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-antvagus",
+  "title": "Anatomy, Head and Neck: Anterior Vagus Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK547696/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "The vagus nerve from the chest to the stomach",
+  "credit": "Baquiran M, Bordoni B",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "vagus-csa",
+  "title": "Ultrasound of the normal vagus nerve cross-sectional area in the carotid sheath (Medicine, 2023)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10256391/",
+  "licence": "CC BY-NC 4.0",
+  "used_for": "Cross-section of the vagus nerve in the neck",
+  "credit": "Bedewi MA, Kotb MA, Almalki DM and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-rln",
+  "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the recurrent laryngeal nerve",
+  "credit": "Allen E, Minutello K, Jozsa F and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-laryngeal",
+  "title": "Anatomy, Head and Neck: Laryngeal Nerves (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK557742/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Nerves of the voice box",
+  "credit": "Fakoya AO, Winters R, Gupta V",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "rln-diam",
+  "title": "Nerve Branch Diameter as an Indicator of Motor Function in Extralaryngeal Branches of the Recurrent Laryngeal Nerve During Thyroidectomy (Laryngoscope investigative otolaryngology, 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12639473/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Width of the branches of the recurrent laryngeal nerve",
+  "credit": "Lee JK, Kim E, Kong Y and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-cn11",
+  "title": "Neuroanatomy, Cranial Nerve 11 (Accessory) (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK507722/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the accessory nerve, its muscles and its width",
+  "credit": "Bordoni B, Varacallo MA",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "accessory-us",
+  "title": "High-resolution ultrasound imaging of the spinal accessory nerve and associated injuries based on a prospective normative study and retrospective analysis (Scientific reports, 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12623902/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Thickness of the accessory nerve on ultrasound",
+  "credit": "Tai Z, Liu L, Wang T and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-occipital",
+  "title": "Anatomy, Head and Neck, Occipital Nerves (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK542213/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Course of the greater occipital nerve",
+  "credit": "Yu M, Wang SM",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "gan-us",
+  "title": "Sonographic imaging of the great auricular nerve (Medicine, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12851702/",
+  "licence": "CC BY 4.0",
+  "used_for": "Cross-section of the great auricular nerve and its place on the muscle of the neck",
+  "credit": "Bedewi MA, Habib YS, Kotb MA and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "gon-complex",
+  "title": "An anatomical analysis of the occipital nerve complex: an essential tool for the application of occipital nerve blocks (BMC neurology, 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11365165/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Where the greater occipital nerve passes through the neck muscles",
+  "credit": "Saglam L, Coskun O, Gunver MG and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "gon-loc",
+  "title": "A novel technique to identify and thermally ablate the greater occipital nerve for patients with occipital neuralgia: a retrospective study with cadaveric and <i>ex-vivo</i> validation (Annals of translational medicine, 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11534752/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Where the greater occipital nerve is found from the surface",
+  "credit": "Wahezi SE, Zar S, Oakes D and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-sympathetic",
+  "title": "Neuroanatomy, Sympathetic Nervous System (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK542195/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "What the sympathetic nerves do",
+  "credit": "Alshak MN, Das JM",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-scg",
+  "title": "Neuroanatomy, Superior Cervical Ganglion (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK544331/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "The upper neck ganglion",
+  "credit": "Maningat AL, Munakomi S",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "scg-mri",
+  "title": "Superior Cervical Sympathetic Ganglion: Normal Imaging Appearance on 3T-MRI (Korean journal of radiology, 2016)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5007392/",
+  "licence": "CC BY-NC 3.0",
+  "used_for": "Size and place of the upper neck ganglion",
+  "credit": "Lee JY, Lee JH, Song JS and others",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "sp-stellate",
+  "title": "Neuroanatomy, Stellate Ganglion (StatPearls)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK539807/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Size and place of the lowest neck ganglion",
+  "credit": "Mehrotra M, Reddy V, Singh P",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "lumbar-trunk",
+  "title": "Lumbar Sympathetic Trunk Injury: An Underestimated Complication of Oblique Lateral Interbody Fusion (Orthopaedic surgery, 2023)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10102305/",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Place of the sympathetic trunk in front of the psoas muscle",
+  "credit": "Pan Q, Yu H, He X and others",
+  "checked": "2026-12-23"
+ }
+]

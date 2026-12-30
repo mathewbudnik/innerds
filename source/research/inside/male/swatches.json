@@ -1,0 +1,976 @@
+{
+ "testis-coat-living": [
+  {
+   "hex": "#a996a7",
+   "from": "testis-opened-living-matsumoto2026",
+   "file": "fig2.jpg",
+   "box": [
+    420,
+    44,
+    480,
+    76
+   ],
+   "note": "Color in life. Folded-back white coat, between its red vessels; cool lamp."
+  },
+  {
+   "hex": "#a093a5",
+   "from": "testis-opened-living-matsumoto2026",
+   "file": "fig2.jpg",
+   "box": [
+    352,
+    34,
+    392,
+    56
+   ],
+   "note": "Color in life. Same coat nearer to the cut edge."
+  }
+ ],
+ "testis-coat-fresh": [
+  {
+   "hex": "#da9453",
+   "from": "testis-epididymis-fresh-durrani2025",
+   "file": "fig5.jpg",
+   "box": [
+    463,
+    305,
+    624,
+    412
+   ],
+   "note": "Very warm lamp. hex_balanced = the same with the white gauze beside it set to light grey (computed).",
+   "hex_balanced": "#f3e7d3"
+  }
+ ],
+ "tubules-living": [
+  {
+   "hex": "#997f71",
+   "from": "testis-opened-living-matsumoto2026",
+   "file": "fig2.jpg",
+   "box": [
+    320,
+    588,
+    451,
+    683
+   ],
+   "note": "Color in life. Tubules under the operating microscope, inside the white circle, well lit."
+  },
+  {
+   "hex": "#6f4b3e",
+   "from": "testis-opened-living-matsumoto2026",
+   "file": "fig2.jpg",
+   "box": [
+    124,
+    56,
+    250,
+    100
+   ],
+   "note": "Color in life. Bulging mass of tubules, less light."
+  },
+  {
+   "hex": "#5b4033",
+   "from": "testis-opened-living-matsumoto2026",
+   "file": "fig2.jpg",
+   "box": [
+    100,
+    165,
+    190,
+    240
+   ],
+   "note": "Color in life. The same in shade."
+  }
+ ],
+ "tubules-fresh": [
+  {
+   "hex": "#ab5422",
+   "from": "testis-cut-in-two-fresh-hori2026",
+   "file": "fig1.jpg",
+   "box": [
+    470,
+    760,
+    600,
+    880
+   ],
+   "note": "Cut face, white paper beside it is neutral. Camera colors strong: tone it down."
+  },
+  {
+   "hex": "#994a0f",
+   "from": "testis-epididymis-fresh-durrani2025",
+   "file": "fig5.jpg",
+   "box": [
+    295,
+    167,
+    402,
+    236
+   ],
+   "note": "Very warm lamp. hex_balanced = the same with the white gauze beside it set to light grey (computed).",
+   "hex_balanced": "#ab7735"
+  }
+ ],
+ "septum-living": [
+  {
+   "hex": "#a197b1",
+   "from": "testis-opened-living-matsumoto2026",
+   "file": "fig2.jpg",
+   "box": [
+    268,
+    590,
+    292,
+    636
+   ],
+   "note": "Color in life. Pale partition between two lobules; cool lamp."
+  }
+ ],
+ "epididymis-fresh": [
+  {
+   "hex": "#c05f2f",
+   "from": "testis-epididymis-fresh-durrani2025",
+   "file": "fig5.jpg",
+   "box": [
+    226,
+    473,
+    433,
+    596
+   ],
+   "note": "Very warm lamp. hex_balanced = the same with the white gauze beside it set to light grey (computed).",
+   "hex_balanced": "#d7977f"
+  }
+ ],
+ "cremaster-living": [
+  {
+   "hex": "#b7502b",
+   "from": "cord-veins-living-elahwany2026",
+   "file": "bundle.jpg",
+   "box": [
+    2,
+    70,
+    60,
+    110
+   ],
+   "note": "Color in life. Red muscle threads on the cord."
+  },
+  {
+   "hex": "#c15538",
+   "from": "cord-veins-living-elahwany2026",
+   "file": "bundle.jpg",
+   "box": [
+    60,
+    20,
+    140,
+    40
+   ],
+   "note": "Color in life. Wet, lit part of the same."
+  }
+ ],
+ "cremaster-fresh": [
+  {
+   "hex": "#ce6650",
+   "from": "testis-epididymis-fresh-durrani2025",
+   "file": "fig5.jpg",
+   "box": [
+    647,
+    542,
+    739,
+    596
+   ],
+   "note": "Very warm lamp. hex_balanced = the same with the white gauze beside it set to light grey (computed).",
+   "hex_balanced": "#e6a1cc"
+  }
+ ],
+ "cord-outside-fresh": [
+  {
+   "hex": "#b61d1c",
+   "from": "testis-cut-in-two-fresh-hori2026",
+   "file": "fig1.jpg",
+   "box": [
+    371,
+    19,
+    484,
+    235
+   ],
+   "note": "Whole cord with its coverings, blood-soaked; strong camera colors."
+  }
+ ],
+ "cord-vein-living": [
+  {
+   "hex": "#6a6a78",
+   "from": "cord-veins-living-elahwany2026",
+   "file": "one-vein.jpg",
+   "box": [
+    235,
+    292,
+    271,
+    340
+   ],
+   "note": "Color in life. One vein lifted out: blue-grey, thin wall."
+  },
+  {
+   "hex": "#5a6164",
+   "from": "cord-veins-living-elahwany2026",
+   "file": "bundle.jpg",
+   "box": [
+    232,
+    63,
+    270,
+    85
+   ],
+   "note": "Color in life. Full vein, upper bend."
+  },
+  {
+   "hex": "#5c554e",
+   "from": "cord-veins-living-elahwany2026",
+   "file": "bundle.jpg",
+   "box": [
+    176,
+    155,
+    204,
+    207
+   ],
+   "note": "Color in life. Full vein, shaded side."
+  },
+  {
+   "hex": "#765d69",
+   "from": "cord-veins-living-elahwany2026",
+   "file": "bundle.jpg",
+   "box": [
+    356,
+    148,
+    396,
+    172
+   ],
+   "note": "Color in life. Vein less full, seen through red tissue: lilac."
+  }
+ ],
+ "cord-fat-living": [
+  {
+   "hex": "#e5a474",
+   "from": "cord-veins-living-elahwany2026",
+   "file": "one-vein.jpg",
+   "box": [
+    90,
+    50,
+    140,
+    75
+   ],
+   "note": "Color in life. Fat between the veins, lit."
+  },
+  {
+   "hex": "#9e7845",
+   "from": "cord-veins-living-elahwany2026",
+   "file": "bundle.jpg",
+   "box": [
+    470,
+    50,
+    498,
+    75
+   ],
+   "note": "Color in life. Lump of fat, shaded."
+  }
+ ],
+ "sperm-duct-living": [
+  {
+   "hex": "#cc8ea6",
+   "from": "sperm-duct-living-yang2026",
+   "file": "fig2.jpg",
+   "box": [
+    543,
+    662,
+    566,
+    677
+   ],
+   "note": "Color in life, bare wall. Violet endoscope light. hex_balanced = the same with the light set right by the grey tool cover seen in both endoscope pictures (computed).",
+   "hex_balanced": "#d38e7b"
+  },
+  {
+   "hex": "#cb8387",
+   "from": "sperm-duct-living-yang2026",
+   "file": "fig2.jpg",
+   "box": [
+    545,
+    643,
+    580,
+    656
+   ],
+   "note": "Color in life, side of the wall toward the lamp. Violet endoscope light. hex_balanced = the same with the light set right by the grey tool cover seen in both endoscope pictures (computed).",
+   "hex_balanced": "#d28363"
+  }
+ ],
+ "sperm-duct-fresh": [
+  {
+   "hex": "#bc5d58",
+   "from": "prostate-whole-fresh-latief2025",
+   "file": "fig3.jpg",
+   "box": [
+    408,
+    402,
+    422,
+    434
+   ],
+   "note": "Last piece before the prostate, stained with blood."
+  }
+ ],
+ "ampulla-fixed": [
+  {
+   "hex": "#87664c",
+   "from": "urethra-and-glands-fixed-serbanoiu2024",
+   "file": "fig2.jpg",
+   "box": [
+    175,
+    120,
+    260,
+    180
+   ],
+   "note": "Wide end part, fixed body."
+  }
+ ],
+ "vesicle-living": [
+  {
+   "hex": "#ddb7af",
+   "from": "prostate-and-vesicles-living-socarras2023",
+   "file": "vesicles.jpg",
+   "box": [
+    290,
+    210,
+    410,
+    275
+   ],
+   "note": "Color in life. Pearly pink-white, hair-fine vessels. Tool cover beside it measures neutral grey."
+  },
+  {
+   "hex": "#f4b097",
+   "from": "prostate-and-vesicles-living-socarras2023",
+   "file": "vesicles.jpg",
+   "box": [
+    120,
+    190,
+    200,
+    280
+   ],
+   "note": "Color in life. The other vesicle, nearer to the lamp."
+  }
+ ],
+ "vesicle-fresh": [
+  {
+   "hex": "#e4958e",
+   "from": "prostate-whole-fresh-latief2025",
+   "file": "fig3.jpg",
+   "box": [
+    150,
+    370,
+    174,
+    392
+   ],
+   "note": "A knob of the vesicle, lit."
+  },
+  {
+   "hex": "#d17c77",
+   "from": "prostate-whole-fresh-latief2025",
+   "file": "fig3.jpg",
+   "box": [
+    507,
+    402,
+    531,
+    424
+   ],
+   "note": "A knob of the other vesicle, duller."
+  }
+ ],
+ "vesicle-fixed": [
+  {
+   "hex": "#a4856b",
+   "from": "urethra-and-glands-fixed-serbanoiu2024",
+   "file": "fig2.jpg",
+   "box": [
+    580,
+    260,
+    680,
+    330
+   ],
+   "note": "Fixed body."
+  }
+ ],
+ "vesicle-cut-wall-fixed": [
+  {
+   "hex": "#786346",
+   "from": "prostate-slices-fixed-bernhardt2024",
+   "file": "fig1.jpg",
+   "box": [
+    800,
+    1162,
+    812,
+    1182
+   ],
+   "note": "Wall between the hollows, only 12 x 20 px."
+  }
+ ],
+ "vesicle-cut-hollow-fixed": [
+  {
+   "hex": "#754429",
+   "from": "prostate-slices-fixed-bernhardt2024",
+   "file": "fig1.jpg",
+   "box": [
+    766,
+    1060,
+    776,
+    1070
+   ],
+   "note": "A hollow with brown content, only 10 x 10 px."
+  },
+  {
+   "hex": "#3d2e1e",
+   "from": "prostate-slices-fixed-bernhardt2024",
+   "file": "fig1.jpg",
+   "box": [
+    816,
+    1160,
+    826,
+    1184
+   ],
+   "note": "A deeper hollow, only 10 x 24 px."
+  }
+ ],
+ "prostate-outside-living": [
+  {
+   "hex": "#fa8d72",
+   "from": "prostate-and-vesicles-living-socarras2023",
+   "file": "prostate-side.jpg",
+   "box": [
+    640,
+    396,
+    760,
+    424
+   ],
+   "note": "Color in life. Side of the prostate, striped pink; strong lamp."
+  },
+  {
+   "hex": "#ad4c60",
+   "from": "sperm-duct-living-yang2026",
+   "file": "fig2.jpg",
+   "box": [
+    200,
+    500,
+    230,
+    535
+   ],
+   "note": "Color in life. Back of the prostate, pink part. Violet endoscope light. hex_balanced = the same with the light set right by the grey tool cover seen in both endoscope pictures (computed).",
+   "hex_balanced": "#b34c45"
+  }
+ ],
+ "prostate-cover-living": [
+  {
+   "hex": "#d4b7df",
+   "from": "sperm-duct-living-yang2026",
+   "file": "fig2.jpg",
+   "box": [
+    163,
+    541,
+    182,
+    558
+   ],
+   "note": "Color in life. White fascia on the back of the prostate. Violet endoscope light. hex_balanced = the same with the light set right by the grey tool cover seen in both endoscope pictures (computed).",
+   "hex_balanced": "#dbb7a6"
+  },
+  {
+   "hex": "#c8837f",
+   "from": "prostate-and-vesicles-living-socarras2023",
+   "file": "side-with-bundle.jpg",
+   "box": [
+    458,
+    62,
+    512,
+    104
+   ],
+   "note": "Color in life. Thin fascia over nerves and vessels beside the prostate."
+  }
+ ],
+ "prostate-outside-fresh": [
+  {
+   "hex": "#c85e5b",
+   "from": "prostate-whole-fresh-latief2025",
+   "file": "fig3.jpg",
+   "box": [
+    434,
+    192,
+    478,
+    228
+   ],
+   "note": "Side of the base."
+  },
+  {
+   "hex": "#d06966",
+   "from": "prostate-whole-fresh-latief2025",
+   "file": "fig3.jpg",
+   "box": [
+    290,
+    250,
+    370,
+    280
+   ],
+   "note": "Lower part, near the vesicles."
+  }
+ ],
+ "prostate-cut-fresh": [
+  {
+   "hex": "#9a3320",
+   "from": "prostate-slice-fresh-sollmann2025",
+   "file": "fig5.jpg",
+   "box": [
+    225,
+    374,
+    265,
+    396
+   ],
+   "note": "Outer zone on the healthy side."
+  },
+  {
+   "hex": "#b74632",
+   "from": "prostate-slice-fresh-sollmann2025",
+   "file": "fig5.jpg",
+   "box": [
+    182,
+    389,
+    215,
+    401
+   ],
+   "note": "Paler band behind the urethra."
+  }
+ ],
+ "prostate-cut-front-fresh": [
+  {
+   "hex": "#960c04",
+   "from": "prostate-slice-fresh-sollmann2025",
+   "file": "fig5.jpg",
+   "box": [
+    175,
+    281,
+    198,
+    295
+   ],
+   "note": "Front plate, darker red."
+  }
+ ],
+ "prostate-cut-fixed": [
+  {
+   "hex": "#d49856",
+   "from": "prostate-slices-fixed-bernhardt2024",
+   "file": "fig1.jpg",
+   "box": [
+    225,
+    590,
+    285,
+    630
+   ],
+   "note": "Outer zone, slice 2."
+  },
+  {
+   "hex": "#d2a25d",
+   "from": "prostate-slices-fixed-bernhardt2024",
+   "file": "fig1.jpg",
+   "box": [
+    215,
+    385,
+    260,
+    420
+   ],
+   "note": "Outer zone, slice 1."
+  },
+  {
+   "hex": "#d18e4b",
+   "from": "prostate-slices-fixed-bernhardt2024",
+   "file": "fig1.jpg",
+   "box": [
+    130,
+    1090,
+    175,
+    1130
+   ],
+   "note": "Region of the central zone, slice 4."
+  },
+  {
+   "hex": "#d6a15f",
+   "from": "prostate-slices-fixed-bernhardt2024",
+   "file": "fig1.jpg",
+   "box": [
+    150,
+    285,
+    210,
+    320
+   ],
+   "note": "Front, slice 1."
+  }
+ ],
+ "fat-beside-prostate-fixed": [
+  {
+   "hex": "#a16e41",
+   "from": "prostate-slices-fixed-bernhardt2024",
+   "file": "fig1.jpg",
+   "box": [
+    60,
+    900,
+    90,
+    935
+   ],
+   "note": "Back corner of slice 3, fat with nerves and vessels."
+  }
+ ],
+ "bladder-neck-living": [
+  {
+   "hex": "#e6795b",
+   "from": "prostate-and-vesicles-living-socarras2023",
+   "file": "bladder-neck.jpg",
+   "box": [
+    180,
+    190,
+    300,
+    255
+   ],
+   "note": "Color in life. Bare muscle of the bladder neck, bloody, strong lamp."
+  }
+ ],
+ "bladder-wall-cut-fixed": [
+  {
+   "hex": "#d9b890",
+   "from": "urethra-and-glands-fixed-serbanoiu2024",
+   "file": "fig4.jpg",
+   "box": [
+    330,
+    90,
+    440,
+    170
+   ],
+   "note": "Cut wall, fixed body."
+  }
+ ],
+ "urethra-mound-living": [
+  {
+   "hex": "#febcac",
+   "from": "urethra-mound-living-liao2019",
+   "file": "fig8.jpg",
+   "box": [
+    95,
+    117,
+    117,
+    140
+   ],
+   "note": "Color in life. The mound, brightest part; reddish endoscope light."
+  }
+ ],
+ "urethra-lining-living": [
+  {
+   "hex": "#f85953",
+   "from": "urethra-mound-living-liao2019",
+   "file": "fig8.jpg",
+   "box": [
+    72,
+    42,
+    100,
+    75
+   ],
+   "note": "Color in life. Lining above the mound, lit."
+  },
+  {
+   "hex": "#ec5d4f",
+   "from": "urethra-mound-living-liao2019",
+   "file": "fig8.jpg",
+   "box": [
+    162,
+    70,
+    195,
+    105
+   ],
+   "note": "Color in life. Side wall."
+  }
+ ],
+ "utricle-lining-living": [
+  {
+   "hex": "#faada9",
+   "from": "urethra-mound-living-liao2019",
+   "file": "fig7.jpg",
+   "box": [
+    62,
+    85,
+    147,
+    136
+   ],
+   "note": "Color in life. Inside of the utricle."
+  }
+ ],
+ "urethra-lining-fixed": [
+  {
+   "hex": "#a98c75",
+   "from": "urethra-and-glands-fixed-serbanoiu2024",
+   "file": "fig6.jpg",
+   "box": [
+    385,
+    480,
+    440,
+    600
+   ],
+   "note": "Opened urethra in the bulb, fixed body."
+  }
+ ],
+ "cavernosa-sheath-fixed": [
+  {
+   "hex": "#fadcb0",
+   "from": "spongy-bodies-fixed-filipoiu2024",
+   "file": "fig5.jpg",
+   "box": [
+    204,
+    180,
+    228,
+    250
+   ],
+   "note": "White sheath, outer layer."
+  },
+  {
+   "hex": "#dbccb8",
+   "from": "spongy-bodies-fixed-filipoiu2024",
+   "file": "fig5.jpg",
+   "box": [
+    300,
+    430,
+    345,
+    444
+   ],
+   "note": "White sheath, underside, bluish white."
+  }
+ ],
+ "cavernosa-sponge-fixed": [
+  {
+   "hex": "#5e3122",
+   "from": "spongy-bodies-fixed-filipoiu2024",
+   "file": "fig7.jpg",
+   "box": [
+    540,
+    360,
+    600,
+    470
+   ],
+   "note": "Cut across at rest, blood in it."
+  },
+  {
+   "hex": "#3e251f",
+   "from": "spongy-bodies-fixed-filipoiu2024",
+   "file": "fig5.jpg",
+   "box": [
+    290,
+    300,
+    420,
+    400
+   ],
+   "note": "Coarse cut, dark clotted blood in the spaces."
+  },
+  {
+   "hex": "#926853",
+   "from": "spongy-bodies-fixed-filipoiu2024",
+   "file": "fig5.jpg",
+   "box": [
+    380,
+    140,
+    480,
+    190
+   ],
+   "note": "Rim, more walls than blood."
+  }
+ ],
+ "spongiosum-fixed": [
+  {
+   "hex": "#bf8157",
+   "from": "spongy-bodies-fixed-filipoiu2024",
+   "file": "fig7.jpg",
+   "box": [
+    540,
+    555,
+    600,
+    590
+   ],
+   "note": "Cut across at rest: paler and denser than the columns above it."
+  },
+  {
+   "hex": "#653627",
+   "from": "spongy-bodies-fixed-filipoiu2024",
+   "file": "fig5.jpg",
+   "box": [
+    380,
+    560,
+    470,
+    600
+   ],
+   "note": "Coarse cut, blood in the spaces."
+  },
+  {
+   "hex": "#c49578",
+   "from": "spongy-bodies-fixed-filipoiu2024",
+   "file": "fig5.jpg",
+   "box": [
+    490,
+    530,
+    560,
+    570
+   ],
+   "note": "Walls of the spaces."
+  }
+ ],
+ "glans-sponge-fixed": [
+  {
+   "hex": "#472f25",
+   "from": "spongy-bodies-fixed-filipoiu2024",
+   "file": "fig12.jpg",
+   "box": [
+    330,
+    120,
+    400,
+    165
+   ],
+   "note": "Cut lengthwise, blood in the spaces."
+  },
+  {
+   "hex": "#7a5b46",
+   "from": "urethra-and-glands-fixed-serbanoiu2024",
+   "file": "fig8.jpg",
+   "box": [
+    560,
+    230,
+    640,
+    280
+   ],
+   "note": "Another body, paler."
+  }
+ ],
+ "deep-artery-wall-fixed": [
+  {
+   "hex": "#d89e78",
+   "from": "spongy-bodies-fixed-filipoiu2024",
+   "file": "fig3.jpg",
+   "box": [
+    342,
+    301,
+    353,
+    308
+   ],
+   "note": "Thick wall of the deep artery on the cut face, only 11 x 7 px."
+  }
+ ],
+ "fiber-mass-between-bodies-fixed": [
+  {
+   "hex": "#a87655",
+   "from": "spongy-bodies-fixed-filipoiu2024",
+   "file": "fig7.jpg",
+   "box": [
+    400,
+    475,
+    480,
+    498
+   ],
+   "note": "Tough tissue between the two columns and the spongiosum."
+  }
+ ],
+ "bulbourethral-gland-fixed": [
+  {
+   "hex": "#b28a6f",
+   "from": "urethra-and-glands-fixed-serbanoiu2024",
+   "file": "fig5.jpg",
+   "box": [
+    250,
+    420,
+    330,
+    520
+   ],
+   "note": "Left gland."
+  },
+  {
+   "hex": "#af8c76",
+   "from": "urethra-and-glands-fixed-serbanoiu2024",
+   "file": "fig5.jpg",
+   "box": [
+    480,
+    520,
+    560,
+    580
+   ],
+   "note": "Right gland."
+  }
+ ],
+ "light-check-gauze-durrani": [
+  {
+   "hex": "#c99059",
+   "from": "testis-epididymis-fresh-durrani2025",
+   "file": "fig5.jpg",
+   "box": [
+    34,
+    335,
+    111,
+    412
+   ],
+   "note": "White gauze: the lamp is very warm."
+  }
+ ],
+ "light-check-paper-hori": [
+  {
+   "hex": "#d2d3d1",
+   "from": "testis-cut-in-two-fresh-hori2026",
+   "file": "fig1.jpg",
+   "box": [
+    80,
+    60,
+    240,
+    200
+   ],
+   "note": "White paper: neutral."
+  }
+ ],
+ "light-check-glove-elahwany": [
+  {
+   "hex": "#adb5a1",
+   "from": "cord-veins-living-elahwany2026",
+   "file": "bundle.jpg",
+   "box": [
+    20,
+    200,
+    110,
+    330
+   ],
+   "note": "White glove: slightly green-yellow, almost neutral."
+  }
+ ],
+ "light-check-tool-socarras": [
+  {
+   "hex": "#9fa299",
+   "from": "prostate-and-vesicles-living-socarras2023",
+   "file": "vesicles.jpg",
+   "box": [
+    560,
+    300,
+    620,
+    400
+   ],
+   "note": "Grey tool cover: neutral."
+  }
+ ],
+ "light-check-tool-yang": [
+  {
+   "hex": "#6c7292",
+   "from": "sperm-duct-living-yang2026",
+   "file": "fig2.jpg",
+   "box": [
+    285,
+    625,
+    330,
+    660
+   ],
+   "note": "The same kind of tool cover: clearly violet."
+  }
+ ],
+ "light-check-paper-bernhardt": [
+  {
+   "hex": "#f1e4cf",
+   "from": "prostate-slices-fixed-bernhardt2024",
+   "file": "fig1.jpg",
+   "box": [
+    340,
+    440,
+    400,
+    520
+   ],
+   "note": "White paper: slightly cream."
+  }
+ ]
+}

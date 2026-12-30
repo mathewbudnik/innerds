@@ -1,0 +1,31 @@
+{
+ "about": "The second reading of the texts beside this file. ok: nothing to say. remark: something was corrected, reworded or noted.",
+ "checked_on": "2026-12-29",
+ "entries": {
+  "muscle-sheath": "remark",
+  "long-head": "remark",
+  "short-head": "remark",
+  "long-head-tendon": "remark",
+  "short-head-sheet": "remark",
+  "elbow-tendon": "remark",
+  "side-sheet": "remark",
+  "muscle-nerve": "remark",
+  "muscle-vessels": "remark",
+  "fascicles": "remark",
+  "muscle-capillaries": "remark",
+  "muscle-spindle": "remark",
+  "fiber": "remark",
+  "fiber-nuclei": "ok",
+  "motor-end-plate": "remark",
+  "myofibrils": "remark",
+  "calcium-store": "remark",
+  "transverse-tubules": "remark",
+  "mitochondria": "remark",
+  "thick-filaments": "ok",
+  "thin-filaments": "remark",
+  "z-discs": "ok",
+  "m-line": "ok",
+  "titin": "remark",
+  "arm-bones": "remark"
+ }
+}

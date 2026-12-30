@@ -1,0 +1,2487 @@
+{
+ "blurb": "About 86 billion nerve cells in an organ that weighs 1.2 to 1.3 kg on average (2.6 to 2.9 lb). It is about 2% of the body's weight but gets about 15% of the blood the heart pumps.",
+ "blurbSources": [
+  "N34",
+  "N56",
+  "N93"
+ ],
+ "parts": {
+  "olfactory-bulb": {
+   "summary": "The way in for smell. The bulb, resting on the bone above the nose, takes signals from the nose lining, and the tract carries them back to the smell cortex. Part of that cortex is shown here too.",
+   "facts": [
+    {
+     "label": "Bulb size",
+     "value": "About 55 cubic mm each, the average from many scans; it shrinks with age",
+     "source": "N3"
+    },
+    {
+     "label": "Takes signals from",
+     "value": "6 to 10 million smell cells in each nostril",
+     "source": "N1"
+    },
+    {
+     "label": "Relay points",
+     "value": "About 5,600 glomeruli, tiny round clusters, in each bulb, ranging from 3,000 to 9,300",
+     "source": "N97"
+    },
+    {
+     "label": "Smell and memory",
+     "value": "Smells can stir feelings and memories, thanks to direct links with the limbic system",
+     "source": "N2"
+    }
+   ],
+   "sources": [
+    "N1",
+    "N2"
+   ]
+  },
+  "insula": {
+   "summary": "Cortex hidden at the bottom of the lateral sulcus, the deep groove on the side of the brain, under folds of three lobes. It takes part in taste, pain, hearing and balance, and in weighing risk against reward.",
+   "facts": [
+    {
+     "label": "Named for",
+     "value": "The Latin for island",
+     "source": "N5"
+    },
+    {
+     "label": "Share of cortex",
+     "value": "About 2% of the surface of the whole cortex",
+     "source": "N5"
+    },
+    {
+     "label": "Folds",
+     "value": "Usually three short ones in front and one or two long ones behind",
+     "source": "N4"
+    },
+    {
+     "label": "Limen insulae",
+     "value": "The threshold where it meets the underside of the frontal lobe",
+     "source": "N4"
+    }
+   ],
+   "sources": [
+    "N4",
+    "N5"
+   ]
+  },
+  "caudate-nucleus": {
+   "summary": "A C-shaped mass of nerve cells alongside the lateral ventricle, large at the front and narrowing to a thin tail. It helps plan movement, and also plays a part in motivation, reward, learning and memory.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 4.5 cubic cm on each side, averaged over 168 adults",
+     "source": "N7"
+    },
+    {
+     "label": "Listens to",
+     "value": "The cortex, mostly the frontal lobe on its own side",
+     "source": "N6"
+    },
+    {
+     "label": "Works with",
+     "value": "The putamen; the two together are called the striatum",
+     "source": "N6"
+    },
+    {
+     "label": "When damaged",
+     "value": "Can cause abulia, a loss of will",
+     "source": "N6"
+    }
+   ],
+   "sources": [
+    "N6"
+   ]
+  },
+  "putamen": {
+   "summary": "A mass of nerve cells deep below the cortex, on the outer side of the globus pallidus. It takes part in controlling movement, including the movements that shape speech, and in learning and reward.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 5.2 cubic cm on each side, averaged over 168 adults",
+     "source": "N7"
+    },
+    {
+     "label": "Back part",
+     "value": "Linked with the parts of the cortex that control movement",
+     "source": "N8"
+    },
+    {
+     "label": "With age",
+     "value": "It shrinks, in both men and women",
+     "source": "N8"
+    },
+    {
+     "label": "Paired with",
+     "value": "The globus pallidus; together they are called the lentiform nucleus",
+     "source": "N8"
+    }
+   ],
+   "sources": [
+    "N8",
+    "N9"
+   ]
+  },
+  "nucleus-accumbens": {
+   "summary": "A small cluster of nerve cells under the front of the caudate nucleus and putamen. It is part of the brain's system for reward and aversion, and is richly supplied with dopamine.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 0.4 cubic cm on each side, averaged over 168 adults",
+     "source": "N7"
+    },
+    {
+     "label": "Edges",
+     "value": "It blends into the caudate and putamen with no clear border",
+     "source": "N7"
+    },
+    {
+     "label": "Ends at",
+     "value": "The anterior commissure, which marks its back limit",
+     "source": "N7"
+    },
+    {
+     "label": "Part of",
+     "value": "The ventral striatum, the lower part of the striatum",
+     "source": "N10"
+    }
+   ],
+   "sources": [
+    "N7",
+    "N10"
+   ]
+  },
+  "globus-pallidus": {
+   "summary": "A pale, triangular mass of nerve cells on the inner side of the putamen, split into an outer and an inner part. The inner part is the way out of a circuit that decides which movements to let through.",
+   "facts": [
+    {
+     "label": "Named for",
+     "value": "Its color: the name is Latin for pale globe",
+     "source": "N9"
+    },
+    {
+     "label": "Pale because",
+     "value": "Its nerve fibers are wrapped in myelin; the putamen's are not",
+     "source": "N9"
+    },
+    {
+     "label": "Size",
+     "value": "Outer part about 0.7 cubic cm, inner about 0.4, averaged over 168 adults",
+     "source": "N7"
+    },
+    {
+     "label": "Sends to",
+     "value": "The inner part sends mainly to the thalamus",
+     "source": "N9"
+    }
+   ],
+   "sources": [
+    "N9",
+    "N10"
+   ]
+  },
+  "claustrum": {
+   "summary": "A very thin, upright sheet of nerve cells between the insula and the putamen. What it does in people is still unclear, though it seems to be one of the most widely connected parts of the brain.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 1.3 cubic cm on the left and 1.2 on the right, in one brain mapped in detail",
+     "source": "N11"
+    },
+    {
+     "label": "Thickness",
+     "value": "About 1.2 mm on average (0.05 in), and as little as 0.1 mm in places",
+     "source": "N11"
+    },
+    {
+     "label": "Spread",
+     "value": "About 53 mm front to back and 55 mm top to bottom (2.1 by 2.2 in)",
+     "source": "N11"
+    },
+    {
+     "label": "Lies between",
+     "value": "Two thin layers of white matter, the extreme and external capsules",
+     "source": "N12"
+    }
+   ],
+   "sources": [
+    "N11"
+   ]
+  },
+  "basal-forebrain": {
+   "summary": "Small groups of nerve cells near the midline, above the optic nerves. One group supplies the whole cortex with acetylcholine, a chemical messenger tied to attention. The septal nuclei help set a rhythm in the hippocampus.",
+   "facts": [
+    {
+     "label": "Largest group",
+     "value": "The nucleus basalis; over 90% of its large cells use acetylcholine",
+     "source": "N13"
+    },
+    {
+     "label": "Septal nuclei",
+     "value": "Their full job in people is not yet understood",
+     "source": "N15"
+    },
+    {
+     "label": "Anxiety and stress",
+     "value": "One group here, the bed nucleus of the stria terminalis, plays a part in both",
+     "source": "N16"
+    },
+    {
+     "label": "Early loss",
+     "value": "The nucleus basalis breaks down early in Parkinson disease, before thinking suffers",
+     "source": "N17"
+    }
+   ],
+   "sources": [
+    "N13",
+    "N14",
+    "N15"
+   ]
+  },
+  "amygdala": {
+   "summary": "An almond-shaped cluster of nuclei in the temporal lobe, just in front of the hippocampus. It helps regulate fear, anxiety and aggression, and takes part in storing memories that carry emotion.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "About 13 nuclei, sorted into five main groups",
+     "source": "N16"
+    },
+    {
+     "label": "Named for",
+     "value": "Its likeness to an almond",
+     "source": "N16"
+    },
+    {
+     "label": "When stimulated",
+     "value": "An electric current here makes people feel fear and anxiety",
+     "source": "N16"
+    },
+    {
+     "label": "Also learns from",
+     "value": "Rewards such as food, not only from threats",
+     "source": "N16"
+    }
+   ],
+   "sources": [
+    "N16"
+   ]
+  },
+  "thalamus": {
+   "summary": "An oval mass of gray matter beside the third ventricle, one on each side. Signals from every sense except smell are passed on here to the cortex, and it helps regulate sleep and waking.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "About 60 nuclei, each with inputs and outputs of its own",
+     "source": "N20"
+    },
+    {
+     "label": "For sight",
+     "value": "The lateral geniculate nucleus, in six layers, takes signals from both eyes",
+     "source": "N21"
+    },
+    {
+     "label": "For hearing",
+     "value": "The medial geniculate nucleus passes sound on to the cortex",
+     "source": "N19"
+    },
+    {
+     "label": "Share",
+     "value": "About 80% of the diencephalon, the core that the cerebrum nearly surrounds",
+     "source": "N18"
+    }
+   ],
+   "sources": [
+    "N18",
+    "N19"
+   ]
+  },
+  "pineal-gland": {
+   "summary": "A tiny gland on the midline that makes melatonin, a hormone that rises in the dark and helps time sleep. The habenula, a small pair of nuclei just in front of it, is active when something unpleasant is expected.",
+   "facts": [
+    {
+     "label": "Pineal size",
+     "value": "About 8 mm long (0.3 in) and 0.1 g, shaped like a pine cone",
+     "source": "N22"
+    },
+    {
+     "label": "Brain sand",
+     "value": "Grains that harden with calcium as the gland ages; they show on X-ray",
+     "source": "N22"
+    },
+    {
+     "label": "Habenula size",
+     "value": "About 15 to 30 cubic mm on each side",
+     "source": "N23"
+    },
+    {
+     "label": "Shared with",
+     "value": "Other animals: the habenula is found from fish to humans",
+     "source": "N23"
+    }
+   ],
+   "sources": [
+    "N22",
+    "N23"
+   ]
+  },
+  "subthalamic-nucleus": {
+   "summary": "A small, lens-shaped nucleus under the thalamus that acts as a brake on movement. The thin strip of gray matter between the two, called the zona incerta, is shown with it.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 130 cubic mm on each side, averaged over 168 adults",
+     "source": "N7"
+    },
+    {
+     "label": "When damaged",
+     "value": "The arm and leg of the opposite side can fling about on their own",
+     "source": "N26"
+    },
+    {
+     "label": "Zona incerta",
+     "value": "About 20 mm long and 7 mm wide (0.8 by 0.3 in), under 4 mm thick",
+     "source": "N25"
+    },
+    {
+     "label": "First described",
+     "value": "In 1877 Auguste Forel found the zona incerta too confusing to explain",
+     "source": "N25"
+    }
+   ],
+   "sources": [
+    "N24",
+    "N25"
+   ]
+  },
+  "hypothalamus": {
+   "summary": "A small region just above the pituitary gland that keeps conditions inside the body steady. It adjusts temperature and hunger, sets a daily rhythm, and tells the pituitary which hormones to release.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 0.6 cubic cm on each side without the mammillary bodies, averaged over 168 adults",
+     "source": "N7"
+    },
+    {
+     "label": "Number",
+     "value": "11 nuclei",
+     "source": "N28"
+    },
+    {
+     "label": "Body clock",
+     "value": "One nucleus sets the daily rise and fall of hormones and activity, guided by light",
+     "source": "N28"
+    },
+    {
+     "label": "Memory",
+     "value": "The mammillary bodies at its back carry memory signals; damage causes amnesia",
+     "source": "N29"
+    }
+   ],
+   "sources": [
+    "N27",
+    "N18",
+    "N28"
+   ]
+  },
+  "white-matter": {
+   "summary": "The pale mass beneath the folded cortex, made of nerve fibers that link one part of the brain with another. Its color comes from myelin, a coating that lets signals travel fast.",
+   "facts": [
+    {
+     "label": "Share",
+     "value": "Counting all of it, not just this part, white matter is almost half of the brain",
+     "source": "N31"
+    },
+    {
+     "label": "Myelin",
+     "value": "Besides speeding up signals, it insulates each fiber and helps protect it from harm",
+     "source": "N31"
+    },
+    {
+     "label": "Internal capsule",
+     "value": "Where fibers to and from the cortex pack together between the deep nuclei",
+     "source": "N32"
+    }
+   ],
+   "sources": [
+    "N30"
+   ]
+  },
+  "anterior-commissure": {
+   "summary": "A small bundle of nerve fibers that crosses the midline and links the left and right halves of the brain, chiefly the temporal lobes. It has far fewer fibers than the corpus callosum but is older in evolution.",
+   "facts": [
+    {
+     "label": "Fibers",
+     "value": "About 3.5 million, less than 2% of the number in the corpus callosum",
+     "source": "N34"
+    },
+    {
+     "label": "In other animals",
+     "value": "The main link in marsupials and monotremes, which have no corpus callosum",
+     "source": "N34"
+    },
+    {
+     "label": "Smaller part",
+     "value": "Joins the two olfactory bulbs",
+     "source": "N33"
+    },
+    {
+     "label": "Contributes to",
+     "value": "Hearing, speech, smell, memory and emotion, among others",
+     "source": "N33"
+    }
+   ],
+   "sources": [
+    "N33",
+    "N34"
+   ]
+  },
+  "corpus-callosum": {
+   "summary": "The largest bridge of nerve fibers between the left and right halves of the cerebrum. Signals about movement seem to cross toward the front, and those about touch, hearing and sight farther back.",
+   "facts": [
+    {
+     "label": "Fibers",
+     "value": "About 200 million, thickly coated in myelin",
+     "source": "N35"
+    },
+    {
+     "label": "Parts",
+     "value": "Front to back: rostrum, genu, body and splenium",
+     "source": "N35"
+    },
+    {
+     "label": "Growing up",
+     "value": "In place by age 4, then grows slowly into a person's twenties",
+     "source": "N35"
+    },
+    {
+     "label": "Born without it",
+     "value": "Missing or not fully formed in about 1 of every 4,000 people",
+     "source": "N34"
+    }
+   ],
+   "sources": [
+    "N34",
+    "N35"
+   ]
+  },
+  "fornix": {
+   "summary": "A thin, arched bundle that carries signals from the hippocampus over the thalamus and down to the mammillary bodies. A second tract, shown with it, runs from there to the thalamus. The circuit serves memory.",
+   "facts": [
+    {
+     "label": "Fibers",
+     "value": "About 1.2 to 2.7 million on each side",
+     "source": "N36"
+    },
+    {
+     "label": "Volume",
+     "value": "About 1 to 1.8 cubic cm in all",
+     "source": "N36"
+    },
+    {
+     "label": "Left and right",
+     "value": "The left mostly carries memory for words, the right for sights and places",
+     "source": "N36"
+    },
+    {
+     "label": "When damaged",
+     "value": "Injury to the front of both sides is linked with loss of memory",
+     "source": "N36"
+    }
+   ],
+   "sources": [
+    "N36",
+    "N29"
+   ]
+  },
+  "optic-chiasm": {
+   "summary": "The X where the two optic nerves meet and about half their fibers cross over. The tracts behind it carry the signals on, so that each side of the brain gets the opposite half of the view.",
+   "facts": [
+    {
+     "label": "Crossing over",
+     "value": "About 53 of every 100 fibers change sides",
+     "source": "N37"
+    },
+    {
+     "label": "Position",
+     "value": "About 10 mm (0.4 in) above the pituitary gland",
+     "source": "N37"
+    },
+    {
+     "label": "Width",
+     "value": "About 12 to 15 mm on average (0.5 to 0.6 in)",
+     "source": "N37"
+    },
+    {
+     "label": "Named for",
+     "value": "The Greek letter chi, which looks like an x",
+     "source": "N37"
+    },
+    {
+     "label": "Tracts lead to",
+     "value": "The lateral geniculate nuclei of the thalamus",
+     "source": "N38"
+    }
+   ],
+   "sources": [
+    "N37",
+    "N38"
+   ]
+  },
+  "lateral-ventricle": {
+   "summary": "A C-shaped chamber deep in each half of the cerebrum, filled with clear fluid. From its central body, one horn reaches forward, one back, and one curves down into the temporal lobe.",
+   "facts": [
+    {
+     "label": "Holds",
+     "value": "7 to 10 ml on each side, about one and a half to two teaspoons",
+     "source": "N39"
+    },
+    {
+     "label": "Longest horn",
+     "value": "The lower one, which curls around the back of the thalamus",
+     "source": "N39"
+    },
+    {
+     "label": "Divider",
+     "value": "A thin upright sheet, the septum pellucidum, parts left from right",
+     "source": "N39"
+    },
+    {
+     "label": "Drains to",
+     "value": "The third ventricle, through an opening on each side",
+     "source": "N39"
+    },
+    {
+     "label": "Fluid made",
+     "value": "About 500 ml a day in all, though only 125 to 150 ml is present at any one time",
+     "source": "N40"
+    }
+   ],
+   "sources": [
+    "N39",
+    "N40"
+   ]
+  },
+  "third-ventricle": {
+   "summary": "A narrow, fluid-filled slit on the midline, between the left and right thalamus. Fluid arrives from the two lateral ventricles and leaves through the cerebral aqueduct.",
+   "facts": [
+    {
+     "label": "Side walls",
+     "value": "The thalamus above and the hypothalamus below",
+     "source": "N39"
+    },
+    {
+     "label": "Bridge",
+     "value": "A small bridge of tissue joins the two thalami across it; 10% to 30% of people lack it",
+     "source": "N101"
+    },
+    {
+     "label": "Number",
+     "value": "One, shared by both sides of the brain",
+     "source": "N39"
+    }
+   ],
+   "sources": [
+    "N39",
+    "N41"
+   ]
+  },
+  "vermis": {
+   "summary": "The strip down the middle of the cerebellum that joins its two halves. It coordinates the trunk, head, shoulders and hips, which keeps the body steady when sitting or walking.",
+   "facts": [
+    {
+     "label": "When damaged",
+     "value": "Posture and walking become unsteady, with falls to either side",
+     "source": "N42"
+    },
+    {
+     "label": "Eyes",
+     "value": "Part of it keeps the eyes' quick jumps accurate",
+     "source": "N42"
+    },
+    {
+     "label": "Sends to",
+     "value": "Mainly the fastigial nuclei, the deep nuclei nearest the midline",
+     "source": "N42"
+    }
+   ],
+   "sources": [
+    "N42",
+    "N43"
+   ]
+  },
+  "deep-cerebellar-nuclei": {
+   "summary": "Four pairs of nuclei buried in the white matter of the cerebellum. Most of what the cerebellum sends to the rest of the nervous system leaves from here.",
+   "facts": [
+    {
+     "label": "Names",
+     "value": "From the outside in: dentate, emboliform, globose and fastigial",
+     "source": "N42"
+    },
+    {
+     "label": "Largest",
+     "value": "The dentate, with a toothed edge; it fine-tunes voluntary movement",
+     "source": "N44"
+    },
+    {
+     "label": "Innermost",
+     "value": "The fastigial, which helps the trunk hold itself up against gravity",
+     "source": "N45"
+    }
+   ],
+   "sources": [
+    "N42",
+    "N43"
+   ]
+  },
+  "cerebellar-peduncles": {
+   "summary": "The branching white core of the cerebellum, and three pairs of stalks that join it to the brainstem. Signals to and from the cerebellum travel along them.",
+   "facts": [
+    {
+     "label": "Nickname",
+     "value": "The white core goes by the Latin name arbor vitae, meaning tree of life",
+     "source": "N43"
+    },
+    {
+     "label": "Largest stalk",
+     "value": "The middle one; nearly all its fibers bring signals in from the pons",
+     "source": "N42"
+    },
+    {
+     "label": "Main way out",
+     "value": "The upper stalk, bound for the opposite thalamus and red nucleus",
+     "source": "N42"
+    },
+    {
+     "label": "Lower stalk",
+     "value": "Mostly brings signals in, some of them from the inferior olive",
+     "source": "N42"
+    }
+   ],
+   "sources": [
+    "N43",
+    "N18",
+    "N42"
+   ]
+  },
+  "precentral-gyrus": {
+   "summary": "The fold just in front of the central sulcus, home of the primary motor cortex. It sends out orders for deliberate movement to the opposite side of the body, which is laid out along it like a map.",
+   "facts": [
+    {
+     "label": "Map",
+     "value": "Trunk near the midline, then arm and hand, with face and head lowest",
+     "source": "N46"
+    },
+    {
+     "label": "Biggest areas",
+     "value": "The hand and face, which need the finest control",
+     "source": "N46"
+    },
+    {
+     "label": "Hand area",
+     "value": "A knob shaped like the letter omega, which surgeons use to find the fold",
+     "source": "N46"
+    },
+    {
+     "label": "Giant cells",
+     "value": "Betz cells here reach as far as the lower end of the spinal cord",
+     "source": "N46"
+    }
+   ],
+   "sources": [
+    "N46"
+   ]
+  },
+  "superior-frontal-gyrus": {
+   "summary": "The top fold of the frontal lobe, which runs along the upper edge and over onto the inner face. The left one helps hold things in mind and make sense of space. The right one helps keep impulses in check.",
+   "facts": [
+    {
+     "label": "Lower edge",
+     "value": "The superior frontal sulcus, with the middle frontal gyrus below it",
+     "source": "N47"
+    },
+    {
+     "label": "Gets blood from",
+     "value": "The anterior cerebral artery, which feeds the top and inner side of the frontal lobe",
+     "source": "N47"
+    },
+    {
+     "label": "Still open",
+     "value": "How the work is shared among the three frontal folds is still being studied",
+     "source": "N47"
+    }
+   ],
+   "sources": [
+    "N4",
+    "N47"
+   ]
+  },
+  "middle-frontal-gyrus": {
+   "summary": "The middle of the three folds on the outer side of the frontal lobe. At its back lies the frontal eye field, which drives the quick jumps of the eyes as they scan a scene.",
+   "facts": [
+    {
+     "label": "Eye field",
+     "value": "Mostly turns both eyes toward the opposite side",
+     "source": "N30"
+    },
+    {
+     "label": "Left side",
+     "value": "Takes part in learning to read and write",
+     "source": "N47"
+    },
+    {
+     "label": "Right side",
+     "value": "Takes part in working with numbers",
+     "source": "N47"
+    }
+   ],
+   "sources": [
+    "N4",
+    "N47"
+   ]
+  },
+  "inferior-frontal-gyrus": {
+   "summary": "The lowest fold on the outer side of the frontal lobe, shown here without its orbital part. On one side, usually the left, it holds Broca's area, which serves both speaking and understanding speech.",
+   "facts": [
+    {
+     "label": "Found by",
+     "value": "Paul Broca, who picked out the same spot in two patients with impaired speech",
+     "source": "N48"
+    },
+    {
+     "label": "Front and back",
+     "value": "The front of Broca's area works on what words mean, the back on their sound",
+     "source": "N48"
+    },
+    {
+     "label": "Also used for",
+     "value": "Making gestures and reading what other people are doing",
+     "source": "N48"
+    },
+    {
+     "label": "Gets blood from",
+     "value": "The upper division of the middle cerebral artery",
+     "source": "N48"
+    }
+   ],
+   "sources": [
+    "N47",
+    "N48",
+    "N4"
+   ]
+  },
+  "straight-gyrus": {
+   "summary": "The fold nearest the midline on the underside of the frontal lobe. The olfactory bulb and tract lie in the groove along its outer side. Studies point to a part in memory, fluent speech and emotion.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 6.1 cubic cm on the left and 6.5 on the right, in 25 healthy adults over 50",
+     "source": "N49"
+    },
+    {
+     "label": "When removed",
+     "value": "Short-term recall and fluent speech suffered for a time, then recovered",
+     "source": "N49"
+    },
+    {
+     "label": "Seen as",
+     "value": "A forward extension of the front of the cingulate gyrus",
+     "source": "N49"
+    }
+   ],
+   "sources": [
+    "N49",
+    "N4"
+   ]
+  },
+  "orbital-gyri": {
+   "summary": "Four folds on the underside of the frontal lobe, above the orbit, the eye socket. They help judge how rewarding or unpleasant something is, which feeds into emotions and choices.",
+   "facts": [
+    {
+     "label": "Inner and outer",
+     "value": "The inner part answers to rewards, the outer to letdowns and punishment",
+     "source": "N51"
+    },
+    {
+     "label": "Pattern",
+     "value": "The grooves between the folds trace the letter H or K",
+     "source": "N4"
+    },
+    {
+     "label": "Phineas Gage",
+     "value": "In 1848 an iron rod went through this area, and his character changed",
+     "source": "N52"
+    }
+   ],
+   "sources": [
+    "N50",
+    "N4",
+    "N51",
+    "N99"
+   ]
+  },
+  "paracentral-lobule": {
+   "summary": "A fold on the inner face of the hemisphere, wrapped around the end of the central sulcus. Its front part moves the opposite leg and foot and helps control the bladder and bowel. Its back part feels the leg and foot.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "On average 7 to 11 square cm of visible surface, with more on the left",
+     "source": "N53"
+    },
+    {
+     "label": "Split",
+     "value": "The front, movement part is the larger one, with a little over half of the surface",
+     "source": "N53"
+    },
+    {
+     "label": "Belongs to",
+     "value": "Both the frontal and the parietal lobe",
+     "source": "N4"
+    }
+   ],
+   "sources": [
+    "N4",
+    "N53"
+   ]
+  },
+  "postcentral-gyrus": {
+   "summary": "The fold just behind the central sulcus. Touch, pressure, warmth, cold, pain and body position are felt here, each from the opposite side of the body. The parietal operculum, a lower flap that helps cover the insula, is shown with it.",
+   "facts": [
+    {
+     "label": "Map",
+     "value": "Leg nearest the midline, arm on the side, then face, lips and tongue",
+     "source": "N54"
+    },
+    {
+     "label": "Biggest areas",
+     "value": "The hands, face and lips, where touch is finest",
+     "source": "N54"
+    },
+    {
+     "label": "With use",
+     "value": "The map changes: an area grows or shrinks with how much feeling reaches it",
+     "source": "N55"
+    },
+    {
+     "label": "Operculum",
+     "value": "Holds the secondary touch area, in four parts",
+     "source": "N4"
+    }
+   ],
+   "sources": [
+    "N54",
+    "N4"
+   ]
+  },
+  "superior-parietal-lobule": {
+   "summary": "The upper part of the parietal lobe, behind the postcentral gyrus. It combines what the body feels with other signals to plan movements, such as reaching for something seen.",
+   "facts": [
+    {
+     "label": "When damaged",
+     "value": "With its back part damaged, people struggle to reach for things they are not looking at",
+     "source": "N57"
+    },
+    {
+     "label": "Lower edge",
+     "value": "The intraparietal sulcus, with the inferior parietal lobule below",
+     "source": "N4"
+    }
+   ],
+   "sources": [
+    "N56",
+    "N57"
+   ]
+  },
+  "supramarginal-gyrus": {
+   "summary": "The fold that curves around the upturned back end of the lateral sulcus, the deep groove on the side of the brain. With the angular gyrus behind it, it helps with language, planning movement and knowing an object by touch.",
+   "facts": [
+    {
+     "label": "Inner speech",
+     "value": "Silent words were read from cells here 79% of the time in one person, 23% in another",
+     "source": "N59"
+    },
+    {
+     "label": "Parts",
+     "value": "It can be divided into five smaller areas",
+     "source": "N4"
+    },
+    {
+     "label": "Belongs to",
+     "value": "The inferior parietal lobule, along with the angular gyrus",
+     "source": "N4"
+    }
+   ],
+   "sources": [
+    "N4",
+    "N56",
+    "N58"
+   ]
+  },
+  "angular-gyrus": {
+   "summary": "A horseshoe-shaped fold where the parietal, temporal and occipital lobes come together. It joins up what the senses bring in, and helps with meaning, reading, numbers and memory.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 13.2 cubic cm on the left and 11.7 on the right",
+     "source": "N58"
+    },
+    {
+     "label": "When damaged",
+     "value": "Harm on the left can take away the ability to read and write words",
+     "source": "N58"
+    },
+    {
+     "label": "When stimulated",
+     "value": "A current applied to the right one set off an out-of-body experience",
+     "source": "N58"
+    },
+    {
+     "label": "Gerstmann syndrome",
+     "value": "Rare trouble with sums, writing, and telling fingers apart or left from right",
+     "source": "N60"
+    }
+   ],
+   "sources": [
+    "N58",
+    "N60"
+   ]
+  },
+  "precuneus": {
+   "summary": "A large area on the inner face of the parietal lobe, toward the back. Its upper front edge is tied to movement and feeling, its lower part to inward thought, such as recalling your own past.",
+   "facts": [
+    {
+     "label": "Borders",
+     "value": "The paracentral lobule in front, the parieto-occipital sulcus behind",
+     "source": "N4"
+    },
+    {
+     "label": "In evolution",
+     "value": "It grew as modern humans evolved, and may underlie some skills special to us",
+     "source": "N61"
+    },
+    {
+     "label": "Also linked with",
+     "value": "Sight, and choosing where to direct attention",
+     "source": "N61"
+    }
+   ],
+   "sources": [
+    "N4",
+    "N61"
+   ]
+  },
+  "superior-temporal-gyrus": {
+   "summary": "The top fold of the temporal lobe, partly tucked into the deep groove above it. It works on sound. Toward the back, usually on the left, is Wernicke's area, which matches a spoken word with sounds learned before.",
+   "facts": [
+    {
+     "label": "Wernicke's area",
+     "value": "Found in 1874 by Carl Wernicke, a German neurologist",
+     "source": "N62"
+    },
+    {
+     "label": "Upper surface",
+     "value": "The planum polare in front of transverse temporal gyrus, the planum temporale behind it",
+     "source": "N4"
+    },
+    {
+     "label": "Left and right",
+     "value": "The planum temporale is usually larger on the left",
+     "source": "N4"
+    },
+    {
+     "label": "Understanding",
+     "value": "Making sense of speech is now thought to be spread over many areas",
+     "source": "N56"
+    }
+   ],
+   "sources": [
+    "N56",
+    "N62"
+   ]
+  },
+  "middle-temporal-gyrus": {
+   "summary": "The middle of the three folds on the outer side of the temporal lobe. It helps recognize sounds, find the meanings of words and hold general knowledge about the world.",
+   "facts": [
+    {
+     "label": "Front part",
+     "value": "Belongs to a network that is busiest when the brain is at rest",
+     "source": "N56"
+    },
+    {
+     "label": "Back part",
+     "value": "Thought to belong to the classic language area",
+     "source": "N56"
+    },
+    {
+     "label": "Along its groove",
+     "value": "Helps work out where another person is looking, and helps process speech",
+     "source": "N56"
+    }
+   ],
+   "sources": [
+    "N56"
+   ]
+  },
+  "inferior-temporal-gyrus": {
+   "summary": "The lowest of the three folds on the outer side of the temporal lobe. It works on sight: signals from the primary visual cortex pass along here as the brain identifies faces and objects.",
+   "facts": [
+    {
+     "label": "Pathway",
+     "value": "The ventral stream, which deals with what a thing is, not where",
+     "source": "N63"
+    },
+    {
+     "label": "Numbers",
+     "value": "Spots toward its back respond when people judge how many things they see",
+     "source": "N64"
+    },
+    {
+     "label": "Neighbor",
+     "value": "The fusiform gyrus, across a groove on the underside of the brain",
+     "source": "N4"
+    }
+   ],
+   "sources": [
+    "N56",
+    "N63"
+   ]
+  },
+  "fusiform-gyrus": {
+   "summary": "A fold on the underside of the brain that runs through both the temporal and occipital lobes. It works on what we see, above all faces, bodies and fine detail, though its exact job is not fully known.",
+   "facts": [
+    {
+     "label": "Rank",
+     "value": "The largest part of the cortex on the underside of the temporal lobe",
+     "source": "N65"
+    },
+    {
+     "label": "Also used for",
+     "value": "Reading and recognizing objects",
+     "source": "N66"
+    },
+    {
+     "label": "When damaged",
+     "value": "Harm on the right or on both sides is linked with losing the ability to recognize faces",
+     "source": "N67"
+    }
+   ],
+   "sources": [
+    "N65"
+   ]
+  },
+  "heschls-gyrus": {
+   "summary": "A ridge, or a pair of them, on top of the temporal lobe, hidden inside the deep groove on the side of the brain. It holds the primary auditory cortex, where sound signals from the thalamus arrive.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "One or two on each side; in one study, 64% of right-handers had a pair on one side or both",
+     "source": "N98"
+    },
+    {
+     "label": "Pitch",
+     "value": "High notes register toward the back and midline, low notes toward the front",
+     "source": "N68"
+    },
+    {
+     "label": "In surgery",
+     "value": "Stimulating the left made patients hear voices; the right, music",
+     "source": "N68"
+    },
+    {
+     "label": "In musicians",
+     "value": "The right hearing area is larger in professionals than in non-musicians",
+     "source": "N68"
+    }
+   ],
+   "sources": [
+    "N68",
+    "N4"
+   ]
+  },
+  "temporal-pole": {
+   "summary": "The front tip of the temporal lobe. One area here responds most to the faces of people we know, and may link a face with what we know about its owner.",
+   "facts": [
+    {
+     "label": "Found in",
+     "value": "Only humans and other primates",
+     "source": "N69"
+    },
+    {
+     "label": "When damaged",
+     "value": "Word knowledge, social behavior and face recognition can suffer",
+     "source": "N66"
+    },
+    {
+     "label": "Linked with",
+     "value": "Memory, emotion, attention and behavior",
+     "source": "N69"
+    }
+   ],
+   "sources": [
+    "N69",
+    "N70"
+   ]
+  },
+  "occipital-pole": {
+   "summary": "The rearmost point of the occipital lobe, where its outer gyri come together. It handles the center of the view.",
+   "facts": [
+    {
+     "label": "When damaged",
+     "value": "Leaves a blank patch near the center of view, in the same place for both eyes",
+     "source": "N71"
+    },
+    {
+     "label": "Gets blood from",
+     "value": "Two arteries, so central sight can survive when one is blocked",
+     "source": "N63"
+    }
+   ],
+   "sources": [
+    "N63",
+    "N71"
+   ]
+  },
+  "cuneus": {
+   "summary": "The part of the occipital lobe's inner face that lies above the calcarine sulcus. Its lower edge is primary visual cortex and handles the lower part of the view, on the opposite side.",
+   "facts": [
+    {
+     "label": "Border in front",
+     "value": "The parieto-occipital sulcus, with the parietal lobe beyond it",
+     "source": "N4"
+    },
+    {
+     "label": "First in line",
+     "value": "Its primary visual cortex is the first part of the cortex that signals for sight reach",
+     "source": "N56"
+    },
+    {
+     "label": "Gets blood from",
+     "value": "Mostly the calcarine artery, a branch of the posterior cerebral artery",
+     "source": "N63"
+    }
+   ],
+   "sources": [
+    "N4",
+    "N71",
+    "N38"
+   ]
+  },
+  "lingual-gyrus": {
+   "summary": "The fold on the occipital lobe's inner face just below the calcarine sulcus. Its upper edge is primary visual cortex and handles the upper part of the view, on the opposite side.",
+   "facts": [
+    {
+     "label": "Neighbor",
+     "value": "The fusiform gyrus lies just below it",
+     "source": "N63"
+    },
+    {
+     "label": "Mind's eye",
+     "value": "One study suggests it may help with picturing things in the mind",
+     "source": "N72"
+    },
+    {
+     "label": "Gets blood from",
+     "value": "Branches of the posterior cerebral artery",
+     "source": "N63"
+    }
+   ],
+   "sources": [
+    "N4",
+    "N71",
+    "N38"
+   ]
+  },
+  "outer-occipital-gyri": {
+   "summary": "Two folds, one above the other, on the outer face of the occipital lobe. They meet at the back to form the occipital pole. The lobe's work is sight, and the lower fold responds strongly to faces.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "Commonly two; now and then a middle one makes three",
+     "source": "N63"
+    },
+    {
+     "label": "Split by",
+     "value": "The lateral occipital sulcus, a groove that runs level between them",
+     "source": "N63"
+    },
+    {
+     "label": "Lower fold",
+     "value": "Some spots answer to one part of a face, others to the whole",
+     "source": "N73"
+    }
+   ],
+   "sources": [
+    "N63",
+    "N56",
+    "N73"
+   ]
+  },
+  "cingulate-gyrus": {
+   "summary": "A long belt of cortex on the inner face of the hemisphere, curving over the corpus callosum. The front deals with emotion, the middle with choices, the back with finding your bearings. Small gyri at its front are shown with it.",
+   "facts": [
+    {
+     "label": "Named for",
+     "value": "The Latin for belt",
+     "source": "N74"
+    },
+    {
+     "label": "Runs",
+     "value": "From under the front of the corpus callosum around to its back end",
+     "source": "N74"
+    },
+    {
+     "label": "Leads into",
+     "value": "The parahippocampal gyrus, through a narrow neck called the isthmus",
+     "source": "N74"
+    },
+    {
+     "label": "Outer fold",
+     "value": "An extra fold ran outside it on the left in 45% of 827 people, and on the right in 17%",
+     "source": "N102"
+    }
+   ],
+   "sources": [
+    "N74",
+    "N4"
+   ]
+  },
+  "parahippocampal-gyrus": {
+   "summary": "The innermost fold on the underside of the temporal lobe, with the hippocampus tucked inside it. It helps us remember events and where things are. Two small areas near its front are shown with it.",
+   "facts": [
+    {
+     "label": "Put to the test",
+     "value": "With the right one damaged, people learned which objects were shown but not their layout",
+     "source": "N76"
+    },
+    {
+     "label": "Front end",
+     "value": "Bulges inward as the uncus, with the amygdala close by",
+     "source": "N4"
+    },
+    {
+     "label": "Carries on from",
+     "value": "The cingulate gyrus; together they ring the corpus callosum and the brainstem",
+     "source": "N4"
+    }
+   ],
+   "sources": [
+    "N4",
+    "N75",
+    "N66",
+    "N76"
+   ]
+  },
+  "midbrain": {
+   "summary": "The core of the short, topmost part of the brainstem. It holds the nerve cells that drive most eye movements and set the size of the pupil, and networks that help control waking and sleep.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 1.5 cm (0.6 in) for the whole midbrain, the smallest part of the brainstem",
+     "source": "N77"
+    },
+    {
+     "label": "Pain",
+     "value": "Gray matter around the aqueduct is the main center for adjusting pain signals",
+     "source": "N77"
+    },
+    {
+     "label": "Light reflex",
+     "value": "The pretectal area passes light signals from the eyes to the cells that narrow the pupils",
+     "source": "N78"
+    }
+   ],
+   "sources": [
+    "N77"
+   ]
+  },
+  "substantia-nigra": {
+   "summary": "A dark layer of cells in the midbrain that sends dopamine to the putamen and caudate nucleus, which help control movement. The slow loss of these cells is behind most Parkinson disease.",
+   "facts": [
+    {
+     "label": "Named for",
+     "value": "Its color: the name means dark substance",
+     "source": "N79"
+    },
+    {
+     "label": "Color from",
+     "value": "Neuromelanin, a pigment linked to the making of dopamine",
+     "source": "N79"
+    },
+    {
+     "label": "Size",
+     "value": "About 0.4 cubic cm on each side, averaged over 168 adults aged 22 to 35",
+     "source": "N7"
+    },
+    {
+     "label": "Two parts",
+     "value": "One makes dopamine; the other sends signals that quiet other cells",
+     "source": "N79"
+    }
+   ],
+   "sources": [
+    "N79",
+    "N10",
+    "N77"
+   ]
+  },
+  "colliculi": {
+   "summary": "Two pairs of small bumps on the back of the midbrain. The upper pair helps turn the eyes and head toward things worth looking at. The lower pair relays sound and helps work out where it came from.",
+   "facts": [
+    {
+     "label": "Upper pair",
+     "value": "Seven layers of cells; the deeper ones combine sight, hearing and touch",
+     "source": "N82"
+    },
+    {
+     "label": "Lower pair",
+     "value": "Helps set off the startle at a loud or unexpected sound",
+     "source": "N80"
+    },
+    {
+     "label": "Tunes out",
+     "value": "The lower pair helps play down sounds you make yourself, like chewing and breathing",
+     "source": "N80"
+    },
+    {
+     "label": "Part of",
+     "value": "They belong to the midbrain's roof, which is called the tectum",
+     "source": "N80"
+    }
+   ],
+   "sources": [
+    "N80",
+    "N81",
+    "N82"
+   ]
+  },
+  "cerebral-peduncle": {
+   "summary": "A stalk of nerve fibers on the front of the midbrain. Orders for movement run down through it from the cortex toward the brainstem and spinal cord.",
+   "facts": [
+    {
+     "label": "Carries",
+     "value": "Fibers bound for the spinal cord, the cranial nerves and the pons",
+     "source": "N81"
+    },
+    {
+     "label": "Layout",
+     "value": "Movement fibers fill the middle three fifths: neck nearest the midline, leg farthest out",
+     "source": "N32"
+    },
+    {
+     "label": "Beside it",
+     "value": "The oculomotor nerve, which moves the eye, leaves the brain at its inner edge",
+     "source": "N81"
+    }
+   ],
+   "sources": [
+    "N81",
+    "N83"
+   ]
+  },
+  "cerebral-aqueduct": {
+   "summary": "The slender channel that carries fluid through the midbrain, from the third ventricle to the fourth. It is the narrowest part of the whole system and the commonest place for it to be blocked.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 15 mm (0.6 in) in one account",
+     "source": "N84"
+    },
+    {
+     "label": "In another account",
+     "value": "About 18 mm (0.7 in)",
+     "source": "N39"
+    },
+    {
+     "label": "Tightest point",
+     "value": "Level with the lower pair of bumps on the back of the midbrain",
+     "source": "N84"
+    },
+    {
+     "label": "Other name",
+     "value": "It is also called the aqueduct of Sylvius, probably after the anatomist Franciscus Sylvius",
+     "source": "N84"
+    }
+   ],
+   "sources": [
+    "N84",
+    "N39",
+    "N81"
+   ]
+  },
+  "cerebellar-hemisphere": {
+   "summary": "One of the two finely folded halves of the cerebellum. The strip beside the midline coordinates the limbs, down to the fingers and toes. The wide outer part helps plan movements and time when they start.",
+   "facts": [
+    {
+     "label": "Nerve cells",
+     "value": "The whole cerebellum holds about 80% of the brain's neurons",
+     "source": "N43"
+    },
+    {
+     "label": "Outer layer",
+     "value": "One folded sheet of gray matter, less than 1 mm thick",
+     "source": "N43"
+    },
+    {
+     "label": "Controls",
+     "value": "Its own side of the body",
+     "source": "N43"
+    },
+    {
+     "label": "Named for",
+     "value": "Cerebellum is Latin for little brain",
+     "source": "N42"
+    }
+   ],
+   "sources": [
+    "N42",
+    "N43"
+   ]
+  },
+  "pons": {
+   "summary": "The middle part of the brainstem, rounded at the front. Fibers from the cortex run down through it, and its own nerve cells send fibers across to the opposite side of the cerebellum.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 27 mm high, 38 mm wide and 25 mm deep (1.1 by 1.5 by 1 in)",
+     "source": "N85"
+    },
+    {
+     "label": "Groove",
+     "value": "The basilar artery runs up a groove on the midline of its front",
+     "source": "N85"
+    },
+    {
+     "label": "Nerves",
+     "value": "Cells that work the muscles of expression and turn the eye outward sit here",
+     "source": "N85"
+    },
+    {
+     "label": "Two parts",
+     "value": "A bulky front, the base, and a back part, the tegmentum",
+     "source": "N85"
+    }
+   ],
+   "sources": [
+    "N18",
+    "N85"
+   ]
+  },
+  "medulla": {
+   "summary": "The lowest part of the brainstem, joined to the spinal cord at the opening in the base of the skull. It regulates breathing, heartbeat and blood pressure.",
+   "facts": [
+    {
+     "label": "Crossing over",
+     "value": "85% to 90% of the main movement fibers cross to the other side of the body here",
+     "source": "N88"
+    },
+    {
+     "label": "Passes through",
+     "value": "Every nerve fiber that links the brain with the spinal cord",
+     "source": "N18"
+    },
+    {
+     "label": "Nerves",
+     "value": "Four pairs of cranial nerves, IX to XII, begin here",
+     "source": "N86"
+    },
+    {
+     "label": "Vomiting",
+     "value": "Set off in part by a spot on its back surface, the area postrema, that senses toxins",
+     "source": "N86"
+    }
+   ],
+   "sources": [
+    "N18",
+    "N86",
+    "N87"
+   ]
+  },
+  "inferior-olive": {
+   "summary": "A lump on the front of the medulla, beside the movement fibers. Its cells gather news of what the muscles are doing and send it to the cerebellum, where it helps in learning movements.",
+   "facts": [
+    {
+     "label": "Inside",
+     "value": "A sheet of gray matter crinkled into a C, open toward the midline",
+     "source": "N89"
+    },
+    {
+     "label": "Sends to",
+     "value": "The opposite side of the cerebellum",
+     "source": "N89"
+    },
+    {
+     "label": "Its message",
+     "value": "Long thought to be an error signal that the cerebellum uses in working out movements",
+     "source": "N89"
+    }
+   ],
+   "sources": [
+    "N89"
+   ]
+  },
+  "fourth-ventricle": {
+   "summary": "A tent-shaped space between the brainstem and the cerebellum. Fluid escapes here to surround the brain and spinal cord. The very thin canal that leads down from it through the medulla is shown with it.",
+   "facts": [
+    {
+     "label": "Position",
+     "value": "The lowest of the four ventricles",
+     "source": "N90"
+    },
+    {
+     "label": "Way out",
+     "value": "Three openings: one on the midline and one at each side",
+     "source": "N41"
+    },
+    {
+     "label": "Shape",
+     "value": "A triangle seen from the side, a diamond when sliced across",
+     "source": "N39"
+    },
+    {
+     "label": "In front of it",
+     "value": "The pons and the upper half of the medulla",
+     "source": "N39"
+    },
+    {
+     "label": "Canal",
+     "value": "Usually under 0.4 mm (1/64 in) wide in six older adults; it tends to close with age",
+     "source": "N100"
+    }
+   ],
+   "sources": [
+    "N39",
+    "N41",
+    "N40",
+    "N90",
+    "N100"
+   ]
+  },
+  "optic-radiation": {
+   "summary": "The last stretch of the pathway for sight, a bundle of fibers from the thalamus to the primary visual cortex at the back of the brain. Its lower fibers loop forward into the temporal lobe before turning back.",
+   "facts": [
+    {
+     "label": "Two halves",
+     "value": "Lower fibers carry the upper half of the view, upper fibers the lower half",
+     "source": "N92"
+    },
+    {
+     "label": "Matures",
+     "value": "Early: its myelin reaches adult levels before age 3",
+     "source": "N91"
+    },
+    {
+     "label": "Meyer loop",
+     "value": "The forward bend, named for an anatomist who described it in 1907",
+     "source": "N91"
+    },
+    {
+     "label": "When damaged",
+     "value": "Harm to the lower part can blank out an upper quarter of the view",
+     "source": "N93"
+    }
+   ],
+   "sources": [
+    "N91",
+    "N21"
+   ]
+  },
+  "frontal-pole": {
+   "summary": "The foremost tip of the frontal lobe, with the small frontomarginal fold beside it. How it works is still poorly understood, but it seems to help steer behavior toward a goal.",
+   "facts": [
+    {
+     "label": "In people",
+     "value": "It is far larger than in other primates, and its outer part seems to be ours alone",
+     "source": "N94"
+    },
+    {
+     "label": "When damaged",
+     "value": "Thinking tests can come out normal while real tasks, such as planning a trip, go badly",
+     "source": "N94"
+    },
+    {
+     "label": "Connections",
+     "value": "Its top links with areas for goals and plans, its underside with value and emotion",
+     "source": "N95"
+    },
+    {
+     "label": "Inner part",
+     "value": "Linked with areas that track how actions turn out",
+     "source": "N95"
+    }
+   ],
+   "sources": [
+    "N94",
+    "N95",
+    "N4"
+   ]
+  },
+  "hippocampus": {
+   "summary": "A curled sheet of cortex on the inner side of the temporal lobe that helps turn short-term memories into lasting ones. Damage to this area on both sides can leave a person unable to form new memories.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 5 cm (2 in)",
+     "source": "N75"
+    },
+    {
+     "label": "Parts",
+     "value": "A wide head next to the amygdala, then a body, then a tail",
+     "source": "N75"
+    },
+    {
+     "label": "Looks like",
+     "value": "A seahorse",
+     "source": "N66"
+    },
+    {
+     "label": "Main way out",
+     "value": "The fornix, a bundle of fibers that wraps around the thalamus",
+     "source": "N75"
+    }
+   ],
+   "sources": [
+    "N75"
+   ]
+  },
+  "red-nucleus": {
+   "summary": "A cluster of nerve cells in the midbrain, tinted red by iron. It links the movement areas of the cortex with the cerebellum, though its exact job in people is unknown.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 0.3 cubic cm on each side, averaged over 168 adults aged 22 to 35",
+     "source": "N7"
+    },
+    {
+     "label": "In other animals",
+     "value": "One part, almost gone in people, is well developed in cats and rats",
+     "source": "N96"
+    },
+    {
+     "label": "In babies",
+     "value": "That same part may still play a role in early grasping",
+     "source": "N96"
+    }
+   ],
+   "sources": [
+    "N77",
+    "N96"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "N1",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 1 (Olfactory)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556051/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Muhammad Helwany, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N2",
+   "title": "StatPearls: Physiology, Olfactory",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542239/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Benjamin Branigan, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N3",
+   "title": "Exploring Olfactory Bulb Volume and Its Shrinkage in Aging and Neurodegeneration: A Systematic Review and Meta-Analysis of Observational Studies (The Indian Journal of Radiology & Imaging, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13290318/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adil Asghar, Ravi Kant Narayan, Rajesh Kumar, Pradosh Kumar Sarangi, Apurba Patra and 2 others; doi 10.1055/s-0045-1811932; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N4",
+   "title": "Toward a Common Terminology for the Gyri and Sulci of the Human Cerebral Cortex (Frontiers in Neuroanatomy, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6252390/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Hans J. ten Donkelaar, Nathalie Tzourio-Mazoyer, Jürgen K. Mai; doi 10.3389/fnana.2018.00093; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N5",
+   "title": "StatPearls: Insular Cortex",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK570606/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Michael W. Kortz, Kevin O. Lillehei; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N6",
+   "title": "StatPearls: Neuroanatomy, Nucleus Caudate",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557407/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Margaret E. Driscoll, Pradeep C. Bollu, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N7",
+   "title": "A high-resolution probabilistic in vivo atlas of human subcortical brain nuclei (Scientific Data, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5903366/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Wolfgang M. Pauli, Amanda N. Nili, J. Michael Tyszka; doi 10.1038/sdata.2018.63; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N8",
+   "title": "StatPearls: Neuroanatomy, Putamen",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542170/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mehrnoosh Ghandili, Sunil Munakomi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N9",
+   "title": "StatPearls: Neuroanatomy, Globus Pallidus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557755/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nismat Javed, Marco Cascella; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N10",
+   "title": "StatPearls: Neuroanatomy, Basal Ganglia",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537141/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Carly B. Young, Vamsi Reddy, James Sonne; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N11",
+   "title": "Multiscale characterization of the human claustrum from histology to MRI (Proceedings of the National Academy of Sciences of the United States of America, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13342998/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Navona Calarco, Skerdi Progri, Sriranga Kashyap, Shuting Xie, Claude Lepage and 4 others; doi 10.1073/pnas.2604111123; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N12",
+   "title": "The functional connectivity of the human claustrum, according to the Human Connectome Project database (PLOS ONE, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11025802/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Lluviana Rodríguez-Vidal, Sarael Alcauter, Fernando A. Barrios; doi 10.1371/journal.pone.0298349; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N13",
+   "title": "Nucleus basalis of Meynert revisited: anatomy, history and differential involvement in Alzheimer’s and Parkinson’s disease (Acta Neuropathologica, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4366544/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Alan King Lun Liu, Raymond Chuen-Chung Chang, Ronald K. B. Pearce, Steve M. Gentleman; doi 10.1007/s00401-015-1392-5; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N14",
+   "title": "Electrical stimulation of the nucleus basalis of meynert: a systematic review of preclinical and clinical data (Scientific Reports, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8175342/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Muhammad Nazmuddin, Ingrid H. C. H. M. Philippens, Teus van Laar; doi 10.1038/s41598-021-91391-0; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N15",
+   "title": "Topographical anatomy of the septum verum and its white matter connections (Scientific Reports, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11300447/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Laszlo Barany, Cintia Meszaros, Alan Alpar, Oliver Ganslandt, Nirjhar Hore and 3 others; doi 10.1038/s41598-024-68464-x; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N16",
+   "title": "StatPearls: Neuroanatomy, Amygdala",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537102/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Qais AbuHasan, Vamsi Reddy, Waquar Siddiqui; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N17",
+   "title": "An individualized tractography pipeline for the nucleus basalis of Meynert lateral tract (Imaging Neuroscience, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12148219/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Rachel A. Crockett, Kevin B. Wilkins, Michael M. Zeineh, Jennifer A. McNab, Jaimie M. Henderson and 2 others; doi 10.1162/imag_a_00067; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N18",
+   "title": "SEER Training Modules: The Central Nervous System",
+   "url": "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html",
+   "licence": "Text free of copyright; the National Cancer Institute asks for credit (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N19",
+   "title": "StatPearls: Neuroanatomy, Thalamus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542184/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tyler J. Torrico, Sunil Munakomi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N20",
+   "title": "StatPearls: Neuroanatomy, Thalamic Nuclei",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK549908/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nicholas Sheridan, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N21",
+   "title": "StatPearls: Neuroanatomy, Nucleus Lateral Geniculate",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK541137/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Benjamin P. Covington, Yasir Al Khalili; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N22",
+   "title": "StatPearls: Physiology, Pineal Gland",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK525955/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sadia Ilahi, Nitya Beriwal, Tahir B. Ilahi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N23",
+   "title": "Significant heterogeneity in structural asymmetry of the habenula in the human brain: A systematic review and meta-analysis (Human Brain Mapping, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10258539/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Yilamujiang Abuduaini, Yi Pu, Paul M. Thompson, Xiang‐Zhen Kong; doi 10.1002/hbm.26337; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N24",
+   "title": "StatPearls: Neuroanatomy, Subthalamic Nucleus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559002/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hayden Basinger, Joe Joseph; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N25",
+   "title": "Direct visualization and characterization of the human zona incerta and surrounding structures (Human Brain Mapping, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7555067/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Jonathan C. Lau, Yiming Xiao, Roy A. M. Haast, Greydon Gilmore, Kâmil Uludağ and 5 others; doi 10.1002/hbm.25137; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N26",
+   "title": "StatPearls: Hemiballismus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559127/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Franklyn Rocha Cabrero, Orlando De Jesus; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N27",
+   "title": "StatPearls: Physiology, Hypothalamus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535380/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Zainab Shahid, Edinen Asuka, Gurdeep Singh; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N28",
+   "title": "StatPearls: Neuroanatomy, Hypothalamus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK525993/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Matthew H. Bear, Vamsi Reddy, Pradeep C. Bollu; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N29",
+   "title": "StatPearls: Neuroanatomy, Mammillary Bodies",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537192/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Diana C. Peterson, Adekunle E. Omole, Debra A. Mayes; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N30",
+   "title": "StatPearls: Neuroanatomy, Cerebral Hemisphere",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK549789/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Toai Bui, Joe M. Das; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N31",
+   "title": "StatPearls: White Matter Lesions",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK562167/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Roopa Sharma, Sandeep Sekhon, Forshing Lui, Marco Cascella; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N32",
+   "title": "StatPearls: Neuroanatomy, Internal Capsule",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542181/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Marc Christopher Emos, Mahammed Z. Khan Suheb, Sanjeev Agarwal; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N33",
+   "title": "Interhemispheric Connections between the Primary Visual Cortical Areas via the Anterior Commissure in Human Callosal Agenesis (Frontiers in Systems Neuroscience, 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5183601/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Nathalie van Meer, Anne C. Houtman, Peter Van Schuerbeek, Tim Vanderhasselt, Chantal Milleret, Marcel P. ten Tusscher; doi 10.3389/fnsys.2016.00101; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N34",
+   "title": "Microstructural analysis does not support altered interhemispheric wiring of the human anterior commissure in corpus callosum dysgenesis (NeuroImage: Clinical, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11585734/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Timothy J. Edwards, Ryan J. Dean, Gail A. Robinson, Jacquelyn Knight, Simone A. Mandelstam, Linda J. Richards; doi 10.1016/j.nicl.2024.103692; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N35",
+   "title": "StatPearls: Neuroanatomy, Corpus Callosum",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK448209/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Andrea Goldstein, Benjamin P. Covington, Navid Mahabadi, Fassil B. Mesfin; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N36",
+   "title": "Anatomy and function of the fornix in the context of its potential as a therapeutic target (Journal of Neurology, Neurosurgery, and Psychiatry, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7231447/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Suhan Senova, Anton Fomenko, Elise Gondard, Andres M Lozano; doi 10.1136/jnnp-2019-322375; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N37",
+   "title": "StatPearls: Neuroanatomy, Optic Chiasm",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542287/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ashley C. Ireland, Iverson B. Carter; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N38",
+   "title": "StatPearls: Neuroanatomy, Optic Tract",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK549840/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Divy Mehra, Majid Moshirfar; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N39",
+   "title": "StatPearls: Neuroanatomy, Ventricular System",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532932/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Saraswati Satyanarayan Shenoy, Forshing Lui; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N40",
+   "title": "StatPearls: Neuroanatomy, Cerebrospinal Fluid",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470578/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Konstantinos Margetis, Luke J. Weisbrod, Marjorie V. Launico; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N41",
+   "title": "StatPearls: Neuroanatomy, Choroid Plexus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538156/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kinaan Javed, Vamsi Reddy, Forshing Lui; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N42",
+   "title": "StatPearls: Neuroanatomy, Cerebellar Dysfunction",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545251/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Joe M. Das, Khalid Alsayouri; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N43",
+   "title": "StatPearls: Neuroanatomy, Cerebellum",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538167/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sopiko Jimsheleishvili, Marine Dididze; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N44",
+   "title": "StatPearls: Neuroanatomy, Dentate Nucleus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554381/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Anthony S. de Leon, Joe M. Das; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N45",
+   "title": "StatPearls: Neuroanatomy, Nucleus Fastigial",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547738/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Megan Yu, Shu-Min Wang; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N46",
+   "title": "StatPearls: Neuroanatomy, Precentral Gyrus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544218/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Linnea Banker, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N47",
+   "title": "StatPearls: Neuroanatomy, Frontal Cortex",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554483/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Rami M. El-Baba, Mark P. Schury; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N48",
+   "title": "StatPearls: Neuroanatomy, Broca Area",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526096/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Taylor J. Stinnett, Vamsi Reddy, Matthew K. Zabel; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N49",
+   "title": "Abnormal Gyrus Rectus Asymmetry in Alzheimer’s Disease: An MRI-Based Parcellation Method (Brain Sciences, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12110486/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Ömür Karaca, Ahmet Arman Kibar, Burcu Aslantekin, Nermin Tepe; doi 10.3390/brainsci15050452; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N50",
+   "title": "StatPearls: Neuroanatomy, Prefrontal Association Cortex",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545214/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Busha Hika, Yasir Al Khalili; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N51",
+   "title": "The orbitofrontal cortex: reward, emotion and depression (Brain Communications, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7749795/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Edmund T Rolls, Wei Cheng, Jianfeng Feng; doi 10.1093/braincomms/fcaa196; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N52",
+   "title": "StatPearls: Neuroanatomy, Prefrontal Cortex",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499919/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "William R. Hathaway, Bruce W. Newton; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N53",
+   "title": "Morphology and Morphometry of Human Paracentral Lobule: An Anatomical Study with its Application in Neurosurgery (Asian Journal of Neurosurgery, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8244697/",
+   "licence": "CC BY-NC-SA 4.0; used for facts only, no text copied",
+   "credit": "Apurba Patra, Harsimarjit Kaur, Priti Chaudhary, Adil Asghar, Anjali Singal; doi 10.4103/ajns.AJNS_505_20; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N54",
+   "title": "StatPearls: Neuroanatomy, Postcentral Gyrus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK549825/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Joseph DiGuiseppi, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N55",
+   "title": "StatPearls: Neuroanatomy, Somatosensory Cortex",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK555915/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Harsha Raju, Prasanna Tadi; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N56",
+   "title": "StatPearls: Physiology, Cerebral Cortex Functions",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538496/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Khalid H. Jawabri, Sandeep Sharma; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N57",
+   "title": "The Role of the Caudal Superior Parietal Lobule in Updating Hand Location in Peripheral Vision: Further Evidence from Optic Ataxia (PLoS ONE, 2012)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3465337/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Joshua A. Granek, Laure Pisella, Annabelle Blangero, Yves Rossetti, Lauren E. Sergio; doi 10.1371/journal.pone.0046619; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N58",
+   "title": "The Angular Gyrus (The Neuroscientist, 2013)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4107834/",
+   "licence": "CC BY 3.0; used for facts only, no text copied",
+   "credit": "Mohamed L. Seghier; doi 10.1177/1073858412440596; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N59",
+   "title": "Representation of internal speech by single neurons in human supramarginal gyrus (Nature Human Behaviour, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11199147/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Sarah K. Wandelt, David A. Bjånes, Kelsie Pejsa, Brian Lee, Charles Liu, Richard A. Andersen; doi 10.1038/s41562-024-01867-y; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N60",
+   "title": "StatPearls: Gerstmann Syndrome",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519528/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ibrahim Altabakhi, Chichun E. Sun; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N61",
+   "title": "The hierarchical organization of the precuneus captured by functional gradients (Brain Structure & Function, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10335959/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Ping Jiang, Shunshun Cui, Shanwen Yao, Huanhuan Cai, Jiajia Zhu, Yongqiang Yu; doi 10.1007/s00429-023-02672-5; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N62",
+   "title": "StatPearls: Neuroanatomy, Wernicke Area",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK533001/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kinaan Javed, Vamsi Reddy, Joe M. Das, Michael Wroten; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N63",
+   "title": "StatPearls: Neuroanatomy, Occipital Lobe",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544320/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Amna Rehman, Yasir Al Khalili; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N64",
+   "title": "Regions in the human inferior temporal gyrus are engaged in numerosity processing across visual stimulus categories (Cerebral Cortex, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13327103/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Vicente Alejandro Aguilera González, Gizem Cetin, Stephanie Zika, Antonia Schulz, Max Pirsch and 2 others; doi 10.1093/cercor/bhag065; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N65",
+   "title": "Anatomy and white matter connections of the fusiform gyrus (Scientific Reports, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7417738/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Ali H. Palejwala, Kyle P. O’Connor, Camille K. Milton, Chris Anderson, Panayiotis Pelargos and 5 others; doi 10.1038/s41598-020-70410-6; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N66",
+   "title": "StatPearls: Neuroanatomy, Temporal Lobe",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519512/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Anand Patel, Grace Marie Nicole R. Biso, James B. Fowler; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N67",
+   "title": "StatPearls: Prosopagnosia",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559324/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Franklyn Rocha Cabrero, Orlando De Jesus; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N68",
+   "title": "StatPearls: Neuroanatomy, Cortical Primary Auditory Area (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554521/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sarah A. Mangold, Joe M. Das; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N69",
+   "title": "The Human Parahippocampal Region: I. Temporal Pole Cytoarchitectonic and MRI Correlation (Cerebral Cortex, 2010)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2923216/",
+   "licence": "CC BY-NC 2.5; used for facts only, no text copied",
+   "credit": "X. Blaizot, F. Mansilla, A. M. Insausti, J. M. Constans, A. Salinas-Alamán and 3 others; doi 10.1093/cercor/bhp289; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N70",
+   "title": "A familiar face and person processing area in the human temporal pole (Proceedings of the National Academy of Sciences of the United States of America, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11252731/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ben Deen, Gazi Husain, Winrich A. Freiwald; doi 10.1073/pnas.2321346121; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N71",
+   "title": "StatPearls: Homonymous Hemianopsia",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK558929/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adam Wolberg, Koushik Tripathy, Nidhi Kapoor; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N72",
+   "title": "Gray Matter Volume of the Lingual Gyrus Mediates the Relationship between Inhibition Function and Divergent Thinking (Frontiers in Psychology, 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5047031/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Lijie Zhang, Lei Qiao, Qunlin Chen, Wenjing Yang, Mengsi Xu and 3 others; doi 10.3389/fpsyg.2016.01532; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N73",
+   "title": "Inferior Occipital Gyrus Is Organized along Common Gradients of Spatial and Face-Part Selectivity (The Journal of Neuroscience, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8221599/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Benjamin de Haas, Martin I. Sereno, D. Samuel Schwarzkopf; doi 10.1523/JNEUROSCI.2415-20.2021; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N74",
+   "title": "StatPearls: Neuroanatomy, Cingulate Cortex",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537077/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Fareed R. Jumah, Rimal H. Dossani; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N75",
+   "title": "StatPearls: Neuroanatomy, Hippocampus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482171/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Leslie A. Fogwe, Vamsi Reddy, Fassil B. Mesfin; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N76",
+   "title": "Role of the parahippocampal cortex in memory for the configuration but not the identity of objects: converging evidence from patients with selective thermal lesions and fMRI (Frontiers in Human Neuroscience, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4522562/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Véronique D. Bohbot, John J. B. Allen, Alain Dagher, Serge O. Dumoulin, Alan C. Evans and 4 others; doi 10.3389/fnhum.2015.00431; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N77",
+   "title": "StatPearls: Neuroanatomy, Mesencephalon Midbrain",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551509/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Francheska Caminero, Marco Cascella; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N78",
+   "title": "StatPearls: Neuroanatomy, Pupillary Light Reflexes and Pathway",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK553169/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Umut Akova, Hannah Yoo, Marjorie V. Launico; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N79",
+   "title": "StatPearls: Neuroanatomy, Substantia Nigra",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK536995/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "James Sonne, Vamsi Reddy, Morris R. Beato; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N80",
+   "title": "StatPearls: Neuroanatomy, Inferior Colliculus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554468/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Margaret E. Driscoll, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N81",
+   "title": "StatPearls: Neuroanatomy, Brainstem",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544297/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hayden Basinger, Jeffery P. Hogg; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N82",
+   "title": "StatPearls: Neuroanatomy, Superior Colliculus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544224/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ryan D. Zubricky, Joe M. Das; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N83",
+   "title": "StatPearls: Neuroanatomy, Corticospinal Cord Tract",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535423/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sunil Munakomi, Vamsi Reddy, Bruno Bordoni; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N84",
+   "title": "StatPearls: Neuroanatomy, Cerebral Aqueduct (Sylvian)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK540988/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jessica M. Rubino, Jeffery P. Hogg; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N85",
+   "title": "StatPearls: Neuroanatomy, Pons",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560589/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Masum Rahman, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N86",
+   "title": "StatPearls: Neuroanatomy, Medulla Oblongata",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551589/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Radostina Iordanova, Anil Kumar Reddy Reddivari; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N87",
+   "title": "StatPearls: Neuroanatomy, Central Nervous System (CNS) (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK442010/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Parker E. Ludwig, Vamsi Reddy, Matthew A. Varacallo; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N88",
+   "title": "StatPearls: Neuroanatomy, Pyramidal Tract",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545314/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Qais AbuHasan, Sunil Munakomi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N89",
+   "title": "StatPearls: Neuroanatomy, Superior and Inferior Olivary Nucleus (Superior and Inferior Olivary Complex)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542242/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Manika S. Paul, Joe M. Das; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N90",
+   "title": "StatPearls: Neuroanatomy, Fourth Ventricle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546577/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Zachary K. Roesch, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N91",
+   "title": "Optic radiation structure and anatomy in the normally developing brain determined using diffusion MRI and tractography (Brain Structure & Function, 2013)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4286633/",
+   "licence": "CC BY 2.0; used for facts only, no text copied",
+   "credit": "Michael Dayan, Monica Munoz, Sebastian Jentschke, Martin J. Chadwick, Janine M. Cooper and 3 others; doi 10.1007/s00429-013-0655-y; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N92",
+   "title": "StatPearls: Neuroanatomy, Visual Pathway",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK553189/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mohit Gupta, Ashley C. Ireland, Adekunle E. Omole, Bruno Bordoni; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N93",
+   "title": "StatPearls: Neuroanatomy, Cerebral Cortex",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537247/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kinaan Javed, Vamsi Reddy, Forshing Lui; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N94",
+   "title": "Complex functions of human lateral frontopolar cortex (Brain, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12588682/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Bolton K H Chau, Chun-Kit Law, Jocelyn Y L To, David H K Shum, Rogier B Mars; doi 10.1093/brain/awaf289; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N95",
+   "title": "Organization of the Human Frontal Pole Revealed by Large-Scale DTI-Based Connectivity: Implications for Control of Behavior (PLoS ONE, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422440/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Joseph M. Orr, Harry R. Smolker, Marie T. Banich; doi 10.1371/journal.pone.0124797; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N96",
+   "title": "StatPearls: Neuroanatomy, Red Nucleus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551628/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jason Vadhan, Joe M. Das; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N97",
+   "title": "Principles of Glomerular Organization in the Human Olfactory Bulb: Implications for Odor Processing (PLoS ONE, 2008)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2440537/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Alison Maresh, Diego Rodriguez Gil, Mary C. Whitman, Charles A. Greer; doi 10.1371/journal.pone.0002640; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N98",
+   "title": "Descriptive anatomy of Heschl's gyri in 430 healthy volunteers, including 198 left-handers (Brain Structure & Function, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4341020/",
+   "licence": "CC BY 2.0; used for facts only, no text copied",
+   "credit": "D. Marie, G. Jobard, F. Crivello, G. Perchey, L. Petit and 5 others; doi 10.1007/s00429-013-0680-x; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N99",
+   "title": "Hot and cold executive functions in the brain: A prefrontal-cingular network (Brain and Neuroscience Advances, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8076773/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Mohammad Ali Salehinejad, Elham Ghanavati, Md Harun Ar Rashid, Michael A. Nitsche; doi 10.1177/23982128211007769; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N100",
+   "title": "Upper end of the central canal of the human spinal cord: Quantitative anatomical study and 3D modeling (Clinical Anatomy, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11652813/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Etienne Lefevre, Megane Le Quang, Guillaume Chotard, Steven Knafo, Pierre Mengelle and 5 others; doi 10.1002/ca.24196; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N101",
+   "title": "Standardized methodology for assessing the presence, variants and area of the interthalamic adhesion using anatomical MRI (SNAP-IA): multicentric validation on 565 healthy individuals and multiple neurological disorders (Brain Structure & Function, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13009120/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Julie P. Vidal, Gonzalo Forno, Michael Hornberger, Meritxell Bach Cuadra, Lola Danet and 4 others; doi 10.1007/s00429-026-03097-6; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "N102",
+   "title": "Paracingulate Sulcus Asymmetry in the Human Brain: Effects of Sex, Handedness, and Race (Scientific Reports, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5307317/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Xuehu Wei, Yan Yin, Menglin Rong, Jinfeng Zhang, Lijie Wang and 5 others; doi 10.1038/srep42033; read through NCBI E-utilities",
+   "accessed": "2026-12-23"
+  }
+ ]
+}

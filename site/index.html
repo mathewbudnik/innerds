@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#121214" />
+    <!-- An address that says what to show, from the time when the atlas opened with the body, goes there. -->
+    <script>
+      {
+        const asked = new URLSearchParams(`${location.search}&${location.hash.slice(1)}`);
+        const words = 'on off part hide only group apart quiz sport lens option system explode sheet in'.split(' ');
+        if (words.some((word) => asked.has(word))) location.replace(`body/?${[...asked].map(([word, value]) => (value ? `${word}=${encodeURIComponent(value)}` : word)).join('&')}`);
+      }
+    </script>
+    <!-- head: written by tools/build_pages.mjs -->
+    <title>Innerds: the human body in 3D</title>
+    <meta name="description" content="Turn a whole human body in 3D, tap any part to read what it is, and test yourself. Free, no account." />
+    <link rel="canonical" href="https://innerds.pages.dev/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Innerds" />
+    <meta property="og:title" content="Innerds: the human body in 3D" />
+    <meta property="og:description" content="Turn a whole human body in 3D, tap any part to read what it is, and test yourself. Free, no account." />
+    <meta property="og:url" content="https://innerds.pages.dev/" />
+    <meta property="og:image" content="https://innerds.pages.dev/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The upper half of a human body: muscles on one side, what they cover on the other." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+    <link rel="icon" href="icons/icon-32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+    <link rel="manifest" href="app.webmanifest" />
+    <script type="module" src="kit/offline.js"></script>
+    <!-- /head -->
+    <link rel="preload" href="vendor/fonts/chivo/chivo-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="kit/explorer.css" />
+    <link rel="stylesheet" href="kit/home.css" />
+    <script type="importmap">
+      { "imports": { "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/" } }
+    </script>
+    <script type="module" src="kit/home.js"></script>
+  </head>
+  <body>
+    <p class="hm-word" data-name>Innerds</p>
+    <div id="app" class="ex" data-home></div>
+    <main class="hm">
+      <div class="hm-first">
+        <header class="hm-head">
+          <nav aria-label="The atlas"><a href="about/">About</a><a href="about/#report">Report an error</a></nav>
+        </header>
+        <div class="hm-stage"><img src="body/cutout.webp" alt="The upper half of a human body from the front: muscles on one side, what they cover on the other." width="1200" height="900" fetchpriority="high" /></div>
+        <section class="hm-intro">
+          <h1>Get to know your insides.</h1>
+          <p>Turn a whole human body in 3D, take it apart, tap any part to read about it. Free, and every fact names its source. Not yet reviewed by an anatomist.</p>
+          <a class="hm-go" href="body/" data-explore>Explore the body</a>
+          <a class="hm-row" href="body/?quiz=start">Quiz<span>Pick the parts, get tested</span></a>
+          <a class="hm-row" href="body/?sport">Sports<span>What gets hurt, and how</span></a>
+          <a class="hm-row hm-more" href="#organs">Organs up close<span>16</span></a>
+        </section>
+      </div>
+      <nav class="hm-organs" id="organs" aria-label="Organs up close">
+        <ul>
+          <li><a href="brain/" data-lights="brain">Brain</a></li>
+          <li><a href="eye/" data-lights="eye">Eye</a></li>
+          <li><a href="ear/" data-lights="ears">Ear</a></li>
+          <li class="hm-group"><a href="heart/" data-lights="heart">Heart</a></li>
+          <li><a href="lungs/" data-lights="lungs">Lungs</a></li>
+          <li class="hm-group"><a href="liver/" data-lights="liver">Liver</a></li>
+          <li><a href="stomach/" data-lights="stomach">Stomach</a></li>
+          <li><a href="pancreas/" data-lights="pancreas">Pancreas</a></li>
+          <li><a href="kidney/" data-lights="kidney">Kidney</a></li>
+          <li class="hm-group"><a href="female-pelvis/" data-lights="pelvis">Female pelvis</a></li>
+          <li><a href="female/" data-lights="pelvis">Female reproductive organs</a></li>
+          <li><a href="male/" data-lights="pelvis">Male reproductive organs</a></li>
+          <li class="hm-group"><a href="skin/" data-lights="skin">Skin</a></li>
+          <li><a href="muscle/" data-lights="biceps-brachii">Muscle</a></li>
+          <li><a href="knee/" data-lights="patella menisci anterior-cruciate-ligament posterior-cruciate-ligament tibial-collateral-ligament fibular-collateral-ligament patellar-ligament">Knee</a></li>
+          <li><a href="lymph-node/" data-lights="lymph-nodes">Lymph node</a></li>
+        </ul>
+      </nav>
+    </main>
+  </body>
+</html>

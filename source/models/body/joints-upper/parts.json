@@ -1,0 +1,765 @@
+[
+ {
+  "id": "nuchal-ligament",
+  "name": "Nuchal ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This sheet is not in the source body, so it was modeled to fit its skull and cervical vertebrae after published descriptions, and its thickness is an estimate.",
+  "facts": [],
+  "sources": [
+   "gray287",
+   "mercer2003",
+   "johnson2000"
+  ]
+ },
+ {
+  "id": "anterior-longitudinal-ligament",
+  "name": "Anterior longitudinal ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This band is not in the source body, so it was modeled along its spine with published widths and thicknesses, and in the lower neck it is kept thin because the pharynx leaves little room there.",
+  "facts": [],
+  "sources": [
+   "gray287",
+   "panjabi1991",
+   "thoracic2025",
+   "all1998",
+   "sacral2017",
+   "sacral2016",
+   "craniocervical2026"
+  ]
+ },
+ {
+  "id": "supraspinous-ligament",
+  "name": "Supraspinous ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This band is not in the source body, so it was modeled along the tips of its spinous processes with published widths and thicknesses, and where it ends in the lower back is approximate.",
+  "facts": [],
+  "sources": [
+   "gray287",
+   "thoracic2025",
+   "interspinous2021",
+   "johnson2002"
+  ]
+ },
+ {
+  "id": "posterior-longitudinal-ligament",
+  "name": "Posterior longitudinal ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This band is not in the source body, so it was laid on the front wall of its spinal canal with published widths, and it ends at the upper edge of the sacrum because the source body’s canal is closed below.",
+  "facts": [],
+  "sources": [
+   "gray287",
+   "pllneck1994",
+   "thoracic2025",
+   "plllumbar2018",
+   "plllumbar2018b"
+  ]
+ },
+ {
+  "id": "ligamenta-flava",
+  "name": "Ligamenta flava",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "These ligaments are not in the source body, so they were fitted between the arches of its vertebrae with published heights and thicknesses, a pair at each level drawn as one piece with a groove in the middle.",
+  "facts": [],
+  "sources": [
+   "gray287",
+   "flavaneck2017",
+   "flavaneck2025",
+   "flavaneck2021",
+   "thoracic2025",
+   "flavalumbar2008"
+  ]
+ },
+ {
+  "id": "transverse-ligament-of-atlas",
+  "name": "Transverse ligament of the atlas",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was fitted between its atlas and its dens with published length, height and thickness, and the small bands that run up and down from its middle are not shown.",
+  "facts": [],
+  "sources": [
+   "gray293",
+   "tla2013",
+   "tla1998",
+   "alar2007"
+  ]
+ },
+ {
+  "id": "left-alar-ligament",
+  "name": "Left alar ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This cord is not in the source body, so it was fitted between its dens and its skull with published length and thickness.",
+  "facts": [],
+  "sources": [
+   "gray293",
+   "alar1987",
+   "alar2013",
+   "alar2007"
+  ]
+ },
+ {
+  "id": "right-alar-ligament",
+  "name": "Right alar ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This cord is not in the source body, so it was fitted between its dens and its skull with published length and thickness.",
+  "facts": [],
+  "sources": [
+   "gray293",
+   "alar1987",
+   "alar2013",
+   "alar2007"
+  ]
+ },
+ {
+  "id": "left-coracoclavicular-ligament",
+  "name": "Left coracoclavicular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so its two parts were modeled between its bones with published sizes.",
+  "facts": [],
+  "sources": [
+   "gray315",
+   "clavicle2022",
+   "rios2007"
+  ]
+ },
+ {
+  "id": "left-coracoacromial-ligament",
+  "name": "Left coracoacromial ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was modeled between two points of its scapula with published sizes.",
+  "facts": [],
+  "sources": [
+   "gray315",
+   "coracoacromial2019",
+   "coracoacromial2009"
+  ]
+ },
+ {
+  "id": "left-coracohumeral-ligament",
+  "name": "Left coracohumeral ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was modeled between its bones with a published cross-section, as one broad band over the capsule.",
+  "facts": [],
+  "sources": [
+   "gray315",
+   "coracohumeral2020",
+   "coracohumeral2025"
+  ]
+ },
+ {
+  "id": "left-acromioclavicular-ligament",
+  "name": "Left acromioclavicular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was wrapped around the joint between its bones with published sizes, as one sleeve for all its sides.",
+  "facts": [],
+  "sources": [
+   "gray315",
+   "clavicle2022"
+  ]
+ },
+ {
+  "id": "left-glenohumeral-capsule",
+  "name": "Capsule of the left shoulder joint",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This capsule is not in the source body, so it was modeled between its bones with published thicknesses; it is smoother and tighter than the loose, folded one of a living shoulder, and the nerve that passes below it was lowered to make room.",
+  "facts": [],
+  "sources": [
+   "gray315",
+   "momma2018",
+   "capsule2023",
+   "capsule2021",
+   "capsule2018",
+   "gray445",
+   "axillary2004"
+  ]
+ },
+ {
+  "id": "left-glenoid-labrum",
+  "name": "Left glenoid labrum",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "This rim is not in the source body, so it was fitted onto the edge of its shoulder socket, highest at the top, after Gray’s description and measurements on scans.",
+  "facts": [],
+  "sources": [
+   "gray319",
+   "labrum2026",
+   "labrum2020",
+   "labrum2009"
+  ]
+ },
+ {
+  "id": "left-subacromial-bursa",
+  "name": "Left subacromial bursa",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "This bursa is not in the source body, so it was fitted into the narrow gap above its supraspinatus with published limits, drawn thin and nearly empty, and it presses a little into the deltoid where the source leaves no gap.",
+  "facts": [],
+  "sources": [
+   "gray319",
+   "bursa2022",
+   "bursa1998",
+   "bursa2017"
+  ]
+ },
+ {
+  "id": "right-coracoclavicular-ligament",
+  "name": "Right coracoclavicular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so its two parts were modeled between its bones with published sizes.",
+  "facts": [],
+  "sources": [
+   "gray315",
+   "clavicle2022",
+   "rios2007"
+  ]
+ },
+ {
+  "id": "right-coracoacromial-ligament",
+  "name": "Right coracoacromial ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was modeled between two points of its scapula with published sizes.",
+  "facts": [],
+  "sources": [
+   "gray315",
+   "coracoacromial2019",
+   "coracoacromial2009"
+  ]
+ },
+ {
+  "id": "right-coracohumeral-ligament",
+  "name": "Right coracohumeral ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was modeled between its bones with a published cross-section, as one broad band over the capsule.",
+  "facts": [],
+  "sources": [
+   "gray315",
+   "coracohumeral2020",
+   "coracohumeral2025"
+  ]
+ },
+ {
+  "id": "right-acromioclavicular-ligament",
+  "name": "Right acromioclavicular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was wrapped around the joint between its bones with published sizes, as one sleeve for all its sides.",
+  "facts": [],
+  "sources": [
+   "gray315",
+   "clavicle2022"
+  ]
+ },
+ {
+  "id": "right-glenohumeral-capsule",
+  "name": "Capsule of the right shoulder joint",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This capsule is not in the source body, so it was modeled between its bones with published thicknesses; it is smoother and tighter than the loose, folded one of a living shoulder, and the nerve that passes below it was lowered to make room.",
+  "facts": [],
+  "sources": [
+   "gray315",
+   "momma2018",
+   "capsule2023",
+   "capsule2021",
+   "capsule2018",
+   "gray445",
+   "axillary2004"
+  ]
+ },
+ {
+  "id": "right-glenoid-labrum",
+  "name": "Right glenoid labrum",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "This rim is not in the source body, so it was fitted onto the edge of its shoulder socket, highest at the top, after Gray’s description and measurements on scans.",
+  "facts": [],
+  "sources": [
+   "gray319",
+   "labrum2026",
+   "labrum2020",
+   "labrum2009"
+  ]
+ },
+ {
+  "id": "right-subacromial-bursa",
+  "name": "Right subacromial bursa",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "This bursa is not in the source body, so it was fitted into the narrow gap above its supraspinatus with published limits, drawn thin and nearly empty, and it presses a little into the deltoid where the source leaves no gap.",
+  "facts": [],
+  "sources": [
+   "gray319",
+   "bursa2022",
+   "bursa1998",
+   "bursa2017"
+  ]
+ },
+ {
+  "id": "left-ulnar-collateral-ligament",
+  "name": "Left ulnar collateral ligament of the elbow",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was modeled between its bones with published sizes; the thin joint capsule it merges with in life is not shown.",
+  "facts": [],
+  "sources": [
+   "gray322",
+   "camp2018",
+   "ucl2018",
+   "ucl2005",
+   "morrey1985"
+  ]
+ },
+ {
+  "id": "left-radial-collateral-ligament",
+  "name": "Left radial collateral ligament of the elbow",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was modeled between its bones with published sizes, together with the band behind it that runs on to the ulna; the thin joint capsule it merges with in life is not shown.",
+  "facts": [],
+  "sources": [
+   "gray322",
+   "morrey1985",
+   "rcl2014",
+   "lucl2019",
+   "lucl2017",
+   "lucl2013",
+   "lucl2014"
+  ]
+ },
+ {
+  "id": "left-annular-ligament",
+  "name": "Annular ligament of the left radius",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was modeled around the head of its radius with published height; the thin joint capsule it merges with in life is not shown.",
+  "facts": [],
+  "sources": [
+   "gray322",
+   "annular2018",
+   "morrey1985"
+  ]
+ },
+ {
+  "id": "right-ulnar-collateral-ligament",
+  "name": "Right ulnar collateral ligament of the elbow",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was modeled between its bones with published sizes; the thin joint capsule it merges with in life is not shown.",
+  "facts": [],
+  "sources": [
+   "gray322",
+   "camp2018",
+   "ucl2018",
+   "ucl2005",
+   "morrey1985"
+  ]
+ },
+ {
+  "id": "right-radial-collateral-ligament",
+  "name": "Right radial collateral ligament of the elbow",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was modeled between its bones with published sizes, together with the band behind it that runs on to the ulna; the thin joint capsule it merges with in life is not shown.",
+  "facts": [],
+  "sources": [
+   "gray322",
+   "morrey1985",
+   "rcl2014",
+   "lucl2019",
+   "lucl2017",
+   "lucl2013",
+   "lucl2014"
+  ]
+ },
+ {
+  "id": "right-annular-ligament",
+  "name": "Annular ligament of the right radius",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was modeled around the head of its radius with published height; the thin joint capsule it merges with in life is not shown.",
+  "facts": [],
+  "sources": [
+   "gray322",
+   "annular2018",
+   "morrey1985"
+  ]
+ },
+ {
+  "id": "left-wrist-disc",
+  "name": "Disc of the left wrist",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "This disc is not in the source body, so it was modeled to fit the gap between the bones of the forearm and the wrist, and the small ligaments around it are not shown.",
+  "facts": [],
+  "sources": [
+   "gray322",
+   "tfcc2025",
+   "tfcc2025b"
+  ]
+ },
+ {
+  "id": "right-wrist-disc",
+  "name": "Disc of the right wrist",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "This disc is not in the source body, so it was modeled to fit the gap between the bones of the forearm and the wrist, and the small ligaments around it are not shown.",
+  "facts": [],
+  "sources": [
+   "gray322",
+   "tfcc2025",
+   "tfcc2025b"
+  ]
+ },
+ {
+  "id": "left-extensor-retinaculum",
+  "name": "Left wrist band at the back (extensor retinaculum)",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This band is not in the source body, so it was modeled over the tendons at the back of its wrist, and the partitions that divide it into six tunnels are not shown.",
+  "facts": [],
+  "sources": [
+   "gray458",
+   "retinaculum2026",
+   "retinaculum2013",
+   "septa2006",
+   "retinaculum2022",
+   "retinaculum2024",
+   "retinaculum2008",
+   "retinaculum2025",
+   "ecu2010"
+  ]
+ },
+ {
+  "id": "right-extensor-retinaculum",
+  "name": "Right wrist band at the back (extensor retinaculum)",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This band is not in the source body, so it was modeled over the tendons at the back of its wrist, and the partitions that divide it into six tunnels are not shown.",
+  "facts": [],
+  "sources": [
+   "gray458",
+   "retinaculum2026",
+   "retinaculum2013",
+   "septa2006",
+   "retinaculum2022",
+   "retinaculum2024",
+   "retinaculum2008",
+   "retinaculum2025",
+   "ecu2010"
+  ]
+ },
+ {
+  "id": "left-hand-sesamoids",
+  "name": "Sesamoid bones of the left thumb",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "bone",
+  "status": "schematic",
+  "note": "These two small bones are not in the source body, so they were added with published sizes in the ends of the two muscles that hold them, and their exact places along those tendons are approximate.",
+  "facts": [],
+  "sources": [
+   "gray458",
+   "sesamoid2025",
+   "thumb2026",
+   "thumb2023"
+  ]
+ },
+ {
+  "id": "right-hand-sesamoids",
+  "name": "Sesamoid bones of the right thumb",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "bone",
+  "status": "schematic",
+  "note": "These two small bones are not in the source body, so they were added with published sizes in the ends of the two muscles that hold them, and their exact places along those tendons are approximate.",
+  "facts": [],
+  "sources": [
+   "gray458",
+   "sesamoid2025",
+   "thumb2026",
+   "thumb2023"
+  ]
+ },
+ {
+  "id": "left-jaw-disc",
+  "name": "Disc of the left jaw joint",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "This disc is not in the source body, so it was shaped to fit between its jaw and skull, and the head of the jaw, which touched the skull there, was reshaped by a few millimeters to make room for it.",
+  "facts": [],
+  "sources": [
+   "gray298",
+   "jaw2022",
+   "jaw2023",
+   "jaw1996",
+   "jaw2019",
+   "jawspace2015"
+  ]
+ },
+ {
+  "id": "left-temporomandibular-ligament",
+  "name": "Left lateral temporomandibular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was fitted between its zygomatic arch and its mandible where Gray places its ends; its width and thickness are estimates.",
+  "facts": [],
+  "sources": [
+   "gray297",
+   "tmj2022",
+   "jawbands2011"
+  ]
+ },
+ {
+  "id": "left-sphenomandibular-ligament",
+  "name": "Left sphenomandibular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was fitted between its skull and its mandible where Gray places its ends; its width and thickness are estimates, and part of it runs through a muscle that it lies beside in life.",
+  "facts": [],
+  "sources": [
+   "gray297",
+   "spheno2007",
+   "spheno2010",
+   "spheno2017",
+   "jawbands2011"
+  ]
+ },
+ {
+  "id": "left-stylomandibular-ligament",
+  "name": "Left stylomandibular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was fitted between its styloid process and its mandible where Gray places its ends; its width and thickness are estimates.",
+  "facts": [],
+  "sources": [
+   "gray297",
+   "jawbands2011"
+  ]
+ },
+ {
+  "id": "right-jaw-disc",
+  "name": "Disc of the right jaw joint",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "cartilage",
+  "status": "schematic",
+  "note": "This disc is not in the source body, so it was shaped to fit between its jaw and skull, and the head of the jaw, which touched the skull there, was reshaped by a few millimeters to make room for it.",
+  "facts": [],
+  "sources": [
+   "gray298",
+   "jaw2022",
+   "jaw2023",
+   "jaw1996",
+   "jaw2019",
+   "jawspace2015"
+  ]
+ },
+ {
+  "id": "right-temporomandibular-ligament",
+  "name": "Right lateral temporomandibular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was fitted between its zygomatic arch and its mandible where Gray places its ends; its width and thickness are estimates.",
+  "facts": [],
+  "sources": [
+   "gray297",
+   "tmj2022",
+   "jawbands2011"
+  ]
+ },
+ {
+  "id": "right-sphenomandibular-ligament",
+  "name": "Right sphenomandibular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was fitted between its skull and its mandible where Gray places its ends; its width and thickness are estimates, and part of it runs through a muscle that it lies beside in life.",
+  "facts": [],
+  "sources": [
+   "gray297",
+   "spheno2007",
+   "spheno2010",
+   "spheno2017",
+   "jawbands2011"
+  ]
+ },
+ {
+  "id": "right-stylomandibular-ligament",
+  "name": "Right stylomandibular ligament",
+  "systems": [
+   "skeletal"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "This ligament is not in the source body, so it was fitted between its styloid process and its mandible where Gray places its ends; its width and thickness are estimates.",
+  "facts": [],
+  "sources": [
+   "gray297",
+   "jawbands2011"
+  ]
+ },
+ {
+  "id": "left-adductor-pollicis",
+  "name": "Left adductor pollicis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The end of this muscle’s tendon was added to carry the inner small bone of the thumb, and its shape around that bone is approximate.",
+  "facts": [],
+  "sources": [
+   "gray458",
+   "thumb2026",
+   "thumb2023"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "right-adductor-pollicis",
+  "name": "Right adductor pollicis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The end of this muscle’s tendon was added to carry the inner small bone of the thumb, and its shape around that bone is approximate.",
+  "facts": [],
+  "sources": [
+   "gray458",
+   "thumb2026",
+   "thumb2023"
+  ],
+  "in_place_of": []
+ }
+]

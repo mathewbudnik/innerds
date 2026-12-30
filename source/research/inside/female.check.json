@@ -1,0 +1,32 @@
+{
+ "about": "The second reading of the texts beside this file. ok: nothing to say. remark: something was corrected, reworded or noted.",
+ "checked_on": "2026-12-29",
+ "entries": {
+  "uterus": "remark",
+  "uterine-lining": "remark",
+  "cervix": "remark",
+  "fallopian-tube": "ok",
+  "fimbriae": "remark",
+  "ovary": "remark",
+  "follicles": "remark",
+  "corpus-luteum": "remark",
+  "vagina": "remark",
+  "clitoris": "remark",
+  "vestibular-bulbs": "remark",
+  "vestibular-glands": "remark",
+  "broad-ligament": "remark",
+  "ovarian-ligament": "remark",
+  "round-ligament": "remark",
+  "suspensory-ligament": "remark",
+  "uterosacral-ligament": "remark",
+  "uterine-artery": "remark",
+  "uterine-veins": "remark",
+  "ovarian-artery": "remark",
+  "ovarian-vein": "ok",
+  "bladder": "ok",
+  "urethra": "remark",
+  "rectum": "remark",
+  "pelvic-floor": "ok",
+  "pelvis": "remark"
+ }
+}

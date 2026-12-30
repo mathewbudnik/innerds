@@ -1,0 +1,1368 @@
+{
+ "blurb": "A ball about 24 mm across, just under an inch, with a wall of three layers. The clear parts at the front focus light on the retina at the back, and six muscles turn the ball in its socket.",
+ "blurbSources": [
+  "E44",
+  "E4",
+  "E5",
+  "E57"
+ ],
+ "parts": {
+  "retina": {
+   "summary": "The light-sensitive lining at the back of the eye. Its rod cells work in dim light and its cone cells pick up color and fine detail. What they detect leaves through the optic nerve as electrical signals.",
+   "facts": [
+    {
+     "label": "Rods",
+     "value": "About 92 million, for dim light and motion",
+     "source": "E1"
+    },
+    {
+     "label": "Cones",
+     "value": "About 4.6 million, for color and fine detail",
+     "source": "E1"
+    },
+    {
+     "label": "Thickness",
+     "value": "About 0.25 mm",
+     "source": "E2"
+    },
+    {
+     "label": "Front edge",
+     "value": "A jagged line near the ciliary body, called the ora serrata",
+     "source": "E3"
+    },
+    {
+     "label": "Part of the brain",
+     "value": "Grows out of the brain, and works on what we see before passing it on",
+     "source": "E4"
+    }
+   ],
+   "sources": [
+    "E5",
+    "E1"
+   ]
+  },
+  "macula": {
+   "summary": "A small yellowish patch of the retina that gives us sharp, straight-ahead sight. The pit at its center, the fovea, sees the finest detail, so we turn our eyes to bring whatever we are looking at onto it.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "3 to 5.5 mm across; the pit is 1 to 1.5 mm wide",
+     "source": "E1"
+    },
+    {
+     "label": "Cones",
+     "value": "Densest at the pit's center: about 200,000 per square mm (range 100,000 to 325,000)",
+     "source": "E1"
+    },
+    {
+     "label": "Share of the brain",
+     "value": "The pit's center: 0.01% of the retina's area, but 8 to 10% of the brain's visual cortex",
+     "source": "E1"
+    },
+    {
+     "label": "In the dark",
+     "value": "Dim lights are easier to see a little off to one side; the pit's very center has no rods",
+     "source": "E6"
+    },
+    {
+     "label": "Yellow color",
+     "value": "From lutein and zeaxanthin, pigments that filter blue light",
+     "source": "E7"
+    }
+   ],
+   "sources": [
+    "E8",
+    "E6",
+    "E1"
+   ]
+  },
+  "optic-disc": {
+   "summary": "The spot, on the nose side of the macula, where the retina's nerve fibers gather and leave the eye as the optic nerve. It has no light-sensing cells, so each eye is blind here, though we rarely notice.",
+   "facts": [
+    {
+     "label": "Also called",
+     "value": "The blind spot",
+     "source": "E4"
+    },
+    {
+     "label": "Size",
+     "value": "About 2.1 square mm; from 0.9 to 3.1 in a group of healthy adults in Ghana",
+     "source": "E9"
+    },
+    {
+     "label": "Distance",
+     "value": "About 4.8 mm from the macula's center; 3.8 to 6.5 in 2,836 people in Beijing",
+     "source": "E10"
+    },
+    {
+     "label": "Way in for",
+     "value": "The retina's main artery, which enters the eye here",
+     "source": "E7"
+    }
+   ],
+   "sources": [
+    "E11",
+    "E7",
+    "E12"
+   ]
+  },
+  "conjunctiva": {
+   "summary": "The thin, moist lining of both eyelids, which folds back over the front of the sclera (the white of the eye) and stops at the edge of the cornea. It makes mucus and some of the tears, and helps keep germs out.",
+   "facts": [
+    {
+     "label": "Folds",
+     "value": "About 15 mm deep behind the upper lid, 11 mm behind the lower, in 240 South Asian adults",
+     "source": "E13"
+    },
+    {
+     "label": "Slack",
+     "value": "The folds are loose, so the eyeball and the lids can move",
+     "source": "E14"
+    },
+    {
+     "label": "Surface",
+     "value": "3 to 5 layers of cells",
+     "source": "E14"
+    },
+    {
+     "label": "Pink eye",
+     "value": "The inner lid and the white turn red and swell; the medical name is conjunctivitis",
+     "source": "E15"
+    }
+   ],
+   "sources": [
+    "E14",
+    "E4"
+   ]
+  },
+  "vitreous": {
+   "summary": "A clear gel that fills the eyeball behind the lens. It helps give the eye its round shape, holds the retina in place, and softens knocks that could harm the lens or the retina.",
+   "facts": [
+    {
+     "label": "Volume",
+     "value": "About 4.6 ml in women and 5 ml in men, measured on CT scans of 100 eyes",
+     "source": "E70"
+    },
+    {
+     "label": "Made of",
+     "value": "About 99% water, held in a gel by collagen and hyaluronic acid",
+     "source": "E16"
+    },
+    {
+     "label": "Renewal",
+     "value": "The watery fluid in front of the lens is quickly replaced; this gel is not",
+     "source": "E4"
+    },
+    {
+     "label": "With age",
+     "value": "Comes loose from the retina in later life: as a rule after 50, and very often past 80",
+     "source": "E17"
+    },
+    {
+     "label": "Floaters",
+     "value": "The specks that drift across our view are shadows of strands in the gel",
+     "source": "E17"
+    }
+   ],
+   "sources": [
+    "E18",
+    "E4",
+    "E16"
+   ]
+  },
+  "cornea": {
+   "summary": "The clear dome at the very front of the eye. It does about two thirds of the focusing, and the lens does the rest. To stay clear it has no blood vessels; tears and the watery fluid behind it feed it instead.",
+   "facts": [
+    {
+     "label": "Width",
+     "value": "About 11.7 mm; 95% of 7,893 nearsighted adults in China fell between 10.9 and 12.4",
+     "source": "E19"
+    },
+    {
+     "label": "Thickness",
+     "value": "About 0.55 mm at the center; nine in ten adults in a German study had 0.50 to 0.61",
+     "source": "E20"
+    },
+    {
+     "label": "Layers",
+     "value": "Five; the middle one, rich in collagen, is nearly 90% of the thickness",
+     "source": "E21"
+    },
+    {
+     "label": "Oxygen",
+     "value": "The center takes it from the air, so contact lenses must let oxygen through",
+     "source": "E4"
+    },
+    {
+     "label": "Transplants",
+     "value": "No transplant is done more often: over 47,000 people in the US had one in 2014",
+     "source": "E22"
+    }
+   ],
+   "sources": [
+    "E5",
+    "E23",
+    "E24"
+   ]
+  },
+  "iris": {
+   "summary": "The colored ring between the cornea and the lens, with watery fluid on both sides. Its muscles narrow the pupil, the opening in the middle, in bright light and widen it in the dark.",
+   "facts": [
+    {
+     "label": "Pupil",
+     "value": "About 2 to 8 mm wide, enough to change the light let in about 16-fold",
+     "source": "E25"
+    },
+    {
+     "label": "Also reacts to",
+     "value": "The pupil narrows for near things and widens with excitement or mental effort",
+     "source": "E25"
+    },
+    {
+     "label": "Eye color",
+     "value": "Set by how much of the dark pigment melanin the iris holds",
+     "source": "E4"
+    },
+    {
+     "label": "Thickness",
+     "value": "About 0.37 mm on average, in 233 healthy adults in China",
+     "source": "E26"
+    },
+    {
+     "label": "Named for",
+     "value": "The many colors it comes in",
+     "source": "E27"
+    }
+   ],
+   "sources": [
+    "E4",
+    "E28"
+   ]
+  },
+  "drainage-ring": {
+   "summary": "The main way out for the watery fluid inside the front of the eye. Where the cornea meets the white, the fluid seeps through a spongy mesh into a ring-shaped canal, and from there into small veins.",
+   "facts": [
+    {
+     "label": "Parts",
+     "value": "The trabecular meshwork, Schlemm's canal, and the cornea's border with the white",
+     "source": "E29"
+    },
+    {
+     "label": "Canal",
+     "value": "36 to 40 mm long, all the way around the cornea",
+     "source": "E30"
+    },
+    {
+     "label": "Named for",
+     "value": "The canal, for Friedrich Schlemm, a German anatomist who found it in 1830",
+     "source": "E30"
+    },
+    {
+     "label": "Pressure",
+     "value": "About 15 mm of mercury, kept up by the slow drain; it holds the eye in shape",
+     "source": "E29"
+    },
+    {
+     "label": "Not for tears",
+     "value": "Tears go another way: tiny openings in the eye's inner corner, then down the nose",
+     "source": "E31"
+    }
+   ],
+   "sources": [
+    "E32",
+    "E23",
+    "E30",
+    "E29"
+   ]
+  },
+  "ciliary-body": {
+   "summary": "A ring of muscle and folded tissue just behind the iris. The muscle changes the shape of the lens to bring near or far things into focus. The folds make the watery fluid that fills the front of the eye.",
+   "facts": [
+    {
+     "label": "Folds",
+     "value": "67 to 83 large ones in a circle, each 1.2 to 1.8 mm long, with smaller ones between them",
+     "source": "E69"
+    },
+    {
+     "label": "Muscle",
+     "value": "A circular band about 3 mm wide",
+     "source": "E33"
+    },
+    {
+     "label": "Makes",
+     "value": "2 to 3 microliters of fluid a minute",
+     "source": "E34"
+    },
+    {
+     "label": "Fluid renewed",
+     "value": "About every 90 minutes",
+     "source": "E4"
+    },
+    {
+     "label": "Same layer as",
+     "value": "The choroid and the iris; together they are called the uvea",
+     "source": "E35"
+    }
+   ],
+   "sources": [
+    "E4",
+    "E34",
+    "E36"
+   ]
+  },
+  "lens": {
+   "summary": "This clear part sits just behind the iris and adjusts our focus. The cornea does most of the bending of light; the lens does the rest, and grows thicker and rounder to bring near things into focus.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 9 mm across in an adult",
+     "source": "E37"
+    },
+    {
+     "label": "Growth",
+     "value": "Gains about 1.4 mg a year, all life long",
+     "source": "E38"
+    },
+    {
+     "label": "Built in layers",
+     "value": "New cells are laid over the old ones, and none are shed",
+     "source": "E38"
+    },
+    {
+     "label": "With age",
+     "value": "The nearest point it can focus on moves from about 10 cm at age 20 to 50 cm at 50",
+     "source": "E39"
+    },
+    {
+     "label": "Cataract",
+     "value": "Clouding of the lens; at 80 and over, most Americans have it or have had surgery for it",
+     "source": "E40"
+    }
+   ],
+   "sources": [
+    "E8",
+    "E23",
+    "E36"
+   ]
+  },
+  "lens-fibers": {
+   "summary": "Fine threads that tie the edge of the lens to the ciliary body and keep it centered. By the usual account they slacken when the ciliary muscle tightens, which lets the lens grow rounder and focus on something near.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "Only a few hundred in an adult eye",
+     "source": "E37"
+    },
+    {
+     "label": "Thickness",
+     "value": "From a few thousandths of a millimeter to over 0.02 mm",
+     "source": "E37"
+    },
+    {
+     "label": "Made of",
+     "value": "Mostly fibrillin, a protein that helps give the body's connective tissue its spring",
+     "source": "E37"
+    },
+    {
+     "label": "Also called",
+     "value": "The ciliary zonule, or suspensory ligament of the lens",
+     "source": "E37"
+    },
+    {
+     "label": "Still debated",
+     "value": "Whether all the threads slacken, or whether some of them pull tighter",
+     "source": "E41"
+    }
+   ],
+   "sources": [
+    "E37",
+    "E41"
+   ]
+  },
+  "choroid": {
+   "summary": "A thin, dark layer packed with blood vessels, between the sclera and the retina. Most of the eye's blood flows through it, and it feeds the outer part of the retina.",
+   "facts": [
+    {
+     "label": "Blood flow",
+     "value": "About 85% of the eye's total",
+     "source": "E2"
+    },
+    {
+     "label": "Richest supply",
+     "value": "For its volume, more blood flows through it than through any other human tissue",
+     "source": "E2"
+    },
+    {
+     "label": "Dark pigment",
+     "value": "Soaks up stray light that would otherwise scatter inside the eye",
+     "source": "E4"
+    },
+    {
+     "label": "Thickness",
+     "value": "Behind the retina's center, about 0.3 mm in a study in India; it gets thinner with age",
+     "source": "E42"
+    },
+    {
+     "label": "Same layer as",
+     "value": "The ciliary body and the iris; together they are called the uvea",
+     "source": "E35"
+    }
+   ],
+   "sources": [
+    "E2",
+    "E4"
+   ]
+  },
+  "sclera": {
+   "summary": "The tough outer shell of the eyeball, covering all of it except the clear cornea in front. It keeps the eye in shape, shields it from injury, and gives the muscles that turn the eye something to pull on.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "About 0.9 mm at the back and 0.4 mm around the middle, in eyes of ordinary length",
+     "source": "E43"
+    },
+    {
+     "label": "Why it is white",
+     "value": "Its collagen fibers run in all directions; in the clear cornea they run parallel",
+     "source": "E23"
+    },
+    {
+     "label": "Eyeball width",
+     "value": "About 24 mm, just under an inch; adults range from 21 to 27 mm",
+     "source": "E44"
+    },
+    {
+     "label": "Eyeball weight",
+     "value": "About a quarter of an ounce (7 grams)",
+     "source": "E45"
+    },
+    {
+     "label": "Named for",
+     "value": "How dense and hard it is",
+     "source": "E46"
+    }
+   ],
+   "sources": [
+    "E47",
+    "E4"
+   ]
+  },
+  "optic-nerve": {
+   "summary": "The eye's cable to the brain: about a million nerve fibers that start in the retina and carry its signals. This is its first stretch, from the back of the eyeball to the point where it leaves the orbit.",
+   "facts": [
+    {
+     "label": "Fibers",
+     "value": "About 1 million; averages in different studies run from 0.5 to 1.2 million",
+     "source": "E48"
+    },
+    {
+     "label": "Length",
+     "value": "20 to 30 mm inside the socket",
+     "source": "E49"
+    },
+    {
+     "label": "Slack",
+     "value": "It winds slightly, which leaves room for the eye to move",
+     "source": "E49"
+    },
+    {
+     "label": "Wrapped in",
+     "value": "The brain's own three membranes, which carry on around the nerve",
+     "source": "E11"
+    },
+    {
+     "label": "Inside it",
+     "value": "The retina's artery slips in about 12 mm behind the eye and runs forward to it",
+     "source": "E11"
+    }
+   ],
+   "sources": [
+    "E8",
+    "E11"
+   ]
+  },
+  "superior-rectus": {
+   "summary": "Runs forward over the top of the eyeball, just below the muscle that lifts the lid. It mainly turns the eye upward, and because it pulls at an angle it also turns the eye inward and rolls its top toward the nose.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "A ring of tendon around the optic nerve, at the back of the socket",
+     "source": "E50"
+    },
+    {
+     "label": "Attaches",
+     "value": "About 7.4 mm behind the edge of the cornea, the farthest of the four rectus muscles",
+     "source": "E68"
+    },
+    {
+     "label": "Size",
+     "value": "About 43 mm long, and 9.6 mm wide where it meets the eye, in 46 adults in Thailand",
+     "source": "E68"
+    },
+    {
+     "label": "Angle",
+     "value": "About 23 degrees off the line of sight",
+     "source": "E51"
+    },
+    {
+     "label": "Nerve",
+     "value": "Oculomotor, by the same branch that works the muscle of the upper lid",
+     "source": "E51"
+    }
+   ],
+   "sources": [
+    "E51",
+    "E50",
+    "E52"
+   ]
+  },
+  "inferior-rectus": {
+   "summary": "Runs forward along the floor of the socket to the underside of the eyeball. It mainly turns the eye downward, and because it pulls at an angle it also turns the eye inward and rolls its top away from the nose.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "A ring of tendon around the optic nerve, at the back of the socket",
+     "source": "E50"
+    },
+    {
+     "label": "Attaches",
+     "value": "About 6.6 mm behind the edge of the cornea",
+     "source": "E68"
+    },
+    {
+     "label": "Size",
+     "value": "About 41 mm long, and 8.3 mm wide where it meets the eye, in 46 adults in Thailand",
+     "source": "E68"
+    },
+    {
+     "label": "Nerve fibers",
+     "value": "Like all eye muscles, one for every 3 to 5 muscle fibers; elsewhere one for 50 to 125",
+     "source": "E53"
+    },
+    {
+     "label": "Nerve",
+     "value": "Oculomotor, lower branch",
+     "source": "E53"
+    }
+   ],
+   "sources": [
+    "E53",
+    "E52"
+   ]
+  },
+  "medial-rectus": {
+   "summary": "Runs along the inner wall of the socket, on the nose side, and turns the eye inward. When we look at something near, the ones in both eyes pull together, so that both eyes point at it.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "A ring of tendon around the optic nerve, at the back of the socket",
+     "source": "E50"
+    },
+    {
+     "label": "Attaches",
+     "value": "About 5.7 mm behind the edge of the cornea, the closest of the four rectus muscles",
+     "source": "E68"
+    },
+    {
+     "label": "Size",
+     "value": "About 39 mm long, and 9.2 mm wide where it meets the eye, in 46 adults in Thailand",
+     "source": "E68"
+    },
+    {
+     "label": "Looking sideways",
+     "value": "Works in step with the lateral rectus of the other eye",
+     "source": "E55"
+    },
+    {
+     "label": "Nerve",
+     "value": "Oculomotor, lower branch",
+     "source": "E54"
+    }
+   ],
+   "sources": [
+    "E54",
+    "E39"
+   ]
+  },
+  "lateral-rectus": {
+   "summary": "Runs along the outer wall of the socket and turns the eye outward, away from the nose. When we look to one side, it works in step with the medial rectus of the other eye.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "The ring of tendon around the optic nerve, usually by two separate bands",
+     "source": "E71"
+    },
+    {
+     "label": "Attaches",
+     "value": "About 6.9 mm behind the edge of the cornea",
+     "source": "E56"
+    },
+    {
+     "label": "Tendon",
+     "value": "8 to 9.6 mm in different studies, the longest of the four rectus tendons",
+     "source": "E50"
+    },
+    {
+     "label": "How far",
+     "value": "The eye can turn about 50 degrees, but past 15 the head usually turns too",
+     "source": "E57"
+    },
+    {
+     "label": "Nerve",
+     "value": "Abducens, which works no other muscle",
+     "source": "E56"
+    }
+   ],
+   "sources": [
+    "E50",
+    "E55"
+   ]
+  },
+  "inferior-oblique": {
+   "summary": "The shortest of the eye muscles, and the only one that starts near the front of the socket. It slings under the eyeball toward the outer side. It rolls the top of the eye away from the nose and helps turn it up and out.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "31 mm on average, from 28 to 34 in one dissection study",
+     "source": "E58"
+    },
+    {
+     "label": "Thickness",
+     "value": "About 2.5 to 2.7 mm at its thickest, on MRI scans",
+     "source": "E59"
+    },
+    {
+     "label": "Starts at",
+     "value": "The floor of the socket, close to its front rim",
+     "source": "E57"
+    },
+    {
+     "label": "Ends at",
+     "value": "The lower outer back of the eyeball, reaching to within 1 to 2 mm of the macula",
+     "source": "E60"
+    },
+    {
+     "label": "Nerve",
+     "value": "Oculomotor, lower branch",
+     "source": "E60"
+    }
+   ],
+   "sources": [
+    "E60",
+    "E57",
+    "E52"
+   ]
+  },
+  "levator": {
+   "summary": "A triangular muscle that runs forward along the top of the socket, above the superior rectus, and widens into the upper eyelid. It lifts the lid and holds it up for as long as the eye is open.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "The sphenoid bone, above the opening the optic nerve passes through",
+     "source": "E61"
+    },
+    {
+     "label": "Ends at",
+     "value": "The stiff plate inside the lid, and the skin, where it forms the crease",
+     "source": "E62"
+    },
+    {
+     "label": "Thickness",
+     "value": "On average 1.2 to 1.6 mm at its thickest point, in two studies",
+     "source": "E63"
+    },
+    {
+     "label": "Works with",
+     "value": "The superior rectus: one nerve branch serves both, so the lid rises as we look up",
+     "source": "E61"
+    },
+    {
+     "label": "Odd one out",
+     "value": "The other six eye muscles pull on the eyeball; this one never touches it",
+     "source": "E57"
+    }
+   ],
+   "sources": [
+    "E61",
+    "E62"
+   ]
+  },
+  "superior-oblique": {
+   "summary": "Starts at the back of the socket, runs forward, and passes its tendon through a loop of cartilage at the upper inner corner, which turns it back toward the eyeball. It turns the eye down and out and rolls its top toward the nose.",
+   "facts": [
+    {
+     "label": "Pulley",
+     "value": "The loop is called the trochlea, Latin for pulley, and is fixed to the forehead bone",
+     "source": "E52"
+    },
+    {
+     "label": "Turn",
+     "value": "Past the pulley the tendon runs back and outward, at an angle of about 53 degrees",
+     "source": "E64"
+    },
+    {
+     "label": "Length",
+     "value": "The longest of the eye muscles",
+     "source": "E52"
+    },
+    {
+     "label": "Thickness",
+     "value": "About 2.8 to 3.2 mm at its thickest, on MRI scans",
+     "source": "E59"
+    },
+    {
+     "label": "Nerve",
+     "value": "Trochlear, which works no other muscle",
+     "source": "E52"
+    }
+   ],
+   "sources": [
+    "E64",
+    "E57",
+    "E52"
+   ]
+  },
+  "tear-gland": {
+   "summary": "Makes the watery part of tears. It sits in a hollow of the forehead bone, above the outer corner of the eye, and empties through tiny ducts under the upper lid. Each blink spreads the tears over the eye.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 20 mm long and 12 mm wide",
+     "source": "E65"
+    },
+    {
+     "label": "Shape",
+     "value": "Oval, much like an almond",
+     "source": "E66"
+    },
+    {
+     "label": "Parts",
+     "value": "Two lobes, divided by the tendon of the muscle that lifts the lid",
+     "source": "E67"
+    },
+    {
+     "label": "Ducts",
+     "value": "About 8 to 12",
+     "source": "E65"
+    },
+    {
+     "label": "Crying",
+     "value": "Tears run off into the nose, so a good cry leaves it stuffy",
+     "source": "E4"
+    }
+   ],
+   "sources": [
+    "E67",
+    "E4",
+    "E31"
+   ]
+  },
+  "tendon-ring": {
+   "summary": "A ring of tendon at the very back of the orbit, the eye socket. The four rectus muscles start from it and run forward around the optic nerve like the sides of a cone.",
+   "facts": [
+    {
+     "label": "Also called",
+     "value": "The annulus of Zinn, after Johann Gottfried Zinn, who described it in 1755",
+     "source": "E71"
+    },
+    {
+     "label": "Fixed to",
+     "value": "The edges of two openings in the bone, the optic nerve's canal and the slit beside it",
+     "source": "E71"
+    },
+    {
+     "label": "Lets through",
+     "value": "The optic nerve, the artery of the eye, and nerves that move most of the eye muscles",
+     "source": "E50"
+    },
+    {
+     "label": "Shape",
+     "value": "In ten skulls, two rings side by side: one for the optic nerve, one for three more nerves",
+     "source": "E72"
+    }
+   ],
+   "sources": [
+    "E50",
+    "E71"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "E1",
+   "title": "Patterning and Development of Photoreceptors in the Human Retina (Frontiers in Cell and Developmental Biology, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9049932/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "Katarzyna A. Hussey, Sarah E. Hadyniak, Robert J. Johnston; doi 10.3389/fcell.2022.878350; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E2",
+   "title": "Biomechanical properties of retina and choroid: a comprehensive review of techniques and translational relevance (Eye, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8225810/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Mariantonia Ferrara, Gaia Lugano, Maria Teresa Sandinha, Victoria R. Kearns, Brendan Geraghty, David H. W. Steel; doi 10.1038/s41433-021-01437-w; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E3",
+   "title": "Gray's Anatomy, 1918 edition, page 1014: the retina",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/1014/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: National Library of Medicine, on the Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E4",
+   "title": "StatPearls: Anatomy, Head and Neck, Eye",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482428/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ibraheem Rehman, Bita Hazhirkarzar, Bhupendra C. Patel; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E5",
+   "title": "How the Eyes Work",
+   "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work",
+   "licence": "Public domain unless otherwise noted (nei.nih.gov/web-policies/copyright-policy)",
+   "credit": "Courtesy: National Eye Institute, National Institutes of Health (NEI/NIH)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E6",
+   "title": "StatPearls: Anatomy, Head and Neck, Eye Fovea",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482301/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ibraheem Rehman, Navid Mahabadi, Mahsaw Motlagh, Tayyeba Ali; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E7",
+   "title": "StatPearls: Anatomy, Head and Neck: Retina",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542332/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kevin H. Nguyen, Bhupendra C. Patel, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E8",
+   "title": "About the Eye (NEI for Kids)",
+   "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/about-eye",
+   "licence": "Public domain unless otherwise noted (nei.nih.gov/web-policies/copyright-policy)",
+   "credit": "Courtesy: National Eye Institute, National Institutes of Health (NEI/NIH)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E9",
+   "title": "Normative Values of Retinal Nerve Fibre Layer Thickness and Optic Nerve Head Parameters and Their Association with Visual Function in an African Population (Journal of Ophthalmology, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7036135/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Stephen Ocansey, Emmanuel Kwasi Abu, Andrew Owusu-Ansah, Shadrack Mensah, John Oduro-Boateng and 9 others; doi 10.1155/2020/7150673; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E10",
+   "title": "Optic Disc - Fovea Distance, Axial Length and Parapapillary Zones. The Beijing Eye Study 2011 (PLoS ONE, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4577126/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Rahul Arvo Jonas, Ya Xing Wang, Hua Yang, Jian Jun Li, Liang Xu, Songhomitra Panda-Jonas, Jost Bruno Jonas; doi 10.1371/journal.pone.0138701; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E11",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 2 (Optic)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK507907/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Austen M. Smith, Craig N. Czyz; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E12",
+   "title": "Highly accurate retinotopic maps of the physiological blind spot in human visual cortex (Human Brain Mapping, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9812231/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Poutasi W. B. Urale, Alexander M. Puckett, Ashley York, Derek Arnold, D. Samuel Schwarzkopf; doi 10.1002/hbm.25996; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E13",
+   "title": "Defining the Limits of Normal Conjunctival Fornix Anatomy in a Healthy South Asian Population (Ophthalmology, 2014)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3991394/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Imran J. Khan, Abdul-Jabbar Ghauri, James Hodson, Matthew R. Edmunds, Paul Cottrell, Simon Evans, Geraint P. Williams, Saaeha Rauz; doi 10.1016/j.ophtha.2013.09.033; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E14",
+   "title": "StatPearls: Anatomy, Head and Neck, Eye Conjunctiva",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519502/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Caleb L. Shumway, Mahsaw Motlagh, Matthew Wade; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E15",
+   "title": "Pink Eye",
+   "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/pink-eye",
+   "licence": "Public domain unless otherwise noted (nei.nih.gov/web-policies/copyright-policy)",
+   "credit": "Courtesy: National Eye Institute, National Institutes of Health (NEI/NIH)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E16",
+   "title": "Rheological Properties and Age-Related Changes of the Human Vitreous Humor (Frontiers in Bioengineering and Biotechnology, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6305337/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Nguyen K. Tram, Katelyn E. Swindle-Reilly; doi 10.3389/fbioe.2018.00199; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E17",
+   "title": "Vitreous Detachment",
+   "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/vitreous-detachment",
+   "licence": "Public domain unless otherwise noted (nei.nih.gov/web-policies/copyright-policy)",
+   "credit": "Courtesy: National Eye Institute, National Institutes of Health (NEI/NIH)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E18",
+   "title": "Macular Hole",
+   "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/macular-hole",
+   "licence": "Public domain unless otherwise noted (nei.nih.gov/web-policies/copyright-policy)",
+   "credit": "Courtesy: National Eye Institute, National Institutes of Health (NEI/NIH)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E19",
+   "title": "Distribution of White-to-White Corneal Diameter and Anterior Chamber Depth in Chinese Myopic Patients (Frontiers in Medicine, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8639187/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Guihua Xu, Guanrong Wu, Zijing Du, Shanqing Zhu, Yunxiang Guo, Honghua Yu, Yijun Hu; doi 10.3389/fmed.2021.732719; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E20",
+   "title": "Distribution of Central Corneal Thickness and its Association with Ocular Parameters in a Large Central European Cohort: The Gutenberg Health Study (PLoS ONE, 2013)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3731336/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Esther M. Hoffmann, Julia Lamparter, Alireza Mirshahi, Heike Elflein, René Hoehn and 8 others; doi 10.1371/journal.pone.0066158; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E21",
+   "title": "Corneal structure and transparency (Progress in Retinal and Eye Research, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4655862/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Keith M. Meek, Carlo Knupp; doi 10.1016/j.preteyeres.2015.07.001; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E22",
+   "title": "Corneal Conditions",
+   "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/corneal-conditions",
+   "licence": "Public domain unless otherwise noted (nei.nih.gov/web-policies/copyright-policy)",
+   "credit": "Courtesy: National Eye Institute, National Institutes of Health (NEI/NIH)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E23",
+   "title": "StatPearls: Histology, Eye",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544343/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tejus Pradeep, Divy Mehra, Patrick H. Le; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E24",
+   "title": "StatPearls: Anatomy, Head and Neck, Eye Cornea",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470340/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Parker E. Ludwig, Michael J. Lopez, Karlin E. Sevensma; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E25",
+   "title": "Pupillometry: Psychology, Physiology, and Function (Journal of Cognition, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6634360/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Sebastiaan Mathôt; doi 10.5334/joc.18; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E26",
+   "title": "Measurement of Iris Thickness at Different Regions in Healthy Chinese Adults (Journal of Ophthalmology, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8131156/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "Qingchen Li, Yuan Zong, Huiming Wen, Jian Yu, Changbo Zhou, Chunhui Jiang, Guangxing Liu, Xinghuai Sun; doi 10.1155/2021/2653564; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E27",
+   "title": "Gray's Anatomy, 1918 edition, page 1012: the iris",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/1012/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: National Library of Medicine, on the Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E28",
+   "title": "StatPearls: Anatomy, Head and Neck: Eye Iris Sphincter Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532252/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jeffrey Bloom, Mahsaw Motlagh, Craig N. Czyz; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E29",
+   "title": "Aqueous Humor Dynamics: A Review (The Open Ophthalmology Journal, 2010)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3032230/",
+   "licence": "CC BY-NC 3.0; used for facts only, no text copied",
+   "credit": "Manik Goel, Renata G. Picciani, Richard K. Lee, Sanjoy K. Bhattacharya; doi 10.2174/1874364101004010052; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E30",
+   "title": "Schlemm's canal: the outflow 'vessel' (Acta Ophthalmologica, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9293138/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Katarzyna Lewczuk, Joanna Jabłońska, Joanna Konopińska, Zofia Mariak, Marek Rękas; doi 10.1111/aos.15027; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E31",
+   "title": "How Tears Work",
+   "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work/how-tears-work",
+   "licence": "Public domain unless otherwise noted (nei.nih.gov/web-policies/copyright-policy)",
+   "credit": "Courtesy: National Eye Institute, National Institutes of Health (NEI/NIH)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E32",
+   "title": "Glaucoma and Eye Pressure",
+   "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma/glaucoma-and-eye-pressure",
+   "licence": "Public domain unless otherwise noted (nei.nih.gov/web-policies/copyright-policy)",
+   "credit": "Courtesy: National Eye Institute, National Institutes of Health (NEI/NIH)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E33",
+   "title": "Gray's Anatomy, 1918 edition, pages 1010 to 1011: the ciliary processes and ciliary muscle",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/1010/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: National Library of Medicine, on the Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E34",
+   "title": "StatPearls: Physiology, Aqueous Humor Circulation",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK553209/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Daniel K. Sunderland, Amit Sapra; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E35",
+   "title": "Uveitis",
+   "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/uveitis",
+   "licence": "Public domain unless otherwise noted (nei.nih.gov/web-policies/copyright-policy)",
+   "credit": "Courtesy: National Eye Institute, National Institutes of Health (NEI/NIH)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E36",
+   "title": "StatPearls: Anatomy, Head and Neck, Eye Ciliary Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482132/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Basil Suresh, Tayyeba Ali; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E37",
+   "title": "The Biomechanics of Fibrillin Microfibrils: Lessons from the Ciliary Zonule (Cells, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11674075/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Pooja Rathaur, Juan Rodriguez, John Kuchtey, Samuel Insignares, Wendell B. Jones, Rachel W. Kuchtey, Steven Bassnett; doi 10.3390/cells13242097; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E38",
+   "title": "Growth of the human eye lens (Molecular Vision, 2007)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2633484/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 3.0; used for facts only, no text copied",
+   "credit": "Robert C. Augusteyn; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E39",
+   "title": "StatPearls: Physiology, Accommodation",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542189/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mahsaw Motlagh, Ragi Geetha; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E40",
+   "title": "Cataracts",
+   "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts",
+   "licence": "Public domain unless otherwise noted (nei.nih.gov/web-policies/copyright-policy)",
+   "credit": "Courtesy: National Eye Institute, National Institutes of Health (NEI/NIH)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E41",
+   "title": "Model of zonular forces on the lens capsule during accommodation (Scientific Reports, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10928188/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Ronald A. Schachar, Ira H. Schachar, Shubham Kumar, Eitan I. Feldman, Barbara K. Pierscionek, Pamela C. Cosman; doi 10.1038/s41598-024-56563-8; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E42",
+   "title": "Choroidal thickness in normal Indian subjects using Swept source optical coherence tomography (PLoS ONE, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5955571/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Zeeshan Akhtar, Pukhraj Rishi, Ramasubramanian Srikanth, Ekta Rishi, Muna Bhende, Rajiv Raman; doi 10.1371/journal.pone.0197457; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E43",
+   "title": "Scleral Thickness in Human Eyes (PLoS ONE, 2012)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3253100/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "Sujiv Vurgese, Songhomitra Panda-Jonas, Jost B. Jonas; doi 10.1371/journal.pone.0029692; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E44",
+   "title": "Variations in Eyeball Diameters of the Healthy Adults (Journal of Ophthalmology, 2014)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4238270/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 3.0; used for facts only, no text copied",
+   "credit": "Inessa Bekerman, Paul Gottlieb, Michael Vaiman; doi 10.1155/2014/503645; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E45",
+   "title": "Your Eyes' Natural Defenses (NEI for Kids)",
+   "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/your-eyes-natural-defenses",
+   "licence": "Public domain unless otherwise noted (nei.nih.gov/web-policies/copyright-policy)",
+   "credit": "Courtesy: National Eye Institute, National Institutes of Health (NEI/NIH)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E46",
+   "title": "Gray's Anatomy, 1918 edition, page 1005: the sclera",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/1005/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: National Library of Medicine, on the Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E47",
+   "title": "Cataracts and the Eye",
+   "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts/cataracts-and-eye",
+   "licence": "Public domain unless otherwise noted (nei.nih.gov/web-policies/copyright-policy)",
+   "credit": "Courtesy: National Eye Institute, National Institutes of Health (NEI/NIH)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E48",
+   "title": "Nerve fibre organisation in the human optic nerve and chiasm: what do we really know? (Eye, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11306597/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Pratap R. Pawar, Joshua Booth, Andrew Neely, Gawn McIlwaine, Christian J. Lueck; doi 10.1038/s41433-024-03137-7; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E49",
+   "title": "Gray's Anatomy, 1918 edition, page 882: the optic nerve in the socket",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/882/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: National Library of Medicine, on the Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E50",
+   "title": "Normal Anatomy and Anomalies of the Rectus Extraocular Muscles in Human: A Review of the Recent Data and Findings (BioMed Research International, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6954479/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "Robert Haładaj; doi 10.1155/2019/8909162; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E51",
+   "title": "StatPearls: Anatomy, Head and Neck: Eye Superior Rectus Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526067/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Caleb L. Shumway, Mahsaw Motlagh, Matthew Wade; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E52",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 4 (Trochlear)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537244/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Seung Y. Kim, Mahsaw Motlagh, Imama A. Naqvi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E53",
+   "title": "StatPearls: Anatomy, Head and Neck: Eye Inferior Rectus Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK518978/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Caleb L. Shumway, Mahsaw Motlagh, Matthew Wade; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E54",
+   "title": "StatPearls: Anatomy, Head and Neck: Eye Medial Rectus Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519026/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Caleb L. Shumway, Mahsaw Motlagh, Marjorie V. Launico, Matthew Wade; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E55",
+   "title": "Gray's Anatomy, 1918 edition, page 1023: movements of the eyes",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/1023/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: National Library of Medicine, on the Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E56",
+   "title": "StatPearls: Anatomy, Head and Neck: Eye Lateral Rectus Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539721/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Alejandro Fernández Cabrera, Juan Suárez-Quintanilla; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E57",
+   "title": "StatPearls: Anatomy, Head and Neck, Eye Extraocular Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519565/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Caleb L. Shumway, Mahsaw Motlagh, Matthew Wade; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E58",
+   "title": "Anatomical Study of the Inferior Oblique Muscle and Its Innervation: Morphometric Characteristics, Anatomical Variations, and Histological Evaluation of the Nerve to the Inferior Oblique Muscle (Brain Sciences, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11430368/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Robert Haładaj, R. Shane Tubbs, Ivan Varga; doi 10.3390/brainsci14090925; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E59",
+   "title": "Normative measurements of the superior oblique and inferior oblique muscles by magnetic resonance imaging (Surgical and Radiologic Anatomy, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8960587/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Khizar Rana, Valerie Juniat, Aaron Rayan, Sandy Patel, Dinesh Selva; doi 10.1007/s00276-022-02915-w; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E60",
+   "title": "StatPearls: Anatomy, Head and Neck: Inferior Oblique Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545253/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Neha Gupta, Adegbenro O. Fakoya, Bhupendra C. Patel; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E61",
+   "title": "StatPearls: Anatomy, Head and Neck: Levator Palpebrae Superioris Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK536921/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Brandon Knight, Adegbenro O. Fakoya, Michael J. Lopez, Bhupendra C. Patel; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E62",
+   "title": "Eyelid Dysfunction in Neurodegenerative, Neurogenetic, and Neurometabolic Disease (Frontiers in Neurology, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5513921/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Ali G. Hamedani, Daniel R. Gold; doi 10.3389/fneur.2017.00329; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E63",
+   "title": "Quantification of enlargement of the levator palpebrae superioris muscle in thyroid eye disease (International Ophthalmology, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12847210/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Lewis Hains, Khizar Rana, Abdullah Almater, Sandy Patel, Dinesh Selva; doi 10.1007/s10792-026-03967-2; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E64",
+   "title": "StatPearls: Anatomy, Head and Neck: Eye Superior Oblique Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537152/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ahmed Abdelhady, Bhupendra C. Patel, Sanah Aslam, Daifallah M. Al Aboud; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E65",
+   "title": "Review: The Lacrimal Gland and Its Role in Dry Eye (Journal of Ophthalmology, 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4793137/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Christopher D. Conrady, Zachary P. Joos, Bhupendra C. K. Patel; doi 10.1155/2016/7542929; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E66",
+   "title": "Gray's Anatomy, 1918 edition, page 1028: the lacrimal gland",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/1028/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: National Library of Medicine, on the Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E67",
+   "title": "StatPearls: Anatomy, Head and Neck: Eye Lacrimal Gland",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532914/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ryan Machiele, Michael J. Lopez, Craig N. Czyz; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E68",
+   "title": "Morphometric study of the extraocular muscles in Thai population (Folia Morphologica, 2017)",
+   "url": "https://journals.viamedica.pl/folia_morphologica/article/view/FM.a2017.0024",
+   "licence": "Free to read, © 2017 Via Medica; used for facts only, no text copied",
+   "credit": "N. Surawatsatien, Y. Papassornsiri and V. Chentanez",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E69",
+   "title": "Ciliary Zonule of the Human Eye: Structural and Mechanical Aspects (Investigative Ophthalmology & Visual Science, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13150937/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Pooja Rathaur, Juan Rodriguez, Vanessa Liu and Steven Bassnett",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E70",
+   "title": "In Vivo Measurement of the Human Vitreous Chamber Volume Using Computed Tomography Imaging of 100 Eyes (Translational Vision Science & Technology, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7255624/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Azhdam AM, Goldberg RA, Ugradar S",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E71",
+   "title": "Topographical anatomy of the annulus of Zinn (Scientific Reports, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8776787/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Lacey H, Oliphant H, Smith C, Koenig M, Rajak S",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "E72",
+   "title": "Microsurgical Anatomy of the Common Tendinous Ring and Its Surgical Implications (Operative Neurosurgery, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12068757/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Huang Y, Wang X, Tian ZF, Cai L, Wang XM, Tang D, Ren J, Liu XH, Chen G, Hu P, Li MC",
+   "accessed": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "bile-duct": {
+  "azimuth": -120,
+  "elevation": 30
+ },
+ "body": {
+  "azimuth": 30,
+  "elevation": 0
+ },
+ "delta-cells": {
+  "azimuth": 30,
+  "elevation": -60
+ },
+ "dorsal-pancreatic-artery": {
+  "azimuth": 30,
+  "elevation": -60
+ },
+ "duodenum": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "head": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "portal-vein": {
+  "azimuth": 90,
+  "elevation": 30
+ },
+ "splenic-vein": {
+  "azimuth": -120,
+  "elevation": 30
+ },
+ "superior-mesenteric-artery": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "uncinate-process": {
+  "azimuth": 120,
+  "elevation": 0
+ }
+}

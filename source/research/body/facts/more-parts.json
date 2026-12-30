@@ -1,0 +1,619 @@
+{
+ "parts": {
+  "multifidus": {
+   "summary": "Lies close against the spine for nearly its whole length, from the sacrum, below the lower back, to the second cervical vertebra. Its short, slanting bundles climb two to four vertebrae at a time. Together they steady the spine and help hold your posture.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Mainly straightens the lower back (extension); adds only a little to turning it (rotation)",
+     "source": "S3"
+    },
+    {
+     "label": "Starts at",
+     "value": "Sacrum, coxal bone, and the sides of the vertebrae as high as the fourth in the neck",
+     "source": "S1"
+    },
+    {
+     "label": "Ends at",
+     "value": "Spinous processes (the points at the back) of the vertebrae two to four levels higher",
+     "source": "S1"
+    },
+    {
+     "label": "Nerve",
+     "value": "Rear branches of the spinal nerves",
+     "source": "S1"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "In the lower back, leaning forward stretches it to a length where it can pull harder",
+     "source": "S4"
+    }
+   ],
+   "sources": [
+    "S1",
+    "S2"
+   ]
+  },
+  "foot-dorsal-interossei": {
+   "summary": "Four muscles that fill the gaps between the long bones of the foot, each starting from the two bones beside it. They spread the middle toes, help bend them at the base and help straighten them farther out.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "The first pulls toe 2 toward the great toe; the others pull toes 2 to 4 out (abduction)",
+     "source": "S7"
+    },
+    {
+     "label": "Starts at",
+     "value": "Facing sides of two neighboring metatarsals, the long bones of the foot",
+     "source": "S5"
+    },
+    {
+     "label": "Ends at",
+     "value": "First: inner side of toe 2, at its base; the rest: outer sides of toes 2, 3 and 4",
+     "source": "S5"
+    },
+    {
+     "label": "Nerve",
+     "value": "Lateral plantar nerve",
+     "source": "S5"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "The deep plantar artery dives into the sole through a gap in the first of the four",
+     "source": "S6"
+    }
+   ],
+   "sources": [
+    "S5",
+    "S6"
+   ]
+  },
+  "extensor-digitorum-brevis": {
+   "summary": "A flat muscle that slants across the top of the foot from the calcaneus. Its three slips go to the second, third and fourth toes and help straighten them. The slip to the great toe is shown as a muscle of its own.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens toes 2 to 4 (extension); with the long toe extensor it keeps the pull even",
+     "source": "S8"
+    },
+    {
+     "label": "Starts at",
+     "value": "Upper outer side of the calcaneus, and ligaments near it",
+     "source": "S5"
+    },
+    {
+     "label": "Ends at",
+     "value": "Tendons of the long toe extensor on toes 2, 3 and 4",
+     "source": "S5"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep fibular nerve",
+     "source": "S5"
+    },
+    {
+     "label": "Where to see it",
+     "value": "A rounded bulge on top of the foot, in front of the lateral malleolus (outer ankle bump)",
+     "source": "S9"
+    }
+   ],
+   "sources": [
+    "S5",
+    "S8"
+   ]
+  },
+  "perineal-muscles": {
+   "summary": "Two slim muscles run inward from the ischial tuberosities (sit bones) and meet in front of the anus. There they join the perineal body, a knot of muscle and fiber that helps keep the pelvic floor strong. Pulling together, they hold that knot in place.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Inner side of each ischial tuberosity (sit bone)",
+     "source": "S10"
+    },
+    {
+     "label": "Ends at",
+     "value": "Perineal body, where fibers from each side cross to the other",
+     "source": "S10"
+    },
+    {
+     "label": "Also tied there",
+     "value": "The external anal sphincter, from behind, and the levator ani muscle, from the sides",
+     "source": "S10"
+    }
+   ],
+   "sources": [
+    "S10",
+    "S11",
+    "S12"
+   ]
+  },
+  "olfactory-nerve": {
+   "summary": "Smell signals enter the brain here. The bulb rests on a sieve of bone at the top of the nose and takes in the fine threads of the smell nerve. The tract carries the signals back along the underside of the frontal lobe.",
+   "facts": [
+    {
+     "label": "Fed by",
+     "value": "The olfactory nerve (first cranial nerve): about 15 to 20 fine bundles a side",
+     "source": "S13"
+    },
+    {
+     "label": "Leads to",
+     "value": "The smell area of the cortex, in the temporal lobe",
+     "source": "S13"
+    },
+    {
+     "label": "Shortcut",
+     "value": "Smell is the one sense that reaches the cortex without a relay in the thalamus",
+     "source": "S15"
+    },
+    {
+     "label": "Typical size",
+     "value": "Tract about 24 mm long, bulb about 55 cubic mm: averages of 30 healthy people scanned",
+     "source": "S16"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Three of 1,113 people scanned had no visible bulbs, yet beat the average on a smell test",
+     "source": "S17"
+    }
+   ],
+   "sources": [
+    "S13",
+    "S14"
+   ]
+  },
+  "abducens-nerve": {
+   "summary": "Turns the eye outward. It works a single muscle, the lateral rectus on the outer side of the eyeball, and carries no feeling. From the brainstem it runs forward through the skull and into the orbit.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "Sixth cranial nerve",
+     "source": "S18"
+    },
+    {
+     "label": "Comes from",
+     "value": "Brainstem, at the groove between the pons and the medulla",
+     "source": "S18"
+    },
+    {
+     "label": "Route",
+     "value": "Beside the internal carotid artery, then through a slit into the orbit",
+     "source": "S18"
+    },
+    {
+     "label": "Teamwork",
+     "value": "The cells it starts from also turn the other eye inward, so both move together",
+     "source": "S18"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Rising pressure in the skull can stretch it, since a fibrous sleeve holds it in place",
+     "source": "S18"
+    }
+   ],
+   "sources": [
+    "S18"
+   ]
+  },
+  "vestibulocochlear-nerve": {
+   "summary": "Two nerves in one. One part carries sound signals from the cochlea, the snail-shaped chamber of the inner ear; the other reports how the head turns and tilts. They join in a canal in the temporal bone and run on to the brainstem.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "Eighth cranial nerve; its full name is vestibulocochlear",
+     "source": "S19"
+    },
+    {
+     "label": "Route",
+     "value": "Runs with the facial nerve through a canal about 1 cm long in the temporal bone",
+     "source": "S22"
+    },
+    {
+     "label": "Hearing part",
+     "value": "31,000 to 32,000 myelinated (insulated) fibers in people with normal hearing",
+     "source": "S23"
+    },
+    {
+     "label": "Balance part",
+     "value": "About 20,000 insulated fibers, the average of 20 bodies",
+     "source": "S24"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "As you move, its balance signals help hold steady what you are looking at",
+     "source": "S21"
+    }
+   ],
+   "sources": [
+    "S19",
+    "S20",
+    "S21",
+    "S22"
+   ]
+  },
+  "glossopharyngeal-nerve": {
+   "summary": "Named for the tongue and pharynx, which it serves. It brings in taste and feeling from the back third of the tongue, and feeling from the tonsil and upper pharynx. It works one muscle used in swallowing and sets off saliva in the parotid gland.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "Ninth cranial nerve",
+     "source": "S25"
+    },
+    {
+     "label": "Comes from",
+     "value": "Medulla, in the brainstem; leaves the skull through the jugular foramen",
+     "source": "S25"
+    },
+    {
+     "label": "Moves",
+     "value": "Stylopharyngeus, which lifts the pharynx and larynx in swallowing and speech",
+     "source": "S25"
+    },
+    {
+     "label": "Also carries",
+     "value": "Readings of blood pressure and blood oxygen from sensors in the neck",
+     "source": "S25"
+    },
+    {
+     "label": "Thickness",
+     "value": "Main trunk about 1.2 mm across, measured on both sides of 8 heads",
+     "source": "S27"
+    }
+   ],
+   "sources": [
+    "S25",
+    "S26"
+   ]
+  },
+  "hypoglossal-nerve": {
+   "summary": "Moves the tongue in speaking and swallowing. It leaves the skull through a canal named after it, drops to the angle of the mandible, then runs forward under the tongue, where it works every tongue muscle but one.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "Twelfth cranial nerve",
+     "source": "S28"
+    },
+    {
+     "label": "Comes from",
+     "value": "Medulla, in the brainstem; leaves the skull through the occipital bone",
+     "source": "S28"
+    },
+    {
+     "label": "Exception",
+     "value": "The palatoglossus, the one tongue muscle that the vagus nerve works",
+     "source": "S28"
+    },
+    {
+     "label": "Also carries",
+     "value": "Fibers of cervical nerves, mainly the first, to muscles below the hyoid (thyrohyoid)",
+     "source": "S28"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Damage on one side makes a stuck-out tongue point toward that side",
+     "source": "S28"
+    }
+   ],
+   "sources": [
+    "S28",
+    "S29"
+   ]
+  },
+  "parathyroid-glands": {
+   "summary": "Most people have four, each about the size of a pea, usually on the back of the thyroid. When blood calcium runs low, their hormone frees some from bone, cuts the loss in urine and helps the intestine take up more from food.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "About 6.7 by 3.9 by 2 mm, the average in 56 bodies",
+     "source": "S32"
+    },
+    {
+     "label": "Typical weight",
+     "value": "About 26 mg each; 95 percent of those in 100 autopsies weighed 8 to 75 mg",
+     "source": "S33"
+    },
+    {
+     "label": "How many",
+     "value": "Four in about 81 percent of 7,005 people; three in 9 percent, five or more in 5 percent",
+     "source": "S34"
+    },
+    {
+     "label": "Not related",
+     "value": "To the thyroid, though they sit on it and almost share its name",
+     "source": "S30"
+    },
+    {
+     "label": "First found",
+     "value": "In an Indian rhinoceros, by Richard Owen in 1849; described in people only later",
+     "source": "S35"
+    }
+   ],
+   "sources": [
+    "S30",
+    "S31",
+    "S34"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "S1",
+   "title": "StatPearls: Anatomy, Back, Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537074/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Brandi Henson, Bhavana Kadiyala, Mary Ann Edens; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S2",
+   "title": "Gray's Anatomy, 1918 edition, page 400: the Multifidus",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/400/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S3",
+   "title": "The biomechanics of the lumbar multifidus (Clinical Biomechanics, 1986, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23915551/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Macintosh JE, Bogduk N; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S4",
+   "title": "Architectural analysis and intraoperative measurements demonstrate the unique design of the multifidus muscle for lumbar spine stability (Journal of Bone and Joint Surgery, American volume, 2009, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19122093/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Ward SR, Kim CW, Eng CM, Gottschalk LJ, Tomiya A, Garfin SR, Lieber RL; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S5",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Foot Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539705/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ryan K. Card, Bruno Bordoni; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S6",
+   "title": "Gray's Anatomy, 1918 edition, page 495: the Interossei of the foot",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/495/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S7",
+   "title": "Gray's Anatomy, 1918 edition, page 496: actions of the muscles of the foot",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/496/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S8",
+   "title": "Gray's Anatomy, 1918 edition, page 490: the Extensor digitorum brevis",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/490/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S9",
+   "title": "Gray's Anatomy, 1918 edition, page 1340: surface anatomy of the leg and foot",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1340/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S10",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Perineal Body",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537345/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bruno Bordoni, Marjorie V. Launico; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S11",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Superficial Perineal Space",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542289/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Michael W. Fahmy, Tanisha Sanganeria, Sunil Munakomi; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S12",
+   "title": "Gray's Anatomy, 1918 edition, page 430: the Transversus perinaei superficialis in the female (pages 427 and 428 say the same of the male)",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/430/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S13",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 1 (Olfactory)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556051/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Muhammad Helwany, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S14",
+   "title": "Gray's Anatomy, 1918 edition, page 826: the olfactory bulb and tract",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/826/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S15",
+   "title": "SEER Training Modules: The Central Nervous System",
+   "url": "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S16",
+   "title": "Comparison of the Olfactory Bulb Volume and the Olfactory Tract Length Between Patients Diagnosed with Essential Tremor and Healthy Controls: Findings in Favor of Neurodegeneration (Cureus, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6830855/",
+   "licence": "Creative Commons Attribution License, as the article states; used for facts only, no text copied",
+   "credit": "Altunisik E, Baykan AH; doi 10.7759/cureus.5846; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S17",
+   "title": "Human Olfaction without Apparent Olfactory Bulbs (Neuron, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6953431/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Weiss T, Soroka T, Gorodisky L, Shushan S, Snitz K, Weissgross R, Furman-Haran E, Dhollander T, Sobel N; doi 10.1016/j.neuron.2019.10.006; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S18",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 6 (Abducens)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK430711/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Van Nguyen, Vamsi Reddy, Matthew A. Varacallo; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S19",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 8 (Vestibulocochlear)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537359/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bruno Bordoni, Adekunle E. Omole, Daniel T. Daly; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S20",
+   "title": "How Do We Hear?",
+   "url": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+   "licence": "Public domain unless otherwise stated on the page (NIDCD copyright policy)",
+   "credit": "National Institute on Deafness and Other Communication Disorders, National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S21",
+   "title": "Balance Disorders",
+   "url": "https://www.nidcd.nih.gov/health/balance-disorders",
+   "licence": "Public domain unless otherwise stated on the page (NIDCD copyright policy)",
+   "credit": "National Institute on Deafness and Other Communication Disorders, National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S22",
+   "title": "Internal Acoustic Meatus: Morphological Peculiarities and Clinical Implications (Audiology Research, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13510021/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Babuci A, Ashkar L, Zorina Z, and others; doi 10.3390/audiolres16040116; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S23",
+   "title": "Analysis of the human auditory nerve (Hearing Research, 1989, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2613564/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Spoendlin H, Schrott A; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S24",
+   "title": "Morphometric nerve fiber analysis and aging process of the human vestibular nerve (Okajimas Folia Anatomica Japonica, 1999, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10502961/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Nagai Y, Goto N, Goto J, Kaneko Y, Suzaki H; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S25",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539877/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kathryn Thomas, Katrina Minutello, Joe M. Das; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S26",
+   "title": "Gray's Anatomy, 1918 edition, page 906: the glossopharyngeal nerve",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/906/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S27",
+   "title": "A description of the anatomy of the glossopharyngeal nerve as encountered in transoral surgery (The Laryngoscope, 2016, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27312369/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Wang C, Kundaria S, Fernandez-Miranda J, Duvvuri U; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S28",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 12 (Hypoglossal)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532869/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Seung Y. Kim, Imama A. Naqvi; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S29",
+   "title": "Sonographic Anatomy and Imaging of the Extracranial Component of the Hypoglossal Nerve (CNXII) (Journal of Medical Radiation Sciences, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12661075/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Fenech M, Gallagher J, Wishart LR, Berry C, Foster-Greenwood M; doi 10.1002/jmrs.70010; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S30",
+   "title": "Primary Hyperparathyroidism",
+   "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/primary-hyperparathyroidism",
+   "licence": "Most of the site is copyright free; NIDDK asks to be named as the source (NIDDK copyright page)",
+   "credit": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S31",
+   "title": "SEER Training Modules: Thyroid & Parathyroid Glands",
+   "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/thyroid.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S32",
+   "title": "Parathyroid gland anatomical distribution and relation to anthropometric and demographic parameters: a cadaveric study (Anatomical Science International, 2011, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21850415/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Hojaij F, Vanderlei F, Plopper C, Rodrigues CJ, Jácomo A, Cernea C, Oliveira L, Marchi L, Brandão L; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S33",
+   "title": "Factors related to parathyroid weight in normal persons (Archives of Pathology & Laboratory Medicine, 1983, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6687536/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Dufour DR, Wilkerson SY; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S34",
+   "title": "The prevalence and anatomy of parathyroid glands: a meta-analysis with implications for parathyroid surgery (Langenbeck's Archives of Surgery, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6394670/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Taterra D, Wong LM, Vikse J, Sanna B, Pękala P, Walocha J, Cirocchi R, Tomaszewski K, Henry BM; doi 10.1007/s00423-019-01751-8; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S35",
+   "title": "Parathyroid, Thyroid and Recurrent Laryngeal Nerve Anatomy in an Indian Rhinoceros (Rhinoceros unicornis) (World Journal of Surgery, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5762806/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Udelsman R, Citino SB, Prasad M, Donovan PI, Fredholm DV; doi 10.1007/s00268-017-4325-8; read through Europe PMC",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

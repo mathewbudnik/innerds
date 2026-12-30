@@ -1,0 +1,1161 @@
+{
+ "blurb": "Two small blocks of skin, greatly enlarged: the back of the forearm with its hairs, and the pad of the index finger with its ridges. Skin keeps water in, cools the body and feels touch, heat, cold and pain.",
+ "blurbSources": [
+  "Q1",
+  "Q2",
+  "Q46",
+  "Q58",
+  "Q62"
+ ],
+ "parts": {
+  "horny-layer": {
+   "summary": "Flat, dead cells filled with keratin, a tough protein, with fats sealing the gaps between them. This thin wall keeps the body's water in and toxins out. On the finger pad it is much thicker and forms ridges, where sweat pores open.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "About 0.018 mm on the back of the forearm, the mean of 71 volunteers",
+     "source": "Q5"
+    },
+    {
+     "label": "On the finger pad",
+     "value": "0.13 to 0.19 mm on the index finger, scanned in seven people",
+     "source": "Q3"
+    },
+    {
+     "label": "Water barrier",
+     "value": "With 0.006 to 0.008 mm peeled off by tape, water loss through the skin soared",
+     "source": "Q6"
+    },
+    {
+     "label": "Why ridges",
+     "value": "Not settled; they probably sharpen the sense of touch",
+     "source": "Q7"
+    },
+    {
+     "label": "Ridges and grip",
+     "value": "In one study ridges and sweat pores kept just enough moisture for a firm grip",
+     "source": "Q4"
+    }
+   ],
+   "sources": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ]
+  },
+  "living-epidermis": {
+   "summary": "The living part of the outer skin. Cells in its lowest row keep dividing, and each new cell is pushed upward by those born after it. On the climb it flattens, hardens and dies, and so joins the horny layer.",
+   "facts": [
+    {
+     "label": "Full renewal",
+     "value": "In young adults 28 to 30 days, in the elderly 45 to 50, horny layer included",
+     "source": "Q2"
+    },
+    {
+     "label": "By one estimate",
+     "value": "45 days on the front of the forearm, worked out from how fast dead cells are shed",
+     "source": "Q69"
+    },
+    {
+     "label": "Thickness",
+     "value": "About 0.057 mm on the back of the forearm, the mean of 71 volunteers",
+     "source": "Q5"
+    },
+    {
+     "label": "Layers",
+     "value": "Granular, spiny and basal cells, 8 to 12 deep in all on the back of the hand",
+     "source": "Q13"
+    },
+    {
+     "label": "If keratin fails",
+     "value": "This tough protein gives the cells strength; when it is faulty, rubbing raises blisters",
+     "source": "Q10"
+    }
+   ],
+   "sources": [
+    "Q2"
+   ]
+  },
+  "pigment-cells": {
+   "summary": "Scattered among the lowest cells of the epidermis, these melanocytes make melanin, the main pigment of skin. Through long arms each one supplies about 40 neighbors. Inside them the pigment gathers over the nucleus and helps shield the DNA from sunlight.",
+   "facts": [
+    {
+     "label": "Skin tone",
+     "value": "Everyone has about the same number of these cells; how much pigment they make differs",
+     "source": "Q11"
+    },
+    {
+     "label": "How it is packed",
+     "value": "Darker skin: mostly single grains, at every level. Lighter skin: mostly clusters, low down",
+     "source": "Q12"
+    },
+    {
+     "label": "Suntan",
+     "value": "The slow tan, made of new pigment, shows after several days and peaks at 2 to 3 weeks",
+     "source": "Q11"
+    },
+    {
+     "label": "Back of the hand",
+     "value": "About four times as many of these cells as on the palm, in six body donors",
+     "source": "Q13"
+    },
+    {
+     "label": "Little pigment",
+     "value": "In albinism, years of sun harm the skin more easily and make skin cancer more likely",
+     "source": "Q14"
+    }
+   ],
+   "sources": [
+    "Q9",
+    "Q11"
+   ]
+  },
+  "papillary-dermis": {
+   "summary": "A thin, loose layer just under the epidermis, full of small blood vessels. Its bumps, the papillae, push up into the epidermis and interlock with it. They also feed the living cells above, which have no vessels of their own.",
+   "facts": [
+    {
+     "label": "Papillae",
+     "value": "54 per mm² at ages 18 to 25, 25 at ages 65 to 80 (medians, women's inner forearms)",
+     "source": "Q17"
+    },
+    {
+     "label": "Anchors",
+     "value": "Threads of collagen VII tie the epidermis down; if they fail, rubbing raises blisters",
+     "source": "Q18"
+    },
+    {
+     "label": "Heat control",
+     "value": "Its vessels widen to let body heat out and narrow to keep it in",
+     "source": "Q2"
+    },
+    {
+     "label": "With age",
+     "value": "On the forearm its bumps flatten, and skin resists sideways pull less well",
+     "source": "Q19"
+    },
+    {
+     "label": "On the fingertip",
+     "value": "With the epidermis peeled off, its surface shows the fingerprint in reverse",
+     "source": "Q20"
+    }
+   ],
+   "sources": [
+    "Q15",
+    "Q16",
+    "Q17"
+   ]
+  },
+  "reticular-dermis": {
+   "summary": "The thick, strong main part of the dermis. Its collagen bundles give skin strength, and its elastic fibers let it stretch and spring back. In hairy skin it holds hair roots and oil glands; sweat glands lie at its bottom or just below.",
+   "facts": [
+    {
+     "label": "Collagen bundles",
+     "value": "0.05 mm wide near the top, 0.14 mm deeper down, measured in skin of the thigh",
+     "source": "Q21"
+    },
+    {
+     "label": "Skin thickness",
+     "value": "1.44 mm on average with the epidermis, by ultrasound on the back of the upper forearm",
+     "source": "Q22"
+    },
+    {
+     "label": "Slow to renew",
+     "value": "Half of skin's collagen is replaced in about 15 years",
+     "source": "Q23"
+    },
+    {
+     "label": "With age",
+     "value": "Forearm skin loses collagen; women have less than men at every age",
+     "source": "Q24"
+    },
+    {
+     "label": "If collagen fails",
+     "value": "In Ehlers-Danlos syndromes skin is often very stretchy, and fragile too",
+     "source": "Q25"
+    }
+   ],
+   "sources": [
+    "Q2",
+    "Q15",
+    "Q45"
+   ]
+  },
+  "fat-layer": {
+   "summary": "Lobes of fat between the dermis and the muscle or bone below. They hold the body's heat in, soften knocks and store energy. The layer is thicker in some places than in others, and in some people than in others.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "About 3.3 mm, 2 cm above the wrist creases, by ultrasound in 28 patients in India",
+     "source": "Q26"
+    },
+    {
+     "label": "Fat cells",
+     "value": "Their number is set in youth; losing a lot of weight does not lower it",
+     "source": "Q27"
+    },
+    {
+     "label": "Renewal",
+     "value": "About one fat cell in ten is replaced each year, at every adult age",
+     "source": "Q27"
+    },
+    {
+     "label": "Which layer",
+     "value": "Counted by some as the innermost of the skin's three layers",
+     "source": "Q2"
+    },
+    {
+     "label": "Also called",
+     "value": "Hypodermis, subcutis or subcutaneous layer",
+     "source": "Q2"
+    }
+   ],
+   "sources": [
+    "Q2",
+    "Q16",
+    "Q9",
+    "Q31"
+   ]
+  },
+  "fat-sheets": {
+   "summary": "Strands and sheets of tough tissue that split the fat into lobes and tie the skin down. On the arm they hold it to the sheath over the muscles, with some play to slide; in the fingertip, firmly to the bone.",
+   "facts": [
+    {
+     "label": "In the forearm",
+     "value": "One sheet inside the fat is about 0.4 mm thick, by ultrasound in 30 volunteers",
+     "source": "Q30"
+    },
+    {
+     "label": "In the finger pad",
+     "value": "Cords from under the epidermis to the finger bone hold the pad firm for gripping",
+     "source": "Q31"
+    },
+    {
+     "label": "When infected",
+     "value": "Cords close off small chambers in the fingertip, so swelling there hurts badly",
+     "source": "Q32"
+    },
+    {
+     "label": "Also called",
+     "value": "Skin ligaments; in eight bodies studied, the limbs and most other regions had them",
+     "source": "Q28"
+    }
+   ],
+   "sources": [
+    "Q28",
+    "Q29",
+    "Q31"
+   ]
+  },
+  "hair": {
+   "summary": "A strand of dead cells filled with keratin, the tough protein of nails and outer skin. It lives and grows only at its root, in the skin. Inch for inch, arm hairs weigh less than head hairs, and they stand much farther apart.",
+   "facts": [
+    {
+     "label": "Weight",
+     "value": "An inch of arm hair weighs about 49 micrograms, of head hair 84, in three people",
+     "source": "Q34"
+    },
+    {
+     "label": "Build",
+     "value": "Overlapping scales outside, rods of keratin inside, a core only in thicker hair",
+     "source": "Q33"
+    },
+    {
+     "label": "Color",
+     "value": "Much dark melanin makes it black or brown, very little blond; another kind makes it red",
+     "source": "Q36"
+    },
+    {
+     "label": "As a feeler",
+     "value": "Nerves around its root notice it move, so you feel a touch that never meets the skin",
+     "source": "Q15"
+    },
+    {
+     "label": "Bare places",
+     "value": "None on the palms, soles and lips",
+     "source": "Q33"
+    }
+   ],
+   "sources": [
+    "Q33",
+    "Q2",
+    "Q34",
+    "Q35"
+   ]
+  },
+  "follicle": {
+   "summary": "The pocket in the skin where a hair grows. Sleeves of cells, the root sheaths, wrap the hair on its way up. In the bulb at the bottom, cells around a knob with fine blood vessels, the papilla, divide fast and build the hair.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "About 37 per cm² on the forearm, counted in 55 people",
+     "source": "Q38"
+    },
+    {
+     "label": "On the arm",
+     "value": "A hair grows 22 days in women and 28 in men on average (upper arm, 20 adults)",
+     "source": "Q39"
+    },
+    {
+     "label": "On the scalp",
+     "value": "A hair grows 2 to 6 years; the follicle then shrinks for weeks and rests about 100 days",
+     "source": "Q37"
+    },
+    {
+     "label": "Length",
+     "value": "0.65 mm for the finest hairs, 3.9 mm for thick ones on the scalp",
+     "source": "Q40"
+    },
+    {
+     "label": "Stem cells",
+     "value": "In a bulge on its side; they rebuild the follicle and help wounds heal",
+     "source": "Q37"
+    }
+   ],
+   "sources": [
+    "Q37",
+    "Q33"
+   ]
+  },
+  "hair-muscle": {
+   "summary": "A tiny muscle, the arrector pili, that runs from the side of the hair follicle up to just under the epidermis. Cold makes it shorten: the hair stands up, the skin lifts into a goosebump and the oil gland beside it is squeezed.",
+   "facts": [
+    {
+     "label": "Triggers",
+     "value": "Cold, touch and videos all set it off, in 1,198 spells of goosebumps in eight people",
+     "source": "Q42"
+    },
+    {
+     "label": "What it is for",
+     "value": "Probably a relic of fur, where raised hairs trap warm air and make a body look bigger",
+     "source": "Q33"
+    },
+    {
+     "label": "Still of use?",
+     "value": "Perhaps; in eight people axillary skin cooled before goosebumps and warmed during them",
+     "source": "Q42"
+    },
+    {
+     "label": "Size",
+     "value": "About 1.7 mm long, starting 0.9 mm deep, at fine hairs on the abdomen of young women",
+     "source": "Q43"
+    },
+    {
+     "label": "Nerve",
+     "value": "Sympathetic fibers, the same kind that drives sweating and narrows the skin's vessels",
+     "source": "Q44"
+    }
+   ],
+   "sources": [
+    "Q37",
+    "Q41",
+    "Q9"
+   ]
+  },
+  "oil-gland": {
+   "summary": "Its cells fill up with oil, burst and become part of it. The oil flows into the hair follicle and out onto the skin, where it keeps skin supple, sheds water and holds down bacteria and fungi.",
+   "facts": [
+    {
+     "label": "Where",
+     "value": "Nearly all over, but not on palms and soles; most on scalp, face, back, upper chest",
+     "source": "Q45"
+    },
+    {
+     "label": "Ups and downs",
+     "value": "Output peaks in the first week of life, drops, then climbs again from about age 9",
+     "source": "Q45"
+    },
+    {
+     "label": "Driven by",
+     "value": "Androgens, hormones that make the glands grow and bring the extra oil of puberty",
+     "source": "Q45"
+    },
+    {
+     "label": "Its oil",
+     "value": "Known as sebum",
+     "source": "Q45"
+    },
+    {
+     "label": "Without it",
+     "value": "Hair would lose the coat of oil that keeps it from turning brittle",
+     "source": "Q41"
+    }
+   ],
+   "sources": [
+    "Q45",
+    "Q2"
+   ]
+  },
+  "sweat-gland": {
+   "summary": "A long tube, coiled up at its lower end, where it makes salty water. A duct takes much of the salt back and leads the sweat to a pore. As sweat evaporates, it carries heat away from the body.",
+   "facts": [
+    {
+     "label": "Density",
+     "value": "About 108 per cm² on the back of the forearm, 350 on the finger pad",
+     "source": "Q47"
+    },
+    {
+     "label": "Cooling power",
+     "value": "Each kilogram that evaporates takes about 580 kilocalories of heat with it",
+     "source": "Q46"
+    },
+    {
+     "label": "On the palms",
+     "value": "The glands of palms and soles also answer to feelings, not just to heat",
+     "source": "Q46"
+    },
+    {
+     "label": "In the finger pad",
+     "value": "The duct winds through the horny layer like a corkscrew",
+     "source": "Q48"
+    },
+    {
+     "label": "Without it",
+     "value": "People with too few sweat glands can overheat dangerously in hot weather",
+     "source": "Q49"
+    }
+   ],
+   "sources": [
+    "Q46"
+   ]
+  },
+  "skin-arteries": {
+   "summary": "Two flat nets of small arteries, one where the dermis meets the fat and one high in the dermis, joined by upright branches. From the upper net, fine capillary loops rise into the bumps on top of the dermis and feed the skin.",
+   "facts": [
+    {
+     "label": "Blood flow",
+     "value": "In all the skin, a quarter of a liter a minute at rest, 5 to 7 liters in severe heat",
+     "source": "Q51"
+    },
+    {
+     "label": "In the cold",
+     "value": "Flow can drop almost to nothing, which keeps heat inside",
+     "source": "Q51"
+    },
+    {
+     "label": "Also feed",
+     "value": "Sweat glands and hair follicles, through branches from the lower net",
+     "source": "Q51"
+    },
+    {
+     "label": "Shortcuts",
+     "value": "In the palms some small arteries join veins directly and skip the loops",
+     "source": "Q51"
+    },
+    {
+     "label": "Press test",
+     "value": "Press a fingertip and it turns pale; the color returns as blood flows back",
+     "source": "Q52"
+    }
+   ],
+   "sources": [
+    "Q50",
+    "Q51",
+    "Q15"
+   ]
+  },
+  "skin-veins": {
+   "summary": "Nets of small veins beside the arteries, one high in the dermis, one at the border with the fat. They gather blood from the fine loops above and lead it out of the skin. Valves in the lower ones stop it running back.",
+   "facts": [
+    {
+     "label": "Valves",
+     "value": "In veins 0.07 to 0.12 mm wide, right where the dermis meets the fat",
+     "source": "Q54"
+    },
+    {
+     "label": "In the hand",
+     "value": "On casts of primate hands, human ones too, the top ones follow the fingerprint's furrows",
+     "source": "Q53"
+    },
+    {
+     "label": "In heat",
+     "value": "They fill with extra blood, which helps the skin give off heat",
+     "source": "Q55"
+    },
+    {
+     "label": "Standing still",
+     "value": "After exercise on a hot day, so much blood can linger here that the heart fills poorly",
+     "source": "Q55"
+    }
+   ],
+   "sources": [
+    "Q50",
+    "Q51",
+    "Q53"
+   ]
+  },
+  "skin-nerves": {
+   "summary": "Bundles of nerve fibers climb through the fat and dermis, splitting into thinner ones until single threads enter the epidermis. Some circle the roots of hairs. They bring in feeling and carry orders to hair muscles, sweat glands and blood vessels.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Radial nerve at the back of the forearm, median nerve at the pad of the index finger",
+     "source": "Q57"
+    },
+    {
+     "label": "Around a hair",
+     "value": "Two nets of fibers, one around the neck of the follicle and one around its middle",
+     "source": "Q56"
+    },
+    {
+     "label": "Gentle stroke",
+     "value": "Some fibers in hairy skin answer best to a slow caress, 1 to 10 cm a second",
+     "source": "Q38"
+    },
+    {
+     "label": "When they fail",
+     "value": "Skin can go numb, prickle, burn or hurt",
+     "source": "Q41"
+    }
+   ],
+   "sources": [
+    "Q2",
+    "Q44",
+    "Q56"
+   ]
+  },
+  "bare-endings": {
+   "summary": "Single threads of nerve that shed their wrapping and run up into the epidermis. They sense heat, cold and pain, and so warn of harm.",
+   "facts": [
+    {
+     "label": "How dense",
+     "value": "About 18 per mm of cut skin on the forearm (three studies), 11 on the fingers (one)",
+     "source": "Q70"
+    },
+    {
+     "label": "Two pains",
+     "value": "A sharp one arrives at 5 to 40 m a second, a dull one follows at 0.5 to 2",
+     "source": "Q58"
+    },
+    {
+     "label": "Painful heat",
+     "value": "Opens gates in the endings, some at 40 to 43 °C, others at 52 °C",
+     "source": "Q58"
+    },
+    {
+     "label": "Why chili burns",
+     "value": "Its capsaicin opens gates that painful heat opens too, which may be why both burn",
+     "source": "Q58"
+    },
+    {
+     "label": "Without pain",
+     "value": "People born unable to feel pain can have wounds and broken bones without noticing",
+     "source": "Q61"
+    }
+   ],
+   "sources": [
+    "Q58",
+    "Q9"
+   ]
+  },
+  "touch-corpuscles": {
+   "summary": "Small upright capsules, also called Meissner corpuscles, in the bumps just under the epidermis of hairless skin. They notice light, changing touch: a flutter, a finger gliding over something, or an object about to slip, which lets the hand tighten its grip in time.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "0.08 to 0.15 mm long and 0.02 to 0.04 mm wide",
+     "source": "Q62"
+    },
+    {
+     "label": "Best at",
+     "value": "Vibrations of 10 to 50 a second; they react to dents under 0.01 mm deep",
+     "source": "Q62"
+    },
+    {
+     "label": "Steady touch",
+     "value": "They soon fall silent under it, so they cannot tell how long a touch lasts",
+     "source": "Q62"
+    },
+    {
+     "label": "In the fingertip",
+     "value": "About 6 per mm² in five women aged 53 to 75; an earlier study counted 33",
+     "source": "Q64"
+    },
+    {
+     "label": "With age",
+     "value": "They shrink and become fewer",
+     "source": "Q62"
+    }
+   ],
+   "sources": [
+    "Q62",
+    "Q63",
+    "Q15"
+   ]
+  },
+  "pressure-corpuscles": {
+   "summary": "A large capsule, layered like an onion, in the fat under the dermis of the finger pad. It senses pressure, fine textures and fast vibration, even a vibration that starts some way off. A push that stays the same soon goes unreported.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "1.0 to 2.5 mm long and 0.2 to 0.5 mm thick, in fingers of people aged 78 to 95",
+     "source": "Q67"
+    },
+    {
+     "label": "Number",
+     "value": "24 to 41 in the end of the index finger, on scans of two volunteers",
+     "source": "Q68"
+    },
+    {
+     "label": "Vibration",
+     "value": "Thought to report vibrations of 50 to 300 a second",
+     "source": "Q66"
+    },
+    {
+     "label": "In the hand",
+     "value": "They make up as much as 15% of the skin's touch sensors there",
+     "source": "Q65"
+    },
+    {
+     "label": "Also called",
+     "value": "Pacinian corpuscle",
+     "source": "Q65"
+    }
+   ],
+   "sources": [
+    "Q15",
+    "Q41",
+    "Q65",
+    "Q66"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "Q1",
+   "title": "Histology, Stratum Corneum (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513299/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Morgan B. Murphrey, Julia H. Miao, Patrick M. Zito; StatPearls Publishing LLC, 2022",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q2",
+   "title": "SEER Training Modules: Layers of the Skin",
+   "url": "https://training.seer.cancer.gov/melanoma/anatomy/layers.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q3",
+   "title": "Revealing the Meissner Corpuscles in Human Glabrous Skin Using In Vivo Non-Invasive Imaging Techniques (International Journal of Molecular Sciences, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10138989/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Victor Hugo Pacagnelli Infante, Roland Bennewitz, Anna Lena Klein, Martina C. Meinke",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q4",
+   "title": "Fingerprint ridges allow primates to regulate grip (Proceedings of the National Academy of Sciences, 2020), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33257543/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Seoung-Mok Yum, In-Keun Baek, Dongpyo Hong, Juhan Kim, Kyunghoon Jung, Seontae Kim, Kihoon Eom, Jeongmin Jang, Seonmyeong Kim, Matlabjon Sattorov, Min-Geol Lee, Sungwan Kim, Michael J. Adams, Gun-Sik Park",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q5",
+   "title": "Epidermal thickness at different body sites: relationship to age, gender, pigmentation, blood content, skin type and smoking habits (Acta Dermato-Venereologica, 2003), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14690333/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Jane Sandby-Møller, Thomas Poulsen, Hans Christian Wulf",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q6",
+   "title": "Homogeneous transport in a heterogeneous membrane: water diffusion across human stratum corneum in vivo (Biophysical Journal, 1996), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8913606/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Y. N. Kalia, F. Pirot, R. H. Guy",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q7",
+   "title": "MedlinePlus Genetics: Are fingerprints determined by genetics?",
+   "url": "https://medlineplus.gov/genetics/understanding/traits/fingerprints/",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" MedlinePlus lists its Help Me Understand Genetics handbook, which this page belongs to, as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q9",
+   "title": "Anatomy, Skin (Integument), Epidermis (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470464/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Hani Yousef, Mandy Alhajj, Adegbenro O. Fakoya, Sandeep Sharma; StatPearls Publishing LLC, 2024",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q10",
+   "title": "MedlinePlus Genetics: Epidermolysis bullosa simplex",
+   "url": "https://medlineplus.gov/genetics/condition/epidermolysis-bullosa-simplex/",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" Summaries on Genetics pages are listed as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q11",
+   "title": "Clinical and Biological Characterization of Skin Pigmentation Diversity and Its Consequences on UV Impact (International Journal of Molecular Sciences, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6163216/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Sandra Del Bino, Christine Duval, Françoise Bernerd",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q12",
+   "title": "Melanosome Distribution in Keratinocytes in Different Skin Types: Melanosome Clusters Are Not Degradative Organelles (Journal of Investigative Dermatology, 2018), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29054596/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Ilse Hurbain, Maryse Romao, Peggy Sextius, Emilie Bourreau, Céline Marchal, Françoise Bernerd, Christine Duval, Graça Raposo",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q13",
+   "title": "Characterization of the human ridged and non-ridged skin: a comprehensive histological, histochemical and immunohistochemical analysis (Histochemistry and Cell Biology, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6328512/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "A. Vela-Romera, V. Carriel, M. A. Martín-Piedra, J. Aneiros-Fernández, F. Campos, J. Chato-Astrain, N. Prados-Olleta, A. Campos, M. Alaminos, I. Garzón",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q14",
+   "title": "MedlinePlus Genetics: Oculocutaneous albinism",
+   "url": "https://medlineplus.gov/genetics/condition/oculocutaneous-albinism/",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" Summaries on Genetics pages are listed as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q15",
+   "title": "Histology, Dermis (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535346/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Thomas M. Brown, Karthik Krishnamurthy; StatPearls Publishing LLC, 2022",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q16",
+   "title": "Physiology, Integument (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554386/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Joyce Y. Kim, Harry Dao; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q17",
+   "title": "Topically applied vitamin C increases the density of dermal papillae in aged human skin (BMC Dermatology, 2004)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC522805/",
+   "licence": "Creative Commons Attribution 2.0 Generic (CC BY 2.0)",
+   "credit": "Kirsten Sauermann, Sören Jaspers, Urte Koop, Horst Wenck",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q18",
+   "title": "MedlinePlus Genetics: Dystrophic epidermolysis bullosa",
+   "url": "https://medlineplus.gov/genetics/condition/dystrophic-epidermolysis-bullosa/",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" Summaries on Genetics pages are listed as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q19",
+   "title": "Comparative analysis of intrinsic skin aging between Caucasian and Asian subjects by slide-free in vivo harmonic generation microscopy (Journal of Biophotonics, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7894538/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Kuan-Hung Lin, Yi-Hua Liao, Ming-Liang Wei, Chi-Kuang Sun",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q20",
+   "title": "Scanning electron microscopic structure of the finger print as related to the dermal surface (The Anatomical Record, 1984), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6711837/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Y. Misumi, T. Akiyoshi",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q21",
+   "title": "Combined multiphoton imaging and biaxial tissue extension for quantitative analysis of geometric fiber organization in human reticular dermis (Scientific Reports, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6650477/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Maho Ueda, Susumu Saito, Teruasa Murata, Tomoko Hirano, Ryoma Bise, Kenji Kabashima, Shigehiko Suzuki",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q22",
+   "title": "High frequency ultrasound to assess skin thickness in healthy adults (Vaccine, 2017), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27496276/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "T. J. S. Van Mulder, M. de Koeijer, H. Theeten, D. Willems, P. Van Damme, M. Demolder, G. De Meyer, K. C. L. Beyers, V. Vankerckhoven",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q23",
+   "title": "Effect of collagen turnover on the accumulation of advanced glycation end products (Journal of Biological Chemistry, 2000), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10976109/",
+   "licence": "Creative Commons Attribution (CC BY), as listed by Europe PMC; only the abstract was read",
+   "credit": "N. Verzijl, J. DeGroot, S. R. Thorpe, R. A. Bank, J. N. Shaw, T. J. Lyons, J. W. Bijlsma, F. P. Lafeber, J. W. Baynes, J. M. TeKoppele",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q24",
+   "title": "The influence of age and sex on skin thickness, skin collagen and density (British Journal of Dermatology, 1975), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1220811/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "S. Shuster, M. M. Black, E. McVitie",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q25",
+   "title": "MedlinePlus Genetics: Ehlers-Danlos syndrome",
+   "url": "https://medlineplus.gov/genetics/condition/ehlers-danlos-syndrome/",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" Summaries on Genetics pages are listed as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q26",
+   "title": "An Intraoperative Study of Flap Thickness Between Medial Sural Artery, Anterolateral Thigh, and Radial Forearm Flaps (Plastic and Reconstructive Surgery Global Open, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12165665/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Ansarul Haq, Veena K. Singh, Shreosi Sarkar",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q27",
+   "title": "Dynamics of fat cell turnover in humans (Nature, 2008), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18454136/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Kirsty L. Spalding, Erik Arner, Pål O. Westermark, Samuel Bernard, Bruce A. Buchholz, Olaf Bergmann, Lennart Blomqvist, Johan Hoffstedt, Erik Näslund, Tom Britton, Hernan Concha, Moustapha Hassan, Mikael Rydén, Jonas Frisén, Peter Arner",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q28",
+   "title": "Skin ligaments: regional distribution and variation in morphology (Clinical Anatomy, 2004), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15108331/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Lance G. Nash, Mark N. Phillips, Helen Nicholson, Russell Barnett, Ming Zhang",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q29",
+   "title": "The Human Superficial Fascia: A Narrative Review (International Journal of Molecular Sciences, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11818326/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Caterina Fede, Claudia Clair, Carmelo Pirri, Lucia Petrelli, Xiaoxiao Zhao, Yunfeng Sun, Veronica Macchi, Carla Stecco",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q30",
+   "title": "Ultrasound Imaging of the Superficial Fascia in the Upper Limb: Arm and Forearm (Diagnostics, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9406830/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Carmelo Pirri, Nina Pirri, Diego Guidolin, Veronica Macchi, Raffaele De Caro, Carla Stecco",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q31",
+   "title": "Pulp nonfiction: microscopic anatomy of the digital pulp space (Plastic and Reconstructive Surgery, 2004), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14758214/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Randy M. Hauck, Linda Camp, H. Paul Ehrlich, Gregory C. Saggers, Dennis R. Banducci, William P. Graham",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q32",
+   "title": "Felon (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK430933/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Naomi M. Nardi, Edward J. McDonald, Hasnain A. Syed, Timothy J. Schaefer; StatPearls Publishing LLC, 2024",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q33",
+   "title": "Physiology, Hair (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499948/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Ezra Hoover, Mandy Alhajj, Jose L. Flores; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q34",
+   "title": "Hair Proteome Variation at Different Body Locations on Genetically Variant Peptide Detection for Protein-Based Human Identification (Scientific Reports, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6529471/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Fanny Chu, Katelyn E. Mason, Deon S. Anex, A. Daniel Jones, Bradley R. Hart",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q35",
+   "title": "Towards a body hair atlas of women of caucasian ethnicity (International Journal of Cosmetic Science, 2016), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26707916/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "D. Schweiger, A. Hoff, S. Scheede, F. Fischer, J. Tilsner, J. Lüttke, Y. Neumann, R. Hagens",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q36",
+   "title": "MedlinePlus Genetics: Is hair color determined by genetics?",
+   "url": "https://medlineplus.gov/genetics/understanding/traits/haircolor/",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" MedlinePlus lists its Help Me Understand Genetics handbook, which this page belongs to, as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q37",
+   "title": "Anatomy, Hair Follicle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470321/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Julianna L. Martel, Julia H. Miao, Talel Badri, Adegbenro O. Fakoya; StatPearls Publishing LLC, 2024",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q38",
+   "title": "The relation between human hair follicle density and touch perception (Scientific Reports, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451466/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Emma H. Jönsson, Johanna Bendas, Kerstin Weidner, Johan Wessberg, Håkan Olausson, Helena Backlund Wasling, Ilona Croy",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q39",
+   "title": "The hair cycle on the human thigh and upper arm (British Journal of Dermatology, 1985), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/4015973/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "S. V. Seago, F. J. Ebling",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q40",
+   "title": "Morphometry of human terminal and vellus hair follicles (Experimental Dermatology, 2007), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17927578/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Annika Vogt, Sabrina Hadam, Marc Heiderhoff, Heike Audring, Juergen Lademann, Wolfram Sterry, Ulrike Blume-Peytavi",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q41",
+   "title": "SEER Training Modules: Anatomy of the Skin",
+   "url": "https://training.seer.cancer.gov/melanoma/anatomy/",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q42",
+   "title": "Diverse stimuli induce piloerection and yield varied autonomic responses in humans (Biology Open, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11391818/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Jonathon McPhetres",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q43",
+   "title": "Quantitative characterization of 3D structure of vellus hair arrector pili muscles by micro CT (Skin Research and Technology, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9907649/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Tomonobu Ezure, Satoshi Amano, Kyoichi Matsuzaki",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q44",
+   "title": "Architecture of the Cutaneous Autonomic Nervous System (Frontiers in Neurology, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6746903/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Patrick Glatte, Sylvia J. Buchmann, Mido Max Hijazi, Ben Min-Woo Illigens, Timo Siepmann",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q45",
+   "title": "Physiology, Sebaceous Glands (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499819/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Felix A. Garza, Karthik Krishnamurthy; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q46",
+   "title": "Physiology of sweat gland function: The roles of sweating and sweat composition in human health (Temperature, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6773238/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Lindsay B. Baker",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q47",
+   "title": "Regional variations in transepidermal water loss, eccrine sweat gland density, sweat secretion rates and electrolyte composition in resting and exercising humans (Extreme Physiology & Medicine, 2013)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3710196/",
+   "licence": "Creative Commons Attribution 2.0 Generic (CC BY 2.0)",
+   "credit": "Nigel A. S. Taylor, Christiano A. Machado-Moreira",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q48",
+   "title": "Morphology of human sweat ducts observed by optical coherence tomography and their frequency of resonance in the terahertz frequency region (Scientific Reports, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4357862/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Saroj R. Tripathi, Eisuke Miyata, Paul Ben Ishai, Kodo Kawase",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q49",
+   "title": "MedlinePlus Genetics: Hypohidrotic ectodermal dysplasia",
+   "url": "https://medlineplus.gov/genetics/condition/hypohidrotic-ectodermal-dysplasia/",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" Summaries on Genetics pages are listed as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q50",
+   "title": "The cutaneous microcirculation (Journal of Investigative Dermatology Symposium Proceedings, 2000), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11147672/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "I. M. Braverman",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q51",
+   "title": "Historical reviews of the assessment of human cardiovascular function: interrogation and understanding of the control of skin blood flow (European Journal of Applied Physiology, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6969866/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "David A. Low, Helen Jones, N. Tim Cable, Lacy M. Alexander, W. Larry Kenney",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q52",
+   "title": "Capillary Refill Time (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557753/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Kanokporn Pongvirat, Kristine Song, Erica J. Ross; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q53",
+   "title": "Scanning electron microscopy of the capillary loops in the dermal papillae of the hand in primates, including man (Journal of Electron Microscopy Technique, 1991), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1797987/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "A. Ikeda, N. Umeda, K. Tsuda, S. Ohta",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q54",
+   "title": "Ultrastructure of the human dermal microcirculation. IV. Valve-containing collecting veins at the dermal-subcutaneous junction (Journal of Investigative Dermatology, 1983), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6631054/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "I. M. Braverman, A. Keh-Yen",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q55",
+   "title": "Post-exercise Body Cooling: Skin Blood Flow, Venous Pooling, and Orthostatic Intolerance (Frontiers in Sports and Active Living, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8165173/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Afton D. Seeley, Gabrielle E. W. Giersch, Nisha Charkoudian",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q56",
+   "title": "Anatomy, Hair (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513312/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Morgan B. Murphrey, Sanjay Agarwal, Patrick M. Zito; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q57",
+   "title": "Anatomy, Shoulder and Upper Limb, Cutaneous Innervation (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545249/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Peter Baglien, Matthew A. Varacallo; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q58",
+   "title": "Physiology, Nociception (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551562/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Scott A. Armstrong, Michael J. Herr; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q61",
+   "title": "MedlinePlus Genetics: Channelopathy-associated congenital insensitivity to pain",
+   "url": "https://medlineplus.gov/genetics/condition/channelopathy-associated-congenital-insensitivity-to-pain/",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" Summaries on Genetics pages are listed as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q62",
+   "title": "Histology, Meissner Corpuscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK518980/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Meghan A. Piccinin, Julia H. Miao, Janice Schwartz; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q63",
+   "title": "Human Meissner Corpuscles: From Classical Morphology to Molecular Mechanobiology and Clinical Significance (Brain Sciences, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13800413/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "José A. Vega, Elda Alba-Suárez, Patricia Cuendias, Yolanda García-Mesa",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q64",
+   "title": "Re-evaluation of the distribution of Meissner’s corpuscles in human skin (Anatomy & Cell Biology, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7527120/",
+   "licence": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0); used for facts only, no text copied",
+   "credit": "Sang Hyun Kim, Young Ho Lee",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q65",
+   "title": "Physiology, Mechanoreceptors (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK541068/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Franklin Iheanacho, Anantha Ramana Vellipuram; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q66",
+   "title": "Contribution of remote Pacinian corpuscles to flutter-range frequency discrimination in humans (Scientific Reports, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11564733/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Saad S. Nagi, Sarah McIntyre, Kevin K. W. Ng, David A. Mahns, Ingvars Birznieks, Richard M. Vickery",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q67",
+   "title": "Tree of Vater-Pacinian corpuscles in the human finger and thumb: a comparison between the late fetal stage and old age (Surgical and Radiologic Anatomy, 2018), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28653179/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Komei Kobayashi, Kwang Ho Cho, Masahito Yamamoto, Keisuke Mitomo, Gen Murakami, Hiroshi Abe, Shinichi Abe",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q68",
+   "title": "Novel observations of Pacinian corpuscle distribution in the hands and feet based on high-resolution 7-T MRI in healthy volunteers (Skeletal Radiology, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8035111/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Christoph Germann, Reto Sutter, Daniel Nanz",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q69",
+   "title": "Epidermal 'turnover time'--a new examination (British Journal of Dermatology, 1977), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/871385/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "P. R. Bergstresser, J. R. Taylor",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "Q70",
+   "title": "Intraepidermal Nerve Fiber Density as an Indicator of Neuropathy Predisposition: A Systematic Review with Meta-Analysis (Diagnostics, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12154223/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Alexandros Samolis, Theodore Troupis, Constantinus Politis, Nikos Pantazis, George Triantafyllou, George Tsakotos, Thomas Tegos, Nikolaos Lazaridis, Konstantinos Natsis, Maria Piagkou",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

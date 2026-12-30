@@ -1,0 +1,191 @@
+/* The view block (view.js): which side faces the viewer, nearer, farther; and the pad that opens beside it. */
+.ex-view {
+  right: 16px;
+  bottom: calc(max(16px, env(safe-area-inset-bottom)) + 132px);
+  width: 56px;
+  overflow: hidden;
+}
+.ex-view button {
+  flex-direction: column;
+  width: 100%;
+  height: 52px;
+  font-size: 11px; /* "Right side" has to fit */
+  letter-spacing: -0.02em;
+  line-height: 14px;
+  white-space: nowrap;
+}
+.ex-view button + button {
+  border-top: 1px solid var(--hair);
+}
+.ex-view button:first-child svg {
+  width: 26px;
+  height: 26px;
+}
+.ex-view [aria-expanded="true"] {
+  background-color: var(--tile-2);
+}
+
+.ex-pad {
+  right: 80px;
+  bottom: calc(max(16px, env(safe-area-inset-bottom)) + 132px);
+  width: 212px;
+  padding: 8px;
+  display: grid;
+  gap: 6px;
+  transition:
+    opacity 160ms linear,
+    translate 220ms var(--ease),
+    visibility 0s;
+}
+.ex-pad[data-off] {
+  opacity: 0;
+  visibility: hidden;
+  translate: 8px 0;
+  transition-delay: 0s, 0s, 220ms;
+}
+.ex-pad p {
+  margin: 0;
+  padding: 0 4px;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--fg-muted);
+}
+.ex-pad > div {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 6px;
+}
+.ex-pad button {
+  grid-column: span 6;
+  height: 48px;
+  background-color: var(--tile);
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+/* Front, Back and Above in one row, or the four arrows. */
+.ex-pad [data-three] button:nth-child(-n + 3) {
+  grid-column: span 4;
+}
+.ex-pad > div:last-child button {
+  grid-column: span 3;
+}
+.ex-pad [aria-pressed="true"] {
+  background-color: var(--tile-2);
+  box-shadow: inset 0 0 0 1.5px var(--accent);
+}
+@media (hover: hover) {
+  .ex-pad button:hover {
+    background-color: var(--tile-2);
+  }
+}
+/* A small phone on its side: the block is lower, and the pad comes down over the strip, or they would reach the top row. */
+@media (max-width: 759.98px) and (max-height: 420px) {
+  .ex-view button {
+    height: 44px;
+  }
+  .ex-pad {
+    bottom: calc(max(16px, env(safe-area-inset-bottom)) + 70px);
+  }
+}
+
+/* A computer page at 400 percent: no room for the block. Keys and gestures do the same. */
+@media (max-width: 559.98px) and (max-height: 319.98px) {
+  .ex-view {
+    display: none;
+  }
+}
+
+/* A computer: the block at the left, the pad to its right and as high. */
+@media (min-width: 760px), (min-width: 560px) and (max-width: 759.98px) and (max-height: 499.98px) {
+  .ex-view {
+    left: 24px;
+    right: auto;
+    bottom: 24px;
+  }
+  .ex-pad {
+    left: 88px;
+    right: auto;
+    bottom: 24px;
+    width: 208px;
+    padding: 7px 8px;
+  }
+  .ex-pad[data-off] {
+    translate: -8px 0;
+  }
+  .ex-pad button {
+    height: 36px;
+    border-radius: 10px;
+  }
+}
+/* Where the bar is in the way, the pad stands above it, and in a lower window beside the systems. */
+@media (min-width: 760px) and (max-width: 1023.98px), (min-width: 560px) and (max-width: 759.98px) and (max-height: 499.98px) {
+  .ex-pad {
+    bottom: 156px;
+  }
+}
+@media (min-width: 760px) and (max-width: 1023.98px) and (max-height: 843.98px), (min-width: 560px) and (max-width: 759.98px) and (max-height: 499.98px) {
+  .ex-pad {
+    left: 264px;
+  }
+}
+/* A low window, such as a phone on its side: the view block stands beside the systems. */
+@media (min-width: 760px) and (max-height: 723.98px), (min-width: 560px) and (max-width: 759.98px) and (max-height: 499.98px) {
+  .ex-view {
+    left: 272px;
+  }
+  .ex-pad {
+    left: 360px;
+    bottom: 156px;
+  }
+  /* In a quiz the systems are away. */
+  .ex[data-quiz] .ex-view {
+    left: 24px;
+  }
+  .ex[data-quiz] .ex-pad {
+    left: 88px;
+    bottom: 24px;
+  }
+}
+/* With a part open in a narrow window the systems are away, and leave their place. */
+@media (min-width: 760px) and (max-width: 999.98px) and (max-height: 843.98px), (min-width: 560px) and (max-width: 759.98px) and (max-height: 499.98px) {
+  .ex[data-sheet] .ex-pad {
+    left: 88px;
+  }
+}
+@media (min-width: 760px) and (max-width: 999.98px) and (max-height: 723.98px), (min-width: 560px) and (max-width: 759.98px) and (max-height: 499.98px) {
+  .ex[data-sheet] .ex-view {
+    left: 24px;
+  }
+  .ex[data-sheet] .ex-pad {
+    bottom: 24px;
+  }
+}
+
+@media (min-width: 560px) and (max-width: 759.98px) and (max-height: 499.98px) {
+  .ex[data-figures] .ex-view {
+    left: 24px;
+  }
+}
+
+@media (pointer: coarse) {
+  .ex-pad {
+    width: 212px;
+  }
+  .ex-pad button {
+    height: 44px;
+  }
+}
+@media (pointer: coarse) and (min-width: 560px) and (max-height: 499.98px) {
+  .ex-pad {
+    left: min(360px, 100% - 236px);
+    bottom: min(156px, 100% - 204px); /* the larger buttons stay in the window */
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ex-pad,
+  .ex-pad[data-off] {
+    transition: none;
+  }
+}

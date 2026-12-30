@@ -1,0 +1,140 @@
+{
+  "serosa-living": [
+    {"hex": "#fcbfc8", "from": "outside-living-2-sun2025", "file": "fsurg-12-1656058-g002.jpg", "box": [235, 330, 250, 345], "note": "color in life: outer coat in full lamp light, close to the brightest the picture can show"},
+    {"hex": "#b37478", "from": "outside-living-2-sun2025", "file": "fsurg-12-1656058-g002.jpg", "box": [290, 395, 330, 415], "note": "color in life: outer coat in half shade"},
+    {"hex": "#a7777a", "from": "outside-living-2-sun2025", "file": "fsurg-12-1656058-g002.jpg", "box": [640, 385, 670, 405], "note": "color in life: outer coat in half shade, beside the fat, fine vessels in it"},
+    {"hex": "#95626a", "from": "outside-living-sun2025", "file": "fsurg-12-1656058-g001.jpg", "box": [682, 105, 698, 122], "note": "color in life: front wall near the cardia between two vessel trees, dim light"}
+  ],
+  "serosa-fresh": [
+    {"hex": "#9a5b54", "from": "outside-inside-fresh-friis2023", "file": "friis2023_fig1.jpg", "box": [440, 152, 470, 172], "note": "dome, clean dull patch; true white is not in the picture"},
+    {"hex": "#a55d52", "from": "outside-inside-fresh-friis2023", "file": "friis2023_fig1.jpg", "box": [455, 350, 490, 370], "note": "upper body, same picture"},
+    {"hex": "#aa5d50", "from": "outside-vessels-fresh-lee2020", "file": "12957_2020_2013_Fig4_HTML.jpg", "box": [160, 200, 178, 210], "note": "lower body near the greater curve, between vessels"},
+    {"hex": "#be624c", "from": "outside-vessels-fresh-lee2020", "file": "12957_2020_2013_Fig4_HTML.jpg", "box": [225, 150, 240, 165], "note": "lower body, with some glare around it"}
+  ],
+  "omentum-fat-living": [
+    {"hex": "#fbaf7a", "from": "outside-living-sun2025", "file": "fsurg-12-1656058-g001.jpg", "box": [150, 55, 168, 70], "note": "color in life: fat in the lesser omentum, well lit"},
+    {"hex": "#d8956f", "from": "outside-living-2-sun2025", "file": "fsurg-12-1656058-g002.jpg", "box": [62, 143, 82, 153], "note": "color in life: smooth fat lobe of the omentum"},
+    {"hex": "#ad6d4e", "from": "outside-living-sun2025", "file": "fsurg-12-1656058-g001.jpg", "box": [300, 118, 325, 135], "note": "color in life: fat in shade"}
+  ],
+  "omentum-fat-fresh": [
+    {"hex": "#b06e4d", "from": "outside-inside-fresh-friis2023", "file": "friis2023_fig1.jpg", "box": [297, 227, 304, 241], "note": "small fat lobe at the edge near the dome"},
+    {"hex": "#c2500e", "from": "outside-vessels-fresh-lee2020", "file": "12957_2020_2013_Fig4_HTML.jpg", "box": [225, 215, 245, 230], "note": "greater omentum; the camera exaggerates the orange"}
+  ],
+  "artery-living": [
+    {"hex": "#f4606f", "from": "outside-living-2-sun2025", "file": "fsurg-12-1656058-g002.jpg", "box": [141, 163, 144, 171], "note": "color in life: small winding artery on the fat; only 3 pixels wide"},
+    {"hex": "#fa6858", "from": "outside-living-2-sun2025", "file": "fsurg-12-1656058-g002.jpg", "box": [146, 180, 149, 184], "note": "color in life: the same small artery farther along; only 3 pixels wide"},
+    {"hex": "#c64249", "from": "outside-living-2-sun2025", "file": "fsurg-12-1656058-g002.jpg", "box": [144, 131, 148, 137], "note": "color in life: dark coil of the same artery"}
+  ],
+  "wall-vessel-living": [
+    {"hex": "#7a2a36", "from": "outside-living-sun2025", "file": "fsurg-12-1656058-g001.jpg", "box": [320, 301, 325, 307], "note": "color in life: stem of a vessel tree under the coat of the front wall; artery or vein is not told"}
+  ],
+  "vein-living": [
+    {"hex": "#8e6d87", "from": "outside-living-sun2025", "file": "fsurg-12-1656058-g001.jpg", "box": [674, 496, 688, 508], "note": "color in life: wide smooth lilac vessel behind the stomach; that it is a vein is by eye, the caption does not name it"},
+    {"hex": "#9a6a84", "from": "outside-living-sun2025", "file": "fsurg-12-1656058-g001.jpg", "box": [288, 533, 300, 541], "note": "color in life: the same kind of vessel in panel e, a little glare in the patch"}
+  ],
+  "vagus-living": [
+    {"hex": "#f6c2ba", "from": "outside-living-sun2025", "file": "fsurg-12-1656058-g001.jpg", "box": [618, 322, 622, 326], "note": "color in life: back vagal trunk, named by the caption; cord 4 to 6 pixels wide"},
+    {"hex": "#f8ccc0", "from": "outside-living-sun2025", "file": "fsurg-12-1656058-g001.jpg", "box": [184, 104, 187, 116], "note": "color in life: pale cord in panel a; that it is the liver branch of the front trunk is by eye"}
+  ],
+  "esophagus-muscle-living": [
+    {"hex": "#e99198", "from": "outside-living-sun2025", "file": "fsurg-12-1656058-g001.jpg", "box": [562, 262, 584, 282], "note": "color in life: outer muscle of the last stretch of the esophagus, lit"},
+    {"hex": "#d97b77", "from": "outside-living-sun2025", "file": "fsurg-12-1656058-g001.jpg", "box": [575, 325, 597, 340], "note": "color in life: the same muscle in half shade"}
+  ],
+  "muscle-circular-living": [
+    {"hex": "#c69ea6", "from": "muscle-living-sorge2026", "file": "10-1055-a-2801-5227_28306341.jpg", "box": [520, 330, 548, 355], "note": "color in life: bared muscle seen from inside, circular part by eye"},
+    {"hex": "#c0999b", "from": "muscle-living-sorge2026", "file": "10-1055-a-2801-5227_28306341.jpg", "box": [470, 370, 500, 392], "note": "color in life: bared muscle seen from inside, circular part by eye"}
+  ],
+  "muscle-oblique-living": [
+    {"hex": "#c9a8ac", "from": "muscle-living-sorge2026", "file": "10-1055-a-2801-5227_28306341.jpg", "box": [560, 235, 580, 250], "note": "color in life: bared slanting bundles, oblique part by eye"},
+    {"hex": "#b67779", "from": "muscle-living-sorge2026", "file": "10-1055-a-2801-5227_28306341.jpg", "box": [455, 205, 480, 218], "note": "color in life: the same bundles where blood lies between them"}
+  ],
+  "muscle-ring-fixed": [
+    {"hex": "#c9837d", "from": "pylorus-cut-hur2021", "file": "41598_2021_99463_Fig1_HTML.jpg", "box": [335, 150, 365, 164], "note": "cut face of the pyloric ring, upper lip"},
+    {"hex": "#db9c9a", "from": "pylorus-cut-hur2021", "file": "41598_2021_99463_Fig1_HTML.jpg", "box": [170, 340, 188, 365], "note": "cut face of the pyloric ring, lower lip"}
+  ],
+  "muscle-circular-fixed": [
+    {"hex": "#e1a6a8", "from": "pylorus-cut-hur2021", "file": "41598_2021_99463_Fig1_HTML.jpg", "box": [440, 330, 475, 350], "note": "circular bundles of the pyloric canal"}
+  ],
+  "muscle-long-fixed": [
+    {"hex": "#e9aaac", "from": "pylorus-cut-hur2021", "file": "41598_2021_99463_Fig1_HTML.jpg", "box": [440, 98, 470, 110], "note": "lengthwise layer on the lesser-curve side, paler than the ring"},
+    {"hex": "#ebacad", "from": "pylorus-cut-hur2021", "file": "41598_2021_99463_Fig1_HTML.jpg", "box": [230, 460, 260, 472], "note": "lengthwise layer on the greater-curve side"}
+  ],
+  "submucosa-edge-living": [
+    {"hex": "#c19aa2", "from": "muscle-living-sorge2026", "file": "10-1055-a-2801-5227_28306341.jpg", "box": [713, 196, 719, 226], "note": "color in life: gray-pink rim at the edge of the removed patch; that this is submucosa is by eye"}
+  ],
+  "lining-cardia-living": [
+    {"hex": "#b0594e", "from": "inside-living-bai2025", "file": "fmed-12-1578285-g001.jpg", "box": [300, 130, 330, 150], "note": "color in life: stomach side of the jagged line"},
+    {"hex": "#ac6a64", "from": "inside-living-bai2025", "file": "fmed-12-1578285-g001.jpg", "box": [650, 170, 675, 190], "note": "color in life: stomach side of the jagged line, next panel"}
+  ],
+  "lining-fundus-living": [
+    {"hex": "#d29288", "from": "inside-living-bai2025", "file": "fmed-12-1578285-g001.jpg", "box": [45, 650, 70, 670], "note": "color in life: tops of the winding folds"},
+    {"hex": "#b87c76", "from": "inside-living-bai2025", "file": "fmed-12-1578285-g001.jpg", "box": [128, 585, 140, 600], "note": "color in life: grooves between the folds"}
+  ],
+  "lining-body-living": [
+    {"hex": "#fdcbc4", "from": "inside-living-bai2025", "file": "fmed-12-1578285-g001.jpg", "box": [300, 690, 330, 715], "note": "color in life: thick fold, close to the lamp, almost overexposed"},
+    {"hex": "#b4756e", "from": "inside-living-bai2025", "file": "fmed-12-1578285-g001.jpg", "box": [372, 700, 390, 730], "note": "color in life: shaded side of a thick fold"}
+  ],
+  "lining-notch-living": [
+    {"hex": "#c28278", "from": "inside-living-bai2025", "file": "fmed-12-1578285-g001.jpg", "box": [680, 690, 710, 720], "note": "color in life: angular notch"}
+  ],
+  "lining-antrum-living": [
+    {"hex": "#bc716f", "from": "inside-living-bai2025", "file": "fmed-12-1578285-g001.jpg", "box": [160, 830, 190, 855], "note": "color in life: antrum, lit"},
+    {"hex": "#a15149", "from": "inside-living-bai2025", "file": "fmed-12-1578285-g001.jpg", "box": [45, 830, 80, 865], "note": "color in life: antrum, shaded"}
+  ],
+  "lining-pylorus-living": [
+    {"hex": "#fec6c6", "from": "inside-living-bai2025", "file": "fmed-12-1578285-g001.jpg", "box": [380, 960, 410, 985], "note": "color in life: lip of the closed pylorus, close to the lamp"},
+    {"hex": "#c57a7a", "from": "inside-living-bai2025", "file": "fmed-12-1578285-g001.jpg", "box": [280, 900, 310, 925], "note": "color in life: lip of the closed pylorus, half shade"},
+    {"hex": "#ea5e57", "from": "pylorus-living-ignis2007", "file": "Stomach_endoscopy_1.jpg", "box": [800, 330, 850, 370], "note": "color in life: beside the open pylorus; older camera, redder than the capsule pictures"}
+  ],
+  "lining-fresh": [
+    {"hex": "#b16959", "from": "outside-inside-fresh-friis2023", "file": "friis2023_fig1.jpg", "box": [1123, 484, 1134, 489], "note": "top of a fold of the body"},
+    {"hex": "#a44d45", "from": "outside-inside-fresh-friis2023", "file": "friis2023_fig1.jpg", "box": [1282, 584, 1300, 590], "note": "fold of the body, redder side"},
+    {"hex": "#9e4d3a", "from": "outside-inside-fresh-friis2023", "file": "friis2023_fig1.jpg", "box": [1035, 125, 1070, 140], "note": "smooth part of the dome"},
+    {"hex": "#632f23", "from": "outside-inside-fresh-friis2023", "file": "friis2023_fig1.jpg", "box": [938, 340, 942, 352], "note": "groove between two folds"},
+    {"hex": "#ba6950", "from": "outside-vessels-fresh-lee2020", "file": "12957_2020_2013_Fig4_HTML.jpg", "box": [575, 92, 595, 107], "note": "opened lower part of a stomach, flat stretch with small red points"},
+    {"hex": "#c36348", "from": "outside-vessels-fresh-lee2020", "file": "12957_2020_2013_Fig4_HTML.jpg", "box": [625, 190, 645, 205], "note": "opened lower part of a stomach, another stretch"}
+  ],
+  "lining-autopsy-state-unknown": [
+    {"hex": "#665645", "from": "opened-autopsy-collado2012", "file": "An_open_stomach.jpg", "box": [440, 275, 465, 290], "note": "folds of the body, browned after death: do not use as a color"}
+  ],
+  "esophagus-lining-living": [
+    {"hex": "#ba7e86", "from": "inside-living-bai2025", "file": "fmed-12-1578285-g001.jpg", "box": [420, 115, 445, 135], "note": "color in life: just above the jagged line"},
+    {"hex": "#b9787e", "from": "inside-living-bai2025", "file": "fmed-12-1578285-g001.jpg", "box": [440, 150, 470, 175], "note": "color in life: esophagus next to the same line"},
+    {"hex": "#dfaab8", "from": "inside-living-bai2025", "file": "fmed-12-1578285-g001.jpg", "box": [108, 440, 138, 465], "note": "color in life: just above the jagged line, close to the lamp"},
+    {"hex": "#a97671", "from": "duodenum-living-gomes2024", "file": "cureus-0016-00000076467-i01.jpg", "box": [230, 170, 260, 190], "note": "color in life: esophagus, half shade"}
+  ],
+  "duodenum-bulb-living": [
+    {"hex": "#e88a6a", "from": "duodenum-living-gomes2024", "file": "cureus-0016-00000076467-i01.jpg", "box": [160, 320, 190, 350], "note": "color in life: first part, well lit, slightly yellow lamp"},
+    {"hex": "#b05e4f", "from": "duodenum-living-gomes2024", "file": "cureus-0016-00000076467-i01.jpg", "box": [225, 260, 250, 285], "note": "color in life: first part, half shade"}
+  ],
+  "duodenum-folds-living": [
+    {"hex": "#d99561", "from": "duodenum-living-gomes2024", "file": "cureus-0016-00000076467-i01.jpg", "box": [590, 235, 615, 250], "note": "color in life: ring fold of the second part, yellowish lamp"}
+  ],
+  "small-bowel-living": [
+    {"hex": "#bb6b6a", "from": "inside-living-bai2025", "file": "fmed-12-1578285-g001.jpg", "box": [570, 970, 595, 990], "note": "color in life: small bowel beyond the pylorus, exact place not told, neutral lamp"}
+  ],
+  "gland-surface-cells-stained": [
+    {"hex": "#f69dc3", "from": "gland-slide-nephron", "file": "Normal_gastric_mucosa_low_mag.jpg", "box": [480, 320, 500, 345], "note": "stain, not a color in life: mucus-filled cells lining a pit, cut flat"}
+  ],
+  "gland-pit-base-stained": [
+    {"hex": "#ba5397", "from": "gland-slide-nephron", "file": "Normal_gastric_mucosa_low_mag.jpg", "box": [640, 290, 665, 330], "note": "stain, not a color in life: base of a pit, crowded nuclei"}
+  ],
+  "gland-parietal-stained": [
+    {"hex": "#f584ad", "from": "gland-slide-nephron", "file": "Normal_gastric_mucosa_low_mag.jpg", "box": [860, 460, 900, 500], "note": "stain, not a color in life: pink zone of acid (parietal) cells"}
+  ],
+  "gland-chief-stained": [
+    {"hex": "#bb6cac", "from": "gland-slide-nephron", "file": "Normal_gastric_mucosa_low_mag.jpg", "box": [1120, 860, 1150, 890], "note": "stain, not a color in life: lilac deep zone of chief cells"}
+  ],
+  "gland-loose-tissue-stained": [
+    {"hex": "#fab8d3", "from": "gland-slide-nephron", "file": "Normal_gastric_mucosa_low_mag.jpg", "box": [655, 355, 675, 370], "note": "stain, not a color in life: loose tissue between the pits"}
+  ],
+  "gland-muscle-layer-stained": [
+    {"hex": "#f8a9c8", "from": "gland-slide-nephron", "file": "Normal_gastric_mucosa_low_mag.jpg", "box": [900, 1010, 950, 1030], "note": "stain, not a color in life: thin muscle layer under the glands"}
+  ],
+  "light-check-cloth": [
+    {"hex": "#dbdad5", "from": "outside-vessels-fresh-lee2020", "file": "12957_2020_2013_Fig4_HTML.jpg", "box": [110, 45, 135, 60], "note": "white cloth beside the fresh specimen: nearly neutral"}
+  ],
+  "light-check-glass": [
+    {"hex": "#ffffff", "from": "gland-slide-nephron", "file": "Normal_gastric_mucosa_low_mag.jpg", "box": [400, 30, 600, 70], "note": "empty glass of the stained slide: pure white"}
+  ]
+}

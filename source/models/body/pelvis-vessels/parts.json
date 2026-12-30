@@ -1,0 +1,297 @@
+[
+ {
+  "id": "left-iliac-arteries",
+  "name": "Left iliac arteries",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The internal iliac artery was modeled new, to published lengths and widths, because the original body has only a short stub there; the lower end of the external iliac artery was moved by up to 9 millimeters, to run beside its vein and meet the femoral artery, and the colon, which lay across both, was pressed in by up to 8 millimeters.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "sp-internal-iliac",
+   "ci-meta",
+   "ii-meta",
+   "pd-cta",
+   "ad-cta"
+  ],
+  "in_place_of": [
+   "FJ3464",
+   "FJ3466",
+   "FJ3468"
+  ]
+ },
+ {
+  "id": "right-iliac-arteries",
+  "name": "Right iliac arteries",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The internal iliac artery was modeled new, to published lengths and widths, because the original body has only a short stub there; the lower end of the external iliac artery was moved by up to 3 millimeters, to run beside its vein and meet the femoral artery.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "sp-internal-iliac",
+   "ci-meta",
+   "ii-meta",
+   "pd-cta",
+   "ad-cta"
+  ],
+  "in_place_of": [
+   "FJ3565",
+   "FJ3567",
+   "FJ3569"
+  ]
+ },
+ {
+  "id": "left-femoral-artery",
+  "name": "Left femoral artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The branch that winds round the inner side of the femur was modeled new to published courses, with a partly estimated width, and it starts from the outer side of the deep artery because the only gap between the muscles lies there in this body; the upper end of the main artery was bent to meet the one above it.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "mc-origin",
+   "mc-course",
+   "mc-terminal",
+   "mc-deep",
+   "murray"
+  ],
+  "in_place_of": [
+   "FJ2078"
+  ]
+ },
+ {
+  "id": "right-femoral-artery",
+  "name": "Right femoral artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The branch that winds round the inner side of the femur was modeled new to published courses, with a partly estimated width, and it starts from the outer side of the deep artery because the only gap between the muscles lies there in this body; the upper end of the main artery was bent to meet the one above it.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "mc-origin",
+   "mc-course",
+   "mc-terminal",
+   "mc-deep",
+   "murray"
+  ],
+  "in_place_of": [
+   "FJ2158"
+  ]
+ },
+ {
+  "id": "aorta",
+  "name": "Aorta",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "Only the lowest end, where the aorta divides into the two common iliac arteries, was redrawn so that the three vessels run into one another; everything above it is the original body.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "small-aorta-branches",
+  "name": "Small branches of the aorta",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The thin median sacral artery in front of the sacrum was added to published course and width, and a large vein in front of the spine was pressed forward by a few millimeters to make room for it.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "ms-cadaver"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "left-gluteal-arteries",
+  "name": "Left gluteal arteries",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The course was fitted between the muscles, nerves and bones of this body, and the upper edge of one muscle was lowered by 2 to 3 millimeters to let the upper artery pass; the widths are published averages, and only the main branches are drawn.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "sp-internal-iliac",
+   "pd-cta",
+   "sg-cta",
+   "ig-cta",
+   "ip-review"
+  ]
+ },
+ {
+  "id": "right-gluteal-arteries",
+  "name": "Right gluteal arteries",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The course was fitted between the muscles, nerves and bones of this body, and the upper edge of one muscle was lowered by 2 to 3 millimeters to let the upper artery pass; the widths are published averages, and only the main branches are drawn.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "sp-internal-iliac",
+   "pd-cta",
+   "sg-cta",
+   "ig-cta",
+   "ip-review"
+  ]
+ },
+ {
+  "id": "left-obturator-artery",
+  "name": "Left obturator artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The course was fitted to the side wall of this pelvis and the widths are published averages; it touches the muscle beside it where it leaves the pelvis, because the opening there is almost closed in this body.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "ob-cta",
+   "kendir",
+   "sp-obturator-hernia"
+  ]
+ },
+ {
+  "id": "right-obturator-artery",
+  "name": "Right obturator artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The course was fitted to the side wall of this pelvis and the widths are published averages; it touches the muscle beside it where it leaves the pelvis, because the opening there is almost closed in this body.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "ob-cta",
+   "kendir",
+   "sp-obturator-hernia"
+  ]
+ },
+ {
+  "id": "left-internal-pudendal-artery",
+  "name": "Left internal pudendal artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The course follows the nerve beside it and the widths are mostly published averages; it ends at the pelvic floor, because its last branches, to the outer genitals, are left out on purpose.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "ip-cta",
+   "ip-review",
+   "ra-first",
+   "pe-women"
+  ]
+ },
+ {
+  "id": "right-internal-pudendal-artery",
+  "name": "Right internal pudendal artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The course follows the nerve beside it and the widths are mostly published averages; it ends at the pelvic floor, because its last branches, to the outer genitals, are left out on purpose.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "ip-cta",
+   "ip-review",
+   "ra-first",
+   "pe-women"
+  ]
+ },
+ {
+  "id": "left-pelvic-arteries",
+  "name": "Arteries of the left pelvis",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "These branches vary much from person to person, and one common pattern is drawn; a middle rectal artery is shown on both sides although many people have it on one side only or not at all, and the widths of the arteries to the bladder are estimates.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "sp-internal-iliac",
+   "pd-cta",
+   "il-meta",
+   "il-cadaver",
+   "mr-cadaver",
+   "mr-review",
+   "pr-meta",
+   "sv-dsa",
+   "sv-review",
+   "iv-cadaver",
+   "murray"
+  ]
+ },
+ {
+  "id": "right-pelvic-arteries",
+  "name": "Arteries of the right pelvis",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "These branches vary much from person to person, and one common pattern is drawn; a middle rectal artery is shown on both sides although many people have it on one side only or not at all, and the widths of the arteries to the bladder are estimates.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "sp-internal-iliac",
+   "pd-cta",
+   "il-meta",
+   "il-cadaver",
+   "mr-cadaver",
+   "mr-review",
+   "pr-meta",
+   "sv-dsa",
+   "sv-review",
+   "iv-cadaver",
+   "murray"
+  ]
+ }
+]

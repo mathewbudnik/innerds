@@ -1,0 +1,18 @@
+{
+ "about": "The second reading of the texts beside this file. ok: nothing to say. remark: something was corrected, reworded or noted.",
+ "checked_on": "2026-12-27",
+ "entries": {
+  "external-carotid-artery": "remark",
+  "facial-artery": "remark",
+  "superficial-temporal-artery": "remark",
+  "maxillary-artery": "remark",
+  "external-jugular-vein": "remark",
+  "face-veins": "remark",
+  "venous-sinuses": "remark",
+  "brain-veins": "remark",
+  "gluteal-arteries": "remark",
+  "obturator-artery": "remark",
+  "internal-pudendal-artery": "ok",
+  "pelvic-arteries": "remark"
+ }
+}

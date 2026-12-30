@@ -1,0 +1,1120 @@
+{
+ "blurb": "A pair of soft, spongy organs, light enough to float in water. Air runs down a branching tree of tubes to hundreds of millions of tiny sacs, where oxygen enters the blood and carbon dioxide leaves it.",
+ "blurbSources": [
+  "R14",
+  "R6",
+  "R30",
+  "R7"
+ ],
+ "parts": {
+  "right-upper-lobe": {
+   "summary": "The top of the right lung, set apart from the middle and inferior lobes by two slits called fissures. Its rounded tip rises above the first rib into the base of the neck.",
+   "facts": [
+    {
+     "label": "Volume",
+     "value": "1.2 liters in men and 0.9 in women after a full breath in, give or take 0.2",
+     "source": "R1"
+    },
+    {
+     "label": "Segments",
+     "value": "3, each with its own airway and blood vessels: apical, posterior and anterior",
+     "source": "R2"
+    },
+    {
+     "label": "Breathing out",
+     "value": "Loses about 46% of its volume from a full breath in to the end of a normal breath out",
+     "source": "R3"
+    },
+    {
+     "label": "Slit below it",
+     "value": "Often only partial; missing in 0 to 45% of right lungs, depending on the study",
+     "source": "R4"
+    },
+    {
+     "label": "Drains to",
+     "value": "The right superior pulmonary vein, shared with the middle lobe",
+     "source": "R5"
+    }
+   ],
+   "sources": [
+    "R6",
+    "R7"
+   ]
+  },
+  "right-middle-lobe": {
+   "summary": "By far the smallest of the five lobes: a wedge at the front of the right lung, beside the heart. The left lung has no middle lobe; the heart takes up that space.",
+   "facts": [
+    {
+     "label": "Volume",
+     "value": "0.56 liters in men and 0.40 in women after a full breath in, give or take 0.1",
+     "source": "R1"
+    },
+    {
+     "label": "Segments",
+     "value": "2: lateral (the outer, rear part) and medial (the inner, front part)",
+     "source": "R2"
+    },
+    {
+     "label": "Airway",
+     "value": "Narrower inside than the other lobes' airways, so it blocks more easily",
+     "source": "R8"
+    },
+    {
+     "label": "On an X-ray",
+     "value": "Disease here can hide the right edge of the heart",
+     "source": "R8"
+    },
+    {
+     "label": "Drains to",
+     "value": "The right superior pulmonary vein, shared with the superior lobe",
+     "source": "R5"
+    }
+   ],
+   "sources": [
+    "R1",
+    "R6",
+    "R9",
+    "R10"
+   ]
+  },
+  "right-lower-lobe": {
+   "summary": "On average the largest of the five lobes. It fills the lower back of the right lung, behind a slanting slit, and rests on the diaphragm, the domed breathing muscle below.",
+   "facts": [
+    {
+     "label": "Volume",
+     "value": "1.5 liters in men and 1.2 in women after a full breath in, give or take 0.3 to 0.4",
+     "source": "R1"
+    },
+    {
+     "label": "Segments",
+     "value": "5: superior, medial basal, anterior basal, lateral basal and posterior basal",
+     "source": "R2"
+    },
+    {
+     "label": "Breathing out",
+     "value": "Loses about 57% of its volume from a full breath in to the end of a normal breath out",
+     "source": "R3"
+    },
+    {
+     "label": "Inhaled objects",
+     "value": "Usually land here when a person is upright or lying on their back",
+     "source": "R11"
+    },
+    {
+     "label": "Drains to",
+     "value": "The right inferior pulmonary vein",
+     "source": "R5"
+    }
+   ],
+   "sources": [
+    "R1",
+    "R6",
+    "R7"
+   ]
+  },
+  "left-upper-lobe": {
+   "summary": "The top and front of the left lung. Its front edge is notched to make room for the heart, and a tongue-shaped strip at its lower end, the lingula, matches the right lung's middle lobe.",
+   "facts": [
+    {
+     "label": "Volume",
+     "value": "1.5 liters in men and 1.1 in women after a full breath in, give or take 0.2 to 0.3",
+     "source": "R1"
+    },
+    {
+     "label": "Segments",
+     "value": "Usually 4, because the apical and posterior, shown apart here, are counted as one",
+     "source": "R7"
+    },
+    {
+     "label": "Breathing out",
+     "value": "Loses about 48% of its volume from a full breath in to the end of a normal breath out",
+     "source": "R3"
+    },
+    {
+     "label": "Extra slit",
+     "value": "In 7.5% to 30% of left lungs, depending on the study, a slit marks off the lingula",
+     "source": "R4"
+    },
+    {
+     "label": "Drains to",
+     "value": "The left superior pulmonary vein",
+     "source": "R5"
+    }
+   ],
+   "sources": [
+    "R6",
+    "R7",
+    "R10",
+    "R12"
+   ]
+  },
+  "left-lower-lobe": {
+   "summary": "Takes in most of the back of the left lung and nearly all of its base, which rests on the diaphragm, the breathing muscle below. A single slanting slit parts it from the superior lobe.",
+   "facts": [
+    {
+     "label": "Volume",
+     "value": "1.4 liters in men and 1.1 in women after a full breath in, give or take 0.3 to 0.4",
+     "source": "R1"
+    },
+    {
+     "label": "Segments",
+     "value": "4 or 5, because the medial basal is usually merged with the anterior basal",
+     "source": "R7"
+    },
+    {
+     "label": "Breathing out",
+     "value": "Loses about 58% of its volume from a full breath in to the end of a normal breath out",
+     "source": "R3"
+    },
+    {
+     "label": "Slit above it",
+     "value": "Only partial in 2.5% to 52% of left lungs, depending on the study",
+     "source": "R4"
+    },
+    {
+     "label": "Drains to",
+     "value": "The left inferior pulmonary vein",
+     "source": "R5"
+    }
+   ],
+   "sources": [
+    "R6",
+    "R7"
+   ]
+  },
+  "hilum": {
+   "summary": "The doorway on the inner side of each lung, where the airway, blood vessels, lymph vessels and nerves go in and out. It is the only place where the lung is attached. From its lower edge the pleura hangs down as the pulmonary ligament.",
+   "facts": [
+    {
+     "label": "Level with",
+     "value": "The 5th to 7th thoracic vertebrae, which lie behind it",
+     "source": "R7"
+    },
+    {
+     "label": "Front to back",
+     "value": "Vein, then artery, then airway",
+     "source": "R7"
+    },
+    {
+     "label": "Left and right",
+     "value": "The left one is higher on 97% of normal chest X-rays; on 3% they are level",
+     "source": "R13"
+    },
+    {
+     "label": "Pleura",
+     "value": "A thin membrane: one layer covers the lung, one lines the thorax; here they join",
+     "source": "R34"
+    },
+    {
+     "label": "Pleural cavity",
+     "value": "The space between those two layers, which touch in health; not drawn here",
+     "source": "R34"
+    }
+   ],
+   "sources": [
+    "R14",
+    "R9",
+    "R7"
+   ]
+  },
+  "apical-segment": {
+   "summary": "The very top of the lung, reaching above the first rib into the base of the neck. On the left it is usually merged with the posterior segment, and the two count as one.",
+   "facts": [
+    {
+     "label": "Size, right lung",
+     "value": "About 250 ml after a breath in (190 to 326 in half of 253 people), 6% of both lungs",
+     "source": "R15"
+    },
+    {
+     "label": "Size, left lung",
+     "value": "With the posterior one: 356 ml after a breath in (286 to 427 in half of 253 people), 8%",
+     "source": "R15"
+    },
+    {
+     "label": "Number",
+     "value": "S1 (segment 1); on the left, part of S1+2",
+     "source": "R15"
+    },
+    {
+     "label": "Blood flow",
+     "value": "By one estimate, gravity leaves the top of the lung a fifth as much blood as the base",
+     "source": "R16"
+    },
+    {
+     "label": "Tuberculosis",
+     "value": "In adults it favors this segment and the posterior one; why is still unsettled",
+     "source": "R17"
+    }
+   ],
+   "sources": [
+    "R2",
+    "R6",
+    "R7"
+   ]
+  },
+  "posterior-segment": {
+   "summary": "The back of the superior lobe, below the apical segment that forms the lung's tip. On the left the two are usually merged and count as one.",
+   "facts": [
+    {
+     "label": "Size, right lung",
+     "value": "About 248 ml after a breath in (189 to 307 in half of 253 people), 6% of both lungs",
+     "source": "R15"
+    },
+    {
+     "label": "Size, left lung",
+     "value": "With the apical one: 356 ml after a breath in (286 to 427 in half of 253 people), 8%",
+     "source": "R15"
+    },
+    {
+     "label": "Number",
+     "value": "S2 (segment 2); on the left, part of S1+2",
+     "source": "R15"
+    },
+    {
+     "label": "Lying down",
+     "value": "In people who are mostly in bed, pneumonia from breathed-in fluid can show up here",
+     "source": "R18"
+    }
+   ],
+   "sources": [
+    "R2",
+    "R7"
+   ]
+  },
+  "anterior-segment": {
+   "summary": "The lower front of the superior lobe. On average it is the largest segment in the right lung. In the left lung it reaches down to the lingula, the tongue-shaped strip beside the heart.",
+   "facts": [
+    {
+     "label": "Size, right lung",
+     "value": "About 347 ml after a breath in (267 to 420 in half of 253 people), 8% of both lungs",
+     "source": "R15"
+    },
+    {
+     "label": "Size, left lung",
+     "value": "About 332 ml after a breath in (276 to 419 in half of 253 people), 8% of both lungs",
+     "source": "R15"
+    },
+    {
+     "label": "Number",
+     "value": "S3 (segment 3)",
+     "source": "R15"
+    },
+    {
+     "label": "Rank",
+     "value": "The largest of the three in the right superior lobe in 52% of 303 people scanned",
+     "source": "R19"
+    }
+   ],
+   "sources": [
+    "R2",
+    "R15",
+    "R10",
+    "R32"
+   ]
+  },
+  "superior-lingular-segment": {
+   "summary": "The upper part of the lingula, a tongue-shaped strip at the lower end of the left superior lobe. The left lung has no middle lobe, and the lingula is its nearest match.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 178 ml after a breath in (121 to 231 in half of 253 people), 4% of both lungs",
+     "source": "R15"
+    },
+    {
+     "label": "Where",
+     "value": "Left lung only",
+     "source": "R15"
+    },
+    {
+     "label": "Number",
+     "value": "S4 (segment 4) of the left lung",
+     "source": "R15"
+    },
+    {
+     "label": "Airway",
+     "value": "Reached by the lingular bronchus, a branch of the left superior lobe's airway",
+     "source": "R20"
+    },
+    {
+     "label": "Extra slit",
+     "value": "In 7.5% to 30% of left lungs, depending on the study, a slit marks off the lingula",
+     "source": "R4"
+    }
+   ],
+   "sources": [
+    "R2",
+    "R12",
+    "R9",
+    "R10"
+   ]
+  },
+  "inferior-lingular-segment": {
+   "summary": "The lower part of the lingula, a tongue-shaped strip of the left superior lobe that lies beside the heart and matches the right lung's middle lobe.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 130 ml after a breath in (95 to 189 in half of 253 people), 3% of both lungs",
+     "source": "R15"
+    },
+    {
+     "label": "Rank",
+     "value": "The smallest of the 8 segments measured in the left lung",
+     "source": "R15"
+    },
+    {
+     "label": "Where",
+     "value": "Left lung only",
+     "source": "R15"
+    },
+    {
+     "label": "Number",
+     "value": "S5 (segment 5) of the left lung",
+     "source": "R15"
+    },
+    {
+     "label": "On an X-ray",
+     "value": "Disease in the lingula can hide the left edge of the heart",
+     "source": "R10"
+    }
+   ],
+   "sources": [
+    "R2",
+    "R10",
+    "R32"
+   ]
+  },
+  "lateral-segment": {
+   "summary": "The outer, rear part of the right lung's middle lobe. The left lung has no middle lobe; its nearest match there is the lingula, a strip of the superior lobe.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 176 ml after a breath in (137 to 239 in half of 253 people), 4% of both lungs",
+     "source": "R15"
+    },
+    {
+     "label": "Where",
+     "value": "Right lung only",
+     "source": "R15"
+    },
+    {
+     "label": "Number",
+     "value": "S4 (segment 4) of the right lung",
+     "source": "R15"
+    },
+    {
+     "label": "Border",
+     "value": "In 1 of 23 right lungs a notch seemed to mark the line between it and the medial segment",
+     "source": "R4"
+    },
+    {
+     "label": "Surgery",
+     "value": "Not often taken out on its own",
+     "source": "R2"
+    }
+   ],
+   "sources": [
+    "R2",
+    "R9",
+    "R10"
+   ]
+  },
+  "medial-segment": {
+   "summary": "The inner, front part of the right lung's middle lobe, on the side that faces the heart. With the lateral segment it makes up the smallest of the five lobes.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 187 ml after a breath in (145 to 248 in half of 253 people), 5% of both lungs",
+     "source": "R15"
+    },
+    {
+     "label": "Where",
+     "value": "Right lung only",
+     "source": "R15"
+    },
+    {
+     "label": "Number",
+     "value": "S5 (segment 5) of the right lung",
+     "source": "R15"
+    },
+    {
+     "label": "On an X-ray",
+     "value": "Disease in the middle lobe can hide the right edge of the heart",
+     "source": "R10"
+    },
+    {
+     "label": "Surgery",
+     "value": "Not often taken out on its own",
+     "source": "R2"
+    }
+   ],
+   "sources": [
+    "R2",
+    "R7",
+    "R1"
+   ]
+  },
+  "superior-segment": {
+   "summary": "The top of the inferior lobe, at the back of the lung. When someone lying on their back breathes in a small object, it usually ends up in this part of the right lung.",
+   "facts": [
+    {
+     "label": "Size, right lung",
+     "value": "About 257 ml after a breath in (203 to 318 in half of 253 people), 6% of both lungs",
+     "source": "R15"
+    },
+    {
+     "label": "Size, left lung",
+     "value": "About 216 ml after a breath in (151 to 270 in half of 253 people), 5% of both lungs",
+     "source": "R15"
+    },
+    {
+     "label": "Number",
+     "value": "S6 (segment 6)",
+     "source": "R15"
+    },
+    {
+     "label": "Extra slit",
+     "value": "In 2.5% to 8% of right lungs, depending on the study, a slit marks it off from the rest",
+     "source": "R4"
+    }
+   ],
+   "sources": [
+    "R2",
+    "R11"
+   ]
+  },
+  "medial-basal-segment": {
+   "summary": "The inner part of the inferior lobe's base, and the smallest segment in the right lung. On the left it is usually joined to the anterior basal segment, and some authors count it as missing.",
+   "facts": [
+    {
+     "label": "Size, right lung",
+     "value": "About 92 ml after a breath in (65 to 123 in half of 253 people), 2% of both lungs",
+     "source": "R15"
+    },
+    {
+     "label": "In the left lung",
+     "value": "Usually counted with the anterior basal, as the anteromedial basal segment",
+     "source": "R7"
+    },
+    {
+     "label": "Number",
+     "value": "S7 (segment 7); on the left, part of S7/S8",
+     "source": "R2"
+    },
+    {
+     "label": "Extra slit",
+     "value": "A slit runs around it in 5% to 22% of right lungs, depending on the study",
+     "source": "R4"
+    }
+   ],
+   "sources": [
+    "R2",
+    "R15",
+    "R7"
+   ]
+  },
+  "anterior-basal-segment": {
+   "summary": "The front of the inferior lobe's base. On the left it is usually counted together with the medial basal segment, its neighbor on the inner side.",
+   "facts": [
+    {
+     "label": "Size, right lung",
+     "value": "About 233 ml after a breath in (178 to 299 in half of 253 people), 6% of both lungs",
+     "source": "R15"
+    },
+    {
+     "label": "Size, left lung",
+     "value": "About 242 ml (176 to 308 in half of 253 people); no medial basal is counted on the left",
+     "source": "R15"
+    },
+    {
+     "label": "Number",
+     "value": "S8 (segment 8); on the left, part of S7/S8",
+     "source": "R2"
+    },
+    {
+     "label": "Surgery",
+     "value": "Seldom taken out alone; the whole group of basal segments is removed more often",
+     "source": "R2"
+    }
+   ],
+   "sources": [
+    "R2",
+    "R7"
+   ]
+  },
+  "lateral-basal-segment": {
+   "summary": "The outer side of the inferior lobe's base. The anterior basal segment lies in front of it and the posterior basal behind it; like them, it has an airway, an artery and a vein of its own.",
+   "facts": [
+    {
+     "label": "Size, right lung",
+     "value": "About 172 ml after a breath in (135 to 222 in half of 253 people), 4% of both lungs",
+     "source": "R15"
+    },
+    {
+     "label": "Size, left lung",
+     "value": "About 174 ml after a breath in (118 to 246 in half of 253 people), 4% of both lungs",
+     "source": "R15"
+    },
+    {
+     "label": "Number",
+     "value": "S9 (segment 9)",
+     "source": "R15"
+    },
+    {
+     "label": "Surgery",
+     "value": "Seldom taken out alone; the whole group of basal segments is removed more often",
+     "source": "R2"
+    }
+   ],
+   "sources": [
+    "R2"
+   ]
+  },
+  "posterior-basal-segment": {
+   "summary": "The back of the inferior lobe's base. The one in the right lung is part of the area where a small object usually ends up if a person breathes it in while upright.",
+   "facts": [
+    {
+     "label": "Size, right lung",
+     "value": "About 235 ml after a breath in (188 to 321 in half of 253 people), 6% of both lungs",
+     "source": "R15"
+    },
+    {
+     "label": "Size, left lung",
+     "value": "About 243 ml after a breath in (168 to 314 in half of 253 people), 6% of both lungs",
+     "source": "R15"
+    },
+    {
+     "label": "Number",
+     "value": "S10 (segment 10)",
+     "source": "R15"
+    },
+    {
+     "label": "Surgery",
+     "value": "Seldom taken out alone; the whole group of basal segments is removed more often",
+     "source": "R2"
+    },
+    {
+     "label": "Sitting up",
+     "value": "In people who can sit up, pneumonia from breathed-in fluid can show in the basal segments",
+     "source": "R18"
+    }
+   ],
+   "sources": [
+    "R2",
+    "R11"
+   ]
+  },
+  "trachea": {
+   "summary": "The tube that carries air from the larynx down to the two main bronchi. C-shaped rings of cartilage hold it open, and the soft gap at the back lets the esophagus behind it bulge when you swallow.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 10 to 13 cm (4 to 5 in) in adults",
+     "source": "R21"
+    },
+    {
+     "label": "Inner width",
+     "value": "15 to 25 mm (0.6 to 1 in) in men, 10 to 21 mm (0.4 to 0.8 in) in women",
+     "source": "R22"
+    },
+    {
+     "label": "Rings",
+     "value": "16 to 20, each about 4 mm tall and 1 mm thick",
+     "source": "R23"
+    },
+    {
+     "label": "In a cough",
+     "value": "A muscle across the back tightens and narrows the pipe, which helps drive air out",
+     "source": "R21"
+    },
+    {
+     "label": "Self-cleaning",
+     "value": "Mucus traps particles, and tiny hairs sweep it up toward the pharynx",
+     "source": "R21"
+    }
+   ],
+   "sources": [
+    "R21"
+   ]
+  },
+  "carina": {
+   "summary": "The ridge at the foot of the trachea, where it splits in two. Few places in the airways set off a cough as easily as its lining.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 14 mm (0.6 in) long and 2 mm thick, the average of 29 dissections",
+     "source": "R24"
+    },
+    {
+     "label": "Level with",
+     "value": "The 4th to 5th thoracic vertebrae",
+     "source": "R21"
+    },
+    {
+     "label": "Looks like",
+     "value": "The keel of a boat, when seen from above through a scope",
+     "source": "R24"
+    },
+    {
+     "label": "Off center",
+     "value": "A little left of the middle in 25 of 29 cases",
+     "source": "R24"
+    },
+    {
+     "label": "Made of",
+     "value": "Cartilage, some or all of it from the right main bronchus in 72% of cases",
+     "source": "R24"
+    }
+   ],
+   "sources": [
+    "R9",
+    "R24"
+   ]
+  },
+  "main-bronchus": {
+   "summary": "One of the two tubes the trachea splits into, one for each lung. The right one is the shorter and wider of the two, and inhaled objects end up on that side more often.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "1.6 to 2.5 cm on the right, depending on where it is said to end; 4.5 cm on the left",
+     "source": "R25"
+    },
+    {
+     "label": "Left one",
+     "value": "Runs below the aorta's arch and in front of the esophagus",
+     "source": "R11"
+    },
+    {
+     "label": "Slant",
+     "value": "The right one was steeper in about 4 out of 5 of 2,107 people scanned in China",
+     "source": "R26"
+    },
+    {
+     "label": "Rings",
+     "value": "6 to 8 bands of cartilage on the right, 9 to 12 on the left",
+     "source": "R23"
+    },
+    {
+     "label": "Inhaled objects",
+     "value": "In adults, 61% to 81% lodge on the right side, depending on the study",
+     "source": "R27"
+    }
+   ],
+   "sources": [
+    "R11",
+    "R27"
+   ]
+  },
+  "lobar-bronchi": {
+   "summary": "The next branches after the two main bronchi, one for each lobe. Shown with them are the right intermediate bronchus, a connecting stretch, and the lingular bronchus, which branches off the left superior one.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "3 in the right lung and 2 in the left",
+     "source": "R11"
+    },
+    {
+     "label": "First to branch",
+     "value": "The right superior one, about 1.5 to 2 cm after the trachea splits",
+     "source": "R22"
+    },
+    {
+     "label": "Width",
+     "value": "About 9 mm (0.4 in) inside, for the right superior one",
+     "source": "R25"
+    },
+    {
+     "label": "Connecting piece",
+     "value": "The right intermediate bronchus runs about 2 cm (0.8 in) before it splits",
+     "source": "R33"
+    },
+    {
+     "label": "Oddity",
+     "value": "In about 0.2% of people the right superior one grows out of the trachea, as in pigs",
+     "source": "R22"
+    }
+   ],
+   "sources": [
+    "R11",
+    "R20",
+    "R9"
+   ]
+  },
+  "segmental-bronchi": {
+   "summary": "The branches that come after the lobar bronchi, shown with their own smaller twigs. Each one feeds a single segment of lung, which also has its own artery and can be removed without the rest of the lobe.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "10 in the right lung, 8 to 10 in the left, depending on how they are combined",
+     "source": "R11"
+    },
+    {
+     "label": "Made of",
+     "value": "Plates of cartilage, where the trachea has C-shaped rings",
+     "source": "R11"
+    },
+    {
+     "label": "Farther down",
+     "value": "Cartilage dwindles and muscle increases as the tubes get smaller",
+     "source": "R11"
+    },
+    {
+     "label": "Next branches",
+     "value": "Each has about 56% of the opening of the tube it leaves (range 42% to 72%)",
+     "source": "R28"
+    },
+    {
+     "label": "Varies",
+     "value": "The right superior lobe's airway splits neatly in three in 64% of 303 people scanned",
+     "source": "R19"
+    }
+   ],
+   "sources": [
+    "R11",
+    "R10",
+    "R2"
+   ]
+  },
+  "lung-arteries": {
+   "summary": "Carries blood low in oxygen from the right side of the heart into the lungs. Its branches run beside the airways and end in a mesh of tiny vessels around the air sacs.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "One trunk from the heart, about 5 cm (2 in) long and 2 to 3 cm wide",
+     "source": "R29"
+    },
+    {
+     "label": "Finest twigs",
+     "value": "More than 72 million by one count, each 0.01 to 0.015 mm wide",
+     "source": "R30"
+    },
+    {
+     "label": "Pressure",
+     "value": "About 25 over 8 mmHg; the lungs are a low pressure system",
+     "source": "R16"
+    },
+    {
+     "label": "Walls",
+     "value": "About a third as thick as those of matching arteries elsewhere in the body",
+     "source": "R16"
+    },
+    {
+     "label": "Share of flow",
+     "value": "99% of the lungs' blood; the bronchial arteries bring the other 1%",
+     "source": "R31"
+    }
+   ],
+   "sources": [
+    "R29",
+    "R7"
+   ]
+  },
+  "lung-veins": {
+   "summary": "Bring oxygen-rich blood from the lungs back to the left side of the heart. Inside the lung they run apart from the airways and arteries for part of the way.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "Usually 4, two from each lung; about 60% to 70% of people have this pattern",
+     "source": "R5"
+    },
+    {
+     "label": "What they drain",
+     "value": "The inferior vein drains the inferior lobe, the superior one the rest of the lung",
+     "source": "R5"
+    },
+    {
+     "label": "Size",
+     "value": "The four largest average 14 mm (0.55 in) wide and 37 mm (1.4 in) long",
+     "source": "R30"
+    },
+    {
+     "label": "Valves",
+     "value": "None where they open into the heart",
+     "source": "R5"
+    },
+    {
+     "label": "Heart muscle",
+     "value": "A sleeve of it runs from the heart as far as 1 to 2 cm (0.4 to 0.8 in) along them",
+     "source": "R30"
+    }
+   ],
+   "sources": [
+    "R5",
+    "R6"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "R1",
+   "title": "Reference formulas for chest CT-derived lobar volumes in the lung-healthy general population (European Radiology, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12021944/",
+   "licence": "CC BY 4.0",
+   "credit": "Jens T. Bakker, Ivan Dudurych, Sharyn A. Roodenburg, Judith M. Vonk, Karin Klooster, Marleen de Bruijne, Maarten van den Berge, Dirk-Jan Slebos, Rozemarijn Vliegenthart",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R2",
+   "title": "StatPearls: Segmental Lung Resection",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK567722/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Andrew Gorton, Sanjeev Sharma; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R3",
+   "title": "Quantitative CT of the Lungs and Airways in Healthy Non-smoking Adults (Investigative Radiology, 2012)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3703944/",
+   "licence": "No open licence; the PMC file says it is available for text mining and fair use; used for facts only, no text copied",
+   "credit": "JA Zach, JD Newell, J Schroeder, JR Murphy, D Curran-Everett, EA Hoffman, PM Westgate, MK Han, EK Silverman, JD Crapo, DA Lynch, COPDGene Investigators",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R4",
+   "title": "Variations in human pulmonary fissures and lobes: a study conducted in Nepalese cadavers (Anatomy & Cell Biology, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6026823/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Sudikshya KC, Pragya Shrestha, Aashish Kumar Shah, Arvind Kumar Jha",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R5",
+   "title": "StatPearls: Anatomy, Thorax, Lung Veins",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545205/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Dakota Poschel, Bruno Bordoni; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R6",
+   "title": "Gray's Anatomy, 1918 edition, pages 1093 to 1100: the lungs",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1093/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R7",
+   "title": "StatPearls: Anatomy, Thorax, Lungs",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470197/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Raheel Chaudhry, Adekunle E. Omole, Bruno Bordoni; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R8",
+   "title": "StatPearls: Right Middle Lobe Syndrome",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547657/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Umair Shaikh, Daniel Heller; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R9",
+   "title": "SEER Training Modules: Lung Anatomy and ICD-O-3",
+   "url": "https://training.seer.cancer.gov/lung/anatomy/lung-anatomy-icdO3.html",
+   "licence": "Text free of copyright; the National Cancer Institute asks for credit (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R10",
+   "title": "StatPearls: Lung Imaging",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK558976/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Srinidhi Srinivasan, Dawood Tafti; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R11",
+   "title": "StatPearls: Anatomy, Thorax, Bronchial",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537353/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Christina Amador, Carly Weber, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R12",
+   "title": "SEER Training Modules: Lung Cancer, Anatomy",
+   "url": "https://training.seer.cancer.gov/lung/anatomy/",
+   "licence": "Text free of copyright; the National Cancer Institute asks for credit (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R13",
+   "title": "A Systematic Approach to Chest Radiographic Analysis (in Diseases of the Chest, Breast, Heart and Vessels 2019-2022)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK553874/",
+   "licence": "CC BY 4.0",
+   "credit": "Jeffrey S. Klein, Melissa L. Rosado-de-Christenson; Springer, 2019; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R14",
+   "title": "SEER Training Modules: Bronchi, Bronchial Tree, and Lungs",
+   "url": "https://training.seer.cancer.gov/anatomy/respiratory/passages/bronchi.html",
+   "licence": "Text free of copyright; the National Cancer Institute asks for credit (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R15",
+   "title": "Impact of segmental location, fibrosis, and emphysema on predicting volume loss during lung resection, with its supplementary tables (JTCVS Open, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13131158/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hirotaka Kumeda, Takashi Eguchi, Tetsu Takeda, Masatoshi Shimura, Shunnosuke Tanaka, Miwa Yamanaka, Daisuke Nakamura, Shunichiro Matsuoka, Kentaro Miura, Kazutoshi Hamanaka, Kimihiro Shimizu",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R16",
+   "title": "StatPearls: Physiology, Pulmonary Circulatory System",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK525948/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Vardhmaan Jain, Stephen J. Bordes, Abhishek Bhardwaj; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R17",
+   "title": "StatPearls: Tuberculosis Overview",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441916/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ellis H. Tobin, Debbie Tristram; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R18",
+   "title": "StatPearls: Aspiration Pneumonia",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470459/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Raghavendra R. Sanivarapu, Andrew D. Nguyen, Joshua Gibson; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R19",
+   "title": "Bronchial branching patterns and volumetry in the right upper lobe: impact on segmentectomy planning (Interdisciplinary Cardiovascular and Thoracic Surgery, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10702455/",
+   "licence": "CC BY 4.0",
+   "credit": "Kentaro Miura, Takashi Eguchi, Shogo Ide, Shuji Mishima, Shunichiro Matsuoka, Tetsu Takeda, Kazutoshi Hamanaka, Kimihiro Shimizu",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R20",
+   "title": "StatPearls: Bronchoscopy",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK448152/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Venkatkiran Kanchustambham, Devang K. Sanghavi, Satish Kalanjeri; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R21",
+   "title": "StatPearls: Anatomy, Head and Neck, Trachea",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK448070/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hayley Derricott, Jonathan Jimenez, James La Rose; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R22",
+   "title": "StatPearls: Lung Isolation and One-Lung Ventilation",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK555933/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sarah Smith, Mary E. Arthur; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R23",
+   "title": "Gray's Anatomy, 1918 edition, pages 1084 to 1087: the trachea and bronchi",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1084/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R24",
+   "title": "Anatomy and variations of the carina and its cartilaginous makeup: a cadaveric study (Surgical and Radiologic Anatomy, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11794330/",
+   "licence": "CC BY 4.0",
+   "credit": "Chung Yoh Kim, Kristen Rizzuto, Daniel Tahan, Devendra Shekhawat, Rarinthorn Samrid, Yoko Tabira, Stephen J. Bordes, Joe Iwanaga, R. Shane Tubbs",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R25",
+   "title": "Anatomic reference measures for central airway anatomy in Indian adults: implications for precision airway management in surgical patient safety (Patient Safety in Surgery, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12487123/",
+   "licence": "CC BY 4.0",
+   "credit": "Purnima Adhikari, Chandni Gupta, Koteshwara Prakashini, Rahul Magazine, Mohan K Manu, Santa Kumar Das, Sharma Paudel",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R26",
+   "title": "Measurement and Analysis of the Tracheobronchial Tree in Chinese Population Using Computed Tomography (PLoS ONE, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4404098/",
+   "licence": "CC BY 4.0",
+   "credit": "Changsheng Zhang, Hong Wang, Jiangbei Cao, Changtian Li, Weidong Mi, Li Yang, Fang Guo, Xianwang Wang, Tie Yang (author order as corrected by the journal, PLoS ONE 10(6): e0130239)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R27",
+   "title": "Re-Evaluating Anatomical Determinants of Foreign Body Aspiration in Adults (Journal of Clinical Medicine, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13207268/",
+   "licence": "CC BY 4.0",
+   "credit": "Huseyin Yildiran, Atilla Can, Zeliha Fazliogullari",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R28",
+   "title": "Understanding the contribution of native tracheobronchial structure to lung function: CT assessment of airway morphology in never smokers (Respiratory Research, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4335784/",
+   "licence": "CC BY 4.0",
+   "credit": "Alejandro A Diaz, Farbod N Rahaghi, James C Ross, Rola Harmouche, Juerg Tschirren, Raul San José Estépar, George R Washko",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R29",
+   "title": "StatPearls: Anatomy, Thorax, Heart Pulmonary Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534812/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "William D. Tucker, Carly Weber, Bracken Burns; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R30",
+   "title": "Structure and composition of pulmonary arteries, capillaries and veins (Comprehensive Physiology, 2012)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3630377/",
+   "licence": "No open licence; the PMC file says it is available for text mining and fair use; used for facts only, no text copied",
+   "credit": "Mary I. Townsley",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R31",
+   "title": "StatPearls: Anatomy, Thorax, Tracheobronchial Tree",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556044/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ryan P. Downey, Navdeep S. Samra; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R32",
+   "title": "Bilateral Lung Points without Pneumothorax: Exploring \"Lung Point\" Mimics (POCUS Journal, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12665917/",
+   "licence": "CC BY 4.0",
+   "credit": "Michael Dong, Rebecca Davis, Frances Mae West, Gillian Naro, Arthur Au, Jonathan Foster, Jillian Cooper",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R33",
+   "title": "StatPearls: Pulmonary Lobectomy",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK553123/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sanjeev Sharma, Sara A. Collier; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "R34",
+   "title": "Gray's Anatomy, 1918 edition, pages 1087 and 1088: the pleura",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1087/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  }
+ ]
+}

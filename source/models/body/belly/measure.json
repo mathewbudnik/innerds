@@ -1,0 +1,1791 @@
+{
+ "piece": "belly",
+ "units": "mm, the body's own frame",
+ "measured": "2026-12-27",
+ "meshes": {
+  "superior-mesenteric-artery": {
+   "triangles": 21380,
+   "pieces": 1,
+   "closed": true,
+   "outward": true,
+   "volume_cm3": 5.47,
+   "smallest_face_mm2": 0.0108,
+   "shape_of_faces_median_and_worst": [
+    0.49,
+    0.05
+   ],
+   "self_crossings": 0,
+   "crossing_at": []
+  },
+  "portal-vein": {
+   "triangles": 12782,
+   "pieces": 1,
+   "closed": true,
+   "outward": true,
+   "volume_cm3": 4.5,
+   "smallest_face_mm2": 0.0134,
+   "shape_of_faces_median_and_worst": [
+    0.5,
+    0.08
+   ],
+   "self_crossings": 0,
+   "crossing_at": []
+  },
+  "celiac-arteries": {
+   "triangles": 2532,
+   "pieces": 6,
+   "closed": true,
+   "outward": true,
+   "volume_cm3": 0.24,
+   "smallest_face_mm2": 0.0148,
+   "shape_of_faces_median_and_worst": [
+    0.31,
+    0.07
+   ],
+   "self_crossings": 0,
+   "crossing_at": []
+  },
+  "anal-sphincter": {
+   "triangles": 2200,
+   "pieces": 1,
+   "closed": true,
+   "outward": true,
+   "volume_cm3": 10.28,
+   "smallest_face_mm2": 0.155,
+   "shape_of_faces_median_and_worst": [
+    0.74,
+    0.22
+   ],
+   "self_crossings": 0,
+   "crossing_at": []
+  },
+  "perineal-muscles": {
+   "triangles": 1500,
+   "pieces": 1,
+   "closed": true,
+   "outward": true,
+   "volume_cm3": 2.54,
+   "smallest_face_mm2": 0.1324,
+   "shape_of_faces_median_and_worst": [
+    0.73,
+    0.22
+   ],
+   "self_crossings": 0,
+   "crossing_at": []
+  },
+  "FJ2571": {
+   "triangles": 3084,
+   "pieces": 1,
+   "closed": true,
+   "outward": true,
+   "volume_cm3": 137.92,
+   "smallest_face_mm2": 0.1496,
+   "shape_of_faces_median_and_worst": [
+    0.81,
+    0.1
+   ],
+   "self_crossings": 0,
+   "crossing_at": [],
+   "self_crossings_before": 0
+  },
+  "nerves:left-pudendal-nerve": {
+   "triangles": 502,
+   "pieces": 5,
+   "closed": true,
+   "outward": true,
+   "volume_cm3": 1.16,
+   "smallest_face_mm2": 0.0153,
+   "shape_of_faces_median_and_worst": [
+    0.19,
+    0.01
+   ],
+   "self_crossings": 71,
+   "crossing_at": [
+    [
+     32.0,
+     -57.0,
+     781.0
+    ],
+    [
+     32.0,
+     -58.0,
+     782.0
+    ],
+    [
+     32.0,
+     -30.0,
+     840.0
+    ],
+    [
+     32.0,
+     -30.0,
+     840.0
+    ],
+    [
+     32.0,
+     -29.0,
+     840.0
+    ],
+    [
+     32.0,
+     -29.0,
+     841.0
+    ],
+    [
+     32.0,
+     -57.0,
+     781.0
+    ],
+    [
+     32.0,
+     -57.0,
+     781.0
+    ],
+    [
+     32.0,
+     -58.0,
+     782.0
+    ]
+   ],
+   "self_crossings_before": 71
+  },
+  "nerves:right-pudendal-nerve": {
+   "triangles": 502,
+   "pieces": 5,
+   "closed": true,
+   "outward": true,
+   "volume_cm3": 1.17,
+   "smallest_face_mm2": 0.0152,
+   "shape_of_faces_median_and_worst": [
+    0.2,
+    0.01
+   ],
+   "self_crossings": 59,
+   "crossing_at": [
+    [
+     -43.0,
+     -41.0,
+     796.0
+    ],
+    [
+     -42.0,
+     -41.0,
+     796.0
+    ],
+    [
+     -38.0,
+     -50.0,
+     788.0
+    ],
+    [
+     -38.0,
+     -50.0,
+     788.0
+    ],
+    [
+     -43.0,
+     -41.0,
+     797.0
+    ],
+    [
+     -38.0,
+     -26.0,
+     833.0
+    ],
+    [
+     -38.0,
+     -27.0,
+     833.0
+    ],
+    [
+     -42.0,
+     -40.0,
+     796.0
+    ],
+    [
+     -42.0,
+     -43.0,
+     794.0
+    ]
+   ],
+   "self_crossings_before": 59
+  },
+  "FJ3148": {
+   "triangles": 1104,
+   "pieces": 1,
+   "closed": true,
+   "outward": true,
+   "volume_cm3": 5.23,
+   "smallest_face_mm2": 0.1902,
+   "shape_of_faces_median_and_worst": [
+    0.57,
+    0.31
+   ],
+   "self_crossings": 0,
+   "crossing_at": [],
+   "self_crossings_before": 0
+  },
+  "all": {
+   "triangles": 45586,
+   "allowed": 46000
+  }
+ },
+ "bowel": {
+  "superior-mesenteric-artery": {
+   "vessels_from_the_trunk": 15,
+   "they_start_mm_down_the_trunk": [
+    58.0,
+    63.0,
+    68.0,
+    74.0,
+    80.0,
+    86.0,
+    93.0,
+    100.0,
+    108.0,
+    116.0,
+    122.0,
+    129.0,
+    138.0,
+    147.0,
+    190.0
+   ],
+   "they_leave_its_wall_at_degrees": {
+    "measured": [
+     33.0,
+     28.0,
+     20.0,
+     11.0,
+     8.0,
+     28.0,
+     19.0,
+     19.0,
+     19.0,
+     5.0,
+     5.0,
+     9.0,
+     1.0,
+     1.0,
+     86.0
+    ],
+    "meaning": "0 the left side of the body, 90 the front, 180 the right side, below 0 the back"
+   },
+   "their_widths_mm": [
+    2.43,
+    2.45,
+    2.41,
+    2.33,
+    2.31,
+    2.34,
+    2.29,
+    2.18,
+    2.11,
+    2.13,
+    2.09,
+    2.04,
+    1.83,
+    1.68,
+    1.28
+   ],
+   "trunk_width_there_mm": [
+    4.95,
+    4.64,
+    4.58,
+    4.5,
+    4.34,
+    4.1,
+    3.96,
+    3.83,
+    3.54,
+    3.36,
+    3.26,
+    2.98,
+    2.79,
+    2.57,
+    2.09
+   ],
+   "they_start_in_the_order_of_the_loops": true,
+   "bends": {
+    "points": 1385,
+    "over 25 degrees": 50,
+    "over 35 degrees": 8,
+    "over 45 degrees": 0,
+    "over 60 degrees": 0,
+    "sharpest": 45.0,
+    "at": [
+     -1.0,
+     -144.0,
+     974.0
+    ]
+   },
+   "bend_of_the_straightest_way_through_a_fork": {
+    "forks": 253,
+    "median": 16.0,
+    "over 30 degrees": 7,
+    "over 45 degrees": 0,
+    "over 60 degrees": 0,
+    "over 80 degrees": 0,
+    "sharpest": 40.0,
+    "at": [
+     22.0,
+     -137.0,
+     849.0
+    ]
+   },
+   "bow_of_the_straight_vessels_over_20_mm": {
+    "number": 18,
+    "least_median_most_share_of_length": [
+     0.026,
+     0.062,
+     0.096
+    ],
+    "under_3_percent": 2
+   },
+   "off_the_sheet_of_the_mesentery_mm": {
+    "main vessels": {
+     "median": 1.2,
+     "nine_tenths_under": 5.5,
+     "most": 9.3
+    },
+    "arches and straight vessels": {
+     "median": 0.6,
+     "nine_tenths_under": 2.3,
+     "most": 7.3
+    }
+   },
+   "rows_of_arches_between_trunk_and_straight_vessels": {
+    "0 to 440 mm along the bowel": {
+     "usual": 1,
+     "most": 1
+    },
+    "440 to 950 mm along the bowel": {
+     "usual": 2,
+     "most": 2
+    },
+    "950 to 1460 mm along the bowel": {
+     "usual": 3,
+     "most": 3
+    },
+    "1460 to 1916 mm along the bowel": {
+     "usual": 4,
+     "most": 4
+    }
+   },
+   "straight_vessels": {
+    "first 440 mm": {
+     "number": 16,
+     "a_meter_of_bowel": 36.0,
+     "length_mm": {
+      "median": 30.7,
+      "least": 8.1,
+      "most": 52.2
+     },
+     "width_mm_median": 0.65
+    },
+    "jejunum": {
+     "number": 35,
+     "a_meter_of_bowel": 39.0,
+     "length_mm": {
+      "median": 20.1,
+      "least": 7.0,
+      "most": 52.2
+     },
+     "width_mm_median": 0.63
+    },
+    "ileum": {
+     "number": 47,
+     "a_meter_of_bowel": 46.0,
+     "length_mm": {
+      "median": 10.1,
+      "least": 3.3,
+      "most": 18.7
+     },
+     "width_mm_median": 0.56
+    }
+   },
+   "widths_mm_median": {
+    "arch": 1.21,
+    "feeder": 1.22,
+    "main": 2.18,
+    "straight": 0.6
+   },
+   "share_behind_the_small_bowel_from_the_front": 0.98,
+   "total_length_mm": 4929.0
+  },
+  "portal-vein": {
+   "vessels_from_the_trunk": 10,
+   "they_start_mm_down_the_trunk": [
+    92.0,
+    104.0,
+    111.0,
+    117.0,
+    122.0,
+    126.0,
+    131.0,
+    142.0,
+    153.0,
+    184.0
+   ],
+   "they_leave_its_wall_at_degrees": {
+    "measured": [
+     -6.0,
+     77.0,
+     77.0,
+     78.0,
+     -0.0,
+     80.0,
+     -6.0,
+     -4.0,
+     -23.0,
+     -127.0
+    ],
+    "meaning": "0 the left side of the body, 90 the front, 180 the right side, below 0 the back"
+   },
+   "their_widths_mm": [
+    2.69,
+    2.32,
+    2.26,
+    2.32,
+    2.16,
+    2.08,
+    2.09,
+    1.73,
+    1.13,
+    1.02
+   ],
+   "trunk_width_there_mm": [
+    3.79,
+    3.38,
+    3.41,
+    3.25,
+    3.08,
+    3.01,
+    2.96,
+    2.61,
+    1.99,
+    1.84
+   ],
+   "bends": {
+    "points": 999,
+    "over 25 degrees": 41,
+    "over 35 degrees": 2,
+    "over 45 degrees": 0,
+    "over 60 degrees": 0,
+    "sharpest": 40.0,
+    "at": [
+     -12.0,
+     -149.0,
+     980.0
+    ]
+   },
+   "bend_of_the_straightest_way_through_a_fork": {
+    "forks": 119,
+    "median": 13.0,
+    "over 30 degrees": 1,
+    "over 45 degrees": 0,
+    "over 60 degrees": 0,
+    "over 80 degrees": 0,
+    "sharpest": 36.0,
+    "at": [
+     -44.0,
+     -140.0,
+     974.0
+    ]
+   },
+   "bow_of_the_straight_vessels_over_20_mm": {
+    "number": 9,
+    "least_median_most_share_of_length": [
+     0.036,
+     0.071,
+     0.138
+    ],
+    "under_3_percent": 0
+   },
+   "off_the_sheet_of_the_mesentery_mm": {
+    "main vessels": {
+     "median": 2.1,
+     "nine_tenths_under": 9.3,
+     "most": 12.5
+    },
+    "arches and straight vessels": {
+     "median": 1.1,
+     "nine_tenths_under": 3.6,
+     "most": 11.9
+    }
+   },
+   "rows_of_arches_between_trunk_and_straight_vessels": {
+    "0 to 440 mm along the bowel": {
+     "usual": 1,
+     "most": 1
+    },
+    "440 to 950 mm along the bowel": {
+     "usual": 2,
+     "most": 2
+    },
+    "950 to 1460 mm along the bowel": {
+     "usual": 2,
+     "most": 2
+    },
+    "1460 to 1916 mm along the bowel": {
+     "usual": 2,
+     "most": 2
+    }
+   },
+   "straight_vessels": {
+    "first 440 mm": {
+     "number": 7,
+     "a_meter_of_bowel": 16.0,
+     "length_mm": {
+      "median": 31.6,
+      "least": 15.9,
+      "most": 49.8
+     },
+     "width_mm_median": 0.76
+    },
+    "jejunum": {
+     "number": 15,
+     "a_meter_of_bowel": 17.0,
+     "length_mm": {
+      "median": 22.5,
+      "least": 8.2,
+      "most": 49.8
+     },
+     "width_mm_median": 0.73
+    },
+    "ileum": {
+     "number": 26,
+     "a_meter_of_bowel": 25.0,
+     "length_mm": {
+      "median": 11.4,
+      "least": 4.5,
+      "most": 19.5
+     },
+     "width_mm_median": 0.64
+    }
+   },
+   "widths_mm_median": {
+    "arch": 1.39,
+    "feeder": 1.42,
+    "main": 2.0,
+    "straight": 0.68
+   },
+   "share_behind_the_small_bowel_from_the_front": 0.96,
+   "total_length_mm": 3230.0
+  },
+  "against_the_sources": {
+   "arteries to jejunum and ileum": {
+    "measured": 14,
+    "published": [
+     12,
+     15
+    ],
+    "source": "gray",
+    "within": true,
+    "note": "and one more, the ileal branch of the ileocolic artery, from the end of the trunk"
+   },
+   "width of jejunal arteries, mm": {
+    "measured": [
+     2.43,
+     2.45,
+     2.41,
+     2.33,
+     2.31,
+     2.34,
+     2.29
+    ],
+    "published": [
+     2.0,
+     3.3
+    ],
+    "source": "conley2010, jejunal2025",
+    "within": true
+   },
+   "width of ileal arteries, mm": {
+    "measured": [
+     2.18,
+     2.11,
+     2.13,
+     2.09,
+     2.04,
+     1.83,
+     1.68
+    ],
+    "published": [
+     1.6,
+     2.4
+    ],
+    "source": "conley2010",
+    "within": true,
+    "note": "the trunk itself is only 2 to 3 mm wide down there in this body; a branch is never drawn wider than four fifths of it"
+   },
+   "straight arteries of the jejunum, mm": {
+    "measured": 30.7,
+    "published": [
+     30,
+     50
+    ],
+    "source": "piersol1919",
+    "within": true,
+    "note": "the middle one of those of the first 440 mm; the mesentery of this body is only 31 to 92 mm deep there"
+   },
+   "straight arteries of the ileum, mm": {
+    "measured": 10.1,
+    "published": [
+     0,
+     10
+    ],
+    "source": "piersol1919",
+    "within": false,
+    "note": "the middle one"
+   }
+  }
+ },
+ "upper": {
+  "cystic artery": {
+   "length_before_it_divides": {
+    "measured": 22.6,
+    "published": [
+     2,
+     55
+    ],
+    "source": "cystic2016",
+    "within": true,
+    "note": "mean 16.9"
+   },
+   "width": {
+    "measured": 1.6,
+    "published": [
+     1,
+     5
+    ],
+    "source": "cystic2016",
+    "within": true,
+    "note": "mean 1.6"
+   },
+   "starts_in": "right hepatic artery",
+   "branches": {
+    "free": {
+     "length_mm": 47.0,
+     "width_mm": 1.06
+    },
+    "attached": {
+     "length_mm": 49.2,
+     "width_mm": 1.03
+    }
+   },
+   "twigs": 4
+  },
+  "short gastric arteries": {
+   "number": {
+    "measured": 5,
+    "published": [
+     4,
+     7
+    ],
+    "source": "shortgastric2025",
+    "within": true,
+    "note": "five to seven after gray, three to five after sp-stomach"
+   },
+   "starts_in": [
+    "FJ3501",
+    "FJ3501",
+    "FJ3640",
+    "FJ3640",
+    "FJ3640"
+   ],
+   "lengths_mm": [
+    30.0,
+    37.0,
+    47.6,
+    65.6,
+    75.0
+   ],
+   "widths_mm": [
+    0.82,
+    0.74,
+    0.94,
+    0.91,
+    0.93
+   ],
+   "twigs": 10,
+   "note": "no published width was found; these are drawn",
+   "gap_to_the_veins_beside_them_mm": {
+    "1, from FJ3501": {
+     "FJ3502": 0.23,
+     "FJ3641": 32.01
+    },
+    "2, from FJ3501": {
+     "FJ3502": 0.26,
+     "FJ3641": 9.85
+    },
+    "3, from FJ3640": {
+     "FJ3502": 5.56,
+     "FJ3641": 2.64
+    },
+    "4, from FJ3640": {
+     "FJ3502": 1.3,
+     "FJ3641": 0.95
+    },
+    "5, from FJ3640": {
+     "FJ3502": 1.24,
+     "FJ3641": 0.85
+    }
+   }
+  }
+ },
+ "pelvis": {
+  "anal canal": {
+   "length_mm": {
+    "measured": 26.7,
+    "published": [
+     25,
+     40
+    ],
+    "source": "sp-anal, gray",
+    "within": true,
+    "note": "along the middle line, from the foremost point of the back wall to the outlet"
+   },
+   "length_of_front_and_back_wall_mm": [
+    26.2,
+    27.6
+   ],
+   "angle_with_the_rectum": {
+    "measured": 96.0,
+    "published": [
+     79,
+     105
+    ],
+    "source": "angle2024",
+    "within": true,
+    "note": "mean and one deviation, 30 to 44 years, at rest: 91.98 and 13.35"
+   },
+   "width_side_to_side_mm": [
+    15.5,
+    12.9,
+    11.8,
+    11.3,
+    10.8
+   ],
+   "depth_front_to_back_mm": [
+    18.7,
+    15.8,
+    14.2,
+    13.5,
+    13.1
+   ],
+   "widest_above_mm": 40.1,
+   "above_838_mm_the_rectum_is_moved_by_at_most_mm": 0.0
+  },
+  "sphincter": {
+   "wall_least_median_most_mm": {
+    "8 mm above the outlet": {
+     "front": [
+      6.9,
+      6.9,
+      7.1
+     ],
+     "left": [
+      6.5,
+      6.7,
+      7.3
+     ],
+     "right": [
+      6.5,
+      7.0,
+      8.0
+     ]
+    },
+    "11 mm above the outlet": {
+     "front": [
+      6.9,
+      7.0,
+      7.1
+     ],
+     "left": [
+      6.2,
+      6.5,
+      6.6
+     ],
+     "right": [
+      6.2,
+      6.6,
+      6.9
+     ]
+    },
+    "14 mm above the outlet": {
+     "front": [
+      7.0,
+      7.1,
+      7.2
+     ],
+     "left": [
+      5.9,
+      6.2,
+      6.5
+     ],
+     "right": [
+      5.7,
+      6.0,
+      6.4
+     ]
+    },
+    "17 mm above the outlet": {
+     "front": [
+      7.0,
+      7.2,
+      7.3
+     ],
+     "left": [
+      5.9,
+      6.2,
+      6.8
+     ],
+     "right": [
+      5.9,
+      6.1,
+      6.7
+     ]
+    },
+    "20 mm above the outlet": {
+     "front": [
+      6.2,
+      7.1,
+      7.3
+     ],
+     "left": [
+      5.6,
+      6.1,
+      7.0
+     ],
+     "right": [
+      6.4,
+      6.5,
+      7.0
+     ]
+    }
+   },
+   "sides_at_20_mm": {
+    "measured": [
+     6.1,
+     6.5
+    ],
+    "published": [
+     5.9,
+     8.4
+    ],
+    "source": "ultrasound2022",
+    "within": true,
+    "note": "men; the middle value of each side, 30 degrees to front and back; the levator ani leaves no more room"
+   },
+   "front_at_20_mm": 7.1,
+   "height_in_front_mm": {
+    "measured": 25.2,
+    "published": [
+     25,
+     34
+    ],
+    "source": "knowles2008, williams2001",
+    "within": true
+   },
+   "volume_cm3": {
+    "measured": 10.28,
+    "published": [
+     5.3,
+     10.6
+    ],
+    "source": "wu2018",
+    "within": true,
+    "note": "the lower part only of three men"
+   },
+   "band_reaches_into_the_tailbone_mm": 0.89
+  },
+  "perineal muscles": {
+   "perineal_body_cm3": {
+    "measured": 1.14,
+    "published": [
+     0.64,
+     1.17
+    ],
+    "source": "wu2018",
+    "within": true
+   },
+   "slips": {
+    "left": {
+     "half_way_wide_and_thick_mm": [
+      9.9,
+      2.9
+     ],
+     "near_the_bone_wide_and_thick_mm": [
+      12.3,
+      2.7
+     ],
+     "length_from_the_middle_mm": 34.0
+    },
+    "right": {
+     "half_way_wide_and_thick_mm": [
+      9.9,
+      2.8
+     ],
+     "near_the_bone_wide_and_thick_mm": [
+      12.5,
+      2.7
+     ],
+     "length_from_the_middle_mm": 34.0
+    }
+   },
+   "note": "no published thickness of the slips was found; it is an estimate"
+  },
+  "urethra": {
+   "length_mm": {
+    "measured": 169.0,
+    "published": [
+     175,
+     222
+    ],
+    "source": "gray, urethra2026b",
+    "within": false,
+    "note": "the course of the source was kept"
+   },
+   "width_mm": {
+    "in the prostate": {
+     "side_to_side": [
+      6.0,
+      7.9
+     ],
+     "front_to_back": [
+      6.0,
+      7.9
+     ]
+    },
+    "between prostate and bulb": {
+     "side_to_side": [
+      5.5,
+      6.1
+     ],
+     "front_to_back": [
+      5.5,
+      6.1
+     ]
+    },
+    "in the bulb": {
+     "side_to_side": [
+      6.9,
+      7.7
+     ],
+     "front_to_back": [
+      6.9,
+      7.7
+     ]
+    },
+    "in the penis": {
+     "side_to_side": [
+      6.0,
+      6.0
+     ],
+     "front_to_back": [
+      6.0,
+      6.0
+     ]
+    }
+   },
+   "widest_place_in_the_glans": {
+    "side_to_side": 6.8,
+    "front_to_back": 8.4,
+    "mm_before_the_opening": 7.7
+   },
+   "opening": {
+    "side_to_side": 1.8,
+    "high": 5.4,
+    "published": "an upright slit about 6 mm high: gray"
+   },
+   "published": "bladder end 8, membranous 6 (8 when full), bulb 6 (11), penis 6 (10), outlet 6 (8) mm: urethra2026a; about 6 mm in the spongy part: gray",
+   "before_mm": 1.7,
+   "wall_inside_the_spongy_body_from_45_mm_on_least_mm": 0.97,
+   "inside_the_prostate_least_mm": 3.45,
+   "clear_of_the_cavernous_bodies_mm": 0.95,
+   "last_18_mm": {
+    "tissue_of_glans_or_spongy_body_outside_the_wall_least_mm": 0.2,
+    "deepest_in_the_cavernous_bodies_mm": 0.07,
+    "and_at_the_opening_mm": 0.69,
+    "note": "the cavernous bodies of the source reach on into the glans on both sides and in front of the urethra, to within 1 mm of its tip"
+   }
+  }
+ },
+ "ends": {
+  "superior-mesenteric-artery: arch in bowel": {
+   "ends": 2,
+   "deepest_point_mm_least_median_most": [
+    0.7,
+    0.71,
+    0.72
+   ],
+   "whole_rim_covered": 2,
+   "least_covered_rim_mm": 0.24,
+   "at": [
+    42.0,
+    -139.0,
+    995.0
+   ]
+  },
+  "superior-mesenteric-artery: straight in bowel": {
+   "ends": 82,
+   "deepest_point_mm_least_median_most": [
+    0.61,
+    0.66,
+    0.71
+   ],
+   "whole_rim_covered": 82,
+   "least_covered_rim_mm": 0.27,
+   "at": [
+    74.0,
+    -134.0,
+    897.0
+   ]
+  },
+  "superior-mesenteric-artery: main in FJ3644": {
+   "ends": 15,
+   "deepest_point_mm_least_median_most": [
+    0.79,
+    1.03,
+    1.32
+   ],
+   "whole_rim_covered": 15,
+   "least_covered_rim_mm": 0.1,
+   "at": [
+    -6.0,
+    -144.0,
+    984.0
+   ]
+  },
+  "portal-vein: arch in bowel": {
+   "ends": 2,
+   "deepest_point_mm_least_median_most": [
+    0.71,
+    0.72,
+    0.72
+   ],
+   "whole_rim_covered": 2,
+   "least_covered_rim_mm": 0.3,
+   "at": [
+    46.0,
+    -132.0,
+    997.0
+   ]
+  },
+  "portal-vein: straight in bowel": {
+   "ends": 41,
+   "deepest_point_mm_least_median_most": [
+    0.62,
+    0.67,
+    0.73
+   ],
+   "whole_rim_covered": 41,
+   "least_covered_rim_mm": 0.26,
+   "at": [
+    42.0,
+    -150.0,
+    954.0
+   ]
+  },
+  "portal-vein: main in FJ3647": {
+   "ends": 10,
+   "deepest_point_mm_least_median_most": [
+    0.67,
+    1.15,
+    1.4
+   ],
+   "whole_rim_covered": 10,
+   "least_covered_rim_mm": 0.32,
+   "at": [
+    -28.0,
+    -123.0,
+    927.0
+   ]
+  },
+  "celiac-arteries: trunk in FJ3117": {
+   "ends": 1,
+   "deepest_point_mm_least_median_most": [
+    0.7,
+    0.7,
+    0.7
+   ],
+   "whole_rim_covered": 1,
+   "least_covered_rim_mm": 0.44,
+   "at": [
+    -22.0,
+    -149.0,
+    1109.0
+   ]
+  },
+  "celiac-arteries: twig in gallbladder": {
+   "ends": 4,
+   "deepest_point_mm_least_median_most": [
+    0.69,
+    0.71,
+    0.73
+   ],
+   "whole_rim_covered": 4,
+   "least_covered_rim_mm": 0.27,
+   "at": [
+    -60.0,
+    -150.0,
+    1069.0
+   ]
+  },
+  "celiac-arteries: branch in gallbladder": {
+   "ends": 2,
+   "deepest_point_mm_least_median_most": [
+    0.71,
+    0.74,
+    0.76
+   ],
+   "whole_rim_covered": 2,
+   "least_covered_rim_mm": 0.24,
+   "at": [
+    -60.0,
+    -163.0,
+    1070.0
+   ]
+  },
+  "celiac-arteries: trunk in FJ3501": {
+   "ends": 2,
+   "deepest_point_mm_least_median_most": [
+    0.62,
+    0.63,
+    0.64
+   ],
+   "whole_rim_covered": 2,
+   "least_covered_rim_mm": 0.42,
+   "at": [
+    87.0,
+    -113.0,
+    1082.0
+   ]
+  },
+  "celiac-arteries: twig in stomach": {
+   "ends": 10,
+   "deepest_point_mm_least_median_most": [
+    0.61,
+    0.65,
+    0.66
+   ],
+   "whole_rim_covered": 10,
+   "least_covered_rim_mm": 0.33,
+   "at": [
+    74.0,
+    -109.0,
+    1152.0
+   ]
+  },
+  "celiac-arteries: trunk in FJ3640": {
+   "ends": 3,
+   "deepest_point_mm_least_median_most": [
+    0.59,
+    0.69,
+    0.77
+   ],
+   "whole_rim_covered": 3,
+   "least_covered_rim_mm": 0.35,
+   "at": [
+    74.0,
+    -102.0,
+    1084.0
+   ]
+  },
+  "left bar in the sit bone": {
+   "deepest_point_mm": 0.94,
+   "at": [
+    30.0,
+    -64.0,
+    763.0
+   ]
+  },
+  "right bar in the sit bone": {
+   "deepest_point_mm": 0.92,
+   "at": [
+    -32.0,
+    -61.0,
+    762.0
+   ]
+  },
+  "band of the sphincter in the tailbone": {
+   "deepest_point_mm": 0.89,
+   "at": [
+    0.0,
+    -12.0,
+    785.0
+   ]
+  },
+  "urethra in the bladder": {
+   "deepest_point_mm": 0.94,
+   "at": [
+    -1.0,
+    -83.0,
+    791.0
+   ]
+  },
+  "outlet of the canal in the skin": {
+   "deepest_point_mm": 0.91
+  },
+  "left lower rectal nerve in the sphincter": {
+   "deepest_point_mm": 0.45,
+   "points_moved": 6,
+   "by_mm": 1.83
+  },
+  "left rectal lower artery (pelvis-vessels) in the sphincter": {
+   "deepest_point_mm": 0.64,
+   "at": [
+    11.0,
+    -33.0,
+    761.0
+   ]
+  },
+  "left rectal lower back artery (pelvis-vessels) in the sphincter": {
+   "deepest_point_mm": 0.55,
+   "at": [
+    12.0,
+    -28.0,
+    762.0
+   ]
+  },
+  "right lower rectal nerve in the sphincter": {
+   "deepest_point_mm": 0.44,
+   "points_moved": 6,
+   "by_mm": 2.01
+  },
+  "right rectal lower artery (pelvis-vessels) in the sphincter": {
+   "deepest_point_mm": 0.87,
+   "at": [
+    -12.0,
+    -32.0,
+    761.0
+   ]
+  },
+  "right rectal lower back artery (pelvis-vessels) in the sphincter": {
+   "deepest_point_mm": 0.45,
+   "at": [
+    -13.0,
+    -29.0,
+    762.0
+   ]
+  }
+ },
+ "overlaps": {
+  "arteries_and_veins_of_the_bowel": {
+   "least_gap_mm": 0.19,
+   "at": [
+    32.0,
+    -144.0,
+    938.0
+   ]
+  },
+  "over_half_a_millimetre": [
+   {
+    "ours": "rectum",
+    "other": "descending-colon",
+    "depth_mm": 11.6,
+    "at": [
+     17.0,
+     -51.0,
+     843.0
+    ],
+    "before_mm": 11.6
+   },
+   {
+    "ours": "rectum",
+    "other": "left-iliac-veins",
+    "depth_mm": 9.66,
+    "at": [
+     17.0,
+     -52.0,
+     858.0
+    ],
+    "before_mm": 9.59
+   },
+   {
+    "ours": "urethra",
+    "other": "prostate",
+    "depth_mm": 9.12,
+    "at": [
+     -3.0,
+     -79.0,
+     782.0
+    ],
+    "before_mm": 8.47
+   },
+   {
+    "ours": "urethra",
+    "other": "penis",
+    "depth_mm": 7.81,
+    "at": [
+     -2.0,
+     -98.0,
+     761.0
+    ],
+    "before_mm": 4.78
+   },
+   {
+    "ours": "rectum",
+    "other": "colon-bands",
+    "depth_mm": 6.0,
+    "at": [
+     20.0,
+     -54.0,
+     838.0
+    ],
+    "before_mm": 6.0
+   },
+   {
+    "ours": "celiac-arteries",
+    "other": "liver",
+    "depth_mm": 3.67,
+    "at": [
+     -27.0,
+     -150.0,
+     1109.0
+    ]
+   },
+   {
+    "ours": "left-pudendal-nerve",
+    "other": "sacrum",
+    "depth_mm": 2.39,
+    "at": [
+     23.0,
+     -17.0,
+     834.0
+    ],
+    "before_mm": 2.39
+   },
+   {
+    "ours": "right-pudendal-nerve",
+    "other": "sacrum",
+    "depth_mm": 2.34,
+    "at": [
+     -25.0,
+     -18.0,
+     833.0
+    ],
+    "before_mm": 2.34
+   },
+   {
+    "ours": "left-pudendal-nerve",
+    "other": "pelvic-floor",
+    "depth_mm": 1.99,
+    "at": [
+     40.0,
+     -32.0,
+     809.0
+    ],
+    "before_mm": 1.91
+   },
+   {
+    "ours": "rectum",
+    "other": "bladder",
+    "depth_mm": 1.92,
+    "at": [
+     6.0,
+     -65.0,
+     826.0
+    ],
+    "before_mm": 1.91
+   },
+   {
+    "ours": "right-pudendal-nerve",
+    "other": "pelvic-floor",
+    "depth_mm": 1.87,
+    "at": [
+     -21.0,
+     -80.0,
+     775.0
+    ],
+    "before_mm": 1.82
+   },
+   {
+    "ours": "anal-sphincter",
+    "other": "right-gluteus-maximus",
+    "depth_mm": 1.76,
+    "at": [
+     -3.0,
+     -15.0,
+     783.0
+    ]
+   },
+   {
+    "ours": "anal-sphincter",
+    "other": "left-gluteus-maximus",
+    "depth_mm": 1.56,
+    "at": [
+     2.0,
+     -15.0,
+     784.0
+    ]
+   },
+   {
+    "ours": "left-pudendal-nerve",
+    "other": "left-sacrotuberous-ligaments (joints-lower)",
+    "depth_mm": 1.33,
+    "at": [
+     38.0,
+     -28.0,
+     821.0
+    ],
+    "before_mm": 1.33
+   },
+   {
+    "ours": "right-pudendal-nerve",
+    "other": "right-piriformis",
+    "depth_mm": 1.33,
+    "at": [
+     -34.0,
+     -25.0,
+     843.0
+    ],
+    "before_mm": 1.33
+   },
+   {
+    "ours": "rectum",
+    "other": "right-iliac-veins",
+    "depth_mm": 1.19,
+    "at": [
+     -10.0,
+     -37.0,
+     866.0
+    ],
+    "before_mm": 1.19
+   },
+   {
+    "ours": "anal-sphincter",
+    "other": "sacrum",
+    "depth_mm": 1.18,
+    "at": [
+     -1.0,
+     -12.0,
+     784.0
+    ]
+   },
+   {
+    "ours": "left-pudendal-nerve",
+    "other": "left-iliac-veins",
+    "depth_mm": 1.12,
+    "at": [
+     24.0,
+     -20.0,
+     832.0
+    ],
+    "before_mm": 1.12
+   },
+   {
+    "ours": "left-pudendal-nerve",
+    "other": "left-sacral-spinal-nerves",
+    "depth_mm": 1.11,
+    "at": [
+     23.0,
+     -32.0,
+     866.0
+    ],
+    "before_mm": 1.11
+   },
+   {
+    "ours": "right-pudendal-nerve",
+    "other": "right-gluteus-maximus",
+    "depth_mm": 1.01,
+    "at": [
+     -23.0,
+     -17.0,
+     834.0
+    ],
+    "before_mm": 0.98
+   },
+   {
+    "ours": "right-pudendal-nerve",
+    "other": "right-sacral-spinal-nerves",
+    "depth_mm": 0.97,
+    "at": [
+     -23.0,
+     -29.0,
+     868.0
+    ],
+    "before_mm": 0.97
+   },
+   {
+    "ours": "urethra",
+    "other": "bladder",
+    "depth_mm": 0.96,
+    "at": [
+     -1.0,
+     -82.0,
+     791.0
+    ],
+    "before_mm": 2.36
+   },
+   {
+    "ours": "right-pudendal-nerve",
+    "other": "right-sacral-plexus",
+    "depth_mm": 0.95,
+    "at": [
+     -25.0,
+     -32.0,
+     865.0
+    ],
+    "before_mm": 0.94
+   },
+   {
+    "ours": "perineal-muscles",
+    "other": "right-hip-bone",
+    "depth_mm": 0.93,
+    "at": [
+     -30.0,
+     -64.0,
+     763.0
+    ]
+   },
+   {
+    "ours": "perineal-muscles",
+    "other": "left-hip-bone",
+    "depth_mm": 0.91,
+    "at": [
+     31.0,
+     -63.0,
+     763.0
+    ]
+   },
+   {
+    "ours": "right-pudendal-nerve",
+    "other": "penis",
+    "depth_mm": 0.91,
+    "at": [
+     -25.0,
+     -71.0,
+     766.0
+    ],
+    "before_mm": 0.91
+   },
+   {
+    "ours": "anal-sphincter",
+    "other": "pelvic-floor",
+    "depth_mm": 0.9,
+    "at": [
+     -1.0,
+     -17.0,
+     781.0
+    ]
+   },
+   {
+    "ours": "left-pudendal-nerve",
+    "other": "left-sacral-plexus",
+    "depth_mm": 0.81,
+    "at": [
+     24.0,
+     -32.0,
+     865.0
+    ],
+    "before_mm": 0.77
+   },
+   {
+    "ours": "rectum",
+    "other": "inferior-mesenteric-artery",
+    "depth_mm": 0.8,
+    "at": [
+     -13.0,
+     -42.0,
+     868.0
+    ],
+    "before_mm": 0.8
+   },
+   {
+    "ours": "celiac-arteries",
+    "other": "stomach",
+    "depth_mm": 0.78,
+    "at": [
+     72.0,
+     -101.0,
+     1083.0
+    ]
+   },
+   {
+    "ours": "left-pudendal-nerve",
+    "other": "left-sympathetic-trunk",
+    "depth_mm": 0.77,
+    "at": [
+     24.0,
+     -20.0,
+     851.0
+    ],
+    "before_mm": 0.77
+   },
+   {
+    "ours": "right-pudendal-nerve",
+    "other": "right-sympathetic-trunk",
+    "depth_mm": 0.73,
+    "at": [
+     -23.0,
+     -29.0,
+     868.0
+    ],
+    "before_mm": 0.73
+   },
+   {
+    "ours": "anal-sphincter",
+    "other": "right-internal-pudendal-artery (pelvis-vessels)",
+    "depth_mm": 0.72,
+    "at": [
+     -12.0,
+     -32.0,
+     761.0
+    ]
+   },
+   {
+    "ours": "right-pudendal-nerve",
+    "other": "right-iliac-veins",
+    "depth_mm": 0.7,
+    "at": [
+     -42.0,
+     -28.0,
+     816.0
+    ],
+    "before_mm": 0.67
+   },
+   {
+    "ours": "left-pudendal-nerve",
+    "other": "left-piriformis",
+    "depth_mm": 0.64,
+    "at": [
+     32.0,
+     -24.0,
+     844.0
+    ],
+    "before_mm": 0.64
+   },
+   {
+    "ours": "anal-sphincter",
+    "other": "left-internal-pudendal-artery (pelvis-vessels)",
+    "depth_mm": 0.51,
+    "at": [
+     12.0,
+     -33.0,
+     761.0
+    ]
+   }
+  ],
+  "deepest_of_all_others_mm": {
+   "superior-mesenteric-artery": 0.39,
+   "portal-vein": 0.05,
+   "celiac-arteries": 0.39,
+   "anal-sphincter": 0.41,
+   "perineal-muscles": 0.37,
+   "rectum": 0.41,
+   "left-pudendal-nerve": 0.48,
+   "right-pudendal-nerve": 0.41,
+   "urethra": -0.76
+  }
+ },
+ "skin": {
+  "superior-mesenteric-artery": {
+   "points": 21380,
+   "outside": 0,
+   "in_the_wall": 0,
+   "in_the_wall_at": null
+  },
+  "portal-vein": {
+   "points": 12782,
+   "outside": 0,
+   "in_the_wall": 0,
+   "in_the_wall_at": null
+  },
+  "celiac-arteries": {
+   "points": 2532,
+   "outside": 0,
+   "in_the_wall": 0,
+   "in_the_wall_at": null
+  },
+  "anal-sphincter": {
+   "points": 2855,
+   "outside": 0,
+   "in_the_wall": 0,
+   "in_the_wall_at": null
+  },
+  "perineal-muscles": {
+   "points": 1647,
+   "outside": 0,
+   "in_the_wall": 0,
+   "in_the_wall_at": null
+  },
+  "rectum": {
+   "points": 9043,
+   "outside": 0,
+   "in_the_wall": 55,
+   "in_the_wall_at": [
+    [
+     -4.0,
+     -29.0,
+     752.0
+    ],
+    [
+     3.0,
+     -24.0,
+     755.0
+    ]
+   ]
+  },
+  "left-pudendal-nerve": {
+   "points": 1391,
+   "outside": 36,
+   "in_the_wall": 16,
+   "in_the_wall_at": [
+    [
+     7.0,
+     -171.0,
+     780.0
+    ],
+    [
+     9.0,
+     -166.0,
+     783.0
+    ]
+   ],
+   "share_outside": 0.03,
+   "share_outside_before": 0.03,
+   "note": "the map draws the skin smooth across the outer organs, so that what runs out into them lies in front of it, now as before"
+  },
+  "right-pudendal-nerve": {
+   "points": 1415,
+   "outside": 39,
+   "in_the_wall": 12,
+   "in_the_wall_at": [
+    [
+     -10.0,
+     -171.0,
+     780.0
+    ],
+    [
+     -9.0,
+     -167.0,
+     783.0
+    ]
+   ],
+   "share_outside": 0.03,
+   "share_outside_before": 0.03,
+   "note": "the map draws the skin smooth across the outer organs, so that what runs out into them lies in front of it, now as before"
+  },
+  "urethra": {
+   "points": 2043,
+   "outside": 773,
+   "in_the_wall": 74,
+   "in_the_wall_at": [
+    [
+     -4.0,
+     -169.0,
+     762.0
+    ],
+    [
+     2.0,
+     -163.0,
+     773.0
+    ]
+   ],
+   "share_outside": 0.38,
+   "share_outside_before": 0.34,
+   "note": "the map draws the skin smooth across the outer organs, so that what runs out into them lies in front of it, now as before"
+  }
+ }
+}

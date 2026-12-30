@@ -1,0 +1,314 @@
+{
+ "points": 60599,
+ "threads": 6818,
+ "meters": 245.8,
+ "nerves": 64,
+ "megabytes": 1.03,
+ "joints": {
+  "threads": 6818,
+  "on_a_nerve": 2476,
+  "widest_gap_mm": 0.5,
+  "over_half_mm": 0,
+  "cords_laid_to_a_nerve_or_thread": 142,
+  "of_these_over_half_mm": 0,
+  "widest_there_mm": 0.23
+ },
+ "in_bone": {
+  "measured": "true distance to every bone, over 0.3 mm deep",
+  "mm": 77.3,
+  "share": 0.00031,
+  "deeper_than_1_mm": 32.1,
+  "deeper_than_2_mm": 6.0,
+  "deeper_than_3_mm": 0.5,
+  "in_the_canals_of_the_cheekbones": 28.4
+ },
+ "outside_skin": {
+  "mm": 0.0,
+  "farthest_mm": 0.0
+ },
+ "inside_hollow_organs_mm": {
+  "stomach": 0.0,
+  "esophagus": 0.0,
+  "trachea": 0.0,
+  "bladder": 0.0,
+  "heart": 0.0,
+  "duodenum": 0.0,
+  "gallbladder": 0.0,
+  "appendix": 0.0,
+  "jejunum": 11.4,
+  "ileum": 4.5,
+  "ascending-colon": 0.0,
+  "transverse-colon": 0.0,
+  "descending-colon": 3.0,
+  "rectum": 0.0
+ },
+ "inside_blood_vessels": {
+  "mm": 228.0,
+  "share": 0.00093,
+  "deeper_than_1_5_mm": 61.7,
+  "deepest_mm": 4.2
+ },
+ "skin_areas": {
+  "share_of_length_more_than_3_mm_outside_its_own_area": 0.0116,
+  "share_of_length_more_than_10_mm_outside_its_own_area": 0.0015,
+  "share_of_length_more_than_20_mm_outside_its_own_area": 0.0004
+ },
+ "bends": {
+  "measured": "turn of a thread within 6 mm",
+  "over_60": 4,
+  "over_90": 0,
+  "sharpest": 72
+ },
+ "long_skin_threads": {
+  "measured": "the last third of every skin thread over 40 mm against its first",
+  "threads": 994,
+  "turned_over_90": 35,
+  "turned_over_120": 7,
+  "turned_over_150": 1,
+  "came_back_over_20_mm": 1
+ },
+ "fork_angles_in_the_skin": {
+  "on_the_plates_of_gray": {
+   "forks": 75,
+   "quarter": 12,
+   "middle": 22,
+   "three_quarters": 33
+  },
+  "in_the_net": {
+   "forks": 2318,
+   "quarter": 23,
+   "middle": 31,
+   "three_quarters": 39
+  }
+ },
+ "threads_that_turn_back_where_they_leave": {
+  "skin": {
+   "forks": 2626,
+   "over_120_degrees": 18
+  },
+  "muscles": {
+   "forks": 796,
+   "over_120_degrees": 12
+  },
+  "organs": {
+   "forks": 573,
+   "over_120_degrees": 24
+  }
+ },
+ "muscles": {
+  "with_a_nerve": 280,
+  "without": [],
+  "pieces": 594,
+  "pieces_without": [
+   "deep-spine-muscles: set of levatores costarum breves at [-36, -70, 1369]",
+   "deep-spine-muscles: without a name at [0, -36, 1017], left half"
+  ],
+  "ends_inside_each": {
+   "least": 1,
+   "middle": 5,
+   "most": 111
+  },
+  "nerve_of_the_other_side": []
+ },
+ "organs": {
+  "threads_on_or_in_each": {
+   "heart": {
+    "nerves-of-the-heart": 104
+   },
+   "left-upper-lobe": {
+    "left-vagus-nerve": 21
+   },
+   "left-lower-lobe": {
+    "left-vagus-nerve": 25
+   },
+   "right-upper-lobe": {
+    "right-vagus-nerve": 13
+   },
+   "right-middle-lobe": {
+    "right-vagus-nerve": 13
+   },
+   "right-lower-lobe": {
+    "right-vagus-nerve": 25
+   },
+   "trachea": {
+    "left-vagus-nerve": 5,
+    "right-vagus-nerve": 7
+   },
+   "esophagus": {
+    "left-vagus-nerve": 7,
+    "right-vagus-nerve": 15
+   },
+   "tongue": {
+    "left-trigeminal-nerve": 11,
+    "right-trigeminal-nerve": 13
+   },
+   "pharynx": {
+    "left-vagus-nerve": 8,
+    "right-vagus-nerve": 9
+   },
+   "soft-palate": {
+    "left-vagus-nerve": 5,
+    "right-vagus-nerve": 6
+   },
+   "stomach": {
+    "left-vagus-nerve": 23,
+    "right-vagus-nerve": 22
+   },
+   "liver": {
+    "solar-plexus": 54
+   },
+   "gallbladder": {
+    "solar-plexus": 9
+   },
+   "duodenum": {
+    "solar-plexus": 33
+   },
+   "pancreas": {
+    "solar-plexus": 57
+   },
+   "spleen": {
+    "solar-plexus": 15
+   },
+   "left-adrenal-gland": {
+    "solar-plexus": 10
+   },
+   "right-adrenal-gland": {
+    "solar-plexus": 10
+   },
+   "left-kidney": {
+    "solar-plexus": 30
+   },
+   "right-kidney": {
+    "solar-plexus": 33
+   },
+   "jejunum": {
+    "nerves-of-the-bowel": 59
+   },
+   "ileum": {
+    "nerves-of-the-bowel": 48
+   },
+   "appendix": {
+    "nerves-of-the-bowel": 9
+   },
+   "ascending-colon": {
+    "nerves-of-the-bowel": 33
+   },
+   "transverse-colon": {
+    "nerves-of-the-bowel": 40
+   },
+   "descending-colon": {
+    "nerves-of-the-bowel": 45
+   },
+   "rectum": {
+    "nerves-of-the-bowel": 10,
+    "nerves-of-the-pelvis": 24
+   },
+   "bladder": {
+    "nerves-of-the-pelvis": 47
+   },
+   "prostate": {
+    "nerves-of-the-pelvis": 19
+   },
+   "seminal-vesicles": {
+    "nerves-of-the-pelvis": 35
+   },
+   "sperm-ducts": {
+    "nerves-of-the-pelvis": 20
+   },
+   "penis": {
+    "nerves-of-the-pelvis": 11
+   },
+   "testes": {
+    "solar-plexus": 16
+   }
+  },
+  "without": []
+ },
+ "skin_areas_by_ends": {
+  "measured": "ends in each skin area and side against the number wanted there",
+  "areas": 146,
+  "under_half": [],
+  "lowest": [
+   "back T6 right: 4 of 6",
+   "front T4 right: 2 of 3",
+   "ulnar back left: 10 of 15",
+   "sacral back left: 8 of 12",
+   "intercostobrachial left: 6 of 9",
+   "genitofemoral left: 2 of 3"
+  ]
+ },
+ "threads_whose_nerve_no_row_names": {
+  "threads": 1,
+  "which": [
+   "skin maxillary: right-eye-socket-nerves"
+  ]
+ },
+ "spacing": {
+  "fingertips": {
+   "ends": 430,
+   "cm2": 144,
+   "spacing_mm": 5.8,
+   "wanted_mm": 5.0
+  },
+  "fingers": {
+   "ends": 165,
+   "cm2": 191,
+   "spacing_mm": 10.7,
+   "wanted_mm": 8.7
+  },
+  "palm": {
+   "ends": 133,
+   "cm2": 173,
+   "spacing_mm": 11.4,
+   "wanted_mm": 10.2
+  },
+  "back of the hand": {
+   "ends": 50,
+   "cm2": 363,
+   "spacing_mm": 27.0,
+   "wanted_mm": 21.6
+  },
+  "face": {
+   "ends": 382,
+   "cm2": 512,
+   "spacing_mm": 11.6,
+   "wanted_mm": 10.6
+  },
+  "scalp and neck": {
+   "ends": 231,
+   "cm2": 966,
+   "spacing_mm": 20.5,
+   "wanted_mm": 18.9
+  },
+  "arm": {
+   "ends": 501,
+   "cm2": 2684,
+   "spacing_mm": 23.1,
+   "wanted_mm": 21.6
+  },
+  "trunk": {
+   "ends": 899,
+   "cm2": 5683,
+   "spacing_mm": 25.1,
+   "wanted_mm": 26.0
+  },
+  "leg": {
+   "ends": 810,
+   "cm2": 6010,
+   "spacing_mm": 27.2,
+   "wanted_mm": 24.7
+  },
+  "top of the foot": {
+   "ends": 86,
+   "cm2": 627,
+   "spacing_mm": 27.0,
+   "wanted_mm": 24.7
+  },
+  "sole": {
+   "ends": 158,
+   "cm2": 452,
+   "spacing_mm": 16.9,
+   "wanted_mm": 16.1
+  }
+ }
+}

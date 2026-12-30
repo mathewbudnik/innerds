@@ -1,0 +1,915 @@
+{
+ "facts": {
+  "ankle-signs": {
+   "title": "",
+   "text": "Pain, tenderness and swelling around the ankle, often with bruising. The ankle may be hard to stand on or to use as normal.",
+   "ids": [
+    "lateral-ankle-ligaments"
+   ],
+   "source": "nhs-sprains",
+   "read": "full text"
+  },
+  "ankle-grade": {
+   "title": "",
+   "text": "Most sprains feel better after two weeks. Severe ones can take months. The harder question early on is whether a bone is broken. The Ottawa ankle rules, which clinicians use, ask whether the person can walk four steps and whether certain points of bone hurt when pressed. In 27 studies, fewer than 1.4 percent of people whom the rules cleared had a fracture.",
+   "ids": [
+    "lateral-ankle-ligaments"
+   ],
+   "source": [
+    "nhs-sprains",
+    "bachmann2003"
+   ],
+   "read": "full text"
+  },
+  "ankle-care": {
+   "title": "",
+   "text": "Get emergency care if the ankle is at an odd angle, bone is sticking out, the pain is severe, or the toes look blue or white or feel numb. Get medical help the same day if it hurts to put weight on it, or if pain, swelling or bruising is bad or getting worse.",
+   "ids": [
+    "lateral-ankle-ligaments"
+   ],
+   "source": "nhs-ankle",
+   "read": "full text"
+  },
+  "acl-signs": {
+   "title": "",
+   "text": "The knee may pop at the moment of injury. Afterward it can feel unstable, give way on standing, or not straighten fully. A torn meniscus or tendon can feel the same, so the signs alone do not tell which part is torn.",
+   "ids": [
+    "left-anterior-cruciate-ligament",
+    "right-anterior-cruciate-ligament"
+   ],
+   "source": "nhs-knee",
+   "read": "full text"
+  },
+  "acl-grade": {
+   "title": "",
+   "text": "A tear can be partial or complete. Partial tears are an estimated 10 to 27 percent of injuries to this ligament alone. They can be hard to tell from complete ones, even with an examination and scans.",
+   "ids": [
+    "left-anterior-cruciate-ligament",
+    "right-anterior-cruciate-ligament"
+   ],
+   "source": "stone2021",
+   "read": "abstract"
+  },
+  "acl-care": {
+   "title": "",
+   "text": "Get medical help the same day if the knee is very painful, cannot move or take weight, is badly swollen or has changed shape, or if it locks, gives way or clicks painfully.",
+   "ids": [
+    "left-anterior-cruciate-ligament",
+    "right-anterior-cruciate-ligament"
+   ],
+   "source": "nhs-knee",
+   "read": "full text"
+  },
+  "meniscus-signs": {
+   "title": "",
+   "text": "Pain or tenderness in the knee, trouble bending or straightening it, a crunching or clicking feeling, and a knee that gives way. Swelling may take hours or days to appear.",
+   "ids": [
+    "left-medial-meniscus",
+    "right-medial-meniscus",
+    "left-lateral-meniscus",
+    "right-lateral-meniscus"
+   ],
+   "source": "nhs-meniscus",
+   "read": "full text"
+  },
+  "meniscus-grade": {
+   "title": "",
+   "text": "Some tears heal without treatment, though it can take a while. A tear is more serious when a loose piece moves out of place. It can then lock the knee and cause sudden pain.",
+   "ids": [
+    "left-medial-meniscus",
+    "right-medial-meniscus",
+    "left-lateral-meniscus",
+    "right-lateral-meniscus"
+   ],
+   "source": [
+    "nhs-meniscus",
+    "kopf2020"
+   ],
+   "read": "full text"
+  },
+  "meniscus-care": {
+   "title": "",
+   "text": "Get emergency care if the knee has moved out of place or points at an odd angle, or if the knee, leg or toes tingle or feel numb. Get medical help the same day if the pain is very bad, the leg cannot take weight, bend or straighten, or the knee is hot and swollen.",
+   "ids": [
+    "left-medial-meniscus",
+    "right-medial-meniscus",
+    "left-lateral-meniscus",
+    "right-lateral-meniscus"
+   ],
+   "source": "nhs-meniscus",
+   "read": "full text"
+  },
+  "pfp-care": {
+   "title": "",
+   "text": "See a doctor if knee pain does not improve within a few weeks. Get medical help the same day if the knee is very painful, cannot move or take weight, is badly swollen or has changed shape, or if it locks, gives way or clicks painfully.",
+   "ids": [
+    "left-patella",
+    "right-patella"
+   ],
+   "source": "nhs-knee",
+   "read": "full text"
+  },
+  "hamstring-signs": {
+   "title": "",
+   "text": "A sharp pain in the back of the thigh, often during sport. The area can become tender, and swell and bruise after a few hours. In a severe injury there may be a snap or a pop.",
+   "ids": [
+    "left-biceps-femoris",
+    "right-biceps-femoris"
+   ],
+   "source": "nhs-hamstring",
+   "read": "full text"
+  },
+  "hamstring-grade": {
+   "title": "",
+   "text": "Doctors grade the tear on a scan. Among 255 hamstring injuries in elite European soccer players, those with swelling but no visible tear (grade 1) kept players out for 18 days on average, and partial tears (grade 2) for 24 days. The spread within each grade was wide. Severe injuries can take months.",
+   "ids": [
+    "left-biceps-femoris",
+    "right-biceps-femoris"
+   ],
+   "source": [
+    "ekstrand2016",
+    "mueller2013",
+    "nhs-hamstring"
+   ],
+   "read": "abstract; full text; full text"
+  },
+  "hamstring-care": {
+   "title": "",
+   "text": "Get medical help the same day if the pain is very bad or getting worse, the swelling or bruising is large, it hurts to walk or stand on the leg, or the leg is very stiff.",
+   "ids": [
+    "left-biceps-femoris",
+    "right-biceps-femoris"
+   ],
+   "source": "nhs-hamstring",
+   "read": "full text"
+  },
+  "quadriceps-signs": {
+   "title": "",
+   "text": "Pain, tenderness, swelling or bruising in the front of the thigh, muscle cramps, and a leg that is weak or hard to stand on.",
+   "ids": [
+    "left-rectus-femoris",
+    "right-rectus-femoris"
+   ],
+   "source": "nhs-sprains",
+   "read": "full text"
+  },
+  "quadriceps-grade": {
+   "title": "",
+   "text": "In 38 injuries of the rectus femoris in elite track and field athletes, those who did rehabilitation were back in full training after 20 days on average. Small tears (grade 1) healed faster than larger ones, and tears that reached into the tendon took longest.",
+   "ids": [
+    "left-rectus-femoris",
+    "right-rectus-femoris"
+   ],
+   "source": "mcaleer2022",
+   "read": "abstract"
+  },
+  "quadriceps-care": {
+   "title": "",
+   "text": "Get medical help the same day if the pain is very bad or getting worse, the swelling or bruising is large or growing, or the leg is very stiff or cannot take weight. See a doctor if it does not get better.",
+   "ids": [
+    "left-rectus-femoris",
+    "right-rectus-femoris"
+   ],
+   "source": "nhs-sprains",
+   "read": "full text"
+  },
+  "adductor-signs": {
+   "title": "",
+   "text": "Pain, tenderness, swelling or bruising in the inner thigh or groin, and a leg that is weak or hard to use as normal.",
+   "ids": [
+    "left-adductor-longus",
+    "right-adductor-longus"
+   ],
+   "source": "nhs-sprains",
+   "read": "full text"
+  },
+  "adductor-grade": {
+   "title": "",
+   "text": "In 81 male athletes, half of those with no tear or a partial tear on a scan were back in full team training within 18 days. With a complete tear it was 78 days.",
+   "ids": [
+    "left-adductor-longus",
+    "right-adductor-longus"
+   ],
+   "source": "serner2020",
+   "read": "full text"
+  },
+  "adductor-care": {
+   "title": "",
+   "text": "Get medical help the same day if the pain is very bad or getting worse, the swelling or bruising is large or growing, or the leg is very stiff or cannot take weight. See a doctor if it does not get better.",
+   "ids": [
+    "left-adductor-longus",
+    "right-adductor-longus"
+   ],
+   "source": "nhs-sprains",
+   "read": "full text"
+  },
+  "achilles-signs": {
+   "title": "",
+   "text": "Pain in the tendon that gets worse with movement, sometimes with swelling, warmth, or a grating feeling as the tendon moves.",
+   "ids": [
+    "left-achilles-tendon",
+    "right-achilles-tendon"
+   ],
+   "source": "nhs-tendon",
+   "read": "full text"
+  },
+  "achilles-grade": {
+   "title": "",
+   "text": "A rupture is the injury not to miss. It typically brings sudden pain in the back of the leg and an audible snap, as if something had hit the calf. People with a rupture can often still walk and move the ankle, so it is easily taken for a sprain.",
+   "ids": [
+    "left-achilles-tendon",
+    "right-achilles-tendon"
+   ],
+   "source": "boyd2015",
+   "read": "full text"
+  },
+  "achilles-care": {
+   "title": "",
+   "text": "Get medical help the same day if you think the tendon has torn or the pain is very bad. See a doctor if a sore tendon does not improve within a few weeks.",
+   "ids": [
+    "left-achilles-tendon",
+    "right-achilles-tendon"
+   ],
+   "source": "nhs-tendon",
+   "read": "full text"
+  },
+  "mtss-signs": {
+   "title": "",
+   "text": "Pain and tenderness along the shin that comes with exercise such as running.",
+   "ids": [
+    "left-tibia",
+    "right-tibia"
+   ],
+   "source": "nhs-shin",
+   "read": "full text"
+  },
+  "mtss-grade": {
+   "title": "",
+   "text": "It is not serious in itself and usually gets better within a few weeks. Pain in the shin can also come from a bone stress injury, which may hurt when walking, standing or resting once it is advanced.",
+   "ids": [
+    "left-tibia",
+    "right-tibia"
+   ],
+   "source": [
+    "nhs-shin",
+    "bsi2021"
+   ],
+   "read": "full text"
+  },
+  "mtss-care": {
+   "title": "",
+   "text": "Get medical help the same day if the pain is severe or came from a blow to the shin. See a doctor if the pain gets worse or does not improve.",
+   "ids": [
+    "left-tibia",
+    "right-tibia"
+   ],
+   "source": "nhs-shin",
+   "read": "full text"
+  },
+  "shoulder-signs": {
+   "title": "",
+   "text": "Pain that is often worse while the arm or shoulder is in use. This pattern fits several problems, among them tendonitis, bursitis and impingement.",
+   "ids": [
+    "left-supraspinatus",
+    "right-supraspinatus"
+   ],
+   "source": "nhs-shoulder",
+   "read": "full text"
+  },
+  "shoulder-care": {
+   "title": "",
+   "text": "Get medical help the same day if the pain is sudden or very bad, the arm cannot move, the shoulder has changed shape, or there is numbness or lasting pins and needles. See a doctor if the pain gets worse or does not improve after two weeks.",
+   "ids": [
+    "left-supraspinatus",
+    "right-supraspinatus"
+   ],
+   "source": "nhs-shoulder",
+   "read": "full text"
+  },
+  "concussion-what": {
+   "title": "",
+   "text": "A brain injury caused by a force that reaches the head. It disturbs how the brain works for a time, and an ordinary scan of the brain looks normal.",
+   "ids": [
+    "brain"
+   ],
+   "source": "concussion2013",
+   "read": "full text"
+  },
+  "concussion-how": {
+   "title": "",
+   "text": "From a blow to the head, face or neck, or from a hit elsewhere on the body that jolts the head.",
+   "ids": [
+    "brain"
+   ],
+   "source": "concussion2013",
+   "read": "full text"
+  },
+  "concussion-signs": {
+   "title": "",
+   "text": "Signs usually come on fast but can build over minutes or hours. A person does not have to pass out to have a concussion. Dizziness, vomiting, headache and changed behavior after a hit are all warning signs.",
+   "ids": [
+    "brain"
+   ],
+   "source": [
+    "concussion2013",
+    "nhs-head"
+   ],
+   "read": "full text"
+  },
+  "concussion-grade": {
+   "title": "",
+   "text": "Symptoms can last up to two weeks, sometimes longer. An international expert statement from 2013 says that a player with a diagnosed concussion should not play again on the same day and should not be left alone in the first hours.",
+   "ids": [
+    "brain"
+   ],
+   "source": [
+    "nhs-head",
+    "concussion2013"
+   ],
+   "read": "full text"
+  },
+  "concussion-care": {
+   "title": "",
+   "text": "Call emergency services if, after a hit to the head, someone cannot be woken or stay awake, has a seizure, has trouble seeing, hearing, speaking, walking or understanding, has new weakness or numbness, has clear fluid coming from the ears or nose, or behaves differently. The NHS page below lists more signs. Get medical help the same day for vomiting, dizziness, or anyone who takes blood thinners. See a doctor if symptoms last more than two weeks.",
+   "ids": [
+    "brain"
+   ],
+   "source": "nhs-head",
+   "read": "full text"
+  },
+  "concussion-share-basketball": {
+   "title": "",
+   "text": "Concussions made up 7.5 percent of injuries in women and 4.6 percent in men in United States college basketball from 2014 to 2019.",
+   "ids": [
+    "brain"
+   ],
+   "source": [
+    "lempke2021",
+    "morris2021"
+   ],
+   "read": "full text"
+  },
+  "bone-what": {
+   "title": "",
+   "text": "Damage to a bone from loading it again and again. It ranges from a stress reaction, where the bone is swollen, to a stress fracture, where it has cracked.",
+   "ids": [
+    "left-tibia",
+    "right-tibia"
+   ],
+   "source": "bsi2021",
+   "read": "full text"
+  },
+  "bone-how": {
+   "title": "",
+   "text": "Bone needs time to rebuild after it is loaded. More training, harder training or too little rest can let small damage pile up faster than it is repaired. Eating too little for the training adds to the risk.",
+   "ids": [
+    "left-tibia",
+    "right-tibia"
+   ],
+   "source": "bsi2021",
+   "read": "full text"
+  },
+  "bone-signs": {
+   "title": "",
+   "text": "Pain that comes with loading the bone. In an advanced injury it can hurt when walking, standing or resting, even at night. How much it hurts does not show well how bad the injury is.",
+   "ids": [
+    "left-tibia",
+    "right-tibia"
+   ],
+   "source": "bsi2021",
+   "read": "full text"
+  },
+  "bone-grade": {
+   "title": "",
+   "text": "In a five year study of college runners and track athletes, a full return to sport took about 11 weeks for the mildest grade on a scan and 32 weeks for the most severe. The place matters too. Injuries of the navicular bone and the neck of the femur take longest and have more complications.",
+   "ids": [
+    "left-tibia",
+    "right-tibia"
+   ],
+   "source": [
+    "nattiv2013",
+    "hoenig2023"
+   ],
+   "read": "full text; abstract"
+  },
+  "bone-care": {
+   "title": "",
+   "text": "See a doctor if pain in the shin gets worse or does not improve, and get medical help the same day if it is severe.",
+   "ids": [
+    "left-tibia",
+    "right-tibia"
+   ],
+   "source": "nhs-shin",
+   "read": "full text"
+  },
+  "bone-share-running": {
+   "title": "",
+   "text": "Stress fractures made up 4.0 percent of 554 new injuries in studies that followed runners over time.",
+   "ids": [
+    "left-tibia",
+    "right-tibia"
+   ],
+   "source": "kakouris2021",
+   "read": "full text"
+  },
+  "plantar-what": {
+   "title": "",
+   "text": "Pain on the bottom of the foot, around the heel and arch, named after the plantar fascia. That is the strong band under the foot, also called the plantar aponeurosis.",
+   "ids": [
+    "left-plantar-aponeurosis",
+    "right-plantar-aponeurosis"
+   ],
+   "source": "nhs-plantar",
+   "read": "full text"
+  },
+  "plantar-how": {
+   "title": "",
+   "text": "It hurts most when the foot takes weight, above all after rest. A change in the overall load on the foot can make it flare up.",
+   "ids": [
+    "left-plantar-aponeurosis",
+    "right-plantar-aponeurosis"
+   ],
+   "source": "morrissey2021",
+   "read": "full text"
+  },
+  "plantar-signs": {
+   "title": "",
+   "text": "The first steps after sleep or rest hurt most. The pain eases with moving around, then returns with long standing, walking or running. Raising the toes off the floor can hurt.",
+   "ids": [
+    "left-plantar-aponeurosis",
+    "right-plantar-aponeurosis"
+   ],
+   "source": "nhs-plantar",
+   "read": "full text"
+  },
+  "plantar-care": {
+   "title": "",
+   "text": "See a doctor if the pain is severe, stops normal activities, keeps coming back or has not improved after two weeks, if the foot tingles or loses feeling, or if you have diabetes.",
+   "ids": [
+    "left-plantar-aponeurosis",
+    "right-plantar-aponeurosis"
+   ],
+   "source": "nhs-plantar",
+   "read": "full text"
+  },
+  "plantar-share-running": {
+   "title": "",
+   "text": "Plantar fasciitis made up 6.1 percent of 554 new injuries in studies that followed runners over time.",
+   "ids": [
+    "left-plantar-aponeurosis",
+    "right-plantar-aponeurosis"
+   ],
+   "source": "kakouris2021",
+   "read": "full text"
+  },
+  "itb-what": {
+   "title": "",
+   "text": "Pain on the outer side of the knee, where the iliotibial tract passes the end of the femur. Scans of two athletes showed changes in the fat beneath the tract.",
+   "ids": [
+    "left-iliotibial-tract",
+    "right-iliotibial-tract"
+   ],
+   "source": "fairclough2006",
+   "read": "abstract"
+  },
+  "itb-how": {
+   "title": "",
+   "text": "With the knee bent about 30 degrees, the tract presses on the bone beneath it. In a review of 13 studies, women who went on to develop the problem ran with the thigh angled further inward and the knee rotating more.",
+   "ids": [
+    "left-iliotibial-tract",
+    "right-iliotibial-tract"
+   ],
+   "source": [
+    "fairclough2006",
+    "aderem2015"
+   ],
+   "read": "abstract; full text"
+  },
+  "itb-care": {
+   "title": "",
+   "text": "See a doctor if knee pain does not improve within a few weeks. Get medical help the same day if the knee is very painful, cannot move or take weight, is badly swollen or has changed shape, or if it locks, gives way or clicks painfully.",
+   "ids": [
+    "left-iliotibial-tract",
+    "right-iliotibial-tract"
+   ],
+   "source": "nhs-knee",
+   "read": "full text"
+  },
+  "itb-share-running": {
+   "title": "",
+   "text": "Iliotibial band syndrome made up 5.1 percent of 554 new injuries in studies that followed runners over time.",
+   "ids": [
+    "left-iliotibial-tract",
+    "right-iliotibial-tract"
+   ],
+   "source": "kakouris2021",
+   "read": "full text"
+  },
+  "ankle-share-basketball": {
+   "title": "",
+   "text": "Ankle sprains were the most common injury: 16.2 percent in men and 14.3 percent in women in United States college basketball from 2014 to 2019. In another study, landing was the most common cause of ankle injuries.",
+   "ids": [
+    "lateral-ankle-ligaments"
+   ],
+   "source": [
+    "morris2021",
+    "lempke2021",
+    "mckay2001"
+   ],
+   "read": "full text; full text; abstract"
+  },
+  "acl-share-basketball": {
+   "title": "",
+   "text": "Tears of this ligament made up 2.5 percent of injuries in women in United States college basketball. In video of 39 cases there was contact at the moment of injury in only 11.",
+   "ids": [
+    "left-anterior-cruciate-ligament",
+    "right-anterior-cruciate-ligament"
+   ],
+   "source": [
+    "lempke2021",
+    "krosshaug2007"
+   ],
+   "read": "full text; abstract"
+  },
+  "basketball-site-ankle": {
+   "title": "",
+   "text": "Ankle injuries made up 22 percent of injuries in men and 19 percent in women on United States college teams from 2014 to 2019.",
+   "ids": [],
+   "source": [
+    "morris2021",
+    "lempke2021"
+   ],
+   "read": "full text"
+  },
+  "basketball-site-knee": {
+   "title": "",
+   "text": "Knee injuries made up 13 percent of injuries in men and 17 percent in women on United States college teams from 2014 to 2019.",
+   "ids": [],
+   "source": [
+    "morris2021",
+    "lempke2021"
+   ],
+   "read": "full text"
+  },
+  "basketball-site-head": {
+   "title": "",
+   "text": "Head and face injuries made up 11 percent of injuries in men and 14 percent in women on United States college teams from 2014 to 2019.",
+   "ids": [],
+   "source": [
+    "morris2021",
+    "lempke2021"
+   ],
+   "read": "full text"
+  },
+  "basketball-site-hand": {
+   "title": "",
+   "text": "Hand and wrist injuries made up 10 percent of injuries in men and 8 percent in women on United States college teams from 2014 to 2019.",
+   "ids": [
+    "hand-bones",
+    "wrist-joint"
+   ],
+   "source": [
+    "morris2021",
+    "lempke2021"
+   ],
+   "read": "full text"
+  },
+  "basketball-site-foot": {
+   "title": "",
+   "text": "Foot injuries made up 7 percent of injuries in men and 7 percent in women on United States college teams from 2014 to 2019.",
+   "ids": [],
+   "source": [
+    "morris2021",
+    "lempke2021"
+   ],
+   "read": "full text"
+  },
+  "basketball-site-trunk": {
+   "title": "",
+   "text": "Trunk injuries made up 7 percent of injuries in men and 6 percent in women on United States college teams from 2014 to 2019.",
+   "ids": [
+    "thoracic-spine",
+    "lumbar-spine",
+    "rib-cage",
+    "back-muscles",
+    "abdominal-muscles"
+   ],
+   "source": [
+    "morris2021",
+    "lempke2021"
+   ],
+   "read": "full text"
+  },
+  "basketball-site-lower-leg": {
+   "title": "",
+   "text": "Lower leg injuries made up 6 percent of injuries in men and 8 percent in women on United States college teams from 2014 to 2019.",
+   "ids": [],
+   "source": [
+    "morris2021",
+    "lempke2021"
+   ],
+   "read": "full text"
+  },
+  "basketball-muscle-jump": {
+   "title": "Jumping: calf muscles",
+   "text": "The calf muscles work with the Achilles tendon like a catapult. In a maximal jump the tendon stretches first and then recoils, which adds power at the ankle.",
+   "ids": [
+    "left-gastrocnemius",
+    "right-gastrocnemius",
+    "left-soleus",
+    "right-soleus",
+    "left-achilles-tendon",
+    "right-achilles-tendon"
+   ],
+   "source": "farris2016",
+   "read": "abstract"
+  },
+  "basketball-muscle-land": {
+   "title": "Landing: thigh muscles",
+   "text": "A study of eight female players recorded the rectus femoris and the hamstrings during landings on one leg. After five weeks of jump and balance training, the hamstrings were more active just before the foot touched down.",
+   "ids": [
+    "left-rectus-femoris",
+    "right-rectus-femoris",
+    "hamstrings"
+   ],
+   "source": "nagano2011",
+   "read": "full text"
+  },
+  "basketball-muscle-shoot": {
+   "title": "Shooting: arm muscles",
+   "text": "In free throws, the triceps brachii straightens the elbow to release the ball. The study measured the biceps and the triceps in both arms of players from three teams.",
+   "ids": [
+    "left-triceps-brachii",
+    "right-triceps-brachii",
+    "left-biceps-brachii",
+    "right-biceps-brachii"
+   ],
+   "source": "pakosz2021",
+   "read": "full text"
+  },
+  "basketball-about-men": {
+   "title": "Men",
+   "text": "College teams in the United States had 7.28 injuries for every 1,000 times a player took part in a practice or game. Games had about twice the rate of practices.",
+   "ids": [],
+   "source": "morris2021",
+   "read": "abstract"
+  },
+  "basketball-about-women": {
+   "title": "Women",
+   "text": "College teams in the United States had 10.35 injuries for every 1,000 times a player took part in a game, and 5.93 in practice.",
+   "ids": [],
+   "source": "lempke2021",
+   "read": "abstract"
+  },
+  "soccer-about-concussion": {
+   "title": "Concussion",
+   "text": "Concussion made up 8.3 percent of injuries in women and 5.2 percent in men in United States college soccer from 2014 to 2019. Its signs are listed under Basketball, Head and face.",
+   "ids": [],
+   "source": [
+    "chandran2021socw",
+    "chandran2021socm"
+   ],
+   "read": "abstract"
+  }
+ },
+ "sources": {
+  "nhs-sprains": {
+   "title": "Sprains and strains",
+   "authors": "NHS",
+   "journal": "nhs.uk, Open Government Licence v3.0",
+   "year": "last reviewed 23 April 2024",
+   "url": "https://www.nhs.uk/conditions/sprains-and-strains/"
+  },
+  "nhs-hamstring": {
+   "title": "Hamstring injury",
+   "authors": "NHS",
+   "journal": "nhs.uk, Open Government Licence v3.0",
+   "year": "last reviewed 28 July 2025",
+   "url": "https://www.nhs.uk/conditions/hamstring-injury/"
+  },
+  "nhs-plantar": {
+   "title": "Plantar fasciitis",
+   "authors": "NHS",
+   "journal": "nhs.uk, Open Government Licence v3.0",
+   "year": "last reviewed 14 February 2025",
+   "url": "https://www.nhs.uk/conditions/plantar-fasciitis/"
+  },
+  "nhs-head": {
+   "title": "Head injury and concussion",
+   "authors": "NHS",
+   "journal": "nhs.uk, Open Government Licence v3.0",
+   "year": "last reviewed 29 May 2025",
+   "url": "https://www.nhs.uk/conditions/head-injury-and-concussion/"
+  },
+  "nhs-shin": {
+   "title": "Shin splints",
+   "authors": "NHS",
+   "journal": "nhs.uk, Open Government Licence v3.0",
+   "year": "last reviewed 9 February 2023",
+   "url": "https://www.nhs.uk/conditions/shin-splints/"
+  },
+  "nhs-shoulder": {
+   "title": "Shoulder pain",
+   "authors": "NHS",
+   "journal": "nhs.uk, Open Government Licence v3.0",
+   "year": "last reviewed 22 May 2023",
+   "url": "https://www.nhs.uk/symptoms/shoulder-pain/"
+  },
+  "nhs-knee": {
+   "title": "Knee pain",
+   "authors": "NHS",
+   "journal": "nhs.uk, Open Government Licence v3.0",
+   "year": "last reviewed 21 December 2023",
+   "url": "https://www.nhs.uk/symptoms/knee-pain/"
+  },
+  "nhs-ankle": {
+   "title": "Broken ankle",
+   "authors": "NHS",
+   "journal": "nhs.uk, Open Government Licence v3.0",
+   "year": "last reviewed 5 November 2025",
+   "url": "https://www.nhs.uk/conditions/broken-ankle/"
+  },
+  "nhs-meniscus": {
+   "title": "Meniscus tear",
+   "authors": "NHS",
+   "journal": "nhs.uk, Open Government Licence v3.0",
+   "year": "last reviewed 2 September 2026",
+   "url": "https://www.nhs.uk/conditions/meniscus-tear/"
+  },
+  "nhs-tendon": {
+   "title": "Tendonitis",
+   "authors": "NHS",
+   "journal": "nhs.uk, Open Government Licence v3.0",
+   "year": "last reviewed 9 June 2023",
+   "url": "https://www.nhs.uk/conditions/tendonitis/"
+  },
+  "bachmann2003": {
+   "title": "Accuracy of Ottawa ankle rules to exclude fractures of the ankle and mid-foot: systematic review",
+   "authors": "Bachmann LM, Kolb E, Koller MT, Steurer J, ter Riet G",
+   "journal": "BMJ",
+   "year": "2003",
+   "doi": "10.1136/bmj.326.7386.417",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC149439/"
+  },
+  "ekstrand2016": {
+   "title": "MRI findings and return to play in football: a prospective analysis of 255 hamstring injuries in the UEFA Elite Club Injury Study",
+   "authors": "Ekstrand J, Lee JC, Healy JC",
+   "journal": "British Journal of Sports Medicine",
+   "year": "2016",
+   "doi": "10.1136/bjsports-2016-095974",
+   "url": "https://doi.org/10.1136/bjsports-2016-095974"
+  },
+  "mueller2013": {
+   "title": "Terminology and classification of muscle injuries in sport: the Munich consensus statement",
+   "authors": "Mueller-Wohlfahrt HW, Haensel L, Mithoefer K, Ekstrand J, English B, McNally S, Orchard J, van Dijk CN, Kerkhoffs GM, Schamasch P, Blottner D, Swaerd L, Goedhart E, Ueblacker P",
+   "journal": "British Journal of Sports Medicine",
+   "year": "2013",
+   "doi": "10.1136/bjsports-2012-091448",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3607100/"
+  },
+  "mcaleer2022": {
+   "title": "Time to return to full training and recurrence of rectus femoris injuries in elite track and field athletes 2010-2019; a 9-year study using the British Athletics Muscle Injury Classification",
+   "authors": "McAleer S, Macdonald B, Lee J, Zhu W, Giakoumis M, Maric T, Kelly S, Brown J, Pollock N",
+   "journal": "Scandinavian Journal of Medicine & Science in Sports",
+   "year": "2022",
+   "doi": "10.1111/sms.14160",
+   "url": "https://doi.org/10.1111/sms.14160"
+  },
+  "serner2020": {
+   "title": "Return to Sport After Criteria-Based Rehabilitation of Acute Adductor Injuries in Male Athletes: A Prospective Cohort Study",
+   "authors": "Serner A, Weir A, Tol JL, Thorborg K, Lanzinger S, Otten R, Hölmich P",
+   "journal": "Orthopaedic Journal of Sports Medicine",
+   "year": "2020",
+   "doi": "10.1177/2325967119897247",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6990618/"
+  },
+  "stone2021": {
+   "title": "Management of Partial Tears of the Anterior Cruciate Ligament: A Review of the Anatomy, Diagnosis, and Treatment",
+   "authors": "Stone AV, Marx S, Conley CW",
+   "journal": "Journal of the American Academy of Orthopaedic Surgeons",
+   "year": "2021",
+   "doi": "10.5435/jaaos-d-20-00242",
+   "url": "https://doi.org/10.5435/jaaos-d-20-00242"
+  },
+  "nattiv2013": {
+   "title": "Correlation of MRI grading of bone stress injuries with clinical risk factors and return to play: a 5-year prospective study in collegiate track and field athletes",
+   "authors": "Nattiv A, Kennedy G, Barrack MT, Abdelkerim A, Goolsby MA, Arends JC, Seeger LL",
+   "journal": "American Journal of Sports Medicine",
+   "year": "2013",
+   "doi": "10.1177/0363546513490645",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4367232/"
+  },
+  "hoenig2023": {
+   "title": "Return to sport following low-risk and high-risk bone stress injuries: a systematic review and meta-analysis",
+   "authors": "Hoenig T, Eissele J, Strahl A, Popp KL, Stürznickel J, Ackerman KE, Hollander K, Warden SJ, Frosch KH, Tenforde AS, Rolvien T",
+   "journal": "British Journal of Sports Medicine",
+   "year": "2023",
+   "doi": "10.1136/bjsports-2022-106328",
+   "url": "https://doi.org/10.1136/bjsports-2022-106328"
+  },
+  "bsi2021": {
+   "title": "Risk Factors, Diagnosis and Management of Bone Stress Injuries in Adolescent Athletes: A Narrative Review",
+   "authors": "Beck B, Drysdale L",
+   "journal": "Sports",
+   "year": "2021",
+   "doi": "10.3390/sports9040052",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8073721/"
+  },
+  "aderem2015": {
+   "title": "Biomechanical risk factors associated with iliotibial band syndrome in runners: a systematic review",
+   "authors": "Aderem J, Louw QA",
+   "journal": "BMC Musculoskeletal Disorders",
+   "year": "2015",
+   "doi": "10.1186/s12891-015-0808-7",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4647699/"
+  },
+  "fairclough2006": {
+   "title": "The functional anatomy of the iliotibial band during flexion and extension of the knee: implications for understanding iliotibial band syndrome",
+   "authors": "Fairclough J, Hayashi K, Toumi H, Lyons K, Bydder G, Phillips N, Best TM, Benjamin M",
+   "journal": "Journal of Anatomy",
+   "year": "2006",
+   "doi": "10.1111/j.1469-7580.2006.00531.x",
+   "url": "https://doi.org/10.1111/j.1469-7580.2006.00531.x"
+  },
+  "morris2021": {
+   "title": "Epidemiology of Injuries in National Collegiate Athletic Association Men's Basketball: 2014-2015 Through 2018-2019",
+   "authors": "Morris SN, Chandran A, Lempke LB, Boltz AJ, Robison HJ, Collins CL",
+   "journal": "Journal of Athletic Training",
+   "year": "2021",
+   "doi": "10.4085/1062-6050-436-20",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8293890/"
+  },
+  "lempke2021": {
+   "title": "Epidemiology of Injuries in National Collegiate Athletic Association Women's Basketball: 2014-2015 Through 2018-2019",
+   "authors": "Lempke LB, Chandran A, Boltz AJ, Robison HJ, Collins CL, Morris SN",
+   "journal": "Journal of Athletic Training",
+   "year": "2021",
+   "doi": "10.4085/1062-6050-466-20",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8293880/"
+  },
+  "boyd2015": {
+   "title": "Achilles tendon rupture: how to avoid missing the diagnosis",
+   "authors": "Boyd RP, Dimock R, Solan MC, Porter E",
+   "journal": "British Journal of General Practice",
+   "year": "2015",
+   "doi": "10.3399/bjgp15x688069",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4655731/"
+  },
+  "mckay2001": {
+   "title": "Ankle injuries in basketball: injury rate and risk factors",
+   "authors": "McKay GD, Goldie PA, Payne WR, Oakes BW",
+   "journal": "British Journal of Sports Medicine",
+   "year": "2001",
+   "doi": "10.1136/bjsm.35.2.103",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1724316/"
+  },
+  "krosshaug2007": {
+   "title": "Mechanisms of anterior cruciate ligament injury in basketball: video analysis of 39 cases",
+   "authors": "Krosshaug T, Nakamae A, Boden BP, Engebretsen L, Smith G, Slauterbeck JR, Hewett TE, Bahr R",
+   "journal": "American Journal of Sports Medicine",
+   "year": "2007",
+   "doi": "10.1177/0363546506293899",
+   "url": "https://doi.org/10.1177/0363546506293899"
+  },
+  "farris2016": {
+   "title": "The role of human ankle plantar flexor muscle-tendon interaction and architecture in maximal vertical jumping examined in vivo",
+   "authors": "Farris DJ, Lichtwark GA, Brown NA, Cresswell AG",
+   "journal": "Journal of Experimental Biology",
+   "year": "2016",
+   "doi": "10.1242/jeb.126854",
+   "url": "https://doi.org/10.1242/jeb.126854"
+  },
+  "nagano2011": {
+   "title": "Effects of jump and balance training on knee kinematics and electromyography of female basketball athletes during a single limb drop landing: pre-post intervention study",
+   "authors": "Nagano Y, Ida H, Akai M, Fukubayashi T",
+   "journal": "Sports Medicine, Arthroscopy, Rehabilitation, Therapy & Technology",
+   "year": "2011",
+   "doi": "10.1186/1758-2555-3-14",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156739/"
+  },
+  "pakosz2021": {
+   "title": "Muscle activation time and free-throw effectiveness in basketball",
+   "authors": "Pakosz P, Domaszewski P, Konieczny M, Bączkowicz D",
+   "journal": "Scientific Reports",
+   "year": "2021",
+   "doi": "10.1038/s41598-021-87001-8",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8021567/"
+  },
+  "morrissey2021": {
+   "title": "Management of plantar heel pain: a best practice guide informed by a systematic review, expert clinical reasoning and patient values",
+   "authors": "Morrissey D, Cotchett M, Said J'Bari A, Prior T, Griffiths IB, Rathleff MS, Gulle H, Vicenzino B, Barton CJ",
+   "journal": "British Journal of Sports Medicine",
+   "year": "2021",
+   "doi": "10.1136/bjsports-2019-101970",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8458083/"
+  },
+  "concussion2013": {
+   "title": "Consensus statement on concussion in sport: the 4th International Conference on Concussion in Sport, Zurich, November 2012",
+   "authors": "McCrory P, Meeuwisse WH, Aubry M, Cantu RC, Dvořák J, Echemendia RJ, Engebretsen L, Johnston K, Kutcher JS, Raftery M, Sills A, Benson BW, Davis GA, Ellenbogen R, Guskiewicz KM, Herring SA, Iverson GL, Jordan BD, Kissick J, McCrea M, McIntosh AS, Maddocks D, Makdissi M, Purcell L, Putukian M, Schneider K, Tator CH, Turner M",
+   "journal": "Journal of Athletic Training",
+   "year": "2013",
+   "doi": "10.4085/1062-6050-48.4.05",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3715021/"
+  }
+ }
+}

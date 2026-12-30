@@ -1,0 +1,4113 @@
+{
+ "id": "female",
+ "category": "The body",
+ "model": "model.glb",
+ "environment": "../env/studio_small_08_1k.hdr",
+ "environmentIntensity": 0.7,
+ "autoRotate": false,
+ "scale": "Life size",
+ "liftLabel": "Take apart",
+ "keyLight": {
+  "azimuth": -34,
+  "elevation": 38,
+  "intensity": 2.2,
+  "color": "#fff3e6",
+  "follow": true
+ },
+ "credits": [
+  "Terms: Medical Subject Headings (MeSH), 2027 version, courtesy of the U.S. National Library of Medicine, which has not reviewed or endorsed this page.",
+  "Bones: Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Pelvis, Female v1.3.\" https://doi.org/10.48539/HBM853.VCFM.778 Outline of the bladder: Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Urinary Bladder, Female v1.2.\" https://doi.org/10.48539/HBM595.LMKX.573 Both HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human data, courtesy of the U.S. National Library of Medicine. Changed: bones cut, thinned and painted; the bladder modeled anew inside its outline. Uterus, tubes, ovaries, vagina, clitoris, ligaments and vessels modeled from published measurements, the fringes of the tubes after a plate in Human Anatomy, edited by G. A. Piersol, 1907."
+ ],
+ "order": 15,
+ "title": "Female reproductive organs",
+ "camera": {
+  "azimuth": 0,
+  "elevation": 8,
+  "fov": 24
+ },
+ "apartView": {
+  "azimuth": 0,
+  "elevation": 0
+ },
+ "tissue": {
+  "outside": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.17,
+   "fine": 1.5
+  },
+  "cut": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.2,
+   "fine": 0.5,
+   "shine": 0.7
+  },
+  "lining": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.22,
+   "fine": 0.5
+  },
+  "vagina lining": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.12,
+   "fine": 0.5
+  },
+  "vagina": {
+   "strands": [
+    1.1,
+    0.24
+   ],
+   "second": "#dfa99c",
+   "glint": [
+    0.05,
+    0.03,
+    0.03
+   ]
+  },
+  "tube": {
+   "strands": [
+    1.6,
+    0.5
+   ],
+   "second": "#d98a86",
+   "glint": [
+    0.05,
+    0.02,
+    0.02
+   ]
+  },
+  "tube cut": {
+   "mottle": 0.1,
+   "over": 2,
+   "relief": 0.1,
+   "fine": 0.5
+  },
+  "fringe": {
+   "strands": [
+    1.0,
+    0.35
+   ],
+   "second": "#d47a80",
+   "glint": [
+    0.05,
+    0.02,
+    0.02
+   ]
+  },
+  "left ovary": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.22,
+   "fine": 0.8
+  },
+  "right ovary": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.22,
+   "fine": 0.8
+  },
+  "ovary cut": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.2,
+   "fine": 0.4,
+   "shine": 0.8
+  },
+  "follicle wall": {
+   "mottle": 0.12,
+   "over": 1.5,
+   "relief": 0.08,
+   "fine": 0.5
+  },
+  "follicle fluid": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0,
+   "fine": 1,
+   "clear": [
+    0.26,
+    0.5
+   ]
+  },
+  "clitoris": {
+   "strands": [
+    1.6,
+    0.5
+   ],
+   "second": "#dccfb6",
+   "glint": [
+    0.04,
+    0.03,
+    0.03
+   ]
+  },
+  "clitoris tip": {
+   "mottle": 0.12,
+   "over": 1.5,
+   "relief": 0.12,
+   "fine": 0.5
+  },
+  "bulbs": {
+   "mottle": 0.42,
+   "over": 2.2,
+   "relief": 0.34,
+   "fine": 0.9
+  },
+  "gland tissue": {
+   "mottle": 0.3,
+   "over": 1.0,
+   "relief": 0.5,
+   "fine": 0.6
+  },
+  "sheet": {
+   "strands": [
+    18,
+    9
+   ],
+   "second": "#f2a797",
+   "glint": [
+    0.03,
+    0.02,
+    0.02
+   ],
+   "clear": [
+    0.17,
+    0.52
+   ]
+  },
+  "ovarian ligament": {
+   "strands": [
+    1.4,
+    0.45
+   ],
+   "second": "#e0b2a8",
+   "glint": [
+    0.05,
+    0.03,
+    0.03
+   ]
+  },
+  "round ligament": {
+   "strands": [
+    1.4,
+    0.45
+   ],
+   "second": "#dfb0a6",
+   "glint": [
+    0.05,
+    0.03,
+    0.03
+   ]
+  },
+  "sinew": {
+   "strands": [
+    1.8,
+    0.6
+   ],
+   "second": "#dcb2a8",
+   "glint": [
+    0.03,
+    0.02,
+    0.02
+   ]
+  },
+  "uterine artery": {
+   "mottle": 0.08,
+   "over": 3,
+   "relief": 0.06,
+   "fine": 1
+  },
+  "uterine vein": {
+   "mottle": 0.08,
+   "over": 3,
+   "relief": 0.08,
+   "fine": 1.2
+  },
+  "bladder wall": {
+   "strands": [
+    3.2,
+    0.9
+   ],
+   "second": "#d9aa94",
+   "glint": [
+    0.05,
+    0.03,
+    0.02
+   ]
+  },
+  "bowel wall": {
+   "mottle": 0.12,
+   "over": 5,
+   "relief": 0.1,
+   "fine": 1.4
+  },
+  "floor": {
+   "strands": [
+    2.6,
+    0.8
+   ],
+   "second": "#cf9f92",
+   "glint": [
+    0.06,
+    0.03,
+    0.03
+   ]
+  },
+  "glass bone": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0,
+   "fine": 1,
+   "clear": [
+    0.02,
+    0.34
+   ]
+  },
+  "glass disc": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0,
+   "fine": 1,
+   "clear": [
+    0.06,
+    0.5
+   ]
+  }
+ },
+ "notes": [
+  "Spread out for display, as anatomy books draw these organs. In life the uterus is bent forward and lies on the bladder, so that from the front one sees little more than its top.",
+  "Left out: the outer skin and the labia, the folds of skin around the opening of the vagina. The clitoris, its bulbs and the glands are shown as the bodies that lie under that skin.",
+  "The model stands for a woman of about 30 who has not given birth, in the second half of her cycle: the endometrium is 1 cm (0.4 in) thick, and the left ovary holds a corpus luteum. A ripe follicle, about 2.4 cm (0.9 in) wide, belongs to an earlier week, so there is none.",
+  "Sizes come from published measurements of many women, not from a scan of one. The bones, the outline of the bladder and the places of the parts follow the Human Reference Atlas; the bladder was moved, tilted and squeezed, so that it leans on the upright vagina.",
+  "The pelvis is a backdrop, not a fit: spread out like this, the organs are wider than the opening they lie in. The bones are trimmed at the top and at the sides. The disc of the pubic symphysis, missing in the atlas, was added.",
+  "Most colors follow photographs of living or just removed organs. We found none we could use for clitoris, vestibular bulbs and glands, bladder and levator ani, so their colors are set by eye. Red for arteries and blue for veins is a code, as in most anatomy books.",
+  "Drawn by rule, not from a photograph: the fine vessels in skin, sheet and wall, the folds in uterine tubes, cervix and vagina, the windings of the artery, the net of veins, the strands of the ligaments, the fimbriae, and where each follicle lies. The finest vessels are drawn thicker than they are.",
+  "Walls that touch in life stand a little apart here, so that one can see in. Vessels, ureters and rectum are cut short.",
+  "The descriptions were written from named sources, and a second reader compared most of them with those sources. Both are AI agents. No physician or teacher has looked at this page yet."
+ ],
+ "sources": [
+  {
+   "id": "M1",
+   "title": "Normal uterine size in women of reproductive age in northern Islamic Republic of Iran (Eastern Mediterranean Health Journal, 2004, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16212222/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "S. Esmaelzadeh, N. Rezaei, M. HajiAhmadi; doi 10.26719/2004.10.3.437",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "M2",
+   "title": "Ultrasonographic Assessment of Uterine and Ovarian Structural Changes during the Menstrual Cycle in Relation to Hormonal Variations (Journal of Pharmacy and Bioallied Sciences, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12244600/",
+   "licence": "CC BY-NC-SA 4.0 (as the article states); used for facts only, no text copied",
+   "credit": "S. Soni, A. Bansal, A. Srivastava, A. K. Srivastava; doi 10.4103/jpbs.jpbs_191_25; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "M3",
+   "title": "Ovarian volume related to age (Gynecologic Oncology, 2000, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10831351/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "E. J. Pavlik and others; doi 10.1006/gyno.2000.5783",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "M4",
+   "title": "The functional ovarian anatomy of 492 women aged 18 to 22 years: a population-based study in Norway (Human Reproduction Open, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478698/",
+   "licence": "CC BY 4.0 (as the article states); used for facts only, no text copied",
+   "credit": "M. L. Warp and others; doi 10.1093/hropen/hoaf057; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "M5",
+   "title": "Three-dimensional ultrasound of the female urethra: comparing transvaginal and transrectal scanning (Ultrasound in Obstetrics and Gynecology, 2001, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11380968/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "W. H. Umek and others; doi 10.1046/j.1469-0705.2001.00416.x",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "M6",
+   "title": "Human Anatomy, Including Structure and Development and Practical Considerations (1907), pages 1997 to 2026: tubes and vagina",
+   "url": "https://archive.org/details/humananatomyincl00pierrich",
+   "licence": "Public domain in the United States; used for facts and as a model for drawing",
+   "credit": "G. A. Piersol (ed.); J. B. Lippincott, Philadelphia",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "F1",
+   "title": "SEER Training Modules: Female Reproductive System",
+   "url": "https://training.seer.cancer.gov/anatomy/reproductive/female/",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F2",
+   "title": "SEER Training Modules: Ovaries",
+   "url": "https://training.seer.cancer.gov/anatomy/reproductive/female/ovaries.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F3",
+   "title": "SEER Training Modules: Genital Tract",
+   "url": "https://training.seer.cancer.gov/anatomy/reproductive/female/tract.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F4",
+   "title": "SEER Training Modules: Urinary Bladder",
+   "url": "https://training.seer.cancer.gov/anatomy/urinary/components/bladder.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F5",
+   "title": "SEER Training Modules: Urethra",
+   "url": "https://training.seer.cancer.gov/anatomy/urinary/components/urethra.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F6",
+   "title": "The Urinary Tract and How It Works",
+   "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works",
+   "licence": "\"The majority of information on this site is copyright free and can be freely downloaded and reproduced.\" (niddk.nih.gov/copyright)",
+   "credit": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F7",
+   "title": "Medical Subject Headings (MeSH) 2027: Corpus Luteum",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D003338",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F8",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Uterus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470297/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Muhammad Atif Ameer, Diana C. Peterson; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F9",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Female Internal Genitals",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554601/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Brittany S. Hoare, Beverly A. Mikes, Yusuf S. Khan; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F10",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Female External Genitalia",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547703/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "John D. Nguyen, Adegbenro O. Fakoya, Hieu Duong; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F11",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Fallopian Tube",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547660/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Joan Han, Nazia M. Sadiq; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F12",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Ovary",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545187/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Emily Gibson, Heba Mahdy; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F13",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Ovary Corpus Luteum",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539704/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Rebecca Oliver, Leela Sharath Pillarisetty; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F14",
+   "title": "StatPearls: Embryology, Ovarian Follicle Development",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532300/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Emily Cox, Veronica Takov; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F15",
+   "title": "StatPearls: Physiology, Menstrual Cycle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK500020/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Dhanalakshmi K. Thiyagarajan, Hajira Basit, Rebecca Jeanmonod; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F16",
+   "title": "StatPearls: Physiology, Pregnancy",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559304/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Zoey N. Pascual, Michelle D. Langaker; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F17",
+   "title": "StatPearls: Physiology, Pregnancy Contractions",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532927/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Austin McEvoy, Sarah Sabir; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F18",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Broad Ligaments",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499943/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Morgan E. Craig, Sneha Sudanagunta, Megan Billow; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F19",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Uterus Round Ligament",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499970/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Shazia R. Chaudhry, Khalid Chaudhry; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F20",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Uterine Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482267/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Raheel Chaudhry, Khalid Chaudhry; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F21",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Bartholin Gland",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557803/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Catarina Quaresma, Paul B. Sparzak; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F22",
+   "title": "StatPearls: Bartholin Gland Cyst",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532271/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Karen Carlson, Micah Wittler; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F23",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Bladder",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK531465/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Esra S. Shermadou, Sajedur Rahman, Stephen W. Leslie; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F24",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Levator Ani Muscle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556078/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Supreeth N. Gowda, Adekunle E. Omole, Bruno Bordoni; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F25",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Rectum",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537245/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Yun Hwa W. Wang, Jeffrey Wiseman; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F26",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Pelvic Outlet",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557602/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Julie S. Eggleton, Bruno Cunha; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F27",
+   "title": "Menstruation: science and society (American Journal of Obstetrics and Gynecology, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7661839/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hilary O. D. Critchley, Elnur Babayev, Serdar E. Bulun, Sandy Clark, Iolanda Garcia-Grau and 16 others; doi 10.1016/j.ajog.2020.06.004; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F28",
+   "title": "A new paradigm for the role of smooth muscle cells in the human cervix (American Journal of Obstetrics and Gynecology, 2016, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27166013/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Joy Y. Vink, Sisi Qin, Clifton O. Brock, Noelia M. Zork, Helen M. Feltovich and 8 others; doi 10.1016/j.ajog.2016.04.053",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F29",
+   "title": "Studies on the duration of egg transport by the human oviduct. II. Ovum location at various intervals following luteinizing hormone peak (American Journal of Obstetrics and Gynecology, 1978, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/717467/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "H. B. Croxatto, M. E. Ortiz, S. Díaz, R. Hess, J. Balmaceda, H. D. Croxatto; doi 10.1016/0002-9378(78)90854-2",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F30",
+   "title": "Age, lifestyle, and disease affect ciliary transport in the human fallopian tube (Scientific Reports, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12627541/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Caoimhe Neville, Sven Reese, Barbara Hughes, Kate Glennon, Ann Treacy, Donal J. Brennan, Sabine Kölle; doi 10.1038/s41598-025-24285-0; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F31",
+   "title": "Endoscopic visualization of the process of fimbrial ovum retrieval in the human (Human Reproduction, 1998, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9688365/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "S. Gordts, R. Campo, L. Rombauts, I. Brosens; doi 10.1093/humrep/13.6.1425",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F32",
+   "title": "Ovum transmigration after salpingectomy for ectopic pregnancy (Human Reproduction, 2013, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23381619/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Jackie A. Ross, Amelia Z. Davison, Yasmin Sana, Adjoa Appiah, Jemma Johns, Christopher T. Lee; doi 10.1093/humrep/det012",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F33",
+   "title": "Ovarian Volume throughout Life: A Validated Normative Model (PLoS ONE, 2013)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3760857/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "Thomas W. Kelsey, Sarah K. Dodwell, A. Graham Wilkinson, Tine Greve, Claus Y. Andersen, Richard A. Anderson, W. Hamish B. Wallace; doi 10.1371/journal.pone.0071465; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F34",
+   "title": "Human Ovarian Reserve from Conception to the Menopause (PLoS ONE, 2010)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2811725/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "W. Hamish B. Wallace, Thomas W. Kelsey; doi 10.1371/journal.pone.0008772; figure 4 read at journals.plos.org; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F35",
+   "title": "High-Resolution 3D Reconstruction of Human Oocytes Using Focused Ion Beam Scanning Electron Microscopy (Frontiers in Cell and Developmental Biology, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8593100/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "Zuzana Trebichalská, Jakub Javůrek, Martina Tatíčková, Drahomíra Kyjovská, Soňa Kloudová, Pavel Otevřel, Aleš Hampl, Zuzana Holubcová; doi 10.3389/fcell.2021.755740; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F36",
+   "title": "Corpus luteum across the first trimester: size and laterality as observed by ultrasound (Fertility and Sterility, 2008, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18155703/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Katrina Rowan, Simon Meagher, Mark Teoh, Beverley Vollenhoven, Shawn Choong, Stephen Tong; doi 10.1016/j.fertnstert.2007.09.022",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F37",
+   "title": "Form and function of the corpus luteum during the human menstrual cycle (Ultrasound in Obstetrics & Gynecology, 2005, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15846762/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "A. R. Baerwald, G. P. Adams, R. A. Pierson; doi 10.1002/uog.1891",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F38",
+   "title": "Quantitative analyses of variability in normal vaginal shape and dimension on MR images (International Urogynecology Journal, 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4916004/",
+   "licence": "No open licence: an author manuscript that PubMed Central offers for text mining and fair use; used for facts only, no text copied",
+   "credit": "Jiajia Luo, Cornelia Betschart, James A. Ashton-Miller, John O. L. DeLancey; doi 10.1007/s00192-016-2949-0; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F39",
+   "title": "Beyond the tip of the iceberg: A meta-analysis of the anatomy of the clitoris (Clinical Anatomy, 2024, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37775965/",
+   "licence": "CC BY according to Europe PMC; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Georga Jane Longhurst, Rebecca Beni, Su Ryeon Jeong, Marina Pianta, Annie Louisa Soper, Patricia Leitch, Gabrielle De Witte, Lauren Fisher; doi 10.1002/ca.24113",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F40",
+   "title": "How many nerve fibers innervate the human glans clitoris: a histomorphometric evaluation of the dorsal nerve of the clitoris (The Journal of Sexual Medicine, 2023, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36763957/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Maria Uloko, Erika P. Isabey, Blair R. Peters; doi 10.1093/jsxmed/qdac027",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F41",
+   "title": "Clitoris Anatomy Applied to Aesthetic, Reconstructive and Transgender Surgery: A Narrative Review (International Brazilian Journal of Urology, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13682733/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "Luciano A. Favorito; doi 10.1590/s1677-5538.ibju.2026.9910; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F42",
+   "title": "Anatomy of the Clitoris: Revision and Clarifications about the Anatomical Terms for the Clitoris Proposed (without Scientific Bases) by Helen O'Connell, Emmanuele Jannini, and Odile Buisson (ISRN Obstetrics and Gynecology, 2011)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3175415/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 3.0; used for facts only, no text copied",
+   "credit": "Vincenzo Puppo; doi 10.5402/2011/261464; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F43",
+   "title": "Age differences in clitoral-vestibular bulb anatomy across the adult lifespan (American Journal of Obstetrics and Gynecology, 2027, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42660214/",
+   "licence": "CC BY according to Europe PMC; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Shaniel T. Bowen, Pamela A. Moalli, Arijit Dutta, Krystyna Rytel, Francisco J. Gomez Rivas-Vazquez and 7 others; doi 10.1016/j.ajog.2026.08.030",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F44",
+   "title": "Correlation between the Length of Ovarian Ligament and Ovarian Torsion: A Prospective Study (Gynecologic and Obstetric Investigation, 2019, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30071512/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Rina Tamir Yaniv, Ron Schonmann, Regina Agizim, Merav Sharvit, Einat Haikin Herzberger, Yair Daykan, Zvi Klein, Togas Tulandi, Amir Wiser; doi 10.1159/000490664",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F45",
+   "title": "The round ligament of the uterus: Questioning its distal insertion (Morphologie, 2018, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29731327/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "A. Bellier, G. Cavalié, G. Marnas, P. Chaffanjon; doi 10.1016/j.morpho.2018.04.001",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F46",
+   "title": "Surgical anatomy of the uterosacral ligament (International Urogynecology Journal, 2010, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20458468/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Dzung Vu, Bernard T. Haylen, Kelly Tse, Annabelle Farnsworth; doi 10.1007/s00192-010-1147-8",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F47",
+   "title": "Quantitative analysis of uterosacral ligament origin and insertion points by magnetic resonance imaging (Obstetrics and Gynecology, 2004, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14990404/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Wolfgang H. Umek, Daniel M. Morgan, James A. Ashton-Miller, John O. L. DeLancey; doi 10.1097/01.AOG.0000113104.22887.cd",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F48",
+   "title": "Ultrasound of the Uterosacral Ligament, Parametrium, and Paracervix: Disagreement in Terminology between Imaging Anatomy and Modern Gynecologic Surgery (Journal of Clinical Medicine, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7865545/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0); used for facts only, no text copied",
+   "credit": "Marco Scioscia, Arnaldo Scardapane, Bruna A. Virgilio, Marco Libera, Filomenamila Lorusso, Marco Noventa; doi 10.3390/jcm10030437; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F49",
+   "title": "The anatomy of the uterine artery: A meta-analysis with implications for gynecological procedures (Clinical Anatomy, 2023, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36448185/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Patryk Ostrowski, Michał Bonczar, Mateusz Michalczak, Kamil Gabryszuk, Tomasz Bereza and 5 others; doi 10.1002/ca.23983",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F50",
+   "title": "Why is human uterine artery blood flow during pregnancy so high? (American Journal of Physiology: Regulatory, Integrative and Comparative Physiology, 2022, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36094446/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Lorna G. Moore, Stephanie R. Wesolowski, Ramón A. Lorca, Andrew J. Murray, Colleen G. Julian; doi 10.1152/ajpregu.00167.2022",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F51",
+   "title": "Relationship between uterine veins, ureter, and hypogastric nerve for uterine transplantation: An anatomic study (Clinical Anatomy, 2022, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35293032/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Fabien Robin, Ludivine Dion, Vincent Lavoue, Anna Goujon, Karim Boudjema, Laurent Sulpice, Xavier Morandi, Krystel Nyangoh Timoh; doi 10.1002/ca.23850",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F52",
+   "title": "Anatomical variations of the ovarian veins and their clinical implications: a meta-analysis (Folia Morphologica, 2026, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40810479/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Aleksandra Kot, Martyna Dziedzic, Dawid Plutecki, Patryk Ostrowski, Michał Bonczar and 5 others; doi 10.5603/fm.106601",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F53",
+   "title": "Demographic features of female urethra length (Neurourology and Urodynamics, 2018, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29427320/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Andrzej Pomian, Wojciech Majkusiak, Jacek Kociszewski, Paweł Tomasik, Edyta Horosz, Aneta Zwierzchowska, Wojciech Lisik, Ewa Barcz; doi 10.1002/nau.23509",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F54",
+   "title": "Levator ani muscle stretch induced by simulated vaginal birth (Obstetrics and Gynecology, 2004, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14704241/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Kuo-Cheng Lien, Brian Mooney, John O. L. DeLancey, James A. Ashton-Miller; doi 10.1097/01.AOG.0000109207.22354.65",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F55",
+   "title": "A pictorial overview of pubovisceral muscle avulsions on pelvic floor magnetic resonance imaging (Insights into Imaging, 2013)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3731469/",
+   "licence": "CC BY-NC 2.0 (licence field of PubMed Central and of the publisher's Crossref record; the sentence in the article says only \"Creative Commons Attribution License\"); used for facts only, no text copied",
+   "credit": "Karin Lammers, Mathias Prokop, Mark E. Vierhout, Kirsten B. Kluivers, Jurgen J. Fütterer; doi 10.1007/s13244-013-0261-9; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F56",
+   "title": "Developmental evidence for obstetric adaptation of the human female pelvis (Proceedings of the National Academy of Sciences, 2016, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27114515/",
+   "licence": "No licence stated in the record; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Alik Huseynov, Christoph P. E. Zollikofer, Walter Coudyzer, Dominic Gascho, Christian Kellenberger, Ricarda Hinzpeter, Marcia S. Ponce de León; doi 10.1073/pnas.1517085113",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F57",
+   "title": "Gray's Anatomy, 1918 edition, page 238: the pelvis",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/238/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F58",
+   "title": "Gray's Anatomy, 1918 edition, page 611: the ovarian arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/611/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F59",
+   "title": "Gray's Anatomy, 1918 edition, page 612: the ovarian arteries, continued",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/612/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F60",
+   "title": "Gray's Anatomy, 1918 edition, page 616: the uterine artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/616/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F61",
+   "title": "Gray's Anatomy, 1918 edition, page 676: the uterine plexuses and veins",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/676/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F62",
+   "title": "Gray's Anatomy, 1918 edition, page 679: the ovarian veins",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/679/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F63",
+   "title": "Gray's Anatomy, 1918 edition, page 1231: the bladder in the female",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1231/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F64",
+   "title": "Gray's Anatomy, 1918 edition, page 1236: the female urethra",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1236/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F65",
+   "title": "Gray's Anatomy, 1918 edition, page 1254: the ovary and its ligaments",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1254/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F66",
+   "title": "Gray's Anatomy, 1918 edition, page 1255: the ovary before birth",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1255/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F67",
+   "title": "Gray's Anatomy, 1918 edition, page 1257: the uterine tubes",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1257/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F68",
+   "title": "Gray's Anatomy, 1918 edition, page 1264: the vagina",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1264/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "F69",
+   "title": "Sex estimation using subpubic angle from reconstructed three-dimensional computed tomography pelvic model in a contemporary Malaysian population (Anatomy & Cell Biology, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7118257/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Siti Hanum Mohd Ali, Normaliza Omar, Mohamed Swarhib Shafie, Nik Azuan Nik Ismail, Helmi Hadi, Faridah Mohd Nor; doi 10.5115/acb.19.135; read through NIH's E-utilities",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "F70",
+   "title": "Gray's Anatomy, 1918 edition, page 1262: the coats of the uterus",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1262/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "F71",
+   "title": "Age-related trends of lesser pelvic architecture in females and males: a computed tomography pelvimetry study (Anatomy & Cell Biology, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5768563/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Oksana Kolesova, Aleksandrs Kolesovs, Janis Vetra; doi 10.5115/acb.2017.50.4.265; read through NIH's E-utilities",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "F72",
+   "title": "CT morphology and morphometry of the normal adult coccyx (European Spine Journal, 2013, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23192732/",
+   "licence": "No open licence (© Springer-Verlag Berlin Heidelberg 2012); only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Jason T. K. Woon, Vivekanandan Perumal, Jean-Yves Maigne, Mark D. Stringer; doi 10.1007/s00586-012-2595-2",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X33",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Cardinal Ligaments (Mackenrodts, Transverse Cervical, or Lateral Cervical Ligaments)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557384/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kellie M. Clark, Ashish M. Pandya; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X34",
+   "title": "Cardinal ligament surgical anatomy: cardinal points at hysterectomy (International Urogynecology Journal, 2014)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24170225/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "A Samaan, D Vu, BT Haylen, K Tse; doi 10.1007/s00192-013-2248-y",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X35",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis Ureter",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532980/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hernan A. Lescay, Jay Jiang, Stephen W. Leslie, Faiz Tuma; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X36",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Broad Ligaments",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499943/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Morgan E. Craig, Sneha Sudanagunta, Megan Billow; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X37",
+   "title": "Location of the ureters in relation to the uterine cervix by computed tomography (American Journal of Obstetrics and Gynecology, 2001)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11228483/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "WW Hurd, SS Chee, KL Gallagher, DA Ohl, JA Hurteau; doi 10.1067/mob.2001.110296",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X38",
+   "title": "Gray's Anatomy, 1918 edition, page 1226: lower end of the ureter",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1226/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X39",
+   "title": "The risk of ureteric injury associated with hysterectomy: a 10-year retrospective cohort study (BJOG, 2016)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26281794/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "A Kiran, P Hilton, DA Cromwell; doi 10.1111/1471-0528.13576",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X40",
+   "title": "Surgical anatomy of the dorsal nerve of the clitoris (Neurourology and Urodynamics, 2011)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21298720/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "VA Ginger, CJ Cold, CC Yang; doi 10.1002/nau.20996",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X41",
+   "title": "Innervation pattern and fiber counts of the human dorsal nerve of clitoris (Scientific Reports, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11452485/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Elçin Tunçkol, Christine Heim, Irene Brunk, Imre Vida, Michael Brecht; doi 10.1038/s41598-024-72898-8; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X42",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Female External Genitalia",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547703/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "John D. Nguyen, Adegbenro O. Fakoya, Hieu Duong; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X43",
+   "title": "Anatomy, histology, and nerve density of clitoris and associated structures: clinical applications to vulvar surgery (American Journal of Obstetrics and Gynecology, 2019)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31254525/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "LA Jackson, AM Hare, KS Carrick, DMO Ramirez, JJ Hamner, MM Corton; doi 10.1016/j.ajog.2019.06.048",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X44",
+   "title": "Neuroanatomy of the clitoris (bioRxiv, 2026; a preprint, not yet reviewed)",
+   "url": "https://doi.org/10.64898/2026.03.18.712572",
+   "licence": "CC BY-NC; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "JY Lee, D Alblas, A Szmul, D Docter, H Dejea and 19 others; doi 10.64898/2026.03.18.712572",
+   "accessed": "2026-12-24"
+  }
+ ],
+ "blurb": "The organs that ripen egg cells and can carry a pregnancy, most of them inside the pelvis. An ovary releases an egg, a uterine tube leads it to the uterus, and the uterus opens into the vagina.",
+ "checked": "2026-12-29",
+ "groups": [
+  {
+   "id": "uterus-and-vagina",
+   "name": "Uterus and vagina"
+  },
+  {
+   "id": "clitoris-bulbs-and-glands",
+   "name": "Clitoris, bulbs and glands",
+   "view": {
+    "azimuth": 0,
+    "elevation": 0,
+    "names": [
+     "clitoris",
+     "left-vestibular-bulbs",
+     "right-vestibular-glands"
+    ]
+   }
+  },
+  {
+   "id": "tubes-and-ovaries",
+   "name": "Uterine tubes and ovaries",
+   "view": {
+    "azimuth": 0,
+    "elevation": 0,
+    "names": [
+     "corpus-luteum-front",
+     "follicles",
+     "right-fallopian-tube-front",
+     "left-fimbriae",
+     "right-ovary"
+    ]
+   }
+  },
+  {
+   "id": "front-half",
+   "name": "Anterior half",
+   "view": {
+    "azimuth": 0,
+    "elevation": 2,
+    "names": [
+     "uterine-lining",
+     "cervix",
+     "vagina"
+    ]
+   }
+  },
+  {
+   "id": "ligaments-and-vessels",
+   "name": "Ligaments and vessels",
+   "view": {
+    "azimuth": 0,
+    "elevation": 4,
+    "names": [
+     "left-round-ligament",
+     "right-ovarian-ligament",
+     "left-uterine-artery",
+     "right-broad-ligament",
+     "left-cardinal-ligament",
+     "right-ovarian-vein",
+     "right-female-ureters"
+    ]
+   }
+  },
+  {
+   "id": "neighbors",
+   "name": "Neighboring organs",
+   "fade": true,
+   "view": {
+    "azimuth": -14,
+    "elevation": 12
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "uterus",
+   "name": "Uterus",
+   "detail": "Wall, endometrium, cervix"
+  },
+  {
+   "id": "tubes-and-ovaries",
+   "name": "Uterine tubes and ovaries",
+   "detail": "Egg cells"
+  },
+  {
+   "id": "vagina-and-clitoris",
+   "name": "Vagina and clitoris",
+   "detail": "And glands"
+  },
+  {
+   "id": "ligaments",
+   "name": "Ligaments",
+   "detail": "What holds them"
+  },
+  {
+   "id": "vessels",
+   "name": "Vessels",
+   "detail": "Red in, blue out"
+  },
+  {
+   "id": "neighbors",
+   "name": "Neighboring organs",
+   "detail": "Bladder to bone"
+  }
+ ],
+ "parts": [
+  {
+   "id": "uterus-front",
+   "name": "Uterus",
+   "also": [
+    "womb"
+   ],
+   "pieceOf": "uterus",
+   "group": "front-half",
+   "status": "reconstruction",
+   "summary": "Hollow, with a thick muscle wall under a thin outer skin. With its neck it is shaped like a pear, and until a first pregnancy it is about that size. A fertilized egg grows inside; at birth the muscle helps push the baby out.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 8 by 5 by 4 cm (3 by 2 by 1.6 in) on average, neck included",
+     "source": "F8"
+    },
+    {
+     "label": "Tilt",
+     "value": "Forward in about 80% of women, backward in about 20%",
+     "source": "F8"
+    },
+    {
+     "label": "In pregnancy",
+     "value": "Grows from about 70 g to 1.1 kg (2.5 oz to 2.4 lb)",
+     "source": "F16"
+    },
+    {
+     "label": "Room inside",
+     "value": "From about 10 mL (0.3 fl oz) to 5 liters (1.3 gallons) over a pregnancy",
+     "source": "F16"
+    },
+    {
+     "label": "Over a lifetime",
+     "value": "As a rule it stays larger once a woman has given birth, and shrinks after menopause",
+     "source": "F3"
+    }
+   ],
+   "sources": [
+    "F8",
+    "F3",
+    "F17",
+    "F70"
+   ],
+   "note": "This one is 7.6 by 4.8 by 3.7 cm (3 by 1.9 by 1.5 in), cervix included: close to the 7.3 by 4.3 by 3.2 cm found in women who have not given birth (M1), and a little smaller than the average above. The red arcs in its cut wall are drawn by rule.",
+   "label": true,
+   "systems": [
+    "uterus"
+   ],
+   "explode": [
+    -0.013,
+    0.0,
+    -0.038
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    -176,
+    [
+     -0.0363,
+     0.064,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "clitoris",
+   "name": "Clitoris",
+   "group": "clitoris-bulbs-and-glands",
+   "status": "reconstruction",
+   "summary": "An organ of sexual feeling. Only its tip shows on the outside; behind it lie a body and two legs of spongy tissue, which fill with blood during arousal. The legs are fixed to the bone on either side of the pubic arch.",
+   "facts": [
+    {
+     "label": "Tip",
+     "value": "About 6 by 5 mm (0.25 by 0.2 in) on average",
+     "source": "F39"
+    },
+    {
+     "label": "Body and legs",
+     "value": "Body about 25 mm (1 in) long, each leg about 52 mm (2 in), on average",
+     "source": "F39"
+    },
+    {
+     "label": "Nerve",
+     "value": "The dorsal nerve of the clitoris, a branch of the pudendal nerve",
+     "source": "F10"
+    },
+    {
+     "label": "Nerve fibers",
+     "value": "About 10,000 serve the tip, an estimate from samples of five nerves",
+     "source": "F40"
+    },
+    {
+     "label": "Counterpart",
+     "value": "The penis; both grow from the same bud before birth",
+     "source": "F41"
+    }
+   ],
+   "sources": [
+    "F10",
+    "F41"
+   ],
+   "note": "Its colors are set by eye: we found no photograph of the organ itself that we could use.",
+   "label": true,
+   "systems": [
+    "vagina-and-clitoris"
+   ],
+   "explode": [
+    0.07,
+    0.0,
+    0.016
+   ],
+   "turn": [
+    [
+     1,
+     0,
+     0
+    ],
+    -68,
+    [
+     -0.0088,
+     0.055,
+     -0.03
+    ]
+   ],
+   "view": {
+    "azimuth": -60,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "left-vestibular-glands",
+   "name": "Left greater vestibular gland",
+   "also": [
+    "Bartholin gland"
+   ],
+   "group": "clitoris-bulbs-and-glands",
+   "status": "reconstruction",
+   "summary": "One of two glands the size of a pea, one on each side of the opening of the vagina, toward the back. Its mucus runs out through a duct and helps keep the entrance moist.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 0.5 cm (0.2 in) on average",
+     "source": "F21"
+    },
+    {
+     "label": "Duct",
+     "value": "About 2 to 2.5 cm (0.8 to 1 in) long",
+     "source": "F22"
+    },
+    {
+     "label": "Also called",
+     "value": "Bartholin glands, for Caspar Bartholin of Denmark, who described them in 1677",
+     "source": "F21"
+    },
+    {
+     "label": "Active",
+     "value": "From the first period on",
+     "source": "F21"
+    },
+    {
+     "label": "Counterpart",
+     "value": "The bulbourethral glands in men",
+     "source": "F21"
+    }
+   ],
+   "sources": [
+    "F21",
+    "F22"
+   ],
+   "note": "This is one of the two. The width of its duct, about 1 mm, is a guess, and its color is set by eye.",
+   "label": true,
+   "systems": [
+    "vagina-and-clitoris"
+   ],
+   "explode": [
+    0.07,
+    0.0,
+    -0.005
+   ],
+   "turn": [
+    [
+     1,
+     0,
+     0
+    ],
+    -68,
+    [
+     -0.0088,
+     0.055,
+     -0.03
+    ]
+   ],
+   "view": {
+    "azimuth": -60,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "left-fallopian-tube",
+   "name": "Left uterine tube",
+   "also": [
+    "fallopian tube",
+    "oviduct"
+   ],
+   "group": "tubes-and-ovaries",
+   "status": "reconstruction",
+   "summary": "One of two tubes, each running between an ovary and the uterus: narrow near the uterus, wider farther out, and ending in a funnel. Tiny beating hairs and squeezes of the wall move the egg along, and fertilization usually happens here.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 11 to 12 cm (4.3 to 4.7 in)",
+     "source": "F11"
+    },
+    {
+     "label": "Trip through",
+     "value": "About 80 hours for an unfertilized egg, 72 of them in the wide part (23 women)",
+     "source": "F29"
+    },
+    {
+     "label": "Fertilization",
+     "value": "Most often in the wide outer part, the ampulla",
+     "source": "F11"
+    },
+    {
+     "label": "Tiny hairs",
+     "value": "Beat 2 to 23 times a second, as measured in different studies",
+     "source": "F30"
+    }
+   ],
+   "sources": [
+    "F3",
+    "F11",
+    "F67"
+   ],
+   "note": "About 11.5 cm (4.5 in) along its curve here, from the corner of the uterus to its mouth. Its windings and the folds inside are drawn by rule.",
+   "label": true,
+   "systems": [
+    "tubes-and-ovaries"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "right-ovary",
+   "name": "Right ovary",
+   "group": "tubes-and-ovaries",
+   "status": "reconstruction",
+   "summary": "One of a pair of almond-shaped organs that hold a woman's egg cells. From puberty one egg usually ripens and is released each month. The ovary also makes the hormones estrogen and progesterone.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 3.5 by 2 by 1 cm (1.4 by 0.8 by 0.4 in)",
+     "source": "F2"
+    },
+    {
+     "label": "With age",
+     "value": "Volume 7.7 mL on average at age 20, its largest, and 2.8 mL at menopause (a model)",
+     "source": "F33"
+    },
+    {
+     "label": "Surface",
+     "value": "Smooth at first, puckered after many eggs have been released",
+     "source": "F9"
+    },
+    {
+     "label": "Cut face",
+     "value": "An outer layer full of follicles around a core of blood vessels and nerves",
+     "source": "F2"
+    },
+    {
+     "label": "Before birth",
+     "value": "Forms higher up, near the kidneys, and moves down into the pelvis",
+     "source": "F66"
+    }
+   ],
+   "sources": [
+    "F2",
+    "F1"
+   ],
+   "note": "About 3.6 by 2 by 1.8 cm (1.4 by 0.8 by 0.7 in) here, 6 to 7 mL. Scans of women in their thirties find 6.1 mL on average (M3), so it is thicker than the textbook size above. Its vessels and the places of its follicles are drawn by rule.",
+   "label": true,
+   "systems": [
+    "tubes-and-ovaries"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "vagina-front",
+   "name": "Vagina",
+   "pieceOf": "vagina",
+   "group": "front-half",
+   "status": "reconstruction",
+   "summary": "The passage from the cervix to the outside, with muscular walls that normally touch. The bladder lies in front of it and the rectum behind. Menstrual blood leaves through it, the penis enters it in intercourse, and a baby passes through it at birth.",
+   "facts": [
+    {
+     "label": "Front wall",
+     "value": "6.3 cm (2.5 in) long on average, from 4.4 to 8.4 cm, in 80 women (MRI)",
+     "source": "F38"
+    },
+    {
+     "label": "Back wall",
+     "value": "9.8 cm (3.9 in) long on average, from 5.1 to 14.4 cm, in the same women (MRI)",
+     "source": "F38"
+    },
+    {
+     "label": "Width",
+     "value": "About 1.7 cm (0.7 in) near the opening, 4.5 cm (1.8 in) at the top (same study)",
+     "source": "F38"
+    },
+    {
+     "label": "Folds",
+     "value": "Many, running crosswise from a long ridge on the front wall and another on the back",
+     "source": "F68"
+    },
+    {
+     "label": "Angle",
+     "value": "Close to 90 degrees between it and the cervix",
+     "source": "F3"
+    }
+   ],
+   "sources": [
+    "F3",
+    "F68"
+   ],
+   "note": "Stretched straight here: the front wall is about 7.6 cm (3 in) long and the back wall 8.4 cm (3.3 in), both within the ranges above. In life the walls touch. They are 3 to 5 mm (0.1 to 0.2 in) thick here, a little more than the 2 to 3 mm of an anatomy book of 1907 (M6). The cross folds are spaced as on one of its plates, and how high they stand is set by eye.",
+   "label": true,
+   "systems": [
+    "vagina-and-clitoris"
+   ],
+   "explode": [
+    -0.013,
+    0.0,
+    -0.038
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    -176,
+    [
+     -0.0363,
+     0.064,
+     0.0
+    ]
+   ],
+   "view": {
+    "azimuth": 30,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "corpus-luteum-front",
+   "name": "Corpus luteum",
+   "also": [
+    "yellow body"
+   ],
+   "pieceOf": "corpus-luteum",
+   "group": "tubes-and-ovaries",
+   "status": "reconstruction",
+   "summary": "What is left of a follicle after its egg is out. It turns into a yellow gland that makes progesterone, the hormone that keeps the lining of the uterus ready for a pregnancy. A new one forms each time an egg is released.",
+   "facts": [
+    {
+     "label": "Without pregnancy",
+     "value": "Stops making hormones within 14 days of the egg's release, then turns into a scar",
+     "source": "F13"
+    },
+    {
+     "label": "In pregnancy",
+     "value": "Works on until the placenta takes over, then breaks down around week 12",
+     "source": "F13"
+    },
+    {
+     "label": "Size",
+     "value": "About 19 mm (0.75 in) across on average in weeks 5 to 9 of pregnancy",
+     "source": "F36"
+    },
+    {
+     "label": "Peak",
+     "value": "Largest about 6 days after the egg is released (50 women, ultrasound)",
+     "source": "F37"
+    },
+    {
+     "label": "Blood supply",
+     "value": "When mature, among the richest in the body for its size",
+     "source": "F13"
+    }
+   ],
+   "sources": [
+    "F7",
+    "F2",
+    "F13"
+   ],
+   "note": "Here 1.6 cm (0.6 in) wide, not much more than the 1.4 cm that scans find in the second half of the cycle (M2). Its folded wall and dark core are drawn by rule.",
+   "label": true,
+   "systems": [
+    "tubes-and-ovaries"
+   ],
+   "explode": [
+    0.014,
+    -0.018,
+    -0.042
+   ],
+   "turn": [
+    [
+     0.98404,
+     0.05021,
+     0.1707
+    ],
+    134,
+    [
+     0.05127,
+     0.06256,
+     0.09788
+    ]
+   ],
+   "on": "left-ovary-front"
+  },
+  {
+   "id": "uterine-lining-front",
+   "name": "Endometrium",
+   "find": [
+    "lining of the uterus"
+   ],
+   "pieceOf": "uterine-lining",
+   "group": "front-half",
+   "status": "reconstruction",
+   "summary": "The soft inner layer of the uterus. Each month it thickens, ready to receive a fertilized egg. If none settles, the upper layer is shed as a period, and the deeper layer that stays builds it up again.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "Typically 8 to 12 mm (0.3 to 0.5 in) by the time an egg is released",
+     "source": "F15"
+    },
+    {
+     "label": "Cycle",
+     "value": "Normally 24 to 38 days from one period to the next",
+     "source": "F15"
+    },
+    {
+     "label": "Healing",
+     "value": "Fast, and without leaving a scar",
+     "source": "F27"
+    },
+    {
+     "label": "In a lifetime",
+     "value": "Up to 400 periods in developed countries today, about 40 in earlier times",
+     "source": "F27"
+    },
+    {
+     "label": "Among mammals",
+     "value": "Only about 84 species are known to have periods, 1.6% of placental mammals",
+     "source": "F27"
+    }
+   ],
+   "sources": [
+    "F3",
+    "F15",
+    "F70"
+   ],
+   "note": "Here 1 cm (0.4 in) thick, front and back layer together, as scans find it in the second half of the cycle (M2). In life the two layers touch.",
+   "label": true,
+   "systems": [
+    "uterus"
+   ],
+   "explode": [
+    -0.013,
+    0.0,
+    -0.038
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    -176,
+    [
+     -0.0363,
+     0.064,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "cervix-front",
+   "name": "Cervix",
+   "also": [
+    "neck of the uterus"
+   ],
+   "pieceOf": "cervix",
+   "group": "front-half",
+   "status": "reconstruction",
+   "summary": "The neck of the uterus: its narrow lower end, which reaches into the top of the vagina. A thin canal runs through it and joins the two. Sperm enter this way, and at birth it opens wide.",
+   "facts": [
+    {
+     "label": "Opening",
+     "value": "Round before any birth, a sideways slit after several",
+     "source": "F9"
+    },
+    {
+     "label": "At birth",
+     "value": "Fully open at 10 cm (4 in)",
+     "source": "F17"
+    },
+    {
+     "label": "Share of uterus",
+     "value": "Two thirds of its length in girls, one third in adult years, more again after menopause",
+     "source": "F8"
+    },
+    {
+     "label": "Mucus",
+     "value": "Lets sperm through when an egg is released, then thickens and makes it harder",
+     "source": "F15"
+    },
+    {
+     "label": "Muscle",
+     "value": "50 to 60% of the tissue at the inner opening, about 10% at the outer (41 women)",
+     "source": "F28"
+    }
+   ],
+   "sources": [
+    "F9",
+    "F3",
+    "F15",
+    "F17"
+   ],
+   "note": "The folds of its canal, laid like a palm leaf, are drawn by rule.",
+   "label": true,
+   "systems": [
+    "uterus"
+   ],
+   "explode": [
+    -0.013,
+    0.0,
+    -0.038
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    -176,
+    [
+     -0.0363,
+     0.064,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "bladder",
+   "name": "Urinary bladder",
+   "also": [
+    "bladder"
+   ],
+   "group": "neighbors",
+   "status": "reconstruction",
+   "summary": "A bag of muscle that stores urine, just behind the pubic bones. In women the upper vagina and the cervix lie behind it, and the uterus rests on top of it when it is empty.",
+   "facts": [
+    {
+     "label": "Holds",
+     "value": "1.5 to 2 cups (about 350 to 470 mL)",
+     "source": "F6"
+    },
+    {
+     "label": "When full",
+     "value": "It rises out of the pelvis into the abdomen",
+     "source": "F23"
+    },
+    {
+     "label": "Wall muscle",
+     "value": "The detrusor, a mesh of smooth muscle fibers",
+     "source": "F4"
+    },
+    {
+     "label": "In childhood",
+     "value": "Lies higher, in the abdomen, and settles fully into the pelvis only by puberty",
+     "source": "F23"
+    }
+   ],
+   "sources": [
+    "F4",
+    "F63"
+   ],
+   "note": "Shown almost empty and as a closed shape of about 40 cubic cm (1.4 fl oz). In this upright pose there is no room for it behind the pubic bones, where it lies in life: here it stands above and behind them, squeezed against the vagina.",
+   "label": true,
+   "systems": [
+    "neighbors"
+   ]
+  },
+  {
+   "id": "left-fimbriae",
+   "name": "Fimbriae of the left uterine tube",
+   "short": "Left fimbriae",
+   "group": "tubes-and-ovaries",
+   "status": "reconstruction",
+   "summary": "Fingers of tissue that form a fringe around the open end of the tube, with tiny beating hairs on their inner side. They become busier when the ovary lets go of an egg, and help to bring it into the funnel.",
+   "facts": [
+    {
+     "label": "Link to ovary",
+     "value": "Just one of the fingers is joined to the ovary, the ovarian fimbria",
+     "source": "F11"
+    },
+    {
+     "label": "The egg's path",
+     "value": "Out of the ovary into the abdominal cavity first, then into the tube",
+     "source": "F3"
+    },
+    {
+     "label": "First watched",
+     "value": "In one woman, reported in 1998: swollen with blood, the folds swept up the egg",
+     "source": "F31"
+    },
+    {
+     "label": "Into the tube",
+     "value": "Tiny beating hairs alone then carried it on, in that same woman",
+     "source": "F31"
+    },
+    {
+     "label": "Reach",
+     "value": "In women with one tube left, the egg came from the far ovary in 32% of 842 pregnancies",
+     "source": "F32"
+    }
+   ],
+   "sources": [
+    "F3",
+    "F67"
+   ],
+   "note": "How many fingers there are, how long and how curled, is drawn by rule after a plate of 1907 (M6). The one that reaches the ovary is about 1.8 cm (0.7 in) long.",
+   "label": true,
+   "systems": [
+    "tubes-and-ovaries"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": 0,
+    "elevation": 30
+   }
+  },
+  {
+   "id": "follicles-front",
+   "name": "Ovarian follicles",
+   "pieceOf": "follicles",
+   "group": "tubes-and-ovaries",
+   "status": "reconstruction",
+   "summary": "Small sacs in the outer layer of the ovary, each with one egg cell inside. The full supply is there at birth. From puberty a few grow large each month; usually one ripens, bulges at the surface and bursts to release its egg.",
+   "facts": [
+    {
+     "label": "At birth",
+     "value": "About 295,000 in each ovary on average, from 35,000 to 2.5 million (a model)",
+     "source": "F34"
+    },
+    {
+     "label": "Later",
+     "value": "About 180,000 in each at age 13, 65,000 at 25 and 16,000 at 35 (same model)",
+     "source": "F34"
+    },
+    {
+     "label": "Time to ripen",
+     "value": "About a year from resting follicle to the release of the egg",
+     "source": "F14"
+    },
+    {
+     "label": "Ripe size",
+     "value": "18 to 29 mm across, about 24 mm (0.9 in) on average",
+     "source": "F15"
+    },
+    {
+     "label": "Egg cell",
+     "value": "About 0.1 mm wide, one of the largest cells in the body",
+     "source": "F35"
+    }
+   ],
+   "sources": [
+    "F2"
+   ],
+   "note": "Twelve in this ovary, 2.6 to 9 mm (0.1 to 0.35 in) wide, about as many as scans find in young women (M4). The thousands of smaller ones are left out, and so is a ripe one, which belongs to an earlier week of the cycle.",
+   "label": true,
+   "systems": [
+    "tubes-and-ovaries"
+   ],
+   "explode": [
+    0.014,
+    -0.018,
+    -0.042
+   ],
+   "turn": [
+    [
+     0.98404,
+     0.05021,
+     0.1707
+    ],
+    134,
+    [
+     0.05127,
+     0.06256,
+     0.09788
+    ]
+   ],
+   "on": "left-ovary-front"
+  },
+  {
+   "id": "uterus",
+   "name": "Uterus",
+   "also": [
+    "womb"
+   ],
+   "group": "uterus-and-vagina",
+   "status": "reconstruction",
+   "summary": "Hollow, with a thick muscle wall under a thin outer skin. With its neck it is shaped like a pear, and until a first pregnancy it is about that size. A fertilized egg grows inside; at birth the muscle helps push the baby out.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 8 by 5 by 4 cm (3 by 2 by 1.6 in) on average, neck included",
+     "source": "F8"
+    },
+    {
+     "label": "Tilt",
+     "value": "Forward in about 80% of women, backward in about 20%",
+     "source": "F8"
+    },
+    {
+     "label": "In pregnancy",
+     "value": "Grows from about 70 g to 1.1 kg (2.5 oz to 2.4 lb)",
+     "source": "F16"
+    },
+    {
+     "label": "Room inside",
+     "value": "From about 10 mL (0.3 fl oz) to 5 liters (1.3 gallons) over a pregnancy",
+     "source": "F16"
+    },
+    {
+     "label": "Over a lifetime",
+     "value": "As a rule it stays larger once a woman has given birth, and shrinks after menopause",
+     "source": "F3"
+    }
+   ],
+   "sources": [
+    "F8",
+    "F3",
+    "F17",
+    "F70"
+   ],
+   "note": "This one is 7.6 by 4.8 by 3.7 cm (3 by 1.9 by 1.5 in), cervix included: close to the 7.3 by 4.3 by 3.2 cm found in women who have not given birth (M1), and a little smaller than the average above. The red arcs in its cut wall are drawn by rule.",
+   "systems": [
+    "uterus"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": -150,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "cervix",
+   "name": "Cervix",
+   "also": [
+    "neck of the uterus"
+   ],
+   "group": "uterus-and-vagina",
+   "status": "reconstruction",
+   "summary": "The neck of the uterus: its narrow lower end, which reaches into the top of the vagina. A thin canal runs through it and joins the two. Sperm enter this way, and at birth it opens wide.",
+   "facts": [
+    {
+     "label": "Opening",
+     "value": "Round before any birth, a sideways slit after several",
+     "source": "F9"
+    },
+    {
+     "label": "At birth",
+     "value": "Fully open at 10 cm (4 in)",
+     "source": "F17"
+    },
+    {
+     "label": "Share of uterus",
+     "value": "Two thirds of its length in girls, one third in adult years, more again after menopause",
+     "source": "F8"
+    },
+    {
+     "label": "Mucus",
+     "value": "Lets sperm through when an egg is released, then thickens and makes it harder",
+     "source": "F15"
+    },
+    {
+     "label": "Muscle",
+     "value": "50 to 60% of the tissue at the inner opening, about 10% at the outer (41 women)",
+     "source": "F28"
+    }
+   ],
+   "sources": [
+    "F9",
+    "F3",
+    "F15",
+    "F17"
+   ],
+   "note": "The folds of its canal, laid like a palm leaf, are drawn by rule.",
+   "systems": [
+    "uterus"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "uterine-lining",
+   "name": "Endometrium",
+   "find": [
+    "lining of the uterus"
+   ],
+   "group": "uterus-and-vagina",
+   "status": "reconstruction",
+   "summary": "The soft inner layer of the uterus. Each month it thickens, ready to receive a fertilized egg. If none settles, the upper layer is shed as a period, and the deeper layer that stays builds it up again.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "Typically 8 to 12 mm (0.3 to 0.5 in) by the time an egg is released",
+     "source": "F15"
+    },
+    {
+     "label": "Cycle",
+     "value": "Normally 24 to 38 days from one period to the next",
+     "source": "F15"
+    },
+    {
+     "label": "Healing",
+     "value": "Fast, and without leaving a scar",
+     "source": "F27"
+    },
+    {
+     "label": "In a lifetime",
+     "value": "Up to 400 periods in developed countries today, about 40 in earlier times",
+     "source": "F27"
+    },
+    {
+     "label": "Among mammals",
+     "value": "Only about 84 species are known to have periods, 1.6% of placental mammals",
+     "source": "F27"
+    }
+   ],
+   "sources": [
+    "F3",
+    "F15",
+    "F70"
+   ],
+   "note": "Here 1 cm (0.4 in) thick, front and back layer together, as scans find it in the second half of the cycle (M2). In life the two layers touch.",
+   "systems": [
+    "uterus"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "vagina",
+   "name": "Vagina",
+   "group": "uterus-and-vagina",
+   "status": "reconstruction",
+   "summary": "The passage from the cervix to the outside, with muscular walls that normally touch. The bladder lies in front of it and the rectum behind. Menstrual blood leaves through it, the penis enters it in intercourse, and a baby passes through it at birth.",
+   "facts": [
+    {
+     "label": "Front wall",
+     "value": "6.3 cm (2.5 in) long on average, from 4.4 to 8.4 cm, in 80 women (MRI)",
+     "source": "F38"
+    },
+    {
+     "label": "Back wall",
+     "value": "9.8 cm (3.9 in) long on average, from 5.1 to 14.4 cm, in the same women (MRI)",
+     "source": "F38"
+    },
+    {
+     "label": "Width",
+     "value": "About 1.7 cm (0.7 in) near the opening, 4.5 cm (1.8 in) at the top (same study)",
+     "source": "F38"
+    },
+    {
+     "label": "Folds",
+     "value": "Many, running crosswise from a long ridge on the front wall and another on the back",
+     "source": "F68"
+    },
+    {
+     "label": "Angle",
+     "value": "Close to 90 degrees between it and the cervix",
+     "source": "F3"
+    }
+   ],
+   "sources": [
+    "F3",
+    "F68"
+   ],
+   "note": "Stretched straight here: the front wall is about 7.6 cm (3 in) long and the back wall 8.4 cm (3.3 in), both within the ranges above. In life the walls touch. They are 3 to 5 mm (0.1 to 0.2 in) thick here, a little more than the 2 to 3 mm of an anatomy book of 1907 (M6). The cross folds are spaced as on one of its plates, and how high they stand is set by eye.",
+   "systems": [
+    "vagina-and-clitoris"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": -150,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "right-fallopian-tube",
+   "name": "Right uterine tube",
+   "also": [
+    "fallopian tube",
+    "oviduct"
+   ],
+   "group": "tubes-and-ovaries",
+   "status": "reconstruction",
+   "summary": "One of two tubes, each running between an ovary and the uterus: narrow near the uterus, wider farther out, and ending in a funnel. Tiny beating hairs and squeezes of the wall move the egg along, and fertilization usually happens here.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 11 to 12 cm (4.3 to 4.7 in)",
+     "source": "F11"
+    },
+    {
+     "label": "Trip through",
+     "value": "About 80 hours for an unfertilized egg, 72 of them in the wide part (23 women)",
+     "source": "F29"
+    },
+    {
+     "label": "Fertilization",
+     "value": "Most often in the wide outer part, the ampulla",
+     "source": "F11"
+    },
+    {
+     "label": "Tiny hairs",
+     "value": "Beat 2 to 23 times a second, as measured in different studies",
+     "source": "F30"
+    }
+   ],
+   "sources": [
+    "F3",
+    "F11",
+    "F67"
+   ],
+   "note": "About 11.5 cm (4.5 in) along its curve here, from the corner of the uterus to its mouth. Its windings and the folds inside are drawn by rule.",
+   "systems": [
+    "tubes-and-ovaries"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": -150,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "right-fallopian-tube-front",
+   "name": "Right uterine tube",
+   "also": [
+    "fallopian tube",
+    "oviduct"
+   ],
+   "pieceOf": "right-fallopian-tube",
+   "group": "tubes-and-ovaries",
+   "status": "reconstruction",
+   "summary": "One of two tubes, each running between an ovary and the uterus: narrow near the uterus, wider farther out, and ending in a funnel. Tiny beating hairs and squeezes of the wall move the egg along, and fertilization usually happens here.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 11 to 12 cm (4.3 to 4.7 in)",
+     "source": "F11"
+    },
+    {
+     "label": "Trip through",
+     "value": "About 80 hours for an unfertilized egg, 72 of them in the wide part (23 women)",
+     "source": "F29"
+    },
+    {
+     "label": "Fertilization",
+     "value": "Most often in the wide outer part, the ampulla",
+     "source": "F11"
+    },
+    {
+     "label": "Tiny hairs",
+     "value": "Beat 2 to 23 times a second, as measured in different studies",
+     "source": "F30"
+    }
+   ],
+   "sources": [
+    "F3",
+    "F11",
+    "F67"
+   ],
+   "note": "The folds inside are drawn by rule.",
+   "systems": [
+    "tubes-and-ovaries"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.004
+   ],
+   "turn": [
+    [
+     1,
+     0,
+     0
+    ],
+    -176,
+    [
+     -0.0088,
+     0.06,
+     0.133
+    ]
+   ]
+  },
+  {
+   "id": "right-fimbriae",
+   "name": "Fimbriae of the right uterine tube",
+   "short": "Right fimbriae",
+   "group": "tubes-and-ovaries",
+   "status": "reconstruction",
+   "summary": "Fingers of tissue that form a fringe around the open end of the tube, with tiny beating hairs on their inner side. They become busier when the ovary lets go of an egg, and help to bring it into the funnel.",
+   "facts": [
+    {
+     "label": "Link to ovary",
+     "value": "Just one of the fingers is joined to the ovary, the ovarian fimbria",
+     "source": "F11"
+    },
+    {
+     "label": "The egg's path",
+     "value": "Out of the ovary into the abdominal cavity first, then into the tube",
+     "source": "F3"
+    },
+    {
+     "label": "First watched",
+     "value": "In one woman, reported in 1998: swollen with blood, the folds swept up the egg",
+     "source": "F31"
+    },
+    {
+     "label": "Into the tube",
+     "value": "Tiny beating hairs alone then carried it on, in that same woman",
+     "source": "F31"
+    },
+    {
+     "label": "Reach",
+     "value": "In women with one tube left, the egg came from the far ovary in 32% of 842 pregnancies",
+     "source": "F32"
+    }
+   ],
+   "sources": [
+    "F3",
+    "F67"
+   ],
+   "note": "How many fingers there are, how long and how curled, is drawn by rule after a plate of 1907 (M6). The one that reaches the ovary is about 1.8 cm (0.7 in) long.",
+   "systems": [
+    "tubes-and-ovaries"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "left-ovary",
+   "name": "Left ovary",
+   "group": "tubes-and-ovaries",
+   "status": "reconstruction",
+   "summary": "One of a pair of almond-shaped organs that hold a woman's egg cells. From puberty one egg usually ripens and is released each month. The ovary also makes the hormones estrogen and progesterone.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 3.5 by 2 by 1 cm (1.4 by 0.8 by 0.4 in)",
+     "source": "F2"
+    },
+    {
+     "label": "With age",
+     "value": "Volume 7.7 mL on average at age 20, its largest, and 2.8 mL at menopause (a model)",
+     "source": "F33"
+    },
+    {
+     "label": "Surface",
+     "value": "Smooth at first, puckered after many eggs have been released",
+     "source": "F9"
+    },
+    {
+     "label": "Cut face",
+     "value": "An outer layer full of follicles around a core of blood vessels and nerves",
+     "source": "F2"
+    },
+    {
+     "label": "Before birth",
+     "value": "Forms higher up, near the kidneys, and moves down into the pelvis",
+     "source": "F66"
+    }
+   ],
+   "sources": [
+    "F2",
+    "F1"
+   ],
+   "note": "About 3.6 by 2 by 1.8 cm (1.4 by 0.8 by 0.7 in) here, 6 to 7 mL. Scans of women in their thirties find 6.1 mL on average (M3), so it is thicker than the textbook size above. Its vessels and the places of its follicles are drawn by rule.",
+   "systems": [
+    "tubes-and-ovaries"
+   ],
+   "explode": [
+    0.014,
+    -0.018,
+    -0.042
+   ],
+   "turn": [
+    [
+     0.98404,
+     0.05021,
+     0.1707
+    ],
+    -46,
+    [
+     0.05127,
+     0.06256,
+     0.09788
+    ]
+   ],
+   "view": {
+    "azimuth": -180,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "corpus-luteum",
+   "name": "Corpus luteum",
+   "also": [
+    "yellow body"
+   ],
+   "group": "tubes-and-ovaries",
+   "status": "reconstruction",
+   "summary": "What is left of a follicle after its egg is out. It turns into a yellow gland that makes progesterone, the hormone that keeps the lining of the uterus ready for a pregnancy. A new one forms each time an egg is released.",
+   "facts": [
+    {
+     "label": "Without pregnancy",
+     "value": "Stops making hormones within 14 days of the egg's release, then turns into a scar",
+     "source": "F13"
+    },
+    {
+     "label": "In pregnancy",
+     "value": "Works on until the placenta takes over, then breaks down around week 12",
+     "source": "F13"
+    },
+    {
+     "label": "Size",
+     "value": "About 19 mm (0.75 in) across on average in weeks 5 to 9 of pregnancy",
+     "source": "F36"
+    },
+    {
+     "label": "Peak",
+     "value": "Largest about 6 days after the egg is released (50 women, ultrasound)",
+     "source": "F37"
+    },
+    {
+     "label": "Blood supply",
+     "value": "When mature, among the richest in the body for its size",
+     "source": "F13"
+    }
+   ],
+   "sources": [
+    "F7",
+    "F2",
+    "F13"
+   ],
+   "note": "Here 1.6 cm (0.6 in) wide, not much more than the 1.4 cm that scans find in the second half of the cycle (M2). Its folded wall and dark core are drawn by rule.",
+   "systems": [
+    "tubes-and-ovaries"
+   ],
+   "explode": [
+    0.014,
+    -0.018,
+    -0.042
+   ],
+   "turn": [
+    [
+     0.98404,
+     0.05021,
+     0.1707
+    ],
+    -46,
+    [
+     0.05127,
+     0.06256,
+     0.09788
+    ]
+   ],
+   "on": "left-ovary"
+  },
+  {
+   "id": "follicles",
+   "name": "Ovarian follicles",
+   "group": "tubes-and-ovaries",
+   "status": "reconstruction",
+   "summary": "Small sacs in the outer layer of the ovary, each with one egg cell inside. The full supply is there at birth. From puberty a few grow large each month; usually one ripens, bulges at the surface and bursts to release its egg.",
+   "facts": [
+    {
+     "label": "At birth",
+     "value": "About 295,000 in each ovary on average, from 35,000 to 2.5 million (a model)",
+     "source": "F34"
+    },
+    {
+     "label": "Later",
+     "value": "About 180,000 in each at age 13, 65,000 at 25 and 16,000 at 35 (same model)",
+     "source": "F34"
+    },
+    {
+     "label": "Time to ripen",
+     "value": "About a year from resting follicle to the release of the egg",
+     "source": "F14"
+    },
+    {
+     "label": "Ripe size",
+     "value": "18 to 29 mm across, about 24 mm (0.9 in) on average",
+     "source": "F15"
+    },
+    {
+     "label": "Egg cell",
+     "value": "About 0.1 mm wide, one of the largest cells in the body",
+     "source": "F35"
+    }
+   ],
+   "sources": [
+    "F2"
+   ],
+   "note": "Twelve in this ovary, 2.6 to 9 mm (0.1 to 0.35 in) wide, about as many as scans find in young women (M4). The thousands of smaller ones are left out, and so is a ripe one, which belongs to an earlier week of the cycle.",
+   "systems": [
+    "tubes-and-ovaries"
+   ],
+   "explode": [
+    0.014,
+    -0.018,
+    -0.042
+   ],
+   "turn": [
+    [
+     0.98404,
+     0.05021,
+     0.1707
+    ],
+    -46,
+    [
+     0.05127,
+     0.06256,
+     0.09788
+    ]
+   ],
+   "on": "left-ovary"
+  },
+  {
+   "id": "left-ovary-front",
+   "name": "Left ovary",
+   "pieceOf": "left-ovary",
+   "group": "tubes-and-ovaries",
+   "status": "reconstruction",
+   "summary": "One of a pair of almond-shaped organs that hold a woman's egg cells. From puberty one egg usually ripens and is released each month. The ovary also makes the hormones estrogen and progesterone.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 3.5 by 2 by 1 cm (1.4 by 0.8 by 0.4 in)",
+     "source": "F2"
+    },
+    {
+     "label": "With age",
+     "value": "Volume 7.7 mL on average at age 20, its largest, and 2.8 mL at menopause (a model)",
+     "source": "F33"
+    },
+    {
+     "label": "Surface",
+     "value": "Smooth at first, puckered after many eggs have been released",
+     "source": "F9"
+    },
+    {
+     "label": "Cut face",
+     "value": "An outer layer full of follicles around a core of blood vessels and nerves",
+     "source": "F2"
+    },
+    {
+     "label": "Before birth",
+     "value": "Forms higher up, near the kidneys, and moves down into the pelvis",
+     "source": "F66"
+    }
+   ],
+   "sources": [
+    "F2",
+    "F1"
+   ],
+   "note": "About 3.6 by 2 by 1.8 cm (1.4 by 0.8 by 0.7 in) here, 6 to 7 mL. Scans of women in their thirties find 6.1 mL on average (M3), so it is thicker than the textbook size above. Its vessels and the places of its follicles are drawn by rule.",
+   "systems": [
+    "tubes-and-ovaries"
+   ],
+   "explode": [
+    0.014,
+    -0.018,
+    -0.042
+   ],
+   "turn": [
+    [
+     0.98404,
+     0.05021,
+     0.1707
+    ],
+    134,
+    [
+     0.05127,
+     0.06256,
+     0.09788
+    ]
+   ],
+   "view": {
+    "azimuth": 0,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "left-broad-ligament",
+   "name": "Left broad ligament of the uterus",
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "A wide double fold of the peritoneum, draped over the uterus and tubes and reaching out to the side walls of the pelvis. Vessels and nerves run to the organs between its two layers.",
+   "facts": [
+    {
+     "label": "Main parts",
+     "value": "Mesometrium by the uterus, mesosalpinx by the tube, mesovarium by the ovary",
+     "source": "F18"
+    },
+    {
+     "label": "Top edge",
+     "value": "The uterine tube runs inside it",
+     "source": "F11"
+    },
+    {
+     "label": "Support",
+     "value": "A secondary one; three other pairs of ligaments do most of the holding",
+     "source": "F18"
+    },
+    {
+     "label": "Pockets",
+     "value": "One in front of the uterus, by the bladder, and one behind it, by the rectum",
+     "source": "F18"
+    }
+   ],
+   "sources": [
+    "F18"
+   ],
+   "note": "Shown as a clear sheet, so that the ovary on its back can be seen from the front. Its thickness, about 1 mm, is set by eye, and its fine vessels are drawn by rule.",
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    0.112,
+    0.0,
+    -0.055
+   ]
+  },
+  {
+   "id": "left-ovarian-ligament",
+   "name": "Left ovarian ligament",
+   "also": [
+    "utero-ovarian ligament"
+   ],
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "A short cord inside the broad ligament that tethers the ovary to the uterus. It runs from the ovary's lower end to the upper corner of the uterus, close behind the place where the tube joins.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 2.2 to 2.3 cm (0.9 in) on average in 28 women, alike on both sides",
+     "source": "F44"
+    },
+    {
+     "label": "Made of",
+     "value": "Includes some smooth muscle fibers",
+     "source": "F65"
+    },
+    {
+     "label": "Comes from",
+     "value": "The gubernaculum, a cord present before birth that also forms the round ligament",
+     "source": "F19"
+    }
+   ],
+   "sources": [
+    "F65",
+    "F44"
+   ],
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    0.112,
+    0.0,
+    -0.055
+   ],
+   "view": {
+    "azimuth": 0,
+    "elevation": 60
+   }
+  },
+  {
+   "id": "left-round-ligament",
+   "name": "Left round ligament of the uterus",
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "A cord that runs from the upper corner of the uterus across the pelvis to the groin and, more often than not, out through the canal there. It helps hold the uterus in its forward tilt.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 10 to 12 cm (4 to 4.7 in)",
+     "source": "F19"
+    },
+    {
+     "label": "Made of",
+     "value": "Muscle and connective tissue",
+     "source": "F19"
+    },
+    {
+     "label": "Ends at",
+     "value": "In textbooks, the labium majus (outer lip of the vulva); none of 19 dissected got there",
+     "source": "F45"
+    },
+    {
+     "label": "In pregnancy",
+     "value": "Grows longer and thicker, and can ache as it stretches",
+     "source": "F19"
+    },
+    {
+     "label": "Artery",
+     "value": "The Sampson artery, which comes off the uterine artery",
+     "source": "F19"
+    }
+   ],
+   "sources": [
+    "F19",
+    "F18",
+    "F45"
+   ],
+   "note": "It ends here where it enters the inguinal canal.",
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    0.112,
+    0.0,
+    -0.055
+   ]
+  },
+  {
+   "id": "left-suspensory-ligament",
+   "name": "Suspensory ligament of the left ovary",
+   "also": [
+    "infundibulopelvic ligament"
+   ],
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "A fold of the peritoneum that runs from the upper end of the ovary to the side wall of the pelvis. The ovary's own artery, vein and nerves reach it through this fold.",
+   "facts": [
+    {
+     "label": "Carries",
+     "value": "Ovarian artery and vein, and nerves",
+     "source": "F12"
+    },
+    {
+     "label": "Crosses",
+     "value": "The iliac vessels at the side wall of the pelvis",
+     "source": "F65"
+    },
+    {
+     "label": "Part of",
+     "value": "The broad ligament",
+     "source": "F9"
+    }
+   ],
+   "sources": [
+    "F12",
+    "F18",
+    "F65"
+   ],
+   "note": "Cut short at the brim of the pelvis. We found no measured size; here it is about 8 mm (0.3 in) wide, and clear like the broad ligament, so that its vessels show.",
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    0.112,
+    0.0,
+    -0.055
+   ]
+  },
+  {
+   "id": "left-uterosacral-ligament",
+   "name": "Left uterosacral ligament",
+   "also": [
+    "rectouterine ligament"
+   ],
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "A fibrous band that anchors the cervix and the top of the vagina at the back, reaching toward the sacrum. It is one of the main supports of the uterus and helps keep it tilted forward.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 12 to 14 cm (4.7 to 5.5 in) in 17 bodies studied",
+     "source": "F46"
+    },
+    {
+     "label": "Thickness",
+     "value": "5 to 20 mm (0.2 to 0.8 in) near the cervix, generally thinner toward the back",
+     "source": "F46"
+    },
+    {
+     "label": "Starts at",
+     "value": "Cervix and vagina together (63% of points on MRI) or the cervix alone (33%)",
+     "source": "F47"
+    },
+    {
+     "label": "Ends at",
+     "value": "Mostly over the sacrospinous ligament (82% of points on MRI), rarely on the sacrum (7%)",
+     "source": "F47"
+    },
+    {
+     "label": "Made of",
+     "value": "Connective tissue, for the most part; small vessels and nerves run through it",
+     "source": "F48"
+    }
+   ],
+   "sources": [
+    "F48",
+    "F18",
+    "F9"
+   ],
+   "note": "Only about 7 cm (2.8 in) long here: in this upright pose there is no more room between the cervix and the sacrum.",
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    0.112,
+    0.0,
+    -0.055
+   ],
+   "view": {
+    "azimuth": -120,
+    "elevation": 30
+   }
+  },
+  {
+   "id": "left-cardinal-ligament",
+   "name": "Left cardinal ligament",
+   "also": [
+    "transverse cervical ligament"
+   ],
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "A fan of soft tissue on each side that ties the cervix and the top of the vagina to the side wall of the pelvis, at the foot of the broad ligament. It helps hold up the uterus and carries its blood vessels.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 10 cm (4 in) in dissected bodies, in three stretches of 2.1, 3.4 and 4.6 cm",
+     "source": "X34"
+    },
+    {
+     "label": "Thickness",
+     "value": "About 2 cm (0.8 in) near the cervix, 1.8 cm (0.7 in) midway, on average",
+     "source": "X33"
+    },
+    {
+     "label": "Made of",
+     "value": "Blood vessels above all, most of them veins, with nerves and lymph vessels in loose tissue",
+     "source": "X33"
+    },
+    {
+     "label": "The ureter",
+     "value": "Runs through its middle stretch; the uterine artery and vein cross above it",
+     "source": "X33"
+    },
+    {
+     "label": "When standing",
+     "value": "Runs up and down; its partner, the uterosacral ligament, runs backward",
+     "source": "X33"
+    }
+   ],
+   "sources": [
+    "X33"
+   ],
+   "note": "Only about 6 cm (2.4 in) long here, since the side wall of the pelvis is no farther off in this pose. It is also looser than in life, so that artery, veins and ureter can be seen: most of it lies behind the ureter, which in life runs through its middle, and only a few strands pass in front. The strands are drawn by rule.",
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    0.112,
+    0.0,
+    -0.055
+   ],
+   "view": {
+    "azimuth": 30,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "left-uterine-artery",
+   "name": "Left uterine artery",
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "The main artery of the uterus. It runs in from the side of the pelvis, crosses over the ureter near the cervix and climbs the side of the uterus in tight bends, with branches to the cervix and vagina.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Most often the internal iliac artery itself (62%), next the umbilical artery (14%)",
+     "source": "F49"
+    },
+    {
+     "label": "Supplies",
+     "value": "Uterus, cervix and vagina, with a branch to the tube",
+     "source": "F20"
+    },
+    {
+     "label": "Crossing",
+     "value": "Passes over the ureter, a spot some call 'water under the bridge'",
+     "source": "F20"
+    },
+    {
+     "label": "Last branches",
+     "value": "Spiral arteries to the part of the lining shed monthly, basal ones to the part that stays",
+     "source": "F20"
+    },
+    {
+     "label": "In pregnancy",
+     "value": "Near the end, the uterus and placenta get about 840 mL (28 fl oz) a minute in all",
+     "source": "F50"
+    }
+   ],
+   "sources": [
+    "F9",
+    "F20",
+    "F60"
+   ],
+   "note": "Cut short at the side of the pelvis. How many windings it has is drawn by rule.",
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    0.112,
+    0.0,
+    -0.055
+   ]
+  },
+  {
+   "id": "left-ovarian-artery",
+   "name": "Left ovarian artery",
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "A long artery that starts high in the abdomen, below the renal arteries, and runs down into the pelvis. It starts so far up because the ovary forms there before birth and moves down later.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The aorta, at about the second lumbar vertebra",
+     "source": "F12"
+    },
+    {
+     "label": "Supplies",
+     "value": "Ovary, tube and uterus",
+     "source": "F20"
+    },
+    {
+     "label": "Reaches ovary",
+     "value": "Through the suspensory ligament",
+     "source": "F12"
+    },
+    {
+     "label": "Joins",
+     "value": "The rising branch of the uterine artery",
+     "source": "F20"
+    },
+    {
+     "label": "Counterpart",
+     "value": "The testicular artery in men",
+     "source": "F58"
+    }
+   ],
+   "sources": [
+    "F12",
+    "F9",
+    "F59"
+   ],
+   "note": "Cut short at the brim of the pelvis. We found no measured width, so its size is a guess.",
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    0.112,
+    0.0,
+    -0.055
+   ]
+  },
+  {
+   "id": "left-uterine-veins",
+   "name": "Left uterine veins",
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "Blood leaves the uterus through a mesh of veins tucked into the broad ligament on each side. From there, one or two veins a side carry it to the internal iliac veins of the pelvis.",
+   "facts": [
+    {
+     "label": "Drains into",
+     "value": "The internal iliac vein on each side",
+     "source": "F9"
+    },
+    {
+     "label": "Number",
+     "value": "One deep main vein a side, and a second, shallower one in 25% of cases (8 bodies)",
+     "source": "F51"
+    },
+    {
+     "label": "Linked with",
+     "value": "The veins of the ovary and the vagina",
+     "source": "F61"
+    },
+    {
+     "label": "In pregnancy",
+     "value": "Become much wider",
+     "source": "F62"
+    }
+   ],
+   "sources": [
+    "F61",
+    "F9",
+    "F51"
+   ],
+   "note": "We found no measured width for these veins in healthy young women, so their size is a guess. The net is drawn by rule, and blue is a code.",
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    0.112,
+    0.0,
+    -0.055
+   ],
+   "view": {
+    "azimuth": 30,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "left-ovarian-vein",
+   "name": "Left ovarian vein",
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "Carries blood from the ovary up through the abdomen, beside the artery. The two sides end in different places: the right vein in the inferior vena cava, the left one in the left renal vein.",
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "Ovary, tube and nearby parts of the pelvis",
+     "source": "F52"
+    },
+    {
+     "label": "Width",
+     "value": "4.9 mm (0.2 in) on average: left 5.0, right 4.4, in a review of 35 studies",
+     "source": "F52"
+    },
+    {
+     "label": "Valves",
+     "value": "Found in about 92% of those studied",
+     "source": "F52"
+    },
+    {
+     "label": "In pregnancy",
+     "value": "Becomes much wider",
+     "source": "F62"
+    }
+   ],
+   "sources": [
+    "F12",
+    "F9"
+   ],
+   "note": "Cut short at the brim of the pelvis. Blue is a code.",
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    0.112,
+    0.0,
+    -0.055
+   ]
+  },
+  {
+   "id": "left-female-ureters",
+   "name": "Pelvic part of the left ureter",
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "The last stretch of the two tubes that bring urine from the kidneys. Each passes under the uterine artery beside the cervix and enters the bladder. Surgeons watch for them here, since that artery is tied off when the uterus is removed.",
+   "facts": [
+    {
+     "label": "From the cervix",
+     "value": "2.3 cm (0.9 in) on average; under 0.5 cm (0.2 in) in 12% of 52 women (CT)",
+     "source": "X37"
+    },
+    {
+     "label": "With the artery",
+     "value": "Side by side for about 2.5 cm (1 in), then the artery crosses in front (Gray, 1918)",
+     "source": "X38"
+    },
+    {
+     "label": "In the wall",
+     "value": "About 2 cm (0.8 in) at a slant, the narrowest part of the whole tube",
+     "source": "X35"
+    },
+    {
+     "label": "Openings",
+     "value": "Up to 5 cm (2 in) apart in a full bladder, about half that in an empty one",
+     "source": "X35"
+    },
+    {
+     "label": "Uterus removal",
+     "value": "0.5% of 377,073 women had a ureter injury recorded within a year (England, 2001 to 2010)",
+     "source": "X39"
+    }
+   ],
+   "sources": [
+    "X35",
+    "X36"
+   ],
+   "note": "Cut short above. Here it passes about 2 cm (0.8 in) beside the cervix.",
+   "systems": [
+    "neighbors"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    0.112,
+    0.0,
+    -0.055
+   ],
+   "view": {
+    "azimuth": 120,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "right-broad-ligament",
+   "name": "Right broad ligament of the uterus",
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "A wide double fold of the peritoneum, draped over the uterus and tubes and reaching out to the side walls of the pelvis. Vessels and nerves run to the organs between its two layers.",
+   "facts": [
+    {
+     "label": "Main parts",
+     "value": "Mesometrium by the uterus, mesosalpinx by the tube, mesovarium by the ovary",
+     "source": "F18"
+    },
+    {
+     "label": "Top edge",
+     "value": "The uterine tube runs inside it",
+     "source": "F11"
+    },
+    {
+     "label": "Support",
+     "value": "A secondary one; three other pairs of ligaments do most of the holding",
+     "source": "F18"
+    },
+    {
+     "label": "Pockets",
+     "value": "One in front of the uterus, by the bladder, and one behind it, by the rectum",
+     "source": "F18"
+    }
+   ],
+   "sources": [
+    "F18"
+   ],
+   "note": "Shown as a clear sheet, so that the ovary on its back can be seen from the front. Its thickness, about 1 mm, is set by eye, and its fine vessels are drawn by rule.",
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    -0.112,
+    0.0,
+    -0.055
+   ]
+  },
+  {
+   "id": "right-ovarian-ligament",
+   "name": "Right ovarian ligament",
+   "also": [
+    "utero-ovarian ligament"
+   ],
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "A short cord inside the broad ligament that tethers the ovary to the uterus. It runs from the ovary's lower end to the upper corner of the uterus, close behind the place where the tube joins.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 2.2 to 2.3 cm (0.9 in) on average in 28 women, alike on both sides",
+     "source": "F44"
+    },
+    {
+     "label": "Made of",
+     "value": "Includes some smooth muscle fibers",
+     "source": "F65"
+    },
+    {
+     "label": "Comes from",
+     "value": "The gubernaculum, a cord present before birth that also forms the round ligament",
+     "source": "F19"
+    }
+   ],
+   "sources": [
+    "F65",
+    "F44"
+   ],
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    -0.112,
+    0.0,
+    -0.055
+   ],
+   "view": {
+    "azimuth": 0,
+    "elevation": 60
+   }
+  },
+  {
+   "id": "right-round-ligament",
+   "name": "Right round ligament of the uterus",
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "A cord that runs from the upper corner of the uterus across the pelvis to the groin and, more often than not, out through the canal there. It helps hold the uterus in its forward tilt.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 10 to 12 cm (4 to 4.7 in)",
+     "source": "F19"
+    },
+    {
+     "label": "Made of",
+     "value": "Muscle and connective tissue",
+     "source": "F19"
+    },
+    {
+     "label": "Ends at",
+     "value": "In textbooks, the labium majus (outer lip of the vulva); none of 19 dissected got there",
+     "source": "F45"
+    },
+    {
+     "label": "In pregnancy",
+     "value": "Grows longer and thicker, and can ache as it stretches",
+     "source": "F19"
+    },
+    {
+     "label": "Artery",
+     "value": "The Sampson artery, which comes off the uterine artery",
+     "source": "F19"
+    }
+   ],
+   "sources": [
+    "F19",
+    "F18",
+    "F45"
+   ],
+   "note": "It ends here where it enters the inguinal canal.",
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    -0.112,
+    0.0,
+    -0.055
+   ]
+  },
+  {
+   "id": "right-suspensory-ligament",
+   "name": "Suspensory ligament of the right ovary",
+   "also": [
+    "infundibulopelvic ligament"
+   ],
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "A fold of the peritoneum that runs from the upper end of the ovary to the side wall of the pelvis. The ovary's own artery, vein and nerves reach it through this fold.",
+   "facts": [
+    {
+     "label": "Carries",
+     "value": "Ovarian artery and vein, and nerves",
+     "source": "F12"
+    },
+    {
+     "label": "Crosses",
+     "value": "The iliac vessels at the side wall of the pelvis",
+     "source": "F65"
+    },
+    {
+     "label": "Part of",
+     "value": "The broad ligament",
+     "source": "F9"
+    }
+   ],
+   "sources": [
+    "F12",
+    "F18",
+    "F65"
+   ],
+   "note": "Cut short at the brim of the pelvis. We found no measured size; here it is about 8 mm (0.3 in) wide, and clear like the broad ligament, so that its vessels show.",
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    -0.112,
+    0.0,
+    -0.055
+   ],
+   "view": {
+    "azimuth": 90,
+    "elevation": 30
+   }
+  },
+  {
+   "id": "right-uterosacral-ligament",
+   "name": "Right uterosacral ligament",
+   "also": [
+    "rectouterine ligament"
+   ],
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "A fibrous band that anchors the cervix and the top of the vagina at the back, reaching toward the sacrum. It is one of the main supports of the uterus and helps keep it tilted forward.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 12 to 14 cm (4.7 to 5.5 in) in 17 bodies studied",
+     "source": "F46"
+    },
+    {
+     "label": "Thickness",
+     "value": "5 to 20 mm (0.2 to 0.8 in) near the cervix, generally thinner toward the back",
+     "source": "F46"
+    },
+    {
+     "label": "Starts at",
+     "value": "Cervix and vagina together (63% of points on MRI) or the cervix alone (33%)",
+     "source": "F47"
+    },
+    {
+     "label": "Ends at",
+     "value": "Mostly over the sacrospinous ligament (82% of points on MRI), rarely on the sacrum (7%)",
+     "source": "F47"
+    },
+    {
+     "label": "Made of",
+     "value": "Connective tissue, for the most part; small vessels and nerves run through it",
+     "source": "F48"
+    }
+   ],
+   "sources": [
+    "F48",
+    "F18",
+    "F9"
+   ],
+   "note": "Only about 7 cm (2.8 in) long here: in this upright pose there is no more room between the cervix and the sacrum.",
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    -0.112,
+    0.0,
+    -0.055
+   ],
+   "view": {
+    "azimuth": 120,
+    "elevation": 60
+   }
+  },
+  {
+   "id": "right-cardinal-ligament",
+   "name": "Right cardinal ligament",
+   "also": [
+    "transverse cervical ligament"
+   ],
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "A fan of soft tissue on each side that ties the cervix and the top of the vagina to the side wall of the pelvis, at the foot of the broad ligament. It helps hold up the uterus and carries its blood vessels.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 10 cm (4 in) in dissected bodies, in three stretches of 2.1, 3.4 and 4.6 cm",
+     "source": "X34"
+    },
+    {
+     "label": "Thickness",
+     "value": "About 2 cm (0.8 in) near the cervix, 1.8 cm (0.7 in) midway, on average",
+     "source": "X33"
+    },
+    {
+     "label": "Made of",
+     "value": "Blood vessels above all, most of them veins, with nerves and lymph vessels in loose tissue",
+     "source": "X33"
+    },
+    {
+     "label": "The ureter",
+     "value": "Runs through its middle stretch; the uterine artery and vein cross above it",
+     "source": "X33"
+    },
+    {
+     "label": "When standing",
+     "value": "Runs up and down; its partner, the uterosacral ligament, runs backward",
+     "source": "X33"
+    }
+   ],
+   "sources": [
+    "X33"
+   ],
+   "note": "Only about 6 cm (2.4 in) long here, since the side wall of the pelvis is no farther off in this pose. It is also looser than in life, so that artery, veins and ureter can be seen: most of it lies behind the ureter, which in life runs through its middle, and only a few strands pass in front. The strands are drawn by rule.",
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    -0.112,
+    0.0,
+    -0.055
+   ]
+  },
+  {
+   "id": "right-uterine-artery",
+   "name": "Right uterine artery",
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "The main artery of the uterus. It runs in from the side of the pelvis, crosses over the ureter near the cervix and climbs the side of the uterus in tight bends, with branches to the cervix and vagina.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Most often the internal iliac artery itself (62%), next the umbilical artery (14%)",
+     "source": "F49"
+    },
+    {
+     "label": "Supplies",
+     "value": "Uterus, cervix and vagina, with a branch to the tube",
+     "source": "F20"
+    },
+    {
+     "label": "Crossing",
+     "value": "Passes over the ureter, a spot some call 'water under the bridge'",
+     "source": "F20"
+    },
+    {
+     "label": "Last branches",
+     "value": "Spiral arteries to the part of the lining shed monthly, basal ones to the part that stays",
+     "source": "F20"
+    },
+    {
+     "label": "In pregnancy",
+     "value": "Near the end, the uterus and placenta get about 840 mL (28 fl oz) a minute in all",
+     "source": "F50"
+    }
+   ],
+   "sources": [
+    "F9",
+    "F20",
+    "F60"
+   ],
+   "note": "Cut short at the side of the pelvis. How many windings it has is drawn by rule.",
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    -0.112,
+    0.0,
+    -0.055
+   ]
+  },
+  {
+   "id": "right-ovarian-artery",
+   "name": "Right ovarian artery",
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "A long artery that starts high in the abdomen, below the renal arteries, and runs down into the pelvis. It starts so far up because the ovary forms there before birth and moves down later.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The aorta, at about the second lumbar vertebra",
+     "source": "F12"
+    },
+    {
+     "label": "Supplies",
+     "value": "Ovary, tube and uterus",
+     "source": "F20"
+    },
+    {
+     "label": "Reaches ovary",
+     "value": "Through the suspensory ligament",
+     "source": "F12"
+    },
+    {
+     "label": "Joins",
+     "value": "The rising branch of the uterine artery",
+     "source": "F20"
+    },
+    {
+     "label": "Counterpart",
+     "value": "The testicular artery in men",
+     "source": "F58"
+    }
+   ],
+   "sources": [
+    "F12",
+    "F9",
+    "F59"
+   ],
+   "note": "Cut short at the brim of the pelvis. We found no measured width, so its size is a guess.",
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    -0.112,
+    0.0,
+    -0.055
+   ]
+  },
+  {
+   "id": "right-uterine-veins",
+   "name": "Right uterine veins",
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "Blood leaves the uterus through a mesh of veins tucked into the broad ligament on each side. From there, one or two veins a side carry it to the internal iliac veins of the pelvis.",
+   "facts": [
+    {
+     "label": "Drains into",
+     "value": "The internal iliac vein on each side",
+     "source": "F9"
+    },
+    {
+     "label": "Number",
+     "value": "One deep main vein a side, and a second, shallower one in 25% of cases (8 bodies)",
+     "source": "F51"
+    },
+    {
+     "label": "Linked with",
+     "value": "The veins of the ovary and the vagina",
+     "source": "F61"
+    },
+    {
+     "label": "In pregnancy",
+     "value": "Become much wider",
+     "source": "F62"
+    }
+   ],
+   "sources": [
+    "F61",
+    "F9",
+    "F51"
+   ],
+   "note": "We found no measured width for these veins in healthy young women, so their size is a guess. The net is drawn by rule, and blue is a code.",
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    -0.112,
+    0.0,
+    -0.055
+   ]
+  },
+  {
+   "id": "right-ovarian-vein",
+   "name": "Right ovarian vein",
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "Carries blood from the ovary up through the abdomen, beside the artery. The two sides end in different places: the right vein in the inferior vena cava, the left one in the left renal vein.",
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "Ovary, tube and nearby parts of the pelvis",
+     "source": "F52"
+    },
+    {
+     "label": "Width",
+     "value": "4.9 mm (0.2 in) on average: left 5.0, right 4.4, in a review of 35 studies",
+     "source": "F52"
+    },
+    {
+     "label": "Valves",
+     "value": "Found in about 92% of those studied",
+     "source": "F52"
+    },
+    {
+     "label": "In pregnancy",
+     "value": "Becomes much wider",
+     "source": "F62"
+    }
+   ],
+   "sources": [
+    "F12",
+    "F9"
+   ],
+   "note": "Cut short at the brim of the pelvis. Blue is a code.",
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    -0.112,
+    0.0,
+    -0.055
+   ]
+  },
+  {
+   "id": "right-female-ureters",
+   "name": "Pelvic part of the right ureter",
+   "group": "ligaments-and-vessels",
+   "status": "reconstruction",
+   "summary": "The last stretch of the two tubes that bring urine from the kidneys. Each passes under the uterine artery beside the cervix and enters the bladder. Surgeons watch for them here, since that artery is tied off when the uterus is removed.",
+   "facts": [
+    {
+     "label": "From the cervix",
+     "value": "2.3 cm (0.9 in) on average; under 0.5 cm (0.2 in) in 12% of 52 women (CT)",
+     "source": "X37"
+    },
+    {
+     "label": "With the artery",
+     "value": "Side by side for about 2.5 cm (1 in), then the artery crosses in front (Gray, 1918)",
+     "source": "X38"
+    },
+    {
+     "label": "In the wall",
+     "value": "About 2 cm (0.8 in) at a slant, the narrowest part of the whole tube",
+     "source": "X35"
+    },
+    {
+     "label": "Openings",
+     "value": "Up to 5 cm (2 in) apart in a full bladder, about half that in an empty one",
+     "source": "X35"
+    },
+    {
+     "label": "Uterus removal",
+     "value": "0.5% of 377,073 women had a ureter injury recorded within a year (England, 2001 to 2010)",
+     "source": "X39"
+    }
+   ],
+   "sources": [
+    "X35",
+    "X36"
+   ],
+   "note": "Cut short above. Here it passes about 2 cm (0.8 in) beside the cervix.",
+   "systems": [
+    "neighbors"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.142
+   ],
+   "explodeWide": [
+    -0.112,
+    0.0,
+    -0.055
+   ]
+  },
+  {
+   "id": "left-vestibular-bulbs",
+   "name": "Left vestibular bulb",
+   "also": [
+    "bulb of the vestibule"
+   ],
+   "group": "clitoris-bulbs-and-glands",
+   "status": "reconstruction",
+   "summary": "One of two long masses of spongy tissue, one on each side of the openings of the urethra and vagina. It swells with blood during arousal and so presses on the body of the clitoris and on the leg beside it.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 52 by 10 mm (2 by 0.4 in) each, on average",
+     "source": "F39"
+    },
+    {
+     "label": "Counterpart",
+     "value": "The bulb of the penis",
+     "source": "F10"
+    },
+    {
+     "label": "Disputed",
+     "value": "Some anatomists count them as part of the clitoris, others keep them separate",
+     "source": "F42"
+    },
+    {
+     "label": "With age",
+     "value": "A little smaller in older women: a weak trend in 134 aged 19 to 80 (MRI)",
+     "source": "F43"
+    },
+    {
+     "label": "Covered by",
+     "value": "The bulbospongiosus muscle",
+     "source": "F41"
+    }
+   ],
+   "sources": [
+    "F10"
+   ],
+   "note": "This is one of the two. How thin its front end is, is a guess, and its colors are set by eye.",
+   "systems": [
+    "vagina-and-clitoris"
+   ],
+   "explode": [
+    0.07,
+    0.0,
+    0.005
+   ],
+   "turn": [
+    [
+     1,
+     0,
+     0
+    ],
+    -68,
+    [
+     -0.0088,
+     0.055,
+     -0.03
+    ]
+   ],
+   "view": {
+    "azimuth": -90,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "left-clitoral-nerves",
+   "name": "Left dorsal nerve of the clitoris",
+   "group": "clitoris-bulbs-and-glands",
+   "status": "reconstruction",
+   "summary": "One of two nerves of feeling, one on each side. It follows a leg of the clitoris along the bone, reaches the body of the organ below the joint of the pubic bones and runs along its top to the tip, branching on the way.",
+   "facts": [
+    {
+     "label": "Width",
+     "value": "3 mm (0.12 in) beside the leg, 1 mm (0.04 in) at the far end of the body (22 women)",
+     "source": "X43"
+    },
+    {
+     "label": "Position",
+     "value": "Across the top, from 11 to 1 o'clock where the two meet and 10 to 2 o'clock farther along",
+     "source": "X41"
+    },
+    {
+     "label": "Strands",
+     "value": "About 12 bundles a side at the leg, about 32 smaller ones halfway along the body",
+     "source": "X41"
+    },
+    {
+     "label": "In the tip",
+     "value": "Trunks 0.2 to 0.7 mm wide at their thickest, branching toward the surface (preprint, 2026)",
+     "source": "X44"
+    },
+    {
+     "label": "Comes from",
+     "value": "The pudendal nerve (S2 to S4)",
+     "source": "X42"
+    }
+   ],
+   "sources": [
+    "X40",
+    "X41",
+    "X42"
+   ],
+   "note": "This is one of the two. Only its main stem is shown, without the branches.",
+   "systems": [
+    "vagina-and-clitoris"
+   ],
+   "explode": [
+    0.07,
+    0.0,
+    0.016
+   ],
+   "turn": [
+    [
+     1,
+     0,
+     0
+    ],
+    -68,
+    [
+     -0.0088,
+     0.055,
+     -0.03
+    ]
+   ]
+  },
+  {
+   "id": "right-vestibular-bulbs",
+   "name": "Right vestibular bulb",
+   "also": [
+    "bulb of the vestibule"
+   ],
+   "group": "clitoris-bulbs-and-glands",
+   "status": "reconstruction",
+   "summary": "One of two long masses of spongy tissue, one on each side of the openings of the urethra and vagina. It swells with blood during arousal and so presses on the body of the clitoris and on the leg beside it.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 52 by 10 mm (2 by 0.4 in) each, on average",
+     "source": "F39"
+    },
+    {
+     "label": "Counterpart",
+     "value": "The bulb of the penis",
+     "source": "F10"
+    },
+    {
+     "label": "Disputed",
+     "value": "Some anatomists count them as part of the clitoris, others keep them separate",
+     "source": "F42"
+    },
+    {
+     "label": "With age",
+     "value": "A little smaller in older women: a weak trend in 134 aged 19 to 80 (MRI)",
+     "source": "F43"
+    },
+    {
+     "label": "Covered by",
+     "value": "The bulbospongiosus muscle",
+     "source": "F41"
+    }
+   ],
+   "sources": [
+    "F10"
+   ],
+   "note": "This is one of the two. How thin its front end is, is a guess, and its colors are set by eye.",
+   "systems": [
+    "vagina-and-clitoris"
+   ],
+   "explode": [
+    0.07,
+    0.0,
+    0.005
+   ],
+   "turn": [
+    [
+     1,
+     0,
+     0
+    ],
+    -68,
+    [
+     -0.0088,
+     0.055,
+     -0.03
+    ]
+   ],
+   "view": {
+    "azimuth": 120,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "right-vestibular-glands",
+   "name": "Right greater vestibular gland",
+   "also": [
+    "Bartholin gland"
+   ],
+   "group": "clitoris-bulbs-and-glands",
+   "status": "reconstruction",
+   "summary": "One of two glands the size of a pea, one on each side of the opening of the vagina, toward the back. Its mucus runs out through a duct and helps keep the entrance moist.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 0.5 cm (0.2 in) on average",
+     "source": "F21"
+    },
+    {
+     "label": "Duct",
+     "value": "About 2 to 2.5 cm (0.8 to 1 in) long",
+     "source": "F22"
+    },
+    {
+     "label": "Also called",
+     "value": "Bartholin glands, for Caspar Bartholin of Denmark, who described them in 1677",
+     "source": "F21"
+    },
+    {
+     "label": "Active",
+     "value": "From the first period on",
+     "source": "F21"
+    },
+    {
+     "label": "Counterpart",
+     "value": "The bulbourethral glands in men",
+     "source": "F21"
+    }
+   ],
+   "sources": [
+    "F21",
+    "F22"
+   ],
+   "note": "This is one of the two. The width of its duct, about 1 mm, is a guess, and its color is set by eye.",
+   "systems": [
+    "vagina-and-clitoris"
+   ],
+   "explode": [
+    0.07,
+    0.0,
+    -0.005
+   ],
+   "turn": [
+    [
+     1,
+     0,
+     0
+    ],
+    -68,
+    [
+     -0.0088,
+     0.055,
+     -0.03
+    ]
+   ],
+   "view": {
+    "azimuth": 60,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "right-clitoral-nerves",
+   "name": "Right dorsal nerve of the clitoris",
+   "group": "clitoris-bulbs-and-glands",
+   "status": "reconstruction",
+   "summary": "One of two nerves of feeling, one on each side. It follows a leg of the clitoris along the bone, reaches the body of the organ below the joint of the pubic bones and runs along its top to the tip, branching on the way.",
+   "facts": [
+    {
+     "label": "Width",
+     "value": "3 mm (0.12 in) beside the leg, 1 mm (0.04 in) at the far end of the body (22 women)",
+     "source": "X43"
+    },
+    {
+     "label": "Position",
+     "value": "Across the top, from 11 to 1 o'clock where the two meet and 10 to 2 o'clock farther along",
+     "source": "X41"
+    },
+    {
+     "label": "Strands",
+     "value": "About 12 bundles a side at the leg, about 32 smaller ones halfway along the body",
+     "source": "X41"
+    },
+    {
+     "label": "In the tip",
+     "value": "Trunks 0.2 to 0.7 mm wide at their thickest, branching toward the surface (preprint, 2026)",
+     "source": "X44"
+    },
+    {
+     "label": "Comes from",
+     "value": "The pudendal nerve (S2 to S4)",
+     "source": "X42"
+    }
+   ],
+   "sources": [
+    "X40",
+    "X41",
+    "X42"
+   ],
+   "note": "This is one of the two. Only its main stem is shown, without the branches.",
+   "systems": [
+    "vagina-and-clitoris"
+   ],
+   "explode": [
+    0.07,
+    0.0,
+    0.016
+   ],
+   "turn": [
+    [
+     1,
+     0,
+     0
+    ],
+    -68,
+    [
+     -0.0088,
+     0.055,
+     -0.03
+    ]
+   ],
+   "view": {
+    "azimuth": -30,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "urethra",
+   "name": "Urethra",
+   "find": [
+    "urethral sphincter",
+    "internal urethral sphincter",
+    "external urethral sphincter"
+   ],
+   "group": "neighbors",
+   "status": "reconstruction",
+   "summary": "Carries urine from the bladder to the outside. In a woman it is a short tube set in the front wall of the vagina, and it opens just in front of the vagina's opening.",
+   "facts": [
+    {
+     "label": "Typical length",
+     "value": "3 to 4 cm (about 1.5 in), against about 20 cm (7 to 8 in) in men",
+     "source": "F5"
+    },
+    {
+     "label": "Range",
+     "value": "1.9 to 4.5 cm (0.75 to 1.8 in) in 927 women (ultrasound)",
+     "source": "F53"
+    },
+    {
+     "label": "Sphincters",
+     "value": "Internal: smooth muscle, works on its own; external: skeletal, under conscious control",
+     "source": "F5"
+    },
+    {
+     "label": "Width",
+     "value": "About 6 mm (0.25 in) when not stretched",
+     "source": "F64"
+    },
+    {
+     "label": "Infections",
+     "value": "The short way up is one reason they are common in women",
+     "source": "F10"
+    }
+   ],
+   "sources": [
+    "F5",
+    "F64"
+   ],
+   "note": "Here it is 1.1 cm (0.4 in) wide, because the muscle around it is included, as on ultrasound (M5).",
+   "systems": [
+    "neighbors"
+   ]
+  },
+  {
+   "id": "rectum",
+   "name": "Rectum",
+   "group": "neighbors",
+   "status": "reconstruction",
+   "summary": "The last stretch of the large intestine before the anal canal. In women it lies behind the uterus and vagina, with a pocket of the abdominal cavity dipping down in front of it. Stool collects here until it is passed.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "12 to 15 cm (5 to 6 in)",
+     "source": "F25"
+    },
+    {
+     "label": "Pocket in front",
+     "value": "The rectouterine pouch, the lowest point of the abdominal cavity in a standing woman",
+     "source": "F18"
+    },
+    {
+     "label": "Inside",
+     "value": "Three folds reach in from the sides",
+     "source": "F25"
+    },
+    {
+     "label": "Name",
+     "value": "From the Latin for straight",
+     "source": "F25"
+    },
+    {
+     "label": "Widest part",
+     "value": "The ampulla, its last stretch, which sits on the pelvic floor",
+     "source": "F25"
+    }
+   ],
+   "sources": [
+    "F25",
+    "F18"
+   ],
+   "note": "Cut off at both ends, so that about 11 cm (4.4 in) of it show; the anal canal below it is left out. Its course between levator ani and sacrum is drawn by eye.",
+   "systems": [
+    "neighbors"
+   ],
+   "view": {
+    "azimuth": 120,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "pelvic-floor",
+   "name": "Levator ani",
+   "find": [
+    "pelvic floor"
+   ],
+   "group": "neighbors",
+   "status": "reconstruction",
+   "summary": "A funnel-shaped sheet of muscle that closes the bottom of the pelvis. It holds up the organs above it and leaves a gap for the urethra, the vagina and the anal canal.",
+   "facts": [
+    {
+     "label": "Gap",
+     "value": "About 11 square cm (1.7 square in) at rest in women who have not given birth",
+     "source": "F55"
+    },
+    {
+     "label": "Starts at",
+     "value": "Back of the pubis and a fibrous arch on the side wall of the pelvis",
+     "source": "F24"
+    },
+    {
+     "label": "Ends at",
+     "value": "Coccyx and the seam in front of it; in women some fibers join the vagina",
+     "source": "F24"
+    },
+    {
+     "label": "Nerve",
+     "value": "Nerve to the levator ani, mainly from S3 and S4, helped by the pudendal nerve",
+     "source": "F24"
+    },
+    {
+     "label": "In birth",
+     "value": "Its inner edge stretched to 3.3 times its length in a computer model",
+     "source": "F54"
+    }
+   ],
+   "sources": [
+    "F24",
+    "F55"
+   ],
+   "note": "Simplified to one sheet on each side with a thicker sling around the gap, which measures about 12 square cm (1.9 square in) here.",
+   "systems": [
+    "neighbors"
+   ],
+   "view": {
+    "azimuth": 60,
+    "elevation": -60
+   }
+  },
+  {
+   "id": "pelvis",
+   "name": "Bony pelvis",
+   "group": "neighbors",
+   "status": "reconstruction",
+   "summary": "The ring of bone around these organs. Two coxal bones meet in front; the sacrum, with the coccyx below it, closes the ring behind. On average a woman's is wider and shallower than a man's, with lighter bones; childbirth is the usual explanation.",
+   "facts": [
+    {
+     "label": "Front angle",
+     "value": "About 87 degrees under the pubic bones in 50 women, 69 degrees in 50 men (averages)",
+     "source": "F69"
+    },
+    {
+     "label": "Lower opening",
+     "value": "12.4 cm (4.9 in) across in 211 women, 10.4 cm (4.1 in) in 181 men (averages, CT)",
+     "source": "F71"
+    },
+    {
+     "label": "Coccyx",
+     "value": "4.0 cm (1.6 in) along its curve in 62 women, 4.4 cm (1.7 in) in 50 men (averages, CT)",
+     "source": "F72"
+    },
+    {
+     "label": "With age",
+     "value": "Much like a boy's until puberty, widest at 25 to 30, narrower again from about 40",
+     "source": "F56"
+    },
+    {
+     "label": "Name",
+     "value": "Given because it looks like a basin",
+     "source": "F57"
+    }
+   ],
+   "sources": [
+    "F26",
+    "F57"
+   ],
+   "note": "These are the bones of the woman in the atlas, so her angles can differ from the averages above. Trimmed at the top and at the sides, and shown as if made of glass.",
+   "systems": [
+    "neighbors"
+   ],
+   "view": {
+    "azimuth": -120,
+    "elevation": 0
+   }
+  }
+ ]
+}

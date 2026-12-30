@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A full look, page by page</title>
+<style>
+@font-face { font-family: Chivo; font-weight: 300 700; src: url("../vendor/fonts/chivo/chivo-latin.woff2") format("woff2"); }
+:root { color-scheme: light dark; }
+body { max-width: 60rem; margin: 0 auto; padding: 1.5rem 1rem 4rem; font: 1rem/1.5 Chivo, system-ui, sans-serif; overflow-wrap: break-word; }
+h1, h2, h3, h4 { line-height: 1.2; margin: 2em 0 .5em; }
+h1 { margin-top: 1rem; }
+a { color: inherit; }
+.wide { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+th, td { border: 1px solid #8888; padding: .4rem .5rem; text-align: left; vertical-align: top; overflow-wrap: break-word; }
+pre { white-space: pre-wrap; border: 1px solid #8888; padding: .75rem; }
+blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 3px solid #8888; }
+textarea { width: 100%; min-width: 11rem; min-height: 5.5em; box-sizing: border-box; font: inherit; field-sizing: content; }
+.said { display: none; }
+button { font: inherit; padding: .6rem 1rem; }
+@media print {
+  button, .no-print, textarea { display: none; }
+  body { max-width: none; font-size: 10pt; }
+  tr, pre { break-inside: avoid; }
+  /* paper does not scroll: a long address breaks, or the last column would be cut off */
+  td a, td code { overflow-wrap: anywhere; }
+  /* a typed answer in full, as text that can run on to the next page; in the list it stands in a row of its own under the question */
+  .said { display: block; min-height: 3em; white-space: pre-wrap; }
+  .said:not(td > .said) { margin: .5rem 0; border: 1px solid #8888; padding: .4rem .5rem; }
+  table:has(.said), table:has(.said) tbody { display: block; }
+  table:has(.said) tr { display: grid; grid-template-columns: 5rem 1fr 1.4fr; break-inside: auto; }
+  table:has(.said) tr > :last-child { grid-column: 1 / -1; }
+  table:has(.said) tr:first-child > :last-child, table:has(.said) td:last-child:empty { display: none; }
+}
+</style>
+<body>
+<h1>A full look, page by page</h1>
+<p class="no-print"><a href="./">Back to the short list</a></p>
+<p>Written on December 29, 2026, from the notes on the pages, the list of known gaps and the remarks of the people who collected the facts. Numbers may have moved a little since.</p>
+<p><strong>How to use it.</strong> Take the pages you know. For each page there are four kinds of points:</p>
+<ul>
+<li>★ <strong>Sources disagree.</strong> First what the page says and after which source, then what others say. Which one would you follow? &quot;Look&quot; opens the part. We did not weigh the sources; where one of them is Gray, it is the edition of 1918.</li>
+<li><strong>Drawn, not measured.</strong> Is it plausible, and is it said clearly enough?</li>
+<li><strong>Our own choice.</strong> Would you choose the same?</li>
+<li><strong>Known to be wrong.</strong> Can it stay with a note, or must it be put right first? The complete list is in <a href="../licences/#known-gaps">KNOWN-GAPS.md</a>.</li>
+</ul>
+<p>For every page also ask: Are the names those you teach? Is a side, a neighbor or a layer wrong? Is something important missing? Would a student come away with a wrong idea?</p>
+<p>Remarks go into the <a href="../review/#form">form</a>.</p>
+<h3 id="whole-body">Whole body</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Median nerve, roots.</strong> The page says C6 to T1 (MeSH), others C5 to T1. <a href="../body/?part=right-median-nerve" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Ulnar nerve, roots.</strong> The page says C8 and T1, in some arms also fibers from C7 (a study of nerve roots), others C7 to T1 (MeSH). <a href="../body/?part=right-ulnar-nerve" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Femoral nerve, roots.</strong> The page says L2 to L4 (StatPearls). Do you teach the same? <a href="../body/?part=right-femoral-nerve" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Latissimus dorsi, roots.</strong> The page says C6 to C8 (StatPearls), other chapters there C5 to C7. <a href="../body/?part=left-latissimus-dorsi" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Accessory nerve, cranial root.</strong> The page says that a root from the brainstem joins it (StatPearls). Two dissection studies found such a root on 76 and 80% of sides; a study of 15 bodies found none and counts its fibers to the vagus nerve. We read these three as abstracts. <a href="../body/?part=left-accessory-nerve" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Pelvic diaphragm, nerve.</strong> The page says the nerve to the levator ani, mainly S3 and S4 (StatPearls). Is the pudendal nerve a part of it too, as our pages on the female and male organs say? One study of 12 women's bodies found no branch of it there, another of 17 found some in 15. We read both as abstracts. <a href="../body/?part=pelvic-floor" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Flexor pollicis brevis, deep part.</strong> The page says it starts on the first metacarpal (Gray). Others name the trapezoid and capitate bones; we have not yet opened a source for this view. <a href="../body/?part=right-flexor-pollicis-brevis" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Psoas major.</strong> The page says it starts at T12 to L5 and takes branches of L1 to L3 (StatPearls). Other chapters there let it end at L4, and name the femoral nerve or L1 to L4. <a href="../body/?part=right-psoas-major" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Small intestine, length.</strong> The page says about 6 m (SEER), others 3 to 5 m (StatPearls) or 7 m (Gray). <a href="../body/?part=jejunum" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Supraspinous ligament, lower end.</strong> The page says L4 (an ultrasound study), Gray leads it to the sacrum. <a href="../body/?part=supraspinous-ligament" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Drawn:</strong> muscle fibers and tendon ends, the fine nerves, nearly all ligaments, joint capsules and discs, the vessels of the face, neck and pelvis. The nerves follow the usual course, not this man's.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> where the source had a vessel or small muscle on one side only, the other side is its mirror image.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> the lungs come from another man and were bent to fit this chest.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> the lower rib cartilages show the classic form. The tenth pair is free in about half of all people.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> the common carotid arteries lie in front of the lower ends of the thyroid gland. <a href="../body/?part=thyroid-gland&amp;on=circulatory,endocrine" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> above the groin the femoral nerve runs up to about 13 mm deep through bowel, and through psoas major. <a href="../body/?part=left-femoral-nerve&amp;on=nervous,digestive" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> below the knee the tibial nerve cuts into the calf muscles, up to about 1 cm. <a href="../body/?part=left-tibial-nerve" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> the hypoglossal nerve runs through solid bone, because the canal is closed in this skull; so do arteries in four canals of the skull, and some sacral nerves in the sacrum. <a href="../body/?part=left-hypoglossal-nerve&amp;on=skeletal,nervous&amp;az=150&amp;el=-20" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> the azygos vein lies up to about 5 mm inside some thoracic vertebrae. <a href="../body/?part=azygos-veins" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> the middle rectal arteries are drawn on both sides; a review found them so in about one body in five.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> parotid glands a third of the usual size, submandibular glands about half.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> the medial circumflex femoral artery leaves the outer side of its parent; the external jugular vein is narrow (5.6 mm against 9.3); the superior vena cava is short; one deep vein stands beside each artery of the arm instead of two.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> popliteal artery forks low; inferior vena cava begins one vertebra high.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> pubic disc too wide, lateral meniscus of the body's knee 18% too wide, left lower lobe larger than the upper, urethra 169 mm against 175 to 222.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Missing:</strong> wisdom teeth, breast, labrum of the hip, ligaments of the finger joints, most bursae, tendon sheaths, pleura, pericardium and peritoneum, a map of the skin by spinal nerve, ansa cervicalis and some other nerves. Which of these must a student find?</li>
+<li><input type="checkbox" aria-label="done"> <strong>Old figures:</strong> some lengths and ages rest on Gray 1918 alone. Do any strike you as wrong today?</li>
+</ul>
+<h3 id="brain">Brain</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Corpus callosum, fibers.</strong> The page says about 200 million (StatPearls), another chapter there about 190 million. <a href="../brain/?part=corpus-callosum" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Deep nuclei of the cerebellum.</strong> The page says four pairs (StatPearls), others three, with two counted as one. <a href="../brain/?part=left-deep-cerebellar-nuclei" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Cerebral aqueduct, length.</strong> Both stand on the page: 15 mm and 18 mm (two chapters of StatPearls). <a href="../brain/?part=cerebral-aqueduct" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> sixteen shapes of the atlas carried a name that did not fit and were renamed by us. Please check the deep parts and the temporal and occipital lobes with care.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> three shapes hold a neighbor too: subthalamic nucleus with zona incerta, fornix with mammillothalamic tract, postcentral gyrus with the parietal operculum.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> the arterial circle is drawn complete. In many people a part of it is thin or missing.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Drawn:</strong> vessels, arachnoid mater, folia, nerve roots, olfactory bulbs, pituitary gland, the bridge between the thalami (missing in some people).</li>
+<li><input type="checkbox" aria-label="done"> <strong>Whose brain:</strong> the shapes go back to an atlas made from a woman's brain, the two halves are mirror images, and our source calls it &quot;male&quot;. How should the page say this?</li>
+<li><input type="checkbox" aria-label="done"> <strong>Missing:</strong> dura mater, choroid plexus, seven pairs of cranial nerves.</li>
+</ul>
+<h3 id="heart">Heart</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Posterior interventricular artery, origin.</strong> Both stand on the page: from the right in 79% (a review), and in 94% of 1,062 hearts after death. <a href="../heart/?part=posterior-interventricular-artery" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Fossa ovalis never sealed.</strong> Both stand on the page: 27% of 965 hearts (1984), and 12% of 917 tested with a thin probe. <a href="../heart/?part=oval-fossa" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Tricuspid valve, leaflets.</strong> The page says three in 54% of 579 people examined by ultrasound, four in most others. Most books simply say three. Is this right for beginners? <a href="../heart/?part=tricuspid-valve" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Drawn:</strong> the conducting system. It is the newest part, and its facts were read by a second AI reader only. Nodes, bundle and branches: place, size, names? <a href="../heart/?part=sinoatrial-node" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Drawn:</strong> valve leaflets, chordae tendineae, papillary muscles, trabeculae, windings of the coronary vessels.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> all four valves shut at once.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> walls as after death; mitral and tricuspid rings wide; left atrium small; front wall of the right ventricle thick.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Missing:</strong> moderator band, pericardium, fibrous skeleton.</li>
+</ul>
+<h3 id="lungs">Lungs</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Which left lobe is larger?</strong> The page gives volumes from CT and makes no claim: upper 1.5 L, lower 1.4 L in men. Gray says the lower. <a href="../lungs/?part=left-upper-lobe" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Carina, level.</strong> The page says T4 to T5 (StatPearls), others T4 (another chapter there) or T5 (SEER). While standing it lies lower. <a href="../lungs/?part=carina" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Drawn:</strong> the borders of the segments, cut by the nearest branch. All fine twigs and cartilage plates.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> on the left, segments 1 and 2 and segments 7 and 8 are shown as pairs with a line between them.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> the volume is that of a breath out inside the outline of a full breath in; right segments 4 and 5 about one and a half times too large.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> both main bronchi slope alike. In most people the right one is steeper, as the page says.</li>
+</ul>
+<h3 id="liver">Liver</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Segment 4, left border.</strong> The page says the falciform ligament marks it on the surface (StatPearls). Others use the left hepatic vein, or the vein of the umbilical fissure, which 9 of 52 people lacked. <a href="../liver/?part=segment-4a" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Caudate lobe, drainage.</strong> The page says 1 to 5 short veins straight into the vena cava (three sources), another study says into the middle hepatic vein in most cases. <a href="../liver/?part=caudate-lobe" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Drawn:</strong> all borders of the segments, all branches beyond the first forks, the outline of the bare area and the ligaments.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> the left hepatic vein runs between segments 2 and 3; segment 5 is small and 6 large.</li>
+<li><input type="checkbox" aria-label="done"> <strong>A diagram:</strong> the lobule, with a central vein twice as wide as it should be. Is the flow of blood and bile clear?</li>
+</ul>
+<h3 id="kidney">Kidney</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Adrenal gland, weight.</strong> The page says 4 to 5 g (StatPearls), another chapter there 1.5 to 2.5 g. An MRI study of 351 adults measured 5 to 6 mL. <a href="../kidney/?part=adrenal-gland" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Renal pelvis, position.</strong> The page says inside the kidney in about half, partly or wholly outside in others (a study of 196 kidneys: 49% inside, 21% in between, 22% outside). Gray says partly inside, partly outside. <a href="../kidney/?part=renal-pelvis" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> nine minor calyces, eleven pyramids.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> the pyramids take up about half the room measured on scans.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Drawn:</strong> the inside as a whole, from measurements.</li>
+</ul>
+<h3 id="stomach">Stomach</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Folds before the outlet.</strong> The page says they end where the stomach bends (a text on endoscopy), Gray says that they are most marked toward the outlet. <a href="../stomach/?part=lining" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Lengths of the two curvatures.</strong> The page says 20 and 29 cm (MRI of ten adults), many books 10 and 40 cm. <a href="../stomach/?part=serosa" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Where chief cells come from.</strong> The page says they were long thought to come from neck cells, and that a study of 2020 in mice found this to be rare. <a href="../stomach/?part=neck-cells" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Right gastric artery, origin.</strong> The page says the hepatic artery (Gray), others the proper hepatic or the common hepatic artery. <a href="../stomach/?part=lesser-arteries" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Drawn:</strong> the course of the three muscle layers, above all the oblique one. It should cross at the notch and not cover the dome.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> the lesser curvature is 12 cm long in the model, the sheet names 20.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> dome low, folds twice as far apart as measured, wall a little thick.</li>
+</ul>
+<h3 id="pancreas">Pancreas</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Islet cells.</strong> The page says mixed (two studies of human islets), others a core of beta cells in a shell of the other kinds (StatPearls), which is the pattern of mice. <a href="../pancreas/?part=beta-cells" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Uncinate process, origin.</strong> The page says the ventral bud (StatPearls), Gray says both buds. <a href="../pancreas/?part=uncinate-process" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Accessory duct.</strong> The page says it let dye through to the duodenum in 43% of 291 people. A chapter of StatPearls says it opens by itself in only about 5%. <a href="../pancreas/?part=accessory-duct" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Drawn:</strong> lobules, side branches, loops of the splenic artery, folds of the duodenum.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> gland 52 cm³ against 72, duct 14.5 cm against 16.5.</li>
+</ul>
+<h3 id="eye">Eye</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> ★ <strong>How the eye focuses near.</strong> The page says that the zonular fibers slacken, &quot;by the usual account&quot;. Is that enough of a warning? <a href="../eye/?part=lens-fibers" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Fovea, width.</strong> The page says 1 to 1.5 mm, others 0.35 mm and mean only its center, the foveola. <a href="../eye/?part=macula" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Inferior oblique, length.</strong> The page says 31 mm on average (a dissection study), another one 37 mm. <a href="../eye/?part=inferior-oblique" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Drawn:</strong> curves of the muscles between their ends, ciliary body, zonular fibers, trabecular meshwork, vessels beyond the photographs.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> iris and retina are photographs of two people.</li>
+</ul>
+<h3 id="ear">Ear</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Cochlea, turns.</strong> The page says two and three quarters (Gray), others two and a half. <a href="../ear/?part=cochlea" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Semicircular canals, angles.</strong> The page says 87 to 92 degrees (micro-CT of 31 donor ears). A study on hospital scans of 137 people got 74, 88 and 111. <a href="../ear/?part=semicircular-canals" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Do the inner hair cells touch the tectorial membrane?</strong> The model leaves a gap (one review); pictures from guinea pigs show them touching. <a href="../ear/?part=inner-hair-cells" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Facial nerve, gaps in its bony canal.</strong> Both stand on the page: 3 of 50 bones in one study, 57% of people in another. <a href="../ear/?part=facial-nerve" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> one ear made from several people.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> bony canals too wide.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Missing:</strong> ligaments of the ossicles, geniculate ganglion, endolymphatic duct.</li>
+</ul>
+<h3 id="knee">Knee</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Fibular collateral ligament, length.</strong> The model has 54 mm. The page names two averages, 48 mm (70 knees, also on the body map) and 70 mm (StatPearls). <a href="../knee/?part=fibular-collateral" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Posterior cruciate ligament, course.</strong> The page follows Gray: from the tibia up, forward and medially. A chapter of StatPearls says laterally. <a href="../knee/?part=posterior-cruciate" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Menisci, blood supply.</strong> Measurements put it at the outer 10 to 30% of the medial and 10 to 25% of the lateral meniscus; the body map says the outer third (StatPearls). <a href="../knee/?part=medial-meniscus" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Fibula, load.</strong> The page says about 7% (tests on 10 legs), another study 17%, a chapter of StatPearls none. <a href="../knee/?part=fibula" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> each cruciate ligament is one band.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> anterior cruciate flat (47 degrees against 55 from the side); patella of another man, higher than on the body map but fairly low for a knee, within the healthy range; fat pad narrow.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Not from human knees:</strong> some statements on cartilage come from other joints or animals and say so.</li>
+</ul>
+<h3 id="muscle-biceps">Muscle (biceps)</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Short head, start.</strong> The page says fleshy, straight on the bone (a study of 5 shoulders), Gray says by a thick flat tendon. <a href="../muscle/?part=short-head" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Distal tendon.</strong> The page says two strands leave the belly in 91% of elbows and mostly merge before the bone (MRI). Many books show one tendon. <a href="../muscle/?part=elbow-tendon" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> one artery stands for several.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> the sheet of tendon inside is 22 mm wide against 40.</li>
+<li><input type="checkbox" aria-label="done"> <strong>A diagram:</strong> fiber, myofibril and sarcomere. Many sizes were measured in other muscles or in animals. The sarcomere is drawn too thick on purpose.</li>
+</ul>
+<h3 id="skin">Skin</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Horny layer of the finger pad.</strong> The page follows a study of the index finger, 0.13 to 0.19 mm; another found 0.38 mm on the middle finger. The model has 0.25. <a href="../skin/?part=horny-layer-finger" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>What fingerprints and goosebumps are for.</strong> The page calls the use of fingerprints not settled, and goosebumps probably a relic of fur, perhaps still of use. Would you say more? <a href="../skin/?part=hair-muscle" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Pressure (Pacinian) corpuscle.</strong> The page says it senses pressure and fast vibration, and that a steady push soon goes unreported. Is that clear? <a href="../skin/?part=pressure-corpuscles" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Drawn:</strong> everything. Two blocks of skin built from numbers.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Missing:</strong> Merkel and Ruffini endings, stratum lucidum, lymph vessels.</li>
+</ul>
+<h3 id="lymph-node">Lymph node</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> <strong>Drawn:</strong> everything. No node was scanned.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> one follicle in three has a germinal center.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Not from people:</strong> many figures come from mice, rats and sheep. Is it marked clearly enough?</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> venules and cells two to three times too large.</li>
+</ul>
+<h3 id="male-reproductive-organs">Male reproductive organs</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Nerves beside the prostate.</strong> The page says a neat bundle in 30% of 30 men and a spread-out sheet in 70%. Many books show the bundle. <a href="../male/?part=prostate-nerves" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Tubules of the testis.</strong> The page says 450 to 600 m in each testis (a review); one study measured 540 m, from 299 to 981. Lobules: about 250, about 370, or 250 to 400 (Gray). A sperm takes about 74 days, or 64 in a newer study. <a href="../male/?part=seminiferous-tubules" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Below the prostate.</strong> The page shows a perineal membrane and says that no separate flat muscle was seen in five men and five women (a study of tissue). Older books draw a &quot;urogenital diaphragm&quot;. <a href="../male/?part=perineal-membrane" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> tilt and height of the testes.</li>
+<li><input type="checkbox" aria-label="done"> <strong>A code:</strong> the tints of the prostate's zones.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> urethra 18 cm, below average.</li>
+</ul>
+<h3 id="female-reproductive-organs">Female reproductive organs</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Vestibular bulbs.</strong> The page says that some count them as part of the clitoris and others do not. Which do you teach? <a href="../female/?part=left-vestibular-bulbs" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Clitoris, nerve fibers.</strong> The page says about 10,000, an estimate from samples of five nerves. It is the only count in people we found. Do you know another? <a href="../female/?part=clitoris" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Uterosacral ligament, end.</strong> The page says mostly over the sacrospinous ligament (82% of points on MRI) and rarely on the sacrum (7%). Others say S2 to S4. <a href="../female/?part=left-uterosacral-ligament" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Uterine artery, origin.</strong> The page says the internal iliac artery itself in 62% and the umbilical artery in 14% (a meta-analysis). Many books say its anterior division. <a href="../female/?part=left-uterine-artery" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> spread out as in a book, not as in life. Is that clear at first sight?</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> uterosacral and cardinal ligaments too small, wall of the vagina too thick, organs wider than the pelvis behind them.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Missing:</strong> the labia and the skin.</li>
+</ul>
+<h3 id="female-pelvis">Female pelvis</h3>
+<ul>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Rectouterine pouch, depth.</strong> The page says 11 to 89% of the way down behind the vagina (50 women). Others: 5.5 cm deep on average in 26 women. Gray lets it end 5.5 cm above the anus, newer sources 6 to 9 cm. <a href="../female-pelvis/?part=peritoneum" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> ★ <strong>Uterus, tilt.</strong> The page says forward in about 80% of women, backward in about 20% (StatPearls). Is the wording neutral? <a href="../female-pelvis/?part=uterus" target="_blank" rel="noopener">Look</a></li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> bent by 130 degrees over a bladder with 90 mL.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Our own choice:</strong> places of ovaries, bladder, urethra, rectum and clitoris.</li>
+<li><input type="checkbox" aria-label="done"> <strong>Known to be wrong:</strong> uterosacral and cardinal ligaments about half as long as in dissections; gap in the pelvic floor a third larger; ureter 17 mm from the cervix against 23.</li>
+<li><input type="checkbox" aria-label="done"> <strong>From women lying down:</strong> both MRI studies. Only the pelvis was turned upright.</li>
+</ul>
+</body>
+</html>

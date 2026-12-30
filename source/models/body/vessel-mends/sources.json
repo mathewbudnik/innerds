@@ -1,0 +1,202 @@
+[
+ {
+  "id": "bodyparts3d",
+  "title": "BodyParts3D 4.0, (c) The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "licence": "CC BY 4.0",
+  "used_for": "The bones, vessels, muscles, nerves and organs that everything was fitted to, and the vessels that were bent, lengthened or tied together",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "gray",
+  "title": "Gray's Anatomy of the Human Body, 20th edition, 1918",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "Course, neighbors, roots and ends of every vessel here: anterior tibial, popliteal, perforating, posterior interosseous, intercostal, internal thoracic, epigastric, subclavian, suprascapular and coronary vessels; veins of the fingers and of the heart; azygos, left highest intercostal, ascending lumbar and fibular veins; the branch between the two saphenous veins",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "perforating",
+  "title": "There are no safe areas for avoiding the perforating arteries along the proximal part of the femur: A word of caution (Clinical Anatomy, 2020)",
+  "url": "https://europepmc.org/article/MED/31056785",
+  "licence": "CC BY 4.0",
+  "used_for": "Number of perforating arteries (2 to 7, median 4), the stretch of the thigh in which they pass the femur, and how often they divide",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "perforating-levels",
+  "title": "Risk of Arterial Injury During Hip Internal Fixation (Journal of Bone and Joint Surgery, 2019)",
+  "url": "https://europepmc.org/article/MED/31596820",
+  "licence": "Abstract read; all rights reserved",
+  "used_for": "Distance of the first and second perforating arteries from the tip of the greater trochanter where they pass close to the inner side of the shaft of the femur (123.4 and 178.9 mm in men)",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "pia",
+  "title": "Extended Posterior Interosseous Artery Flap: Anatomical and Clinical Study (Journal of Hand Surgery, 2017)",
+  "url": "https://europepmc.org/article/MED/28259275",
+  "licence": "Abstract read; all rights reserved",
+  "used_for": "Width of the posterior interosseous artery (0.8 mm, 0.6 to 1.2)",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "pia-width",
+  "title": "Posterior interosseous artery perforator-free flap: treating intermediate-size hand and foot defects (Journal of Plastic, Reconstructive & Aesthetic Surgery, 2014)",
+  "url": "https://europepmc.org/article/MED/24746385",
+  "licence": "Abstract read; all rights reserved",
+  "used_for": "Second measurement of the width of the posterior interosseous artery",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "hand-veins",
+  "title": "Anatomical evaluation of the superficial veins of the upper extremity as graft donor source in microvascular reconstructions: a cadaveric study (2013)",
+  "url": "https://europepmc.org/article/MED/24509220",
+  "licence": "Abstract read; all rights reserved",
+  "used_for": "Width of the veins of the dorsal venous network of the hand (1.27 mm)",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "itv-left",
+  "title": "Left Internal Mammary Vein Size and Its Impact on Microsurgical Breast Reconstruction (Plastic and Reconstructive Surgery Global Open, 2022)",
+  "url": "https://europepmc.org/article/MED/36601588",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Widths of the internal thoracic veins (left 2.7, right 3.0 mm)",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "itv-both",
+  "title": "Internal mammary vein diameter: is the left side really smaller? A study of 105 bilateral free flap breast reconstruction patients (2023)",
+  "url": "https://europepmc.org/article/MED/36512994",
+  "licence": "Abstract read; all rights reserved",
+  "used_for": "Widths of the internal thoracic veins (left 2.48, right 2.64 mm)",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "itv-anatomy",
+  "title": "The clinical anatomy of the internal thoracic veins (Folia Morphologica, 2007)",
+  "url": "https://europepmc.org/article/MED/17533591",
+  "licence": "Abstract read; all rights reserved",
+  "used_for": "The internal thoracic veins as one trunk above, and their ends in the brachiocephalic veins",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "sea-artery",
+  "title": "Preliminary dissection of the blood supply on myocutaneous flap of rectus abdominis on hypogastric zone (2006)",
+  "url": "https://europepmc.org/article/MED/17036969",
+  "licence": "Abstract read; all rights reserved",
+  "used_for": "Widths of the superior and inferior epigastric arteries (1.87 and 2.25 mm)",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "sea-width",
+  "title": "Extended TRAM flap: feasibility study on fresh human cadavers (Annals of Plastic Surgery, 2003)",
+  "url": "https://europepmc.org/article/MED/12800901",
+  "licence": "Abstract read; all rights reserved",
+  "used_for": "Width of the superior epigastric artery behind the seventh costal cartilage (1.6 mm)",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "sea-vein",
+  "title": "Anatomic feasibility of creating an inferior epigastric arteriovenous fistula to develop the internal thoracic artery with a view to coronary grafting (Surgical and Radiologic Anatomy, 2003)",
+  "url": "https://europepmc.org/article/MED/12802510",
+  "licence": "Abstract read; all rights reserved",
+  "used_for": "That the superior and inferior epigastric arteries join. Its widths belong to the inferior epigastric vessels and are not used for the superior ones",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "suprascapular",
+  "title": "Topographic anatomy of suprascapular artery branches in the supraspinatus fossa (Surgical and Radiologic Anatomy, 2026)",
+  "url": "https://europepmc.org/article/MED/42611084",
+  "licence": "Abstract read; all rights reserved",
+  "used_for": "Course of the suprascapular artery over the ligament and round the spine of the scapula, and its width (2.47 mm)",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "thoracodorsal",
+  "title": "Determining the best recipient vessel site for autologous microsurgical breast reconstruction using PAP flaps: an anatomical study (2026)",
+  "url": "https://europepmc.org/article/MED/42501421",
+  "licence": "CC BY 4.0",
+  "used_for": "Width of the thoracodorsal artery (2.0 mm)",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "subclavian-vein",
+  "title": "Sono-anatomy of the supraclavicular region for ultrasound-guided subclavian vein catheterization (BMC Anesthesiology, 2026)",
+  "url": "https://europepmc.org/article/MED/42034986",
+  "licence": "CC BY-NC-ND 4.0",
+  "used_for": "Width of the subclavian vein (9.47 mm)",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "anterior-tibial-vein",
+  "title": "Anatomical consideration of deep calf veins: application to catheter-directed thrombolysis (Surgical and Radiologic Anatomy, 2021)",
+  "url": "https://europepmc.org/article/MED/34432130",
+  "licence": "Free to read at Europe PMC (PMC8385696)",
+  "used_for": "Width of the anterior tibial veins (5.22 mm)",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "popliteal-gap",
+  "title": "Anatomical Relationship of the Popliteal Artery to Tibial Landmarks at Resection Levels in Total Knee Arthroplasty: A Cadaver Study (2026)",
+  "url": "https://europepmc.org/article/MED/41534610",
+  "licence": "Abstract read; all rights reserved",
+  "used_for": "Distance of the popliteal artery from the back of the tibia (10.0 and 5.0 mm)",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "popliteal-width",
+  "title": "Reference values of vessel diameters, stenosis prevalence, and arterial variations of the lower limb arteries in a male population sample (2018)",
+  "url": "https://europepmc.org/article/MED/29924802",
+  "licence": "CC BY 4.0",
+  "used_for": "Largest normal width of the popliteal artery in men (6.9 mm, 95th percentile); the artery was made slimmer to come near it",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "dorsalis-pedis",
+  "title": "Extensor digitorum brevis free flap: anatomic study and further clinical applications (Plastic and Reconstructive Surgery, 2000)",
+  "url": "https://europepmc.org/article/MED/10744224",
+  "licence": "Abstract read; all rights reserved",
+  "used_for": "Width of the dorsalis pedis artery (3.25 mm)",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "coronary-width",
+  "title": "Lumen diameter of normal human coronary arteries (Circulation, 1992)",
+  "url": "https://europepmc.org/article/MED/1535570",
+  "licence": "Abstract read; all rights reserved",
+  "used_for": "Width of the circumflex artery (3.4 to 4.2 mm at its start), and that branches are wider the longer they are",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "heart-zones",
+  "title": "The anatomic variability of the coronary vasculature of the human heart, part I: functional vascular zones, a morphological view (2004)",
+  "url": "https://europepmc.org/article/MED/15291292",
+  "licence": "Abstract read; all rights reserved",
+  "used_for": "The left marginal artery and the right marginal vein as vessels of the borders between zones of the heart",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "heart-veins",
+  "title": "Clinical anatomy of cardiac veins, Vv. cardiacae (1987)",
+  "url": "https://europepmc.org/article/MED/3120334",
+  "licence": "Abstract read; all rights reserved",
+  "used_for": "End of the right marginal vein: in the small cardiac vein where there is one (36 %), otherwise among the anterior cardiac veins",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "ascending-lumbar",
+  "title": "Observational anatomic study of ascending lumbar veins in human cadavers (Jornal Vascular Brasileiro, 2026)",
+  "url": "https://europepmc.org/article/MED/42415736",
+  "licence": "CC BY 4.0",
+  "used_for": "Place of the ascending lumbar vein beside the bodies of the vertebrae, medial to the psoas major, and its width (right 2.75 mm)",
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "azygos-start",
+  "title": "The caudal commencement of the azygos and hemiazygos veins revisited (Annals of Anatomy, 2026)",
+  "url": "https://europepmc.org/article/MED/41577148",
+  "licence": "Abstract read; all rights reserved",
+  "used_for": "How the azygos vein begins beside the twelfth thoracic vertebra",
+  "checked": "2026-12-28"
+ }
+]

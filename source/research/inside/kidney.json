@@ -1,0 +1,706 @@
+{
+ "blurb": "A bean-shaped organ, roughly as big as a fist. Each day the two kidneys filter about 150 quarts (140 liters) of fluid out of the blood and put most of it back. Just 1 to 2 quarts leave as urine.",
+ "blurbSources": [
+  "K13"
+ ],
+ "parts": {
+  "capsule": {
+   "summary": "A close-fitting skin, tough but smooth, that braces the softer tissue within. In dissection it comes away easily, and the kidney underneath is dark red and just as smooth.",
+   "facts": [
+    {
+     "label": "Covers",
+     "value": "The whole kidney, about 12 by 6 by 3 cm (4.7 by 2.4 by 1.2 in)",
+     "source": "K1"
+    },
+    {
+     "label": "Made of",
+     "value": "Connective tissue on the outside, with a layer of supporting cells beneath",
+     "source": "K2"
+    },
+    {
+     "label": "Does",
+     "value": "Keeps up the pressure inside, which helps the kidney shed salt (shown in rats)",
+     "source": "K2"
+    },
+    {
+     "label": "Beneath it",
+     "value": "A thin, loose net of muscle fibers",
+     "source": "K3"
+    },
+    {
+     "label": "Around it",
+     "value": "A cushion of fat that helps shield the kidney",
+     "source": "K1"
+    }
+   ],
+   "sources": [
+    "K1",
+    "K3"
+   ]
+  },
+  "hilum": {
+   "summary": "The kidney's doorway, a deep notch in the edge that faces the spine. The artery goes in here, the vein and the ureter come out, and the notch opens into a hollow in the middle of the kidney.",
+   "facts": [
+    {
+     "label": "Front to back",
+     "value": "Vein, artery, ureter, though some branches often lie behind the ureter",
+     "source": "K4"
+    },
+    {
+     "label": "Opens into",
+     "value": "The renal sinus, a hollow that holds the urine cups, blood vessels and fat",
+     "source": "K5"
+    },
+    {
+     "label": "Position",
+     "value": "About 5 cm (2 in) from the body's midline, near the first lumbar vertebra",
+     "source": "K6"
+    },
+    {
+     "label": "Nerves",
+     "value": "About 15 small ones, which follow the artery and its branches",
+     "source": "K7"
+    }
+   ],
+   "sources": [
+    "K1",
+    "K4",
+    "K5"
+   ]
+  },
+  "columns": {
+   "summary": "Parts of the cortex, the kidney's filtering layer, that reach inward between the pyramids. They hold filters of their own, and the arteries that feed the rest of the cortex pass through them.",
+   "facts": [
+    {
+     "label": "Also called",
+     "value": "Columns of Bertin, after French anatomist Exupère Joseph Bertin (1712 to 1781)",
+     "source": "K8"
+    },
+    {
+     "label": "Arteries",
+     "value": "Two for each pyramid, following its sides from tip to base",
+     "source": "K9"
+    },
+    {
+     "label": "On a scan",
+     "value": "An unusually large one can be mistaken for a tumor, though it is harmless",
+     "source": "K10"
+    }
+   ],
+   "sources": [
+    "K1",
+    "K5",
+    "K9"
+   ]
+  },
+  "cortex": {
+   "summary": "Blood is filtered here, in the reddish layer just under the capsule. The kidney's tiny filters, about a million of them, all lie in this kind of tissue, which also reaches inward between the pyramids.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "About 1 cm (0.4 in), from 0.6 to 1.6 cm among 252 healthy adults",
+     "source": "K11"
+    },
+    {
+     "label": "Each filter",
+     "value": "About 0.2 mm (0.008 in) across",
+     "source": "K5"
+    },
+    {
+     "label": "Filters per kidney",
+     "value": "Fewer than 200,000 in some people, over 2 million in others; lost ones never grow back",
+     "source": "K12"
+    },
+    {
+     "label": "What gets through",
+     "value": "Water, wastes and small molecules, but not blood cells or large proteins",
+     "source": "K13"
+    },
+    {
+     "label": "Loop of Henle",
+     "value": "Hairpin bends of the nephrons dip into the medulla and return to the cortex",
+     "source": "K36"
+    }
+   ],
+   "sources": [
+    "K1",
+    "K14",
+    "K36"
+   ]
+  },
+  "papilla": {
+   "summary": "The tip of a pyramid, which pokes into a small cup. The tubes that collect urine end here, and the urine seeps out through a cluster of tiny holes.",
+   "facts": [
+    {
+     "label": "Openings",
+     "value": "About 16 to 20 on each, visible through a magnifying lens",
+     "source": "K5"
+    },
+    {
+     "label": "Shared tips",
+     "value": "At the kidney's two ends, two or three pyramids often end in one tip",
+     "source": "K15"
+    },
+    {
+     "label": "Other animals",
+     "value": "Mice and rats have just one in each kidney; pigs, like people, have several",
+     "source": "K32"
+    }
+   ],
+   "sources": [
+    "K1",
+    "K17",
+    "K5"
+   ]
+  },
+  "pyramid": {
+   "summary": "A cone of tissue with its tip pointing to the middle of the kidney. Fine tubes carry urine down through it, and on the way water can be drawn out of them and back into the blood, which makes the urine more concentrated.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "About nine in the average kidney",
+     "source": "K18"
+    },
+    {
+     "label": "Together",
+     "value": "All the pyramids make up the medulla, the kidney's darker inner tissue",
+     "source": "K1"
+    },
+    {
+     "label": "Looks",
+     "value": "Striped by the straight tubes and blood vessels that run through it",
+     "source": "K1"
+    },
+    {
+     "label": "Blood supply",
+     "value": "Together they get only about 10 percent of the kidney's flow, and oxygen runs low",
+     "source": "K19"
+    },
+    {
+     "label": "Compared with rats",
+     "value": "A rat can make urine about 2.5 times as concentrated as a person can",
+     "source": "K20"
+    }
+   ],
+   "sources": [
+    "K1",
+    "K5",
+    "K20"
+   ]
+  },
+  "renal-pelvis": {
+   "summary": "A funnel that gathers urine from all the kidney's small cups, the calyces. It tapers from a wide top to a narrow outlet, where the ureter, the tube to the bladder, begins.",
+   "facts": [
+    {
+     "label": "Position",
+     "value": "Inside the kidney in about half of those studied, partly or wholly outside in others",
+     "source": "K21"
+    },
+    {
+     "label": "In front of it",
+     "value": "The renal artery, with the renal vein in front of that",
+     "source": "K18"
+    },
+    {
+     "label": "Shape",
+     "value": "Narrow like a funnel when it lies inside, wide like a balloon when it lies outside",
+     "source": "K21"
+    },
+    {
+     "label": "Nerves",
+     "value": "Its walls have the densest supply of sensory nerve fibers in the kidney",
+     "source": "K18"
+    },
+    {
+     "label": "Lining",
+     "value": "Continues without a break into the ureter and the bladder",
+     "source": "K22"
+    }
+   ],
+   "sources": [
+    "K1",
+    "K7"
+   ]
+  },
+  "major-calyx": {
+   "summary": "A short channel where several of the small cups, the minor calyces, join. It carries their urine on to the renal pelvis, the funnel that leads to the ureter.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "Usually two or three in each kidney",
+     "source": "K18"
+    },
+    {
+     "label": "Fed by",
+     "value": "Usually two or three small cups each, though this varies a lot",
+     "source": "K18"
+    },
+    {
+     "label": "Layout",
+     "value": "In 62 percent of kidneys, an upper and a lower set of calyces drain the whole organ",
+     "source": "K21"
+    },
+    {
+     "label": "Left and right",
+     "value": "The two kidneys' drainage matched in only 27 percent of cases in one study",
+     "source": "K21"
+    }
+   ],
+   "sources": [
+    "K1",
+    "K7"
+   ]
+  },
+  "minor-calyx": {
+   "summary": "A small cup that fits over the tip of a pyramid and catches the urine coming out. Pacemaker cells here set off the squeezing waves that move urine to the bladder.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "Seven to nine in 70 percent of kidneys",
+     "source": "K21"
+    },
+    {
+     "label": "Tips in each cup",
+     "value": "One, or in some cups two or three, especially at the top of the kidney",
+     "source": "K21"
+    },
+    {
+     "label": "Nerves",
+     "value": "The waves do not need them; a transplanted kidney's ureter still squeezes",
+     "source": "K31"
+    },
+    {
+     "label": "Shortcut",
+     "value": "In 16 percent of kidneys, some cups open straight into the renal pelvis",
+     "source": "K21"
+    }
+   ],
+   "sources": [
+    "K1",
+    "K23"
+   ]
+  },
+  "ureter": {
+   "summary": "A thin, muscular tube that takes urine down from the kidney to the bladder. Its walls squeeze in waves to push the urine along, and it enters the bladder at a slant, which keeps urine from flowing back.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 26 cm (10 in) on average, with a range of 22 to 30 cm (9 to 12 in)",
+     "source": "K23"
+    },
+    {
+     "label": "Width",
+     "value": "3 to 4 mm (0.12 to 0.16 in)",
+     "source": "K23"
+    },
+    {
+     "label": "Waves",
+     "value": "One about every 20 seconds in a study of 15 healthy women",
+     "source": "K24"
+    },
+    {
+     "label": "Layers",
+     "value": "Fibrous tissue outside, muscle in the middle, a lining coated in mucus inside",
+     "source": "K22"
+    },
+    {
+     "label": "Last stretch",
+     "value": "About 2 cm (0.8 in) inside the bladder wall, its narrowest part",
+     "source": "K23"
+    }
+   ],
+   "sources": [
+    "K22",
+    "K23"
+   ]
+  },
+  "renal-artery": {
+   "summary": "A branch of the aorta, the body's main artery, that brings the blood the kidney will filter. Inside the kidney its own branches do not link up, so each one is the only supply for its patch of tissue.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "4 to 6 cm (1.6 to 2.4 in) long and 5 to 6 mm (about 0.2 in) wide",
+     "source": "K8"
+    },
+    {
+     "label": "Blood flow",
+     "value": "About 1 liter a minute to the two kidneys, a fifth of all the heart pumps",
+     "source": "K18"
+    },
+    {
+     "label": "Starts",
+     "value": "Level with the first and second lumbar vertebrae",
+     "source": "K8"
+    },
+    {
+     "label": "Extra arteries",
+     "value": "Up to 30 percent of people have one on one side, and 10 percent on both",
+     "source": "K8"
+    },
+    {
+     "label": "Also helps feed",
+     "value": "The adrenal gland and the ureter on the same side",
+     "source": "K25"
+    }
+   ],
+   "sources": [
+    "K13",
+    "K8",
+    "K18",
+    "K33"
+   ]
+  },
+  "renal-vein": {
+   "summary": "Filtered blood leaves the kidney through this vein and joins the inferior vena cava, the large vein that takes it back to the heart. The left one has farther to go, passing in front of the aorta on the way.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "Left 6 to 10 cm (2.4 to 3.9 in), right 2 to 4 cm (0.8 to 1.6 in)",
+     "source": "K8"
+    },
+    {
+     "label": "Position",
+     "value": "Usually in front of the artery where both meet the kidney",
+     "source": "K8"
+    },
+    {
+     "label": "Left also drains",
+     "value": "The left adrenal gland and the left testis or ovary",
+     "source": "K8"
+    },
+    {
+     "label": "Inside the kidney",
+     "value": "Its branches link up freely, unlike the artery's",
+     "source": "K26"
+    },
+    {
+     "label": "Extra veins",
+     "value": "Found in 15 to 30 percent of people",
+     "source": "K8"
+    }
+   ],
+   "sources": [
+    "K13",
+    "K7",
+    "K34"
+   ]
+  },
+  "adrenal-gland": {
+   "summary": "A separate gland that makes hormones, resting against the top of the kidney. Its outer layer makes steroids such as cortisol, and its core makes adrenaline, also called epinephrine, which rises under stress.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 5 by 2 to 3 cm (2 by 0.8 to 1.2 in), weighing 4 to 5 g (under 0.2 oz)",
+     "source": "K27"
+    },
+    {
+     "label": "Shape",
+     "value": "The left is a crescent along the kidney's upper inner edge, the right a rough triangle",
+     "source": "K28"
+    },
+    {
+     "label": "At birth",
+     "value": "A third as big as the kidney; an adult's is only a thirtieth as big",
+     "source": "K27"
+    },
+    {
+     "label": "Vital part",
+     "value": "The outer layer; a person can live without the core",
+     "source": "K29"
+    },
+    {
+     "label": "Acts on the kidney",
+     "value": "Its hormone aldosterone makes the kidney keep more sodium, raising blood pressure",
+     "source": "K35"
+    }
+   ],
+   "sources": [
+    "K27",
+    "K29",
+    "K30"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "K1",
+   "title": "SEER Training Modules: Kidneys",
+   "url": "https://training.seer.cancer.gov/anatomy/urinary/components/kidney.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K2",
+   "title": "The human kidney capsule contains a functionally distinct mesenchymal stromal cell population (PLoS ONE, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5716605/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Daniëlle G. Leuning, Marten A. Engelse, Ellen Lievers, Roel Bijkerk, Marlies E. J. Reinders, Hetty C. de Boer, Cees van Kooten, Ton J. Rabelink",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K3",
+   "title": "Gray's Anatomy, 1918 edition, page 1220: the capsule of the kidney",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1220/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K4",
+   "title": "Gray's Anatomy, 1918 edition, page 1219: the hilum of the kidney",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1219/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K5",
+   "title": "Gray's Anatomy, 1918 edition, page 1221: the inside of the kidney",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1221/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K6",
+   "title": "Gray's Anatomy, 1918 edition, page 1321: surface markings of the kidney",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1321/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K7",
+   "title": "Gray's Anatomy, 1918 edition, page 1225: the renal veins, nerves and ureters",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1225/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K8",
+   "title": "Sonographic Anatomy and Normal Measurements of the Human Kidneys: A Comprehensive Review (Diagnostics, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12731967/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Madhvi Yadav, Saubhagya Srivastava, Manjiri Dighe, Kathleen Möller, Christian Jenssen, Christoph Frank Dietrich",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K9",
+   "title": "Gray's Anatomy, 1918 edition, page 1223: the blood vessels of the kidney",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1223/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K10",
+   "title": "Benign Hypertrophied Column of Bertin Mimicking a Renal Tumor in a Child: A Diagnostic Challenge (Cureus, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12410592/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Fatima Ezzahra Oufquir, Bouchra Dahmani, Asmae Oulad Amar, Siham Alaoui Rachidi",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K11",
+   "title": "Sonographic Assessment of Renal Size in Healthy Adults (Medical Principles and Practice, 2014)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5586921/",
+   "licence": "Creative Commons Attribution-NonCommercial 3.0 Unported (CC BY-NC 3.0)",
+   "credit": "Wael El-Reshaid, Husam Abdul-Fattah; S. Karger AG, Basel",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K12",
+   "title": "Nephron number variability in Japanese subjects: an autopsy-based study and its implications for chronic kidney disease: clinical scientist award address 2024 (Clinical and Experimental Nephrology, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12331813/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Go Kanzaki",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K13",
+   "title": "Your Kidneys & How They Work",
+   "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work",
+   "licence": "\"The majority of information on this site is copyright free and can be freely downloaded and reproduced.\" (niddk.nih.gov/copyright)",
+   "credit": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K14",
+   "title": "Histology, Kidney and Glomerulus (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554544/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Ian V. Murray, Michael A. Paolini; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K15",
+   "title": "Kidney anatomy: A Survey of Historical Illustrations and Methods of Depiction (The Journal of Biocommunication, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12863376/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Melissa D. Clarkson, Kristen M. Platt",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K17",
+   "title": "Anatomy, Abdomen and Pelvis: Kidney Collecting Ducts (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK549766/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Robert S. McMahon, Dana Penfold, Khalid Bashir; StatPearls Publishing LLC, 2024",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K18",
+   "title": "Anatomy, Abdomen and Pelvis: Kidneys (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482385/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Felix A. Garza, Stephen W. Leslie; StatPearls Publishing LLC, 2025",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K19",
+   "title": "Renal blood flow and oxygenation (Pflügers Archiv, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9338895/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Aurelie Edwards, Vartan Kurtcuoglu",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K20",
+   "title": "Active salt transport and countercurrent exchange as the basis of urine concentration: a proposal grounded on the microanatomy of the renal medulla (Pflügers Archiv, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12904963/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Wilhelm Kriz, Brigitte Kaissling, Michel Le Hir",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K21",
+   "title": "Kidney collecting system anatomy applied to endourology: a narrative review (International Braz J Urol, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10953598/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "Ana Raquel M. Morais, Luciano A. Favorito, Francisco J. B. Sampaio",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K22",
+   "title": "SEER Training Modules: Ureters",
+   "url": "https://training.seer.cancer.gov/anatomy/urinary/components/ureters.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K23",
+   "title": "Anatomy, Abdomen and Pelvis Ureter (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532980/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Hernan A. Lescay, Jay Jiang, Stephen W. Leslie, Faiz Tuma; StatPearls Publishing LLC, 2024",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K24",
+   "title": "Quantitative analysis of ureteral peristalsis in healthy women using transvaginal ultrasound combined with peristaltic analysis technology: a feasibility study (Frontiers in Bioengineering and Biotechnology, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13481499/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Huihong Liu, Yuyu Zhou, Meifang Deng, Kaiju Luo, Yitong He, Shun Yang, Lvhuan Qiu, Qiuxiang Chen, Zhengyi Li",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K25",
+   "title": "Anatomy, Abdomen and Pelvis, Renal Artery (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459158/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Stephen W. Leslie, Hussain Sajjad; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K26",
+   "title": "Anatomy, Abdomen and Pelvis, Renal Veins (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538298/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Cole S. Bowdino, Justin Owens, Palma M. Shaw; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K27",
+   "title": "Anatomy, Abdomen and Pelvis: Adrenal Glands (Suprarenal Glands) (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482264/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Rishi Megha, Chase J. Wehrle, Sarang Kashyap, Stephen W. Leslie; StatPearls Publishing LLC, 2022",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K28",
+   "title": "Gray's Anatomy, 1918 edition, pages 1278 and 1279: the suprarenal glands",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1278/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K29",
+   "title": "SEER Training Modules: Adrenal Gland",
+   "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/adrenal.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K30",
+   "title": "MedlinePlus: Catecholamine Tests",
+   "url": "https://medlineplus.gov/lab-tests/catecholamine-tests/",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" Medical test pages are listed as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K31",
+   "title": "Understanding ureteropelvic junction obstruction: how far have we come? (Frontiers in Urology, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12327334/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "Caoimhe S. Costigan, Norman D. Rosenblum",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K32",
+   "title": "Contribution of Large Pig for Renal Ischemia-Reperfusion and Transplantation Studies: The Preclinical Model (Journal of Biomedicine and Biotechnology, 2011)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3051176/",
+   "licence": "CC BY (as the article states, no version named); used for facts only, no text copied",
+   "credit": "S. Giraud, F. Favreau, N. Chatauret, R. Thuillier, S. Maiga, T. Hauet",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K33",
+   "title": "MedlinePlus: Aortic Aneurysm",
+   "url": "https://medlineplus.gov/aorticaneurysm.html",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" Summaries on health topic pages are listed as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K34",
+   "title": "SEER Training Modules: Circulatory Pathways",
+   "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/pathways.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K35",
+   "title": "MedlinePlus: Aldosterone Test",
+   "url": "https://medlineplus.gov/lab-tests/aldosterone-test/",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" Medical test pages are listed as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "K36",
+   "title": "Histology, Nephron (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554411/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Antonio Madrazo-Ibarra, Pradeep Vaitla; StatPearls Publishing LLC, 2023; read through Europe PMC",
+   "accessed": "2026-12-29"
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+[
+ {
+  "id": "nerves-of-the-heart",
+  "name": "Nerves of the heart",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "The two networks are drawn as a few small knots joined by threads where Gray’s Anatomy places them; in life they are loose meshes that differ from person to person, and the fine branches are drawn by rule.",
+  "facts": [
+   {
+    "label": "Where",
+    "value": "Under the arch of the aorta and, deeper, in front of the fork of the trachea",
+    "source": "gray"
+   },
+   {
+    "label": "Made of",
+    "value": "Vagus branches and nerves from the sympathetic trunks in neck and chest",
+    "source": "heart-review"
+   },
+   {
+    "label": "What it does",
+    "value": "Its vagus fibers slow the heartbeat, its sympathetic fibers speed it up",
+    "source": "heart-review"
+   },
+   {
+    "label": "On the heart itself",
+    "value": "More than 800 tiny ganglia, set in the fat on its surface and in its wall",
+    "source": "heart-review"
+   }
+  ],
+  "sources": [
+   "gray",
+   "heart-review",
+   "bodyparts3d"
+  ],
+  "summary": "A loose network at the base of the heart, where branches of the vagus nerves and of the sympathetic nerves meet. The vagus fibers slow the heartbeat, the sympathetic ones speed it up."
+ },
+ {
+  "id": "solar-plexus",
+  "name": "Solar plexus",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "The two ganglia are drawn after descriptions; in life their size, number and place differ a lot, and the dense mesh between them is shown by a few threads only.",
+  "facts": [
+   {
+    "label": "Where",
+    "value": "Behind the stomach, around the celiac artery, level with the top of vertebra L1",
+    "source": "gray"
+   },
+   {
+    "label": "Made of",
+    "value": "Two large ganglia, one beside each adrenal gland, joined by a dense net of fibers",
+    "source": "gray"
+   },
+   {
+    "label": "Size of the ganglia",
+    "value": "0.5 to 4.5 cm across",
+    "source": "sp-celiac-ganglia"
+   },
+   {
+    "label": "What it does",
+    "value": "Helps to steer how the digestive tract moves, what it secretes and what it absorbs",
+    "source": "sp-celiac-ganglia"
+   },
+   {
+    "label": "Reaches",
+    "value": "Liver, stomach, spleen, pancreas and kidneys, along their arteries; adrenal glands",
+    "source": "gray"
+   },
+   {
+    "label": "By way of the kidneys",
+    "value": "Nerves around the renal arteries send threads to the testes in men, the ovaries in women",
+    "source": "gray"
+   }
+  ],
+  "sources": [
+   "gray",
+   "sp-celiac-ganglia",
+   "sp-testes",
+   "sp-ovary",
+   "bodyparts3d"
+  ],
+  "summary": "A dense network behind the stomach, around the celiac artery, with a large knot on either side. Its threads follow arteries to the liver, stomach, spleen, pancreas and kidneys, reach the adrenal glands and help steer the digestive tract."
+ },
+ {
+  "id": "nerves-of-the-bowel",
+  "name": "Nerves of the bowel",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "Drawn as two cords and a few threads on the aorta and along its two mesenteric arteries; in life they are a mesh on the walls of these arteries, and the branches to the intestine are drawn by rule.",
+  "facts": [
+   {
+    "label": "Holds",
+    "value": "Superior and inferior mesenteric plexuses",
+    "source": "gray"
+   },
+   {
+    "label": "Where",
+    "value": "Around the superior and inferior mesenteric arteries, from the aorta out to the intestine",
+    "source": "gray"
+   },
+   {
+    "label": "What they do",
+    "value": "The superior one helps steer the small intestine: its vessels, juices and movements",
+    "source": "sp-small-bowel"
+   },
+   {
+    "label": "Vagus fibers",
+    "value": "They increase the juices and movements of the small intestine",
+    "source": "sp-small-bowel"
+   },
+   {
+    "label": "The inferior one",
+    "value": "Goes to the descending and sigmoid colon and the rectum",
+    "source": "gray"
+   },
+   {
+    "label": "Small intestine",
+    "value": "Its sympathetic fibers come with the fifth to eleventh thoracic nerves",
+    "source": "sp-small-bowel"
+   },
+   {
+    "label": "Sigmoid colon",
+    "value": "Sympathetic fibers from spinal cord segments L1 and L2, parasympathetic from S2 to S4",
+    "source": "sp-sigmoid"
+   }
+  ],
+  "sources": [
+   "gray",
+   "sp-small-bowel",
+   "sp-sigmoid",
+   "bodyparts3d"
+  ],
+  "summary": "A network on the front and sides of the aorta that follows the two mesenteric arteries out to the intestine. It helps steer the juices and movements of the small and large intestine."
+ },
+ {
+  "id": "nerves-of-the-pelvis",
+  "name": "Nerves of the pelvis",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "Drawn after descriptions: a band in front of the lowest lumbar vertebra that parts into a small mesh on each side of the rectum. This body is a man’s, so the branches to the uterus, vagina and clitoris are told in words only.",
+  "facts": [
+   {
+    "label": "Holds",
+    "value": "Superior and inferior hypogastric plexuses; the inferior is also called the pelvic plexus",
+    "source": "sp-hypogastric"
+   },
+   {
+    "label": "Where",
+    "value": "In front of vertebra L5, then on both sides of the rectum, in women also of the vagina",
+    "source": "gray"
+   },
+   {
+    "label": "Bladder",
+    "value": "Its parasympathetic fibers empty the bladder, its sympathetic fibers let it fill",
+    "source": "sp-bladder"
+   },
+   {
+    "label": "In men",
+    "value": "Reaches the prostate, seminal vesicles, ductus deferentes and erectile bodies of the penis",
+    "source": "gray"
+   },
+   {
+    "label": "In women",
+    "value": "Also reaches the uterus, the vagina and the clitoris",
+    "source": "gray"
+   },
+   {
+    "label": "Pain from the uterus",
+    "value": "Travels to the spinal cord through this network and is felt in the lower back and abdomen",
+    "source": "sp-uterus"
+   }
+  ],
+  "sources": [
+   "gray",
+   "sp-bladder",
+   "sp-uterus",
+   "sp-hypogastric",
+   "bodyparts3d"
+  ],
+  "summary": "A band in front of the lowest lumbar vertebra that parts into a network on each side of the rectum. It lets the bladder fill and empties it, and reaches the inner reproductive organs of men and women."
+ }
+]

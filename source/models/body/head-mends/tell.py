@@ -1,0 +1,57 @@
+"""parts.json and sources.json: names, one plain sentence for a visitor on what is approximate, and what each statement rests on."""
+import json, os
+HERE = os.path.dirname(os.path.abspath(__file__)); DAY = '2026-12-28'
+G, P = 'https://archive.org/details/anatomyofhumanbo1918gray', 'https://pmc.ncbi.nlm.nih.gov/articles/'
+BOOK = lambda n: f'https://www.ncbi.nlm.nih.gov/books/{n}/'
+SOURCES = [('model', 'Measured on this model', 'models/body/head-mends/measure.json', 'CC BY 4.0, like the body it is fitted to', 'Lengths, widths, depths and distances as they are modeled here'),
+    ('bodyparts3d', 'BodyParts3D 4.0, is-a element set. Credit: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International', 'https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html', 'CC BY 4.0', 'The body itself: every bone, muscle, vessel and gland that the new shapes were laid between, and the front part of the trochlear and oculomotor nerves'),
+    ('gray-1918', 'Gray H, Lewis WH. Anatomy of the Human Body, 20th edition, 1918', G, 'public domain', 'Roots, openings, courses and branches of the cranial nerves I, III, IV, VI, VIII, IX and XII; gray communicating branches of the neck ganglia; submandibular gland and duct; places and size of the parathyroid glands'),
+    ('sp-cn1', 'StatPearls: Neuroanatomy, Cranial Nerve 1 (Olfactory) (NBK556051)', BOOK('NBK556051'), 'CC BY-NC-ND 4.0 (facts only)', 'Olfactory bulb on the cribriform plate, course of the tract and its end in front of the anterior perforated substance'),
+    ('low-2024', 'Low VF and others 2024. Visualizing the human olfactory projection and ancillary structures in a 3D reconstruction. Commun Biol', P + 'PMC11549439/', 'CC BY 4.0', 'Size of the olfactory bulb, about 10 by 3.5 by 2.4 mm'),
+    ('sp-cn3', 'StatPearls: Neuroanatomy, Cranial Nerve 3 (Oculomotor) (NBK537126)', BOOK('NBK537126'), 'CC BY-NC-ND 4.0 (facts only)', 'Course of the oculomotor nerve between two arteries and through the wall of the cavernous sinus'),
+    ('tomala-2026', 'Tomala N and others 2026. Course and Branching of the Oculomotor Nerve: A Systematic Review and Clinical Considerations. J Clin Med', P + 'PMC13804763/', 'CC BY 4.0', 'Width of the oculomotor nerve, 2.7 mm with a spread of 0.6, and the length of its free stretch'),
+    ('sp-cn4', 'StatPearls: Neuroanatomy, Cranial Nerve 4 (Trochlear) (NBK537244)', BOOK('NBK537244'), 'CC BY-NC-ND 4.0 (facts only)', 'Exit of the trochlear nerve at the back of the brain stem and its way round it'),
+    ('koshiishi-2026', 'Koshiishi T and others 2026. Visualization of the Trochlear Nerve Using Deep Learning–enhanced 3D T2-weighted MR Imaging at 3T. Magn Reson Med Sci', P + 'PMC13485384/', 'CC BY-NC-ND 4.0 (facts only)', 'Width of the trochlear nerve, 0.3 to 1 mm'),
+    ('sp-cn6', 'StatPearls: Neuroanatomy, Cranial Nerve 6 (Abducens) (NBK430711)', BOOK('NBK430711'), 'CC BY-NC-ND 4.0 (facts only)', 'Course of the abducens nerve from the furrow below the pons to the lateral rectus muscle'),
+    ('bach-2025', 'Bach M, Schmeisser MJ, Schumann S 2025. Morphometric analysis of the abducens nerve in the petroclival region. Front Surg', P + 'PMC12058666/', 'CC BY 4.0', 'Cross-section of the abducens nerve: 0.67 square mm on average over the 24 nerves of its table 1 (own count), range 0.30 to 1.74'),
+    ('sp-cn8', 'StatPearls: Neuroanatomy, Cranial Nerve 8 (Vestibulocochlear) (NBK537359)', BOOK('NBK537359'), 'CC BY-NC-ND 4.0 (facts only)', 'Course of the vestibulocochlear nerve and its two divisions'),
+    ('reimann-2024', 'Reimann K and others 2024. Detection of Reduced Diameter of the Cochlear Nerve in Long-term Deaf Patients Quantified With Semiautomatic Measurement of Nerve Cross-sectional Area Using 3T MRI Data. Otol Neurotol Open', P + 'PMC10962875/', 'CC BY 4.0', 'Cross-sections of the cochlear and vestibular nerves, 1.23 and 1.78 square mm'),
+    ('sp-cn9', 'StatPearls: Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal) (NBK539877)', BOOK('NBK539877'), 'CC BY-NC-ND 4.0 (facts only)', 'Course and branches of the glossopharyngeal nerve'),
+    ('wang-2016', 'Wang C, Kundaria S, Fernandez-Miranda J, Duvvuri U 2016. A description of the anatomy of the glossopharyngeal nerve as encountered in transoral surgery. Laryngoscope', 'https://pubmed.ncbi.nlm.nih.gov/27312369/', 'abstract read only (facts only)', 'Width of the trunk of the glossopharyngeal nerve, 1.2 mm with a spread of 0.3, and of its branch to the tongue, 0.6 mm'),
+    ('triantafyllou-2025', 'Triantafyllou G and others 2025. Morphological variability of the jugular foramen: a comprehensive anatomical-imaging study emphasizing its compartmentalization. Neurosurg Rev', P + 'PMC12185582/', 'CC BY 4.0', 'Order of vein, sinus and nerves in the jugular foramen'),
+    ('sp-cn12', 'StatPearls: Neuroanatomy, Cranial Nerve 12 (Hypoglossal) (NBK532869)', BOOK('NBK532869'), 'CC BY-NC-ND 4.0 (facts only)', 'Course of the hypoglossal nerve'),
+    ('fenech-2025', 'Fenech M and others 2025. Sonographic Anatomy and Imaging of the Extracranial Component of the Hypoglossal Nerve (CNXII). J Med Radiat Sci', P + 'PMC12661075/', 'CC BY 4.0', 'Cross-section of the hypoglossal nerve in the neck, 1.9 to 2.1 square mm, and its place beside the vessels'),
+    ('guarna-2023', 'Guarna M and others 2023. Hypoglossal canal: an osteological and morphometric study on a collection of dried skulls in an Italian population: clinical implications. Eur J Med Res', P + 'PMC10631005/', 'CC BY 4.0', 'Length of the hypoglossal canal, 8.5 mm, and width of its mouths, about 6 mm'),
+    ('delaey-2017', 'Delaey P and others 2017. Specific branches of hypoglossal nerve to genioglossus muscle as a potential target of selective neurostimulation in obstructive sleep apnea: anatomical and morphometric study. Surg Radiol Anat', P + 'PMC5406428/', 'CC BY 4.0', 'Branches of the hypoglossal nerve to the genioglossus muscle'),
+    ('mitsuoka-2017', 'Mitsuoka K, Kikutani T, Sato I 2017. Morphological relationship between the superior cervical ganglion and cervical nerves in Japanese cadaver donors. Brain Behav', P + 'PMC5318372/', 'CC BY 4.0', 'Level of the upper neck ganglion and its links with the upper cervical nerves'),
+    ('sp-submandibular', 'StatPearls: Anatomy, Head and Neck, Submandibular Gland (NBK542272)', BOOK('NBK542272'), 'CC BY-NC-ND 4.0 (facts only)', 'The two lobes of the submandibular gland round the back edge of the mylohyoid muscle; duct about 5 cm long and 1.5 mm wide, opening beside the frenulum of the tongue'),
+    ('sp-sublingual', 'StatPearls: Anatomy, Head and Neck, Sublingual Gland (NBK535426)', BOOK('NBK535426'), 'CC BY-NC-ND 4.0 (facts only)', 'Place of the sublingual gland above the mylohyoid muscle, between the mandible and the genioglossus muscle'),
+    ('wang-2020', 'Wang YP and others 2020. Measurement of the weight and volume of submandibular gland in vitro. Beijing Da Xue Xue Bao Yi Xue Ban', 'https://pubmed.ncbi.nlm.nih.gov/33550346/', 'abstract read only (facts only)', 'Volume of the submandibular gland, 11.55 cubic cm with a spread of 2.41'),
+    ('chiardi-2025', 'Chiardi I and others 2025. Ultrasound detection of normal parathyroid glands: detection rate, topographic anatomy, and the role of underlying thyroid disease. Front Endocrinol', P + 'PMC12286828/', 'CC BY 4.0', 'Size of normal parathyroid glands, 4.8 by 3.3 by 2.8 mm in the middle of the range'),
+    ('sherman-1990', 'Sherman JL, Nassaux PY, Citrin CM 1990. Measurements of the normal cervical spinal cord on MR imaging. AJNR Am J Neuroradiol', 'https://pubmed.ncbi.nlm.nih.gov/2107721/', 'abstract read only (facts only)', 'Width and depth of the spinal cord at the second cervical vertebra, 12.4 by 8.8 mm')]
+
+NOTE = {'olfactory-nerve': (['nervous'], 'nerve', 'Modeled from descriptions; in this body the brain sits higher above the ethmoid bone than in life, so the front of the tract hangs free where it should lie against the frontal lobe, and the fine threads from the lining of the nose are not shown.', 'bodyparts3d gray-1918 sp-cn1 low-2024', None),
+    'eye-socket-nerves': (['nervous'], 'nerve', 'The original body has these nerves only in and just behind the eye socket; the way of the oculomotor and trochlear nerves back to the brainstem was modeled from descriptions.', 'bodyparts3d gray-1918 sp-cn3 sp-cn4 tomala-2026 koshiishi-2026', []),
+    'abducens-nerve': (['nervous'], 'nerve', 'Modeled from descriptions and fitted between the bones and vessels of this body.', 'bodyparts3d gray-1918 sp-cn6 bach-2025', None),
+    'vestibulocochlear-nerve': (['nervous'], 'nerve', 'Modeled from descriptions; it ends in the temporal bone, because this body has no inner ear.', 'bodyparts3d gray-1918 sp-cn8 reimann-2024', None),
+    'glossopharyngeal-nerve': (['nervous'], 'nerve', 'Modeled from descriptions and fitted between the vessels of this body; only the larger branches are shown.', 'bodyparts3d gray-1918 sp-cn9 wang-2016 triantafyllou-2025', None),
+    'hypoglossal-nerve': (['nervous'], 'nerve', 'Modeled from descriptions; the canal through the occipital bone is closed in this skull, so the nerve runs through solid bone there, and its links with the upper cervical nerves are left out.', 'bodyparts3d gray-1918 sp-cn12 guarna-2023 fenech-2025 delaey-2017', None),
+    'sympathetic-trunk': (['nervous'], 'nerve', 'The fine links between the three neck ganglia and the cervical nerves were modeled from descriptions; each stands for one or more threads that vary from person to person.', 'bodyparts3d gray-1918 mitsuoka-2017', []),
+    'submandibular-gland': (['digestive'], 'duct', 'The gland was modeled anew below the edge of the mandible, at about half the usual size, and its duct was added from descriptions.', 'bodyparts3d gray-1918 sp-submandibular wang-2020', [])}
+
+
+def write(D=None, reshaped=None):
+    import sys; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(HERE))) + '/tools'); os.environ['BODY_NOW'] = 'now-2'; import body_now as now
+    new = {'olfactory-nerve': 'olfactory bulb and tract', 'abducens-nerve': 'abducens nerve', 'vestibulocochlear-nerve': 'vestibulocochlear nerve', 'glossopharyngeal-nerve': 'glossopharyngeal nerve', 'hypoglossal-nerve': 'hypoglossal nerve'}; out = []
+    for key, (systems, kind, note, src, old) in NOTE.items():
+        for side in ('left', 'right'):
+            pid = f'{side}-{key}'; e = dict(id=pid, name=f'{side.capitalize()} {new[key]}' if key in new else now.PARTS[pid]['name'], systems=systems, kind=kind, status='schematic', note=note, facts=[], sources=src.split())
+            if old is not None: e['in_place_of'] = old
+            out.append(e)
+    out.append(dict(id='parathyroid-glands', name='Parathyroid glands', systems=['endocrine'], kind='gland', status='schematic', note='Modeled from descriptions; four are usual, but their number and their places on the thyroid gland vary from person to person.', facts=[], sources=['bodyparts3d', 'gray-1918', 'chiardi-2025']))
+    json.dump(out, open(HERE + '/parts.json', 'w'), indent=1, ensure_ascii=False)
+    json.dump([dict(id=a, title=b, url=c, licence=d, used_for=e, checked=DAY) for a, b, c, d, e in SOURCES], open(HERE + '/sources.json', 'w'), indent=1, ensure_ascii=False)
+    used = {s for p in out for s in p['sources']}; have = {s[0] for s in SOURCES}; assert used <= have, used - have
+
+
+if __name__ == '__main__': write()

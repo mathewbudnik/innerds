@@ -1,0 +1,6115 @@
+{
+ "file": {
+  "parts": 41,
+  "megabytes": 1.17,
+  "triangles": 51364,
+  "triangles counted against 34,000": 33932,
+  "triangles in the divided originals (limit 9,000 a side)": {
+   "left": 8720,
+   "right": 8712
+  },
+  "extensions used": [],
+  "materials": 0,
+  "textures": 0,
+  "every part has \"part\" and \"kind\"": true,
+  "attributes of every part": [
+   "COLOR_0",
+   "NORMAL",
+   "POSITION"
+  ],
+  "greatest difference from the built points, mm": 0.0
+ },
+ "meshes": {
+  "epicranial-aponeurosis": {
+   "triangles": 1620,
+   "points": 812,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 32.83,
+   "smallest triangle, mm2": 0.0579,
+   "share of normals that agree with their triangle": 0.986,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.99
+  },
+  "left-buccinator": {
+   "triangles": 508,
+   "points": 256,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 1.28,
+   "smallest triangle, mm2": 0.03434,
+   "share of normals that agree with their triangle": 0.9685,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.11
+  },
+  "left-depressor-anguli-oris": {
+   "triangles": 604,
+   "points": 304,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 0.43,
+   "smallest triangle, mm2": 0.00126,
+   "share of normals that agree with their triangle": 0.9382,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.07
+  },
+  "left-external-oblique": {
+   "triangles": 5782,
+   "points": 2893,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 170.17,
+   "smallest triangle, mm2": 0.02361,
+   "share of normals that agree with their triangle": 0.9883,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.3
+  },
+  "left-frontal-belly-of-occipitofrontalis": {
+   "triangles": 1036,
+   "points": 520,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 2.98,
+   "smallest triangle, mm2": 0.04638,
+   "share of normals that agree with their triangle": 0.9685,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.09
+  },
+  "left-internal-oblique": {
+   "triangles": 1592,
+   "points": 798,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 74.07,
+   "smallest triangle, mm2": 0.07282,
+   "share of normals that agree with their triangle": 0.9644,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.36
+  },
+  "left-lateral-pterygoid": {
+   "triangles": 480,
+   "points": 242,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 4.01,
+   "smallest triangle, mm2": 0.02558,
+   "share of normals that agree with their triangle": 0.9868,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.19
+  },
+  "left-latissimus-dorsi": {
+   "triangles": 1924,
+   "points": 964,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 226.13,
+   "smallest triangle, mm2": 0.03937,
+   "share of normals that agree with their triangle": 0.969,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.13
+  },
+  "left-levator-labii-superioris": {
+   "triangles": 492,
+   "points": 248,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 0.9,
+   "smallest triangle, mm2": 0.01106,
+   "share of normals that agree with their triangle": 0.956,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.06
+  },
+  "left-masseter": {
+   "triangles": 784,
+   "points": 394,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 18.26,
+   "smallest triangle, mm2": 0.06724,
+   "share of normals that agree with their triangle": 0.9643,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.43
+  },
+  "left-medial-pterygoid": {
+   "triangles": 504,
+   "points": 254,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 4.73,
+   "smallest triangle, mm2": 0.02341,
+   "share of normals that agree with their triangle": 0.9815,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.27
+  },
+  "left-mentalis": {
+   "triangles": 508,
+   "points": 256,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 0.34,
+   "smallest triangle, mm2": 0.01792,
+   "share of normals that agree with their triangle": 0.9606,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.17
+  },
+  "left-occipital-belly-of-occipitofrontalis": {
+   "triangles": 584,
+   "points": 294,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 1.44,
+   "smallest triangle, mm2": 0.09775,
+   "share of normals that agree with their triangle": 0.9874,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.31
+  },
+  "left-orbicularis-oculi": {
+   "triangles": 1366,
+   "points": 683,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 2.97,
+   "smallest triangle, mm2": 0.09781,
+   "share of normals that agree with their triangle": 0.9915,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.04
+  },
+  "left-quadratus-lumborum": {
+   "triangles": 1132,
+   "points": 568,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 31.76,
+   "smallest triangle, mm2": 0.04783,
+   "share of normals that agree with their triangle": 0.9979,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.22
+  },
+  "left-rectus-abdominis": {
+   "triangles": 2938,
+   "points": 1471,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 176.13,
+   "smallest triangle, mm2": 0.05489,
+   "share of normals that agree with their triangle": 0.9864,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.11
+  },
+  "left-temporalis": {
+   "triangles": 1280,
+   "points": 642,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 19.73,
+   "smallest triangle, mm2": 0.02973,
+   "share of normals that agree with their triangle": 0.981,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.11
+  },
+  "left-transversus-abdominis": {
+   "triangles": 1350,
+   "points": 677,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 44.69,
+   "smallest triangle, mm2": 0.04422,
+   "share of normals that agree with their triangle": 0.9622,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.34
+  },
+  "left-zygomaticus-major": {
+   "triangles": 368,
+   "points": 186,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 0.33,
+   "smallest triangle, mm2": 0.0303,
+   "share of normals that agree with their triangle": 0.9683,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.05
+  },
+  "left-zygomaticus-minor": {
+   "triangles": 328,
+   "points": 166,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 0.19,
+   "smallest triangle, mm2": 0.01821,
+   "share of normals that agree with their triangle": 0.9675,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.05
+  },
+  "orbicularis-oris": {
+   "triangles": 1228,
+   "points": 614,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 5.16,
+   "smallest triangle, mm2": 0.0511,
+   "share of normals that agree with their triangle": 0.9715,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.03
+  },
+  "right-buccinator": {
+   "triangles": 508,
+   "points": 256,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 1.29,
+   "smallest triangle, mm2": 0.03422,
+   "share of normals that agree with their triangle": 0.9652,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.12
+  },
+  "right-depressor-anguli-oris": {
+   "triangles": 604,
+   "points": 304,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 0.44,
+   "smallest triangle, mm2": 0.00684,
+   "share of normals that agree with their triangle": 0.9382,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.07
+  },
+  "right-external-oblique": {
+   "triangles": 5760,
+   "points": 2882,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 159.99,
+   "smallest triangle, mm2": 0.02631,
+   "share of normals that agree with their triangle": 0.9841,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.3
+  },
+  "right-frontal-belly-of-occipitofrontalis": {
+   "triangles": 1014,
+   "points": 509,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 3.03,
+   "smallest triangle, mm2": 0.03688,
+   "share of normals that agree with their triangle": 0.9665,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.08
+  },
+  "right-internal-oblique": {
+   "triangles": 1584,
+   "points": 794,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 82.04,
+   "smallest triangle, mm2": 0.04812,
+   "share of normals that agree with their triangle": 0.9699,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.36
+  },
+  "right-lateral-pterygoid": {
+   "triangles": 482,
+   "points": 243,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 3.89,
+   "smallest triangle, mm2": 0.03411,
+   "share of normals that agree with their triangle": 0.9758,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.19
+  },
+  "right-latissimus-dorsi": {
+   "triangles": 1920,
+   "points": 962,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 226.49,
+   "smallest triangle, mm2": 0.0319,
+   "share of normals that agree with their triangle": 0.9727,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.13
+  },
+  "right-levator-labii-superioris": {
+   "triangles": 496,
+   "points": 250,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 0.97,
+   "smallest triangle, mm2": 0.01178,
+   "share of normals that agree with their triangle": 0.9677,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.07
+  },
+  "right-masseter": {
+   "triangles": 780,
+   "points": 392,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 17.88,
+   "smallest triangle, mm2": 0.06425,
+   "share of normals that agree with their triangle": 0.9774,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.46
+  },
+  "right-medial-pterygoid": {
+   "triangles": 508,
+   "points": 256,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 5.25,
+   "smallest triangle, mm2": 0.06128,
+   "share of normals that agree with their triangle": 0.981,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.28
+  },
+  "right-mentalis": {
+   "triangles": 508,
+   "points": 256,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 0.33,
+   "smallest triangle, mm2": 0.01829,
+   "share of normals that agree with their triangle": 0.9606,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.17
+  },
+  "right-occipital-belly-of-occipitofrontalis": {
+   "triangles": 584,
+   "points": 294,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 1.47,
+   "smallest triangle, mm2": 0.09928,
+   "share of normals that agree with their triangle": 0.992,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.32
+  },
+  "right-orbicularis-oculi": {
+   "triangles": 1372,
+   "points": 686,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 2.92,
+   "smallest triangle, mm2": 0.09275,
+   "share of normals that agree with their triangle": 0.9903,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.04
+  },
+  "right-quadratus-lumborum": {
+   "triangles": 1136,
+   "points": 570,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 30.92,
+   "smallest triangle, mm2": 0.0845,
+   "share of normals that agree with their triangle": 0.9971,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.23
+  },
+  "right-rectus-abdominis": {
+   "triangles": 2952,
+   "points": 1478,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 170.76,
+   "smallest triangle, mm2": 0.09542,
+   "share of normals that agree with their triangle": 0.9851,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.12
+  },
+  "right-temporalis": {
+   "triangles": 1280,
+   "points": 642,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 18.55,
+   "smallest triangle, mm2": 0.08269,
+   "share of normals that agree with their triangle": 0.9888,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.1
+  },
+  "right-transversus-abdominis": {
+   "triangles": 1348,
+   "points": 676,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 46.44,
+   "smallest triangle, mm2": 0.0604,
+   "share of normals that agree with their triangle": 0.9607,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.34
+  },
+  "right-zygomaticus-major": {
+   "triangles": 376,
+   "points": 190,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 0.33,
+   "smallest triangle, mm2": 0.01937,
+   "share of normals that agree with their triangle": 0.9663,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.05
+  },
+  "right-zygomaticus-minor": {
+   "triangles": 324,
+   "points": 164,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 0.19,
+   "smallest triangle, mm2": 0.01843,
+   "share of normals that agree with their triangle": 0.9743,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.05
+  },
+  "thoracolumbar-fascia": {
+   "triangles": 1420,
+   "points": 712,
+   "closed": true,
+   "pieces": 1,
+   "volume, cm3": 52.79,
+   "smallest triangle, mm2": 0.00983,
+   "share of normals that agree with their triangle": 0.9864,
+   "pairs of triangles that cross": 0,
+   "tendon share of the surface": 0.99
+  }
+ },
+ "depth in bone": {
+  "epicranial-aponeurosis": {
+   "deepest": 0.34,
+   "bones": {
+    "Right parietal bone": {
+     "deepest": 0.34,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -31,
+      -40,
+      1626
+     ]
+    },
+    "Left parietal bone": {
+     "deepest": 0.33,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      5,
+      -3,
+      1605
+     ]
+    },
+    "Frontal bone": {
+     "deepest": 0.32,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      7,
+      -139,
+      1620
+     ]
+    },
+    "Occipital bone": {
+     "deepest": 0.27,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      24,
+      16,
+      1544
+     ]
+    }
+   }
+  },
+  "left-buccinator": {
+   "deepest": 0.28,
+   "bones": {
+    "Mandible": {
+     "deepest": 0.28,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      36,
+      -138,
+      1457
+     ]
+    },
+    "Left maxilla": {
+     "deepest": 0.26,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      34,
+      -149,
+      1477
+     ]
+    }
+   }
+  },
+  "left-depressor-anguli-oris": {
+   "deepest": 0,
+   "bones": {}
+  },
+  "left-external-oblique": {
+   "deepest": 0.35,
+   "bones": {
+    "Left eighth rib": {
+     "deepest": 0.35,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      131,
+      -117,
+      1103
+     ]
+    },
+    "Left tenth rib": {
+     "deepest": 0.32,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      117,
+      -66,
+      1051
+     ]
+    },
+    "Left hip bone": {
+     "deepest": 0.24,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      108,
+      -59,
+      956
+     ]
+    },
+    "Left twelfth rib": {
+     "deepest": 0.23,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      81,
+      -49,
+      1018
+     ]
+    },
+    "Left eleventh rib": {
+     "deepest": 0.22,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      102,
+      -65,
+      1022
+     ]
+    },
+    "Left ninth rib": {
+     "deepest": 0.22,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      123,
+      -71,
+      1084
+     ]
+    },
+    "Left sixth rib": {
+     "deepest": 0.21,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      131,
+      -117,
+      1168
+     ]
+    },
+    "Left seventh rib": {
+     "deepest": 0.18,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      133,
+      -95,
+      1148
+     ]
+    },
+    "Left fifth rib": {
+     "deepest": 0.12,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      124,
+      -123,
+      1205
+     ]
+    }
+   }
+  },
+  "left-frontal-belly-of-occipitofrontalis": {
+   "deepest": 0.32,
+   "bones": {
+    "Frontal bone": {
+     "deepest": 0.32,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      48,
+      -157,
+      1535
+     ]
+    },
+    "Left maxilla": {
+     "deepest": 0.25,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      5,
+      -173,
+      1529
+     ]
+    },
+    "Left zygomatic bone": {
+     "deepest": 0.08,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      50,
+      -155,
+      1534
+     ]
+    }
+   }
+  },
+  "left-internal-oblique": {
+   "deepest": 0.36,
+   "bones": {
+    "Left eleventh rib": {
+     "deepest": 0.36,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      107,
+      -93,
+      1010
+     ]
+    },
+    "Left hip bone": {
+     "deepest": 0.32,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      110,
+      -63,
+      957
+     ]
+    },
+    "Left eighth rib": {
+     "deepest": 0.3,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      113,
+      -156,
+      1075
+     ]
+    },
+    "Left tenth rib": {
+     "deepest": 0.3,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      114,
+      -112,
+      1024
+     ]
+    },
+    "Left twelfth rib": {
+     "deepest": 0.24,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      80,
+      -52,
+      1015
+     ]
+    },
+    "Left seventh costal cartilage": {
+     "deepest": 0.06,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      91,
+      -188,
+      1103
+     ]
+    }
+   }
+  },
+  "left-lateral-pterygoid": {
+   "deepest": 0.21,
+   "bones": {
+    "Sphenoid bone": {
+     "deepest": 0.21,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      26,
+      -121,
+      1482
+     ]
+    },
+    "Mandible": {
+     "deepest": 0.08,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      45,
+      -108,
+      1491
+     ]
+    }
+   }
+  },
+  "left-latissimus-dorsi": {
+   "deepest": 0.34,
+   "bones": {
+    "Left humerus": {
+     "deepest": 0.34,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      167,
+      -89,
+      1293
+     ]
+    },
+    "Eleventh thoracic vertebra": {
+     "deepest": 0.22,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      1,
+      -15,
+      1078
+     ]
+    },
+    "Tenth thoracic vertebra": {
+     "deepest": 0.2,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      3,
+      -8,
+      1105
+     ]
+    }
+   }
+  },
+  "left-levator-labii-superioris": {
+   "deepest": 0.05,
+   "bones": {
+    "Left maxilla": {
+     "deepest": 0.05,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      28,
+      -162,
+      1496
+     ]
+    }
+   }
+  },
+  "left-masseter": {
+   "deepest": 0.41,
+   "bones": {
+    "Left zygomatic bone": {
+     "deepest": 0.41,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      48,
+      -146,
+      1482
+     ]
+    },
+    "Mandible": {
+     "deepest": 0.33,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      45,
+      -106,
+      1471
+     ]
+    },
+    "Left temporal bone": {
+     "deepest": 0.25,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      61,
+      -111,
+      1503
+     ]
+    }
+   }
+  },
+  "left-medial-pterygoid": {
+   "deepest": 0.79,
+   "bones": {
+    "Left maxilla": {
+     "deepest": 0.79,
+     "share of the surface, %": 0.2,
+     "where (x, y, z)": [
+      22,
+      -130,
+      1479
+     ]
+    },
+    "Left palatine bone": {
+     "deepest": 0.79,
+     "share of the surface, %": 0.3,
+     "where (x, y, z)": [
+      22,
+      -130,
+      1479
+     ]
+    },
+    "Sphenoid bone": {
+     "deepest": 0.75,
+     "share of the surface, %": 0.2,
+     "where (x, y, z)": [
+      24,
+      -112,
+      1499
+     ]
+    },
+    "Mandible": {
+     "deepest": 0.28,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      36,
+      -106,
+      1454
+     ]
+    }
+   }
+  },
+  "left-mentalis": {
+   "deepest": 0,
+   "bones": {}
+  },
+  "left-occipital-belly-of-occipitofrontalis": {
+   "deepest": 0.15,
+   "bones": {
+    "Left parietal bone": {
+     "deepest": 0.15,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      63,
+      -37,
+      1519
+     ]
+    },
+    "Left temporal bone": {
+     "deepest": 0.15,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      59,
+      -37,
+      1507
+     ]
+    },
+    "Occipital bone": {
+     "deepest": 0.09,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      56,
+      -35,
+      1505
+     ]
+    }
+   }
+  },
+  "left-orbicularis-oculi": {
+   "deepest": 0,
+   "bones": {}
+  },
+  "left-quadratus-lumborum": {
+   "deepest": 0.35,
+   "bones": {
+    "Left twelfth rib": {
+     "deepest": 0.35,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      54,
+      -32,
+      1050
+     ]
+    },
+    "Left hip bone": {
+     "deepest": 0.3,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      67,
+      -46,
+      946
+     ]
+    },
+    "Fifth lumbar vertebra": {
+     "deepest": 0.23,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      49,
+      -56,
+      946
+     ]
+    }
+   }
+  },
+  "left-rectus-abdominis": {
+   "deepest": 0.34,
+   "bones": {
+    "Left sixth costal cartilage": {
+     "deepest": 0.34,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      47,
+      -212,
+      1156
+     ]
+    },
+    "Left seventh costal cartilage": {
+     "deepest": 0.33,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      68,
+      -206,
+      1115
+     ]
+    },
+    "Left fifth costal cartilage": {
+     "deepest": 0.23,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      66,
+      -205,
+      1175
+     ]
+    }
+   }
+  },
+  "left-temporalis": {
+   "deepest": 0.39,
+   "bones": {
+    "Mandible": {
+     "deepest": 0.39,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      43,
+      -135,
+      1494
+     ]
+    },
+    "Left parietal bone": {
+     "deepest": 0.32,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      62,
+      -116,
+      1549
+     ]
+    },
+    "Left temporal bone": {
+     "deepest": 0.31,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      53,
+      -124,
+      1529
+     ]
+    }
+   }
+  },
+  "left-transversus-abdominis": {
+   "deepest": 0.26,
+   "bones": {
+    "Left eleventh rib": {
+     "deepest": 0.26,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      101,
+      -91,
+      1011
+     ]
+    },
+    "Left hip bone": {
+     "deepest": 0.24,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      75,
+      -49,
+      952
+     ]
+    }
+   }
+  },
+  "left-zygomaticus-major": {
+   "deepest": 0.06,
+   "bones": {
+    "Left zygomatic bone": {
+     "deepest": 0.06,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      51,
+      -147,
+      1491
+     ]
+    }
+   }
+  },
+  "left-zygomaticus-minor": {
+   "deepest": 0,
+   "bones": {}
+  },
+  "orbicularis-oris": {
+   "deepest": 0.25,
+   "bones": {
+    "Left major alar cartilage": {
+     "deepest": 0.25,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      2,
+      -190,
+      1477
+     ]
+    },
+    "Right major alar cartilage": {
+     "deepest": 0.25,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -2,
+      -190,
+      1477
+     ]
+    }
+   }
+  },
+  "right-buccinator": {
+   "deepest": 0.26,
+   "bones": {
+    "Mandible": {
+     "deepest": 0.26,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -34,
+      -130,
+      1462
+     ]
+    },
+    "Right maxilla": {
+     "deepest": 0.21,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -35,
+      -151,
+      1477
+     ]
+    }
+   }
+  },
+  "right-depressor-anguli-oris": {
+   "deepest": 0.08,
+   "bones": {
+    "Mandible": {
+     "deepest": 0.08,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -21,
+      -159,
+      1431
+     ]
+    }
+   }
+  },
+  "right-external-oblique": {
+   "deepest": 0.34,
+   "bones": {
+    "Right tenth rib": {
+     "deepest": 0.34,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -112,
+      -54,
+      1061
+     ]
+    },
+    "Right eleventh rib": {
+     "deepest": 0.33,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -103,
+      -66,
+      1021
+     ]
+    },
+    "Right eighth rib": {
+     "deepest": 0.32,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -132,
+      -119,
+      1103
+     ]
+    },
+    "Right hip bone": {
+     "deepest": 0.28,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -108,
+      -60,
+      956
+     ]
+    },
+    "Right ninth rib": {
+     "deepest": 0.28,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -119,
+      -57,
+      1099
+     ]
+    },
+    "Right seventh rib": {
+     "deepest": 0.26,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -136,
+      -114,
+      1140
+     ]
+    },
+    "Right sixth rib": {
+     "deepest": 0.26,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -132,
+      -120,
+      1167
+     ]
+    },
+    "Right twelfth rib": {
+     "deepest": 0.25,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -83,
+      -52,
+      1016
+     ]
+    }
+   }
+  },
+  "right-frontal-belly-of-occipitofrontalis": {
+   "deepest": 0.31,
+   "bones": {
+    "Frontal bone": {
+     "deepest": 0.31,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -25,
+      -169,
+      1542
+     ]
+    },
+    "Right zygomatic bone": {
+     "deepest": 0.06,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -51,
+      -155,
+      1534
+     ]
+    },
+    "Right nasal bone": {
+     "deepest": 0.05,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -5,
+      -174,
+      1529
+     ]
+    }
+   }
+  },
+  "right-internal-oblique": {
+   "deepest": 0.35,
+   "bones": {
+    "Right tenth rib": {
+     "deepest": 0.35,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -114,
+      -112,
+      1023
+     ]
+    },
+    "Right hip bone": {
+     "deepest": 0.33,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -89,
+      -50,
+      956
+     ]
+    },
+    "Right eighth rib": {
+     "deepest": 0.3,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -114,
+      -156,
+      1075
+     ]
+    },
+    "Right eleventh rib": {
+     "deepest": 0.29,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -108,
+      -93,
+      1010
+     ]
+    },
+    "Right twelfth rib": {
+     "deepest": 0.27,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -82,
+      -53,
+      1013
+     ]
+    }
+   }
+  },
+  "right-lateral-pterygoid": {
+   "deepest": 0.39,
+   "bones": {
+    "Sphenoid bone": {
+     "deepest": 0.39,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -27,
+      -122,
+      1483
+     ]
+    },
+    "Mandible": {
+     "deepest": 0.08,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -47,
+      -104,
+      1494
+     ]
+    }
+   }
+  },
+  "right-latissimus-dorsi": {
+   "deepest": 0.3,
+   "bones": {
+    "Right humerus": {
+     "deepest": 0.3,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -167,
+      -88,
+      1290
+     ]
+    },
+    "Eleventh thoracic vertebra": {
+     "deepest": 0.22,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -2,
+      -14,
+      1078
+     ]
+    },
+    "Tenth thoracic vertebra": {
+     "deepest": 0.21,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -4,
+      -8,
+      1105
+     ]
+    }
+   }
+  },
+  "right-levator-labii-superioris": {
+   "deepest": 0.06,
+   "bones": {
+    "Right maxilla": {
+     "deepest": 0.06,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -29,
+      -163,
+      1497
+     ]
+    }
+   }
+  },
+  "right-masseter": {
+   "deepest": 0.39,
+   "bones": {
+    "Right maxilla": {
+     "deepest": 0.39,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -47,
+      -148,
+      1481
+     ]
+    },
+    "Mandible": {
+     "deepest": 0.36,
+     "share of the surface, %": 0.1,
+     "where (x, y, z)": [
+      -45,
+      -116,
+      1467
+     ]
+    },
+    "Right temporal bone": {
+     "deepest": 0.33,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -62,
+      -110,
+      1503
+     ]
+    },
+    "Right zygomatic bone": {
+     "deepest": 0.31,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -48,
+      -146,
+      1481
+     ]
+    }
+   }
+  },
+  "right-medial-pterygoid": {
+   "deepest": 0.44,
+   "bones": {
+    "Right palatine bone": {
+     "deepest": 0.44,
+     "share of the surface, %": 0.2,
+     "where (x, y, z)": [
+      -25,
+      -129,
+      1479
+     ]
+    },
+    "Sphenoid bone": {
+     "deepest": 0.26,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -30,
+      -111,
+      1491
+     ]
+    },
+    "Mandible": {
+     "deepest": 0.22,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -38,
+      -100,
+      1469
+     ]
+    }
+   }
+  },
+  "right-mentalis": {
+   "deepest": 0,
+   "bones": {}
+  },
+  "right-occipital-belly-of-occipitofrontalis": {
+   "deepest": 0.26,
+   "bones": {
+    "Right temporal bone": {
+     "deepest": 0.26,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -61,
+      -39,
+      1506
+     ]
+    },
+    "Right parietal bone": {
+     "deepest": 0.15,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -62,
+      -32,
+      1520
+     ]
+    },
+    "Occipital bone": {
+     "deepest": 0.09,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -57,
+      -35,
+      1504
+     ]
+    }
+   }
+  },
+  "right-orbicularis-oculi": {
+   "deepest": 0,
+   "bones": {}
+  },
+  "right-quadratus-lumborum": {
+   "deepest": 0.34,
+   "bones": {
+    "Right hip bone": {
+     "deepest": 0.34,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -73,
+      -49,
+      949
+     ]
+    },
+    "Fifth lumbar vertebra": {
+     "deepest": 0.3,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -50,
+      -56,
+      946
+     ]
+    },
+    "Right twelfth rib": {
+     "deepest": 0.27,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -39,
+      -42,
+      1063
+     ]
+    }
+   }
+  },
+  "right-rectus-abdominis": {
+   "deepest": 0.44,
+   "bones": {
+    "Right seventh costal cartilage": {
+     "deepest": 0.44,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -23,
+      -212,
+      1152
+     ]
+    },
+    "Right fifth costal cartilage": {
+     "deepest": 0.34,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -66,
+      -205,
+      1175
+     ]
+    },
+    "Right sixth costal cartilage": {
+     "deepest": 0.34,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -48,
+      -212,
+      1156
+     ]
+    }
+   }
+  },
+  "right-temporalis": {
+   "deepest": 0.46,
+   "bones": {
+    "Mandible": {
+     "deepest": 0.46,
+     "share of the surface, %": 0.1,
+     "where (x, y, z)": [
+      -43,
+      -138,
+      1486
+     ]
+    },
+    "Right parietal bone": {
+     "deepest": 0.32,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -72,
+      -91,
+      1557
+     ]
+    },
+    "Right temporal bone": {
+     "deepest": 0.27,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -54,
+      -125,
+      1528
+     ]
+    },
+    "Frontal bone": {
+     "deepest": 0.13,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -60,
+      -135,
+      1560
+     ]
+    }
+   }
+  },
+  "right-transversus-abdominis": {
+   "deepest": 0.28,
+   "bones": {
+    "Right eleventh rib": {
+     "deepest": 0.28,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -103,
+      -92,
+      1011
+     ]
+    },
+    "Right hip bone": {
+     "deepest": 0.23,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -75,
+      -48,
+      952
+     ]
+    }
+   }
+  },
+  "right-zygomaticus-major": {
+   "deepest": 0.07,
+   "bones": {
+    "Right zygomatic bone": {
+     "deepest": 0.07,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -50,
+      -151,
+      1491
+     ]
+    }
+   }
+  },
+  "right-zygomaticus-minor": {
+   "deepest": 0.06,
+   "bones": {
+    "Right zygomatic bone": {
+     "deepest": 0.06,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -43,
+      -158,
+      1494
+     ]
+    }
+   }
+  },
+  "thoracolumbar-fascia": {
+   "deepest": 0.34,
+   "bones": {
+    "Fourth lumbar vertebra": {
+     "deepest": 0.34,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      1,
+      -27,
+      953
+     ]
+    },
+    "Right hip bone": {
+     "deepest": 0.34,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -41,
+      -2,
+      908
+     ]
+    },
+    "First lumbar vertebra": {
+     "deepest": 0.32,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      0,
+      -31,
+      1019
+     ]
+    },
+    "Left hip bone": {
+     "deepest": 0.3,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      43,
+      -2,
+      909
+     ]
+    },
+    "Fifth lumbar vertebra": {
+     "deepest": 0.27,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -1,
+      -21,
+      935
+     ]
+    },
+    "Sacrum": {
+     "deepest": 0.23,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      -13,
+      7,
+      843
+     ]
+    },
+    "Third lumbar vertebra": {
+     "deepest": 0.23,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      0,
+      -31,
+      981
+     ]
+    },
+    "Twelfth thoracic vertebra": {
+     "deepest": 0.22,
+     "share of the surface, %": 0.0,
+     "where (x, y, z)": [
+      0,
+      -23,
+      1056
+     ]
+    }
+   }
+  }
+ },
+ "overlap with muscles": {
+  "epicranial-aponeurosis": {},
+  "left-buccinator": {},
+  "left-depressor-anguli-oris": {
+   "Left platysma": {
+    "deepest": 1.0,
+    "share of the surface, %": 2.1,
+    "where (x, y, z)": [
+     27,
+     -154,
+     1436
+    ]
+   }
+  },
+  "left-external-oblique": {
+   "Abdominal part of left pectoralis major": {
+    "deepest": 3.98,
+    "share of the surface, %": 0.9,
+    "where (x, y, z)": [
+     120,
+     -170,
+     1192
+    ]
+   },
+   "Left serratus anterior": {
+    "deepest": 2.93,
+    "share of the surface, %": 1.5,
+    "where (x, y, z)": [
+     123,
+     -142,
+     1204
+    ]
+   },
+   "Sternocostal part of left pectoralis major": {
+    "deepest": 2.09,
+    "share of the surface, %": 0.4,
+    "where (x, y, z)": [
+     112,
+     -170,
+     1197
+    ]
+   },
+   "External intercostal muscle": {
+    "deepest": 1.37,
+    "share of the surface, %": 1.1,
+    "where (x, y, z)": [
+     113,
+     -62,
+     1049
+    ]
+   },
+   "Internal intercostal muscle": {
+    "deepest": 0.52,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     131,
+     -116,
+     1166
+    ]
+   }
+  },
+  "left-frontal-belly-of-occipitofrontalis": {},
+  "left-internal-oblique": {
+   "Internal intercostal muscle": {
+    "deepest": 1.98,
+    "share of the surface, %": 2.2,
+    "where (x, y, z)": [
+     84,
+     -194,
+     1101
+    ]
+   },
+   "Diaphragm": {
+    "deepest": 1.51,
+    "share of the surface, %": 0.8,
+    "where (x, y, z)": [
+     116,
+     -124,
+     1040
+    ]
+   }
+  },
+  "left-lateral-pterygoid": {},
+  "left-latissimus-dorsi": {
+   "Abdominal part of left pectoralis major": {
+    "deepest": 2.84,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     174,
+     -85,
+     1266
+    ]
+   },
+   "Left teres major": {
+    "deepest": 2.29,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     133,
+     -24,
+     1215
+    ]
+   },
+   "Left coracobrachialis": {
+    "deepest": 1.97,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     164,
+     -77,
+     1251
+    ]
+   },
+   "Left serratus posterior inferior": {
+    "deepest": 0.54,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     43,
+     -10,
+     1013
+    ]
+   },
+   "Short head of left biceps brachii": {
+    "deepest": 0.52,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     166,
+     -85,
+     1283
+    ]
+   },
+   "Sternocostal part of left pectoralis major": {
+    "deepest": 0.45,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     174,
+     -87,
+     1275
+    ]
+   }
+  },
+  "left-levator-labii-superioris": {},
+  "left-masseter": {
+   "Left platysma": {
+    "deepest": 1.82,
+    "share of the surface, %": 8.8,
+    "where (x, y, z)": [
+     44,
+     -112,
+     1451
+    ]
+   }
+  },
+  "left-medial-pterygoid": {
+   "Left superior pharyngeal constrictor": {
+    "deepest": 1.53,
+    "share of the surface, %": 3.0,
+    "where (x, y, z)": [
+     28,
+     -119,
+     1468
+    ]
+   }
+  },
+  "left-mentalis": {},
+  "left-occipital-belly-of-occipitofrontalis": {},
+  "left-orbicularis-oculi": {
+   "Left levator palpebrae superioris": {
+    "deepest": 0.33,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     19,
+     -165,
+     1523
+    ]
+   }
+  },
+  "left-quadratus-lumborum": {
+   "Left psoas major": {
+    "deepest": 1.31,
+    "share of the surface, %": 1.0,
+    "where (x, y, z)": [
+     40,
+     -61,
+     1022
+    ]
+   }
+  },
+  "left-rectus-abdominis": {
+   "Sternocostal part of left pectoralis major": {
+    "deepest": 6.01,
+    "share of the surface, %": 2.3,
+    "where (x, y, z)": [
+     74,
+     -203,
+     1159
+    ]
+   },
+   "Abdominal part of left pectoralis major": {
+    "deepest": 2.55,
+    "share of the surface, %": 1.3,
+    "where (x, y, z)": [
+     56,
+     -210,
+     1126
+    ]
+   }
+  },
+  "left-temporalis": {},
+  "left-transversus-abdominis": {
+   "Internal intercostal muscle": {
+    "deepest": 1.82,
+    "share of the surface, %": 1.8,
+    "where (x, y, z)": [
+     74,
+     -197,
+     1094
+    ]
+   },
+   "Diaphragm": {
+    "deepest": 1.52,
+    "share of the surface, %": 2.2,
+    "where (x, y, z)": [
+     114,
+     -133,
+     1043
+    ]
+   },
+   "Left iliacus": {
+    "deepest": 0.41,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     119,
+     -83,
+     948
+    ]
+   }
+  },
+  "left-zygomaticus-major": {},
+  "left-zygomaticus-minor": {},
+  "orbicularis-oris": {},
+  "right-buccinator": {},
+  "right-depressor-anguli-oris": {
+   "Right platysma": {
+    "deepest": 1.01,
+    "share of the surface, %": 1.9,
+    "where (x, y, z)": [
+     -27,
+     -155,
+     1434
+    ]
+   }
+  },
+  "right-external-oblique": {
+   "Abdominal part of right pectoralis major": {
+    "deepest": 4.16,
+    "share of the surface, %": 1.0,
+    "where (x, y, z)": [
+     -121,
+     -169,
+     1192
+    ]
+   },
+   "Right serratus anterior": {
+    "deepest": 2.98,
+    "share of the surface, %": 1.7,
+    "where (x, y, z)": [
+     -133,
+     -110,
+     1110
+    ]
+   },
+   "Sternocostal part of right pectoralis major": {
+    "deepest": 2.31,
+    "share of the surface, %": 0.5,
+    "where (x, y, z)": [
+     -112,
+     -171,
+     1196
+    ]
+   }
+  },
+  "right-frontal-belly-of-occipitofrontalis": {},
+  "right-internal-oblique": {},
+  "right-lateral-pterygoid": {},
+  "right-latissimus-dorsi": {
+   "Abdominal part of right pectoralis major": {
+    "deepest": 2.73,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     -173,
+     -85,
+     1270
+    ]
+   },
+   "Right teres major": {
+    "deepest": 2.3,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     -133,
+     -24,
+     1215
+    ]
+   },
+   "Right coracobrachialis": {
+    "deepest": 2.05,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     -163,
+     -77,
+     1252
+    ]
+   },
+   "Right serratus posterior inferior": {
+    "deepest": 0.66,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -41,
+     -10,
+     1016
+    ]
+   },
+   "Short head of right biceps brachii": {
+    "deepest": 0.47,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -167,
+     -85,
+     1279
+    ]
+   },
+   "Sternocostal part of right pectoralis major": {
+    "deepest": 0.37,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -174,
+     -87,
+     1273
+    ]
+   }
+  },
+  "right-levator-labii-superioris": {},
+  "right-masseter": {
+   "Right platysma": {
+    "deepest": 1.86,
+    "share of the surface, %": 8.9,
+    "where (x, y, z)": [
+     -45,
+     -112,
+     1451
+    ]
+   }
+  },
+  "right-medial-pterygoid": {
+   "Right superior pharyngeal constrictor": {
+    "deepest": 1.38,
+    "share of the surface, %": 2.1,
+    "where (x, y, z)": [
+     -29,
+     -118,
+     1467
+    ]
+   },
+   "Right levator veli palatini": {
+    "deepest": 0.57,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -24,
+     -106,
+     1492
+    ]
+   }
+  },
+  "right-mentalis": {},
+  "right-occipital-belly-of-occipitofrontalis": {},
+  "right-orbicularis-oculi": {},
+  "right-quadratus-lumborum": {
+   "Right psoas major": {
+    "deepest": 0.65,
+    "share of the surface, %": 0.2,
+    "where (x, y, z)": [
+     -41,
+     -67,
+     995
+    ]
+   }
+  },
+  "right-rectus-abdominis": {
+   "Sternocostal part of right pectoralis major": {
+    "deepest": 5.82,
+    "share of the surface, %": 2.5,
+    "where (x, y, z)": [
+     -73,
+     -203,
+     1159
+    ]
+   },
+   "Abdominal part of right pectoralis major": {
+    "deepest": 2.76,
+    "share of the surface, %": 1.3,
+    "where (x, y, z)": [
+     -61,
+     -210,
+     1125
+    ]
+   }
+  },
+  "right-temporalis": {},
+  "right-transversus-abdominis": {
+   "Diaphragm": {
+    "deepest": 1.5,
+    "share of the surface, %": 1.9,
+    "where (x, y, z)": [
+     -86,
+     -63,
+     1019
+    ]
+   },
+   "Right iliacus": {
+    "deepest": 0.52,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -119,
+     -82,
+     948
+    ]
+   }
+  },
+  "right-zygomaticus-major": {},
+  "right-zygomaticus-minor": {},
+  "thoracolumbar-fascia": {
+   "Left serratus posterior inferior": {
+    "deepest": 2.27,
+    "share of the surface, %": 1.6,
+    "where (x, y, z)": [
+     6,
+     -24,
+     1033
+    ]
+   },
+   "Right serratus posterior inferior": {
+    "deepest": 1.75,
+    "share of the surface, %": 2.1,
+    "where (x, y, z)": [
+     -5,
+     -26,
+     1027
+    ]
+   },
+   "Left iliocostalis lumborum": {
+    "deepest": 1.4,
+    "share of the surface, %": 0.9,
+    "where (x, y, z)": [
+     22,
+     -17,
+     926
+    ]
+   },
+   "Right gluteus maximus": {
+    "deepest": 1.28,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -65,
+     -22,
+     929
+    ]
+   },
+   "Left gluteus maximus": {
+    "deepest": 1.2,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     65,
+     -23,
+     930
+    ]
+   },
+   "Right iliocostalis lumborum": {
+    "deepest": 0.91,
+    "share of the surface, %": 0.8,
+    "where (x, y, z)": [
+     -59,
+     -21,
+     996
+    ]
+   },
+   "Right gluteus medius": {
+    "deepest": 0.85,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -71,
+     -32,
+     934
+    ]
+   },
+   "Left gluteus medius": {
+    "deepest": 0.76,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     71,
+     -32,
+     934
+    ]
+   }
+  }
+ },
+ "overlap between our own parts": {
+  "epicranial-aponeurosis": {},
+  "left-buccinator": {},
+  "left-depressor-anguli-oris": {
+   "orbicularis-oris": {
+    "deepest": 0.42,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     21,
+     -172,
+     1441
+    ]
+   }
+  },
+  "left-external-oblique": {
+   "left-internal-oblique": {
+    "deepest": 0.87,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     115,
+     -81,
+     963
+    ]
+   }
+  },
+  "left-frontal-belly-of-occipitofrontalis": {},
+  "left-internal-oblique": {
+   "left-transversus-abdominis": {
+    "deepest": 1.28,
+    "share of the surface, %": 0.4,
+    "where (x, y, z)": [
+     121,
+     -131,
+     923
+    ]
+   },
+   "left-external-oblique": {
+    "deepest": 0.88,
+    "share of the surface, %": 0.5,
+    "where (x, y, z)": [
+     116,
+     -81,
+     964
+    ]
+   },
+   "left-rectus-abdominis": {
+    "deepest": 0.56,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     64,
+     -176,
+     961
+    ]
+   },
+   "thoracolumbar-fascia": {
+    "deepest": 0.33,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     71,
+     -33,
+     972
+    ]
+   }
+  },
+  "left-lateral-pterygoid": {},
+  "left-latissimus-dorsi": {
+   "thoracolumbar-fascia": {
+    "deepest": 1.92,
+    "share of the surface, %": 1.7,
+    "where (x, y, z)": [
+     8,
+     -15,
+     1060
+    ]
+   }
+  },
+  "left-levator-labii-superioris": {},
+  "left-masseter": {},
+  "left-medial-pterygoid": {},
+  "left-mentalis": {},
+  "left-occipital-belly-of-occipitofrontalis": {},
+  "left-orbicularis-oculi": {},
+  "left-quadratus-lumborum": {},
+  "left-rectus-abdominis": {},
+  "left-temporalis": {},
+  "left-transversus-abdominis": {
+   "left-internal-oblique": {
+    "deepest": 1.29,
+    "share of the surface, %": 0.7,
+    "where (x, y, z)": [
+     122,
+     -131,
+     924
+    ]
+   }
+  },
+  "left-zygomaticus-major": {},
+  "left-zygomaticus-minor": {},
+  "orbicularis-oris": {
+   "right-levator-labii-superioris": {
+    "deepest": 0.65,
+    "share of the surface, %": 0.6,
+    "where (x, y, z)": [
+     -17,
+     -182,
+     1477
+    ]
+   },
+   "left-levator-labii-superioris": {
+    "deepest": 0.64,
+    "share of the surface, %": 0.6,
+    "where (x, y, z)": [
+     16,
+     -181,
+     1477
+    ]
+   },
+   "left-zygomaticus-major": {
+    "deepest": 0.46,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     36,
+     -168,
+     1459
+    ]
+   },
+   "right-zygomaticus-major": {
+    "deepest": 0.44,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -36,
+     -169,
+     1459
+    ]
+   },
+   "left-depressor-anguli-oris": {
+    "deepest": 0.37,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     25,
+     -169,
+     1440
+    ]
+   },
+   "right-depressor-anguli-oris": {
+    "deepest": 0.36,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -25,
+     -170,
+     1440
+    ]
+   }
+  },
+  "right-buccinator": {},
+  "right-depressor-anguli-oris": {
+   "orbicularis-oris": {
+    "deepest": 0.49,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     -21,
+     -172,
+     1441
+    ]
+   }
+  },
+  "right-external-oblique": {
+   "right-internal-oblique": {
+    "deepest": 0.75,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -103,
+     -65,
+     965
+    ]
+   }
+  },
+  "right-frontal-belly-of-occipitofrontalis": {},
+  "right-internal-oblique": {
+   "right-transversus-abdominis": {
+    "deepest": 1.17,
+    "share of the surface, %": 0.2,
+    "where (x, y, z)": [
+     -91,
+     -69,
+     971
+    ]
+   },
+   "right-external-oblique": {
+    "deepest": 0.77,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     -104,
+     -65,
+     966
+    ]
+   },
+   "thoracolumbar-fascia": {
+    "deepest": 0.71,
+    "share of the surface, %": 0.6,
+    "where (x, y, z)": [
+     -71,
+     -32,
+     986
+    ]
+   },
+   "right-rectus-abdominis": {
+    "deepest": 0.56,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -67,
+     -176,
+     964
+    ]
+   }
+  },
+  "right-lateral-pterygoid": {},
+  "right-latissimus-dorsi": {
+   "thoracolumbar-fascia": {
+    "deepest": 1.52,
+    "share of the surface, %": 1.9,
+    "where (x, y, z)": [
+     -4,
+     -15,
+     1069
+    ]
+   }
+  },
+  "right-levator-labii-superioris": {},
+  "right-masseter": {},
+  "right-medial-pterygoid": {},
+  "right-mentalis": {},
+  "right-occipital-belly-of-occipitofrontalis": {},
+  "right-orbicularis-oculi": {},
+  "right-quadratus-lumborum": {},
+  "right-rectus-abdominis": {
+   "right-internal-oblique": {
+    "deepest": 0.36,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -60,
+     -168,
+     869
+    ]
+   }
+  },
+  "right-temporalis": {},
+  "right-transversus-abdominis": {
+   "right-internal-oblique": {
+    "deepest": 1.13,
+    "share of the surface, %": 0.2,
+    "where (x, y, z)": [
+     -91,
+     -68,
+     972
+    ]
+   }
+  },
+  "right-zygomaticus-major": {},
+  "right-zygomaticus-minor": {},
+  "thoracolumbar-fascia": {
+   "right-internal-oblique": {
+    "deepest": 0.71,
+    "share of the surface, %": 0.2,
+    "where (x, y, z)": [
+     -71,
+     -33,
+     981
+    ]
+   },
+   "left-latissimus-dorsi": {
+    "deepest": 0.53,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     53,
+     -5,
+     1029
+    ]
+   },
+   "right-latissimus-dorsi": {
+    "deepest": 0.53,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -45,
+     -6,
+     1022
+    ]
+   }
+  }
+ },
+ "overlap with vessels, nerves and organs": {
+  "epicranial-aponeurosis": {},
+  "left-buccinator": {
+   "Gingiva of lower jaw": {
+    "deepest": 1.49,
+    "share of the surface, %": 3.4,
+    "where (x, y, z)": [
+     34,
+     -132,
+     1460
+    ]
+   },
+   "Gingiva of upper jaw": {
+    "deepest": 0.44,
+    "share of the surface, %": 0.2,
+    "where (x, y, z)": [
+     34,
+     -149,
+     1477
+    ]
+   }
+  },
+  "left-depressor-anguli-oris": {},
+  "left-external-oblique": {
+   "Left external iliac vein": {
+    "deepest": 4.12,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     38,
+     -140,
+     812
+    ]
+   },
+   "Left external iliac artery": {
+    "deepest": 3.69,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     49,
+     -146,
+     818
+    ]
+   },
+   "Left superficial epigastric vein": {
+    "deepest": 2.49,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     39,
+     -138,
+     809
+    ]
+   },
+   "Left deep femoral vein": {
+    "deepest": 1.7,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     36,
+     -137,
+     807
+    ]
+   },
+   "Left deferent duct": {
+    "deepest": 1.61,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     56,
+     -151,
+     826
+    ]
+   },
+   "Left superior epigastric vein": {
+    "deepest": 1.37,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     38,
+     -141,
+     811
+    ]
+   },
+   "Left lateral thoracic vein": {
+    "deepest": 0.73,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     131,
+     -142,
+     1192
+    ]
+   },
+   "Left lateral thoracic artery": {
+    "deepest": 0.53,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     127,
+     -143,
+     1191
+    ]
+   },
+   "Left superficial epigastric artery": {
+    "deepest": 0.47,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     49,
+     -167,
+     839
+    ]
+   }
+  },
+  "left-frontal-belly-of-occipitofrontalis": {
+   "Left supratrochlear nerve": {
+    "deepest": 0.36,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     14,
+     -170,
+     1536
+    ]
+   },
+   "Trochlea of left superior oblique": {
+    "deepest": 0.31,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     14,
+     -164,
+     1535
+    ]
+   },
+   "Left nasociliary nerve": {
+    "deepest": 0.31,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     8,
+     -171,
+     1530
+    ]
+   },
+   "Left supra-orbital nerve": {
+    "deepest": 0.31,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     26,
+     -167,
+     1542
+    ]
+   }
+  },
+  "left-internal-oblique": {
+   "Distal part of ileum": {
+    "deepest": 3.2,
+    "share of the surface, %": 0.4,
+    "where (x, y, z)": [
+     34,
+     -145,
+     821
+    ]
+   },
+   "Left external iliac vein": {
+    "deepest": 2.65,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     36,
+     -140,
+     812
+    ]
+   },
+   "Middle part of jejunum": {
+    "deepest": 0.82,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     105,
+     -145,
+     958
+    ]
+   },
+   "Posterior intercostal arteries": {
+    "deepest": 0.58,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     113,
+     -155,
+     1075
+    ]
+   },
+   "Left testicular vein": {
+    "deepest": 0.54,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     37,
+     -146,
+     821
+    ]
+   },
+   "Left testicular artery": {
+    "deepest": 0.44,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     35,
+     -146,
+     822
+    ]
+   },
+   "Left musculophrenic artery": {
+    "deepest": 0.4,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     108,
+     -144,
+     1015
+    ]
+   },
+   "Lumbar artery": {
+    "deepest": 0.33,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     72,
+     -53,
+     997
+    ]
+   }
+  },
+  "left-lateral-pterygoid": {},
+  "left-latissimus-dorsi": {
+   "Ascending part of right trapezius": {
+    "deepest": 1.55,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     1,
+     -11,
+     1087
+    ]
+   },
+   "Ascending part of left trapezius": {
+    "deepest": 0.92,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     1,
+     -2,
+     1156
+    ]
+   }
+  },
+  "left-levator-labii-superioris": {},
+  "left-masseter": {},
+  "left-medial-pterygoid": {
+   "Left internal carotid artery": {
+    "deepest": 1.14,
+    "share of the surface, %": 0.4,
+    "where (x, y, z)": [
+     30,
+     -106,
+     1467
+    ]
+   },
+   "Gingiva of lower jaw": {
+    "deepest": 0.69,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     29,
+     -122,
+     1461
+    ]
+   },
+   "Left pterygomandibular raphe": {
+    "deepest": 0.61,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     27,
+     -121,
+     1481
+    ]
+   },
+   "Gingiva of upper jaw": {
+    "deepest": 0.6,
+    "share of the surface, %": 0.5,
+    "where (x, y, z)": [
+     23,
+     -129,
+     1478
+    ]
+   }
+  },
+  "left-mentalis": {},
+  "left-occipital-belly-of-occipitofrontalis": {},
+  "left-orbicularis-oculi": {
+   "Tarsal plate of left upper eyelid": {
+    "deepest": 0.54,
+    "share of the surface, %": 0.4,
+    "where (x, y, z)": [
+     28,
+     -165,
+     1527
+    ]
+   }
+  },
+  "left-quadratus-lumborum": {
+   "Left iliolumbar vein": {
+    "deepest": 1.0,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     70,
+     -50,
+     948
+    ]
+   },
+   "Lumbar vein": {
+    "deepest": 0.52,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     46,
+     -63,
+     981
+    ]
+   },
+   "Lumbar artery": {
+    "deepest": 0.39,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     43,
+     -53,
+     1034
+    ]
+   }
+  },
+  "left-rectus-abdominis": {
+   "Distal part of ileum": {
+    "deepest": 2.24,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     7,
+     -136,
+     812
+    ]
+   },
+   "Left superior epigastric vein": {
+    "deepest": 2.07,
+    "share of the surface, %": 0.4,
+    "where (x, y, z)": [
+     38,
+     -175,
+     845
+    ]
+   },
+   "Left superficial epigastric vein": {
+    "deepest": 2.01,
+    "share of the surface, %": 0.4,
+    "where (x, y, z)": [
+     38,
+     -175,
+     845
+    ]
+   },
+   "Left superficial epigastric artery": {
+    "deepest": 1.8,
+    "share of the surface, %": 0.5,
+    "where (x, y, z)": [
+     48,
+     -176,
+     860
+    ]
+   },
+   "Transverse colon": {
+    "deepest": 1.07,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     14,
+     -195,
+     1009
+    ]
+   },
+   "Left testicular vein": {
+    "deepest": 0.58,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     36,
+     -147,
+     820
+    ]
+   }
+  },
+  "left-temporalis": {
+   "External ear": {
+    "deepest": 4.42,
+    "share of the surface, %": 3.6,
+    "where (x, y, z)": [
+     68,
+     -79,
+     1524
+    ]
+   }
+  },
+  "left-transversus-abdominis": {
+   "Distal part of ileum": {
+    "deepest": 5.46,
+    "share of the surface, %": 1.9,
+    "where (x, y, z)": [
+     33,
+     -145,
+     823
+    ]
+   },
+   "Middle part of jejunum": {
+    "deepest": 3.34,
+    "share of the surface, %": 0.2,
+    "where (x, y, z)": [
+     103,
+     -144,
+     957
+    ]
+   },
+   "Descending colon": {
+    "deepest": 1.54,
+    "share of the surface, %": 0.5,
+    "where (x, y, z)": [
+     111,
+     -118,
+     971
+    ]
+   },
+   "Left external iliac vein": {
+    "deepest": 1.02,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     35,
+     -139,
+     814
+    ]
+   },
+   "Left iliolumbar vein": {
+    "deepest": 0.94,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     82,
+     -55,
+     956
+    ]
+   },
+   "Set of anterior intercostal veins": {
+    "deepest": 0.93,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     109,
+     -153,
+     1051
+    ]
+   },
+   "Posterior intercostal arteries": {
+    "deepest": 0.89,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     108,
+     -143,
+     1019
+    ]
+   },
+   "Left musculophrenic vein": {
+    "deepest": 0.84,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     107,
+     -149,
+     1022
+    ]
+   },
+   "Middle part of ileum": {
+    "deepest": 0.65,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     65,
+     -159,
+     858
+    ]
+   },
+   "Left musculophrenic artery": {
+    "deepest": 0.52,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     107,
+     -146,
+     1016
+    ]
+   },
+   "Left testicular vein": {
+    "deepest": 0.5,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     38,
+     -145,
+     823
+    ]
+   },
+   "Left testicular artery": {
+    "deepest": 0.34,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     36,
+     -145,
+     823
+    ]
+   }
+  },
+  "left-zygomaticus-major": {},
+  "left-zygomaticus-minor": {},
+  "orbicularis-oris": {},
+  "right-buccinator": {
+   "Gingiva of lower jaw": {
+    "deepest": 1.32,
+    "share of the surface, %": 1.9,
+    "where (x, y, z)": [
+     -35,
+     -131,
+     1461
+    ]
+   },
+   "Right pterygomandibular raphe": {
+    "deepest": 0.6,
+    "share of the surface, %": 0.5,
+    "where (x, y, z)": [
+     -31,
+     -124,
+     1472
+    ]
+   },
+   "Gingiva of upper jaw": {
+    "deepest": 0.45,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     -35,
+     -148,
+     1477
+    ]
+   }
+  },
+  "right-depressor-anguli-oris": {},
+  "right-external-oblique": {
+   "Right superior epigastric vein": {
+    "deepest": 2.33,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -38,
+     -138,
+     809
+    ]
+   },
+   "Right superficial epigastric vein": {
+    "deepest": 2.3,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -38,
+     -138,
+     809
+    ]
+   },
+   "Ascending colon": {
+    "deepest": 2.18,
+    "share of the surface, %": 0.2,
+    "where (x, y, z)": [
+     -116,
+     -121,
+     970
+    ]
+   },
+   "Right deep femoral vein": {
+    "deepest": 1.67,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -36,
+     -137,
+     808
+    ]
+   },
+   "Right deferent duct": {
+    "deepest": 1.5,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -47,
+     -152,
+     823
+    ]
+   },
+   "Right external iliac vein": {
+    "deepest": 1.48,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -36,
+     -137,
+     808
+    ]
+   },
+   "Right lateral thoracic vein": {
+    "deepest": 0.75,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -131,
+     -142,
+     1192
+    ]
+   },
+   "Right lateral thoracic artery": {
+    "deepest": 0.61,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -127,
+     -142,
+     1193
+    ]
+   },
+   "Right superficial epigastric artery": {
+    "deepest": 0.45,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -49,
+     -167,
+     840
+    ]
+   },
+   "Posterior segmental branch of right renal artery": {
+    "deepest": 0.44,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -90,
+     -58,
+     1014
+    ]
+   },
+   "Right testicular vein": {
+    "deepest": 0.44,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -38,
+     -147,
+     818
+    ]
+   },
+   "Right testicular artery": {
+    "deepest": 0.43,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -35,
+     -147,
+     817
+    ]
+   }
+  },
+  "right-frontal-belly-of-occipitofrontalis": {
+   "Right supra-orbital nerve": {
+    "deepest": 0.49,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -25,
+     -175,
+     1555
+    ]
+   },
+   "Right supratrochlear nerve": {
+    "deepest": 0.46,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -17,
+     -166,
+     1539
+    ]
+   }
+  },
+  "right-internal-oblique": {
+   "Ascending colon": {
+    "deepest": 4.1,
+    "share of the surface, %": 1.2,
+    "where (x, y, z)": [
+     -114,
+     -120,
+     970
+    ]
+   },
+   "Right deferent duct": {
+    "deepest": 1.65,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -50,
+     -150,
+     826
+    ]
+   },
+   "Distal part of ileum": {
+    "deepest": 1.63,
+    "share of the surface, %": 0.2,
+    "where (x, y, z)": [
+     -31,
+     -141,
+     817
+    ]
+   },
+   "Right musculophrenic vein": {
+    "deepest": 1.17,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -106,
+     -151,
+     1024
+    ]
+   },
+   "Set of anterior intercostal veins": {
+    "deepest": 0.81,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -111,
+     -135,
+     1024
+    ]
+   },
+   "Taenia omentalis": {
+    "deepest": 0.71,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -115,
+     -107,
+     969
+    ]
+   },
+   "Posterior intercostal arteries": {
+    "deepest": 0.69,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -113,
+     -142,
+     1050
+    ]
+   },
+   "Posterior segmental branch of right renal artery": {
+    "deepest": 0.49,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -90,
+     -60,
+     1014
+    ]
+   },
+   "Right testicular vein": {
+    "deepest": 0.4,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -41,
+     -146,
+     821
+    ]
+   },
+   "Right musculophrenic artery": {
+    "deepest": 0.37,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -114,
+     -112,
+     1000
+    ]
+   }
+  },
+  "right-lateral-pterygoid": {},
+  "right-latissimus-dorsi": {
+   "Ascending part of left trapezius": {
+    "deepest": 1.52,
+    "share of the surface, %": 0.4,
+    "where (x, y, z)": [
+     -1,
+     -11,
+     1087
+    ]
+   },
+   "Ascending part of right trapezius": {
+    "deepest": 0.93,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     -1,
+     -2,
+     1156
+    ]
+   }
+  },
+  "right-levator-labii-superioris": {},
+  "right-masseter": {},
+  "right-medial-pterygoid": {
+   "Gingiva of lower jaw": {
+    "deepest": 0.79,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     -30,
+     -122,
+     1461
+    ]
+   },
+   "Right pterygomandibular raphe": {
+    "deepest": 0.65,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     -28,
+     -121,
+     1480
+    ]
+   },
+   "Gingiva of upper jaw": {
+    "deepest": 0.63,
+    "share of the surface, %": 0.4,
+    "where (x, y, z)": [
+     -25,
+     -129,
+     1478
+    ]
+   },
+   "Right submandibular gland": {
+    "deepest": 0.53,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     -31,
+     -121,
+     1458
+    ]
+   },
+   "Right internal carotid artery": {
+    "deepest": 0.44,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -30,
+     -106,
+     1470
+    ]
+   }
+  },
+  "right-mentalis": {},
+  "right-occipital-belly-of-occipitofrontalis": {},
+  "right-orbicularis-oculi": {
+   "Tarsal plate of right upper eyelid": {
+    "deepest": 0.54,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     -25,
+     -165,
+     1525
+    ]
+   }
+  },
+  "right-quadratus-lumborum": {
+   "Right iliolumbar vein": {
+    "deepest": 1.12,
+    "share of the surface, %": 0.2,
+    "where (x, y, z)": [
+     -70,
+     -49,
+     948
+    ]
+   },
+   "Right subcostal artery": {
+    "deepest": 0.67,
+    "share of the surface, %": 0.2,
+    "where (x, y, z)": [
+     -34,
+     -49,
+     1066
+    ]
+   },
+   "Lumbar artery": {
+    "deepest": 0.53,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -48,
+     -60,
+     980
+    ]
+   },
+   "Lumbar vein": {
+    "deepest": 0.3,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -69,
+     -58,
+     998
+    ]
+   }
+  },
+  "right-rectus-abdominis": {
+   "Right superior epigastric vein": {
+    "deepest": 2.02,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     -38,
+     -175,
+     846
+    ]
+   },
+   "Right superficial epigastric vein": {
+    "deepest": 1.99,
+    "share of the surface, %": 0.3,
+    "where (x, y, z)": [
+     -38,
+     -175,
+     846
+    ]
+   },
+   "Right superficial epigastric artery": {
+    "deepest": 1.8,
+    "share of the surface, %": 0.4,
+    "where (x, y, z)": [
+     -48,
+     -175,
+     857
+    ]
+   },
+   "Distal part of ileum": {
+    "deepest": 1.71,
+    "share of the surface, %": 0.2,
+    "where (x, y, z)": [
+     -29,
+     -141,
+     818
+    ]
+   }
+  },
+  "right-temporalis": {
+   "External ear": {
+    "deepest": 4.44,
+    "share of the surface, %": 3.7,
+    "where (x, y, z)": [
+     -70,
+     -79,
+     1524
+    ]
+   }
+  },
+  "right-transversus-abdominis": {
+   "Ascending colon": {
+    "deepest": 5.5,
+    "share of the surface, %": 4.0,
+    "where (x, y, z)": [
+     -113,
+     -119,
+     971
+    ]
+   },
+   "Distal part of ileum": {
+    "deepest": 2.58,
+    "share of the surface, %": 0.5,
+    "where (x, y, z)": [
+     -32,
+     -141,
+     818
+    ]
+   },
+   "Right musculophrenic vein": {
+    "deepest": 1.18,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -104,
+     -154,
+     1027
+    ]
+   },
+   "Right iliolumbar vein": {
+    "deepest": 1.06,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -93,
+     -60,
+     958
+    ]
+   },
+   "Posterior segmental branch of right renal artery": {
+    "deepest": 0.97,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -85,
+     -64,
+     1015
+    ]
+   },
+   "Set of anterior intercostal veins": {
+    "deepest": 0.9,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -111,
+     -127,
+     1025
+    ]
+   },
+   "Posterior intercostal arteries": {
+    "deepest": 0.88,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -111,
+     -131,
+     1021
+    ]
+   },
+   "Taenia omentalis": {
+    "deepest": 0.73,
+    "share of the surface, %": 0.2,
+    "where (x, y, z)": [
+     -110,
+     -107,
+     1000
+    ]
+   },
+   "Right testicular artery": {
+    "deepest": 0.37,
+    "share of the surface, %": 0.0,
+    "where (x, y, z)": [
+     -40,
+     -145,
+     823
+    ]
+   }
+  },
+  "right-zygomaticus-major": {},
+  "right-zygomaticus-minor": {},
+  "thoracolumbar-fascia": {
+   "Ascending part of left trapezius": {
+    "deepest": 1.38,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     -1,
+     -14,
+     1074
+    ]
+   },
+   "Ascending part of right trapezius": {
+    "deepest": 1.28,
+    "share of the surface, %": 0.1,
+    "where (x, y, z)": [
+     1,
+     -14,
+     1074
+    ]
+   }
+  }
+ },
+ "skin": {
+  "epicranial-aponeurosis": {
+   "closest to the outer surface": 1.41,
+   "where (x, y, z)": [
+    72,
+    -60,
+    1593
+   ],
+   "median depth": 5.24,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.7
+  },
+  "left-buccinator": {
+   "closest to the outer surface": 5.37,
+   "where (x, y, z)": [
+    31,
+    -165,
+    1449
+   ],
+   "median depth": 15.55,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "left-depressor-anguli-oris": {
+   "closest to the outer surface": 1.53,
+   "where (x, y, z)": [
+    27,
+    -172,
+    1449
+   ],
+   "median depth": 3.65,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 11.3
+  },
+  "left-external-oblique": {
+   "closest to the outer surface": 0.95,
+   "where (x, y, z)": [
+    107,
+    -168,
+    1029
+   ],
+   "median depth": 12.97,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 2.1
+  },
+  "left-frontal-belly-of-occipitofrontalis": {
+   "closest to the outer surface": 0.51,
+   "where (x, y, z)": [
+    34,
+    -169,
+    1576
+   ],
+   "median depth": 5.05,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 7.8
+  },
+  "left-internal-oblique": {
+   "closest to the outer surface": 3.77,
+   "where (x, y, z)": [
+    91,
+    -178,
+    1021
+   ],
+   "median depth": 16.81,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "left-lateral-pterygoid": {
+   "closest to the outer surface": 20.55,
+   "where (x, y, z)": [
+    47,
+    -110,
+    1497
+   ],
+   "median depth": 28.73,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "left-latissimus-dorsi": {
+   "closest to the outer surface": 5.18,
+   "where (x, y, z)": [
+    58,
+    -3,
+    1029
+   ],
+   "median depth": 17.43,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "left-levator-labii-superioris": {
+   "closest to the outer surface": 1.62,
+   "where (x, y, z)": [
+    15,
+    -183,
+    1478
+   ],
+   "median depth": 4.77,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 5.3
+  },
+  "left-masseter": {
+   "closest to the outer surface": 2.53,
+   "where (x, y, z)": [
+    62,
+    -118,
+    1481
+   ],
+   "median depth": 9.13,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "left-medial-pterygoid": {
+   "closest to the outer surface": 15.18,
+   "where (x, y, z)": [
+    35,
+    -114,
+    1449
+   ],
+   "median depth": 31.52,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "left-mentalis": {
+   "closest to the outer surface": 6.73,
+   "where (x, y, z)": [
+    6,
+    -177,
+    1428
+   ],
+   "median depth": 9.98,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "left-occipital-belly-of-occipitofrontalis": {
+   "closest to the outer surface": 3.19,
+   "where (x, y, z)": [
+    62,
+    -37,
+    1509
+   ],
+   "median depth": 5.22,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "left-orbicularis-oculi": {
+   "closest to the outer surface": 0.57,
+   "where (x, y, z)": [
+    14,
+    -169,
+    1520
+   ],
+   "median depth": 2.5,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 31.0
+  },
+  "left-quadratus-lumborum": {
+   "closest to the outer surface": 29.36,
+   "where (x, y, z)": [
+    82,
+    -53,
+    952
+   ],
+   "median depth": 48.56,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "left-rectus-abdominis": {
+   "closest to the outer surface": 0.87,
+   "where (x, y, z)": [
+    40,
+    -214,
+    1049
+   ],
+   "median depth": 9.66,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 3.5
+  },
+  "left-temporalis": {
+   "closest to the outer surface": 0.7,
+   "where (x, y, z)": [
+    61,
+    -135,
+    1565
+   ],
+   "median depth": 4.17,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 15.3
+  },
+  "left-transversus-abdominis": {
+   "closest to the outer surface": 5.48,
+   "where (x, y, z)": [
+    92,
+    -174,
+    1022
+   ],
+   "median depth": 20.18,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "left-zygomaticus-major": {
+   "closest to the outer surface": 2.29,
+   "where (x, y, z)": [
+    35,
+    -169,
+    1457
+   ],
+   "median depth": 6.53,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "left-zygomaticus-minor": {
+   "closest to the outer surface": 2.46,
+   "where (x, y, z)": [
+    30,
+    -174,
+    1471
+   ],
+   "median depth": 5.05,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "orbicularis-oris": {
+   "closest to the outer surface": 1.48,
+   "where (x, y, z)": [
+    18,
+    -178,
+    1459
+   ],
+   "median depth": 3.18,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 7.4
+  },
+  "right-buccinator": {
+   "closest to the outer surface": 5.29,
+   "where (x, y, z)": [
+    -31,
+    -166,
+    1449
+   ],
+   "median depth": 15.6,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "right-depressor-anguli-oris": {
+   "closest to the outer surface": 1.54,
+   "where (x, y, z)": [
+    -29,
+    -171,
+    1447
+   ],
+   "median depth": 3.55,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 10.6
+  },
+  "right-external-oblique": {
+   "closest to the outer surface": 0.88,
+   "where (x, y, z)": [
+    -107,
+    -170,
+    1030
+   ],
+   "median depth": 13.78,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 1.5
+  },
+  "right-frontal-belly-of-occipitofrontalis": {
+   "closest to the outer surface": 0.48,
+   "where (x, y, z)": [
+    -34,
+    -171,
+    1573
+   ],
+   "median depth": 5.2,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 7.0
+  },
+  "right-internal-oblique": {
+   "closest to the outer surface": 4.68,
+   "where (x, y, z)": [
+    -89,
+    -178,
+    1018
+   ],
+   "median depth": 17.67,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "right-lateral-pterygoid": {
+   "closest to the outer surface": 20.98,
+   "where (x, y, z)": [
+    -47,
+    -104,
+    1495
+   ],
+   "median depth": 28.62,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "right-latissimus-dorsi": {
+   "closest to the outer surface": 5.51,
+   "where (x, y, z)": [
+    -58,
+    -3,
+    1029
+   ],
+   "median depth": 17.85,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "right-levator-labii-superioris": {
+   "closest to the outer surface": 1.49,
+   "where (x, y, z)": [
+    -16,
+    -184,
+    1478
+   ],
+   "median depth": 5.0,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 4.0
+  },
+  "right-masseter": {
+   "closest to the outer surface": 2.6,
+   "where (x, y, z)": [
+    -64,
+    -118,
+    1483
+   ],
+   "median depth": 9.57,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "right-medial-pterygoid": {
+   "closest to the outer surface": 15.05,
+   "where (x, y, z)": [
+    -36,
+    -113,
+    1449
+   ],
+   "median depth": 32.06,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "right-mentalis": {
+   "closest to the outer surface": 6.73,
+   "where (x, y, z)": [
+    -6,
+    -177,
+    1428
+   ],
+   "median depth": 10.06,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "right-occipital-belly-of-occipitofrontalis": {
+   "closest to the outer surface": 3.13,
+   "where (x, y, z)": [
+    -33,
+    2,
+    1513
+   ],
+   "median depth": 5.19,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "right-orbicularis-oculi": {
+   "closest to the outer surface": 0.48,
+   "where (x, y, z)": [
+    -15,
+    -169,
+    1520
+   ],
+   "median depth": 2.39,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 32.1
+  },
+  "right-quadratus-lumborum": {
+   "closest to the outer surface": 30.4,
+   "where (x, y, z)": [
+    -82,
+    -53,
+    952
+   ],
+   "median depth": 48.75,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "right-rectus-abdominis": {
+   "closest to the outer surface": 0.88,
+   "where (x, y, z)": [
+    -39,
+    -214,
+    1047
+   ],
+   "median depth": 9.69,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 2.4
+  },
+  "right-temporalis": {
+   "closest to the outer surface": 1.13,
+   "where (x, y, z)": [
+    -67,
+    -117,
+    1569
+   ],
+   "median depth": 4.27,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 13.8
+  },
+  "right-transversus-abdominis": {
+   "closest to the outer surface": 8.24,
+   "where (x, y, z)": [
+    -97,
+    -170,
+    1030
+   ],
+   "median depth": 21.77,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "right-zygomaticus-major": {
+   "closest to the outer surface": 2.24,
+   "where (x, y, z)": [
+    -35,
+    -170,
+    1457
+   ],
+   "median depth": 6.45,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "right-zygomaticus-minor": {
+   "closest to the outer surface": 2.33,
+   "where (x, y, z)": [
+    -28,
+    -176,
+    1470
+   ],
+   "median depth": 4.96,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  },
+  "thoracolumbar-fascia": {
+   "closest to the outer surface": 7.63,
+   "where (x, y, z)": [
+    49,
+    -6,
+    1022
+   ],
+   "median depth": 16.37,
+   "points outside the body": 0,
+   "share of points inside the thickness of the skin, %": 0.0
+  }
+ },
+ "ends": {
+  "epicranial-aponeurosis": {
+   "origin": {
+    "to": [
+     "left-frontal-belly-of-occipitofrontalis, right-frontal-belly-of-occipitofrontalis (ours)"
+    ],
+    "median": 0.26,
+    "95 %": 15.45,
+    "greatest": 21.65
+   },
+   "insertion": {
+    "to": [
+     "left-occipital-belly-of-occipitofrontalis, right-occipital-belly-of-occipitofrontalis (ours)",
+     "occipital bone"
+    ],
+    "median": 0.19,
+    "95 %": 1.19,
+    "greatest": 2.73
+   }
+  },
+  "left-buccinator": {
+   "origin": {
+    "to": [
+     "maxilla",
+     "mandible",
+     "pterygomandibular raphe",
+     "gingiva"
+    ],
+    "median": 0.21,
+    "95 %": 1.63,
+    "greatest": 3.04
+   },
+   "insertion": {
+    "to": [
+     "orbicularis-oris (ours)"
+    ],
+    "median": 0.36,
+    "95 %": 0.76,
+    "greatest": 0.82
+   }
+  },
+  "left-depressor-anguli-oris": {
+   "origin": {
+    "to": [
+     "mandible"
+    ],
+    "median": 0.3,
+    "95 %": 1.48,
+    "greatest": 1.6
+   },
+   "insertion": {
+    "to": [
+     "orbicularis-oris (ours)"
+    ],
+    "median": 0.05,
+    "95 %": 0.05,
+    "greatest": 0.05
+   }
+  },
+  "left-frontal-belly-of-occipitofrontalis": {
+   "origin": {
+    "to": [
+     "orbicularis-oculi (ours)",
+     "nasal bone",
+     "frontal bone"
+    ],
+    "median": 0.55,
+    "95 %": 1.47,
+    "greatest": 1.6
+   },
+   "insertion": {
+    "to": [
+     "epicranial-aponeurosis (ours)"
+    ],
+    "median": 0.2,
+    "95 %": 0.24,
+    "greatest": 0.27
+   }
+  },
+  "left-lateral-pterygoid": {
+   "origin": {
+    "to": [
+     "sphenoid"
+    ],
+    "median": 0.07,
+    "95 %": 3.39,
+    "greatest": 3.9
+   },
+   "insertion": {
+    "to": [
+     "mandible"
+    ],
+    "median": 0.1,
+    "95 %": 0.24,
+    "greatest": 0.25
+   }
+  },
+  "left-latissimus-dorsi": {
+   "origin": {
+    "to": [
+     "vertebra",
+     "hip bone",
+     "thoracolumbar-fascia (ours)"
+    ],
+    "median": 0.67,
+    "95 %": 5.95,
+    "greatest": 8.09
+   },
+   "insertion": {
+    "to": [
+     "humerus"
+    ],
+    "median": 0.3,
+    "95 %": 0.88,
+    "greatest": 0.92
+   }
+  },
+  "left-levator-labii-superioris": {
+   "origin": {
+    "to": [
+     "maxilla",
+     "zygomatic bone"
+    ],
+    "median": 0.08,
+    "95 %": 0.47,
+    "greatest": 0.7
+   },
+   "insertion": {
+    "to": [
+     "orbicularis-oris (ours)"
+    ],
+    "median": 0.05,
+    "95 %": 0.06,
+    "greatest": 0.06
+   }
+  },
+  "left-masseter": {
+   "origin": {
+    "to": [
+     "zygomatic bone",
+     "maxilla",
+     "temporal bone"
+    ],
+    "median": 0.19,
+    "95 %": 1.8,
+    "greatest": 4.09
+   },
+   "insertion": {
+    "to": [
+     "mandible"
+    ],
+    "median": 0.08,
+    "95 %": 0.24,
+    "greatest": 0.29
+   }
+  },
+  "left-medial-pterygoid": {
+   "origin": {
+    "to": [
+     "sphenoid",
+     "palatine bone",
+     "maxilla"
+    ],
+    "median": 0.27,
+    "95 %": 1.78,
+    "greatest": 2.42
+   },
+   "insertion": {
+    "to": [
+     "mandible"
+    ],
+    "median": 0.09,
+    "95 %": 0.26,
+    "greatest": 0.28
+   }
+  },
+  "left-mentalis": {
+   "origin": {
+    "to": [
+     "mandible"
+    ],
+    "median": 1.15,
+    "95 %": 1.84,
+    "greatest": 1.88
+   },
+   "insertion": {
+    "to": [
+     "skin"
+    ],
+    "median": 8.97,
+    "95 %": 9.58,
+    "greatest": 9.74
+   }
+  },
+  "left-occipital-belly-of-occipitofrontalis": {
+   "origin": {
+    "to": [
+     "occipital bone",
+     "temporal bone"
+    ],
+    "median": 0.23,
+    "95 %": 0.3,
+    "greatest": 0.44
+   },
+   "insertion": {
+    "to": [
+     "epicranial-aponeurosis (ours)"
+    ],
+    "median": 0.21,
+    "95 %": 2.05,
+    "greatest": 3.3
+   }
+  },
+  "left-quadratus-lumborum": {
+   "origin": {
+    "to": [
+     "hip bone",
+     "fifth lumbar vertebra"
+    ],
+    "median": 0.35,
+    "95 %": 7.4,
+    "greatest": 8.84
+   },
+   "insertion": {
+    "to": [
+     "twelfth rib"
+    ],
+    "median": 0.04,
+    "95 %": 0.13,
+    "greatest": 0.17
+   },
+   "tips of the lumbar transverse processes to its slips": {
+    "first": 0.78,
+    "second": 0.72,
+    "third": 0.95,
+    "fourth": 0.55
+   }
+  },
+  "left-rectus-abdominis": {
+   "origin": {
+    "to": [
+     "hip bone"
+    ],
+    "median": 1.34,
+    "95 %": 2.25,
+    "greatest": 2.77
+   },
+   "insertion": {
+    "to": [
+     "costal cartilage",
+     "xiphoid",
+     "fifth rib"
+    ],
+    "median": 0.31,
+    "95 %": 5.48,
+    "greatest": 7.94
+   }
+  },
+  "left-temporalis": {
+   "origin": {
+    "to": [
+     "parietal bone",
+     "frontal bone",
+     "temporal bone",
+     "sphenoid"
+    ],
+    "median": 0.87,
+    "95 %": 1.79,
+    "greatest": 2.51
+   },
+   "insertion": {
+    "to": [
+     "mandible"
+    ],
+    "median": 0.18,
+    "95 %": 0.52,
+    "greatest": 0.56
+   }
+  },
+  "left-zygomaticus-major": {
+   "origin": {
+    "to": [
+     "zygomatic bone",
+     "temporal bone"
+    ],
+    "median": 0.09,
+    "95 %": 0.1,
+    "greatest": 0.1
+   },
+   "insertion": {
+    "to": [
+     "orbicularis-oris (ours)"
+    ],
+    "median": 0.05,
+    "95 %": 0.05,
+    "greatest": 0.05
+   }
+  },
+  "left-zygomaticus-minor": {
+   "origin": {
+    "to": [
+     "zygomatic bone"
+    ],
+    "median": 0.07,
+    "95 %": 0.07,
+    "greatest": 0.07
+   },
+   "insertion": {
+    "to": [
+     "orbicularis-oris (ours)"
+    ],
+    "median": 0.05,
+    "95 %": 0.05,
+    "greatest": 0.05
+   }
+  },
+  "right-buccinator": {
+   "origin": {
+    "to": [
+     "maxilla",
+     "mandible",
+     "pterygomandibular raphe",
+     "gingiva"
+    ],
+    "median": 0.45,
+    "95 %": 1.65,
+    "greatest": 2.67
+   },
+   "insertion": {
+    "to": [
+     "orbicularis-oris (ours)"
+    ],
+    "median": 0.54,
+    "95 %": 0.85,
+    "greatest": 0.85
+   }
+  },
+  "right-depressor-anguli-oris": {
+   "origin": {
+    "to": [
+     "mandible"
+    ],
+    "median": 0.29,
+    "95 %": 1.31,
+    "greatest": 1.39
+   },
+   "insertion": {
+    "to": [
+     "orbicularis-oris (ours)"
+    ],
+    "median": 0.05,
+    "95 %": 0.05,
+    "greatest": 0.05
+   }
+  },
+  "right-frontal-belly-of-occipitofrontalis": {
+   "origin": {
+    "to": [
+     "orbicularis-oculi (ours)",
+     "nasal bone",
+     "frontal bone"
+    ],
+    "median": 0.58,
+    "95 %": 1.57,
+    "greatest": 1.68
+   },
+   "insertion": {
+    "to": [
+     "epicranial-aponeurosis (ours)"
+    ],
+    "median": 0.21,
+    "95 %": 0.24,
+    "greatest": 0.24
+   }
+  },
+  "right-lateral-pterygoid": {
+   "origin": {
+    "to": [
+     "sphenoid"
+    ],
+    "median": 0.1,
+    "95 %": 2.04,
+    "greatest": 2.58
+   },
+   "insertion": {
+    "to": [
+     "mandible"
+    ],
+    "median": 0.03,
+    "95 %": 0.1,
+    "greatest": 0.18
+   }
+  },
+  "right-latissimus-dorsi": {
+   "origin": {
+    "to": [
+     "vertebra",
+     "hip bone",
+     "thoracolumbar-fascia (ours)"
+    ],
+    "median": 0.65,
+    "95 %": 5.81,
+    "greatest": 7.97
+   },
+   "insertion": {
+    "to": [
+     "humerus"
+    ],
+    "median": 0.26,
+    "95 %": 1.31,
+    "greatest": 1.48
+   }
+  },
+  "right-levator-labii-superioris": {
+   "origin": {
+    "to": [
+     "maxilla",
+     "zygomatic bone"
+    ],
+    "median": 0.08,
+    "95 %": 0.51,
+    "greatest": 1.1
+   },
+   "insertion": {
+    "to": [
+     "orbicularis-oris (ours)"
+    ],
+    "median": 0.05,
+    "95 %": 0.06,
+    "greatest": 0.06
+   }
+  },
+  "right-masseter": {
+   "origin": {
+    "to": [
+     "zygomatic bone",
+     "maxilla",
+     "temporal bone"
+    ],
+    "median": 0.16,
+    "95 %": 1.88,
+    "greatest": 4.32
+   },
+   "insertion": {
+    "to": [
+     "mandible"
+    ],
+    "median": 0.1,
+    "95 %": 0.62,
+    "greatest": 0.72
+   }
+  },
+  "right-medial-pterygoid": {
+   "origin": {
+    "to": [
+     "sphenoid",
+     "palatine bone",
+     "maxilla"
+    ],
+    "median": 0.09,
+    "95 %": 1.92,
+    "greatest": 2.52
+   },
+   "insertion": {
+    "to": [
+     "mandible"
+    ],
+    "median": 0.09,
+    "95 %": 0.2,
+    "greatest": 0.22
+   }
+  },
+  "right-mentalis": {
+   "origin": {
+    "to": [
+     "mandible"
+    ],
+    "median": 1.4,
+    "95 %": 1.79,
+    "greatest": 1.86
+   },
+   "insertion": {
+    "to": [
+     "skin"
+    ],
+    "median": 8.96,
+    "95 %": 9.43,
+    "greatest": 9.51
+   }
+  },
+  "right-occipital-belly-of-occipitofrontalis": {
+   "origin": {
+    "to": [
+     "occipital bone",
+     "temporal bone"
+    ],
+    "median": 0.23,
+    "95 %": 0.31,
+    "greatest": 0.51
+   },
+   "insertion": {
+    "to": [
+     "epicranial-aponeurosis (ours)"
+    ],
+    "median": 0.22,
+    "95 %": 2.05,
+    "greatest": 3.35
+   }
+  },
+  "right-quadratus-lumborum": {
+   "origin": {
+    "to": [
+     "hip bone",
+     "fifth lumbar vertebra"
+    ],
+    "median": 0.25,
+    "95 %": 7.09,
+    "greatest": 8.12
+   },
+   "insertion": {
+    "to": [
+     "twelfth rib"
+    ],
+    "median": 0.04,
+    "95 %": 0.23,
+    "greatest": 0.25
+   },
+   "tips of the lumbar transverse processes to its slips": {
+    "first": 1.23,
+    "second": 0.68,
+    "third": 0.94,
+    "fourth": 0.53
+   }
+  },
+  "right-rectus-abdominis": {
+   "origin": {
+    "to": [
+     "hip bone"
+    ],
+    "median": 1.45,
+    "95 %": 2.46,
+    "greatest": 2.68
+   },
+   "insertion": {
+    "to": [
+     "costal cartilage",
+     "xiphoid",
+     "fifth rib"
+    ],
+    "median": 0.29,
+    "95 %": 5.29,
+    "greatest": 7.61
+   }
+  },
+  "right-temporalis": {
+   "origin": {
+    "to": [
+     "parietal bone",
+     "frontal bone",
+     "temporal bone",
+     "sphenoid"
+    ],
+    "median": 0.94,
+    "95 %": 1.62,
+    "greatest": 2.35
+   },
+   "insertion": {
+    "to": [
+     "mandible"
+    ],
+    "median": 0.18,
+    "95 %": 0.4,
+    "greatest": 0.43
+   }
+  },
+  "right-zygomaticus-major": {
+   "origin": {
+    "to": [
+     "zygomatic bone",
+     "temporal bone"
+    ],
+    "median": 0.09,
+    "95 %": 0.1,
+    "greatest": 0.1
+   },
+   "insertion": {
+    "to": [
+     "orbicularis-oris (ours)"
+    ],
+    "median": 0.05,
+    "95 %": 0.05,
+    "greatest": 0.05
+   }
+  },
+  "right-zygomaticus-minor": {
+   "origin": {
+    "to": [
+     "zygomatic bone"
+    ],
+    "median": 0.06,
+    "95 %": 0.07,
+    "greatest": 0.07
+   },
+   "insertion": {
+    "to": [
+     "orbicularis-oris (ours)"
+    ],
+    "median": 0.05,
+    "95 %": 0.05,
+    "greatest": 0.05
+   }
+  },
+  "thoracolumbar-fascia": {
+   "tips of the spinous processes to the fascia": {
+    "twelfth thoracic": 0.53,
+    "first lumbar": 0.34,
+    "second lumbar": 0.74,
+    "third lumbar": 0.18,
+    "fourth lumbar": 0.31,
+    "fifth lumbar": 0.2
+   },
+   "border below z 935": {
+    "to": [
+     "hip bone",
+     "sacrum"
+    ],
+    "median": 1.79,
+    "95 %": 12.09,
+    "greatest": 12.72
+   }
+  },
+  "left-external-oblique": {
+   "nearest point to each rib": {
+    "fifth": 0.01,
+    "sixth": 0.0,
+    "seventh": 0.01,
+    "eighth": 0.0,
+    "ninth": 0.0,
+    "tenth": 0.01,
+    "eleventh": 0.0,
+    "twelfth": 0.0
+   },
+   "top of the front half of the iliac crest to the muscle": {
+    "median": 1.11,
+    "95 %": 2.72,
+    "greatest": 3.2
+   },
+   "pubic tubercle to the muscle": 1.65,
+   "cut edge at the linea semilunaris to the rectus": {
+    "median": 2.17,
+    "95 %": 2.94,
+    "greatest": 4.3
+   }
+  },
+  "left-internal-oblique": {
+   "back edge": {
+    "to": [
+     "thoracolumbar-fascia (ours)"
+    ],
+    "median": 0.29,
+    "95 %": 0.66,
+    "greatest": 0.97
+   },
+   "iliac crest": {
+    "to": [
+     "hip bone"
+    ],
+    "median": 0.17,
+    "95 %": 0.31,
+    "greatest": 0.37
+   },
+   "inguinal ligament": {
+    "to": [
+     "external-oblique (ours)"
+    ],
+    "median": 1.4,
+    "95 %": 3.32,
+    "greatest": 3.61
+   },
+   "pubis": {
+    "to": [
+     "hip bone"
+    ],
+    "median": 2.21,
+    "95 %": 3.67,
+    "greatest": 3.93
+   },
+   "front edge": {
+    "to": [
+     "rectus-abdominis (ours)"
+    ],
+    "median": 0.21,
+    "95 %": 1.09,
+    "greatest": 2.34
+   },
+   "upper edge at the seventh cartilage": {
+    "to": [
+     "costal cartilage"
+    ],
+    "median": 0.07,
+    "95 %": 0.58,
+    "greatest": 0.84
+   },
+   "ribs to the upper edge": {
+    "seventh": 0.01,
+    "eighth": 0.21,
+    "ninth": 1.87,
+    "tenth": 0.15,
+    "eleventh": 0.02,
+    "twelfth": 0.01
+   }
+  },
+  "left-transversus-abdominis": {
+   "back edge": {
+    "to": [
+     "thoracolumbar-fascia (ours)"
+    ],
+    "median": 3.64,
+    "95 %": 5.06,
+    "greatest": 5.58
+   },
+   "back edge to the internal oblique, which lies between it and the fascia": {
+    "to": [
+     "internal-oblique (ours)"
+    ],
+    "median": 1.21,
+    "95 %": 1.45,
+    "greatest": 1.7
+   },
+   "iliac crest": {
+    "to": [
+     "hip bone"
+    ],
+    "median": 0.13,
+    "95 %": 0.28,
+    "greatest": 0.48
+   },
+   "inguinal ligament": {
+    "to": [
+     "external-oblique (ours)"
+    ],
+    "median": 6.28,
+    "95 %": 8.81,
+    "greatest": 8.98
+   },
+   "its edge there to the internal oblique": {
+    "to": [
+     "internal-oblique (ours)"
+    ],
+    "median": 3.42,
+    "95 %": 4.29,
+    "greatest": 4.38
+   },
+   "pubis": {
+    "to": [
+     "hip bone"
+    ],
+    "median": 0.21,
+    "95 %": 1.36,
+    "greatest": 1.64
+   },
+   "front edge": {
+    "to": [
+     "rectus-abdominis (ours)"
+    ],
+    "median": 1.35,
+    "95 %": 6.32,
+    "greatest": 7.48
+   },
+   "upper edge at the seventh cartilage": {
+    "to": [
+     "costal cartilage"
+    ],
+    "median": 1.83,
+    "95 %": 2.01,
+    "greatest": 2.06
+   },
+   "ribs to the upper edge": {
+    "seventh": 1.59,
+    "eighth": 0.22,
+    "ninth": 0.5,
+    "tenth": 0.12,
+    "eleventh": 0.65,
+    "twelfth": 0.28
+   }
+  },
+  "left-orbicularis-oculi": {
+   "outer edge beside the nose": {
+    "to": [
+     "maxilla",
+     "frontal bone",
+     "nasal bone",
+     "lacrimal bone"
+    ],
+    "median": 1.19,
+    "95 %": 4.29,
+    "greatest": 5.33
+   }
+  },
+  "right-external-oblique": {
+   "nearest point to each rib": {
+    "fifth": 0.04,
+    "sixth": 0.0,
+    "seventh": 0.0,
+    "eighth": 0.0,
+    "ninth": 0.0,
+    "tenth": 0.0,
+    "eleventh": 0.0,
+    "twelfth": 0.0
+   },
+   "top of the front half of the iliac crest to the muscle": {
+    "median": 1.44,
+    "95 %": 2.88,
+    "greatest": 2.89
+   },
+   "pubic tubercle to the muscle": 1.69,
+   "cut edge at the linea semilunaris to the rectus": {
+    "median": 2.23,
+    "95 %": 2.91,
+    "greatest": 4.35
+   }
+  },
+  "right-internal-oblique": {
+   "back edge": {
+    "to": [
+     "thoracolumbar-fascia (ours)"
+    ],
+    "median": 0.6,
+    "95 %": 0.91,
+    "greatest": 1.18
+   },
+   "iliac crest": {
+    "to": [
+     "hip bone"
+    ],
+    "median": 0.1,
+    "95 %": 0.29,
+    "greatest": 0.33
+   },
+   "inguinal ligament": {
+    "to": [
+     "external-oblique (ours)"
+    ],
+    "median": 1.4,
+    "95 %": 3.39,
+    "greatest": 3.7
+   },
+   "pubis": {
+    "to": [
+     "hip bone"
+    ],
+    "median": 2.22,
+    "95 %": 4.05,
+    "greatest": 4.38
+   },
+   "front edge": {
+    "to": [
+     "rectus-abdominis (ours)"
+    ],
+    "median": 0.22,
+    "95 %": 1.21,
+    "greatest": 2.32
+   },
+   "upper edge at the seventh cartilage": {
+    "to": [
+     "costal cartilage"
+    ],
+    "median": 0.09,
+    "95 %": 0.46,
+    "greatest": 0.71
+   },
+   "ribs to the upper edge": {
+    "seventh": 0.01,
+    "eighth": 0.21,
+    "ninth": 2.21,
+    "tenth": 0.22,
+    "eleventh": 0.0,
+    "twelfth": 0.01
+   }
+  },
+  "right-transversus-abdominis": {
+   "back edge": {
+    "to": [
+     "thoracolumbar-fascia (ours)"
+    ],
+    "median": 3.19,
+    "95 %": 5.09,
+    "greatest": 5.58
+   },
+   "back edge to the internal oblique, which lies between it and the fascia": {
+    "to": [
+     "internal-oblique (ours)"
+    ],
+    "median": 1.25,
+    "95 %": 1.5,
+    "greatest": 1.66
+   },
+   "iliac crest": {
+    "to": [
+     "hip bone"
+    ],
+    "median": 0.12,
+    "95 %": 0.58,
+    "greatest": 0.68
+   },
+   "inguinal ligament": {
+    "to": [
+     "external-oblique (ours)"
+    ],
+    "median": 6.32,
+    "95 %": 9.0,
+    "greatest": 9.25
+   },
+   "its edge there to the internal oblique": {
+    "to": [
+     "internal-oblique (ours)"
+    ],
+    "median": 3.1,
+    "95 %": 4.43,
+    "greatest": 4.56
+   },
+   "pubis": {
+    "to": [
+     "hip bone"
+    ],
+    "median": 0.21,
+    "95 %": 1.34,
+    "greatest": 1.34
+   },
+   "front edge": {
+    "to": [
+     "rectus-abdominis (ours)"
+    ],
+    "median": 1.24,
+    "95 %": 4.74,
+    "greatest": 9.39
+   },
+   "upper edge at the seventh cartilage": {
+    "to": [
+     "costal cartilage"
+    ],
+    "median": 1.77,
+    "95 %": 2.04,
+    "greatest": 2.05
+   },
+   "ribs to the upper edge": {
+    "seventh": 1.59,
+    "eighth": 0.27,
+    "ninth": 0.63,
+    "tenth": 0.35,
+    "eleventh": 0.69,
+    "twelfth": 0.4
+   }
+  },
+  "right-orbicularis-oculi": {
+   "outer edge beside the nose": {
+    "to": [
+     "maxilla",
+     "frontal bone",
+     "nasal bone",
+     "lacrimal bone"
+    ],
+    "median": 1.29,
+    "95 %": 2.78,
+    "greatest": 4.24
+   }
+  },
+  "orbicularis-oris": {
+   "muscles that end in it": 10,
+   "their ends are off it by at most": 0.85
+  }
+ },
+ "fibres": {
+  "epicranial-aponeurosis": {
+   "shortest": 129.6,
+   "median": 221.5,
+   "longest": 330.0,
+   "width at the origin": 232.6,
+   "half way": 208.9,
+   "at the insertion": 183.9
+  },
+  "left-buccinator": {
+   "shortest": 21.0,
+   "median": 33.5,
+   "longest": 48.0,
+   "width at the origin": 67.7,
+   "half way": 32.8,
+   "at the insertion": 15.5
+  },
+  "left-depressor-anguli-oris": {
+   "shortest": 29.5,
+   "median": 30.9,
+   "longest": 31.7,
+   "width at the origin": 35.0,
+   "half way": 23.8,
+   "at the insertion": 5.9
+  },
+  "left-frontal-belly-of-occipitofrontalis": {
+   "shortest": 67.6,
+   "median": 102.3,
+   "longest": 107.1,
+   "width at the origin": 64.8,
+   "half way": 66.8,
+   "at the insertion": 47.9
+  },
+  "left-lateral-pterygoid": {
+   "shortest": 18.2,
+   "median": 27.4,
+   "longest": 32.6,
+   "width at the origin": 46.3,
+   "half way": 23.1,
+   "at the insertion": 12.3
+  },
+  "left-latissimus-dorsi": {
+   "shortest": 234.0,
+   "median": 298.6,
+   "longest": 375.1,
+   "width at the origin": 277.0,
+   "half way": 122.0,
+   "at the insertion": 48.2
+  },
+  "left-levator-labii-superioris": {
+   "shortest": 34.4,
+   "median": 39.5,
+   "longest": 41.3,
+   "width at the origin": 22.7,
+   "half way": 18.3,
+   "at the insertion": 13.4
+  },
+  "left-masseter": {
+   "shortest": 21.1,
+   "median": 48.2,
+   "longest": 55.3,
+   "width at the origin": 54.3,
+   "half way": 48.3,
+   "at the insertion": 62.3
+  },
+  "left-medial-pterygoid": {
+   "shortest": 31.6,
+   "median": 37.7,
+   "longest": 39.0,
+   "width at the origin": 38.6,
+   "half way": 34.5,
+   "at the insertion": 35.5
+  },
+  "left-mentalis": {
+   "shortest": 14.9,
+   "median": 18.4,
+   "longest": 19.0,
+   "width at the origin": 7.2,
+   "half way": 9.1,
+   "at the insertion": 11.3
+  },
+  "left-occipital-belly-of-occipitofrontalis": {
+   "shortest": 12.5,
+   "median": 28.8,
+   "longest": 32.0,
+   "width at the origin": 64.2,
+   "half way": 62.1,
+   "at the insertion": 63.6
+  },
+  "left-quadratus-lumborum": {
+   "shortest": 103.6,
+   "median": 123.8,
+   "longest": 126.0,
+   "width at the origin": 45.9,
+   "half way": 32.6,
+   "at the insertion": 50.7
+  },
+  "left-rectus-abdominis": {
+   "shortest": 398.3,
+   "median": 405.2,
+   "longest": 407.2,
+   "width at the origin": 21.7,
+   "half way": 78.2,
+   "at the insertion": 75.9
+  },
+  "left-temporalis": {
+   "shortest": 63.3,
+   "median": 103.1,
+   "longest": 116.0,
+   "width at the origin": 183.8,
+   "half way": 83.5,
+   "at the insertion": 21.5
+  },
+  "left-zygomaticus-major": {
+   "shortest": 45.3,
+   "median": 49.4,
+   "longest": 50.1,
+   "width at the origin": 7.7,
+   "half way": 5.7,
+   "at the insertion": 5.4
+  },
+  "left-zygomaticus-minor": {
+   "shortest": 37.3,
+   "median": 40.5,
+   "longest": 41.0,
+   "width at the origin": 5.8,
+   "half way": 5.4,
+   "at the insertion": 5.5
+  },
+  "right-buccinator": {
+   "shortest": 21.7,
+   "median": 34.3,
+   "longest": 48.5,
+   "width at the origin": 68.6,
+   "half way": 33.5,
+   "at the insertion": 16.0
+  },
+  "right-depressor-anguli-oris": {
+   "shortest": 29.2,
+   "median": 30.7,
+   "longest": 31.9,
+   "width at the origin": 35.0,
+   "half way": 24.0,
+   "at the insertion": 6.1
+  },
+  "right-frontal-belly-of-occipitofrontalis": {
+   "shortest": 67.9,
+   "median": 102.2,
+   "longest": 105.6,
+   "width at the origin": 64.2,
+   "half way": 67.4,
+   "at the insertion": 48.2
+  },
+  "right-lateral-pterygoid": {
+   "shortest": 18.2,
+   "median": 27.9,
+   "longest": 32.5,
+   "width at the origin": 48.3,
+   "half way": 23.0,
+   "at the insertion": 12.8
+  },
+  "right-latissimus-dorsi": {
+   "shortest": 233.8,
+   "median": 298.7,
+   "longest": 374.1,
+   "width at the origin": 276.8,
+   "half way": 122.1,
+   "at the insertion": 48.5
+  },
+  "right-levator-labii-superioris": {
+   "shortest": 34.6,
+   "median": 39.8,
+   "longest": 41.3,
+   "width at the origin": 25.5,
+   "half way": 19.5,
+   "at the insertion": 13.4
+  },
+  "right-masseter": {
+   "shortest": 20.1,
+   "median": 47.7,
+   "longest": 55.2,
+   "width at the origin": 54.5,
+   "half way": 48.3,
+   "at the insertion": 62.3
+  },
+  "right-medial-pterygoid": {
+   "shortest": 32.3,
+   "median": 38.2,
+   "longest": 39.4,
+   "width at the origin": 39.3,
+   "half way": 34.2,
+   "at the insertion": 35.4
+  },
+  "right-mentalis": {
+   "shortest": 14.8,
+   "median": 18.0,
+   "longest": 18.6,
+   "width at the origin": 7.1,
+   "half way": 8.9,
+   "at the insertion": 11.1
+  },
+  "right-occipital-belly-of-occipitofrontalis": {
+   "shortest": 12.7,
+   "median": 29.2,
+   "longest": 32.3,
+   "width at the origin": 64.7,
+   "half way": 62.6,
+   "at the insertion": 64.1
+  },
+  "right-quadratus-lumborum": {
+   "shortest": 103.8,
+   "median": 123.9,
+   "longest": 126.2,
+   "width at the origin": 45.9,
+   "half way": 31.6,
+   "at the insertion": 51.1
+  },
+  "right-rectus-abdominis": {
+   "shortest": 398.0,
+   "median": 405.2,
+   "longest": 407.6,
+   "width at the origin": 21.3,
+   "half way": 76.9,
+   "at the insertion": 74.8
+  },
+  "right-temporalis": {
+   "shortest": 62.8,
+   "median": 103.4,
+   "longest": 116.8,
+   "width at the origin": 183.6,
+   "half way": 83.0,
+   "at the insertion": 20.5
+  },
+  "right-zygomaticus-major": {
+   "shortest": 45.5,
+   "median": 49.7,
+   "longest": 50.4,
+   "width at the origin": 7.7,
+   "half way": 5.7,
+   "at the insertion": 5.5
+  },
+  "right-zygomaticus-minor": {
+   "shortest": 37.5,
+   "median": 40.6,
+   "longest": 41.2,
+   "width at the origin": 5.9,
+   "half way": 5.3,
+   "at the insertion": 5.7
+  }
+ },
+ "thickness": {
+  "epicranial-aponeurosis": {
+   "all": {
+    "median": 0.8,
+    "95 %": 1.16,
+    "greatest": 1.4
+   },
+   "flesh only": null
+  },
+  "left-buccinator": {
+   "all": {
+    "median": 1.51,
+    "95 %": 2.13,
+    "greatest": 2.2
+   },
+   "flesh only": {
+    "median": 1.6,
+    "95 %": 2.13,
+    "greatest": 2.2
+   }
+  },
+  "left-depressor-anguli-oris": {
+   "all": {
+    "median": 0.54,
+    "95 %": 1.39,
+    "greatest": 1.63
+   },
+   "flesh only": {
+    "median": 0.59,
+    "95 %": 1.39,
+    "greatest": 1.63
+   }
+  },
+  "left-external-oblique": {
+   "all": {
+    "median": 3.73,
+    "95 %": 6.3,
+    "greatest": 7.04
+   },
+   "flesh only": {
+    "median": 4.75,
+    "95 %": 6.38,
+    "greatest": 7.04
+   }
+  },
+  "left-frontal-belly-of-occipitofrontalis": {
+   "all": {
+    "median": 0.58,
+    "95 %": 0.89,
+    "greatest": 1.06
+   },
+   "flesh only": {
+    "median": 0.59,
+    "95 %": 0.9,
+    "greatest": 1.06
+   }
+  },
+  "left-internal-oblique": {
+   "all": {
+    "median": 2.22,
+    "95 %": 6.91,
+    "greatest": 8.38
+   },
+   "flesh only": {
+    "median": 3.55,
+    "95 %": 7.21,
+    "greatest": 8.38
+   }
+  },
+  "left-lateral-pterygoid": {
+   "all": {
+    "median": 13.29,
+    "95 %": 16.56,
+    "greatest": 24.34
+   },
+   "flesh only": {
+    "median": 13.52,
+    "95 %": 16.65,
+    "greatest": 24.34
+   }
+  },
+  "left-latissimus-dorsi": {
+   "all": {
+    "median": 8.01,
+    "95 %": 12.65,
+    "greatest": 17.44
+   },
+   "flesh only": {
+    "median": 8.74,
+    "95 %": 12.71,
+    "greatest": 17.44
+   }
+  },
+  "left-levator-labii-superioris": {
+   "all": {
+    "median": 1.69,
+    "95 %": 2.82,
+    "greatest": 3.5
+   },
+   "flesh only": {
+    "median": 1.81,
+    "95 %": 2.82,
+    "greatest": 3.5
+   }
+  },
+  "left-masseter": {
+   "all": {
+    "median": 14.43,
+    "95 %": 16.76,
+    "greatest": 46.96
+   },
+   "flesh only": {
+    "median": 12.85,
+    "95 %": 16.94,
+    "greatest": 42.36
+   }
+  },
+  "left-medial-pterygoid": {
+   "all": {
+    "median": 5.21,
+    "95 %": 11.83,
+    "greatest": 13.71
+   },
+   "flesh only": {
+    "median": 6.04,
+    "95 %": 12.4,
+    "greatest": 13.71
+   }
+  },
+  "left-mentalis": {
+   "all": {
+    "median": 2.77,
+    "95 %": 4.16,
+    "greatest": 4.59
+   },
+   "flesh only": {
+    "median": 3.73,
+    "95 %": 4.23,
+    "greatest": 4.59
+   }
+  },
+  "left-occipital-belly-of-occipitofrontalis": {
+   "all": {
+    "median": 1.0,
+    "95 %": 1.66,
+    "greatest": 1.71
+   },
+   "flesh only": {
+    "median": 1.33,
+    "95 %": 1.68,
+    "greatest": 1.71
+   }
+  },
+  "left-orbicularis-oculi": {
+   "all": {
+    "median": 1.12,
+    "95 %": 1.57,
+    "greatest": 1.79
+   },
+   "flesh only": {
+    "median": 1.12,
+    "95 %": 1.57,
+    "greatest": 1.79
+   }
+  },
+  "left-quadratus-lumborum": {
+   "all": {
+    "median": 11.69,
+    "95 %": 13.73,
+    "greatest": 34.85
+   },
+   "flesh only": {
+    "median": 12.2,
+    "95 %": 14.26,
+    "greatest": 34.85
+   }
+  },
+  "left-rectus-abdominis": {
+   "all": {
+    "median": 9.38,
+    "95 %": 10.31,
+    "greatest": 10.73
+   },
+   "flesh only": {
+    "median": 9.49,
+    "95 %": 10.33,
+    "greatest": 10.73
+   }
+  },
+  "left-temporalis": {
+   "all": {
+    "median": 2.45,
+    "95 %": 9.68,
+    "greatest": 26.32
+   },
+   "flesh only": {
+    "median": 2.33,
+    "95 %": 9.77,
+    "greatest": 26.32
+   }
+  },
+  "left-transversus-abdominis": {
+   "all": {
+    "median": 1.42,
+    "95 %": 3.08,
+    "greatest": 3.83
+   },
+   "flesh only": {
+    "median": 2.01,
+    "95 %": 3.18,
+    "greatest": 3.83
+   }
+  },
+  "left-zygomaticus-major": {
+   "all": {
+    "median": 1.53,
+    "95 %": 2.23,
+    "greatest": 2.27
+   },
+   "flesh only": {
+    "median": 1.57,
+    "95 %": 2.23,
+    "greatest": 2.27
+   }
+  },
+  "left-zygomaticus-minor": {
+   "all": {
+    "median": 1.25,
+    "95 %": 1.82,
+    "greatest": 1.86
+   },
+   "flesh only": {
+    "median": 1.33,
+    "95 %": 1.82,
+    "greatest": 1.86
+   }
+  },
+  "orbicularis-oris": {
+   "all": {
+    "median": 2.25,
+    "95 %": 2.78,
+    "greatest": 3.07
+   },
+   "flesh only": {
+    "median": 2.25,
+    "95 %": 2.78,
+    "greatest": 3.07
+   }
+  },
+  "right-buccinator": {
+   "all": {
+    "median": 1.54,
+    "95 %": 2.17,
+    "greatest": 2.41
+   },
+   "flesh only": {
+    "median": 1.63,
+    "95 %": 2.18,
+    "greatest": 2.41
+   }
+  },
+  "right-depressor-anguli-oris": {
+   "all": {
+    "median": 0.56,
+    "95 %": 1.39,
+    "greatest": 1.65
+   },
+   "flesh only": {
+    "median": 0.6,
+    "95 %": 1.4,
+    "greatest": 1.65
+   }
+  },
+  "right-external-oblique": {
+   "all": {
+    "median": 3.2,
+    "95 %": 6.21,
+    "greatest": 7.07
+   },
+   "flesh only": {
+    "median": 4.32,
+    "95 %": 6.29,
+    "greatest": 7.07
+   }
+  },
+  "right-frontal-belly-of-occipitofrontalis": {
+   "all": {
+    "median": 0.57,
+    "95 %": 0.92,
+    "greatest": 1.14
+   },
+   "flesh only": {
+    "median": 0.58,
+    "95 %": 0.92,
+    "greatest": 1.14
+   }
+  },
+  "right-internal-oblique": {
+   "all": {
+    "median": 2.29,
+    "95 %": 7.02,
+    "greatest": 8.45
+   },
+   "flesh only": {
+    "median": 4.09,
+    "95 %": 7.4,
+    "greatest": 8.45
+   }
+  },
+  "right-lateral-pterygoid": {
+   "all": {
+    "median": 12.39,
+    "95 %": 15.79,
+    "greatest": 18.9
+   },
+   "flesh only": {
+    "median": 12.5,
+    "95 %": 15.95,
+    "greatest": 18.9
+   }
+  },
+  "right-latissimus-dorsi": {
+   "all": {
+    "median": 8.19,
+    "95 %": 12.64,
+    "greatest": 16.65
+   },
+   "flesh only": {
+    "median": 8.77,
+    "95 %": 12.68,
+    "greatest": 16.65
+   }
+  },
+  "right-levator-labii-superioris": {
+   "all": {
+    "median": 1.87,
+    "95 %": 2.8,
+    "greatest": 3.02
+   },
+   "flesh only": {
+    "median": 2.03,
+    "95 %": 2.81,
+    "greatest": 3.02
+   }
+  },
+  "right-masseter": {
+   "all": {
+    "median": 14.05,
+    "95 %": 16.18,
+    "greatest": 47.19
+   },
+   "flesh only": {
+    "median": 12.13,
+    "95 %": 16.15,
+    "greatest": 46.01
+   }
+  },
+  "right-medial-pterygoid": {
+   "all": {
+    "median": 5.63,
+    "95 %": 12.4,
+    "greatest": 14.6
+   },
+   "flesh only": {
+    "median": 6.32,
+    "95 %": 12.78,
+    "greatest": 14.6
+   }
+  },
+  "right-mentalis": {
+   "all": {
+    "median": 2.29,
+    "95 %": 4.14,
+    "greatest": 4.56
+   },
+   "flesh only": {
+    "median": 3.76,
+    "95 %": 4.23,
+    "greatest": 4.56
+   }
+  },
+  "right-occipital-belly-of-occipitofrontalis": {
+   "all": {
+    "median": 1.0,
+    "95 %": 1.66,
+    "greatest": 1.73
+   },
+   "flesh only": {
+    "median": 1.34,
+    "95 %": 1.68,
+    "greatest": 1.73
+   }
+  },
+  "right-orbicularis-oculi": {
+   "all": {
+    "median": 1.11,
+    "95 %": 1.56,
+    "greatest": 1.74
+   },
+   "flesh only": {
+    "median": 1.11,
+    "95 %": 1.56,
+    "greatest": 1.74
+   }
+  },
+  "right-quadratus-lumborum": {
+   "all": {
+    "median": 11.94,
+    "95 %": 14.62,
+    "greatest": 33.49
+   },
+   "flesh only": {
+    "median": 12.37,
+    "95 %": 15.96,
+    "greatest": 33.49
+   }
+  },
+  "right-rectus-abdominis": {
+   "all": {
+    "median": 9.35,
+    "95 %": 10.33,
+    "greatest": 11.04
+   },
+   "flesh only": {
+    "median": 9.45,
+    "95 %": 10.36,
+    "greatest": 11.04
+   }
+  },
+  "right-temporalis": {
+   "all": {
+    "median": 2.16,
+    "95 %": 9.31,
+    "greatest": 12.71
+   },
+   "flesh only": {
+    "median": 2.16,
+    "95 %": 9.61,
+    "greatest": 12.71
+   }
+  },
+  "right-transversus-abdominis": {
+   "all": {
+    "median": 1.43,
+    "95 %": 3.35,
+    "greatest": 4.34
+   },
+   "flesh only": {
+    "median": 1.96,
+    "95 %": 3.44,
+    "greatest": 4.34
+   }
+  },
+  "right-zygomaticus-major": {
+   "all": {
+    "median": 1.33,
+    "95 %": 2.2,
+    "greatest": 2.3
+   },
+   "flesh only": {
+    "median": 1.43,
+    "95 %": 2.2,
+    "greatest": 2.3
+   }
+  },
+  "right-zygomaticus-minor": {
+   "all": {
+    "median": 1.14,
+    "95 %": 1.75,
+    "greatest": 1.85
+   },
+   "flesh only": {
+    "median": 1.26,
+    "95 %": 1.75,
+    "greatest": 1.85
+   }
+  },
+  "thoracolumbar-fascia": {
+   "all": {
+    "median": 1.55,
+    "95 %": 2.44,
+    "greatest": 11.39
+   },
+   "flesh only": null
+  }
+ },
+ "beside published measurements (mm, cm3)": [
+  {
+   "part": "rectus-abdominis",
+   "what": "thickness 2-3 cm above the navel",
+   "drawn": {
+    "left": 10.2,
+    "right": 10.2
+   },
+   "published": "left 10.4 +/- 1.9, right 10.3 +/- 1.8 (75 men, ultrasound)",
+   "source": "belly-wall-ultrasound-2016"
+  },
+  {
+   "part": "external-oblique",
+   "what": "thickness at the front axillary line",
+   "drawn": {
+    "left": 3.8,
+    "right": 3.5
+   },
+   "published": "left 5.4 +/- 1.3, right 5.7 +/- 1.2 (75 men)",
+   "source": "belly-wall-ultrasound-2016"
+  },
+  {
+   "part": "internal-oblique",
+   "what": "thickness at the front axillary line",
+   "drawn": {
+    "left": 3.3,
+    "right": 3.7
+   },
+   "published": "left 8.5 +/- 2.0, right 8.9 +/- 2.3 (75 men)",
+   "source": "belly-wall-ultrasound-2016"
+  },
+  {
+   "part": "transversus-abdominis",
+   "what": "thickness at the front axillary line",
+   "drawn": {
+    "left": 1.3,
+    "right": 1.1
+   },
+   "published": "left 3.8 +/- 1.0, right 4.5 +/- 0.9 (75 men)",
+   "source": "belly-wall-ultrasound-2016"
+  },
+  {
+   "part": "internal-oblique",
+   "what": "thickness further back, clear of the colon",
+   "drawn": {
+    "left": 6.9,
+    "right": 6.7
+   },
+   "published": "as above",
+   "source": "belly-wall-ultrasound-2016"
+  },
+  {
+   "part": "transversus-abdominis",
+   "what": "thickness further back, clear of the colon",
+   "drawn": {
+    "left": 2.7,
+    "right": 2.9
+   },
+   "published": "as above",
+   "source": "belly-wall-ultrasound-2016"
+  },
+  {
+   "part": "quadratus-lumborum",
+   "what": "volume",
+   "drawn": {
+    "left": 31.8,
+    "right": 30.9
+   },
+   "published": "32.6 a side: 65.2 for both sides together, L1 to S1 (CT and MRI)",
+   "source": "back-muscles-3d-2026"
+  },
+  {
+   "part": "rectus-abdominis",
+   "what": "distance between the two muscles at the navel (width of the linea alba)",
+   "drawn": 15.6,
+   "published": "20.3 +/- 12.0 (120 adults, CT)",
+   "source": "belly-wall-ct-2020"
+  },
+  {
+   "part": "rectus-abdominis",
+   "what": "linea semilunaris from the midline at the navel",
+   "drawn": 73.2,
+   "published": "about 70",
+   "source": "gray-1918"
+  },
+  {
+   "part": "latissimus-dorsi",
+   "what": "thickness of the flesh",
+   "drawn": {
+    "left": 8.7,
+    "right": 8.8
+   },
+   "published": "13.0 +/- 2.3 at rest (44 healthy adults, ultrasound)",
+   "source": "latissimus-ultrasound-2019"
+  },
+  {
+   "part": "latissimus-dorsi",
+   "what": "width of the tendon at the humerus",
+   "drawn": {
+    "left": 48.2,
+    "right": 48.5
+   },
+   "published": "48.4 +/- 11.7 (32 tendons)",
+   "source": "latissimus-tendon-2026"
+  },
+  {
+   "part": "thoracolumbar-fascia",
+   "what": "thickness",
+   "drawn": 1.55,
+   "published": "1.63 +/- 0.38 and 1.88 +/- 0.60 on the two sides (46 weightlifters)",
+   "source": "fascia-ultrasound-2025"
+  },
+  {
+   "part": "masseter",
+   "what": "thickness of the thickest twentieth",
+   "drawn": {
+    "left": 16.9,
+    "right": 16.1
+   },
+   "published": "9.7 +/- 1.5 at rest (20 men); 11.8 +/- 1.2 at rest (25 men)",
+   "source": "masseter-ultrasound-1991, masseter-ultrasound-2001"
+  },
+  {
+   "part": "masseter",
+   "what": "volume",
+   "drawn": {
+    "left": 18.3,
+    "right": 17.9
+   },
+   "published": "17.6 falling to 16.1 in ten years (93 adults, CT); 29.5 (12 adults, MRI)",
+   "source": "chewing-muscles-ct-2026, chewing-muscles-mri-2009"
+  },
+  {
+   "part": "temporalis",
+   "what": "volume",
+   "drawn": {
+    "left": 19.7,
+    "right": 18.6
+   },
+   "published": "20.1 falling to 16.3 in ten years (93 adults, CT)",
+   "source": "chewing-muscles-ct-2026"
+  },
+  {
+   "part": "lateral-pterygoid",
+   "what": "volume",
+   "drawn": {
+    "left": 4.0,
+    "right": 3.9
+   },
+   "published": "9.5 left, 10.2 right (12 adults, MRI)",
+   "source": "chewing-muscles-mri-2009"
+  },
+  {
+   "part": "medial-pterygoid",
+   "what": "volume",
+   "drawn": {
+    "left": 4.7,
+    "right": 5.2
+   },
+   "published": "8.7 left, 8.9 right (12 adults, MRI)",
+   "source": "chewing-muscles-mri-2009"
+  },
+  {
+   "part": "frontal-belly-of-occipitofrontalis",
+   "what": "thickness",
+   "drawn": {
+    "left": 0.6,
+    "right": 0.6
+   },
+   "published": "0.35 (93 men, ultrasound)",
+   "source": "forehead-ultrasound-2025"
+  },
+  {
+   "part": "occipital-belly-of-occipitofrontalis",
+   "what": "width",
+   "drawn": {
+    "left": 62.1,
+    "right": 62.6
+   },
+   "published": "60.9 +/- 8.7 (26 half heads)",
+   "source": "occipital-belly-2015"
+  },
+  {
+   "part": "occipital-belly-of-occipitofrontalis",
+   "what": "height",
+   "drawn": {
+    "left": 28.8,
+    "right": 29.2
+   },
+   "published": "31.7 +/- 7.5 (26 half heads)",
+   "source": "occipital-belly-2015"
+  },
+  {
+   "part": "orbicularis-oculi",
+   "what": "thickness",
+   "drawn": {
+    "left": 1.1,
+    "right": 1.1
+   },
+   "published": "1.56 +/- 0.45 (52 adults, ultrasound); 0.74 +/- 0.11 in the upper lid",
+   "source": "eye-ring-ultrasound-2025, upper-lid-ultrasound-2007"
+  },
+  {
+   "part": "levator-labii-superioris",
+   "what": "length",
+   "drawn": {
+    "left": 39.5,
+    "right": 39.8
+   },
+   "published": "24.7 (20 half faces)",
+   "source": "levator-labii-1997"
+  },
+  {
+   "part": "levator-labii-superioris",
+   "what": "width at the origin",
+   "drawn": {
+    "left": 22.7,
+    "right": 25.5
+   },
+   "published": "16.0",
+   "source": "levator-labii-1997"
+  },
+  {
+   "part": "levator-labii-superioris",
+   "what": "width at the insertion",
+   "drawn": {
+    "left": 13.4,
+    "right": 13.4
+   },
+   "published": "11.2",
+   "source": "levator-labii-1997"
+  },
+  {
+   "part": "levator-labii-superioris",
+   "what": "thickness of the thickest twentieth",
+   "drawn": {
+    "left": 2.8,
+    "right": 2.8
+   },
+   "published": "3.57",
+   "source": "levator-labii-1997"
+  },
+  {
+   "part": "zygomaticus-major",
+   "what": "length",
+   "drawn": {
+    "left": 49.4,
+    "right": 49.7
+   },
+   "published": "41.8 +/- 6.2 (75 older patients, CT)",
+   "source": "zygomaticus-major-ct-2026"
+  },
+  {
+   "part": "zygomaticus-major",
+   "what": "width at the origin",
+   "drawn": {
+    "left": 7.7,
+    "right": 7.7
+   },
+   "published": "6.0 +/- 1.4",
+   "source": "zygomaticus-major-ct-2026"
+  },
+  {
+   "part": "zygomaticus-major",
+   "what": "width at the insertion",
+   "drawn": {
+    "left": 5.4,
+    "right": 5.5
+   },
+   "published": "4.4 +/- 1.4",
+   "source": "zygomaticus-major-ct-2026"
+  },
+  {
+   "part": "depressor-anguli-oris",
+   "what": "width at the origin",
+   "drawn": {
+    "left": 35.0,
+    "right": 35.0
+   },
+   "published": "39 (10 half faces)",
+   "source": "depressor-anguli-2021"
+  },
+  {
+   "part": "mentalis",
+   "what": "length",
+   "drawn": {
+    "left": 18.4,
+    "right": 18.0
+   },
+   "published": "18.0 +/- 3.9 (44 muscles)",
+   "source": "mentalis-2021"
+  },
+  {
+   "part": "mentalis",
+   "what": "width half way",
+   "drawn": {
+    "left": 9.1,
+    "right": 8.9
+   },
+   "published": "10.9 +/- 3.0",
+   "source": "mentalis-2021"
+  },
+  {
+   "part": "mentalis",
+   "what": "thickness of the thickest twentieth",
+   "drawn": {
+    "left": 4.2,
+    "right": 4.2
+   },
+   "published": "4.0 +/- 1.4",
+   "source": "mentalis-2021"
+  },
+  {
+   "part": "buccinator, epicranial-aponeurosis, occipital-belly-of-occipitofrontalis",
+   "what": "thickness",
+   "drawn": "see \"thickness\"",
+   "published": "none found",
+   "source": ""
+  }
+ ],
+ "left and right: distance of a bone from the mirror image of its partner, or of itself in the middle": {
+  "hip bone": {
+   "median": 0.15,
+   "95 %": 1.08,
+   "greatest": 3.37
+  },
+  "humerus": {
+   "median": 0.05,
+   "95 %": 0.19,
+   "greatest": 0.56
+  },
+  "scapula": {
+   "median": 0.01,
+   "95 %": 0.03,
+   "greatest": 0.08
+  },
+  "temporal bone": {
+   "median": 0.68,
+   "95 %": 1.3,
+   "greatest": 1.72
+  },
+  "zygomatic bone": {
+   "median": 0.93,
+   "95 %": 2.46,
+   "greatest": 3.3
+  },
+  "maxilla": {
+   "median": 0.71,
+   "95 %": 2.66,
+   "greatest": 4.62
+  },
+  "parietal bone": {
+   "median": 1.01,
+   "95 %": 4.91,
+   "greatest": 10.0
+  },
+  "nasal bone": {
+   "median": 1.81,
+   "95 %": 4.53,
+   "greatest": 4.85
+  },
+  "palatine bone": {
+   "median": 0.64,
+   "95 %": 1.42,
+   "greatest": 2.13
+  },
+  "lacrimal bone": {
+   "median": 1.22,
+   "95 %": 4.08,
+   "greatest": 4.58
+  },
+  "fifth rib": {
+   "median": 0.64,
+   "95 %": 1.24,
+   "greatest": 1.34
+  },
+  "sixth rib": {
+   "median": 0.71,
+   "95 %": 1.89,
+   "greatest": 3.43
+  },
+  "seventh rib": {
+   "median": 0.69,
+   "95 %": 1.25,
+   "greatest": 1.38
+  },
+  "eighth rib": {
+   "median": 0.72,
+   "95 %": 1.26,
+   "greatest": 1.34
+  },
+  "ninth rib": {
+   "median": 0.76,
+   "95 %": 1.26,
+   "greatest": 1.34
+  },
+  "tenth rib": {
+   "median": 0.81,
+   "95 %": 1.26,
+   "greatest": 1.35
+  },
+  "eleventh rib": {
+   "median": 0.77,
+   "95 %": 1.24,
+   "greatest": 1.33
+  },
+  "twelfth rib": {
+   "median": 0.73,
+   "95 %": 1.25,
+   "greatest": 1.35
+  },
+  "fifth costal cartilage": {
+   "median": 0.03,
+   "95 %": 0.08,
+   "greatest": 0.18
+  },
+  "sixth costal cartilage": {
+   "median": 0.03,
+   "95 %": 0.09,
+   "greatest": 0.18
+  },
+  "seventh costal cartilage": {
+   "median": 0.59,
+   "95 %": 1.16,
+   "greatest": 1.33
+  },
+  "mandible": {
+   "median": 0.73,
+   "95 %": 1.29,
+   "greatest": 1.52
+  },
+  "frontal bone": {
+   "median": 0.61,
+   "95 %": 2.2,
+   "greatest": 4.41
+  },
+  "occipital bone": {
+   "median": 0.58,
+   "95 %": 1.31,
+   "greatest": 2.59
+  },
+  "sphenoid": {
+   "median": 0.56,
+   "95 %": 1.36,
+   "greatest": 3.94
+  },
+  "sacrum": {
+   "median": 0.61,
+   "95 %": 1.25,
+   "greatest": 1.52
+  },
+  "skin": {
+   "median": 0.67,
+   "95 %": 1.23,
+   "greatest": 1.51
+  }
+ }
+}

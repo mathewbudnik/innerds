@@ -1,0 +1,171 @@
+{
+  "cortex_surface_living": [
+    {"hex": "#c38c84", "from": "living-cortex-pink", "box": [1176, 721, 1236, 771], "note": "crown, right"},
+    {"hex": "#d3a196", "from": "living-cortex-pink", "box": [661, 256, 721, 292], "note": "crown, middle"},
+    {"hex": "#d7a18e", "from": "living-cortex-pink", "box": [158, 138, 202, 178], "note": "crown, left"},
+    {"hex": "#e28190", "from": "living-cortex-lilac", "box": [455, 202, 477, 220], "note": "crown under a microscope lamp (redder)"},
+    {"hex": "#f699a2", "from": "living-cortex-lilac", "box": [423, 372, 445, 390], "note": "crown under a microscope lamp, brightest part"}
+  ],
+  "vein_in_groove_living": [
+    {"hex": "#6a2838", "from": "living-cortex-pink", "box": [1095, 63, 1109, 113], "note": "thick vein, right"},
+    {"hex": "#5c3c4b", "from": "living-cortex-pink", "box": [523, 998, 537, 1048], "note": "dark vein, below"},
+    {"hex": "#873253", "from": "living-cortex-lilac", "box": [417, 161, 425, 185], "note": "vein beside a crown, microscope lamp"}
+  ],
+  "membrane_over_groove_living": [
+    {"hex": "#826b80", "from": "living-cortex-pink", "box": [781, 789, 817, 817], "note": "bluish haze over a wide groove"},
+    {"hex": "#996a8f", "from": "living-cortex-lilac", "box": [286, 353, 310, 373], "note": "lilac haze over the side groove, microscope lamp"}
+  ],
+  "small_artery_living": [
+    {"hex": "#b64c51", "from": "living-cortex-pink", "box": [475, 130, 483, 150], "note": "red twig on a crown"},
+    {"hex": "#b5182e", "from": "living-cortex-lilac", "box": [565, 334, 577, 338], "note": "red twig on a crown, microscope lamp"}
+  ],
+  "cortex_surface_fresh": [
+    {"hex": "#deabb0", "from": "fresh-whole-above", "box": [492, 159, 508, 173], "note": "crown between the red twigs"},
+    {"hex": "#dda9b3", "from": "fresh-whole-above", "box": [719, 667, 735, 681], "note": "crown between the red twigs"}
+  ],
+  "vein_in_groove_fresh": [
+    {"hex": "#221c21", "from": "fresh-whole-above", "box": [1043, 251, 1050, 281], "note": "full of dark blood"},
+    {"hex": "#464057", "from": "fresh-whole-above", "box": [632, 636, 642, 660], "note": "full of dark blood"},
+    {"hex": "#a46c8e", "from": "fresh-whole-above", "box": [649, 156, 661, 172], "note": "seen through the membrane: lilac"}
+  ],
+  "small_artery_fresh": [
+    {"hex": "#bc2a44", "from": "fresh-whole-above", "box": [903, 191, 907, 197], "note": "red twig"}
+  ],
+  "cortex_cut_fresh": [
+    {"hex": "#e5c2c2", "from": "fresh-whole-above", "box": [291, 490, 317, 516], "note": "frontal cut face"},
+    {"hex": "#d5afb2", "from": "fresh-whole-above", "box": [333, 756, 355, 780], "note": "frontal cut face"}
+  ],
+  "white_matter_cut_fresh": [
+    {"hex": "#ebdcdf", "from": "fresh-whole-above", "box": [312, 678, 356, 714], "note": "frontal cut face, flash light, close to white-out"}
+  ],
+  "cerebellum_surface_fresh": [
+    {"hex": "#cfa0a9", "from": "fresh-whole-above", "box": [984, 519, 1000, 533], "note": "one leaf"},
+    {"hex": "#b48796", "from": "fresh-whole-above", "box": [1106, 581, 1113, 593], "note": "one leaf, in shade"}
+  ],
+  "cerebellum_line_between_leaves_fresh": [
+    {"hex": "#78263e", "from": "fresh-whole-above", "box": [1099, 568, 1102, 580], "note": "dark red line with a vessel in it"}
+  ],
+  "cortex_surface_fixed": [
+    {"hex": "#c9b9ad", "from": "fixed-side", "box": [1444, 817, 1494, 857], "note": "side"},
+    {"hex": "#ab9d93", "from": "fixed-base", "box": [1133, 701, 1183, 741], "note": "temporal lobe from below"},
+    {"hex": "#c2b1a3", "from": "fixed-base", "box": [888, 177, 924, 207], "note": "frontal lobe from below"}
+  ],
+  "membrane_over_groove_fixed": [
+    {"hex": "#a5a2ab", "from": "fixed-side", "box": [661, 465, 681, 495], "note": "milky"},
+    {"hex": "#78798b", "from": "fixed-side", "box": [1054, 1073, 1082, 1091], "note": "milky, over the side groove"}
+  ],
+  "vein_in_groove_fixed": [
+    {"hex": "#7a767c", "from": "fixed-side", "box": [1496, 255, 1502, 273], "note": "thin vein"},
+    {"hex": "#504f5d", "from": "fixed-base", "box": [354, 556, 360, 582], "note": "blue-black"}
+  ],
+  "basilar_artery_fixed": [
+    {"hex": "#566985", "from": "fixed-base", "box": [867, 1008, 879, 1048], "note": "an artery: blue-gray only because the blood is old (by eye)"}
+  ],
+  "pons_surface_fixed": [
+    {"hex": "#cac9c8", "from": "fixed-base", "box": [734, 1017, 748, 1031], "note": "left half, between vessels"},
+    {"hex": "#bfbab6", "from": "fixed-base", "box": [923, 1069, 941, 1085], "note": "right half, between vessels"},
+    {"hex": "#baa156", "from": "fixed-brain-stem", "box": [180, 350, 200, 366], "note": "front; strongly yellowed (by eye)"}
+  ],
+  "medulla_surface_fixed": [
+    {"hex": "#c7bfb8", "from": "fixed-base", "box": [817, 1241, 835, 1257], "note": "front, pyramid"},
+    {"hex": "#9f8a4e", "from": "fixed-brain-stem", "box": [155, 454, 169, 470], "note": "front; strongly yellowed (by eye)"}
+  ],
+  "olfactory_tract_fixed": [
+    {"hex": "#c3b9ad", "from": "fixed-base", "box": [853, 418, 889, 430], "note": "cream band"}
+  ],
+  "nerve_root_fixed": [
+    {"hex": "#dcdcd7", "from": "midbrain-and-nerve-roots", "box": [253, 1130, 271, 1148], "note": "oculomotor nerve"},
+    {"hex": "#e2e3df", "from": "midbrain-and-nerve-roots", "box": [879, 1516, 899, 1536], "note": "trigeminal root"}
+  ],
+  "cerebellum_surface_fixed": [
+    {"hex": "#ada19e", "from": "fixed-base", "box": [1105, 1244, 1121, 1258], "note": "one leaf, from below"},
+    {"hex": "#c8bec0", "from": "fixed-base", "box": [581, 1291, 597, 1305], "note": "one leaf, from below"}
+  ],
+  "cortex_cut_fixed": [
+    {"hex": "#b38d5d", "from": "sliced-pink-core", "box": [705, 626, 733, 648], "note": "tan rim; if the board is taken as white: #a58e77"},
+    {"hex": "#b79161", "from": "sliced-pink-core", "box": [299, 1256, 323, 1284], "note": "tan rim; if the board is taken as white: #a9927c"}
+  ],
+  "cortex_cut_unfixed": [
+    {"hex": "#c07d5f", "from": "sliced-pink-core", "box": [1012, 648, 1036, 657], "note": "pink core, fold floor; if the board is taken as white: #b27e79"},
+    {"hex": "#bc8563", "from": "sliced-pink-core", "box": [706, 683, 730, 692], "note": "pink core, fold floor; if the board is taken as white: #ae867e"}
+  ],
+  "white_matter_cut_fixed": [
+    {"hex": "#c6a475", "from": "sliced-pink-core", "box": [336, 1278, 350, 1308], "note": "tan rim; if the board is taken as white: #b7a594"},
+    {"hex": "#daba8b", "from": "sliced-pink-core", "box": [651, 724, 665, 748], "note": "tan rim; if the board is taken as white: #cabbb0"}
+  ],
+  "white_matter_cut_unfixed": [
+    {"hex": "#e7b18d", "from": "sliced-pink-core", "box": [770, 704, 788, 722], "note": "pink core, pale part; if the board is taken as white: #d6b2b2"},
+    {"hex": "#daa07c", "from": "sliced-pink-core", "box": [756, 646, 780, 658], "note": "pink core, pink part; if the board is taken as white: #caa19d"}
+  ],
+  "blood_point_in_white_matter": [
+    {"hex": "#580400", "from": "sliced-pink-core", "box": [1039, 738, 1043, 742], "note": "cut vessel; if the board is taken as white: #510500"}
+  ],
+  "corpus_callosum_cut": [
+    {"hex": "#d9b58b", "from": "sliced-pink-core", "box": [306, 1383, 330, 1391], "note": "arched band; if the board is taken as white: #c9b6b0"},
+    {"hex": "#e0bd90", "from": "sliced-pink-core", "box": [867, 707, 887, 715], "note": "left arm; if the board is taken as white: #cfbeb6"}
+  ],
+  "caudate_cut_fixed": [
+    {"hex": "#a98157", "from": "sliced-pink-core", "box": [259, 1409, 283, 1437], "note": "head; if the board is taken as white: #9c826f"},
+    {"hex": "#a78256", "from": "sliced-pink-core", "box": [340, 1401, 360, 1429], "note": "head; if the board is taken as white: #9a836e"}
+  ],
+  "putamen_cut_unfixed": [
+    {"hex": "#af6549", "from": "sliced-pink-core", "box": [209, 1440, 237, 1466], "note": "pink core; if the board is taken as white: #a2665e"},
+    {"hex": "#b87152", "from": "sliced-pink-core", "box": [774, 787, 794, 821], "note": "pink core; if the board is taken as white: #aa7269"}
+  ],
+  "globus_pallidus_cut_unfixed": [
+    {"hex": "#bf7f5a", "from": "sliced-pink-core", "box": [826, 800, 838, 814], "note": "beside the putamen; if the board is taken as white: #b18074"}
+  ],
+  "thalamus_cut_fixed": [
+    {"hex": "#a67e57", "from": "sliced-pink-core", "box": [933, 744, 953, 772], "note": "inner part; if the board is taken as white: #997f6f"}
+  ],
+  "thalamus_cut_unfixed": [
+    {"hex": "#b17254", "from": "sliced-pink-core", "box": [977, 737, 1001, 765], "note": "outer part; if the board is taken as white: #a4736b"}
+  ],
+  "cerebellar_cortex_cut_fixed": [
+    {"hex": "#7f5f40", "from": "sliced-pink-core", "box": [2328, 1416, 2342, 1426], "note": "between two white branches; if the board is taken as white: #756053"}
+  ],
+  "cerebellar_white_matter_cut_unfixed": [
+    {"hex": "#ae7858", "from": "sliced-pink-core", "box": [2016, 1420, 2042, 1440], "note": "core; if the board is taken as white: #a17970"}
+  ],
+  "pons_cut_fixed": [
+    {"hex": "#9c7b55", "from": "sliced-pink-core", "box": [2144, 1458, 2178, 1474], "note": "horizontal cut; if the board is taken as white: #907c6d"},
+    {"hex": "#f8ead2", "from": "midbrain-and-nerve-roots", "box": [294, 626, 334, 656], "note": "cut across; crosswise bands"}
+  ],
+  "substantia_nigra_cut_fixed": [
+    {"hex": "#d1b99b", "from": "midbrain-and-nerve-roots", "box": [547, 568, 565, 588], "note": "gray arch, panel A"},
+    {"hex": "#c9b08e", "from": "midbrain-and-nerve-roots", "box": [1165, 577, 1181, 597], "note": "gray arch, panel B"},
+    {"hex": "#a07c5c", "from": "midbrain-and-nerve-roots", "box": [1117, 528, 1137, 540], "note": "darker front rim of the arch, panel B"}
+  ],
+  "red_nucleus_cut_fixed": [
+    {"hex": "#f5dec3", "from": "midbrain-and-nerve-roots", "box": [474, 601, 502, 629], "note": "faint pink disc, panel A"},
+    {"hex": "#f4d9be", "from": "midbrain-and-nerve-roots", "box": [1100, 593, 1118, 621], "note": "faint pink disc, panel B"}
+  ],
+  "cerebral_crus_cut_fixed": [
+    {"hex": "#efe1cc", "from": "midbrain-and-nerve-roots", "box": [642, 562, 678, 582], "note": "panel A"},
+    {"hex": "#ecdfc8", "from": "midbrain-and-nerve-roots", "box": [1242, 570, 1278, 598], "note": "panel B"}
+  ],
+  "fornix_surface_fixed": [
+    {"hex": "#c0baa6", "from": "dissection-inner-side", "box": [535, 113, 542, 120], "note": "body of the fornix beside the label bf, panel B; no white reference in this picture"}
+  ],
+  "caudate_surface_fixed": [
+    {"hex": "#ad9875", "from": "dissection-inner-side", "box": [527, 92, 541, 100], "note": "bulge in the ventricle wall, panel B (labeled cau in panels C, D and F); no white reference in this picture"}
+  ],
+  "hippocampus_surface_fixed": [
+    {"hex": "#baae8d", "from": "dissection-inner-side", "box": [493, 213, 507, 217], "note": "head of the hippocampus beside the label hhipp, panel B; no white reference in this picture"}
+  ],
+  "thalamus_inner_face_fixed": [
+    {"hex": "#b7b19f", "from": "dissection-inner-side", "box": [480, 115, 504, 129], "note": "seen from the midline, panel B; no white reference in this picture"}
+  ],
+  "optic_radiation_fixed": [
+    {"hex": "#d0c9d0", "from": "dissection-outer-side", "box": [281, 479, 317, 489], "note": "fibers beside the label or, panel C; no white reference in this picture"}
+  ],
+  "light_check_white_board": [
+    {"hex": "#ead7ac", "from": "sliced-pink-core", "box": [563, 915, 599, 955], "note": "white cutting board beside the slices: shows the warm cast"}
+  ],
+  "light_check_white_paper": [
+    {"hex": "#e0e8ea", "from": "fixed-side", "box": [478, 98, 598, 158], "note": "white paper: slightly blue"}
+  ],
+  "light_check_white_glove": [
+    {"hex": "#ded6d7", "from": "fresh-whole-above", "box": [342, 5, 402, 23], "note": "white glove: neutral light"}
+  ]
+}

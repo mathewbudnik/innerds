@@ -1,0 +1,150 @@
+[
+ {
+  "id": "superior-mesenteric-artery",
+  "name": "Superior mesenteric artery",
+  "systems": [
+   "circulatory",
+   "digestive"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The arteries to the small intestine were modeled new in the mesentery of this body, to the number, branching and widths that the sources give; the place of each arch is approximate, and only some of the fine straight vessels are drawn.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "piersol1919",
+   "conley2010",
+   "jejunal2025",
+   "ileal2025",
+   "sp-sma"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "portal-vein",
+  "name": "Portal vein and its branches",
+  "systems": [
+   "circulatory",
+   "digestive"
+  ],
+  "kind": "portal",
+  "status": "schematic",
+  "note": "The veins of the small intestine were modeled new beside its arteries; they are fewer and thinner than in most people, because the main vein they run to is thin in this body.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "ileal2025",
+   "jejunal2025",
+   "sp-smv",
+   "veins2013"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "celiac-arteries",
+  "name": "Celiac trunk and its branches",
+  "systems": [
+   "circulatory",
+   "digestive"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The artery of the gallbladder and the short arteries of the stomach were modeled new; the width of the short arteries is an estimate, because no published figure was found.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "cystic2016",
+   "sp-gallbladder",
+   "shortgastric2025",
+   "sp-stomach"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "anal-sphincter",
+  "name": "External anal sphincter",
+  "systems": [
+   "muscular",
+   "digestive"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "The external sphincter was modeled new as one closed sleeve, about 6 to 7 millimeters thick as in ultrasound measurements, though some sources give as little as 3; the wedge of firm tissue that ties it to the coccyx is only roughly drawn.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "sp-anal",
+   "ultrasound2022",
+   "knowles2008",
+   "williams2001",
+   "wu2018",
+   "sp-perineal-body",
+   "ligament2011"
+  ],
+  "in_place_of": [
+   "FJ2543",
+   "FJ2548"
+  ]
+ },
+ {
+  "id": "perineal-muscles",
+  "name": "Superficial transverse perineal muscles",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "These small muscles and the perineal body between them were modeled new; their thickness is an estimate, and the muscles that lie on the outer sex organs are left out on purpose.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "sp-perineal-body",
+   "wu2018"
+  ]
+ },
+ {
+  "id": "rectum",
+  "name": "Rectum",
+  "systems": [
+   "digestive"
+  ],
+  "kind": "rectum",
+  "status": "schematic",
+  "note": "The lower end, where the rectum bends and narrows into the anal canal, was modeled new to published sizes, because in the source body it ended in a blunt sac; the folds and ridges inside are not shown.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "sp-anal",
+   "sp-rectum",
+   "angle2024"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "urethra",
+  "name": "Urethra",
+  "systems": [
+   "urinary",
+   "reproductive"
+  ],
+  "kind": "duct",
+  "status": "schematic",
+  "note": "Its width was modeled new to published sizes, with the wider stretch just before the opening; its course is that of the source body, which makes it about 17 centimeters long, a little shorter than in most men.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "urethra2026a",
+   "urethra2026b",
+   "fossa2020",
+   "urethra2024"
+  ],
+  "in_place_of": []
+ }
+]

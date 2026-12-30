@@ -1,0 +1,38 @@
+{
+ "inferior-oblique": {
+  "azimuth": 90,
+  "elevation": -30
+ },
+ "inferior-rectus": {
+  "azimuth": -90,
+  "elevation": -60
+ },
+ "lateral-rectus": {
+  "azimuth": 90,
+  "elevation": 0
+ },
+ "levator": {
+  "azimuth": -30,
+  "elevation": 60
+ },
+ "medial-rectus": {
+  "azimuth": -60,
+  "elevation": 0
+ },
+ "optic-nerve": {
+  "azimuth": 120,
+  "elevation": -30
+ },
+ "superior-oblique": {
+  "azimuth": 90,
+  "elevation": 60
+ },
+ "superior-rectus": {
+  "azimuth": 90,
+  "elevation": 30
+ },
+ "tendon-ring": {
+  "azimuth": 60,
+  "elevation": 60
+ }
+}

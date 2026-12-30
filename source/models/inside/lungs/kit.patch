@@ -1,0 +1,87 @@
+diff -ru a/models/body/build.py b/models/body/build.py
+--- a/models/body/build.py	2026-12-27 15:24:40
++++ b/models/body/build.py	2026-12-27 15:24:40
+@@ -89,15 +89,20 @@
+ scene.render.bake.target = 'VERTEX_COLORS'
+ 
+ 
++_, first, copy = np.unique(np.column_stack([part_of, V.round(6), N.round(2)]), axis=0, return_index=True, return_inverse=True)  # the copies of a point along the border of two painted pieces are one point and see one light
++copy = copy.ravel()
++
++
+ def openness(which, distance, apart=False):
+     """For every point of some parts, how much open space it sees within a distance, 0 to 1. `apart` first moves the
+     parts out of each other's way, so that each is only ever shaded by itself."""
+-    pick = np.isin(part_of, which)
++    pick = np.isin(part_of[first], which)
+     renumber = np.cumsum(pick) - 1
+-    f = renumber[F[pick[F[:, 0]]]]
+-    v = V[pick].copy()
++    f = copy[F]
++    f = renumber[f[pick[f[:, 0]]]]
++    v = V[first][pick].copy()
+     if apart:
+-        k = part_of[pick]
++        k = part_of[first][pick]
+         v += np.stack([k % 25, k // 25, np.zeros(len(k))], 1) * 2.5
+     me = surface('shade', v, f)
+     colours = me.color_attributes.new('shade', 'FLOAT_COLOR', 'POINT')
+@@ -114,9 +119,9 @@
+     assert out[::4].max() > .5, 'the light came back black: no point sees open space'
+     bpy.data.objects.remove(ob)
+     bpy.data.meshes.remove(me)
+-    full = np.ones(len(V))
++    full = np.ones(len(first))
+     full[pick] = out[::4]
+-    return full
++    return full[copy]
+ 
+ 
+ alone = openness(range(len(ids)), REACH, apart=True)
+@@ -140,10 +145,12 @@
+         mine = part_of == i
+         near[mine] = openness(solid + [i], size)[mine]
+     near = ((near / by_itself - .05) / .95).clip(0, 1)  # what gets a twentieth of the light looks black beside the rest
+-    a, b = np.unique(np.sort(np.concatenate([F[:, [0, 1]], F[:, [1, 2]], F[:, [2, 0]]]), 1), axis=0).T
++    near, f = near[first], copy[F]
++    a, b = np.unique(np.sort(np.concatenate([f[:, [0, 1]], f[:, [1, 2]], f[:, [2, 0]]]), 1), axis=0).T
+     for _ in range(4):  # the light is measured point by point, with some grain: even it out between neighbors, but not across the edge of a shadow
+         w = np.exp(-((near[a] - near[b]) / .15) ** 2)
+-        near = (near + np.bincount(a, w * near[b], len(V)) + np.bincount(b, w * near[a], len(V))) / (1 + np.bincount(a, w, len(V)) + np.bincount(b, w, len(V)))
++        near = (near + np.bincount(a, w * near[b], len(first)) + np.bincount(b, w * near[a], len(first))) / (1 + np.bincount(a, w, len(first)) + np.bincount(b, w, len(first)))
++    near = near[copy]
+     say('shaded while together; middle value', np.median(near).round(3))
+ smooth = lambda x, a, b: (lambda t: t * t * (3 - 2 * t))(np.clip((x - a) / (b - a), 0, 1))
+ # A part that lies deep, covered all over by its neighbours, would come out black, though one sees it only once the
+diff -ru a/models/inside/lungs/parts.py b/models/inside/lungs/parts.py
+--- a/models/inside/lungs/parts.py	2026-12-27 15:24:40
++++ b/models/inside/lungs/parts.py	2026-12-27 15:24:40
+@@ -90,6 +90,7 @@
+     'wide': {**still, **placed['wide'], **{g: p[1] for g, p in placed['groups'].items()}, 'trachea': [0, 44, 8]},
+     'turn': placed['turn'],
+     'rides': SEG, 'within': {k: [v] for k, v in SEG.items()}, 'clears': {LOBES: SEGMENTS, SEGMENTS: VEINS, VEINS: CARTILAGE, ARTERIES: CARTILAGE, CARTILAGE: AIR, TWIGS: AIR},
++    'unlined': [f'{a}-{k}' for a in ('left', 'right') for k in ('segmental-bronchi', 'lung-arteries', 'lung-veins')],  # the light line round a chosen part would run round every twig
+     'chips': {'Lobes': {'parts': [LOBES], 'detail': 'Three right, two left'}, 'Segments': {'parts': [SEGMENTS], 'detail': 'Ten right, eight left'},
+               'Airways': {'parts': [AIR, TWIGS, CARTILAGE], 'detail': 'Windpipe to twigs'}, 'Vessels': {'parts': [ARTERIES, VEINS], 'detail': 'Blue in, red out'}},
+     'same': {'windpipe-foot': 'left-trachea', 'windpipe-rings': 'left-trachea', 'left-bronchus-rings': 'left-main-bronchus', 'right-bronchus-rings': 'right-main-bronchus', 'left-plates': 'left-segmental-bronchi', 'right-plates': 'right-segmental-bronchi', 'lung-trunk': 'left-lung-arteries'},
+diff -ru a/web/kit/explorer.js b/web/kit/explorer.js
+--- a/web/kit/explorer.js	2026-12-27 15:24:40
++++ b/web/kit/explorer.js	2026-12-27 15:24:40
+@@ -609,7 +609,7 @@
+       mesh.visible = !p || (p.seen > 0 && (p.cover.value > 0 || p.glass > 0.5));
+       mesh.material = p?.glass > 0.5 ? glassOf(p) : plain ? orig : twinsOf(mesh);
+       mesh.layers.set(0);
+-      if (lit && on && state.dim > 0) mesh.layers.enable(1); // layer 1 is what the outline is drawn from
++      if (lit && on && state.dim > 0 && !manifest.unlined?.includes(p.id)) mesh.layers.enable(1); // layer 1 is what the outline is drawn from
+     }
+     for (const mesh of fine) {
+       const { part: p, own } = mesh.userData;
+@@ -867,7 +867,7 @@
+         showTitle();
+         // Turn to what this stage lays open, unless the lift is only passing through on its way further out.
+         const view = stages[state.stage]?.view;
+-        if (view && !state.selected && stageAt(state.explode) === state.stage) swing(viewFrom(view.azimuth, view.elevation));
++        if (view && state.system === home && !state.selected && stageAt(state.explode) === state.stage) swing(viewFrom(view.azimuth, view.elevation));
+       }
+       // A selected part is carried along; the camera goes with it.
+       if (state.selected) state.goal = { target: sphereOf(parts.get(state.selected).objects).center, distance: state.goal?.distance ?? camera.position.distanceTo(controls.target) };

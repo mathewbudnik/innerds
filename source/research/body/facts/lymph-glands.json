@@ -1,0 +1,945 @@
+{
+ "parts": {
+  "thyroid-gland": {
+   "summary": "Shaped like a butterfly, with a wing on either side of the trachea just below the larynx and a narrow bridge joining the two. Its hormones set how the body spends energy, which shows in the heartbeat, digestion and even mood.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "3 to 19 mL in most adults in China, with 9 mL typical for men and 7 mL for women",
+     "source": "Y3"
+    },
+    {
+     "label": "Main hormone",
+     "value": "Thyroxine, some 95 percent of the thyroid hormone at work; making it takes iodine",
+     "source": "Y1"
+    },
+    {
+     "label": "On its back",
+     "value": "Usually four small parathyroid glands, which raise blood calcium when it drops",
+     "source": "Y1"
+    },
+    {
+     "label": "Before birth",
+     "value": "Starts out at a pit in the tongue and sinks into the neck by the seventh week",
+     "source": "Y4"
+    },
+    {
+     "label": "Third lobe",
+     "value": "28 to 55 percent of people have an extra one, pointing up from the bridge",
+     "source": "Y4"
+    }
+   ],
+   "sources": [
+    "Y1",
+    "Y2"
+   ]
+  },
+  "parotid-gland": {
+   "summary": "The largest of the salivary glands, wrapped around the back edge of the mandible, just in front of and below the ear. The nerve that moves the face runs through it, yet the gland takes its own orders from a different nerve.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "Each side averages 28 mL in men and 22 mL in women, from MRI scans of 1,725 adults",
+     "source": "Y7"
+    },
+    {
+     "label": "Duct",
+     "value": "Crosses the masseter muscle, then opens inside the cheek, beside the second upper molar",
+     "source": "Y5"
+    },
+    {
+     "label": "Saliva",
+     "value": "Thin and watery, with an enzyme, amylase, that starts breaking down carbohydrates",
+     "source": "Y5"
+    },
+    {
+     "label": "Lymph nodes",
+     "value": "The only salivary gland that has them inside it",
+     "source": "Y6"
+    },
+    {
+     "label": "Extra piece",
+     "value": "About 1 person in 5 has more of this tissue farther forward, on the masseter muscle",
+     "source": "Y6"
+    }
+   ],
+   "sources": [
+    "Y5",
+    "Y6"
+   ]
+  },
+  "palatine-tonsil": {
+   "summary": "One of the pair people mean when they say tonsils. It sits between two folds at the side of the pharynx, where air and food both pass. There it picks up germs on their way in and starts the defense against them.",
+   "facts": [
+    {
+     "label": "Typical size",
+     "value": "About 3 mL in adults; the two sides typically differ by a tenth or so",
+     "source": "Y9"
+    },
+    {
+     "label": "Pits",
+     "value": "About 15; they reach inside and add a large hidden surface",
+     "source": "Y10"
+    },
+    {
+     "label": "Most active",
+     "value": "From age 4 to 12; after puberty it shrinks",
+     "source": "Y8"
+    },
+    {
+     "label": "Lymph goes to",
+     "value": "A node in the neck, below the angle of the mandible",
+     "source": "Y10"
+    },
+    {
+     "label": "Not shown",
+     "value": "Other tonsils, behind the nose and on the back of the tongue",
+     "source": "Y11"
+    }
+   ],
+   "sources": [
+    "Y8"
+   ]
+  },
+  "thoracic-duct": {
+   "summary": "The largest lymph vessel, climbing from the abdomen to the base of the neck. It returns lymph, fluid drained from the tissues, to the blood, and serves the whole body except the right arm and the right side of the head, neck and chest.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "38 to 45 cm (15 to 18 in)",
+     "source": "Y13"
+    },
+    {
+     "label": "Ends at",
+     "value": "Where the left internal jugular and subclavian veins meet; a valve keeps blood out",
+     "source": "Y13"
+    },
+    {
+     "label": "Daily flow",
+     "value": "Measured through a catheter at anything from 0.2 to 8 liters",
+     "source": "Y14"
+    },
+    {
+     "label": "After a fatty meal",
+     "value": "Carries fat from the intestines; in 22 healthy adults it widened by 14 to 22 percent",
+     "source": "Y15"
+    },
+    {
+     "label": "Varies",
+     "value": "Only about half of people have the usual layout; in some, part of it is a network",
+     "source": "Y13"
+    }
+   ],
+   "sources": [
+    "Y12",
+    "Y13"
+   ]
+  },
+  "lymphatic-duct": {
+   "summary": "A very short vessel low in the neck, on the right. It returns lymph, fluid drained from the tissues, to the blood. Its area is the right arm and the right side of the head, neck and chest; the thoracic duct serves the rest.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "1 to 2 cm (less than an inch)",
+     "source": "Y12"
+    },
+    {
+     "label": "Width",
+     "value": "About 4 mm on average, on CT scans of 120 people",
+     "source": "Y17"
+    },
+    {
+     "label": "Fed by",
+     "value": "Three trunks: one from the head and neck, one from the arm and one from the chest",
+     "source": "Y53"
+    },
+    {
+     "label": "Not always there",
+     "value": "Often the three trunks open into the veins one by one instead",
+     "source": "Y18"
+    },
+    {
+     "label": "Valve",
+     "value": "Two flaps close its opening, so that blood from the vein cannot slip in",
+     "source": "Y18"
+    }
+   ],
+   "sources": [
+    "Y12",
+    "Y16"
+   ]
+  },
+  "aortic-lymph-nodes": {
+   "summary": "Nodes scattered around the abdominal aorta and the inferior vena cava beside it. Lymph from the legs, the pelvis and most organs of the abdomen is filtered here before it climbs to the chest.",
+   "facts": [
+    {
+     "label": "Nodes in front",
+     "value": "Filter lymph from the intestines, liver, pancreas, gallbladder and spleen",
+     "source": "Y20"
+    },
+    {
+     "label": "Nodes beside",
+     "value": "Serve the kidneys and adrenals, and the testes or the ovaries",
+     "source": "Y20"
+    },
+    {
+     "label": "Lymph goes to",
+     "value": "The thoracic duct, entering at its lower end",
+     "source": "Y53"
+    },
+    {
+     "label": "How many",
+     "value": "15 to 48 were taken out in cancer operations on women; the middle value was 26",
+     "source": "Y21"
+    }
+   ],
+   "sources": [
+    "Y19",
+    "Y20"
+   ]
+  },
+  "neck-lymph-nodes": {
+   "summary": "Bean-shaped filters packed with immune cells, under the mandible and down the side of the neck, many of them strung along the internal jugular vein. Lymph from the scalp, face, mouth and pharynx is screened here on its way back to the blood.",
+   "facts": [
+    {
+     "label": "Also drains",
+     "value": "The ear, the larynx and the thyroid",
+     "source": "Y23"
+    },
+    {
+     "label": "Lymph goes to",
+     "value": "The jugular trunk, then the main lymph duct of that side",
+     "source": "Y19"
+    },
+    {
+     "label": "How many",
+     "value": "24 a side on average in 10 cadavers; 19 to 63 taken out in 81 cancer operations",
+     "source": "Y24"
+    },
+    {
+     "label": "Share of all",
+     "value": "About a third of the nodes that MRI could see in 20 healthy people",
+     "source": "Y25"
+    },
+    {
+     "label": "Brain fluid",
+     "value": "In 15 of 19 patients, a tracer put in the spinal fluid turned up in a neck node",
+     "source": "Y26"
+    }
+   ],
+   "sources": [
+    "Y22",
+    "Y23",
+    "Y19"
+   ]
+  },
+  "armpit-lymph-nodes": {
+   "summary": "Buried in the fat of the axilla, these nodes filter lymph from the arm, the breast, the chest wall and the abdominal wall as far down as the umbilicus (navel). Below that line, the skin drains to the groin instead.",
+   "facts": [
+    {
+     "label": "How many",
+     "value": "About 20 to 30",
+     "source": "Y27"
+    },
+    {
+     "label": "Layout",
+     "value": "Five groups; the one at the top of the axilla collects from the other four",
+     "source": "Y27"
+    },
+    {
+     "label": "Lymph goes to",
+     "value": "The subclavian trunk, then the main lymph duct of that side",
+     "source": "Y27"
+    },
+    {
+     "label": "On ultrasound",
+     "value": "In healthy adults about 3 show on average; their longest side averages 16 mm (0.6 in)",
+     "source": "Y28"
+    }
+   ],
+   "sources": [
+    "Y27",
+    "Y20"
+   ]
+  },
+  "elbow-lymph-nodes": {
+   "summary": "One or two small nodes on the inner side of the arm, just above the elbow. Some of the lymph climbing from the hand and forearm stops here to be filtered; the rest heads straight for the axilla.",
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The little-finger side of the hand and forearm, plus the ring and middle fingers",
+     "source": "Y29"
+    },
+    {
+     "label": "Lymph goes to",
+     "value": "Deeper vessels of the upper arm, most of which lead to the axilla",
+     "source": "Y29"
+    },
+    {
+     "label": "How often used",
+     "value": "Lymph from the hand and wrist reached them in 41 of 72 arms of healthy women",
+     "source": "Y30"
+    },
+    {
+     "label": "Lie beside",
+     "value": "The basilic vein, under the skin",
+     "source": "Y29"
+    }
+   ],
+   "sources": [
+    "Y29",
+    "Y22"
+   ]
+  },
+  "chest-lymph-nodes": {
+   "summary": "Nodes packed around the trachea, its main branches and the aorta. They filter lymph from the lungs and the heart, and hold on to some of the dust that is breathed in.",
+   "facts": [
+    {
+     "label": "How many",
+     "value": "11 to 54 on both sides together, in 62 people after death; the middle value was 23",
+     "source": "Y34"
+    },
+    {
+     "label": "Largest",
+     "value": "Those under the fork of the trachea, typically 27 mm (about an inch) long",
+     "source": "Y34"
+    },
+    {
+     "label": "Also drains",
+     "value": "The trachea and the esophagus",
+     "source": "Y32"
+    },
+    {
+     "label": "Lymph goes to",
+     "value": "Veins at the base of the neck, by a trunk on each side; a few nodes use the thoracic duct",
+     "source": "Y32"
+    },
+    {
+     "label": "Dust with age",
+     "value": "Among 84 organ donors, the nodes of older people held more inhaled particles",
+     "source": "Y33"
+    }
+   ],
+   "sources": [
+    "Y32",
+    "Y33"
+   ]
+  },
+  "iliac-lymph-nodes": {
+   "summary": "Small nodes strung along the large blood vessels of the pelvis. They take in lymph from the pelvic organs, and lymph from the leg that has already passed the groin.",
+   "facts": [
+    {
+     "label": "Also drains",
+     "value": "The buttock and the deep part of the abdominal wall below the umbilicus (navel)",
+     "source": "Y35"
+    },
+    {
+     "label": "Lymph goes to",
+     "value": "The nodes along the aorta, in the abdomen",
+     "source": "Y19"
+    },
+    {
+     "label": "How many",
+     "value": "17 to 92, both sides together, in 13 men; the middle value was 46",
+     "source": "Y36"
+    },
+    {
+     "label": "Size",
+     "value": "Typically about 4 mm; 4 in 10 could be found only with a microscope",
+     "source": "Y36"
+    }
+   ],
+   "sources": [
+    "Y19",
+    "Y35"
+   ]
+  },
+  "groin-lymph-nodes": {
+   "summary": "Nodes at the top of the thigh, most of them right under the skin and a few deeper, beside the thigh's main vein. Lymph climbing from the leg is filtered here before it enters the pelvis.",
+   "facts": [
+    {
+     "label": "Also drains",
+     "value": "The buttock, the outer genitals and the skin of the abdomen below the umbilicus",
+     "source": "Y20"
+    },
+    {
+     "label": "Lymph goes to",
+     "value": "The iliac nodes, in the pelvis",
+     "source": "Y37"
+    },
+    {
+     "label": "How many",
+     "value": "On each side, 5 to 17 near the skin and up to 5 deeper, counted in 19 men",
+     "source": "Y38"
+    },
+    {
+     "label": "Packed together",
+     "value": "In 5 men, 99 percent lay within 6 cm (2.4 in) of the great saphenous vein's end",
+     "source": "Y39"
+    },
+    {
+     "label": "Dividing line",
+     "value": "The umbilicus (navel); above it, skin drains to the axilla instead",
+     "source": "Y20"
+    }
+   ],
+   "sources": [
+    "Y37",
+    "Y38"
+   ]
+  },
+  "knee-lymph-nodes": {
+   "summary": "A few small nodes deep in the fat of the hollow behind the knee, close to the popliteal artery and vein. They filter lymph from the heel, the calf and the deep parts of the lower leg and foot.",
+   "facts": [
+    {
+     "label": "How many",
+     "value": "2 to 9",
+     "source": "Y40"
+    },
+    {
+     "label": "Fewer with age",
+     "value": "MRI found them in 15 of 16 people aged 5 to 15, but in 2 of 10 aged 66 to 76",
+     "source": "Y42"
+    },
+    {
+     "label": "Size",
+     "value": "About 6 by 7 by 8 mm when MRI can show them",
+     "source": "Y42"
+    },
+    {
+     "label": "Lymph goes to",
+     "value": "Mostly the deep nodes of the groin",
+     "source": "Y43"
+    },
+    {
+     "label": "Often bypassed",
+     "value": "Of the vessels under the skin, only those at the outer back of the calf stop here",
+     "source": "Y44"
+    }
+   ],
+   "sources": [
+    "Y40",
+    "Y41"
+   ]
+  },
+  "arm-lymph-vessels": {
+   "summary": "Fine tubes in the fat under the skin. They collect lymph, fluid that seeps from the blood into the tissues, and carry it from the hand to the axilla. The five shown stand for many more; their beads mark valves that stop backflow.",
+   "facts": [
+    {
+     "label": "Start in",
+     "value": "A net within the skin; a pair of vessels then runs along each finger",
+     "source": "Y29"
+    },
+    {
+     "label": "Course",
+     "value": "Three channels in the forearm; nearly all join one on the inner side of the upper arm",
+     "source": "Y46"
+    },
+    {
+     "label": "End at",
+     "value": "The axilla, where most of them empty into one main node",
+     "source": "Y45"
+    },
+    {
+     "label": "Own pump",
+     "value": "Muscle in their walls squeezes a bit less than once a minute in a healthy forearm",
+     "source": "Y47"
+    },
+    {
+     "label": "Not shown",
+     "value": "Deeper vessels that run beside the arteries",
+     "source": "Y29"
+    }
+   ],
+   "sources": [
+    "Y45",
+    "Y29",
+    "Y16",
+    "Y20"
+   ]
+  },
+  "leg-lymph-vessels": {
+   "summary": "Fine tubes, most of them in the fat under the skin, that drain the leg. They carry lymph, the fluid that gathers in the tissues, from the foot up to the groin. The five shown stand for many more; their beads mark valves.",
+   "facts": [
+    {
+     "label": "Width",
+     "value": "0.2 to 2.2 mm",
+     "source": "Y48"
+    },
+    {
+     "label": "Main routes",
+     "value": "Inner side with the great saphenous vein, outer back with the small saphenous",
+     "source": "Y49"
+    },
+    {
+     "label": "Two ways up",
+     "value": "Most go straight to the groin; those from the outer back lead to the knee nodes",
+     "source": "Y44"
+    },
+    {
+     "label": "What moves lymph",
+     "value": "No heart pumps it; breathing, working muscles and the vessels' own walls push it on",
+     "source": "Y16"
+    },
+    {
+     "label": "Compared to veins",
+     "value": "More of them, but much thinner",
+     "source": "Y50"
+    }
+   ],
+   "sources": [
+    "Y48",
+    "Y35",
+    "Y16",
+    "Y20"
+   ]
+  },
+  "fibular-artery": {
+   "summary": "Runs down the back of the lower leg beside the fibula, the thin outer bone, as far as the heel. It is that bone's main blood supply and also feeds the muscles on the outer side of the leg.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The posterior tibial artery, 2 to 3 cm (about an inch) below the hollow of the knee",
+     "source": "Y51"
+    },
+    {
+     "label": "Ends as",
+     "value": "Branches to the outer side and back of the heel",
+     "source": "Y51"
+    },
+    {
+     "label": "Can take over",
+     "value": "In up to 5 percent of people it is oversized and feeds most of the lower leg and foot",
+     "source": "Y51"
+    },
+    {
+     "label": "In bone grafts",
+     "value": "Moved with a piece of the fibula, it helps the transplanted bone survive",
+     "source": "Y52"
+    }
+   ],
+   "sources": [
+    "Y51",
+    "Y52"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "Y1",
+   "title": "SEER Training Modules: Thyroid & Parathyroid Glands",
+   "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/thyroid.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y2",
+   "title": "MedlinePlus: Thyroid Diseases",
+   "url": "https://medlineplus.gov/thyroiddiseases.html",
+   "licence": "Summaries on health topic pages are in the public domain; MedlinePlus asks to be named as the source (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y3",
+   "title": "Influencing Factors and New Reference Intervals of Adult Thyroid Volume in Iodine-Sufficient Areas of China (Biological Trace Element Research, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10620313/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Lin Z, Lu C, Teng D, Sun Y, Liu T, Li Y, Shan Z, Teng W, Thyroid disorders Iodine status, Diabetes Epidemiological Survey Group (TIDE); doi 10.1007/s12011-023-03635-x; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y4",
+   "title": "StatPearls: Anatomy, Head and Neck, Thyroid",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470452/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Evan Allen, Abbey Fingeret; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y5",
+   "title": "StatPearls: Anatomy, Head and Neck, Parotid Gland",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534225/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hannah M. Chason, Brian W. Downs; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y6",
+   "title": "StatPearls: Anatomy, Head and Neck, Salivary Glands",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538325/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mousa G. Ghannam, Paramvir Singh; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y7",
+   "title": "Population Based Average Parotid Gland Volume and Prevalence of Incidental Tumors in T1-MRI (Healthcare, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9690992/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Brzoska T, Ittermann T, Ihler F, Koch C, Blaurock M, Bülow R, Völzke H, Busch CJ, Beule AG; doi 10.3390/healthcare10112310; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y8",
+   "title": "StatPearls: Anatomy, Head and Neck: Tonsils",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539792/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kenneth G. Masters, Savita Lasrado; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y9",
+   "title": "MRI Detection of Unknown Primary Tumours in the Head and Neck: What Is the Expected Normal Asymmetry in the Size of the Palatine Tonsils? (Diagnostics, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11941204/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Mao K, Ai QYH, Hung KF, Tse IOL, Leung HS, Liang YY, Chen Y, Wong LM, Lam WKJ, King AD; doi 10.3390/diagnostics15060788; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y10",
+   "title": "StatPearls: Anatomy, Head and Neck, Palatine Tonsil (Faucial Tonsils)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538296/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nuwan Meegalla, Brian W. Downs; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y11",
+   "title": "SEER Training Modules: Tonsils",
+   "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/tonsils.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y12",
+   "title": "StatPearls: Anatomy, Lymphatic System",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513247/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Manda Null, Tafline C. Arbor, Manuj Agarwal; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y13",
+   "title": "StatPearls: Anatomy, Thorax, Thoracic Duct",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513227/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Maira Ilahi, Kayla St Lucia, Tahir B. Ilahi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y14",
+   "title": "The physiology of thoracic duct pressure and flow: A review of the literature (Physiological Reports, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12828174/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Moazzam S, O'Hagan LA, Clarke AR, Russell PS, Phillips ARJ, Windsor JA, Mirjalili SA; doi 10.14814/phy2.70742; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y15",
+   "title": "Impact of fat content of oral nutritional intake on visibility and diameter of the thoracic duct: a prospective study (Scientific Reports, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13389396/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Padberg J, Henkel A, Sprinkart AM, Nadal J, Isaak A, Luetkens JA, Hart C, Pieper CC; doi 10.1038/s41598-026-62725-7; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y16",
+   "title": "SEER Training Modules: Components of the Lymphatic System",
+   "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y17",
+   "title": "Morphology of the distal thoracic duct and the right lymphatic duct in different head and neck pathologies: an imaging based study (Head & Face Medicine, 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4815188/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Kammerer FJ, Schlude B, Kuefner MA, Schlechtweg P, Hammon M, Uder M, Schwab SA; doi 10.1186/s13005-016-0108-y; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y18",
+   "title": "Gray's Anatomy, 1918 edition, pages 691 to 692: the right lymphatic duct",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/691/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y19",
+   "title": "StatPearls: Anatomy, Lymph Nodes",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557717/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Maciej Więcław, Vikas Gupta; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y20",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Lymphatic Drainage",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557720/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mirna Mikhael, Yusuf S. Khan; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y21",
+   "title": "Anatomical study of para-aortic and pelvic lymph nodes in gynecologic malignancies (Obstetrics and Gynecology, 1992, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1553165/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Panici PB, Scambia G, Baiocchi G, Matonti G, Capelli A, Mancuso S; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y22",
+   "title": "SEER Training Modules: Lymph Nodes",
+   "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/nodes.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y23",
+   "title": "StatPearls: Anatomy, Head and Neck, Lymph Nodes",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513317/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Antony Koroulakis, Zohaib Jamal, Manuj Agarwal; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y24",
+   "title": "Quantification of lymph nodes in selective neck dissection (The Laryngoscope, 1999, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10089959/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Friedman M, Lim JW, Dickey W, Tanyeri H, Kirshenbaum GL, Phadke DM, Caldarelli D; doi 10.1097/00005537-199903000-00005; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y25",
+   "title": "Whole-body diffusion-weighted MRI of normal lymph nodes: prospective apparent diffusion coefficient histogram and nodal distribution analysis in a healthy cohort (Cancer Imaging, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8627090/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Donners R, Yiin RSZ, Blackledge M, Koh DM; doi 10.1186/s40644-021-00432-4; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y26",
+   "title": "Magnetic resonance imaging provides evidence of glymphatic drainage from human brain to cervical lymph nodes (Scientific Reports, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5940793/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Eide PK, Vatnehol SAS, Emblem KE, Ringstad G; doi 10.1038/s41598-018-25666-4; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y27",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Axillary Lymph Nodes",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559188/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Harry Kyriacou, Yusuf S. Khan; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y28",
+   "title": "Ultrasound imaging of the normal axilla: Anatomical characteristics of lymph nodes and age-related variations (Radiologia, 2026, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41690754/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Igual Rouilleault AC, Soriano Aguadero I, Sitges Puigvila C, Quan López PL, Elizalde Pérez A, Pina L; doi 10.1016/j.rxeng.2025.101653; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y29",
+   "title": "Gray's Anatomy, 1918 edition, pages 699 to 701: the lymph nodes and lymph vessels of the arm",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/699/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y30",
+   "title": "Epitrochlear and Humeral Lymph Nodes: A Biomarker for Deep Lymphatic Function and Implications for Breast Cancer-Related Lymphedema Risk (Journal of Surgical Oncology, 2025, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40552796/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Fanning JE, Chen A, Thomson S, Tillotson E, Fleishman A, Parker JA, Donohoe K, Singhal D; doi 10.1002/jso.70002; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y32",
+   "title": "Gray's Anatomy, 1918 edition, page 717: the lymph nodes of the chest",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/717/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y33",
+   "title": "Inhaled particulate accumulation with age impairs immune function and architecture in human lung lymph nodes (Nature Medicine, 2022, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36411343/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Ural BB, Caron DP, Dogra P, Wells SB, Szabo PA, Granot T, Senda T, Poon MML, Lam N, Thapa P, Lee YS, Kubota M, Matsumoto R, Farber DL; doi 10.1038/s41591-022-02073-x; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y34",
+   "title": "Determination of standard number, size and weight of mediastinal lymph nodes in postmortem examinations: reflection on lung cancer surgery (Journal of Cardiothoracic Surgery, 2013)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3646666/",
+   "licence": "CC BY 2.0; used for facts only, no text copied",
+   "credit": "Ziyade S, Pinarbasili NB, Ziyade N, Akdemir OC, Sahin F, Soysal Ö, Toker A; doi 10.1186/1749-8090-8-94; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y35",
+   "title": "Gray's Anatomy, 1918 edition, pages 703 to 704: the lymph vessels of the leg and the lymph nodes of the pelvis",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/703/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y36",
+   "title": "Cadaveric evidence on lymph node counts and grossing accuracy in pelvic lymph node dissection for prostate cancer staging (Scientific Reports, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12765020/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tunksakul P, Piyaman P, Woranisarakul V, Wanvimolkul N, Sovikul K, Mahamongkol K, Ratanayotha A; doi 10.1038/s41598-025-29196-8; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y37",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Inguinal Lymph Node",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557639/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Toai Bui, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y38",
+   "title": "Anatomic aspects of inguinal lymph nodes applied to lymphadenectomy in penile cancer (Advances in Urology, 2011)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3205725/",
+   "licence": "CC BY, version not stated; used for facts only, no text copied",
+   "credit": "de Carvalho JP, Patrício BF, Medeiros J, Sampaio FJ, Favorito LA; doi 10.1155/2011/952532; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y39",
+   "title": "Anatomical characterization of the inguinal lymph nodes using microcomputed tomography to inform radical inguinal lymph node dissections in penile cancer (Journal of Surgical Oncology, 2020, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32914446/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Marshall K, Nair SM, Willmore KE, Beveridge TS, Power NE; doi 10.1002/jso.26199; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y40",
+   "title": "Popliteal lymph node dissection for metastases of cutaneous malignant melanoma (World Journal of Surgical Oncology, 2014)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4031375/",
+   "licence": "CC BY 2.0; used for facts only, no text copied",
+   "credit": "Teixeira F, Moutinho V, Akaishi E, Mendes G, Perina A, Lima T, Lallee M, Couto S, Utiyama E, Rasslan S; doi 10.1186/1477-7819-12-135; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y41",
+   "title": "SEER Training Modules: Regional Lymph Nodes",
+   "url": "https://training.seer.cancer.gov/melanoma/anatomy/lymph-nodes.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y42",
+   "title": "Features of the popliteal lymph nodes seen on musculoskeletal MRI in a Western population (Skeletal Radiology, 2011)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3125512/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Musters GD, Kleipool RP, Bipat S, Maas M; doi 10.1007/s00256-010-1093-z; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y43",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Popliteal Region",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532891/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Scott Hyland, Margaret A. Sinkler, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y44",
+   "title": "Lower-Limb Lymphatic Drainage Pathways and Lymph Nodes: A CT Lymphangiography Cadaver Study (Radiology, 2020, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31746690/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Shinaoka A, Koshimune S, Suami H, Yamada K, Kumagishi K, Boyages J, Kimata Y, Ohtsuka A; doi 10.1148/radiol.2019191169; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y45",
+   "title": "The lymphatic territories of the upper limb: anatomical study and clinical implications (Plastic and Reconstructive Surgery, 2007, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17440362/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Suami H, Taylor GI, Pan WR; doi 10.1097/01.prs.0000246516.64780.61; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y46",
+   "title": "Superficial and Functional Lymphatic Anatomy of the Upper Extremity (Plastic and Reconstructive Surgery, 2022, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35939638/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Granoff MD, Pardo JA, Johnson AR, Fleishman A, Tillotson E, Thomson S, Lee BT, Singhal D; doi 10.1097/prs.0000000000009555; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y47",
+   "title": "Lymphatic pumping failure in the arm precedes dermal backflow and breast cancer-related lymphedema (Breast Cancer Research, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13014830/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Aldrich MB, McWain ME, Shaitelman SF, Kuhns RE, Rasmussen JC, Woodward WA, DeSnyder SM, Chan W, Sevick-Muraca EM; doi 10.1186/s13058-026-02231-w; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y48",
+   "title": "Superficial lymphatic drainage of the lower extremity: anatomical study and clinical implications (Plastic and Reconstructive Surgery, 2013, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23985641/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Pan WR, Wang DG, Levy SM, Chen Y; doi 10.1097/prs.0b013e31829ad12e; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y49",
+   "title": "A new lymphography protocol and interpretation principles based on functional lymphatic anatomy in lower limb lymphedema (Anatomical Science International, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10901976/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Shinaoka A; doi 10.1007/s12565-023-00754-2; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y50",
+   "title": "Gray's Anatomy, 1918 edition, page 690: the lymph vessels",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/690/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y51",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Peroneal Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538280/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hajira Basit, Benjamin J. Eovaldi, Sandeep Sharma; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y52",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544319/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Daniel G. Arias, Raghavendra Marappa-Ganeshan; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y53",
+   "title": "Cadaveric addendum to the consensus on ultrasound-based lymph-node staging in gynecological cancer (Ultrasound in Obstetrics & Gynecology, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13532176/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Fischerova D, Farsi E, Facchetti E, Panizzolo E, Gambino G, Reina H, Sousa F, Kadajari MR, Tiszlavicz N, Garganese G, Nanka O; doi 10.1002/uog.70197; read through Europe PMC",
+   "accessed": "2026-12-23"
+  }
+ ]
+}

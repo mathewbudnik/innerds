@@ -1,0 +1,64 @@
+--- web/_kit/apart.js
++++ web/_kit/apart.js
+@@ -396,8 +396,11 @@
+       const central = (t) => !sided && !pairOf(t) && Math.abs(t.mid[0] - MID) < 3;
+       const small = (t) => central(t) && t.tall < 0.12; // a vertebra and the like: they stay in line, one over the other
+       const todo = b.things.filter((t) => !t.at);
+-      const order = [...todo.filter(central).sort((a, c) => a.tall - c.tall), ...todo.filter((t) => !central(t)).sort((a, c) => c.cells.length - a.cells.length)];
++      const isVertebra = (t) => small(t) && /^(atlas|axis)$|vertebra$/.test(t.p.id);
++      const spine = todo.filter(isVertebra).sort((a, c) => a.mid[1] - c.mid[1]); // from below upward, before all else
++      const order = [...spine, ...todo.filter((t) => central(t) && !isVertebra(t)).sort((a, c) => a.tall - c.tall), ...todo.filter((t) => !central(t)).sort((a, c) => c.cells.length - a.cells.length)];
+       const taller = !alone ? 0.4 : todo.some((t) => t.p.id.includes('vertebra')) ? 1.5 : 1.15;
++      let below = -Infinity; // the height of the vertebra placed last: the next one goes over it, in one column
+       for (const t of order) {
+         if (t.at) continue;
+         const pair = pairOf(t);
+@@ -409,10 +412,12 @@
+         const share = small(t) ? 0.25 : 0.08;
+         const way = (small(t) ? column : sided ? limb : trunk).find(([x, y]) => {
+           const at = [want[0] + x, want[1] + y];
++          if (isVertebra(t) && (x || t.mid[1] + at[1] <= below)) return false;
+           if (keeps && (t.mid[0] + at[0] - MID) * side < least) return false;
+           return isFree(grid, t.cells, at, share) && (!pair || isFree(grid, pair.cells, [-at[0], at[1]], share));
+         }) ?? [0, 0];
+         t.at = [want[0] + way[0], want[1] + way[1]];
++        if (isVertebra(t)) below = t.mid[1] + t.at[1];
+         take(grid, t.cells, t.at, air);
+         if (pair) take(grid, pair.cells, (pair.at = [-t.at[0], t.at[1]]), air);
+       }
+--- web/_kit/explorer.js
++++ web/_kit/explorer.js
+@@ -1493,10 +1493,10 @@
+         const distance = clamp(fitDistance(s) * (p.comes ? 1.1 : 1.7), controls.minDistance, Math.max(overview().distance, fitDistance(s)));
+         const eye = camera.position.clone().sub(controls.target).setLength(distance).add(s.center);
+         front = inFrontOf(p, eye);
+-        // Hidden from here, it may lie free on another side: go round to that one.
+-        const round = front.size && p.view && !state.explode ? sideOf(p.view.azimuth, p.view.elevation, distance).add(s.center) : null;
++        // Hidden from here, it may lie free on another side: go round to that one. A point is always looked at from its own side.
++        const round = (p.point || front.size) && p.view && !state.explode ? sideOf(p.view.azimuth, p.view.elevation, distance).add(s.center) : null;
+         const there = round && inFrontOf(p, round);
+-        if (there?.size < front.size) {
++        if (there && (p.point || there.size < front.size)) {
+           front = there;
+           swing({ target: s.center, position: round });
+         } else state.goal = { target: s.center, distance };
+--- web/_kit/part.js
++++ web/_kit/part.js
+@@ -57,7 +57,7 @@
+     for (const name of new Set([atlas.plain(p), ...(p.also ?? [])].map((t) => t.toLowerCase()))) byName.set(name, [...(byName.get(name) ?? []), p]);
+   }
+   const quoted = [...byName.keys()].sort((a, b) => b.length - a.length).map((name) => name.replace(/[^\w\s]/g, '\\$&'));
+-  const names = quoted.length ? new RegExp(`(?<![\\w-])(?:(left|right) )?(${quoted.join('|')})s?(?![\\w-]| (?:nerve|plate|shaped)\\b)`, 'gi') : null;
++  const names = quoted.length ? new RegExp(`(?<![\\w-])(?:(left|right) )?(${quoted.join('|')})s?(?![\\w-]| (?:nerve|plate|shaped|ligament)\\b)`, 'gi') : null;
+   /** A link to another part. */
+   const wayTo = (p, text) =>
+     el(
+@@ -83,7 +83,7 @@
+     let at = 0;
+     for (const m of names ? text.matchAll(names) : []) {
+       const pair = byName.get(m[2].toLowerCase());
+-      const side = m[1]?.toLowerCase() ?? atlas.sideName(parts.get(from.on) ?? from);
++      const side = m[1]?.toLowerCase() ?? atlas.sideName(from) ?? atlas.sideName(parts.get(from.on) ?? from);
+       // Only in a body are left and right the same thing twice; in a heart "the ventricle" may be either, so it stays plain text.
+       const p = pair.find((q) => atlas.sideName(q) === side) ?? (m[1] ? null : (pair.find((q) => !atlas.sideName(q)) ?? (side || !atlas.home ? null : (pair.find(atlas.solid) ?? pair[0]))));
+       if (!p || (kindOf(from) === 'ligament' && p.own.includes('muscular'))) continue; // the deltoid of the ankle is a ligament

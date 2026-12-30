@@ -1,0 +1,11 @@
+The shapes in this folder and in the folders below it (.glb, .npz) were modeled for this atlas to fit the body of BodyParts3D.
+Files named reshaped.npz, muscles.glb and some others hold shapes of BodyParts3D that we moved, joined or changed. Every .glb
+carries its credit inside (asset.copyright); an .npz cannot, so this file speaks for them.
+
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html). Moved, joined or reshaped where it was used.
+
+organs/: Lungs: Browne, Kristen, and Heidi Schlehlein. 2024. "3D Reference Organ for Lung, Male v1.4." https://doi.org/10.48539/HBM532.KLZD.394 HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human Male, courtesy of the U.S. National Library of Medicine. Changed: bent to fit this chest, painted.
+
+Skin areas of the nerves and the pale middle of the diaphragm drawn after plates in Gray's Anatomy, 20th edition, 1918.
+
+License of these files: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (see LICENSE-MODELS.md)

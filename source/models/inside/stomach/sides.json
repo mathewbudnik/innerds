@@ -1,0 +1,22 @@
+{
+ "gastric-gland": {
+  "azimuth": -150,
+  "elevation": -30
+ },
+ "long-muscle": {
+  "azimuth": 120,
+  "elevation": 0
+ },
+ "pit-cells": {
+  "azimuth": -180,
+  "elevation": 0
+ },
+ "serosa": {
+  "azimuth": 150,
+  "elevation": 0
+ },
+ "vagus-branches": {
+  "azimuth": -90,
+  "elevation": 0
+ }
+}

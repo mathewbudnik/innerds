@@ -1,0 +1,26 @@
+"""Real taps on the trial page, 300 in each view, and which part opens. From the project folder:
+python3 models/body/nerve-net/tap.py [view ...]          PAGE=far.html ... does it on the page with the suggested changes; MISS=3 ... with a finger that misses its mark by 3 px each way
+on a twig: own = the nerve it belongs to; front, behind = a solid part that lies before or behind the twig; other = another nerve; none = nothing
+on a solid part that shows: kept = it opens; thread = the nerve of a twig before it (with the parts that lost most taps)"""
+import json, os, subprocess, sys
+VIEWS = {'whole body': None, 'its back': (180, 3, 4.35, 0, .02, .78), 'face': (0, 3, .72, 0, -.09, 1.51), 'head from the side': (78, 3, .78, 0, -.09, 1.52), 'head from behind': (160, 12, .78, 0, -.06, 1.52), 'hand': (8, 5, .62, .268, -.08, .70), 'foot': (25, 40, .66, .11, -.1, -.03), 'belly': (0, 3, .85, 0, -.1, .98), 'thigh': (15, 3, .8, .1, -.1, .6)}
+MOVE = """(()=>{const t=window.__explorer.three,cam=%s;if(cam){const [az,el,d,x,y,z]=cam,q=Math.PI/180;t.controls.target.set(x,z,-y);t.camera.position.set(x+d*Math.cos(el*q)*Math.sin(az*q),z+d*Math.sin(el*q),-y+d*Math.cos(el*q)*Math.cos(az*q));t.controls.update();t.invalidate()}return 'moved'})()"""
+JS = """(()=>{const X=window.__explorer,t=X.three;t.camera.updateMatrixWorld();t.scene.updateMatrixWorld(true);
+const c=t.renderer.domElement,r=c.getBoundingClientRect(),V=t.camera.position.constructor,F=[],S={};t.scene.traverse(o=>{if(o.userData.points&&o.visible)F.push(o);else if(o.isMesh&&o.visible&&o.userData.partId)(S[o.userData.partId]=S[o.userData.partId]||[]).push(o)});
+let a=11;const rnd=()=>(a=(a*16807)%%2147483647)/2147483647,W=F.map(m=>m.geometry.index.count/6),N=W.reduce((x,y)=>x+y,0),p0=t.camera.position.clone(),g0=t.controls.target.clone();
+const cut=(id,w)=>{let best=1e9;for(const m of S[id]||[]){const inv=m.matrixWorld.clone().invert(),O=p0.clone().applyMatrix4(inv),E=w.clone().applyMatrix4(inv).sub(O),p=m.geometry.attributes.position,I=m.geometry.index,n=I?I.count:p.count;const A=new V(),B=new V(),C=new V(),h=new V(),s=new V(),q=new V();for(let i=0;i<n;i+=3){const g=k=>I?I.getX(i+k):i+k;A.fromBufferAttribute(p,g(0));B.fromBufferAttribute(p,g(1)).sub(A);C.fromBufferAttribute(p,g(2)).sub(A);h.crossVectors(E,C);const det=B.dot(h);if(Math.abs(det)<1e-14)continue;s.subVectors(O,A);const u=s.dot(h)/det;if(u<0||u>1)continue;q.crossVectors(s,B);const v=E.dot(q)/det;if(v<0||u+v>1)continue;const l=C.dot(q)/det;if(l>0&&l<best)best=l}}return best};
+const tap=(x0,y0)=>{const g=%s*Math.sqrt(-2*Math.log(rnd())),h=6.2832*rnd(),x=x0+g*Math.cos(h),y=y0+g*Math.sin(h),o={bubbles:true,pointerId:1,pointerType:'touch',isPrimary:true,clientX:x,clientY:y};c.dispatchEvent(new PointerEvent('pointerdown',o));c.dispatchEvent(new PointerEvent('pointerup',o));const got=X.state().selected;if(got)X.back();t.camera.position.copy(p0);t.controls.target.copy(g0);t.camera.lookAt(g0);t.camera.updateMatrixWorld();return got};
+const twig={n:0,own:0,front:0,behind:0,other:0,none:0},solid={n:0,kept:0,thread:0},lost={};let guard=0;
+while(twig.n<300&&guard++<30000){let k=rnd()*N,f=0;while(k>=W[f]){k-=W[f];f++}const m=F[f],G=m.geometry.index.array,s=Math.floor(k),P=m.userData.points,i=G[6*s]/2,j=G[6*s+2]/2,w=new V((P[3*i]+P[3*j])/2,(P[3*i+1]+P[3*j+1])/2,(P[3*i+2]+P[3*j+2])/2),v=w.clone().project(t.camera),x=(v.x*.5+.5)*r.width+r.left,y=(.5-v.y*.5)*r.height+r.top;if(v.z>1||x<r.left+8||x>r.right-8||y<r.top+8||y>r.bottom-8)continue;
+if(%s&&m.userData.inner&&p0.distanceTo(g0)>2.3)continue;twig.n++;const got=tap(x,y);if(!got)twig.none++;else if(got===m.userData.part.id)twig.own++;else{const h=cut(got,w);h<1?twig.front++:h<1e8?twig.behind++:twig.other++}}
+guard=0;while(solid.n<300&&guard++<30000){const x=r.left+rnd()*r.width,y=r.top+rnd()*r.height,id=X.partAt(x,y);if(!id)continue;solid.n++;if(tap(x,y)===id)solid.kept++;else{solid.thread++;lost[id]=(lost[id]||0)+1}}
+return 'counted '+JSON.stringify({twig,solid,lost:Object.entries(lost).sort((x,y)=>y[1]-x[1]).slice(0,4).map(e=>e.join(' '))})})()""".replace('\n', '')
+total = {}
+for name in sys.argv[1:] or VIEWS:
+    steps = [{'until': 'window.__explorer && window.__explorer.state().settled'}, {'eval': MOVE % json.dumps(VIEWS[name])}, {'wait': 500}, {'until': 'window.__explorer.state().settled'}, {'eval': JS % (os.environ.get('MISS', 0), json.dumps('PAGE' in os.environ))}]
+    r = subprocess.run(['node', 'tools/shot.mjs', '--url', f"http://localhost:4173/_net/{os.environ.get('PAGE', '')}?still&bare&system=nervous", '--out', 'shots/net/tap.png', '--w', '390', '--h', '844', '--dpr', '2', '--timeout', '100000', '--actions', json.dumps(steps)], capture_output=True, text=True); os.path.exists('shots/net/tap.png') and os.remove('shots/net/tap.png')
+    line = next((l for l in (r.stdout + r.stderr).splitlines() if 'counted ' in l), None)
+    if not line: print(name, 'failed:', (r.stdout + r.stderr)[-300:]); continue
+    o = json.loads(json.loads(line[line.index('"'):])[8:]); print(f'{name:20s}', 'on twigs', {k: v for k, v in o['twig'].items() if k != 'n'}, ' on solid parts', {k: v for k, v in o['solid'].items() if k != 'n'}, o['lost'], flush=True)
+    for w in ('twig', 'solid'): total.setdefault(w, {}); [total[w].__setitem__(k, total[w].get(k, 0) + v) for k, v in o[w].items()]
+print('together', total)

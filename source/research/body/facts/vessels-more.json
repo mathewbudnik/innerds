@@ -1,0 +1,814 @@
+{
+ "parts": {
+  "external-carotid-artery": {
+   "summary": "The common carotid splits in two: the inner branch goes to the brain, this one to the face, the outside of the head and most of the neck. Shown with five of its branches, to the thyroid, tongue, pharynx, ear and back of the head.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "The fork of the common carotid, usually level with the 4th or 5th cervical vertebra",
+     "source": "U2"
+    },
+    {
+     "label": "Ends as",
+     "value": "The superficial temporal and maxillary arteries, behind the upper end of the mandible",
+     "source": "U4"
+    },
+    {
+     "label": "To the tongue",
+     "value": "The lingual artery, which also feeds the floor of the mouth",
+     "source": "U6"
+    },
+    {
+     "label": "To the ear",
+     "value": "The posterior auricular artery brings the outer ear most of its blood",
+     "source": "U8"
+    },
+    {
+     "label": "Back of the head",
+     "value": "The occipital artery climbs to the crown, where it joins the superficial temporal artery",
+     "source": "U9"
+    }
+   ],
+   "sources": [
+    "U1",
+    "U2",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9"
+   ]
+  },
+  "facial-artery": {
+   "summary": "Hooks over the lower edge of the mandible, then winds up past the corner of the mouth and along the nose toward the inner corner of the eye. Branches go under the chin, to both lips and to the side of the nose.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The external carotid artery, in the neck",
+     "source": "U10"
+    },
+    {
+     "label": "Pulse",
+     "value": "Can be felt where it crosses the mandible, at the front edge of the masseter muscle",
+     "source": "U10"
+    },
+    {
+     "label": "Winding course",
+     "value": "Gives it slack to stretch when the face moves, as in chewing",
+     "source": "U10"
+    },
+    {
+     "label": "To the lips",
+     "value": "A branch runs along each lip, under its lining, and meets its twin from the other side",
+     "source": "U12"
+    },
+    {
+     "label": "Varies",
+     "value": "In scans of 400 half faces it reached the eye in 102 and ended beside the nose in 190",
+     "source": "U13"
+    }
+   ],
+   "sources": [
+    "U10",
+    "U11"
+   ]
+  },
+  "superficial-temporal-artery": {
+   "summary": "The artery of the temple. It climbs in front of the ear, crosses the zygomatic arch (cheekbone arch) and forks, one branch going to the forehead, the other back over the side of the head. Lower down, a third branch runs forward across the cheek.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The external carotid artery, as one of its two end branches",
+     "source": "U15"
+    },
+    {
+     "label": "Pulse",
+     "value": "Easy to feel in front of the ear",
+     "source": "U16"
+    },
+    {
+     "label": "Cheek branch",
+     "value": "The transverse facial artery feeds the masseter muscle and the parotid, a saliva gland",
+     "source": "U15"
+    },
+    {
+     "label": "Scalp cuts",
+     "value": "They bleed a lot, because the tissue around a cut vessel keeps it from closing",
+     "source": "U3"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Giant cell arteritis often inflames arteries here; if not treated fast, sight can be lost",
+     "source": "U17"
+    }
+   ],
+   "sources": [
+    "U3",
+    "U14",
+    "U15"
+   ]
+  },
+  "maxillary-artery": {
+   "summary": "Runs forward deep in the face, past the mandible's inner side. It feeds the maxilla and mandible, the muscles of mastication (chewing), the palate and the nasal cavity. One branch climbs through the skull base to the dura mater, the membrane around the brain.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The external carotid artery; this is the larger of its two end branches",
+     "source": "U4"
+    },
+    {
+     "label": "Inside the skull",
+     "value": "The middle meningeal artery lies in a groove in the bone, with a front and a back branch",
+     "source": "U18"
+    },
+    {
+     "label": "Skull fracture",
+     "value": "When blood pools between skull and membrane, a torn middle meningeal is the usual cause",
+     "source": "U19"
+    },
+    {
+     "label": "Lower teeth",
+     "value": "The inferior alveolar artery enters the mandible, feeds its teeth and exits at the chin",
+     "source": "U20"
+    },
+    {
+     "label": "Below the eye",
+     "value": "The infraorbital artery feeds the cheek, lower eyelid, upper lip and upper front teeth",
+     "source": "U4"
+    }
+   ],
+   "sources": [
+    "U4",
+    "U18",
+    "U48"
+   ]
+  },
+  "external-jugular-vein": {
+   "summary": "Runs near the surface down the side of the neck, from the angle of the mandible to the clavicle, covered by the platysma muscle. The anterior jugular vein, farther forward in the neck, is shown with it.",
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "Blood from the scalp and from deep inside the face",
+     "source": "U21"
+    },
+    {
+     "label": "Ends at",
+     "value": "Usually the subclavian vein, at about the middle of the clavicle",
+     "source": "U21"
+    },
+    {
+     "label": "Anterior jugular",
+     "value": "Starts under the mandible and ends in the external jugular or the subclavian vein",
+     "source": "U22"
+    },
+    {
+     "label": "Varies",
+     "value": "It can be double or missing, on one side of the neck or on both",
+     "source": "U21"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Often used for an IV line when other veins are hard to reach",
+     "source": "U21"
+    }
+   ],
+   "sources": [
+    "U21",
+    "U22"
+   ]
+  },
+  "face-veins": {
+   "summary": "Used blood from the face and temple comes back through these. The facial vein slants down across the cheek. In the parotid gland the superficial temporal vein meets the maxillary vein of the deep face, and both go on as the retromandibular vein.",
+   "facts": [
+    {
+     "label": "Empty into",
+     "value": "Usually the internal jugular vein; one branch leads to the external jugular",
+     "source": "U21"
+    },
+    {
+     "label": "Facial vein",
+     "value": "Nearly always behind the facial artery, on an almost straight course",
+     "source": "U23"
+    },
+    {
+     "label": "Facial nerve",
+     "value": "In 23 of 24 half faces it lay over the retromandibular vein",
+     "source": "U26"
+    },
+    {
+     "label": "Link to the brain",
+     "value": "Latex put into the facial vein reached the cavernous sinus in 31 of 32 half heads",
+     "source": "U27"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Germs from around the nose and upper lip can travel this way into the skull",
+     "source": "U28"
+    }
+   ],
+   "sources": [
+    "U23",
+    "U24",
+    "U25"
+   ]
+  },
+  "venous-sinuses": {
+   "summary": "Channels for used blood inside the tough, two-layered membrane around the brain. The main ones lead to the back of the head, curve down behind the ears and leave the skull as the internal jugular veins.",
+   "facts": [
+    {
+     "label": "Largest",
+     "value": "The superior sagittal, which runs along the midline under the top of the skull",
+     "source": "U32"
+    },
+    {
+     "label": "Right and left",
+     "value": "Blood from the superior sagittal usually turns right, blood from the straight sinus left",
+     "source": "U33"
+    },
+    {
+     "label": "Also takes in",
+     "value": "The fluid around the brain, mainly through the superior sagittal sinus",
+     "source": "U28"
+    },
+    {
+     "label": "Cavernous sinuses",
+     "value": "The internal carotid runs through them; no other artery is fully bathed in used blood",
+     "source": "U34"
+    },
+    {
+     "label": "Valves",
+     "value": "None, so blood can flow either way",
+     "source": "U28"
+    }
+   ],
+   "sources": [
+    "U29",
+    "U28",
+    "U30",
+    "U31",
+    "U48",
+    "U49"
+   ]
+  },
+  "brain-veins": {
+   "summary": "Delicate vessels that gather the brain's used blood. Some spread over its surface; others start deep inside and join in one short trunk, the great cerebral vein. All of them empty into the venous sinuses.",
+   "facts": [
+    {
+     "label": "On the surface",
+     "value": "The largest: the middle cerebral vein, Trolard's (to the top) and Labbé's (to the back)",
+     "source": "U30"
+    },
+    {
+     "label": "Deep inside",
+     "value": "Blood from the basal ganglia leaves by the basal veins and the internal cerebral veins",
+     "source": "U35"
+    },
+    {
+     "label": "Great vein",
+     "value": "On average only about 1 cm (0.4 in) long, in scans of 100 people",
+     "source": "U36"
+    },
+    {
+     "label": "Walls",
+     "value": "No valves, and muscle only in the larger veins of the surface",
+     "source": "U30"
+    },
+    {
+     "label": "Weak spot",
+     "value": "A blow or sudden stop can tear them where they cross to a sinus (subdural hematoma)",
+     "source": "U30"
+    }
+   ],
+   "sources": [
+    "U30",
+    "U35",
+    "U36"
+   ]
+  },
+  "gluteal-arteries": {
+   "summary": "Two arteries that leave the pelvis at the back to feed the buttock. The piriformis muscle marks the way out: the superior gluteal artery passes above it, the inferior gluteal artery below.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The internal iliac artery; the superior one is the largest branch of its back division",
+     "source": "U38"
+    },
+    {
+     "label": "Superior feeds",
+     "value": "All three gluteal muscles and the tensor fasciae latae",
+     "source": "U37"
+    },
+    {
+     "label": "Inferior feeds",
+     "value": "The gluteus maximus, small muscles beneath it and the top of the hamstrings",
+     "source": "U38"
+    },
+    {
+     "label": "Sciatic nerve",
+     "value": "The inferior one runs beside it and sends a branch down inside it to the lower thigh",
+     "source": "U39"
+    },
+    {
+     "label": "Pelvic fracture",
+     "value": "If the back of the pelvis breaks, damage to the superior one calls for urgent surgery",
+     "source": "U40"
+    }
+   ],
+   "sources": [
+    "U37"
+   ]
+  },
+  "obturator-artery": {
+   "summary": "Runs forward along the side wall of the pelvis, then slips out through a canal at the top of the large opening in the coxal bone (the obturator foramen) to reach the inner thigh.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The internal iliac artery; in about 1 person in 5, the external iliac or a branch of it",
+     "source": "U38"
+    },
+    {
+     "label": "Supplies",
+     "value": "Most of the muscles of the inner thigh",
+     "source": "U37"
+    },
+    {
+     "label": "Travels with",
+     "value": "The obturator nerve, which leaves the pelvis through the same canal",
+     "source": "U42"
+    },
+    {
+     "label": "Hip joint",
+     "value": "A twig feeds the ball of the thighbone in children; at about 15 years of age it closes",
+     "source": "U43"
+    },
+    {
+     "label": "Crown of death",
+     "value": "A link to the external iliac artery, on about 1 side in 5; if cut, it can bleed badly",
+     "source": "U44"
+    }
+   ],
+   "sources": [
+    "U41",
+    "U37"
+   ]
+  },
+  "internal-pudendal-artery": {
+   "summary": "Leaves the pelvis at the back, hooks around a point on the coxal bone and comes forward again below the pelvic floor. It feeds the anus and the muscles and skin in front of it. Its last branches, to the outer genitals, are not shown.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The internal iliac artery",
+     "source": "U38"
+    },
+    {
+     "label": "Travels with",
+     "value": "The pudendal nerve and vein, in a canal along the side wall of the pelvis",
+     "source": "U38"
+    },
+    {
+     "label": "To the anus",
+     "value": "The inferior rectal artery helps feed the lower part of the anal canal",
+     "source": "U46"
+    },
+    {
+     "label": "Toward the front",
+     "value": "The perineal artery feeds the small muscles there and the skin of the scrotum",
+     "source": "U45"
+    }
+   ],
+   "sources": [
+    "U38",
+    "U45",
+    "U46"
+   ]
+  },
+  "pelvic-arteries": {
+   "summary": "Branches of the internal iliac artery. Some feed the organs of the pelvis, among them the bladder, prostate and rectum; others feed the sacrum and the lower back.",
+   "facts": [
+    {
+     "label": "Bladder",
+     "value": "Superior vesical arteries feed its top, the inferior one its underside and the prostate",
+     "source": "U38"
+    },
+    {
+     "label": "Before birth",
+     "value": "The umbilical artery runs on to the placenta; after birth only its first part stays open",
+     "source": "U38"
+    },
+    {
+     "label": "Rectum",
+     "value": "In one small study 71% of bodies had a middle rectal artery, most of them on one side only",
+     "source": "U47"
+    },
+    {
+     "label": "Sacrum",
+     "value": "The lateral sacral arteries run down in front of it and also feed lower back muscles",
+     "source": "U38"
+    },
+    {
+     "label": "Lower back",
+     "value": "The iliolumbar artery turns back up to the coxal bone and the lowest vertebrae of the back",
+     "source": "U37"
+    }
+   ],
+   "sources": [
+    "U38",
+    "U37"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "U1",
+   "title": "Medical Subject Headings (MeSH) 2027: Carotid Artery, External",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D002342",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U2",
+   "title": "StatPearls: Anatomy, Head and Neck: Carotid Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545238/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Felix Jozsa, Sunil Munakomi; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U3",
+   "title": "StatPearls: Anatomy, Head and Neck, Scalp",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551565/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jahan Tajran, Joe M. Das; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U4",
+   "title": "StatPearls: Anatomy, Head and Neck, Maxillary Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542301/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Melina Brizuela, Yasir Al Khalili; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U5",
+   "title": "StatPearls: Anatomy, Head and Neck, Thyroid Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560666/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Austin M. White, Savita Lasrado; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U6",
+   "title": "StatPearls: Anatomy, Head and Neck, Lingual Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554513/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jordan Lettau, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U7",
+   "title": "StatPearls: Anatomy, Head and Neck, Pharynx",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544271/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Khaled S. Albahout, Richard A. Lopez; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U8",
+   "title": "StatPearls: Anatomy, Head and Neck, Posterior Auricular Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546687/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "John D. Nguyen, Hieu Duong; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U9",
+   "title": "StatPearls: Anatomy, Head and Neck, Occipital Bone, Artery, Vein, and Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK541093/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Alex M. Germann, Varun Kashyap; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U10",
+   "title": "StatPearls: Anatomy, Head and Neck: Facial Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK536932/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adegbenro O. Fakoya, Trevor A. Nessel, Brian W. Downs; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U11",
+   "title": "Gray's Anatomy, 1918 edition, page 555: The branches of the facial artery (there called external maxillary) under the chin and to the lips",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/555/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U12",
+   "title": "StatPearls: Anatomy, Head and Neck: Labial Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546631/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "John D. Nguyen, Hieu Duong; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U13",
+   "title": "Anatomical Mapping of the Facial Artery and Facial Vein Relative to Bony Landmarks: A Morphometric and Morphological Study for Navigating Vascular Clinical Risks (Aesthetic Plastic Surgery, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13433408/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Soyal R, Digilli Ayaş B, Çiçekcibaşı AE, Bakdık S; doi 10.1007/s00266-026-05934-9; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U14",
+   "title": "The Superficial Temporal Artery: Anatomy and Clinical Significance in the Era of Facial Surgery and Aesthetic Medicine (Acta Medica Academica, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10116177/",
+   "licence": "CC BY-NC-SA 3.0 in the words of the page, CC BY-NC 3.0 in its link; used for facts only, no text copied",
+   "credit": "Daskalopoulou D, Matsas A, Chrysikos D, Troupis T; doi 10.5644/ama2006-124.393; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U15",
+   "title": "StatPearls: Anatomy, Head and Neck, Parotid Gland",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534225/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hannah M. Chason, Brian W. Downs; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U16",
+   "title": "An Expert Guide to Anatomy-Based Filler Injection for the Temple: Techniques and Clinical Insights (Life, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11856534/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Hong GW, Wan J, Choi W, Yi KH; doi 10.3390/life15020266; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U17",
+   "title": "MedlinePlus: Giant Cell Arteritis",
+   "url": "https://medlineplus.gov/giantcellarteritis.html",
+   "licence": "Summaries on health topic pages are in the public domain; MedlinePlus asks to be named as the source (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U18",
+   "title": "StatPearls: Neuroanatomy, Middle Meningeal Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519545/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adriana L. Natali, Vamsi Reddy, Jonathan T. Leo; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U19",
+   "title": "StatPearls: Epidural Hematoma",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK518982/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ali Khairat, Konstantinos Margetis, Muhammad Waseem; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U20",
+   "title": "StatPearls: Anatomy, Head and Neck: Inferior Alveolar Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547736/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "John D. Nguyen, Hieu Duong; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U21",
+   "title": "StatPearls: Anatomy, Head and Neck, External Jugular Veins",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538222/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Samuel Bechmann, Sajedur Rahman, Varun Kashyap; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U22",
+   "title": "Review of the Variations of the Superficial Veins of the Neck (Cureus, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6101467/",
+   "licence": "CC BY 3.0; used for facts only, no text copied",
+   "credit": "Dalip D, Iwanaga J, Loukas M, Oskouian RJ, Tubbs RS; doi 10.7759/cureus.2826; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U23",
+   "title": "The Course and Variation of the Facial Vein in the Face-Known and Unknown Facts: An Anatomical Study (Medicina, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10456631/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Siwetz M, Widni-Pajank H, Hammer N, Pilsl U, Bruneder S, Wree A, Antipova V; doi 10.3390/medicina59081479; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U24",
+   "title": "StatPearls: Anatomy, Head and Neck, Scalp Veins",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK540961/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Alex M. Germann, Zohaib Jamal, Yasir Al Khalili; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U25",
+   "title": "StatPearls: Anatomy, Head and Neck, Salivary Glands",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538325/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mousa G. Ghannam, Paramvir Singh; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U26",
+   "title": "The Relationship Between the Retromandibular Vein and the Extratemporal Segment of the Facial Nerve: A Prospective Cadaveric Study of 24 Hemifaces (Cureus, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11146465/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Poutoglidis A, Triaridis S, Paraskevas GK, Karamitsou P, Mykoniatis I, Langas G, Tsiakaras S, Galanis N, Lazaridis N; doi 10.7759/cureus.59637; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U27",
+   "title": "New Insights into the Communications of the Facial Vein with the Dural Venous Sinuses (Medicina, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10052974/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Siwetz M, Widni-Pajank H, Hammer N, Pilsl U, Bruneder S, Wree A, Antipova V; doi 10.3390/medicina59030609; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U28",
+   "title": "StatPearls: Neuroanatomy, Dural Venous Sinuses",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482257/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Marlon L. Bayot, Vamsi Reddy, Matthew K. Zabel; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U29",
+   "title": "Medical Subject Headings (MeSH) 2027: Cranial Sinuses",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D003392",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U30",
+   "title": "StatPearls: Neuroanatomy, Brain Veins",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546605/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "John J. Hufnagle, Prasanna Tadi; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U31",
+   "title": "Gray's Anatomy, 1918 edition, page 657: The transverse and sigmoid sinuses",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/657/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U32",
+   "title": "StatPearls: Neuroanatomy, Superior Sagittal Sinus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546615/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Vijay Letchuman, Charles Donohoe; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U33",
+   "title": "Medical Subject Headings (MeSH) 2027: Transverse Sinuses",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D054064",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U34",
+   "title": "StatPearls: Neuroanatomy, Cavernous Sinus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459244/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ruben Ngnitewe Massa, Katrina Minutello, Fassil B. Mesfin; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U35",
+   "title": "StatPearls: Anatomy, Head and Neck: Cerebral Venous System (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560496/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Anthony O. Safadi, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U36",
+   "title": "Morphometric evaluation of great vein of Galen and its clinical implications (Anatomy & Cell Biology, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9989788/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "S GS, K A, Veeramani R, V DK, Krishnan N; doi 10.5115/acb.22.051; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U37",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544319/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Daniel G. Arias, Raghavendra Marappa-Ganeshan; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U38",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Internal Iliac Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537311/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nicolas Zaunbrecher, Tafline C. Arbor, Navdeep S. Samra; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U39",
+   "title": "Gray's Anatomy, 1918 edition, page 620: The inferior gluteal artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/620/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U40",
+   "title": "StatPearls: Pelvic Fracture",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK430734/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Donald D. Davis, Vivek Tiwari, Steven M. Kane, Muhammad Waseem; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U41",
+   "title": "Gray's Anatomy, 1918 edition, page 616: The obturator artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/616/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U42",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Obturator Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551640/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Matthew Koh, Brian Markovich; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U43",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Hip Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542174/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "James A. Jordan, Bracken Burns; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U44",
+   "title": "Corona Mortis: A Systematic Review of Literature (Clinics, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8024925/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Cardoso GI, Chinelatto LA, Hojaij F, Akamatsu FE, Jacomo AL; doi 10.6061/clinics/2021/e2182; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U45",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Superficial Perineal Space",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542289/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Michael W. Fahmy, Tanisha Sanganeria, Sunil Munakomi; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U46",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Anal Canal",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554531/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Abdelwahab Ahmed, Tafline C. Arbor, Waqar A. Qureshi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U47",
+   "title": "The Middle Rectal Artery: Revisited Anatomy and Surgical Implications of a Neglected Blood Vessel (Diseases of the Colon and Rectum, 2023, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36630321/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Heinze T, Fletcher J, Miskovic D, Stelzner S, Bayer A, Wedel T; doi 10.1097/dcr.0000000000002531; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U48",
+   "title": "SEER Training Modules: The Central Nervous System",
+   "url": "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "U49",
+   "title": "Gray's Anatomy, 1918 edition, page 1294: Surface markings of the transverse sinus and its sigmoid part",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1294/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

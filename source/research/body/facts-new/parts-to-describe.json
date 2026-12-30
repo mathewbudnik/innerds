@@ -1,0 +1,361 @@
+{
+ "ligaments-lower": {
+  "iliofemoral-ligament": {
+   "name": "Left iliofemoral ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-iliofemoral-ligament",
+    "right-iliofemoral-ligament"
+   ]
+  },
+  "pubofemoral-ligament": {
+   "name": "Left pubofemoral ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-pubofemoral-ligament",
+    "right-pubofemoral-ligament"
+   ]
+  },
+  "ischiofemoral-ligament": {
+   "name": "Left ischiofemoral ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-ischiofemoral-ligament",
+    "right-ischiofemoral-ligament"
+   ]
+  },
+  "hip-joint-capsule": {
+   "name": "Capsule of the left hip joint",
+   "system": "skeletal",
+   "ids": [
+    "left-hip-joint-capsule",
+    "right-hip-joint-capsule"
+   ]
+  },
+  "ligament-of-head-of-femur": {
+   "name": "Ligament of the head of the left femur",
+   "system": "skeletal",
+   "ids": [
+    "left-ligament-of-head-of-femur",
+    "right-ligament-of-head-of-femur"
+   ]
+  },
+  "anterior-talofibular-ligament": {
+   "name": "Left anterior talofibular ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-anterior-talofibular-ligament",
+    "right-anterior-talofibular-ligament"
+   ]
+  },
+  "posterior-talofibular-ligament": {
+   "name": "Left posterior talofibular ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-posterior-talofibular-ligament",
+    "right-posterior-talofibular-ligament"
+   ]
+  },
+  "calcaneofibular-ligament": {
+   "name": "Left calcaneofibular ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-calcaneofibular-ligament",
+    "right-calcaneofibular-ligament"
+   ]
+  },
+  "deltoid-ligament": {
+   "name": "Left deltoid ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-deltoid-ligament",
+    "right-deltoid-ligament"
+   ]
+  },
+  "anterior-tibiofibular-ligament": {
+   "name": "Left anterior tibiofibular ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-anterior-tibiofibular-ligament",
+    "right-anterior-tibiofibular-ligament"
+   ]
+  },
+  "posterior-tibiofibular-ligament": {
+   "name": "Left posterior tibiofibular ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-posterior-tibiofibular-ligament",
+    "right-posterior-tibiofibular-ligament"
+   ]
+  },
+  "plantar-calcaneonavicular-ligament": {
+   "name": "Left plantar calcaneonavicular ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-plantar-calcaneonavicular-ligament",
+    "right-plantar-calcaneonavicular-ligament"
+   ]
+  },
+  "sacrotuberous-ligament": {
+   "name": "Left sacrotuberous ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-sacrotuberous-ligament",
+    "right-sacrotuberous-ligament"
+   ]
+  },
+  "sacrospinous-ligament": {
+   "name": "Left sacrospinous ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-sacrospinous-ligament",
+    "right-sacrospinous-ligament"
+   ]
+  },
+  "anterior-sacroiliac-ligament": {
+   "name": "Left anterior sacroiliac ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-anterior-sacroiliac-ligament",
+    "right-anterior-sacroiliac-ligament"
+   ]
+  },
+  "posterior-sacroiliac-ligament": {
+   "name": "Left posterior sacroiliac ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-posterior-sacroiliac-ligament",
+    "right-posterior-sacroiliac-ligament"
+   ]
+  },
+  "inguinal-ligament": {
+   "name": "Left inguinal ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-inguinal-ligament",
+    "right-inguinal-ligament"
+   ]
+  },
+  "anterior-cruciate-ligament": {
+   "name": "Left anterior cruciate ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-anterior-cruciate-ligament",
+    "right-anterior-cruciate-ligament"
+   ]
+  },
+  "posterior-cruciate-ligament": {
+   "name": "Left posterior cruciate ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-posterior-cruciate-ligament",
+    "right-posterior-cruciate-ligament"
+   ]
+  },
+  "tibial-collateral-ligament": {
+   "name": "Left tibial collateral ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-tibial-collateral-ligament",
+    "right-tibial-collateral-ligament"
+   ]
+  },
+  "fibular-collateral-ligament": {
+   "name": "Left fibular collateral ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-fibular-collateral-ligament",
+    "right-fibular-collateral-ligament"
+   ]
+  },
+  "medial-meniscus": {
+   "name": "Medial meniscus of the left knee",
+   "system": "skeletal",
+   "ids": [
+    "left-medial-meniscus",
+    "right-medial-meniscus"
+   ]
+  },
+  "lateral-meniscus": {
+   "name": "Lateral meniscus of the left knee",
+   "system": "skeletal",
+   "ids": [
+    "left-lateral-meniscus",
+    "right-lateral-meniscus"
+   ]
+  },
+  "suprapatellar-bursa": {
+   "name": "Left suprapatellar bursa",
+   "system": "skeletal",
+   "ids": [
+    "left-suprapatellar-bursa",
+    "right-suprapatellar-bursa"
+   ]
+  },
+  "prepatellar-bursa": {
+   "name": "Left prepatellar bursa",
+   "system": "skeletal",
+   "ids": [
+    "left-prepatellar-bursa",
+    "right-prepatellar-bursa"
+   ]
+  },
+  "infrapatellar-bursa": {
+   "name": "Left deep infrapatellar bursa",
+   "system": "skeletal",
+   "ids": [
+    "left-infrapatellar-bursa",
+    "right-infrapatellar-bursa"
+   ]
+  }
+ },
+ "ligaments-upper": {
+  "ulnar-collateral-ligament": {
+   "name": "Left ulnar collateral ligament of the elbow",
+   "system": "skeletal",
+   "ids": [
+    "left-ulnar-collateral-ligament",
+    "right-ulnar-collateral-ligament"
+   ]
+  },
+  "radial-collateral-ligament": {
+   "name": "Left radial collateral ligament of the elbow",
+   "system": "skeletal",
+   "ids": [
+    "left-radial-collateral-ligament",
+    "right-radial-collateral-ligament"
+   ]
+  },
+  "annular-ligament": {
+   "name": "Annular ligament of the left radius",
+   "system": "skeletal",
+   "ids": [
+    "left-annular-ligament",
+    "right-annular-ligament"
+   ]
+  },
+  "coracoclavicular-ligament": {
+   "name": "Left coracoclavicular ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-coracoclavicular-ligament",
+    "right-coracoclavicular-ligament"
+   ]
+  },
+  "coracoacromial-ligament": {
+   "name": "Left coracoacromial ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-coracoacromial-ligament",
+    "right-coracoacromial-ligament"
+   ]
+  },
+  "coracohumeral-ligament": {
+   "name": "Left coracohumeral ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-coracohumeral-ligament",
+    "right-coracohumeral-ligament"
+   ]
+  },
+  "acromioclavicular-ligament": {
+   "name": "Left acromioclavicular ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-acromioclavicular-ligament",
+    "right-acromioclavicular-ligament"
+   ]
+  },
+  "glenohumeral-capsule": {
+   "name": "Capsule of the left shoulder joint",
+   "system": "skeletal",
+   "ids": [
+    "left-glenohumeral-capsule",
+    "right-glenohumeral-capsule"
+   ]
+  },
+  "anterior-longitudinal-ligament": {
+   "name": "Anterior longitudinal ligament",
+   "system": "skeletal",
+   "ids": [
+    "anterior-longitudinal-ligament"
+   ]
+  },
+  "supraspinous-ligament": {
+   "name": "Supraspinous ligament",
+   "system": "skeletal",
+   "ids": [
+    "supraspinous-ligament"
+   ]
+  },
+  "posterior-longitudinal-ligament": {
+   "name": "Posterior longitudinal ligament",
+   "system": "skeletal",
+   "ids": [
+    "posterior-longitudinal-ligament"
+   ]
+  },
+  "ligamenta-flava": {
+   "name": "Ligamenta flava",
+   "system": "skeletal",
+   "ids": [
+    "ligamenta-flava"
+   ]
+  },
+  "transverse-ligament-of-atlas": {
+   "name": "Transverse ligament of the atlas",
+   "system": "skeletal",
+   "ids": [
+    "transverse-ligament-of-atlas"
+   ]
+  },
+  "alar-ligament": {
+   "name": "Left alar ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-alar-ligament",
+    "right-alar-ligament"
+   ]
+  },
+  "glenoid-labrum": {
+   "name": "Left glenoid labrum",
+   "system": "skeletal",
+   "ids": [
+    "left-glenoid-labrum",
+    "right-glenoid-labrum"
+   ]
+  },
+  "subacromial-bursa": {
+   "name": "Left subacromial bursa",
+   "system": "skeletal",
+   "ids": [
+    "left-subacromial-bursa",
+    "right-subacromial-bursa"
+   ]
+  },
+  "temporomandibular-ligament": {
+   "name": "Left lateral temporomandibular ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-temporomandibular-ligament",
+    "right-temporomandibular-ligament"
+   ]
+  },
+  "sphenomandibular-ligament": {
+   "name": "Left sphenomandibular ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-sphenomandibular-ligament",
+    "right-sphenomandibular-ligament"
+   ]
+  },
+  "stylomandibular-ligament": {
+   "name": "Left stylomandibular ligament",
+   "system": "skeletal",
+   "ids": [
+    "left-stylomandibular-ligament",
+    "right-stylomandibular-ligament"
+   ]
+  }
+ }
+}

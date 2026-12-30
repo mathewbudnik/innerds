@@ -1,0 +1,226 @@
+{
+  "about": "What has been checked on each page. Written by tools/build_review.mjs, which explains the fields.",
+  "pages": {
+    "body": {
+      "facts": 3422,
+      "measured": 322,
+      "abstract_only": 125,
+      "gray_1918": 1352,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-29",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    },
+    "brain": {
+      "facts": 250,
+      "measured": 0,
+      "abstract_only": 2,
+      "gray_1918": 1,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-29",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    },
+    "ear": {
+      "facts": 125,
+      "measured": 0,
+      "abstract_only": 9,
+      "gray_1918": 20,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-27",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    },
+    "eye": {
+      "facts": 112,
+      "measured": 0,
+      "abstract_only": 0,
+      "gray_1918": 8,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-23",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    },
+    "female": {
+      "facts": 136,
+      "measured": 0,
+      "abstract_only": 33,
+      "gray_1918": 11,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-29",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    },
+    "female-pelvis": {
+      "facts": 131,
+      "measured": 0,
+      "abstract_only": 32,
+      "gray_1918": 12,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-29",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    },
+    "heart": {
+      "facts": 158,
+      "measured": 0,
+      "abstract_only": 18,
+      "gray_1918": 20,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-29",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    },
+    "kidney": {
+      "facts": 58,
+      "measured": 0,
+      "abstract_only": 0,
+      "gray_1918": 6,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-29",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    },
+    "knee": {
+      "facts": 141,
+      "measured": 0,
+      "abstract_only": 26,
+      "gray_1918": 29,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-28",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    },
+    "liver": {
+      "facts": 118,
+      "measured": 0,
+      "abstract_only": 22,
+      "gray_1918": 10,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-29",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    },
+    "lungs": {
+      "facts": 130,
+      "measured": 0,
+      "abstract_only": 0,
+      "gray_1918": 9,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-29",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    },
+    "lymph-node": {
+      "facts": 85,
+      "measured": 0,
+      "abstract_only": 18,
+      "gray_1918": 14,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-29",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    },
+    "male": {
+      "facts": 148,
+      "measured": 0,
+      "abstract_only": 23,
+      "gray_1918": 22,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-29",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    },
+    "muscle": {
+      "facts": 125,
+      "measured": 0,
+      "abstract_only": 25,
+      "gray_1918": 4,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-29",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    },
+    "pancreas": {
+      "facts": 133,
+      "measured": 0,
+      "abstract_only": 31,
+      "gray_1918": 30,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-28",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    },
+    "skin": {
+      "facts": 89,
+      "measured": 0,
+      "abstract_only": 19,
+      "gray_1918": 0,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-29",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    },
+    "stomach": {
+      "facts": 88,
+      "measured": 0,
+      "abstract_only": 22,
+      "gray_1918": 12,
+      "second_reader": {
+        "done": true,
+        "date": "2026-12-29",
+        "open": 0
+      },
+      "anatomist": null,
+      "students": null
+    }
+  }
+}

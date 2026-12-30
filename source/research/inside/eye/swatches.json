@@ -1,0 +1,186 @@
+{
+  "white": [
+    {"hex": "#c8c8c4", "from": "iris-features", "file": "pits.jpg", "box": [478, 35, 498, 62], "note": "plain white, study camera, white balance set to flash"},
+    {"hex": "#c9d3d6", "from": "iris-features", "file": "pits.jpg", "box": [8, 520, 30, 552], "note": "plain white, another eye, same camera"},
+    {"hex": "#d6dbd8", "from": "iris-blue-and-white", "file": "Human_Iris_JD052007.jpg", "box": [1905, 1250, 1932, 1272], "note": "between vessels, temple or nose side not known"},
+    {"hex": "#c9c3bc", "from": "eye-front", "file": "Human_eye_with_blood_vessels.jpg", "box": [1242, 572, 1258, 594], "note": "between vessels, warmer light"},
+    {"hex": "#c5bfb5", "from": "muscle-living", "file": "biosensors2025-fig6.jpg", "box": [2650, 255, 2700, 290], "note": "child, operating lamp, beside the muscle"}
+  ],
+  "white_near_cornea": [
+    {"hex": "#9fc2d4", "from": "iris-blue-and-white", "file": "Human_Iris_JD052007.jpg", "box": [1700, 625, 1728, 660], "note": "bluish zone just outside the soft edge"}
+  ],
+  "white_near_lids": [
+    {"hex": "#c6ac9e", "from": "eye-front", "file": "Human_eye_with_blood_vessels.jpg", "box": [1212, 645, 1236, 660], "note": "pinker toward the lids"}
+  ],
+  "soft_edge": [
+    {"hex": "#5a626d", "from": "iris-features", "file": "pits.jpg", "box": [42, 195, 46, 235], "note": "half way through the fade, dark brown eye"},
+    {"hex": "#708087", "from": "iris-features", "file": "pits.jpg", "box": [495, 205, 499, 235], "note": "half way through the fade, green eye"},
+    {"hex": "#434548", "from": "iris-blue-and-white", "file": "Human_Iris_JD052007.jpg", "box": [1690, 860, 1705, 900], "note": "half way through the fade, blue eye"},
+    {"hex": "#685b57", "from": "eye-front", "file": "Human_eye_with_blood_vessels.jpg", "box": [1138, 560, 1148, 640], "note": "half way through the fade, gray-green eye"}
+  ],
+  "white_vessel": [
+    {"hex": "#bc826e", "from": "eye-front", "file": "Human_eye_with_blood_vessels.jpg", "box": [1252, 643, 1254, 653], "note": "surface vessel, core, brown-red"},
+    {"hex": "#c18477", "from": "eye-front", "file": "Human_eye_with_blood_vessels.jpg", "box": [1270, 706, 1282, 709], "note": "surface vessel, core, brighter red"},
+    {"hex": "#c28a86", "from": "iris-blue-and-white", "file": "Human_Iris_JD052007.jpg", "box": [1970, 1411, 1978, 1416], "note": "surface vessel, core, brighter red"}
+  ],
+  "inner_corner_flesh": [
+    {"hex": "#b36b5b", "from": "eye-front", "file": "Human_eye_with_blood_vessels.jpg", "box": [1528, 742, 1562, 766], "note": "pink knob in the inner corner (caruncle)"}
+  ],
+  "iris_five_colors": [
+    {"hex": "#778184", "from": "iris-features", "file": "five-colors.jpg", "box": [35, 92, 58, 120], "note": "blue-gray eye, ciliary zone"},
+    {"hex": "#70766e", "from": "iris-features", "file": "five-colors.jpg", "box": [245, 90, 272, 118], "note": "gray-green eye, ciliary zone"},
+    {"hex": "#726753", "from": "iris-features", "file": "five-colors.jpg", "box": [462, 90, 488, 118], "note": "hazel eye, ciliary zone"},
+    {"hex": "#77513a", "from": "iris-features", "file": "five-colors.jpg", "box": [596, 90, 614, 118], "note": "hazel eye, orange around the pupil"},
+    {"hex": "#614533", "from": "iris-features", "file": "five-colors.jpg", "box": [696, 92, 716, 122], "note": "brown eye, ciliary zone"},
+    {"hex": "#3b2d28", "from": "iris-features", "file": "five-colors.jpg", "box": [920, 92, 950, 122], "note": "dark brown eye, ciliary zone"}
+  ],
+  "iris_brown_dark": [
+    {"hex": "#4c3029", "from": "iris-features", "file": "pits.jpg", "box": [110, 250, 150, 290], "note": "ciliary zone, dark brown eye"},
+    {"hex": "#432e2a", "from": "iris-features", "file": "pits.jpg", "box": [245, 283, 285, 300], "note": "pupil zone, dark brown eye"}
+  ],
+  "iris_brown_light": [
+    {"hex": "#7e523f", "from": "iris-features", "file": "pits.jpg", "box": [395, 675, 415, 735], "note": "ciliary zone, light brown eye"},
+    {"hex": "#6a4433", "from": "iris-features", "file": "pits.jpg", "box": [136, 660, 156, 706], "note": "pupil zone, light brown eye"},
+    {"hex": "#6c4533", "from": "iris-features", "file": "pits.jpg", "box": [185, 768, 225, 778], "note": "ridge band, light brown eye"}
+  ],
+  "iris_brown_sidelit": [
+    {"hex": "#62341c", "from": "iris-brown", "file": "Iris_of_the_Human_Eye.jpg", "box": [480, 1330, 560, 1390], "note": "ciliary zone"},
+    {"hex": "#a96d31", "from": "iris-brown", "file": "Iris_of_the_Human_Eye.jpg", "box": [1520, 860, 1570, 900], "note": "ciliary zone, lit side, golden"},
+    {"hex": "#893b19", "from": "iris-brown", "file": "Iris_of_the_Human_Eye.jpg", "box": [1100, 1387, 1200, 1396], "note": "top of the ridge (collarette)"},
+    {"hex": "#9a5626", "from": "iris-brown", "file": "Iris_of_the_Human_Eye.jpg", "box": [640, 1140, 700, 1180], "note": "pupil zone"},
+    {"hex": "#482b21", "from": "iris-brown", "file": "Iris_of_the_Human_Eye.jpg", "box": [1428, 1115, 1458, 1140], "note": "floor of a pit"},
+    {"hex": "#612e1a", "from": "iris-brown", "file": "Iris_of_the_Human_Eye.jpg", "box": [1290, 1080, 1330, 1100], "note": "gap between strands, pupil zone"}
+  ],
+  "iris_blue": [
+    {"hex": "#748b96", "from": "iris-features", "file": "pits.jpg", "box": [572, 668, 597, 680], "note": "pale strands"},
+    {"hex": "#454f5b", "from": "iris-features", "file": "pits.jpg", "box": [602, 538, 613, 545], "note": "dark gap between strands"},
+    {"hex": "#627a88", "from": "iris-features", "file": "pits.jpg", "box": [555, 640, 600, 705], "note": "ciliary zone, strands and gaps together"},
+    {"hex": "#676c6f", "from": "iris-features", "file": "pits.jpg", "box": [612, 648, 638, 678], "note": "pupil zone, gray-brown"},
+    {"hex": "#4a5664", "from": "iris-features", "file": "pits.jpg", "box": [592, 566, 600, 574], "note": "second dark gap"}
+  ],
+  "iris_blue_deep": [
+    {"hex": "#1a2937", "from": "iris-blue-and-white", "file": "Human_Iris_JD052007.jpg", "box": [470, 900, 560, 960], "note": "ciliary zone of a deeper blue eye"},
+    {"hex": "#282d34", "from": "iris-blue-and-white", "file": "Human_Iris_JD052007.jpg", "box": [800, 930, 850, 990], "note": "pupil zone of the same eye"}
+  ],
+  "iris_green": [
+    {"hex": "#7a857d", "from": "iris-features", "file": "pits.jpg", "box": [640, 345, 690, 380], "note": "ciliary zone, gray-green eye"},
+    {"hex": "#879088", "from": "iris-features", "file": "pits.jpg", "box": [560, 60, 610, 90], "note": "ciliary zone, upper left"},
+    {"hex": "#8e7c62", "from": "iris-features", "file": "pits.jpg", "box": [652, 116, 668, 130], "note": "orange patch at the ridge"},
+    {"hex": "#58534c", "from": "iris-features", "file": "pits.jpg", "box": [613, 200, 630, 230], "note": "pupil zone, gray-brown"}
+  ],
+  "iris_green_saturated": [
+    {"hex": "#7d8d73", "from": "iris-green", "file": "Green_iris.jpg", "box": [1800, 2800, 2000, 2950], "note": "pale strands, lower left"},
+    {"hex": "#897821", "from": "iris-green", "file": "Green_iris.jpg", "box": [1550, 1000, 1750, 1150], "note": "yellow-green ciliary zone"},
+    {"hex": "#b87903", "from": "iris-green", "file": "Green_iris.jpg", "box": [3400, 2060, 3450, 2110], "note": "orange ridge in light"},
+    {"hex": "#492303", "from": "iris-green", "file": "Green_iris.jpg", "box": [1900, 1600, 2000, 1700], "note": "pupil zone"},
+    {"hex": "#746c2e", "from": "iris-green", "file": "Green_iris.jpg", "box": [1120, 1150, 1220, 1350], "note": "dark outer band"},
+    {"hex": "#8f5000", "from": "iris-green", "file": "Green_iris.jpg", "box": [2450, 900, 2550, 1000], "note": "orange-brown middle, upper part"}
+  ],
+  "iris_outer_ring": [
+    {"hex": "#48535f", "from": "iris-features", "file": "pits.jpg", "box": [513, 650, 525, 690], "note": "blue eye, even flash: about a quarter darker than the strands inside it"},
+    {"hex": "#323f46", "from": "iris-blue-and-white", "file": "Human_Iris_JD052007.jpg", "box": [1658, 900, 1686, 980], "note": "deep blue eye: darkest at 0.9 of the radius"},
+    {"hex": "#616c6d", "from": "iris-features", "file": "pits.jpg", "box": [509, 205, 519, 240], "note": "gray-green eye, even flash: only slightly darker"},
+    {"hex": "#4b4138", "from": "eye-front", "file": "Human_eye_with_blood_vessels.jpg", "box": [1120, 570, 1132, 640], "note": "gray-green eye, daylight: half as bright as the zone inside it"},
+    {"hex": "#4b3d42", "from": "iris-features", "file": "pits.jpg", "box": [52, 205, 60, 235], "note": "dark brown eye, even flash: no darker ring, the edge only turns grayer"},
+    {"hex": "#743d29", "from": "iris-brown", "file": "Iris_of_the_Human_Eye.jpg", "box": [330, 985, 355, 1065], "note": "brown eye lit from one side: no darker ring either"}
+  ],
+  "iris_freckle": [
+    {"hex": "#5f3a06", "from": "eye-front", "file": "Human_eye_with_blood_vessels.jpg", "box": [972, 748, 992, 764], "note": "orange-brown freckle"},
+    {"hex": "#502c01", "from": "iris-green", "file": "Green_iris.jpg", "box": [4100, 2130, 4180, 2230], "note": "brown freckle"}
+  ],
+  "pupil_edge_ruff": [
+    {"hex": "#67321a", "from": "iris-brown", "file": "Iris_of_the_Human_Eye.jpg", "box": [768, 866, 778, 884], "note": "bead of the ruff at the pupil edge"}
+  ],
+  "iris_back": [
+    {"hex": "#0a0a08", "from": "front-half-from-behind", "file": "vision2024-fig1.jpg", "box": [1950, 760, 2050, 800], "note": "back of the iris, cadaver"}
+  ],
+  "lens_58_years": [
+    {"hex": "#f4ad2a", "from": "lens-58-years", "file": "pone0009711-fig1.jpg", "box": [150, 125, 212, 215], "note": "light shining through it; clear of the paler square that the study bleached"}
+  ],
+  "lens_cadaver": [
+    {"hex": "#9c5e0b", "from": "front-half-from-behind", "file": "vision2024-fig1.jpg", "box": [640, 470, 720, 540], "note": "donor lens on the vitreous, age of this eye not given"}
+  ],
+  "ciliary_folds": [
+    {"hex": "#583f3f", "from": "front-half-from-behind", "file": "vision2024-fig1.jpg", "box": [2392, 835, 2425, 880], "note": "ring of folds, pale tips, cadaver"},
+    {"hex": "#5c3e3c", "from": "front-half-from-behind", "file": "vision2024-fig1.jpg", "box": [2395, 885, 2425, 905], "note": "ring of folds, right side, cadaver"},
+    {"hex": "#825d52", "from": "front-half-from-behind", "file": "vision2024-fig1.jpg", "box": [2240, 1040, 2275, 1055], "note": "ring of folds, lower part, nearer the lamp, cadaver"}
+  ],
+  "ciliary_flat_zone": [
+    {"hex": "#472a26", "from": "front-half-from-behind", "file": "vision2024-fig1.jpg", "box": [2560, 745, 2610, 800], "note": "flat zone where pigment has rubbed off, cadaver"}
+  ],
+  "ciliary_pigment": [
+    {"hex": "#0d0c09", "from": "front-half-from-behind", "file": "vision2024-fig1.jpg", "box": [2430, 690, 2490, 760], "note": "flat zone with its pigment"}
+  ],
+  "choroid_lining": [
+    {"hex": "#2d1912", "from": "front-half-from-behind", "file": "vision2024-fig1.jpg", "box": [2590, 500, 2650, 570], "note": "dark brown lining near the cut edge"},
+    {"hex": "#0c0b09", "from": "front-half-from-behind", "file": "vision2024-fig1.jpg", "box": [1700, 560, 1760, 620], "note": "dark brown lining, shade side"}
+  ],
+  "sclera_cadaver": [
+    {"hex": "#b38d64", "from": "front-half-from-behind", "file": "vision2024-fig1.jpg", "box": [2480, 1040, 2530, 1075], "note": "outer face, better lit"},
+    {"hex": "#e4bd87", "from": "front-half-from-behind", "file": "vision2024-fig1.jpg", "box": [2230, 1092, 2290, 1106], "note": "cut wall, bright rim, warm lamp"},
+    {"hex": "#bb8c55", "from": "front-half-from-behind", "file": "vision2024-fig1.jpg", "box": [2150, 1150, 2230, 1170], "note": "outer face, warm lamp"}
+  ],
+  "sclera_fixed": [
+    {"hex": "#815e48", "from": "muscles-and-nerve", "file": "fig1-left-orbit.jpg", "box": [110, 100, 180, 135], "note": "outer face, fixed specimen, dim light"}
+  ],
+  "retina_living_12h": [
+    {"hex": "#d64d31", "from": "fundus-left-hrf12", "file": "12_h.jpg", "box": [1500, 1560, 1580, 1600], "note": "between the vessels, lower temple side"},
+    {"hex": "#cf4b2b", "from": "fundus-left-hrf12", "file": "12_h.jpg", "box": [1700, 560, 1760, 600], "note": "between the vessels, above the macula"},
+    {"hex": "#752714", "from": "fundus-left-hrf12", "file": "12_h.jpg", "box": [3130, 1150, 3190, 1210], "note": "temple side near the picture edge"},
+    {"hex": "#8c2913", "from": "fundus-left-hrf12", "file": "12_h.jpg", "box": [420, 1700, 480, 1760], "note": "nose side, lower"}
+  ],
+  "retina_living_cc0": [
+    {"hex": "#ed6546", "from": "fundus-left-cc0", "file": "Fundus_photograph_of_normal_left_eye.jpg", "box": [420, 620, 470, 660], "note": "between disc and macula"},
+    {"hex": "#e14a32", "from": "fundus-left-cc0", "file": "Fundus_photograph_of_normal_left_eye.jpg", "box": [950, 640, 1010, 690], "note": "temple side"},
+    {"hex": "#db7259", "from": "fundus-left-cc0", "file": "Fundus_photograph_of_normal_left_eye.jpg", "box": [215, 465, 235, 490], "note": "pale streaks of nerve fibers above the disc"}
+  ],
+  "retina_living_200deg": [
+    {"hex": "#ae6e40", "from": "fundus-200deg", "file": "bmri2019-7436293-fig1-web.jpg", "box": [480, 86, 500, 96], "note": "white-light camera, between disc and upper vessels"},
+    {"hex": "#744b2e", "from": "fundus-200deg", "file": "bmri2019-7436293-fig1-web.jpg", "box": [375, 112, 395, 122], "note": "white-light camera, nose side"}
+  ],
+  "choroid_through_retina": [
+    {"hex": "#ef6c52", "from": "fundus-200deg", "file": "bmri2019-7436293-fig1-web.jpg", "box": [500, 38, 515, 48], "note": "white-light camera, choroid vessels showing through"}
+  ],
+  "macula": [
+    {"hex": "#851a11", "from": "fundus-left-hrf12", "file": "12_h.jpg", "box": [1870, 1185, 1940, 1225], "note": "fovea, darkest part"},
+    {"hex": "#9b311f", "from": "fundus-left-hrf12", "file": "12_h.jpg", "box": [1700, 1060, 1760, 1110], "note": "around the fovea"},
+    {"hex": "#b82b14", "from": "fundus-left-cc0", "file": "Fundus_photograph_of_normal_left_eye.jpg", "box": [700, 712, 724, 730], "note": "fovea, darkest part"},
+    {"hex": "#c14328", "from": "fundus-left-cc0", "file": "Fundus_photograph_of_normal_left_eye.jpg", "box": [640, 730, 670, 750], "note": "around the fovea"},
+    {"hex": "#7a4e2a", "from": "fundus-200deg", "file": "bmri2019-7436293-fig1-web.jpg", "box": [470, 102, 475, 106], "note": "fovea, white-light camera"}
+  ],
+  "disc_cup": [
+    {"hex": "#ffc88b", "from": "fundus-left-hrf12", "file": "12_h.jpg", "box": [985, 965, 1035, 1000], "note": "pale hollow"},
+    {"hex": "#ffdb94", "from": "fundus-left-cc0", "file": "Fundus_photograph_of_normal_left_eye.jpg", "box": [238, 636, 262, 656], "note": "pale hollow"}
+  ],
+  "disc_rim": [
+    {"hex": "#f79557", "from": "fundus-left-hrf12", "file": "12_h.jpg", "box": [1100, 960, 1135, 1010], "note": "temple side of the rim"},
+    {"hex": "#d43f2b", "from": "fundus-left-hrf12", "file": "12_h.jpg", "box": [850, 960, 880, 1000], "note": "nose side of the rim"},
+    {"hex": "#ffc681", "from": "fundus-left-cc0", "file": "Fundus_photograph_of_normal_left_eye.jpg", "box": [285, 650, 303, 680], "note": "temple side of the rim"},
+    {"hex": "#ff9666", "from": "fundus-left-cc0", "file": "Fundus_photograph_of_normal_left_eye.jpg", "box": [140, 630, 170, 660], "note": "nose side of the rim"}
+  ],
+  "retina_vein": [
+    {"hex": "#961d15", "from": "fundus-left-hrf12", "file": "12_h.jpg", "box": [898, 1300, 916, 1370], "note": "main vein going down"},
+    {"hex": "#d64139", "from": "fundus-left-cc0", "file": "Fundus_photograph_of_normal_left_eye.jpg", "box": [168, 732, 178, 748], "note": "main vein where it leaves the disc"},
+    {"hex": "#c53b35", "from": "fundus-left-cc0", "file": "Fundus_photograph_of_normal_left_eye.jpg", "box": [190, 806, 196, 812], "note": "main vein below the disc"},
+    {"hex": "#ae1918", "from": "fundus-left-hrf12", "file": "12_h.jpg", "box": [2060, 296, 2140, 308], "note": "upper temple vein"},
+    {"hex": "#a21714", "from": "fundus-left-hrf12", "file": "12_h.jpg", "box": [2280, 2170, 2380, 2182], "note": "lower temple vein"}
+  ],
+  "retina_artery": [
+    {"hex": "#c52920", "from": "fundus-left-hrf12", "file": "12_h.jpg", "box": [1880, 714, 1960, 722], "note": "artery above the macula"},
+    {"hex": "#e84c3d", "from": "fundus-left-cc0", "file": "Fundus_photograph_of_normal_left_eye.jpg", "box": [425, 507, 445, 513], "note": "artery above the macula"},
+    {"hex": "#c2211e", "from": "fundus-left-hrf12", "file": "12_h.jpg", "box": [2020, 2050, 2060, 2060], "note": "lower temple artery"},
+    {"hex": "#e24733", "from": "fundus-left-cc0", "file": "Fundus_photograph_of_normal_left_eye.jpg", "box": [600, 425, 625, 431], "note": "artery above the macula, farther out"}
+  ],
+  "optic_nerve_fixed": [
+    {"hex": "#a3807e", "from": "muscles-and-nerve", "file": "fig1-left-orbit.jpg", "box": [370, 215, 430, 235], "note": "in its sheath, fixed specimen"}
+  ],
+  "muscle_living": [
+    {"hex": "#a2625c", "from": "muscle-living", "file": "biosensors2025-fig6.jpg", "box": [2310, 350, 2370, 380], "note": "medial rectus stretched between hooks, middle"},
+    {"hex": "#9f5c5b", "from": "muscle-living", "file": "biosensors2025-fig6.jpg", "box": [2310, 408, 2370, 438], "note": "medial rectus, redder lower half"}
+  ],
+  "muscle_fixed": [
+    {"hex": "#8c5c4d", "from": "muscles-and-nerve", "file": "fig1-left-orbit.jpg", "box": [210, 215, 250, 255], "note": "lower oblique, fixed specimen"},
+    {"hex": "#905f4c", "from": "muscles-and-nerve", "file": "fig1-left-orbit.jpg", "box": [330, 100, 370, 125], "note": "upper straight muscle, fixed specimen"},
+    {"hex": "#774835", "from": "muscles-and-nerve", "file": "fig1-left-orbit.jpg", "box": [270, 335, 330, 350], "note": "lower straight muscle, fixed specimen"}
+  ]
+}

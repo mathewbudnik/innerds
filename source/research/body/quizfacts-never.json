@@ -1,0 +1,754 @@
+{
+ "*": [
+  "aorta"
+ ],
+ "rectus-femoris/Starts at": [
+  "iliotibial-tract"
+ ],
+ "pectoralis-major/Moves": [
+  "outer-intercostal-muscles",
+  "serratus-posterior-superior",
+  "pectoralis-minor"
+ ],
+ "external-oblique/Nerve": [
+  "quadratus-lumborum",
+  "outer-intercostal-muscles",
+  "eye-muscles"
+ ],
+ "external-oblique/Moves": [
+  "transversus-abdominis",
+  "inner-intercostal-muscles"
+ ],
+ "gluteus-maximus/Nerve": [
+  "piriformis"
+ ],
+ "latissimus-dorsi/Starts at": [
+  "gluteus-maximus",
+  "eye-muscles"
+ ],
+ "latissimus-dorsi/Moves": [
+  "outer-intercostal-muscles",
+  "inner-intercostal-muscles",
+  "serratus-posterior-inferior",
+  "serratus-posterior-superior"
+ ],
+ "sciatic-nerve/Feels": [
+  "cauda-equina",
+  "sacral-spinal-nerves"
+ ],
+ "aorta/Supplies": true,
+ "inferior-vena-cava/Drains": [
+  "portal-vein",
+  "hepatic-veins",
+  "renal-vein"
+ ],
+ "external-carotid-artery/Supplies": [
+  "maxillary-artery",
+  "superficial-temporal-artery"
+ ],
+ "venous-sinuses/Drains": [
+  "face-veins"
+ ],
+ "brachial-plexus/Moves": [
+  "median-nerve",
+  "radial-nerve"
+ ],
+ "brachial-plexus/Feels": [
+  "axillary-nerve",
+  "median-nerve",
+  "ulnar-nerve",
+  "musculocutaneous-nerve"
+ ],
+ "median-nerve/Moves": [
+  "brachial-plexus"
+ ],
+ "median-nerve/Feels": [
+  "brachial-plexus"
+ ],
+ "femoral-nerve/Moves": [
+  "cauda-equina"
+ ],
+ "tibial-nerve/Moves": [
+  "cauda-equina",
+  "sacral-plexus"
+ ],
+ "tibial-nerve/Feels": [
+  "cauda-equina",
+  "sacral-spinal-nerves",
+  "sacral-plexus"
+ ],
+ "ulnar-nerve/Feels": [
+  "brachial-plexus"
+ ],
+ "vagus-nerve/Feels": [
+  "phrenic-nerve"
+ ],
+ "cauda-equina/Moves": [
+  "lumbar-plexus",
+  "lumbar-spinal-nerves",
+  "femoral-nerve",
+  "tibial-nerve"
+ ],
+ "cauda-equina/Feels": [
+  "lumbar-spinal-nerves",
+  "sciatic-nerve",
+  "tibial-nerve"
+ ],
+ "eye-socket-nerves/Feels": [
+  "optic-nerves",
+  "trigeminal-nerve",
+  "abducens-nerve",
+  "hypoglossal-nerve"
+ ],
+ "eye-muscles/Starts at": true,
+ "optic-nerves/Moves": [
+  "greater-occipital-nerve",
+  "vestibulocochlear-nerve"
+ ],
+ "optic-nerves/Feels": [
+  "eye-socket-nerves"
+ ],
+ "foot-lumbricals/Nerve": [
+  "gastrocnemius",
+  "biceps-femoris"
+ ],
+ "foot-abductor-digiti-minimi/Nerve": [
+  "gastrocnemius",
+  "biceps-femoris"
+ ],
+ "foot-flexor-digiti-minimi-brevis/Nerve": [
+  "gastrocnemius",
+  "biceps-femoris"
+ ],
+ "foot-flexor-digiti-minimi-brevis/Ends at": [
+  "foot-opponens-digiti-minimi"
+ ],
+ "flexor-hallucis-brevis/Nerve": [
+  "gastrocnemius",
+  "biceps-femoris"
+ ],
+ "adductor-hallucis/Nerve": [
+  "gastrocnemius",
+  "biceps-femoris"
+ ],
+ "foot-opponens-digiti-minimi/Nerve": [
+  "gastrocnemius",
+  "biceps-femoris"
+ ],
+ "foot-opponens-digiti-minimi/Ends at": [
+  "foot-plantar-interossei",
+  "foot-flexor-digiti-minimi-brevis"
+ ],
+ "abductor-hallucis/Nerve": [
+  "gastrocnemius",
+  "biceps-femoris"
+ ],
+ "adductor-brevis/Starts at": [
+  "adductor-magnus"
+ ],
+ "adductor-magnus/Starts at": [
+  "adductor-brevis",
+  "adductor-longus",
+  "adductor-minimus"
+ ],
+ "adductor-minimus/Starts at": [
+  "adductor-magnus"
+ ],
+ "quadratus-plantae/Nerve": [
+  "gastrocnemius",
+  "biceps-femoris"
+ ],
+ "quadratus-plantae/Ends at": [
+  "foot-plantar-interossei"
+ ],
+ "flexor-digitorum-brevis/Nerve": [
+  "gastrocnemius",
+  "biceps-femoris"
+ ],
+ "gemellus-superior/Nerve": [
+  "gemellus-inferior"
+ ],
+ "gracilis/Starts at": [
+  "adductor-magnus"
+ ],
+ "piriformis/Starts at": [
+  "gluteus-medius",
+  "gluteus-minimus"
+ ],
+ "psoas-major/Nerve": [
+  "rectus-femoris",
+  "eye-muscles"
+ ],
+ "tibialis-posterior/Ends at": [
+  "tibialis-anterior",
+  "fibularis-longus"
+ ],
+ "vastus-medialis/Ends at": [
+  "sartorius"
+ ],
+ "pelvic-floor/Nerve": true,
+ "serratus-anterior/Moves": [
+  "outer-intercostal-muscles",
+  "serratus-posterior-superior"
+ ],
+ "subclavius/Moves": [
+  "outer-intercostal-muscles",
+  "serratus-anterior",
+  "serratus-posterior-superior"
+ ],
+ "deep-spine-muscles/Moves": [
+  "outer-intercostal-muscles",
+  "serratus-posterior-superior",
+  "eye-muscles"
+ ],
+ "triceps-brachii/Nerve": [
+  "deltoid"
+ ],
+ "abductor-pollicis-brevis/Ends at": [
+  "hand-lumbricals"
+ ],
+ "anconeus/Moves": [
+  "pronator-quadratus"
+ ],
+ "brachialis/Nerve": [
+  "triceps-brachii"
+ ],
+ "flexor-pollicis-longus/Starts at": [
+  "pronator-teres",
+  "flexor-carpi-radialis"
+ ],
+ "opponens-pollicis/Nerve": [
+  "hand-abductor-digiti-minimi",
+  "flexor-carpi-ulnaris"
+ ],
+ "hand-dorsal-interossei/Moves": [
+  "adductor-pollicis"
+ ],
+ "erector-spinae/Starts at": [
+  "serratus-anterior",
+  "pectoralis-minor",
+  "outer-intercostal-muscles",
+  "eye-muscles"
+ ],
+ "erector-spinae/Moves": [
+  "inner-intercostal-muscles"
+ ],
+ "serratus-posterior-inferior/Nerve": [
+  "outer-intercostal-muscles",
+  "eye-muscles"
+ ],
+ "digastric/Ends at": [
+  "platysma",
+  "larynx-muscles"
+ ],
+ "sternocleidomastoid/Nerve": [
+  "deep-neck-flexors"
+ ],
+ "rib-arteries/Supplies": true,
+ "posterior-tibial-artery/Supplies": [
+  "fibular-artery",
+  "popliteal-artery",
+  "iliac-arteries",
+  "gluteal-arteries"
+ ],
+ "lower-leg-veins/Drains": true,
+ "great-saphenous-vein/Drains": [
+  "inferior-vena-cava",
+  "iliac-veins"
+ ],
+ "popliteal-vein/Drains": [
+  "inferior-vena-cava",
+  "foot-veins",
+  "iliac-veins"
+ ],
+ "small-saphenous-vein/Drains": [
+  "inferior-vena-cava",
+  "foot-veins",
+  "iliac-veins"
+ ],
+ "neck-arteries/Supplies": true,
+ "portal-vein/Drains": [
+  "inferior-vena-cava"
+ ],
+ "hepatic-veins/Drains": true,
+ "brachiocephalic-artery/Supplies": [
+  "chest-wall-arteries",
+  "facial-artery",
+  "brain-arteries"
+ ],
+ "iliac-arteries/Supplies": [
+  "gluteal-arteries",
+  "internal-pudendal-artery",
+  "foot-arteries",
+  "anterior-tibial-artery",
+  "popliteal-artery",
+  "posterior-tibial-artery",
+  "fibular-artery"
+ ],
+ "iliac-veins/Drains": [
+  "inferior-vena-cava",
+  "foot-veins",
+  "lower-leg-veins",
+  "femoral-vein",
+  "great-saphenous-vein",
+  "small-saphenous-vein"
+ ],
+ "renal-vein/Drains": true,
+ "subclavian-artery/Supplies": [
+  "brachial-artery",
+  "brain-arteries"
+ ],
+ "axillary-nerve/Feels": [
+  "brachial-plexus"
+ ],
+ "cervical-plexus/Moves": [
+  "accessory-nerve"
+ ],
+ "cervical-spinal-nerves/Moves": [
+  "accessory-nerve",
+  "cervical-plexus"
+ ],
+ "cervical-spinal-nerves/Feels": [
+  "cervical-plexus",
+  "brachial-plexus",
+  "facial-nerve",
+  "greater-occipital-nerve"
+ ],
+ "common-fibular-nerve/Moves": [
+  "cauda-equina"
+ ],
+ "facial-nerve/Feels": [
+  "hypoglossal-nerve"
+ ],
+ "greater-occipital-nerve/Moves": [
+  "optic-nerves",
+  "vestibulocochlear-nerve"
+ ],
+ "lateral-femoral-cutaneous-nerve/Feels": [
+  "cauda-equina"
+ ],
+ "lumbar-plexus/Moves": [
+  "cauda-equina"
+ ],
+ "lumbar-plexus/Feels": [
+  "lumbar-spinal-nerves"
+ ],
+ "lumbar-spinal-nerves/Moves": [
+  "cauda-equina"
+ ],
+ "lumbar-spinal-nerves/Feels": [
+  "cauda-equina",
+  "lumbar-plexus",
+  "femoral-nerve",
+  "tibial-nerve"
+ ],
+ "musculocutaneous-nerve/Feels": [
+  "brachial-plexus"
+ ],
+ "obturator-nerve/Feels": [
+  "cauda-equina"
+ ],
+ "pudendal-nerve/Feels": [
+  "sacral-plexus"
+ ],
+ "radial-nerve/Moves": [
+  "brachial-plexus"
+ ],
+ "radial-nerve/Feels": [
+  "cauda-equina",
+  "axillary-nerve"
+ ],
+ "sacral-plexus/Moves": [
+  "pudendal-nerve",
+  "sacral-spinal-nerves",
+  "tibial-nerve",
+  "common-fibular-nerve"
+ ],
+ "sacral-plexus/Feels": [
+  "pudendal-nerve",
+  "sacral-spinal-nerves",
+  "tibial-nerve",
+  "common-fibular-nerve",
+  "sural-nerve"
+ ],
+ "sacral-spinal-nerves/Moves": [
+  "pudendal-nerve",
+  "sacral-plexus"
+ ],
+ "sacral-spinal-nerves/Feels": [
+  "pudendal-nerve",
+  "sacral-plexus",
+  "sciatic-nerve",
+  "tibial-nerve",
+  "common-fibular-nerve"
+ ],
+ "sympathetic-trunk/Moves": [
+  "vagus-nerve"
+ ],
+ "sympathetic-trunk/Feels": [
+  "vagus-nerve",
+  "accessory-nerve"
+ ],
+ "trigeminal-nerve/Feels": [
+  "eye-socket-nerves",
+  "facial-nerve"
+ ],
+ "buccinator/Ends at": [
+  "levator-labii-superioris",
+  "zygomaticus-minor",
+  "orbicularis-oris"
+ ],
+ "internal-oblique/Moves": [
+  "transversus-abdominis",
+  "inner-intercostal-muscles",
+  "transversus-thoracis"
+ ],
+ "occipital-belly-of-occipitofrontalis/Moves": [
+  "frontal-belly-of-occipitofrontalis"
+ ],
+ "orbicularis-oculi/Ends at": [
+  "frontal-belly-of-occipitofrontalis"
+ ],
+ "quadratus-lumborum/Starts at": [
+  "multifidus",
+  "psoas-major",
+  "outer-intercostal-muscles",
+  "eye-muscles",
+  "inner-intercostal-muscles"
+ ],
+ "zygomaticus-minor/Ends at": [
+  "buccinator",
+  "depressor-anguli-oris"
+ ],
+ "orbicularis-oris/Starts at": [
+  "buccinator",
+  "mentalis"
+ ],
+ "orbicularis-oris/Ends at": [
+  "buccinator",
+  "depressor-anguli-oris"
+ ],
+ "face-veins/Drains": [
+  "jugular-vein"
+ ],
+ "maxillary-artery/Supplies": [
+  "external-carotid-artery",
+  "superficial-temporal-artery",
+  "carotid-artery"
+ ],
+ "foot-dorsal-interossei/Nerve": [
+  "gastrocnemius"
+ ],
+ "glossopharyngeal-nerve/Feels": [
+  "facial-nerve"
+ ],
+ "olfactory-nerve/Moves": [
+  "greater-occipital-nerve",
+  "vestibulocochlear-nerve"
+ ],
+ "vestibulocochlear-nerve/Moves": [
+  "optic-nerves",
+  "greater-occipital-nerve"
+ ],
+ "larynx-muscles/Starts at": true,
+ "pelvic-arteries/Supplies": true,
+ "external-oblique/Starts at": [
+  "pectoralis-major",
+  "eye-muscles"
+ ],
+ "external-oblique/Ends at": [
+  "eye-muscles"
+ ],
+ "biceps-brachii/Moves": [
+  "supraspinatus",
+  "subscapularis"
+ ],
+ "latissimus-dorsi/Nerve": [
+  "eye-muscles"
+ ],
+ "femoral-artery/Supplies": [
+  "foot-arteries",
+  "anterior-tibial-artery",
+  "posterior-tibial-artery",
+  "fibular-artery"
+ ],
+ "brachial-artery/Supplies": [
+  "axillary-artery"
+ ],
+ "jugular-vein/Drains": [
+  "face-veins"
+ ],
+ "biceps-femoris/Ends at": [
+  "iliotibial-tract"
+ ],
+ "tensor-fasciae-latae/Moves": [
+  "vastus-intermedius"
+ ],
+ "transversus-thoracis/Nerve": [
+  "serratus-posterior-inferior"
+ ],
+ "flexor-carpi-ulnaris/Starts at": [
+  "hand-abductor-digiti-minimi"
+ ],
+ "psoas-major/Starts at": [
+  "eye-muscles",
+  "inner-intercostal-muscles"
+ ],
+ "psoas-major/Ends at": [
+  "eye-muscles"
+ ],
+ "pectoralis-minor/Starts at": [
+  "eye-muscles"
+ ],
+ "serratus-anterior/Nerve": [
+  "eye-muscles"
+ ],
+ "subclavius/Starts at": [
+  "eye-muscles"
+ ],
+ "transversus-thoracis/Starts at": [
+  "eye-muscles"
+ ],
+ "transversus-thoracis/Ends at": [
+  "deep-spine-muscles"
+ ],
+ "deep-spine-muscles/Starts at": [
+  "eye-muscles"
+ ],
+ "gluteus-minimus/Nerve": [
+  "foot-lumbricals"
+ ],
+ "gracilis/Nerve": [
+  "foot-lumbricals"
+ ],
+ "pectineus/Nerve": [
+  "foot-lumbricals"
+ ],
+ "plantaris/Nerve": [
+  "foot-lumbricals"
+ ],
+ "popliteus/Nerve": [
+  "foot-lumbricals"
+ ],
+ "semimembranosus/Nerve": [
+  "foot-lumbricals"
+ ],
+ "semitendinosus/Nerve": [
+  "foot-lumbricals"
+ ],
+ "soleus/Nerve": [
+  "foot-lumbricals"
+ ],
+ "tensor-fasciae-latae/Nerve": [
+  "foot-lumbricals"
+ ],
+ "tibialis-posterior/Nerve": [
+  "foot-lumbricals"
+ ],
+ "vastus-intermedius/Nerve": [
+  "foot-lumbricals"
+ ],
+ "vastus-lateralis/Nerve": [
+  "foot-lumbricals"
+ ],
+ "vastus-medialis/Nerve": [
+  "foot-lumbricals"
+ ],
+ "gracilis/Moves": [
+  "foot-dorsal-interossei"
+ ],
+ "iliacus/Moves": [
+  "foot-dorsal-interossei"
+ ],
+ "popliteus/Moves": [
+  "foot-dorsal-interossei"
+ ],
+ "semimembranosus/Moves": [
+  "foot-dorsal-interossei"
+ ],
+ "semitendinosus/Moves": [
+  "foot-dorsal-interossei"
+ ],
+ "erector-spinae/Nerve": [
+  "eye-muscles"
+ ],
+ "erector-spinae/Ends at": [
+  "eye-muscles"
+ ],
+ "rhomboid-major/Starts at": [
+  "eye-muscles"
+ ],
+ "rhomboid-minor/Starts at": [
+  "eye-muscles"
+ ],
+ "semispinalis/Nerve": [
+  "eye-muscles"
+ ],
+ "semispinalis/Starts at": [
+  "eye-muscles"
+ ],
+ "serratus-posterior-inferior/Starts at": [
+  "eye-muscles"
+ ],
+ "serratus-posterior-superior/Starts at": [
+  "eye-muscles"
+ ],
+ "splenius/Nerve": [
+  "eye-muscles"
+ ],
+ "platysma/Nerve": [
+  "eye-muscles"
+ ],
+ "splenius/Ends at": [
+  "stylohyoid"
+ ],
+ "deep-neck-flexors/Ends at": [
+  "stylohyoid"
+ ],
+ "suboccipital-muscles/Starts at": [
+  "stylohyoid"
+ ],
+ "suboccipital-muscles/Ends at": [
+  "stylohyoid"
+ ],
+ "sternocleidomastoid/Ends at": [
+  "stylohyoid"
+ ],
+ "geniohyoid/Ends at": [
+  "larynx-muscles"
+ ],
+ "mylohyoid/Ends at": [
+  "larynx-muscles"
+ ],
+ "omohyoid/Ends at": [
+  "larynx-muscles"
+ ],
+ "sternohyoid/Ends at": [
+  "larynx-muscles"
+ ],
+ "stylohyoid/Ends at": [
+  "larynx-muscles"
+ ],
+ "thyrohyoid/Ends at": [
+  "larynx-muscles"
+ ],
+ "stylohyoid/Nerve": [
+  "larynx-muscles"
+ ],
+ "platysma/Ends at": [
+  "scalenes"
+ ],
+ "sternothyroid/Ends at": [
+  "scalenes"
+ ],
+ "anterior-tibial-artery/Supplies": [
+  "iliac-arteries",
+  "gluteal-arteries"
+ ],
+ "popliteal-artery/Supplies": [
+  "foot-arteries",
+  "anterior-tibial-artery",
+  "posterior-tibial-artery",
+  "iliac-arteries",
+  "gluteal-arteries"
+ ],
+ "ulnar-artery/Supplies": [
+  "axillary-artery"
+ ],
+ "radial-artery/Supplies": [
+  "axillary-artery"
+ ],
+ "deep-arm-veins/Drains": true,
+ "accessory-nerve/Moves": [
+  "vagus-nerve"
+ ],
+ "cervical-plexus/Feels": [
+  "greater-occipital-nerve"
+ ],
+ "common-fibular-nerve/Feels": [
+  "sacral-spinal-nerves"
+ ],
+ "depressor-anguli-oris/Ends at": [
+  "orbicularis-oris"
+ ],
+ "frontal-belly-of-occipitofrontalis/Ends at": [
+  "occipital-belly-of-occipitofrontalis"
+ ],
+ "internal-oblique/Nerve": [
+  "outer-intercostal-muscles",
+  "eye-muscles",
+  "deep-spine-muscles"
+ ],
+ "internal-oblique/Starts at": [
+  "eye-muscles",
+  "inner-intercostal-muscles"
+ ],
+ "internal-oblique/Ends at": [
+  "eye-muscles"
+ ],
+ "levator-labii-superioris/Starts at": [
+  "zygomaticus-major"
+ ],
+ "quadratus-lumborum/Nerve": [
+  "eye-muscles"
+ ],
+ "quadratus-lumborum/Ends at": [
+  "eye-muscles"
+ ],
+ "quadratus-lumborum/Moves": [
+  "inner-intercostal-muscles"
+ ],
+ "rectus-abdominis/Nerve": [
+  "outer-intercostal-muscles",
+  "eye-muscles",
+  "deep-spine-muscles"
+ ],
+ "rectus-abdominis/Starts at": [
+  "eye-muscles"
+ ],
+ "rectus-abdominis/Ends at": [
+  "eye-muscles"
+ ],
+ "rectus-abdominis/Moves": [
+  "inner-intercostal-muscles",
+  "transversus-thoracis"
+ ],
+ "transversus-abdominis/Nerve": [
+  "outer-intercostal-muscles",
+  "eye-muscles",
+  "deep-spine-muscles"
+ ],
+ "transversus-abdominis/Starts at": [
+  "eye-muscles"
+ ],
+ "transversus-abdominis/Ends at": [
+  "eye-muscles",
+  "inner-intercostal-muscles"
+ ],
+ "zygomaticus-major/Ends at": [
+  "orbicularis-oris"
+ ],
+ "orbicularis-oris/Moves": [
+  "mentalis"
+ ],
+ "multifidus/Nerve": [
+  "eye-muscles"
+ ],
+ "multifidus/Starts at": [
+  "eye-muscles",
+  "inner-intercostal-muscles"
+ ],
+ "multifidus/Ends at": [
+  "eye-muscles"
+ ],
+ "deep-neck-flexors/Moves": true,
+ "chest-wall-arteries/Supplies": true,
+ "chest-wall-veins/Drains": true,
+ "heart-veins/Drains": true,
+ "lung-arteries/Supplies": true,
+ "lung-veins/Drains": true,
+ "renal-artery/Supplies": true,
+ "brain-veins/Drains": true,
+ "eye-muscles/Ends at": true,
+ "iliotibial-tract/Starts at": true
+}

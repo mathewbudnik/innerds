@@ -1,0 +1,621 @@
+{
+ "parts": {
+  "cardinal-ligament": {
+   "summary": "A fan of soft tissue on each side that ties the cervix and the top of the vagina to the side wall of the pelvis, at the foot of the broad ligament. It helps hold up the uterus and carries its blood vessels.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 10 cm (4 in) in dissected bodies, in three stretches of 2.1, 3.4 and 4.6 cm",
+     "source": "X34"
+    },
+    {
+     "label": "Thickness",
+     "value": "About 2 cm (0.8 in) near the cervix, 1.8 cm (0.7 in) midway, on average",
+     "source": "X33"
+    },
+    {
+     "label": "Made of",
+     "value": "Blood vessels above all, most of them veins, with nerves and lymph vessels in loose tissue",
+     "source": "X33"
+    },
+    {
+     "label": "The ureter",
+     "value": "Runs through its middle stretch; the uterine artery and vein cross above it",
+     "source": "X33"
+    },
+    {
+     "label": "When standing",
+     "value": "Runs up and down; its partner, the uterosacral ligament, runs backward",
+     "source": "X33"
+    }
+   ],
+   "sources": [
+    "X33"
+   ]
+  },
+  "female-ureters": {
+   "summary": "The last stretch of the two tubes that bring urine from the kidneys. Each passes under the uterine artery beside the cervix and enters the bladder. Surgeons watch for them here, since that artery is tied off when the uterus is removed.",
+   "facts": [
+    {
+     "label": "From the cervix",
+     "value": "2.3 cm (0.9 in) on average; under 0.5 cm (0.2 in) in 12% of 52 women (CT)",
+     "source": "X37"
+    },
+    {
+     "label": "With the artery",
+     "value": "Side by side for about 2.5 cm (1 in), then the artery crosses in front (Gray, 1918)",
+     "source": "X38"
+    },
+    {
+     "label": "In the wall",
+     "value": "About 2 cm (0.8 in) at a slant, the narrowest part of the whole tube",
+     "source": "X35"
+    },
+    {
+     "label": "Openings",
+     "value": "Up to 5 cm (2 in) apart in a full bladder, about half that in an empty one",
+     "source": "X35"
+    },
+    {
+     "label": "Uterus removal",
+     "value": "0.5% of 377,073 women had a ureter injury recorded within a year (England, 2001 to 2010)",
+     "source": "X39"
+    }
+   ],
+   "sources": [
+    "X35",
+    "X36"
+   ]
+  },
+  "clitoral-nerves": {
+   "summary": "One of two nerves of feeling, one on each side. It follows a leg of the clitoris along the bone, reaches the body of the organ below the joint of the pubic bones and runs along its top to the tip, branching on the way.",
+   "facts": [
+    {
+     "label": "Width",
+     "value": "3 mm (0.12 in) beside the leg, 1 mm (0.04 in) at the far end of the body (22 women)",
+     "source": "X43"
+    },
+    {
+     "label": "Position",
+     "value": "Across the top, from 11 to 1 o'clock where the two meet and 10 to 2 o'clock farther along",
+     "source": "X41"
+    },
+    {
+     "label": "Strands",
+     "value": "About 12 bundles a side at the leg, about 32 smaller ones halfway along the body",
+     "source": "X41"
+    },
+    {
+     "label": "In the tip",
+     "value": "Trunks 0.2 to 0.7 mm wide at their thickest, branching toward the surface (preprint, 2026)",
+     "source": "X44"
+    },
+    {
+     "label": "Comes from",
+     "value": "The pudendal nerve (S2 to S4)",
+     "source": "X42"
+    }
+   ],
+   "sources": [
+    "X40",
+    "X41",
+    "X42"
+   ]
+  },
+  "male-ureters": {
+   "summary": "The last stretch of the two tubes that bring urine from the kidneys. Each passes behind the ductus deferens and in front of the seminal vesicle, then slants through the bladder wall. Surgeons take care not to cut them when they remove the prostate.",
+   "facts": [
+    {
+     "label": "Crossing",
+     "value": "Amid the bladder's veins, the ductus deferens passes to the ureter's inner side (Gray)",
+     "source": "X38"
+    },
+    {
+     "label": "Apart",
+     "value": "About 5 cm (2 in) from each other where they reach the bladder (Gray, 1918)",
+     "source": "X38"
+    },
+    {
+     "label": "In the wall",
+     "value": "About 2 cm (0.8 in) at a slant, which works as a valve and stops urine from flowing back",
+     "source": "X35"
+    },
+    {
+     "label": "In surgery",
+     "value": "Cut by accident in 3 of 6,442 robot-assisted prostate removals at one institution",
+     "source": "X46"
+    },
+    {
+     "label": "Where cut",
+     "value": "At another clinic, 2 of 3 cuts came while freeing the bladder neck and seminal vesicles",
+     "source": "X45"
+    }
+   ],
+   "sources": [
+    "X35",
+    "X38",
+    "X45"
+   ]
+  },
+  "penile-nerves": {
+   "summary": "Two nerves, mainly for feeling, that run along the top of the penis beside its arteries, one on each side of the middle vein. They fan out into many fine strands on the way; some serve the shaft, others the glans.",
+   "facts": [
+    {
+     "label": "Main branches",
+     "value": "2 to 6 in all, counted in 22 bodies; 2 to 5 branches reach the glans",
+     "source": "X50"
+    },
+    {
+     "label": "Strands",
+     "value": "Under the microscope, about 16 bundles a side at the root, 35 where the shaft begins",
+     "source": "X48"
+    },
+    {
+     "label": "Width",
+     "value": "Branches of 1 to 2 mm (0.04 to 0.08 in) and some of 2 mm or more, counted in 142 men",
+     "source": "X51"
+    },
+    {
+     "label": "Slack",
+     "value": "Their wavy course lets them keep up with the change in length during an erection",
+     "source": "X49"
+    },
+    {
+     "label": "Comes from",
+     "value": "The pudendal nerve (S2 to S4)",
+     "source": "X47"
+    }
+   ],
+   "sources": [
+    "X47",
+    "X48",
+    "X49"
+   ]
+  },
+  "prostate-nerves": {
+   "summary": "Two bundles of fine nerves and small vessels that run down the back corners of the prostate, close to the rectum, and on to the spongy tissue of the penis. These nerves start an erection, so surgeons removing the prostate try to spare them.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "A web of nerves to either side of the rectum and bladder, the inferior hypogastric plexus",
+     "source": "X52"
+    },
+    {
+     "label": "Thickness",
+     "value": "On average 0.3 mm (0.01 in) at the back and sides, 1.2 to 1.8 mm off the gland (5 bodies)",
+     "source": "X55"
+    },
+    {
+     "label": "On the way down",
+     "value": "Nerve tissue shrinks by almost half from the prostate's top to its tip (13 half pelvises)",
+     "source": "X56"
+    },
+    {
+     "label": "Shape",
+     "value": "A neat bundle in 30% of 30 men tested during surgery, a spread-out sheet in 70%",
+     "source": "X57"
+    },
+    {
+     "label": "Past the prostate",
+     "value": "A U of nerves around the outer sphincter, over 10 mm front to back and 5 to 10 mm wide",
+     "source": "X58"
+    }
+   ],
+   "sources": [
+    "X52",
+    "X53",
+    "X54"
+   ]
+  },
+  "perineal-membrane": {
+   "summary": "A tough three-cornered sheet stretched across the pubic arch, with a layer of fibrous tissue and some muscle on top. The urethra passes through it. The bulb of the penis hangs from its underside, and the bulbourethral glands sit just above it.",
+   "facts": [
+    {
+     "label": "Depth",
+     "value": "About 4 cm (1.6 in) from front to back (Gray, 1918)",
+     "source": "X61"
+    },
+    {
+     "label": "Thickness",
+     "value": "4.7 mm (0.2 in) on average with the layer on top, in men aged 73 to 89",
+     "source": "X60"
+    },
+    {
+     "label": "Opening",
+     "value": "For the urethra: 6 mm (0.25 in) wide, 2.5 cm (1 in) below the pubic joint (Gray, 1918)",
+     "source": "X62"
+    },
+    {
+     "label": "Muscle",
+     "value": "Only about a fifth of the layer; no separate flat muscle was seen in 5 men and 5 women",
+     "source": "X60"
+    },
+    {
+     "label": "Also lets through",
+     "value": "Ducts of the bulbourethral glands, and arteries and nerves of the penis (Gray, 1918)",
+     "source": "X62"
+    }
+   ],
+   "sources": [
+    "X59",
+    "X60"
+   ]
+  },
+  "root-muscles": {
+   "summary": "Small muscles of two kinds. The bulbospongiosus wraps the bulb of the penis, and an ischiocavernosus wraps each of its two legs. They squeeze the spongy tissue, which makes an erection firmer. The one on the bulb also helps empty the urethra.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Ischiocavernosus on the sitting bone and pubic arch, bulbospongiosus on a midline seam",
+     "source": "X63"
+    },
+    {
+     "label": "Size",
+     "value": "About 7.3 cm (2.9 in) long and 2.1 g (under 0.1 oz) each (18 specimens)",
+     "source": "X64"
+    },
+    {
+     "label": "Shape",
+     "value": "The bulbospongiosus is built like a feather, its fibers slanting off both sides of a seam",
+     "source": "X63"
+    },
+    {
+     "label": "Pressure",
+     "value": "Squeezing the ischiocavernosus in an erection added 100 to 525 mmHg of pressure (9 men)",
+     "source": "X65"
+    },
+    {
+     "label": "Nerve",
+     "value": "The perineal nerve, a branch of the pudendal nerve",
+     "source": "X63"
+    }
+   ],
+   "sources": [
+    "X63",
+    "X53"
+   ]
+  },
+  "testis-sac": {
+   "summary": "A closed sac whose two thin, faintly see-through walls cover the front and sides of the testis. The inner one clings to the testis and epididymis, the outer one lines the scrotum. Before birth it was a pouch of the peritoneum.",
+   "facts": [
+    {
+     "label": "Not covered",
+     "value": "The back of the testis, where the epididymis is attached",
+     "source": "X66"
+    },
+    {
+     "label": "Fluid",
+     "value": "A few milliliters between the walls is normal; a buildup is called a hydrocele",
+     "source": "X68"
+    },
+    {
+     "label": "Outer wall",
+     "value": "Reaches higher along the cord and lower than the testis itself (Gray, 1918)",
+     "source": "X69"
+    },
+    {
+     "label": "Link to abdomen",
+     "value": "Still open in about 80% of full-term boys at birth, 25 to 40% at age 2 and 20% of adults",
+     "source": "X66"
+    },
+    {
+     "label": "Variant",
+     "value": "In 5 to 16% (autopsies) it wraps the whole testis, which can then twist on its cord",
+     "source": "X70"
+    }
+   ],
+   "sources": [
+    "X66",
+    "X67",
+    "X68",
+    "X69"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "X33",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Cardinal Ligaments (Mackenrodts, Transverse Cervical, or Lateral Cervical Ligaments)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557384/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kellie M. Clark, Ashish M. Pandya; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X34",
+   "title": "Cardinal ligament surgical anatomy: cardinal points at hysterectomy (International Urogynecology Journal, 2014)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24170225/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "A Samaan, D Vu, BT Haylen, K Tse; doi 10.1007/s00192-013-2248-y",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X35",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis Ureter",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532980/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hernan A. Lescay, Jay Jiang, Stephen W. Leslie, Faiz Tuma; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X36",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Broad Ligaments",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499943/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Morgan E. Craig, Sneha Sudanagunta, Megan Billow; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X37",
+   "title": "Location of the ureters in relation to the uterine cervix by computed tomography (American Journal of Obstetrics and Gynecology, 2001)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11228483/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "WW Hurd, SS Chee, KL Gallagher, DA Ohl, JA Hurteau; doi 10.1067/mob.2001.110296",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X38",
+   "title": "Gray's Anatomy, 1918 edition, page 1226: lower end of the ureter",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1226/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X39",
+   "title": "The risk of ureteric injury associated with hysterectomy: a 10-year retrospective cohort study (BJOG, 2016)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26281794/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "A Kiran, P Hilton, DA Cromwell; doi 10.1111/1471-0528.13576",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X40",
+   "title": "Surgical anatomy of the dorsal nerve of the clitoris (Neurourology and Urodynamics, 2011)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21298720/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "VA Ginger, CJ Cold, CC Yang; doi 10.1002/nau.20996",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X41",
+   "title": "Innervation pattern and fiber counts of the human dorsal nerve of clitoris (Scientific Reports, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11452485/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Elçin Tunçkol, Christine Heim, Irene Brunk, Imre Vida, Michael Brecht; doi 10.1038/s41598-024-72898-8; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X42",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Female External Genitalia",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547703/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "John D. Nguyen, Adegbenro O. Fakoya, Hieu Duong; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X43",
+   "title": "Anatomy, histology, and nerve density of clitoris and associated structures: clinical applications to vulvar surgery (American Journal of Obstetrics and Gynecology, 2019)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31254525/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "LA Jackson, AM Hare, KS Carrick, DMO Ramirez, JJ Hamner, MM Corton; doi 10.1016/j.ajog.2019.06.048",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X44",
+   "title": "Neuroanatomy of the clitoris (bioRxiv, 2026; a preprint, not yet reviewed)",
+   "url": "https://doi.org/10.64898/2026.03.18.712572",
+   "licence": "CC BY-NC; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "JY Lee, D Alblas, A Szmul, D Docter, H Dejea and 19 others; doi 10.64898/2026.03.18.712572",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X45",
+   "title": "Prevention and management of ureteral injuries occurring during laparoscopic radical prostatectomy: the Heilbronn experience and a review of the literature (World Journal of Urology, 2009)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19513722/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "D Teber, AS Gözen, J Cresswell, AE Canda, F Yencilek, J Rassweiler; doi 10.1007/s00345-009-0428-7",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X46",
+   "title": "Ureteral injuries sustained during robot-assisted radical prostatectomy (Journal of Endourology, 2014)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24147874/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "JK Jhaveri, FJ Penna, M Diaz-Insua, W Jeong, M Menon, JO Peabody; doi 10.1089/end.2013.0564",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X47",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Penis Dorsal Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK525966/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "David Weech, Muhammad Atif Ameer, John V. Ashurst; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X48",
+   "title": "Fiber counts and architecture of the human dorsal penile nerve (Scientific Reports, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232416/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Elçin Tunçkol, Leopold Purkart, Lennart Eigen, Imre Vida, Michael Brecht; doi 10.1038/s41598-023-35030-w; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X49",
+   "title": "Peripheral distribution of the human dorsal nerve of the penis (The Journal of Urology, 1998)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9598486/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "CC Yang, WE Bradley; doi 10.1016/s0022-5347(01)63194-x",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X50",
+   "title": "Anatomy of the dorsal nerve of the penis, clinical implications (Urology, 2014)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24238564/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Z Kozacioglu, A Kiray, I Ergur, G Zeybek, T Degirmenci, B Gunlusoy; doi 10.1016/j.urology.2013.07.075",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X51",
+   "title": "Anatomic Basis and Clinical Effect of Selective Dorsal Neurectomy for Patients with Lifelong Premature Ejaculation: A Randomized Controlled Trial (The Journal of Sexual Medicine, 2019)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30935469/",
+   "licence": "CC BY-NC-ND; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Q Liu, S Li, Y Zhang, Y Cheng, J Fan and 6 others; doi 10.1016/j.jsxm.2019.01.319",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X52",
+   "title": "Normal 3T MR Anatomy of the Prostate Gland and Surrounding Structures (Advances in Medicine, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6558623/",
+   "licence": "Creative Commons Attribution License; used for facts only, no text copied",
+   "credit": "K Sklinda, M Frączek, B Mruk, J Walecki; doi 10.1155/2019/3040859; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X53",
+   "title": "StatPearls: Physiology, Erection",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513278/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Pranau K. Panchatsharam, Justin Durland, Patrick M. Zito; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X54",
+   "title": "Prostate Cancer Treatment (PDQ), Patient Version",
+   "url": "https://www.cancer.gov/types/prostate/patient/prostate-treatment-pdq",
+   "licence": "The page lets PDQ content be used freely as text; the National Cancer Institute asks for credit (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X55",
+   "title": "Neuroanatomical Study of Periprostatic Nerve Distributions Using Human Cadaver Prostate (Journal of Korean Medical Science, 2010)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2844592/",
+   "licence": "CC BY-NC 3.0; used for facts only, no text copied",
+   "credit": "Wooseuk Sung, Sun Lee, Yong-Koo Park, Sung-Goo Chang; doi 10.3346/jkms.2010.25.4.608; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X56",
+   "title": "Cadaveric analysis of periprostatic nerve distribution: an anatomical basis for high anterior release during radical prostatectomy? (The Journal of Urology, 2011)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21334677/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "EE Clarebrough, BJ Challacombe, C Briggs, B Namdarian, R Weston, DG Murphy, AJ Costello; doi 10.1016/j.juro.2010.11.046",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X57",
+   "title": "Classification of the distribution of cavernous nerve fibers around the prostate by intraoperative electrical stimulation during laparoscopic radical prostatectomy (International Journal of Impotence Research, 2011)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21390045/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "A Takenaka, H Soga, N Hinata, M Honda, T Sejima and 4 others; doi 10.1038/ijir.2011.4",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X58",
+   "title": "Histological study of the cavernous nerve mesh outside the periprostatic region: anatomical basis for erectile function after nonnerve sparing radical prostatectomy (The Journal of Urology, 2015)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25242394/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "N Hinata, G Murakami, H Miyake, S Abe, M Fujisawa; doi 10.1016/j.juro.2014.08.119",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X59",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Deep Perineal Space",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538272/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Lachlan Boyce, Adekunle E. Omole, Matthew A. Varacallo; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X60",
+   "title": "Macroscopical and histological characterization of the perineal membrane and deep perineal pouch (Journal of Anatomy, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13069139/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Morten Kampelmann, Carina Grindley, Christian Mühlfeld, Andreas Schmiedl; doi 10.1111/joa.70057; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X61",
+   "title": "Gray's Anatomy, 1918 edition, page 428: bulbocavernosus muscle and urogenital diaphragm",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/428/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X62",
+   "title": "Gray's Anatomy, 1918 edition, page 429: openings in the urogenital diaphragm",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/429/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X63",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Superficial Perineal Space",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542289/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Michael W. Fahmy, Tanisha Sanganeria, Sunil Munakomi; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X64",
+   "title": "Applied anatomy of penis vessel and superficial muscle of perineum related to penile erection (in Chinese, with an English abstract)",
+   "url": "https://europepmc.org/article/CBA/640420",
+   "licence": "No licence stated; only the English abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Xia Wuxian, Lin Qiufeng, Zhang Yanru; Europe PMC record CBA 640420",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X65",
+   "title": "Correlation between intracavernous pressure and contraction of the ischiocavernosus muscle in man (The Journal of Urology, 1986)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3761465/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "P Lavoisier, F Courtois, D Barres, M Blanchard; doi 10.1016/s0022-5347(17)45135-4",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X66",
+   "title": "StatPearls: Hydrocele",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559125/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Rajendra Conjeevaram, Stephen W. Leslie; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X67",
+   "title": "Evaluation of Tunica Vaginalis Free Graft as a Better Alternative to Tunica Vaginalis Pedicled Flap for Providing Waterproof Cover in Stage II Hypospadias Repair (African Journal of Paediatric Surgery, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8232358/",
+   "licence": "CC BY-NC-SA 4.0; used for facts only, no text copied",
+   "credit": "Charu Tiwari, Nitinkumar Borkar; doi 10.4103/ajps.AJPS_93_20; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X68",
+   "title": "Lymphatic Endothelial Cell in Endemic Bancroftian Filariasis: A Focus on the Lymphatics of the Tunica Vaginalis Testis (Journal of Tropical Medicine, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5976995/",
+   "licence": "Creative Commons Attribution License; used for facts only, no text copied",
+   "credit": "Jose Figueredo-Silva, Joaquim Norões, Gerusa Dreyer; doi 10.1155/2018/5134670; read through Europe PMC",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X69",
+   "title": "Gray's Anatomy, 1918 edition, page 1242: tunica vaginalis",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1242/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "X70",
+   "title": "The bell-clapper deformity of the testis: The definitive pathological anatomy (Journal of Pediatric Surgery, 2021)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32762939/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "K Taghavi, C Dumble, JM Hutson, I Mushtaq, SA Mirjalili; doi 10.1016/j.jpedsurg.2020.06.023",
+   "accessed": "2026-12-24"
+  }
+ ]
+}

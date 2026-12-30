@@ -1,0 +1,1110 @@
+{
+ "parts": {
+  "thoracolumbar-fascia": {
+   "summary": "Not a muscle but a layered sheet of fibrous tissue in the lower back. It wraps the deep muscles beside the spine, and the latissimus dorsi and two of the flat abdominal muscles are anchored to it.",
+   "facts": [
+    {
+     "label": "Layers",
+     "value": "One behind the back muscles and one in front, joined along their outer edge",
+     "source": "P1"
+    },
+    {
+     "label": "Fixed to",
+     "value": "Spinous processes of the lumbar vertebrae, and the sacrum",
+     "source": "P1"
+    },
+    {
+     "label": "At the bottom",
+     "value": "All its layers become one, a thick band anchored to the back of the pelvis",
+     "source": "P2"
+    },
+    {
+     "label": "Crossing fibers",
+     "value": "Below the second lumbar vertebra, many fibers usually cross to the body's other side",
+     "source": "P3"
+    },
+    {
+     "label": "Not shown",
+     "value": "Its deeper layers; the map draws only the outer one",
+     "source": "P1"
+    }
+   ],
+   "sources": [
+    "P1",
+    "P4",
+    "P5"
+   ]
+  },
+  "latissimus-dorsi": {
+   "summary": "A wide sheet of muscle that covers the lower back and the rear of the lower chest, then narrows to a flat tendon on the humerus. It pulls the arm down and back; in a chin-up it helps haul the body up.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Also draws the arm in to the side and turns it inward",
+     "source": "P5"
+    },
+    {
+     "label": "Starts at",
+     "value": "Lower six thoracic vertebrae, thoracolumbar fascia, iliac crest; slips from ribs not shown",
+     "source": "P5"
+    },
+    {
+     "label": "Ends at",
+     "value": "Floor of the intertubercular sulcus, the groove near the top of the humerus",
+     "source": "P5"
+    },
+    {
+     "label": "Nerve",
+     "value": "Thoracodorsal nerve, from C6 to C8, mostly C7",
+     "source": "P5"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Its fibers twist: those from highest on the back end lowest on the arm",
+     "source": "P5"
+    }
+   ],
+   "sources": [
+    "P5"
+   ]
+  },
+  "rectus-abdominis": {
+   "summary": "A long strap of muscle beside the midline of the abdomen, from the pubis up to the ribs. It bends the spine forward and steadies the pelvis as you walk. Bands of tendon cross it and give trained abdominal muscles their six-pack.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Pubis, and the pubic symphysis, where the two pubic bones meet",
+     "source": "P4"
+    },
+    {
+     "label": "Ends at",
+     "value": "Costal cartilages of the fifth to seventh ribs",
+     "source": "P4"
+    },
+    {
+     "label": "Bands",
+     "value": "Three pairs in 30 of 32 bodies studied, four in the other two",
+     "source": "P6"
+    },
+    {
+     "label": "Nerve",
+     "value": "Lower thoracic nerves, T7 to T12",
+     "source": "P7"
+    },
+    {
+     "label": "Not shown",
+     "value": "The front of its tendon sheath, made by the flat abdominal muscles",
+     "source": "P4"
+    }
+   ],
+   "sources": [
+    "P4",
+    "P8",
+    "P9"
+   ]
+  },
+  "internal-oblique": {
+   "summary": "The middle of the three flat muscles in the side of the abdomen. Its fibers climb toward the midline at right angles to those of the external oblique over it. Together the two bend the trunk sideways and turn it.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Thoracolumbar fascia, iliac crest, and outer part of the inguinal ligament",
+     "source": "P4"
+    },
+    {
+     "label": "Ends at",
+     "value": "Lowest three ribs, the linea alba in the midline, and the pubis",
+     "source": "P10"
+    },
+    {
+     "label": "Nerve",
+     "value": "Thoracic nerves T7 to T12; iliohypogastric and ilioinguinal nerves for its lower fibers",
+     "source": "P4"
+    },
+    {
+     "label": "Thickness",
+     "value": "On average about 9 mm in men and 6 mm in women at rest; drawn thinner here",
+     "source": "P11"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "In men, some of its lowest fibers loop around the spermatic cord",
+     "source": "P12"
+    }
+   ],
+   "sources": [
+    "P4",
+    "P12"
+   ]
+  },
+  "transversus-abdominis": {
+   "summary": "The innermost and thinnest of the three flat muscles in the side of the abdomen. Its fibers run straight across, like a belt, and when they tighten they squeeze what lies inside the abdomen.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Lower six costal cartilages, thoracolumbar fascia, iliac crest, outer inguinal ligament",
+     "source": "P10"
+    },
+    {
+     "label": "Ends at",
+     "value": "Linea alba in the midline",
+     "source": "P10"
+    },
+    {
+     "label": "Nerve",
+     "value": "Thoracic nerves T7 to T12; iliohypogastric and ilioinguinal nerves for its lower fibers",
+     "source": "P4"
+    },
+    {
+     "label": "Thickness",
+     "value": "Averages 3.3 to 4.5 mm at rest, least of four abdominal muscles; drawn thinner here",
+     "source": "P11"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Nerves run between it and the internal oblique; numbing that gap numbs the abdominal wall",
+     "source": "P4"
+    }
+   ],
+   "sources": [
+    "P12",
+    "P4"
+   ]
+  },
+  "quadratus-lumborum": {
+   "summary": "A flat, four-cornered muscle beside the spine in the small of the back, between the coxal bone, the lowest rib and the lumbar vertebrae. What it mainly does there is still debated.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Inner edge of the iliac crest, and the iliolumbar ligament",
+     "source": "P13"
+    },
+    {
+     "label": "Ends at",
+     "value": "Twelfth rib and the transverse processes of the first four lumbar vertebrae",
+     "source": "P13"
+    },
+    {
+     "label": "Moves",
+     "value": "Said to straighten (extension) and side-bend (lateral flexion) the back; a study doubts it",
+     "source": "P13"
+    },
+    {
+     "label": "Force on the spine",
+     "value": "At most a tenth of that of the deep back muscles, in six bodies studied",
+     "source": "P14"
+    },
+    {
+     "label": "Nerve",
+     "value": "Last thoracic nerve (T12), iliohypogastric and ilioinguinal nerves",
+     "source": "P13"
+    }
+   ],
+   "sources": [
+    "P13",
+    "P14"
+   ]
+  },
+  "masseter": {
+   "summary": "Runs from the zygomatic arch down over the angle of the mandible. It pulls the mandible up with great force, which shuts the mouth and brings the teeth together to chew.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Zygomatic arch, the bony bar of the cheek",
+     "source": "P15"
+    },
+    {
+     "label": "Ends at",
+     "value": "Angle (rear corner) and outer side of the mandible",
+     "source": "P15"
+    },
+    {
+     "label": "Moves",
+     "value": "Lifts the mandible (elevation); also helps push it forward (protrusion)",
+     "source": "P15"
+    },
+    {
+     "label": "Nerve",
+     "value": "Masseteric nerve, from the mandibular division of the trigeminal nerve",
+     "source": "P15"
+    },
+    {
+     "label": "Thickness",
+     "value": "Averages 9 to 10 mm relaxed, 13 to 15 mm with teeth clenched, in 40 young adults",
+     "source": "P16"
+    }
+   ],
+   "sources": [
+    "P15",
+    "P17",
+    "P18"
+   ]
+  },
+  "temporalis": {
+   "summary": "A fan of muscle over the side of the skull that narrows to a tendon, slips under the zygomatic arch, the bony bar of the cheek, and ends on the mandible. Its front and middle fibers lift the mandible; the rear ones pull it back.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Temporal fossa, the hollow in the side of the skull, up to the inferior temporal line",
+     "source": "P18"
+    },
+    {
+     "label": "Ends at",
+     "value": "Coronoid process, the front one of two points atop the mandible's upright rear part",
+     "source": "P46"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep temporal branches of the mandibular division of the trigeminal nerve",
+     "source": "P18"
+    },
+    {
+     "label": "With age",
+     "value": "Lost about a fifth of its volume over ten years in 93 healthy adults",
+     "source": "P19"
+    },
+    {
+     "label": "Not shown",
+     "value": "The temporal fascia, a sheet of fiber that covers it",
+     "source": "P20"
+    }
+   ],
+   "sources": [
+    "P18",
+    "P21"
+   ]
+  },
+  "lateral-pterygoid": {
+   "summary": "A short muscle with two heads, deep in the side of the face, that runs from the base of the skull back to the temporomandibular (jaw) joint. It is the only one of the four muscles of mastication (chewing) that helps open the mouth.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Both push the mandible forward (protrusion) and down (depression); one swings it across",
+     "source": "P22"
+    },
+    {
+     "label": "Starts at",
+     "value": "Upper head: greater wing of the sphenoid. Lower head: mostly its lateral pterygoid plate",
+     "source": "P22"
+    },
+    {
+     "label": "Ends at",
+     "value": "Neck of the mandible, and the disc in the temporomandibular joint",
+     "source": "P22"
+    },
+    {
+     "label": "Nerve",
+     "value": "Nerve to the lateral pterygoid, from the mandibular division of the trigeminal nerve",
+     "source": "P22"
+    },
+    {
+     "label": "Two heads",
+     "value": "The lower is about three times as big; both are drawn here as one piece with a furrow",
+     "source": "P22"
+    }
+   ],
+   "sources": [
+    "P22",
+    "P23",
+    "P24"
+   ]
+  },
+  "medial-pterygoid": {
+   "summary": "Lies against the inner side of the mandible, with the masseter on the outer side. The two form a sling around the angle of the mandible and lift it to close the mouth.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lifts the mandible (elevation); helps push it forward (protrusion) or to the other side",
+     "source": "P23"
+    },
+    {
+     "label": "Starts at",
+     "value": "Inner side of the lateral pterygoid plate of the sphenoid; a small part on the maxilla",
+     "source": "P23"
+    },
+    {
+     "label": "Ends at",
+     "value": "Inner side of the angle (rear corner) of the mandible",
+     "source": "P23"
+    },
+    {
+     "label": "Nerve",
+     "value": "Medial pterygoid nerve, from the mandibular division of the trigeminal nerve",
+     "source": "P23"
+    },
+    {
+     "label": "Strength",
+     "value": "Can pull with about 1.6 times the force of the lateral pterygoid",
+     "source": "P23"
+    }
+   ],
+   "sources": [
+    "P23",
+    "P25"
+   ]
+  },
+  "epicranial-aponeurosis": {
+   "summary": "A sheet of tough fiber, not a muscle, that caps the skull and hardly stretches. It links the muscle of the forehead to the one at the back of the head, and when they pull, the scalp slides.",
+   "facts": [
+    {
+     "label": "Layer",
+     "value": "Third of the scalp's five layers, counting from the skin",
+     "source": "P26"
+    },
+    {
+     "label": "Beneath it",
+     "value": "Loose tissue that lets the scalp move",
+     "source": "P26"
+    },
+    {
+     "label": "Edges",
+     "value": "Fixed to the skull at the back; over the temples it runs on as looser, layered tissue",
+     "source": "P27"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "A cut through it can make a scalp wound gape",
+     "source": "P26"
+    }
+   ],
+   "sources": [
+    "P26",
+    "P27"
+   ]
+  },
+  "frontal-belly-of-occipitofrontalis": {
+   "summary": "The thin muscle of the forehead, often called the frontalis, and the only one that raises the eyebrows. It has no hold on bone: it runs from the sheet over the scalp down into the skin of the brows.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Epicranial aponeurosis, at about the hairline",
+     "source": "P28"
+    },
+    {
+     "label": "Ends at",
+     "value": "The skin over the eyebrows, where its fibers mix with those of the orbicularis oculi",
+     "source": "P26"
+    },
+    {
+     "label": "Nerve",
+     "value": "Temporal branch of the facial nerve",
+     "source": "P26"
+    },
+    {
+     "label": "Look for",
+     "value": "Level lines across the forehead when it lifts the brows",
+     "source": "P28"
+    },
+    {
+     "label": "Thickness",
+     "value": "Averages 0.35 mm in men and 0.25 mm in women; drawn about twice as thick here",
+     "source": "P29"
+    }
+   ],
+   "sources": [
+    "P28",
+    "P26"
+   ]
+  },
+  "occipital-belly-of-occipitofrontalis": {
+   "summary": "A thin patch of muscle low on the back of the head, the partner of the forehead muscle. It runs up from the skull to the sheet over the scalp and pulls the scalp back.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Superior nuchal line, a ridge on the occipital bone, and the temporal bone behind the ear",
+     "source": "P26"
+    },
+    {
+     "label": "Moves",
+     "value": "Can take turns with the forehead muscle to slide the scalp back and forth",
+     "source": "P27"
+    },
+    {
+     "label": "Nerve",
+     "value": "Posterior auricular branch of the facial nerve",
+     "source": "P26"
+    },
+    {
+     "label": "Typical size",
+     "value": "On average about 61 mm wide and 32 mm high, in 26 half heads studied",
+     "source": "P30"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Its nerve is the first branch the facial nerve gives off outside the skull",
+     "source": "P30"
+    }
+   ],
+   "sources": [
+    "P26",
+    "P27"
+   ]
+  },
+  "orbicularis-oculi": {
+   "summary": "A ring of muscle around the eye, just under the skin. It closes the eyelids, in a quick blink or a hard squeeze, and each blink helps draw tears into the channels that drain to the nose.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Bone and the medial palpebral ligament at the inner corner of the eye",
+     "source": "P31"
+    },
+    {
+     "label": "Ends at",
+     "value": "Tarsal plates of the lids, the seam at the outer corner, and skin around the eye",
+     "source": "P31"
+    },
+    {
+     "label": "Nerve",
+     "value": "Facial nerve: temporal branch for the upper half, zygomatic for the lower",
+     "source": "P31"
+    },
+    {
+     "label": "Fibers",
+     "value": "About 88 percent are fast-twitch, the kind suited to quick movements",
+     "source": "P31"
+    },
+    {
+     "label": "Not shown",
+     "value": "Fibers along the edges of the lids, part of the portion that blinks",
+     "source": "P31"
+    }
+   ],
+   "sources": [
+    "P31"
+   ]
+  },
+  "orbicularis-oris": {
+   "summary": "The main muscle of the lips, which closes and puckers the mouth. It has little or no hold on bone. Its fibers lie in layers, and many of them come from the other muscles of the face.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Deep fibers shut the mouth; surface fibers shape speech and expression",
+     "source": "P32"
+    },
+    {
+     "label": "Attached to",
+     "value": "Skin of the lips, and the other muscles around the mouth",
+     "source": "P32"
+    },
+    {
+     "label": "Nerve",
+     "value": "Buccal and mandibular branches of the facial nerve",
+     "source": "P32"
+    },
+    {
+     "label": "Nickname",
+     "value": "The kissing muscle",
+     "source": "P32"
+    },
+    {
+     "label": "Not shown",
+     "value": "Its layers, and the fibers it shares with muscles that run into it",
+     "source": "P32"
+    }
+   ],
+   "sources": [
+    "P33",
+    "P32",
+    "P34"
+   ]
+  },
+  "buccinator": {
+   "summary": "The flat muscle of the cheek, between the maxilla and the mandible. It presses the cheek against the teeth, which keeps food between them as you chew, and it pushes air out through the lips when you blow.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Maxilla and mandible beside the molars, and the pterygomandibular raphe, a band of tendon",
+     "source": "P34"
+    },
+    {
+     "label": "Ends at",
+     "value": "Corner of the mouth, joining the orbicularis oris",
+     "source": "P35"
+    },
+    {
+     "label": "Nerve",
+     "value": "Buccal branches of the facial nerve",
+     "source": "P36"
+    },
+    {
+     "label": "Name",
+     "value": "Named for blowing a trumpet; also called the trumpeter's muscle",
+     "source": "P35"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Among the earliest muscles a baby puts to work, for sucking",
+     "source": "P35"
+    }
+   ],
+   "sources": [
+    "P35",
+    "P34"
+   ]
+  },
+  "levator-labii-superioris": {
+   "summary": "Starts on bone at the lower rim of the orbit and runs down beside the nose into the upper lip, where it merges with the orbicularis oris. When you smile, it raises the lip and curls it outward.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Also widens the nostril, and helps show disgust, sadness and disdain",
+     "source": "P37"
+    },
+    {
+     "label": "Ends at",
+     "value": "Muscle of the upper lip, and the skin of the nostril",
+     "source": "P37"
+    },
+    {
+     "label": "Nerve",
+     "value": "Zygomatic branch of the facial nerve, with help from the buccal branch",
+     "source": "P37"
+    },
+    {
+     "label": "Typical size",
+     "value": "About 25 mm long and 3.6 mm thick in 20 faces studied; drawn 40 mm long here",
+     "source": "P38"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "When overactive, it can bare the gingiva in a gummy smile",
+     "source": "P37"
+    }
+   ],
+   "sources": [
+    "P37"
+   ]
+  },
+  "zygomaticus-minor": {
+   "summary": "Starts on the zygomatic bone and ends in the upper lip, not on bone. It helps lift the lip, and in some people the side of the nostril too, in many expressions of the face.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Front of the zygomatic bone, just behind its seam with the maxilla",
+     "source": "P34"
+    },
+    {
+     "label": "Ends at",
+     "value": "Upper lip; in 15 of 54 half faces studied, also the side of the nostril",
+     "source": "P39"
+    },
+    {
+     "label": "Missing",
+     "value": "Absent or barely formed in 5 of 54 half faces studied",
+     "source": "P39"
+    },
+    {
+     "label": "Nerve",
+     "value": "Zygomatic branch of the facial nerve, with help from the buccal branch",
+     "source": "P37"
+    }
+   ],
+   "sources": [
+    "P34",
+    "P39"
+   ]
+  },
+  "zygomaticus-major": {
+   "summary": "Runs from the zygomatic bone to the corner of the mouth, where it ends not on bone but in a knot of fibers shared with other face muscles. It pulls the corner up and out when you smile or laugh.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Zygomatic bone, just in front of its seam with the temporal bone",
+     "source": "P34"
+    },
+    {
+     "label": "Nerve",
+     "value": "Facial nerve: zygomatic branches in 64 of 96 half faces studied, buccal in the rest",
+     "source": "P45"
+    },
+    {
+     "label": "Typical size",
+     "value": "About 42 mm long, 6 mm wide at its start, 4 mm at the mouth; drawn 50 mm long here",
+     "source": "P40"
+    },
+    {
+     "label": "Variant",
+     "value": "Two bellies in 12 percent of half faces studied, three in about 1 percent",
+     "source": "P40"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Among the fastest muscles in the body, like the orbicularis oculi",
+     "source": "P25"
+    }
+   ],
+   "sources": [
+    "P25",
+    "P33",
+    "P34"
+   ]
+  },
+  "depressor-anguli-oris": {
+   "summary": "A triangle of muscle below the corner of the mouth. Its wide end is fixed to the mandible; its narrow end is not on bone but in a knot of fibers at the corner of the mouth, which it pulls down.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Mandible, on a line about 39 mm long (35 mm here) that begins 17 mm from the midline",
+     "source": "P41"
+    },
+    {
+     "label": "Nerve",
+     "value": "Lower buccal and marginal mandibular branches of the facial nerve",
+     "source": "P41"
+    },
+    {
+     "label": "Linked to",
+     "value": "The platysma of the neck, which continues into it",
+     "source": "P25"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "When overactive, it turns the corners of the mouth down, which can look angry",
+     "source": "P25"
+    }
+   ],
+   "sources": [
+    "P34",
+    "P25",
+    "P33"
+   ]
+  },
+  "mentalis": {
+   "summary": "Runs from the mandible, just below the front teeth, down into the skin of the chin. It pushes the lower lip up and out and wrinkles the chin.",
+   "facts": [
+    {
+     "label": "Shows in",
+     "value": "A look of doubt or disdain",
+     "source": "P34"
+    },
+    {
+     "label": "Typical size",
+     "value": "About 18 mm long, 11 mm wide and 4 mm thick",
+     "source": "P42"
+    },
+    {
+     "label": "Its twin",
+     "value": "Joined to it in 21 of 44 half faces studied, separate in the other 23",
+     "source": "P42"
+    },
+    {
+     "label": "Nerve",
+     "value": "Marginal mandibular branch of the facial nerve",
+     "source": "P25"
+    },
+    {
+     "label": "Not shown",
+     "value": "The fibers that run forward to the skin of the chin",
+     "source": "P42"
+    }
+   ],
+   "sources": [
+    "P43",
+    "P34"
+   ]
+  },
+  "palmaris-longus": {
+   "summary": "A slender forearm muscle whose long tendon runs close under the skin of the wrist into the sheet of fiber in the palm. Some people lack it and grip just as well, so surgeons often use its tendon to mend another, such as a finger's.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Helps a little to bend the wrist and elbow (flexion); tightens the sheet in the palm",
+     "source": "P44"
+    },
+    {
+     "label": "Starts at",
+     "value": "Medial epicondyle of the humerus, the bony bump on the inner side of the elbow",
+     "source": "P44"
+    },
+    {
+     "label": "Nerve",
+     "value": "Median nerve",
+     "source": "P44"
+    },
+    {
+     "label": "Missing",
+     "value": "In 2.5 to 26 percent of people, depending on the group studied",
+     "source": "P44"
+    },
+    {
+     "label": "Look for",
+     "value": "Touch thumb to little finger and bend the wrist; if you have one, its tendon stands out",
+     "source": "P44"
+    }
+   ],
+   "sources": [
+    "P44"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "P1",
+   "title": "Gray's Anatomy, 1918 edition, page 397: the lumbodorsal fascia",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/397/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P2",
+   "title": "The thoracolumbar fascia: anatomy, function and clinical considerations (Journal of Anatomy, 2012, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22630613/",
+   "licence": "© 2012 The Authors; Journal of Anatomy © 2012 Anatomical Society, as the record states; only the abstract was read, for facts",
+   "credit": "Willard FH, Vleeming A, Schuenke MD, Danneels L, Schleip R; Journal of Anatomy",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P3",
+   "title": "Potential Nociceptive Role of the Thoracolumbar Fascia: A Scope Review Involving In Vivo and Ex Vivo Studies (Journal of Clinical Medicine, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8509394/",
+   "licence": "CC BY 4.0, as the article states",
+   "credit": "Sinhorim L, Amorim MdS, Ortiz ME, Bittencourt EB, Bianco G, da Silva FC, Horewicz VV, Schleip R, Reed WR, Mazzardo-Martins L, Martins DF; Journal of Clinical Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P4",
+   "title": "Anatomy, Abdomen and Pelvis: Abdominal Wall (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551649/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Flynn W, Vickerton P; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P5",
+   "title": "Anatomy, Back, Latissimus Dorsi (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK448120/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Jeno SH, Varacallo MA; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P6",
+   "title": "Defining the Anatomy of the Tendinous Intersections of the Rectus Abdominis Muscle and Their Clinical Implications in Functional Muscle Neurotization (Annals of Plastic Surgery, 2018, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28671887/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Broyles JM, Schuenke MD, Patel SR, Vail CM, Broyles HV, Dellon AL; Annals of Plastic Surgery",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P7",
+   "title": "Anatomy, Abdomen and Pelvis, Rectus Sheath (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537153/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Sevensma KE, Leavitt L, Pihl KD; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P8",
+   "title": "Anatomy, Anterolateral Abdominal Wall Muscles (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470334/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Varacallo MA, Scharbach S, Al-Dhahir MA; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P9",
+   "title": "Medical Subject Headings (MeSH) 2027: Rectus Abdominis",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D017568",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P10",
+   "title": "Anatomy, Abdomen and Pelvis: Anterolateral Abdominal Wall Fascia (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459392/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Jelinek LA, Scharbach S, Kashyap S, Ferguson T; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P11",
+   "title": "Measurement of superficial and deep abdominal muscle thickness: an ultrasonography study (Journal of Physiological Anthropology, 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4995748/",
+   "licence": "CC BY 4.0, as the article states",
+   "credit": "Tahan N, Khademi-Kalantari K, Mohseni-Bandpei MA, Mikaili S, Baghban AA, Jaberzadeh S; Journal of Physiological Anthropology",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P12",
+   "title": "Anatomy, Abdomen and Pelvis: Anterolateral Abdominal Wall (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK525975/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Seeras K, Qasawa RN, Ju R, Prakash S; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P13",
+   "title": "Anatomy, Abdomen and Pelvis, Quadratus Lumborum (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535407/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Bordoni B, Sina RE, Varacallo MA; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P14",
+   "title": "Anatomy and biomechanics of quadratus lumborum (Proceedings of the Institution of Mechanical Engineers, Part H, 2008, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18441751/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Phillips S, Mercer S, Bogduk N; Proceedings of the Institution of Mechanical Engineers, Part H",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P15",
+   "title": "Anatomy, Head and Neck, Masseter Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539869/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Corcoran NM, Goldman EM; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P16",
+   "title": "Masseter muscle thickness measured by ultrasonography and its relation to facial morphology (Journal of Dental Research, 1991, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1918575/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Kiliaridis S, Kälebo P; Journal of Dental Research",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P17",
+   "title": "Medical Subject Headings (MeSH) 2027: Masseter Muscle",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D008406",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P18",
+   "title": "Anatomy, Head and Neck, Mastication Muscles (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK541027/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Basit H, Tariq MA, Siccardi MA; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P19",
+   "title": "Longitudinal Quantification of Age-Related Temporalis and Masseter Muscle Atrophy: A 10-Year CT Study (Plastic and Reconstructive Surgery, 2026, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41729133/",
+   "licence": "© 2026 American Society of Plastic Surgeons, as the record states; only the abstract was read, for facts",
+   "credit": "Sifil MK, Kahn DM; Plastic and Reconstructive Surgery",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P20",
+   "title": "Gray's Anatomy, 1918 edition, page 386: the temporal fascia",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/386/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P21",
+   "title": "Medical Subject Headings (MeSH) 2027: Temporal Muscle",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D013703",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P22",
+   "title": "Anatomy, Head and Neck, Lateral Pterygoid Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK549799/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Rathee M, Jain P; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P23",
+   "title": "Anatomy, Head and Neck, Medial Pterygoid Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546588/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Jain P, Rathee M; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P24",
+   "title": "Medical Subject Headings (MeSH) 2027: Pterygoid Muscles",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D011626",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P25",
+   "title": "Anatomy, Head and Neck: Facial Muscles (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK493209/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Fakoya AO, Hohman MH, Westbrook KE, Varacallo MA; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P26",
+   "title": "Anatomy, Head and Neck, Scalp (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551565/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Tajran J, Das JM; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P27",
+   "title": "Gray's Anatomy, 1918 edition, pages 379 to 380: muscles of the scalp",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/379/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P28",
+   "title": "Anatomy, Head and Neck; Frontalis Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557752/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Pessino K, Patel J, Patel BC; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P29",
+   "title": "An Analysis of the Factors Influencing Forehead Soft-Tissue Thickness: An Ultrasound Study (Aesthetic Surgery Journal. Open Forum, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12728503/",
+   "licence": "CC BY-NC 4.0, as the article states; used for facts only",
+   "credit": "Zhuang J, Yuan L, Lin Z, Wu T, Su X, Jiang L, Jia Y, Hu J, Chai H; Aesthetic Surgery Journal. Open Forum",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P30",
+   "title": "Morphological study of the occipital belly of the occipitofrontalis muscle and its innervation (Surgical and Radiologic Anatomy, 2015, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25772517/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Jeon A, Kim SD, Han SH; Surgical and Radiologic Anatomy",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P31",
+   "title": "Anatomy, Head and Neck: Orbicularis Oculi Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441907/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Tong J, Lopez MJ, Fakoya AO, Patel BC; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P32",
+   "title": "Anatomy, Head and Neck, Orbicularis Oris Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545169/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Jain P, Rathee M; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P33",
+   "title": "Anatomy, Head and Neck, Lips (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK507900/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Piccinin MA, Zito PM; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P34",
+   "title": "Gray's Anatomy, 1918 edition, pages 383 to 385: muscles of the mouth",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/383/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P35",
+   "title": "Anatomy, Head and Neck: Buccinator Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546678/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Rathee M, Jain P; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P36",
+   "title": "Gray's Anatomy, 1918 edition, page 905: branches of the facial nerve",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/905/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P37",
+   "title": "Anatomy, Head and Neck: Levator Labii Superioris Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK541031/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Bloom J, Lopez MJ, Fakoya AO, Rayi A; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P38",
+   "title": "Anatomical study of the levator labii superioris muscle (Revista da Associação Médica Brasileira, in Portuguese, 1997, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9497543/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Ferreira LM, Minami E, Pereira MD, Chohfi LM, Andrews Jde M; Revista da Associação Médica Brasileira",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P39",
+   "title": "Clinical anatomic considerations of the zygomaticus minor muscle based on the morphology and insertion pattern (Dermatologic Surgery, 2014, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25006853/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Choi DY, Hur MS, Youn KH, Kim J, Kim HJ, Kim SS; Dermatologic Surgery",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P40",
+   "title": "Bone-Anchored CT Angiography Framework for In Vivo Assessment of Zygomaticus Major Morphology (Biomedicines, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13604665/",
+   "licence": "CC BY 4.0, as the article states",
+   "credit": "Landfald IC, Triantafyllou G, Piagkou M, Papadopoulos-Manolarakis P, Olewnik Ł, Podgórski M; Biomedicines",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P41",
+   "title": "Topographic and Neural Anatomy of the Depressor Anguli Oris Muscle and Implications for Treatment of Synkinetic Facial Paralysis (Plastic and Reconstructive Surgery, 2021, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33565832/",
+   "licence": "© 2020 American Society of Plastic Surgeons, as the record states; only the abstract was read, for facts",
+   "credit": "Krag AE, Dumestre D, Hembd A, Glick S, Mohanty AJ, Rozen SM; Plastic and Reconstructive Surgery",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P42",
+   "title": "Effective Locations for Injecting Botulinum Toxin into the Mentalis Muscle; Cadaveric and Ultrasonographic Study (Toxins, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7911364/",
+   "licence": "CC BY 4.0, as the article states",
+   "credit": "Choi DY, Bae H, Bae JH, Kim HJ, Hu KS; Toxins",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P43",
+   "title": "Gray's Anatomy, 1918 edition, page 172: the lower jaw",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/172/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P44",
+   "title": "Anatomy, Shoulder and Upper Limb, Hand Palmaris Tendon (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519516/",
+   "licence": "CC BY-NC-ND 4.0, as the chapter states; used for facts only, no text copied",
+   "credit": "Cooper DW, Burns B; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P45",
+   "title": "The nerve supply of zygomaticus major: Variability and distinguishing zygomatic from buccal facial nerve branches (Clinical Anatomy, 2018, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29322603/",
+   "licence": "© 2018 Wiley Periodicals, Inc., as the record states; only the abstract was read, for facts",
+   "credit": "Kehrer A, Engelmann S, Bauer R, Taeger C, Grechenig S, Kehrer M, Prantl L, Tamm ER, Bleys RLAW, Mandlik V; Clinical Anatomy",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "P46",
+   "title": "Gray's Anatomy, 1918 edition, page 174: the coronoid process of the lower jaw",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/174/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  }
+ ]
+}

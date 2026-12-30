@@ -1,0 +1,155 @@
+{
+ "uterus-outside-living": [
+  {"hex": "#d68b7f", "from": "pelvis-living-fukui2026", "box": [335, 195, 358, 210], "note": "body, warm light"},
+  {"hex": "#d57e70", "from": "pelvis-living-fukui2026", "box": [288, 182, 304, 193], "note": "body, warm light, between fine red vessels"},
+  {"hex": "#da9a9b", "from": "corpus-luteum-outside-living-benjamin2023", "box": [245, 300, 268, 320], "note": "body, neutral light"},
+  {"hex": "#b45c5e", "from": "corpus-luteum-outside-living-benjamin2023", "box": [300, 370, 330, 395], "note": "same uterus in shade"},
+  {"hex": "#94606c", "from": "ovary-tube-living-bozsa2026", "box": [110, 95, 135, 115], "note": "cool, dim light"},
+  {"hex": "#f98988", "from": "uterus-and-cavity-living-sharma2024", "file": "sharma2024-fig1-outside.jpg", "box": [250, 105, 285, 135], "note": "over-lit: red channel almost full, so too pink"},
+  {"hex": "#fb9b96", "from": "uterus-and-cavity-living-sharma2024", "file": "sharma2024-fig1-outside.jpg", "box": [430, 240, 470, 280], "note": "over-lit, as above"}
+ ],
+ "uterus-outside-fresh": [
+  {"hex": "#de797b", "from": "uterus-cut-fresh-kumar2025", "box": [70, 96, 92, 114], "note": "front, just removed"}
+ ],
+ "uterus-muscle-cut-fresh": [
+  {"hex": "#d9cac4", "from": "uterus-cut-fresh-kumar2025", "box": [286, 95, 304, 118], "note": "cut wall, one side"},
+  {"hex": "#c8bab7", "from": "uterus-cut-fresh-kumar2025", "box": [390, 92, 408, 114], "note": "cut wall, other side"},
+  {"hex": "#e0b4b6", "from": "uterus-cut-fresh-kumar2025", "box": [272, 64, 282, 84], "note": "outer part with red vessel arcs"}
+ ],
+ "uterus-lining-living": [
+  {"hex": "#bd494b", "from": "uterus-and-cavity-living-sharma2024", "file": "sharma2024-fig3-cavity.jpg", "box": [225, 90, 265, 120], "note": "seen from inside, fluid-filled cavity"},
+  {"hex": "#be4b4e", "from": "uterus-and-cavity-living-sharma2024", "file": "sharma2024-fig3-cavity.jpg", "box": [620, 320, 660, 350], "note": "same, side wall"},
+  {"hex": "#ae4b4d", "from": "uterus-and-cavity-living-sharma2024", "file": "sharma2024-fig3-cavity.jpg", "box": [430, 100, 480, 130], "note": "same, far wall, in shade"},
+  {"hex": "#cc6362", "from": "uterus-and-cavity-living-sharma2024", "file": "sharma2024-fig3-cavity.jpg", "box": [300, 335, 340, 365], "note": "same, near the lens, brighter"},
+  {"hex": "#dd949f", "from": "uterus-and-cavity-living-sharma2024", "file": "sharma2024-fig3-cavity.jpg", "box": [420, 515, 470, 540], "note": "pale loose shreds close to the lens"},
+  {"hex": "#9d202f", "from": "uterus-and-cavity-living-sharma2024", "file": "sharma2024-fig3-cavity.jpg", "box": [140, 185, 165, 215], "note": "dark opening of a tube"}
+ ],
+ "uterus-lining-cut-fresh": [
+  {"hex": "#683447", "from": "uterus-cut-fresh-kumar2025", "box": [318, 84, 330, 96], "note": "called thickened in the paper; bloody, mottled"},
+  {"hex": "#845466", "from": "uterus-cut-fresh-kumar2025", "box": [356, 64, 366, 76], "note": "as above"}
+ ],
+ "cervix-canal-cut-fresh": [
+  {"hex": "#ded7be", "from": "uterus-cut-fresh-kumar2025", "box": [339, 204, 348, 216], "note": "long pale folds of the canal"},
+  {"hex": "#b3a4a4", "from": "uterus-cut-fresh-kumar2025", "box": [341, 136, 354, 152], "note": "smooth part above the canal"}
+ ],
+ "cervix-face-fresh": [
+  {"hex": "#bbbab6", "from": "cervix-fresh-vizet2017", "box": [84, 112, 98, 126], "note": "pale smooth skin, soft sheen"},
+  {"hex": "#d2aa99", "from": "cervix-fresh-vizet2017", "box": [250, 122, 270, 134], "note": "pale skin, warmer"},
+  {"hex": "#ae685e", "from": "cervix-fresh-vizet2017", "box": [175, 82, 200, 94], "note": "pinker zone by the opening"},
+  {"hex": "#b0433f", "from": "cervix-fresh-vizet2017", "box": [168, 140, 186, 152], "note": "red zone at the opening"},
+  {"hex": "#d9d0bc", "from": "uterus-cut-fresh-kumar2025", "box": [332, 228, 350, 238], "note": "cut lip, another woman"}
+ ],
+ "vagina-lining-state-unknown": [
+  {"hex": "#de9798", "from": "vagina-lining-ahmad2023", "box": [420, 262, 448, 285], "note": "smooth part, looks fresh, pathology photo"},
+  {"hex": "#eea9a4", "from": "vagina-lining-ahmad2023", "box": [340, 262, 356, 280], "note": "smooth part, brightest"},
+  {"hex": "#d57c7f", "from": "vagina-lining-ahmad2023", "box": [345, 285, 368, 303], "note": "smooth part toward the sore"},
+  {"hex": "#f17573", "from": "vagina-lining-ahmad2023", "box": [278, 225, 292, 255], "note": "red strip by the cut edge: blood"}
+ ],
+ "tube-outside-living": [
+  {"hex": "#b86268", "from": "pelvis-living-fukui2026", "box": [437, 186, 448, 200], "note": "wide part, warm light"},
+  {"hex": "#be7074", "from": "pelvis-living-fukui2026", "box": [411, 113, 418, 124], "note": "narrow part, warm light"},
+  {"hex": "#d37e7e", "from": "uterus-and-cavity-living-sharma2024", "file": "sharma2024-fig1-outside.jpg", "box": [65, 360, 82, 380], "note": "wide part, bright light"},
+  {"hex": "#8b454f", "from": "uterus-and-cavity-living-sharma2024", "file": "sharma2024-fig1-outside.jpg", "box": [658, 385, 685, 410], "note": "wide part, in shade"},
+  {"hex": "#aa8692", "from": "ovary-tube-living-bozsa2026", "box": [64, 140, 75, 152], "note": "narrow part, cool light"},
+  {"hex": "#a1869e", "from": "ovary-tube-living-bozsa2026", "box": [62, 176, 72, 186], "note": "wide part, cool light"},
+  {"hex": "#a17891", "from": "ovary-tube-living-bozsa2026", "box": [82, 216, 96, 232], "note": "wide part, cool light"}
+ ],
+ "tube-lining-living": [
+  {"hex": "#d47a8e", "from": "tube-lining-living-gordts2021", "box": [98, 157, 122, 166], "note": "crest of a main fold, seen under water"},
+  {"hex": "#b26778", "from": "tube-lining-living-gordts2021", "box": [92, 136, 112, 148], "note": "low folds between"},
+  {"hex": "#9e5366", "from": "tube-lining-living-gordts2021", "box": [55, 98, 78, 112], "note": "low folds, less light"},
+  {"hex": "#a4647b", "from": "tube-lining-living-gordts2021", "box": [110, 96, 130, 106], "note": "low folds, less light"}
+ ],
+ "fringe-outside-living": [
+  {"hex": "#973a36", "from": "pelvis-living-fukui2026", "box": [428, 250, 444, 258], "note": "crumpled fringe, warm light"},
+  {"hex": "#923329", "from": "pelvis-living-fukui2026", "box": [414, 248, 424, 257], "note": "same"}
+ ],
+ "ovary-outside-living": [
+  {"hex": "#c6bcb9", "from": "ovary-tube-living-bozsa2026", "box": [158, 203, 178, 220], "note": "woman of 18, cool light"},
+  {"hex": "#c5bfba", "from": "ovary-tube-living-bozsa2026", "box": [138, 184, 160, 196], "note": "same ovary"},
+  {"hex": "#ccb1ab", "from": "uterus-and-cavity-living-sharma2024", "file": "sharma2024-fig1-outside.jpg", "box": [545, 400, 575, 415], "note": "left ovary"},
+  {"hex": "#f0cfc4", "from": "uterus-and-cavity-living-sharma2024", "file": "sharma2024-fig1-outside.jpg", "box": [150, 424, 185, 437], "note": "right ovary, bright"}
+ ],
+ "ovary-outside-fresh": [
+  {"hex": "#976f78", "from": "ovary-fresh-jensen2026", "box": [330, 165, 380, 200], "note": "donor ovary on paper; if the paper is taken as white: #e7acbd"},
+  {"hex": "#7f5d63", "from": "ovary-fresh-jensen2026", "box": [225, 145, 265, 175], "note": "same, darker end; if the paper is taken as white: #c3929e"}
+ ],
+ "ovary-cut-fresh": [
+  {"hex": "#875248", "from": "ovary-cut-fresh-asseler2024", "box": [74, 118, 92, 130], "note": "middle of the cut face, donor"},
+  {"hex": "#94594c", "from": "ovary-cut-fresh-asseler2024", "box": [110, 102, 124, 116], "note": "same face, with a small vessel"},
+  {"hex": "#997173", "from": "ovary-fresh-jensen2026", "box": [600, 235, 630, 255], "note": "cut face, another donor"},
+  {"hex": "#a88d8b", "from": "ovary-fresh-jensen2026", "box": [725, 165, 760, 185], "note": "pale fibrous part"}
+ ],
+ "ovary-skin-cut-fresh": [
+  {"hex": "#bf9878", "from": "ovary-cut-fresh-asseler2024", "box": [240, 68, 272, 80], "note": "white skin of the ovary at the cut, about 1 mm"}
+ ],
+ "follicle-seen-through-skin": [
+  {"hex": "#bfa7a4", "from": "uterus-and-cavity-living-sharma2024", "file": "sharma2024-fig1-outside.jpg", "box": [248, 425, 266, 440], "note": "living: grey-blue spot"},
+  {"hex": "#a58171", "from": "ovary-fresh-jensen2026", "box": [400, 105, 430, 125], "note": "fresh: yellowish spot; if the paper is taken as white: #fbc7b3"}
+ ],
+ "follicle-cut-fresh": [
+  {"hex": "#542b26", "from": "ovary-cut-fresh-asseler2024", "box": [152, 356, 161, 370], "note": "dark fluid or blood, donor; if the paper is taken as white: #7e4647"},
+  {"hex": "#652f2b", "from": "ovary-cut-fresh-asseler2024", "box": [72, 312, 84, 320], "note": "same ovary; if the paper is taken as white: #974c4f"},
+  {"hex": "#a37358", "from": "ovary-fresh-jensen2026", "box": [726, 284, 752, 304], "note": "opened follicle, lit floor"},
+  {"hex": "#84463e", "from": "ovary-fresh-jensen2026", "box": [715, 240, 740, 265], "note": "opened follicle, upper wall"}
+ ],
+ "corpus-luteum-outside-living": [
+  {"hex": "#b28c92", "from": "corpus-luteum-outside-living-benjamin2023", "box": [424, 116, 440, 132], "note": "skin of the ovary stretched over it"},
+  {"hex": "#aa8b8c", "from": "corpus-luteum-outside-living-benjamin2023", "box": [478, 108, 498, 126], "note": "same"},
+  {"hex": "#a67871", "from": "corpus-luteum-outside-living-benjamin2023", "box": [505, 112, 525, 135], "note": "yellowish part"},
+  {"hex": "#935452", "from": "corpus-luteum-outside-living-benjamin2023", "box": [480, 150, 500, 162], "note": "red lower part"}
+ ],
+ "corpus-luteum-cut-fresh": [
+  {"hex": "#b2604c", "from": "ovary-cut-fresh-asseler2024", "box": [318, 84, 327, 92], "note": "orange wall at the end of the body labeled CL, pitted"},
+  {"hex": "#6c352c", "from": "ovary-cut-fresh-asseler2024", "box": [266, 100, 282, 116], "note": "the body labeled CL itself: dark red, full of blood"},
+  {"hex": "#ad5e45", "from": "ovary-cut-fresh-asseler2024", "box": [37, 97, 44, 104], "note": "orange wall of the body labeled CA, an old one with a dark core"}
+ ],
+ "corpus-luteum-cut-state-unknown": [
+  {"hex": "#ac935d", "from": "corpus-luteum-cut-sousa2025", "box": [622, 212, 628, 232], "note": "yellow band, looks fixed, 6 weeks pregnant"},
+  {"hex": "#9e885a", "from": "corpus-luteum-cut-sousa2025", "box": [689, 222, 698, 246], "note": "yellow band, next slice"},
+  {"hex": "#675b3d", "from": "corpus-luteum-cut-sousa2025", "box": [440, 82, 468, 98], "note": "yellow band in the dark photo"},
+  {"hex": "#8b6333", "from": "corpus-luteum-cut-sousa2025", "box": [610, 213, 618, 221], "note": "brown core"},
+  {"hex": "#a4967e", "from": "corpus-luteum-cut-sousa2025", "box": [600, 238, 612, 248], "note": "grey-white tissue around it"}
+ ],
+ "corpus-albicans-cut-fresh": [
+  {"hex": "#8b5e4b", "from": "ovary-cut-fresh-asseler2024", "box": [196, 342, 207, 350], "note": "body labeled CA: old scar, pale, folded edge; if the paper is taken as white: #cd9283"}
+ ],
+ "ligament-of-ovary-living": [
+  {"hex": "#c28587", "from": "uterus-and-cavity-living-sharma2024", "file": "sharma2024-fig1-outside.jpg", "box": [108, 282, 116, 296], "note": "pale band"},
+  {"hex": "#cd868c", "from": "uterus-and-cavity-living-sharma2024", "file": "sharma2024-fig1-outside.jpg", "box": [126, 302, 134, 330], "note": "same"},
+  {"hex": "#977b8d", "from": "ovary-tube-living-bozsa2026", "box": [92, 128, 99, 142], "note": "cool light"}
+ ],
+ "round-ligament-living": [
+  {"hex": "#ca8a96", "from": "pelvis-living-fukui2026", "box": [476, 161, 494, 166], "note": "lit crest of the cord"}
+ ],
+ "suspensory-ligament-living": [
+  {"hex": "#a85e68", "from": "pelvis-living-fukui2026", "box": [491, 250, 499, 260], "note": "flat cord, warm light"}
+ ],
+ "peritoneum-living": [
+  {"hex": "#be8c8e", "from": "pelvis-living-fukui2026", "box": [545, 145, 565, 153], "note": "side wall of the pelvis"},
+  {"hex": "#a35d60", "from": "pelvis-living-fukui2026", "box": [406, 145, 417, 154], "note": "behind the uterus"},
+  {"hex": "#a97675", "from": "pelvis-living-fukui2026", "box": [411, 219, 423, 227], "note": "behind the uterus, brighter"},
+  {"hex": "#87606c", "from": "ovary-tube-living-bozsa2026", "box": [12, 196, 34, 214], "note": "sheet below the tube, cool light"}
+ ],
+ "peritoneum-over-fat-living": [
+  {"hex": "#ca7a4c", "from": "pelvis-living-fukui2026", "box": [300, 55, 330, 72], "note": "over the bladder"},
+  {"hex": "#cc7855", "from": "pelvis-living-fukui2026", "box": [460, 140, 476, 146], "note": "in front of the round ligament"},
+  {"hex": "#cf8657", "from": "uterus-and-cavity-living-sharma2024", "file": "sharma2024-fig1-outside.jpg", "box": [60, 130, 90, 155], "note": "beside the bladder"}
+ ],
+ "fat-living": [
+  {"hex": "#d58f40", "from": "pelvis-living-fukui2026", "box": [218, 300, 232, 312], "note": "fat of the bowel"}
+ ],
+ "light-check-white-paper": [
+  {"hex": "#d9d5ce", "from": "ovary-cut-fresh-asseler2024", "box": [165, 60, 185, 80], "note": "upper pair of halves: nearly white, so those colors hold"},
+  {"hex": "#a09a8b", "from": "ovary-cut-fresh-asseler2024", "box": [280, 300, 300, 330], "note": "pair in the dish: dim and a little yellow"},
+  {"hex": "#9a9996", "from": "ovary-fresh-jensen2026", "box": [480, 30, 520, 60], "note": "whole ovary: neutral but dim"},
+  {"hex": "#fcfcfa", "from": "vagina-lining-ahmad2023", "box": [60, 560, 80, 580], "note": "ruler beside the vaginal lining: white"}
+ ],
+ "vein-under-peritoneum-living": [
+  {"hex": "#a26b71", "from": "pelvis-living-fukui2026", "box": [546, 205, 552, 222], "note": "large pelvic vein shining through"}
+ ],
+ "bowel-living": [
+  {"hex": "#dfc4b8", "from": "pelvis-living-fukui2026", "box": [326, 268, 338, 279], "note": "small loop"},
+  {"hex": "#9b808a", "from": "ovary-tube-living-bozsa2026", "box": [230, 240, 260, 262], "note": "large bowel, cool light"}
+ ]
+}

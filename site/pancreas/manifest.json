@@ -1,0 +1,2896 @@
+{
+ "id": "pancreas",
+ "category": "The body",
+ "model": "model.glb",
+ "environment": "../env/studio_small_08_1k.hdr",
+ "environmentIntensity": 0.7,
+ "autoRotate": false,
+ "scale": "Life size",
+ "liftLabel": "Take apart",
+ "keyLight": {
+  "azimuth": -34,
+  "elevation": 38,
+  "intensity": 2.2,
+  "color": "#fff3e6",
+  "follow": true
+ },
+ "order": 13.75,
+ "title": "The human pancreas",
+ "kicker": "In place",
+ "blurb": "The gland behind the stomach, with its ducts and vessels, down to its cells.",
+ "context": 0.08,
+ "camera": {
+  "azimuth": -8,
+  "elevation": 16,
+  "fov": 24
+ },
+ "apartView": {
+  "azimuth": -8,
+  "elevation": 12
+ },
+ "tissue": {
+  "gland skin": {
+   "mottle": 0,
+   "over": 2,
+   "relief": 0.16,
+   "fine": 0.5
+  },
+  "bowel wall": {
+   "mottle": 0,
+   "over": 2,
+   "relief": 0.1,
+   "fine": 0.4
+  },
+  "bowel lining": {
+   "mottle": 0,
+   "over": 2,
+   "relief": 0.07,
+   "fine": 0.3,
+   "shine": 0.45
+  },
+  "artery red": {
+   "mottle": 0.1,
+   "over": 5,
+   "relief": 0.1,
+   "fine": 1.1
+  },
+  "portal violet": {
+   "mottle": 0.1,
+   "over": 5,
+   "relief": 0.1,
+   "fine": 1.1
+  },
+  "bile green": {
+   "mottle": 0.1,
+   "over": 5,
+   "relief": 0.1,
+   "fine": 1.1
+  },
+  "duct pale": {
+   "mottle": 0.08,
+   "over": 2,
+   "relief": 0.08,
+   "fine": 0.5
+  },
+  "artery cut": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "artery hollow": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "vein cut": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "vein hollow": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "bile cut": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "bile hollow": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "papilla rim": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "channel": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "duct cut": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "duct hollow": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "duct lining": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "bile lining": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "nucleus": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "grain": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "capillary": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "capillary cut": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "capillary hollow": {
+   "mottle": 0.05,
+   "over": 2,
+   "relief": 0.03,
+   "fine": 0.6
+  },
+  "cell skin": {
+   "mottle": 0,
+   "over": 2,
+   "relief": 0.06,
+   "fine": 0.5
+  },
+  "papilla": {
+   "mottle": 0.12,
+   "over": 0.8,
+   "relief": 0.12,
+   "fine": 0.25
+  },
+  "papilla cut": {
+   "mottle": 0.1,
+   "over": 0.8,
+   "relief": 0.08,
+   "fine": 0.25
+  }
+ },
+ "notes": [
+  "The outline and the place of the gland, and the courses of the duodenum, the ducts and the large vessels, are those of BodyParts3D, the man whom the whole body map shows. His gland is nearly smooth there, his bowel a solid body and his ducts and veins too thin. The lobules, the wall, the folds, the papillae, the small branches and the true widths are built for this page from published measurements, drawings and photographs.",
+  "This gland is a little smaller than most. Its duct measures 14.5 cm (5.7 in), against 16.5 cm (6.5 in) on average (PA16).",
+  "Drawn by rule, not taken from one person: the lobules, the fat, the fine red vessels, the folds of the duodenum, the side branches of the ducts, the loops of the splenic artery and all small branches of the vessels. No two glands are alike.",
+  "The wall of the duodenum is 3 mm thick and its layers are colored by eye. That is our choice.",
+  "Red, violet and green are a code, the same as on the pages of the liver and the stomach: red for arteries, green for the bile duct, and violet for veins whose blood passes through the liver before it returns to the heart. In life these vessels are paler.",
+  "The color of the gland was measured in a photograph of a living person (N7), that of the papilla and the lining in views through an endoscope (N8). The outside of the duodenum borrows its color from the stomach. The cut faces are colored by eye. How the ducts lie follows an atlas of 1906 (N9), how the lobules look one of 1907 (N10).",
+  "Each part of the gland but the uncinate process comes in two pieces, so that the front lifts off just before the ducts. A real gland has no such seam.",
+  "The enlarged wedge and the enlarged islet are drawings, both about 700 times larger than life, so that they can be compared: the islet is about four times as wide as an acinus. Their colors are a code. They are out of sight until the last two steps of taking apart, and then stand below the place of the organ, one under the other.",
+  "In the islet 176 cells stand for about 1,560 (N11). Those that lie wholly inside are left out. The kinds are mixed, as in studies of human islets (PA53, PA55). The often printed picture of a core of beta cells inside a shell of the others is that of a mouse. Two rarer kinds, which make pancreatic polypeptide and ghrelin, are left out.",
+  "As the model comes apart, what has been shown makes room: the front of the duodenum clears away when the ducts come forward, and the front of the gland and the ducts when the vessels are freed. Slide back and they return.",
+  "Left out: the stomach, the spleen, the liver, the aorta, the vena cava, the peritoneum, the lymph nodes and the nerves. The vessels are cut short where they come from larger ones or lead elsewhere.",
+  "The descriptions were written from named sources, and a second reader compared most of them with those sources. Both are AI agents. No physician or teacher has looked at this page yet."
+ ],
+ "sources": [
+  {
+   "id": "N1",
+   "title": "Comparative sonographic evaluation of the anteroposterior dimensions of the pancreas in diabetics and nondiabetics (Nigerian Journal of Clinical Practice, 2016), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26856277/",
+   "licence": "No open licence found; used for sizes only, no text or picture copied",
+   "credit": "J. O. Agabi and others: thickness of head, body and tail by ultrasound",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "N2",
+   "title": "Determination of Diameter and Angulation of the Normal Common Bile Duct using Multidetector Computed Tomography (Gut and Liver, 2009), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20431765/",
+   "licence": "No open licence; © 2009 The Korean Society of Gastroenterology and others; used for sizes only, no text or picture copied",
+   "credit": "J. S. Park and others: width of the bile duct, 398 people",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "N3",
+   "title": "Gross morphology of major and minor duodenal papilla: a cadaveric study (National Journal of Clinical Anatomy, 2013)",
+   "url": "https://doi.org/10.1055/s-0039-3401708",
+   "licence": "CC BY-NC-ND 4.0; used for sizes only, no text or picture copied",
+   "credit": "Sulochana and others: size, place and distance of both papillae",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "N4",
+   "title": "Normal main portal vein diameter measured on CT is larger than the widely referenced upper limit of 13 mm (Abdominal Radiology, 2016), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27251734/",
+   "licence": "No open licence found; used for sizes only, no text or picture copied",
+   "credit": "E. R. Stamm and others: width of the portal vein",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "N5",
+   "title": "Quantitative analysis of human adult pancreatic histology reveals separate fatty and fibrotic phenotypes in type 2 diabetes (Diabetologia, 2025), Fig. 1",
+   "url": "https://doi.org/10.1007/s00125-025-06547-8",
+   "licence": "CC BY 4.0; used for colors and forms only, no picture copied",
+   "credit": "N. J. Dyson and others: fat and cut face of a donor pancreas, width of the acini",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "N6",
+   "title": "Development and validation of a quantitative electron microscopy score to assess acute cellular stress in the human exocrine pancreas (Journal of Pathology: Clinical Research, 2021), Fig. 1 B4",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7869933/",
+   "licence": "CC BY 4.0 (as the article states); used for sizes only, no text or picture copied",
+   "credit": "N. Kattner and others: width of the grains, read off the scale bar",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "N7",
+   "title": "Multifocal Insulinoma in Pancreas and Effect of Intraoperative Ultrasonography (Case Reports in Surgery, 2015), Fig. 4",
+   "url": "https://doi.org/10.1155/2015/375124",
+   "licence": "CC BY 3.0; used for colors and forms only, no picture copied",
+   "credit": "E. Borazan and others: surface of the pancreas of a living person",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "N8",
+   "title": "Impact of Duodenal Papilla Morphology on the Success of Transpancreatic Precut Sphincterotomy (Journal of Clinical Medicine, 2024), Fig. 1",
+   "url": "https://doi.org/10.3390/jcm13226940",
+   "licence": "CC BY 4.0; used for colors and forms only, no picture copied",
+   "credit": "Y. P. Chen and others: papilla and lining of the duodenum of living people",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "N9",
+   "title": "Atlas and Text-book of Human Anatomy, volume 2 (1906), Fig. 392",
+   "url": "https://archive.org/details/atlasandtextboo01thomgoog",
+   "licence": "Public domain in the United States; used for colors and forms only, no picture copied",
+   "credit": "J. Sobotta, edited by J. P. McMurrich: ducts laid bare, duodenum opened",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "N10",
+   "title": "Human Anatomy, Including Structure and Development and Practical Considerations (1907), Fig. 1461 and page 1735",
+   "url": "https://archive.org/details/humananatomyincl00pierrich",
+   "licence": "Public domain in the United States; used for colors and forms only, no picture copied",
+   "credit": "G. A. Piersol (ed.) (Philadelphia: J. B. Lippincott, 1907): gland in place, lobules, acinar cells",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "N11",
+   "title": "Quantitative analysis of cell composition and purity of human pancreatic islet preparations (Laboratory Investigation, 2010)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2966538/",
+   "licence": "No open licence; author manuscript in PubMed Central; used for sizes only, no text or picture copied",
+   "credit": "A. Pisania and others: number of cells in an islet",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "N12",
+   "title": "The Celiac Trunk and Its Anatomical Variations: A Cadaveric Study (Journal of Clinical Medicine Research, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5827917/",
+   "licence": "CC BY-NC 4.0 (as the article states); used for sizes only, no text or picture copied",
+   "credit": "D. F. Pinal-Garcia and others: width of the celiac trunk",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA1",
+   "title": "Pancreatic ultrasound: an update of measurements, reference values, and variations of the pancreas (Ultrasound International Open, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11475099/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Jennifer Meier, Claudia Lucius, Kathleen Möller, Christian Jenssen, Constantinos Zervides, Anna Maria Gschmack, Yi Dong, David Srivastava, Christoph F. Dietrich",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA2",
+   "title": "Gray's Anatomy, 1918 edition, page 1201: the pancreas and its relations",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1201/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA3",
+   "title": "Structural similarities and differences between the human and the mouse pancreas (Islets, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4589993/",
+   "licence": "Creative Commons Attribution-NonCommercial 3.0 (CC BY-NC 3.0); used for facts only, no text copied",
+   "credit": "Jurij Dolenšek, Marjan Slak Rupnik, Andraž Stožer",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA4",
+   "title": "Anatomy, Abdomen and Pelvis, Pancreas (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532912/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Saurabh S. Talathi, Adekunle E. Omole, Michael Young; StatPearls Publishing LLC, 2025",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA5",
+   "title": "Gray's Anatomy, 1918 edition, pages 1198 and 1199: the bile duct and the pancreas",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1198/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA6",
+   "title": "Anatomy, Abdomen and Pelvis: Arteries (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK525959/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Kirsten Lung, Forshing Lui; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA7",
+   "title": "Staining protocols for human pancreatic islets (Journal of Visualized Experiments, 2012)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22665223/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Campbell-Thompson ML, Heiple T, Montgomery E, Zhang L, Schneider L",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA8",
+   "title": "Physiology, Pancreas (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459261/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Suzan A. Kamel-ElSayed, Sandeep Mukherjee; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA9",
+   "title": "Gray's Anatomy, 1918 edition, page 682: the superior mesenteric vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/682/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA10",
+   "title": "Embryology, Pancreas (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545243/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "John D. Ehrhardt, Ferdinand Gomez; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA11",
+   "title": "Simple preoperative imaging measurements predict postoperative pancreatic fistula after pancreatoduodenectomy (Annals of Surgical Oncology, 2024)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37968411/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Sok C, Sandhu S, Shah H, Ajay PS, Russell MC, Cardona K, Maegawa F, Maithel SK, Sarmiento J, Goyal S, Kooby DA, Shah MM",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA12",
+   "title": "Anatomo-radiological patterns of pancreatic vascularization, with surgical implications (Clinical Anatomy, 2017)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28395109/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Macchi V, Picardi EEE, Porzionato A, Morra A, Bardini R, Loukas M, Tubbs RS, De Caro R",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA13",
+   "title": "Gray's Anatomy, 1918 edition, page 681: the portal and splenic veins",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/681/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA14",
+   "title": "Gray's Anatomy, 1918 edition, page 607: the superior mesenteric artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/607/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA15",
+   "title": "Regional differences in islet distribution in the human pancreas (PLoS One, 2013)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23826303/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; only the abstract was read",
+   "credit": "Wang X, Misawa R, Zielinski MC, Cowen P, Jo J, Periwal V, Ricordi C, and others",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA16",
+   "title": "Exploring the variations of the pancreatic ductal system: a systematic review and meta-analysis (Anatomy & Cell Biology, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10968189/",
+   "licence": "Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0); used for facts only, no text copied",
+   "credit": "Asghar A, Narayan RK, Pushpa NB, Patra A, Ravi KS, Tubbs RS",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA17",
+   "title": "Physiology and pathophysiology of bicarbonate secretion by pancreatic duct epithelium (Nagoya Journal of Medical Science, 2012)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22515107/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Ishiguro H, Yamamoto A, Nakakuki M, Yi L, Ishiguro M, Yamaguchi M, Kondo S, Mochimaru Y",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA18",
+   "title": "Gray's Anatomy, 1918 edition, page 1202: the pancreatic duct",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1202/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA19",
+   "title": "Clinical significance of the accessory pancreatic duct (Hepato-Gastroenterology, 2003)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14696497/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Kamisawa T, Egawa N, Nakajima H, Sakaki N, Tsuruta K, Okamoto A",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA20",
+   "title": "Anatomy, Abdomen and Pelvis: Biliary Ducts (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459246/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Melanie Hundt, Cheng Ying Wu, Michael Young; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA21",
+   "title": "Gray's Anatomy, 1918 edition, pages 1169 and 1170: the duodenum",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1169/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA22",
+   "title": "Acute Pancreatitis (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482468/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Cecily F. Wang, Amina Tariq, Subhash Chandra; StatPearls Publishing LLC, 2025",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA23",
+   "title": "Gray's Anatomy, 1918 edition, page 1173: the circular folds",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1173/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA24",
+   "title": "Anatomy, Abdomen and Pelvis: Duodenum (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482390/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Shekhar Gogna, Arshia Khorasani-Zadeh; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA25",
+   "title": "Physiology, Secretin (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537116/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Nicholas DiGregorio, Sandeep Sharma; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA26",
+   "title": "Expression of enteropeptidase in differentiated enterocytes, goblet cells, and the tumor cells in human duodenum (American Journal of Physiology, 2003)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12907431/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Imamura T, Kitamoto Y",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA27",
+   "title": "Activation of human pancreatic proteolytic enzymes: the role of enteropeptidase and trypsin (JPGN Reports, 2021)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37206452/",
+   "licence": "CC BY-NC-ND 4.0 (as the article states); only the abstract was read",
+   "credit": "Freiburghaus AU, Roduner J, Hadorn HB",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA28",
+   "title": "MedlinePlus Genetics: PRSS1 gene",
+   "url": "https://medlineplus.gov/genetics/gene/prss1/",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" Summaries on Genetics pages are listed as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA29",
+   "title": "Pancreaticobiliary ductal union in biliary diseases (Gastroenterology, 1989)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2914651/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Misra SP, Gulati P, Thorat VK, Vij JC, Anand BS",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA30",
+   "title": "Anatomy, Abdomen and Pelvis, Sphincter of Oddi (Hepatopancreatic Sphincter) (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551515/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Abdelwahab Ahmed, Toby Zuchelli; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA31",
+   "title": "Patency of accessory pancreatic duct and its relation with duodenal inter papillary distance (Indian Journal of Gastroenterology, 2012)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22180006/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Rani A, Latha S",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA32",
+   "title": "Topographic and structural characteristics of the minor duodenal papilla (Acta Chirurgica Iugoslavica, 2001; article not in English)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11889998/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Alempijević T, Stimec B, Micev M, Milićević M, Kovacević N, Bulajić M",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA33",
+   "title": "Gray's Anatomy, 1918 edition, page 605: the splenic artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/605/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA34",
+   "title": "Splenic Artery Aneurysm (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK430849/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Mohammed M. Kassem, Lorena Gonzalez; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA35",
+   "title": "Gray's Anatomy, 1918 edition, page 606: the pancreatic branches of the splenic artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/606/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA36",
+   "title": "Anatomy of peripancreatic arteries and pancreaticoduodenal arterial arcades in the human pancreas: a cadaveric study (Surgical and Radiologic Anatomy, 2021)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33392701/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Kumar KH, Garg S, Yadav TD, Sahni D, Singh H, Singh R",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA37",
+   "title": "Pancreaticoduodenal arterial arcades: their dominance and variations (Clinical Anatomy, 2018)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29446119/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Szuák A, Németh K, Korom C, Gáti E, Karlinger K, Harsányi L, Nemeskéri Á",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA38",
+   "title": "Anatomy, Abdomen and Pelvis: Superior Mesenteric Artery (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519560/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Marjorie V. Launico; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA39",
+   "title": "Diameters of abdominal veins and arteries during nitrate therapy (Zeitschrift für Kardiologie, 1983)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6421015/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Strohm WD, Rahn R, Cordes HJ, Kurtz W, Kober G",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA40",
+   "title": "MDCT evaluation of dorsal pancreatic artery and intrapancreatic arcade anatomy (Surgical and Radiologic Anatomy, 2023)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37638995/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Sharma S, Sureka B, Varshney V, Soni S, Yadav T, Garg PK, Khera PS",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA41",
+   "title": "Dual-energy CT with virtual monoenergetic images to improve the visualization of pancreatic supplying arteries: the normal anatomy and variations (Insights into Imaging, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8816990/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Liang HW, Zhou Y, Zhang ZW, Yan GW, Du SL, Zhang XH, Li XY, Lv FJ, Zheng Q, Li YM",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA42",
+   "title": "Clinical anatomy of the caudal pancreatic arteries and their relevance in the surgery of the splenic trauma (Italian Journal of Anatomy and Embryology, 2014)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25665283/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Macchi V, Porzionato A, Picardi EE, Stecco C, Morra A, Bardini R, De Caro R",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA43",
+   "title": "Anatomy, Abdomen and Pelvis: Superior Mesenteric Vein (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545162/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Navdeep S. Samra; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA44",
+   "title": "Gray's Anatomy, 1918 edition, page 1204: the fine structure of the pancreas",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1204/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA45",
+   "title": "SEER Training Modules: Accessory Organs",
+   "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/accessory.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA46",
+   "title": "Decreased pancreatic acinar cell number in type 1 diabetes (Diabetologia, 2020)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32388592/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Wright JJ, Saunders DC, Dai C, Poffenberger G, Cairns B, Serreze DV, Harlan DM, Bottino R, Brissova M, Powers AC",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA47",
+   "title": "Exocrine Pancreatic Insufficiency (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK555926/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Chenlu Tian, Alhassan O. Ghodeif, Shafia Arshad, Erin Gillespie; StatPearls Publishing LLC, 2025",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA48",
+   "title": "The role of protein synthesis and digestive enzymes in acinar cell injury (Nature Reviews Gastroenterology & Hepatology, 2013)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23507798/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Logsdon CD, Ji B",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA49",
+   "title": "The regulation of exocytosis in the pancreatic acinar cell (Cellular Signalling, 2002)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11812646/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Wäsle B, Edwardson JM",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA50",
+   "title": "Infantile exocrine pancreatic insufficiency due to a homozygous SPINK1 pathogenic variant in two siblings (JPGN Reports, 2026)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42110147/",
+   "licence": "CC BY-NC-ND 4.0 (as the article states); only the abstract was read",
+   "credit": "Chalon F, Lhomme A, Léonard M, Zambelli L, Alkan S, Fasquelle C, Lumaka A, Debray G, Bours V, Frère J, Bequet E",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA51",
+   "title": "MedlinePlus Genetics: Hereditary pancreatitis",
+   "url": "https://medlineplus.gov/genetics/condition/hereditary-pancreatitis/",
+   "licence": "\"Works produced by the federal government are not copyrighted under U.S. law.\" Summaries on Genetics pages are listed as public domain (medlineplus.gov/about/using/usingcontent)",
+   "credit": "MedlinePlus, National Library of Medicine",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA52",
+   "title": "The role of cysteine proteases in intracellular pancreatic serine protease activation (Advances in Experimental Medicine and Biology, 2000)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10849766/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Lerch MM, Halangk W, Krüger B",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA53",
+   "title": "The unique cytoarchitecture of human pancreatic islets has implications for islet cell function (PNAS, 2006)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16461897/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Cabrera O, Berman DM, Kenyon NS, Ricordi C, Berggren PO, Caicedo A",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA54",
+   "title": "Physiology, Glucagon (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537082/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Senthil K. Venugopal, Parvathy Sankar, Ishwarlal Jialal; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA55",
+   "title": "Unique arrangement of alpha- and beta-cells in human islets of Langerhans (Diabetes, 2010)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2857900/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 3.0 (CC BY-NC-ND 3.0); used for facts only, no text copied",
+   "credit": "Bosco D, Armanet M, Morel P, Niclauss N, Sgroi A, Muller YD, Giovannoni L, Parnaud G, Berney T",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA56",
+   "title": "Physiology, Somatostatin (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538327/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Timothy J. O'Toole, Sandeep Sharma; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA57",
+   "title": "Functional characterization of the human islet microvasculature using living pancreas slices (Frontiers in Endocrinology, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7843926/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for facts only, no text copied",
+   "credit": "Mateus Gonçalves L, Almaça J",
+   "accessed": "2026-12-28"
+  },
+  {
+   "id": "PA58",
+   "title": "A 3D map of the islet routes throughout the healthy human pancreas (Scientific Reports, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4586491/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Ionescu-Tirgoviste C, Gagniuc PA, Gubceac E, Mardare L, Popescu I, Dima S, Militaru M",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "checked": "2026-12-28",
+ "groups": [
+  {
+   "id": "pancreatic-islet",
+   "name": "Pancreatic islet",
+   "appears": "pancreatic-islet",
+   "view": {
+    "azimuth": 0,
+    "elevation": 10,
+    "on": [
+     "beta-cells",
+     "alpha-cells",
+     "delta-cells",
+     "islet-capillaries"
+    ],
+    "names": [
+     "beta-cells",
+     "alpha-cells",
+     "delta-cells",
+     "islet-capillaries"
+    ]
+   }
+  },
+  {
+   "id": "pancreatic-acini",
+   "name": "Pancreatic acini",
+   "appears": "pancreatic-acini",
+   "clears": "pancreatic-islet",
+   "view": {
+    "azimuth": 0,
+    "elevation": 10,
+    "on": [
+     "acini",
+     "acinar-cells",
+     "zymogen-granules",
+     "intercalated-duct"
+    ],
+    "names": [
+     "acini",
+     "acinar-cells",
+     "zymogen-granules",
+     "intercalated-duct"
+    ]
+   }
+  },
+  {
+   "id": "vessels",
+   "name": "Vessels",
+   "clears": "pancreatic-acini",
+   "view": {
+    "azimuth": -5,
+    "elevation": 10,
+    "on": [
+     "splenic-artery",
+     "gastroduodenal-artery",
+     "pancreaticoduodenal-arteries",
+     "superior-mesenteric-artery",
+     "dorsal-pancreatic-artery",
+     "great-pancreatic-artery",
+     "tail-artery",
+     "portal-vein",
+     "splenic-vein",
+     "superior-mesenteric-vein",
+     "pancreaticoduodenal-veins",
+     "head",
+     "uncinate-process",
+     "neck",
+     "body",
+     "tail",
+     "duodenum"
+    ],
+    "names": [
+     "portal-vein",
+     "splenic-vein",
+     "superior-mesenteric-vein",
+     "superior-mesenteric-artery",
+     "splenic-artery",
+     "gastroduodenal-artery",
+     "pancreaticoduodenal-arteries",
+     "pancreaticoduodenal-veins",
+     "dorsal-pancreatic-artery",
+     "great-pancreatic-artery"
+    ]
+   }
+  },
+  {
+   "id": "ducts",
+   "name": "Ducts",
+   "clears": "vessels",
+   "view": {
+    "azimuth": -5,
+    "elevation": 10,
+    "on": [
+     "pancreatic-duct",
+     "accessory-duct",
+     "bile-duct",
+     "major-papilla",
+     "major-papilla-front",
+     "minor-papilla"
+    ],
+    "names": [
+     "pancreatic-duct",
+     "accessory-duct",
+     "bile-duct",
+     "major-papilla",
+     "minor-papilla"
+    ]
+   }
+  },
+  {
+   "id": "pancreas",
+   "name": "Pancreas",
+   "clears": "vessels",
+   "view": {
+    "azimuth": -5,
+    "elevation": 12,
+    "on": [
+     "head",
+     "uncinate-process",
+     "neck",
+     "body",
+     "tail",
+     "head-front",
+     "neck-front",
+     "body-front",
+     "tail-front"
+    ],
+    "names": [
+     "pancreatic-duct",
+     "accessory-duct",
+     "bile-duct",
+     "head-front",
+     "body-front",
+     "tail-front",
+     "body",
+     "splenic-artery"
+    ]
+   }
+  },
+  {
+   "id": "duodenum",
+   "name": "Duodenum",
+   "clears": "ducts",
+   "view": {
+    "azimuth": -34,
+    "elevation": 10,
+    "on": [
+     "duodenum",
+     "duodenum-front",
+     "head",
+     "tail"
+    ],
+    "names": [
+     "duodenum-front",
+     "major-papilla",
+     "minor-papilla",
+     "head",
+     "neck"
+    ]
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "gland",
+   "name": "Gland"
+  },
+  {
+   "id": "ducts",
+   "name": "Ducts"
+  },
+  {
+   "id": "duodenum",
+   "name": "Duodenum",
+   "through": [
+    "duodenum-front"
+   ],
+   "view": {
+    "azimuth": -34,
+    "elevation": 10
+   }
+  },
+  {
+   "id": "vessels",
+   "name": "Vessels"
+  },
+  {
+   "id": "cells",
+   "name": "Cells"
+  }
+ ],
+ "parts": [
+  {
+   "id": "head-front",
+   "name": "Head of the pancreas",
+   "short": "Head",
+   "pieceOf": "head",
+   "group": "pancreas",
+   "status": "reconstruction",
+   "summary": "The widest part of the gland, set in the bend of the duodenum. Two separate glands met here before birth, in about the seventh week: a small one, now the lower head and uncinate process, and a larger one, now the rest.",
+   "facts": [
+    {
+     "label": "Height",
+     "value": "4.9 cm (1.9 in) on average, in 77 healthy adults",
+     "source": "PA1"
+    },
+    {
+     "label": "Front to back",
+     "value": "2.2 cm (0.9 in) on average, in 921 adults",
+     "source": "PA1"
+    },
+    {
+     "label": "Behind it",
+     "value": "The bile duct, the inferior vena cava, the renal veins and the aorta",
+     "source": "PA2"
+    },
+    {
+     "label": "Hormone cells",
+     "value": "At the back of the head about 70% of them make pancreatic polypeptide",
+     "source": "PA3"
+    },
+    {
+     "label": "Blood drains to",
+     "value": "Three of its four veins reach the superior mesenteric vein, one the portal vein",
+     "source": "PA3"
+    }
+   ],
+   "sources": [
+    "PA4",
+    "PA5"
+   ],
+   "note": "The lobules, the fine vessels in the grooves and the fat are drawn by rule, 2 to 8 mm (0.1 to 0.3 in) wide. Real lobules measure 1 to 10 mm (PA3). With the uncinate process the head is 5.7 cm (2.2 in) high here, a little more than the average on this sheet, and about 2 cm (0.8 in) from front to back.",
+   "label": true,
+   "systems": [
+    "gland"
+   ],
+   "explode": [
+    0.0,
+    -0.01,
+    0.092
+   ],
+   "turn": [
+    [
+     1,
+     0,
+     0
+    ],
+    180,
+    [
+     0.0,
+     -0.135,
+     1.055
+    ]
+   ]
+  },
+  {
+   "id": "body-front",
+   "name": "Body of the pancreas",
+   "short": "Body",
+   "pieceOf": "body",
+   "group": "pancreas",
+   "status": "reconstruction",
+   "summary": "Crosses in front of the abdominal aorta and the second lumbar vertebra, behind the stomach. It has three faces; the peritoneum covers the front and the lower one, while the back lies bare against the aorta and the left kidney.",
+   "facts": [
+    {
+     "label": "Front to back",
+     "value": "1.1 cm (0.4 in) on average, in 921 adults",
+     "source": "PA1"
+    },
+    {
+     "label": "Upper edge",
+     "value": "The splenic artery runs along it in a groove",
+     "source": "PA2"
+    },
+    {
+     "label": "Bump",
+     "value": "The omental tuber, where the body meets the neck",
+     "source": "PA2"
+    },
+    {
+     "label": "Below it",
+     "value": "The bend where the duodenum becomes the jejunum, and loops of the jejunum",
+     "source": "PA2"
+    },
+    {
+     "label": "Fed by",
+     "value": "Branches of the splenic artery, and the dorsal pancreatic artery",
+     "source": "PA3"
+    }
+   ],
+   "sources": [
+    "PA4",
+    "PA2"
+   ],
+   "note": "The lobules, the fine vessels in the grooves and the fat are drawn by rule, 2 to 8 mm (0.1 to 0.3 in) wide. Real lobules measure 1 to 10 mm (PA3). It is 16 mm (0.6 in) from front to back here, more than the average on this sheet.",
+   "label": true,
+   "systems": [
+    "gland"
+   ],
+   "explode": [
+    0.0,
+    -0.01,
+    0.092
+   ],
+   "turn": [
+    [
+     1,
+     0,
+     0
+    ],
+    180,
+    [
+     0.0,
+     -0.135,
+     1.055
+    ]
+   ]
+  },
+  {
+   "id": "tail-front",
+   "name": "Tail of the pancreas",
+   "short": "Tail",
+   "pieceOf": "tail",
+   "group": "pancreas",
+   "status": "reconstruction",
+   "summary": "The left end of the gland, which reaches the spleen. Islets, the clusters of cells that make hormones, are more than twice as dense here as in the head or the body.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "2.1 cm (0.8 in) on average, in 921 adults",
+     "source": "PA1"
+    },
+    {
+     "label": "Behind it",
+     "value": "The left kidney",
+     "source": "PA4"
+    },
+    {
+     "label": "Held in",
+     "value": "A fold of peritoneum that reaches the spleen",
+     "source": "PA2"
+    },
+    {
+     "label": "Grew from",
+     "value": "The larger of the two buds that became the pancreas, as did neck and body",
+     "source": "PA10"
+    }
+   ],
+   "sources": [
+    "PA3",
+    "PA15"
+   ],
+   "note": "The lobules, the fine vessels in the grooves and the fat are drawn by rule, 2 to 8 mm (0.1 to 0.3 in) wide. Real lobules measure 1 to 10 mm (PA3). The tail was thickened for this page to about 15 mm (0.6 in). Averages differ: 21 mm in the study on this sheet, 13 mm in another (N1). The spleen, which it reaches, is left out.",
+   "label": true,
+   "systems": [
+    "gland"
+   ],
+   "explode": [
+    0.0,
+    -0.01,
+    0.092
+   ],
+   "turn": [
+    [
+     1,
+     0,
+     0
+    ],
+    180,
+    [
+     0.0,
+     -0.135,
+     1.055
+    ]
+   ]
+  },
+  {
+   "id": "duodenum-front",
+   "name": "Duodenum",
+   "pieceOf": "duodenum",
+   "group": "duodenum",
+   "status": "reconstruction",
+   "summary": "The first part of the small intestine, curved like a C around the head of the pancreas and opened here. Its lining carries enteropeptidase, the enzyme that switches on trypsin from the pancreas; trypsin then switches on other enzymes.",
+   "facts": [
+    {
+     "label": "Four parts",
+     "value": "About 5 cm, 7 to 10 cm, 5 to 7.5 cm and 2.5 cm long",
+     "source": "PA21"
+    },
+    {
+     "label": "Folds",
+     "value": "The larger ones are about 8 mm high; most run half or two thirds of the way around",
+     "source": "PA23"
+    },
+    {
+     "label": "Largest folds",
+     "value": "In the descending part, below the place where bile and pancreatic juice enter",
+     "source": "PA23"
+    },
+    {
+     "label": "Blood supply",
+     "value": "Shared with the head of the pancreas",
+     "source": "PA24"
+    },
+    {
+     "label": "Against acid",
+     "value": "Acid makes it release secretin, which calls for bicarbonate from the pancreas",
+     "source": "PA25"
+    }
+   ],
+   "sources": [
+    "PA24",
+    "PA26",
+    "PA27",
+    "PA28"
+   ],
+   "note": "Both ends are cut off, so about 18 cm (7 in) are shown. The wall is 3 mm thick, which is our choice: BodyParts3D has none. The folds are drawn by rule and stand up to 5 mm high here, lower than on this sheet, because this duodenum is narrow, about 2.1 cm (0.8 in) across. The outside borrows its color from a living stomach.",
+   "label": true,
+   "systems": [
+    "duodenum"
+   ],
+   "explode": [
+    -0.097,
+    -0.02,
+    -0.086
+   ],
+   "explodeWide": [
+    -0.134,
+    -0.02,
+    0.0
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    180,
+    [
+     -0.018,
+     -0.135,
+     1.03
+    ]
+   ]
+  },
+  {
+   "id": "portal-vein",
+   "name": "Portal vein",
+   "also": [
+    "hepatic portal vein"
+   ],
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "Begins behind the neck, where the superior mesenteric and splenic veins meet, and takes their blood to the liver. The hormones of the pancreas travel this way too, so they pass through the liver before they reach the rest of the body.",
+   "facts": [
+    {
+     "label": "Begins at",
+     "value": "The level of the second lumbar vertebra",
+     "source": "PA13"
+    },
+    {
+     "label": "Width",
+     "value": "10.3 mm (0.4 in) on average, in 26 healthy people",
+     "source": "PA39"
+    },
+    {
+     "label": "Behind it",
+     "value": "The inferior vena cava",
+     "source": "PA13"
+    },
+    {
+     "label": "From the head",
+     "value": "One vein, the upper one at the back, opens straight into it",
+     "source": "PA3"
+    }
+   ],
+   "sources": [
+    "PA13",
+    "PA3"
+   ],
+   "note": "It is 11.5 mm (0.45 in) wide here and cut off below the liver. Ultrasound gave the average on this sheet. Scans with contrast dye gave 15.5 mm (N4).",
+   "label": true,
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": 90,
+    "elevation": 30
+   }
+  },
+  {
+   "id": "splenic-artery",
+   "name": "Splenic artery",
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "The largest branch of the celiac trunk, known for its winding course. It runs left along the upper edge of the pancreas to the spleen and gives off many small branches to the body and tail on the way.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The celiac trunk",
+     "source": "PA33"
+    },
+    {
+     "label": "Supplies",
+     "value": "The spleen, the body and tail of the pancreas and part of the stomach",
+     "source": "PA6"
+    },
+    {
+     "label": "Width",
+     "value": "Normally 4.3 to 4.9 mm",
+     "source": "PA34"
+    },
+    {
+     "label": "Course",
+     "value": "Above the gland in 67% of people scanned, winding through it in 33%",
+     "source": "PA12"
+    }
+   ],
+   "sources": [
+    "PA33",
+    "PA35"
+   ],
+   "note": "Its four loops are our choice: how much it winds differs greatly. Between them it touches the upper edge of the gland. The short trunk it springs from, the celiac trunk, is counted in here, 7.2 mm wide as in a study of bodies (N12), and so are two of its last branches. All are cut off.",
+   "label": true,
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "bile-duct",
+   "name": "Bile duct",
+   "also": [
+    "common bile duct"
+   ],
+   "group": "ducts",
+   "status": "reconstruction",
+   "summary": "The last stretch of the way that bile takes from the liver and gallbladder. It runs down behind the head of the pancreas, in a groove or sunk into the gland, and meets the pancreatic duct at the duodenum.",
+   "facts": [
+    {
+     "label": "Whole length",
+     "value": "6 to 8 cm (2.4 to 3.1 in), from the cystic duct to the duodenum",
+     "source": "PA20"
+    },
+    {
+     "label": "On the way",
+     "value": "It passes behind the first part of the duodenum, in front of the portal vein",
+     "source": "PA5"
+    },
+    {
+     "label": "Last step",
+     "value": "Pierces the wall of the duodenum at a slant, together with the pancreatic duct",
+     "source": "PA21"
+    },
+    {
+     "label": "If a stone sticks",
+     "value": "At the shared end it can send bile up the pancreatic duct and inflame the gland",
+     "source": "PA22"
+    }
+   ],
+   "sources": [
+    "PA20",
+    "PA4"
+   ],
+   "note": "About 10 cm (3.9 in) of the way from the liver is shown, cut off above, so the piece counts in some of the duct before the bile duct proper. It is 6 mm (0.24 in) wide here. A scan study of 398 people found 6.7 mm on average (N2). Green is a code, the same as on the liver page.",
+   "label": true,
+   "systems": [
+    "ducts"
+   ],
+   "explode": [
+    0.0,
+    -0.04,
+    -0.29
+   ],
+   "explodeWide": [
+    0.0,
+    -0.04,
+    -0.19
+   ],
+   "view": {
+    "azimuth": -120,
+    "elevation": 30
+   }
+  },
+  {
+   "id": "splenic-vein",
+   "name": "Splenic vein",
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "Runs behind the body and tail in a groove of the gland, just below the splenic artery but without its windings. Behind the neck it helps to form the portal vein.",
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The spleen, the body and tail of the pancreas and part of the stomach",
+     "source": "PA13"
+    },
+    {
+     "label": "Begins as",
+     "value": "Five or six branches that leave the spleen",
+     "source": "PA13"
+    },
+    {
+     "label": "Width",
+     "value": "6.6 mm (0.26 in) on average, in 26 healthy people",
+     "source": "PA39"
+    },
+    {
+     "label": "Also takes in",
+     "value": "The inferior mesenteric vein, from the last part of the large intestine",
+     "source": "PA13"
+    },
+    {
+     "label": "Ends",
+     "value": "At a right angle to the superior mesenteric vein",
+     "source": "PA13"
+    }
+   ],
+   "sources": [
+    "PA13"
+   ],
+   "note": "The inferior mesenteric vein, which opens into it, is counted in here and cut off below. Two of its first branches are drawn, not five or six.",
+   "label": true,
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": -120,
+    "elevation": 30
+   }
+  },
+  {
+   "id": "superior-mesenteric-vein",
+   "name": "Superior mesenteric vein",
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "Brings blood up from the intestines. It passes in front of the lower head, on the right of the superior mesenteric artery, and ends behind the neck, where it joins the splenic vein to form the portal vein.",
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The small intestine, cecum, ascending colon and transverse colon",
+     "source": "PA9"
+    },
+    {
+     "label": "Also takes in",
+     "value": "Veins from the head of the pancreas and from the stomach",
+     "source": "PA43"
+    },
+    {
+     "label": "Width",
+     "value": "8.2 mm (0.3 in) on average, in 26 healthy people",
+     "source": "PA39"
+    },
+    {
+     "label": "Variation",
+     "value": "Some people have two trunks that both run to the start of the portal vein",
+     "source": "PA43"
+    }
+   ],
+   "sources": [
+    "PA9",
+    "PA43"
+   ],
+   "note": "Cut off below. Its branches from the intestine, colon and stomach are left out.",
+   "label": true,
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "superior-mesenteric-artery",
+   "name": "Superior mesenteric artery",
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "Leaves the aorta behind the neck of the pancreas and passes down in front of the uncinate process, so it runs between two parts of the same gland. Farther down it feeds most of the intestine.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The front of the aorta, level with the first lumbar vertebra",
+     "source": "PA38"
+    },
+    {
+     "label": "Supplies here",
+     "value": "The lower head and uncinate process, by the inferior pancreaticoduodenal artery",
+     "source": "PA6"
+    },
+    {
+     "label": "Width",
+     "value": "7.8 mm (0.3 in) on average, in 28 healthy people",
+     "source": "PA39"
+    },
+    {
+     "label": "Crossed by",
+     "value": "The splenic vein, which passes in front of its start",
+     "source": "PA14"
+    },
+    {
+     "label": "Beside it",
+     "value": "The superior mesenteric vein, on its right",
+     "source": "PA14"
+    }
+   ],
+   "sources": [
+    "PA14",
+    "PA38"
+   ],
+   "note": "Cut off behind, where it leaves the aorta, and below, before its branches to the intestine.",
+   "label": true,
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": 120,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "pancreatic-duct",
+   "name": "Pancreatic duct",
+   "also": [
+    "main pancreatic duct"
+   ],
+   "find": [
+    "duct of Wirsung"
+   ],
+   "group": "ducts",
+   "status": "reconstruction",
+   "summary": "Runs from the tail to the duodenum and takes in smaller ducts all the way. It was pieced together from two: its last stretch belonged to the smaller of the two glands that became the pancreas, the rest to the larger.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "16.5 cm (6.5 in) on average, from many studies pooled",
+     "source": "PA16"
+    },
+    {
+     "label": "Width",
+     "value": "On average 3.4 mm in the head, 2.4 mm in the body and 1.6 mm in the tail",
+     "source": "PA16"
+    },
+    {
+     "label": "Juice",
+     "value": "2 to 3 L (2 to 3 qt) a day, by one review",
+     "source": "PA17"
+    },
+    {
+     "label": "Side branches",
+     "value": "After two or three forkings they reach the lobules",
+     "source": "PA3"
+    },
+    {
+     "label": "Opens at",
+     "value": "The major duodenal papilla in about 80% of people studied",
+     "source": "PA16"
+    }
+   ],
+   "sources": [
+    "PA18",
+    "PA4"
+   ],
+   "note": "It is 14.5 cm (5.7 in) long here, because this gland is shorter than most, and narrows from 3.4 to 1.6 mm. The side branches are drawn by rule, at 60 to 90 degrees to the duct. Real ones go on to every lobule.",
+   "label": true,
+   "systems": [
+    "ducts"
+   ],
+   "explode": [
+    0.0,
+    -0.04,
+    -0.29
+   ],
+   "explodeWide": [
+    0.0,
+    -0.04,
+    -0.19
+   ]
+  },
+  {
+   "id": "accessory-duct",
+   "name": "Accessory pancreatic duct",
+   "find": [
+    "duct of Santorini"
+   ],
+   "short": "Accessory duct",
+   "group": "ducts",
+   "status": "reconstruction",
+   "summary": "A thinner second duct from the neck through the head to the minor duodenal papilla. It is what remains of the end of the larger gland's own duct. In many adults its opening is closed and the pancreatic duct carries the juice.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "3.4 cm (1.3 in) on average",
+     "source": "PA16"
+    },
+    {
+     "label": "Width",
+     "value": "1.7 mm on average, half that of the pancreatic duct in the head",
+     "source": "PA16"
+    },
+    {
+     "label": "Open",
+     "value": "Let dye through to the duodenum in 43% of 291 people",
+     "source": "PA19"
+    },
+    {
+     "label": "If never joined",
+     "value": "In about 10% of people the two ducts stay apart and this one drains most of the gland",
+     "source": "PA10"
+    },
+    {
+     "label": "How often seen",
+     "value": "In 41% of 1,286 people or specimens, 15 studies pooled",
+     "source": "PA16"
+    }
+   ],
+   "sources": [
+    "PA16",
+    "PA10",
+    "PA3",
+    "PA19"
+   ],
+   "note": "Drawn open all the way to the minor papilla, 3.7 cm (1.5 in) long and 1.7 mm wide. In many people its end is closed.",
+   "label": true,
+   "systems": [
+    "ducts"
+   ],
+   "explode": [
+    0.0,
+    -0.04,
+    -0.29
+   ],
+   "explodeWide": [
+    0.0,
+    -0.04,
+    -0.19
+   ]
+  },
+  {
+   "id": "major-papilla",
+   "name": "Major duodenal papilla",
+   "find": [
+    "papilla of Vater",
+    "hepatopancreatic ampulla"
+   ],
+   "short": "Major papilla",
+   "group": "ducts",
+   "status": "reconstruction",
+   "summary": "A small bump on the inner side of the descending duodenum. Bile and pancreatic juice come out at its tip. Inside, the two ducts usually join in a short chamber, the hepatopancreatic ampulla, ringed by a muscle that controls the flow.",
+   "facts": [
+    {
+     "label": "Place",
+     "value": "7 to 10 cm (3 to 4 in) past the pylorus",
+     "source": "PA5"
+    },
+    {
+     "label": "Shared stretch",
+     "value": "4.7 mm long on average, found in 64 of 102 people with normal ducts",
+     "source": "PA29"
+    },
+    {
+     "label": "In the others",
+     "value": "The two ducts opened separately",
+     "source": "PA29"
+    },
+    {
+     "label": "The muscle",
+     "value": "The sphincter of Oddi; after a meal the hormone cholecystokinin relaxes it",
+     "source": "PA30"
+    },
+    {
+     "label": "Landmark",
+     "value": "A curved fold of the lining just above it",
+     "source": "PA24"
+    }
+   ],
+   "sources": [
+    "PA5",
+    "PA24",
+    "PA4",
+    "PA29"
+   ],
+   "note": "It is 7.5 mm (0.3 in) across and stands about 6 mm above the lining. In a study of bodies it measured 7.6 mm (N3). The shared end of the two ducts is 5 mm long. When the ducts come forward, the front half of the papilla opens, with the last 7 mm of both ducts, so that you can see it. The ring of muscle is left out.",
+   "label": true,
+   "systems": [
+    "ducts",
+    "duodenum"
+   ],
+   "explode": [
+    0.0,
+    -0.04,
+    -0.29
+   ],
+   "explodeWide": [
+    0.0,
+    -0.04,
+    -0.19
+   ]
+  },
+  {
+   "id": "minor-papilla",
+   "name": "Minor duodenal papilla",
+   "short": "Minor papilla",
+   "group": "ducts",
+   "status": "reconstruction",
+   "summary": "A smaller bump above the major papilla, where the accessory pancreatic duct opens. In many people the opening is closed. Each of the 36 examined in one study had a little pancreatic tissue inside it.",
+   "facts": [
+    {
+     "label": "Distance",
+     "value": "1.6 to 3 cm (0.6 to 1.2 in) from the major papilla, in 100 bodies",
+     "source": "PA31"
+    },
+    {
+     "label": "Open",
+     "value": "In 46 of those 100 bodies",
+     "source": "PA31"
+    },
+    {
+     "label": "Muscle",
+     "value": "No distinct ring of muscle was found around the opening",
+     "source": "PA32"
+    },
+    {
+     "label": "When it matters",
+     "value": "In about 10% of people the ducts never joined, and most of the juice leaves here",
+     "source": "PA10"
+    }
+   ],
+   "sources": [
+    "PA24",
+    "PA16",
+    "PA31",
+    "PA32"
+   ],
+   "note": "It lies 2 cm (0.8 in) from the major papilla here, higher and further to the front. In a study of bodies the distance was 2 cm on average and the papilla 4 mm across (N3).",
+   "label": true,
+   "systems": [
+    "ducts",
+    "duodenum"
+   ],
+   "explode": [
+    0.0,
+    -0.04,
+    -0.29
+   ],
+   "explodeWide": [
+    0.0,
+    -0.04,
+    -0.19
+   ]
+  },
+  {
+   "id": "gastroduodenal-artery",
+   "name": "Gastroduodenal artery",
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "Runs down behind the duodenum and lies in a groove at the border between head and neck. It supplies three organs at once: the pancreas, the duodenum and the stomach.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The common hepatic artery",
+     "source": "PA6"
+    },
+    {
+     "label": "Supplies",
+     "value": "Head of the pancreas and greater curvature of the stomach, through its branches",
+     "source": "PA6"
+    },
+    {
+     "label": "Branches",
+     "value": "The right gastro-omental and superior pancreaticoduodenal arteries",
+     "source": "PA6"
+    },
+    {
+     "label": "How constant",
+     "value": "Present in all 15 bodies of one study",
+     "source": "PA36"
+    },
+    {
+     "label": "Ulcers",
+     "value": "One in the back wall of the duodenum can injure it, which can threaten life",
+     "source": "PA24"
+    }
+   ],
+   "sources": [
+    "PA6",
+    "PA2",
+    "PA24"
+   ],
+   "note": "The hepatic artery it springs from is counted in here and cut off on its way to the liver. Its branch to the stomach is left out. The first part of the duodenum, which covers it from in front, is cut off just beside it here.",
+   "label": true,
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "pancreaticoduodenal-arteries",
+   "name": "Pancreaticoduodenal arteries",
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "Arches around the head, one in front and one behind, that also feed the duodenum. Blood enters them from two sides: from above by the gastroduodenal artery and from below by the superior mesenteric artery.",
+   "facts": [
+    {
+     "label": "Supplies",
+     "value": "The head of the pancreas and the duodenum",
+     "source": "PA24"
+    },
+    {
+     "label": "How many",
+     "value": "Two arches in 58% of 50 specimens, three in 30%",
+     "source": "PA37"
+    },
+    {
+     "label": "Width",
+     "value": "On average 1.5 mm in front and 1.4 mm behind",
+     "source": "PA37"
+    },
+    {
+     "label": "Variation",
+     "value": "The arch behind the head was missing in 20% of 15 bodies",
+     "source": "PA36"
+    }
+   ],
+   "sources": [
+    "PA3",
+    "PA24"
+   ],
+   "note": "Two arches, the common pattern. They are about 1.6 mm wide in front and 1.4 mm behind. The small branches to the head and the duodenum are drawn by rule.",
+   "label": true,
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "pancreaticoduodenal-veins",
+   "name": "Pancreaticoduodenal veins",
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "Drain the head of the pancreas through two arches, one in front and one behind, much like the arteries. Three of the four veins open into the superior mesenteric vein, the fourth straight into the portal vein.",
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The head of the pancreas",
+     "source": "PA3"
+    },
+    {
+     "label": "Front arch",
+     "value": "Both its veins open into the superior mesenteric vein",
+     "source": "PA3"
+    },
+    {
+     "label": "Arch behind",
+     "value": "Lower vein: superior mesenteric vein. Upper vein: portal vein",
+     "source": "PA3"
+    },
+    {
+     "label": "Pattern",
+     "value": "Less regular than that of the arteries, with many cross links",
+     "source": "PA3"
+    }
+   ],
+   "sources": [
+    "PA3"
+   ],
+   "note": "Two arches that follow those of the arteries. Their course and width, just under 2 mm, are approximate. The small branches are drawn by rule.",
+   "label": true,
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "head",
+   "name": "Head of the pancreas",
+   "short": "Head",
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "The widest part of the gland, set in the bend of the duodenum. Two separate glands met here before birth, in about the seventh week: a small one, now the lower head and uncinate process, and a larger one, now the rest.",
+   "facts": [
+    {
+     "label": "Height",
+     "value": "4.9 cm (1.9 in) on average, in 77 healthy adults",
+     "source": "PA1"
+    },
+    {
+     "label": "Front to back",
+     "value": "2.2 cm (0.9 in) on average, in 921 adults",
+     "source": "PA1"
+    },
+    {
+     "label": "Behind it",
+     "value": "The bile duct, the inferior vena cava, the renal veins and the aorta",
+     "source": "PA2"
+    },
+    {
+     "label": "Hormone cells",
+     "value": "At the back of the head about 70% of them make pancreatic polypeptide",
+     "source": "PA3"
+    },
+    {
+     "label": "Blood drains to",
+     "value": "Three of its four veins reach the superior mesenteric vein, one the portal vein",
+     "source": "PA3"
+    }
+   ],
+   "sources": [
+    "PA4",
+    "PA5"
+   ],
+   "note": "The lobules, the fine vessels in the grooves and the fat are drawn by rule, 2 to 8 mm (0.1 to 0.3 in) wide. Real lobules measure 1 to 10 mm (PA3). With the uncinate process the head is 5.7 cm (2.2 in) high here, a little more than the average on this sheet, and about 2 cm (0.8 in) from front to back.",
+   "label": true,
+   "systems": [
+    "gland"
+   ],
+   "explode": [
+    -0.006,
+    0.0,
+    -0.107
+   ],
+   "explodeWide": [
+    -0.077,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": 150,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "neck",
+   "name": "Neck of the pancreas",
+   "short": "Neck",
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "The narrow stretch between head and body. The portal vein begins behind it, where the splenic vein meets the superior mesenteric vein. The superior mesenteric artery leaves the aorta here too.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 2.5 cm (1 in)",
+     "source": "PA2"
+    },
+    {
+     "label": "Thickness",
+     "value": "1.3 cm (0.5 in), the median in 204 patients scanned before surgery",
+     "source": "PA11"
+    },
+    {
+     "label": "In front of it",
+     "value": "The pylorus, the outlet of the stomach, rests on it",
+     "source": "PA2"
+    },
+    {
+     "label": "Its own vessels",
+     "value": "Few: a sparsely supplied zone in casts of all ten bodies studied",
+     "source": "PA12"
+    },
+    {
+     "label": "Right border",
+     "value": "A groove in which the gastroduodenal artery lies",
+     "source": "PA2"
+    }
+   ],
+   "sources": [
+    "PA5",
+    "PA13",
+    "PA14"
+   ],
+   "note": "The lobules, the fine vessels in the grooves and the fat are drawn by rule, 2 to 8 mm (0.1 to 0.3 in) wide. Real lobules measure 1 to 10 mm (PA3). The neck was thinned from behind for this page, to 11 to 14 mm (0.4 to 0.6 in), so that the portal vein lies in a groove. Where head, neck and body part is a convention: nothing in the gland marks it.",
+   "label": true,
+   "systems": [
+    "gland"
+   ],
+   "explode": [
+    0.065,
+    0.0,
+    -0.075
+   ],
+   "explodeWide": [
+    0.036,
+    0.0,
+    -0.046
+   ]
+  },
+  {
+   "id": "body",
+   "name": "Body of the pancreas",
+   "short": "Body",
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "Crosses in front of the abdominal aorta and the second lumbar vertebra, behind the stomach. It has three faces; the peritoneum covers the front and the lower one, while the back lies bare against the aorta and the left kidney.",
+   "facts": [
+    {
+     "label": "Front to back",
+     "value": "1.1 cm (0.4 in) on average, in 921 adults",
+     "source": "PA1"
+    },
+    {
+     "label": "Upper edge",
+     "value": "The splenic artery runs along it in a groove",
+     "source": "PA2"
+    },
+    {
+     "label": "Bump",
+     "value": "The omental tuber, where the body meets the neck",
+     "source": "PA2"
+    },
+    {
+     "label": "Below it",
+     "value": "The bend where the duodenum becomes the jejunum, and loops of the jejunum",
+     "source": "PA2"
+    },
+    {
+     "label": "Fed by",
+     "value": "Branches of the splenic artery, and the dorsal pancreatic artery",
+     "source": "PA3"
+    }
+   ],
+   "sources": [
+    "PA4",
+    "PA2"
+   ],
+   "note": "The lobules, the fine vessels in the grooves and the fat are drawn by rule, 2 to 8 mm (0.1 to 0.3 in) wide. Real lobules measure 1 to 10 mm (PA3). It is 16 mm (0.6 in) from front to back here, more than the average on this sheet.",
+   "label": true,
+   "systems": [
+    "gland"
+   ],
+   "explode": [
+    0.03,
+    0.0,
+    -0.13
+   ],
+   "explodeWide": [
+    0.041,
+    0.0,
+    -0.05
+   ],
+   "view": {
+    "azimuth": 30,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "tail",
+   "name": "Tail of the pancreas",
+   "short": "Tail",
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "The left end of the gland, which reaches the spleen. Islets, the clusters of cells that make hormones, are more than twice as dense here as in the head or the body.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "2.1 cm (0.8 in) on average, in 921 adults",
+     "source": "PA1"
+    },
+    {
+     "label": "Behind it",
+     "value": "The left kidney",
+     "source": "PA4"
+    },
+    {
+     "label": "Held in",
+     "value": "A fold of peritoneum that reaches the spleen",
+     "source": "PA2"
+    },
+    {
+     "label": "Grew from",
+     "value": "The larger of the two buds that became the pancreas, as did neck and body",
+     "source": "PA10"
+    }
+   ],
+   "sources": [
+    "PA3",
+    "PA15"
+   ],
+   "note": "The lobules, the fine vessels in the grooves and the fat are drawn by rule, 2 to 8 mm (0.1 to 0.3 in) wide. Real lobules measure 1 to 10 mm (PA3). The tail was thickened for this page to about 15 mm (0.6 in). Averages differ: 21 mm in the study on this sheet, 13 mm in another (N1). The spleen, which it reaches, is left out.",
+   "label": true,
+   "systems": [
+    "gland"
+   ],
+   "explode": [
+    0.038,
+    0.0,
+    -0.13
+   ],
+   "explodeWide": [
+    0.047,
+    0.0,
+    -0.05
+   ]
+  },
+  {
+   "id": "uncinate-process",
+   "name": "Uncinate process",
+   "find": [
+    "hook of the pancreas"
+   ],
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "A hook of the head that reaches left behind the superior mesenteric artery and vein. It comes from the smaller of the two glands that became the pancreas, which swung around the duodenum before birth to join the larger one.",
+   "facts": [
+    {
+     "label": "In front of it",
+     "value": "The superior mesenteric artery, with the vein on its right side",
+     "source": "PA2"
+    },
+    {
+     "label": "Fed by",
+     "value": "The inferior pancreaticoduodenal artery, from the superior mesenteric artery",
+     "source": "PA6"
+    },
+    {
+     "label": "Hormone cells",
+     "value": "Its islets consist mainly of cells that make pancreatic polypeptide",
+     "source": "PA7"
+    },
+    {
+     "label": "That hormone",
+     "value": "Eating changes how much is released; what it does for the body is still unclear",
+     "source": "PA8"
+    }
+   ],
+   "sources": [
+    "PA2",
+    "PA9",
+    "PA4",
+    "PA10"
+   ],
+   "note": "The lobules, the fine vessels in the grooves and the fat are drawn by rule, 2 to 8 mm (0.1 to 0.3 in) wide. Real lobules measure 1 to 10 mm (PA3). It reaches behind the superior mesenteric vein and artery here. How far it reaches to the left differs from person to person.",
+   "label": true,
+   "systems": [
+    "gland"
+   ],
+   "explode": [
+    -0.006,
+    0.0,
+    -0.107
+   ],
+   "explodeWide": [
+    -0.077,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": 120,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "duodenum",
+   "name": "Duodenum",
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "The first part of the small intestine, curved like a C around the head of the pancreas and opened here. Its lining carries enteropeptidase, the enzyme that switches on trypsin from the pancreas; trypsin then switches on other enzymes.",
+   "facts": [
+    {
+     "label": "Four parts",
+     "value": "About 5 cm, 7 to 10 cm, 5 to 7.5 cm and 2.5 cm long",
+     "source": "PA21"
+    },
+    {
+     "label": "Folds",
+     "value": "The larger ones are about 8 mm high; most run half or two thirds of the way around",
+     "source": "PA23"
+    },
+    {
+     "label": "Largest folds",
+     "value": "In the descending part, below the place where bile and pancreatic juice enter",
+     "source": "PA23"
+    },
+    {
+     "label": "Blood supply",
+     "value": "Shared with the head of the pancreas",
+     "source": "PA24"
+    },
+    {
+     "label": "Against acid",
+     "value": "Acid makes it release secretin, which calls for bicarbonate from the pancreas",
+     "source": "PA25"
+    }
+   ],
+   "sources": [
+    "PA24",
+    "PA26",
+    "PA27",
+    "PA28"
+   ],
+   "note": "Both ends are cut off, so about 18 cm (7 in) are shown. The wall is 3 mm thick, which is our choice: BodyParts3D has none. The folds are drawn by rule and stand up to 5 mm high here, lower than on this sheet, because this duodenum is narrow, about 2.1 cm (0.8 in) across. The outside borrows its color from a living stomach.",
+   "label": true,
+   "systems": [
+    "duodenum"
+   ],
+   "explode": [
+    -0.006,
+    0.0,
+    -0.107
+   ],
+   "explodeWide": [
+    -0.077,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": 150,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "acini",
+   "name": "Pancreatic acini",
+   "group": "pancreatic-acini",
+   "status": "reconstruction",
+   "summary": "Rounded clusters of cells that make the enzymes of the pancreatic juice. The cells of a cluster face a tiny space in the middle and release the enzymes there; the first small duct leads them away. Packed together, acini form lobules.",
+   "facts": [
+    {
+     "label": "Lobules",
+     "value": "1 to 10 mm across, each with one larger duct and 2 to 9 small arteries",
+     "source": "PA3"
+    },
+    {
+     "label": "Space inside",
+     "value": "Tiny: the cells take up nearly all the room",
+     "source": "PA44"
+    },
+    {
+     "label": "Enzymes",
+     "value": "Amylase, lipase and several that split protein",
+     "source": "PA45"
+    },
+    {
+     "label": "Blood",
+     "value": "Some comes from the islets, whose capillaries lead on to those around the acini",
+     "source": "PA3"
+    }
+   ],
+   "sources": [
+    "PA3",
+    "PA45",
+    "PA17"
+   ],
+   "note": "The wedge is drawn about 700 times larger than life. It holds 33 acini, three of them cut open. A lobule 3 mm wide would hold more than 100,000 by our reckoning. Each is about 0.035 mm wide in life, read off a photograph (N5). The purple and pink are a code.",
+   "label": true,
+   "systems": [
+    "cells"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.004
+   ],
+   "view": {
+    "azimuth": 0,
+    "elevation": 10
+   }
+  },
+  {
+   "id": "acinar-cells",
+   "name": "Acinar cells",
+   "group": "pancreatic-acini",
+   "status": "reconstruction",
+   "summary": "Wedge-shaped cells that make the enzymes for digesting protein, fat and carbohydrate. No organ of an adult makes more protein than the tissue they form. Nerves and hormones from the intestine tell them when to release the enzymes.",
+   "facts": [
+    {
+     "label": "How many",
+     "value": "About 122 billion in one pancreas, in donors without diabetes",
+     "source": "PA46"
+    },
+    {
+     "label": "Layout",
+     "value": "Nucleus at the outer end, enzyme grains at the end that faces the space inside",
+     "source": "PA4"
+    },
+    {
+     "label": "Signals",
+     "value": "Cholecystokinin and secretin from the intestine, acetylcholine from nerves",
+     "source": "PA4"
+    },
+    {
+     "label": "At work",
+     "value": "The grainy zone shrinks as the cell releases enzymes and grows again at rest",
+     "source": "PA44"
+    }
+   ],
+   "sources": [
+    "PA4",
+    "PA47",
+    "PA48"
+   ],
+   "note": "Part of the enlarged wedge of a lobule, drawn about 700 times larger than life. Its color is a code. The outer part of each cell is darker, as in stained sections.",
+   "label": true,
+   "systems": [
+    "cells"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.004
+   ],
+   "view": {
+    "azimuth": 0,
+    "elevation": 10
+   }
+  },
+  {
+   "id": "zymogen-granules",
+   "name": "Zymogen granules",
+   "group": "pancreatic-acini",
+   "status": "reconstruction",
+   "summary": "Grains packed with enzymes in an inactive form. That helps to keep the pancreas from digesting itself: trypsin, which switches on the others, normally becomes active only in the small intestine.",
+   "facts": [
+    {
+     "label": "Way out",
+     "value": "Each grain fuses with the inner end of the cell and empties into the space there",
+     "source": "PA49"
+    },
+    {
+     "label": "Switched on by",
+     "value": "Enteropeptidase in the small intestine, which turns trypsinogen into trypsin",
+     "source": "PA27"
+    },
+    {
+     "label": "Second guard",
+     "value": "SPINK1, a protein that blocks trypsin, keeps enzymes from turning on in the gland",
+     "source": "PA50"
+    },
+    {
+     "label": "If it fails",
+     "value": "Trypsin active in the pancreas damages it and causes inflammation",
+     "source": "PA51"
+    },
+    {
+     "label": "At rest",
+     "value": "The zone they fill can take up nearly three quarters of the cell",
+     "source": "PA44"
+    }
+   ],
+   "sources": [
+    "PA52",
+    "PA28",
+    "PA51"
+   ],
+   "note": "Part of the enlarged wedge of a lobule, drawn about 700 times larger than life. Its color is a code. The grains are drawn larger and fewer than they are. In life they are about 0.0005 mm wide, read off a photograph taken with an electron microscope (N6).",
+   "label": true,
+   "systems": [
+    "cells"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.004
+   ],
+   "view": {
+    "azimuth": 0,
+    "elevation": 10
+   }
+  },
+  {
+   "id": "intercalated-duct",
+   "name": "Intercalated duct",
+   "find": [
+    "centroacinar cells"
+   ],
+   "group": "pancreatic-acini",
+   "status": "reconstruction",
+   "summary": "The first, narrow duct, which leads out of an acinus. The centroacinar cells at its start sit in the middle of the acinus. The ducts of the gland add fluid rich in bicarbonate, which neutralizes stomach acid in the duodenum.",
+   "facts": [
+    {
+     "label": "Wall",
+     "value": "Flattened cells",
+     "source": "PA44"
+    },
+    {
+     "label": "Leads to",
+     "value": "Ducts within the lobule, then between lobules, then the pancreatic duct",
+     "source": "PA3"
+    },
+    {
+     "label": "Signal",
+     "value": "The hormone secretin; centroacinar cells carry receptors for it",
+     "source": "PA25"
+    },
+    {
+     "label": "Bicarbonate",
+     "value": "Duct cells push it out against a roughly sevenfold difference in concentration",
+     "source": "PA17"
+    }
+   ],
+   "sources": [
+    "PA3",
+    "PA44",
+    "PA17",
+    "PA25"
+   ],
+   "note": "Part of the enlarged wedge of a lobule, drawn about 700 times larger than life. Its color is a code. The wider ducts that it leads to are counted in here. The width of the ducts is our choice.",
+   "label": true,
+   "systems": [
+    "cells"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.004
+   ],
+   "view": {
+    "azimuth": 0,
+    "elevation": 10
+   }
+  },
+  {
+   "id": "beta-cells",
+   "name": "Beta cells",
+   "also": [
+    "B cells of the islet"
+   ],
+   "group": "pancreatic-islet",
+   "status": "reconstruction",
+   "summary": "Make insulin and release it when sugar in the blood rises. Insulin makes muscle and fat tissue take in the sugar, and has them and the liver store it. In people these cells lie mixed with the other kinds.",
+   "facts": [
+    {
+     "label": "Share",
+     "value": "50 to 70% of the cells of an islet",
+     "source": "PA3"
+    },
+    {
+     "label": "Neighbors",
+     "value": "71% of them touch another kind of hormone cell",
+     "source": "PA53"
+    },
+    {
+     "label": "Also release",
+     "value": "Amylin, which holds back glucagon and slows the emptying of the stomach",
+     "source": "PA8"
+    },
+    {
+     "label": "Insulin lasts",
+     "value": "Half of it is gone from the blood in about 6 minutes",
+     "source": "PA8"
+    },
+    {
+     "label": "If destroyed",
+     "value": "Insulin runs short: type 1 diabetes, an attack by the body's own immune system",
+     "source": "PA8"
+    }
+   ],
+   "sources": [
+    "PA8",
+    "PA53"
+   ],
+   "note": "Part of the enlarged islet. Its color is a code. 176 cells stand for about 1,560, so each is drawn about twice as wide as it is. They make up 60% of the cells here.",
+   "label": true,
+   "systems": [
+    "cells"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "view": {
+    "azimuth": 0,
+    "elevation": 10
+   }
+  },
+  {
+   "id": "alpha-cells",
+   "name": "Alpha cells",
+   "also": [
+    "A cells of the islet"
+   ],
+   "group": "pancreatic-islet",
+   "status": "reconstruction",
+   "summary": "Make glucagon, which works against insulin. When sugar in the blood runs low, glucagon has the liver break down its stored sugar and make new sugar. In people these cells lie along the capillaries as well as at the edge of the islet.",
+   "facts": [
+    {
+     "label": "Share",
+     "value": "20 to 40% of the cells of an islet; in mice 10 to 20%",
+     "source": "PA3"
+    },
+    {
+     "label": "Acts on",
+     "value": "Above all the liver",
+     "source": "PA54"
+    },
+    {
+     "label": "Also set off by",
+     "value": "Amino acids, the building blocks of protein, after a meal",
+     "source": "PA8"
+    },
+    {
+     "label": "Held back by",
+     "value": "Insulin and somatostatin from the neighboring cells",
+     "source": "PA54"
+    }
+   ],
+   "sources": [
+    "PA54",
+    "PA8",
+    "PA55"
+   ],
+   "note": "Part of the enlarged islet. Its color is a code. 176 cells stand for about 1,560, so each is drawn about twice as wide as it is. They make up 30% of the cells here, most of them along the capillaries.",
+   "label": true,
+   "systems": [
+    "cells"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "view": {
+    "azimuth": 0,
+    "elevation": 10
+   }
+  },
+  {
+   "id": "delta-cells",
+   "name": "Delta cells",
+   "also": [
+    "D cells of the islet"
+   ],
+   "group": "pancreatic-islet",
+   "status": "reconstruction",
+   "summary": "Make somatostatin, a brake on their neighbors: it holds back both insulin and glucagon. In people they are scattered through the islet among the alpha and beta cells.",
+   "facts": [
+    {
+     "label": "Share",
+     "value": "About 5% of the cells of an islet",
+     "source": "PA56"
+    },
+    {
+     "label": "Set off by",
+     "value": "Glucagon from the alpha cells nearby",
+     "source": "PA8"
+    },
+    {
+     "label": "It lasts",
+     "value": "Half of the hormone is gone in 1 to 3 minutes",
+     "source": "PA56"
+    },
+    {
+     "label": "Also holds back",
+     "value": "Stomach acid and the enzymes of the pancreas",
+     "source": "PA56"
+    },
+    {
+     "label": "Made elsewhere",
+     "value": "About 65% of the body's somatostatin is in the digestive tract",
+     "source": "PA56"
+    }
+   ],
+   "sources": [
+    "PA56",
+    "PA53"
+   ],
+   "note": "Part of the enlarged islet. Its color is a code. 176 cells stand for about 1,560, so each is drawn about twice as wide as it is. They make up 10% of the cells here, more than on this sheet, so that they can be found.",
+   "label": true,
+   "systems": [
+    "cells"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "view": {
+    "azimuth": 0,
+    "elevation": 10
+   }
+  },
+  {
+   "id": "islet-capillaries",
+   "name": "Capillaries of the islet",
+   "short": "Islet capillaries",
+   "group": "pancreatic-islet",
+   "status": "reconstruction",
+   "summary": "A dense net of fine vessels that brings blood to the hormone cells and carries their hormones away. Weight for weight, islets receive about ten times as much blood as the tissue around them.",
+   "facts": [
+    {
+     "label": "Width",
+     "value": "About 0.005 to 0.007 mm",
+     "source": "PA57"
+    },
+    {
+     "label": "Fed by",
+     "value": "1 to 5 small arteries, depending on the size of the islet",
+     "source": "PA3"
+    },
+    {
+     "label": "Walls",
+     "value": "Full of pores, ten times as many as in the capillaries around the acini",
+     "source": "PA3"
+    },
+    {
+     "label": "Next stop",
+     "value": "The capillaries around the acini, which are the first to get the hormones",
+     "source": "PA3"
+    },
+    {
+     "label": "How many islets",
+     "value": "About 3.2 million, 0.11 mm wide on average, in the one pancreas studied",
+     "source": "PA58"
+    }
+   ],
+   "sources": [
+    "PA3",
+    "PA4"
+   ],
+   "note": "Drawn about 700 times larger than life. Only a few of the many capillaries are drawn, 0.006 mm wide in life, and one small artery of 0.01 mm that feeds them. Their course is drawn by rule.",
+   "label": true,
+   "systems": [
+    "cells"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.1
+   ],
+   "view": {
+    "azimuth": 0,
+    "elevation": 10
+   }
+  },
+  {
+   "id": "neck-front",
+   "name": "Neck of the pancreas",
+   "short": "Neck",
+   "pieceOf": "neck",
+   "group": "pancreas",
+   "status": "reconstruction",
+   "summary": "The narrow stretch between head and body. The portal vein begins behind it, where the splenic vein meets the superior mesenteric vein. The superior mesenteric artery leaves the aorta here too.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 2.5 cm (1 in)",
+     "source": "PA2"
+    },
+    {
+     "label": "Thickness",
+     "value": "1.3 cm (0.5 in), the median in 204 patients scanned before surgery",
+     "source": "PA11"
+    },
+    {
+     "label": "In front of it",
+     "value": "The pylorus, the outlet of the stomach, rests on it",
+     "source": "PA2"
+    },
+    {
+     "label": "Its own vessels",
+     "value": "Few: a sparsely supplied zone in casts of all ten bodies studied",
+     "source": "PA12"
+    },
+    {
+     "label": "Right border",
+     "value": "A groove in which the gastroduodenal artery lies",
+     "source": "PA2"
+    }
+   ],
+   "sources": [
+    "PA5",
+    "PA13",
+    "PA14"
+   ],
+   "note": "The lobules, the fine vessels in the grooves and the fat are drawn by rule, 2 to 8 mm (0.1 to 0.3 in) wide. Real lobules measure 1 to 10 mm (PA3). The neck was thinned from behind for this page, to 11 to 14 mm (0.4 to 0.6 in), so that the portal vein lies in a groove. Where head, neck and body part is a convention: nothing in the gland marks it.",
+   "systems": [
+    "gland"
+   ],
+   "explode": [
+    0.0,
+    -0.01,
+    0.092
+   ],
+   "turn": [
+    [
+     1,
+     0,
+     0
+    ],
+    180,
+    [
+     0.0,
+     -0.135,
+     1.055
+    ]
+   ]
+  },
+  {
+   "id": "dorsal-pancreatic-artery",
+   "name": "Dorsal pancreatic artery",
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "Supplies the body of the pancreas. At the lower edge of the gland it can fork: one branch joins the arches of the head, the other runs left along the edge. No other artery of the gland varies as much.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Most often the splenic artery: 58% of the 488 people in whom it was seen",
+     "source": "PA40"
+    },
+    {
+     "label": "Other origins",
+     "value": "The superior mesenteric or common hepatic artery, or the celiac trunk",
+     "source": "PA41"
+    },
+    {
+     "label": "Width",
+     "value": "2 mm on average, from 1 to 4.8 mm",
+     "source": "PA40"
+    },
+    {
+     "label": "Seen in",
+     "value": "65% of 747 people scanned",
+     "source": "PA40"
+    }
+   ],
+   "sources": [
+    "PA41",
+    "PA3"
+   ],
+   "note": "One common pattern of several. It springs from the splenic artery here, 2 mm wide.",
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": 30,
+    "elevation": -60
+   }
+  },
+  {
+   "id": "great-pancreatic-artery",
+   "name": "Great pancreatic artery",
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "The largest branch that the splenic artery sends into the pancreas. It arises in the middle or left third of the gland and follows the course of the pancreatic duct.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Usually the splenic artery",
+     "source": "PA40"
+    },
+    {
+     "label": "Supplies",
+     "value": "The body and tail of the pancreas",
+     "source": "PA35"
+    },
+    {
+     "label": "Joins",
+     "value": "Usually the transverse pancreatic artery, along the lower edge of the gland",
+     "source": "PA3"
+    },
+    {
+     "label": "Seen in",
+     "value": "57% of 747 people scanned",
+     "source": "PA40"
+    }
+   ],
+   "sources": [
+    "PA3",
+    "PA35"
+   ],
+   "note": "One common pattern: many people have no single large branch here.",
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "tail-artery",
+   "name": "Artery of the tail of the pancreas",
+   "also": [
+    "caudal pancreatic artery"
+   ],
+   "short": "Artery of the tail",
+   "group": "vessels",
+   "status": "reconstruction",
+   "summary": "Supplies the tail of the pancreas. Often there are several: casts of nine bodies showed three on average. Most were linked to the arteries at the hilum of the spleen.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The last third of the splenic artery in 70%, its lower branch in 30%",
+     "source": "PA42"
+    },
+    {
+     "label": "Width",
+     "value": "2.1 mm on average",
+     "source": "PA42"
+    },
+    {
+     "label": "Links",
+     "value": "With arteries at the spleen in 80%, with the great pancreatic artery in 20%",
+     "source": "PA42"
+    }
+   ],
+   "sources": [
+    "PA42"
+   ],
+   "note": "One is drawn. There are often several.",
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "major-papilla-front",
+   "name": "Major duodenal papilla",
+   "find": [
+    "papilla of Vater",
+    "hepatopancreatic ampulla"
+   ],
+   "short": "Major papilla",
+   "pieceOf": "major-papilla",
+   "group": "ducts",
+   "status": "reconstruction",
+   "summary": "A small bump on the inner side of the descending duodenum. Bile and pancreatic juice come out at its tip. Inside, the two ducts usually join in a short chamber, the hepatopancreatic ampulla, ringed by a muscle that controls the flow.",
+   "facts": [
+    {
+     "label": "Place",
+     "value": "7 to 10 cm (3 to 4 in) past the pylorus",
+     "source": "PA5"
+    },
+    {
+     "label": "Shared stretch",
+     "value": "4.7 mm long on average, found in 64 of 102 people with normal ducts",
+     "source": "PA29"
+    },
+    {
+     "label": "In the others",
+     "value": "The two ducts opened separately",
+     "source": "PA29"
+    },
+    {
+     "label": "The muscle",
+     "value": "The sphincter of Oddi; after a meal the hormone cholecystokinin relaxes it",
+     "source": "PA30"
+    },
+    {
+     "label": "Landmark",
+     "value": "A curved fold of the lining just above it",
+     "source": "PA24"
+    }
+   ],
+   "sources": [
+    "PA5",
+    "PA24",
+    "PA4",
+    "PA29"
+   ],
+   "note": "It is 7.5 mm (0.3 in) across and stands about 6 mm above the lining. In a study of bodies it measured 7.6 mm (N3). The shared end of the two ducts is 5 mm long. When the ducts come forward, the front half of the papilla opens, with the last 7 mm of both ducts, so that you can see it. The ring of muscle is left out.",
+   "systems": [
+    "ducts",
+    "duodenum"
+   ],
+   "explode": [
+    -0.013,
+    -0.046,
+    -0.293
+   ],
+   "explodeWide": [
+    -0.013,
+    -0.046,
+    -0.193
+   ],
+   "turn": [
+    [
+     0.2,
+     0,
+     1
+    ],
+    150,
+    [
+     -0.046,
+     -0.124,
+     1.02
+    ]
+   ]
+  }
+ ],
+ "credits": [
+  "Outline of the gland, course of the duodenum, ducts and large vessels after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html); remodeled and painted. Everything else modeled for this page."
+ ]
+}

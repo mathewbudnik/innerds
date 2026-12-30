@@ -1,0 +1,3581 @@
+{
+ "knee": {
+  "femur": {
+   "name": "Femur",
+   "system": "Bones",
+   "made_of": [
+    "the lower end of the right femur with its medial and lateral condyle, cut off some 10 cm above the joint"
+   ]
+  },
+  "tibia": {
+   "name": "Tibia",
+   "system": "Bones",
+   "made_of": [
+    "the upper end of the tibia with its plateau, the eminence in its middle and the tuberosity in front"
+   ]
+  },
+  "fibula": {
+   "name": "Fibula",
+   "system": "Bones",
+   "made_of": [
+    "the head and upper end of the fibula"
+   ]
+  },
+  "patella": {
+   "name": "Patella",
+   "system": "Bones",
+   "made_of": [
+    "the patella"
+   ]
+  },
+  "femoral-cartilage": {
+   "name": "Articular cartilage of the femur",
+   "system": "Articular cartilage",
+   "made_of": [
+    "the smooth layer over both condyles and the groove for the patella"
+   ]
+  },
+  "medial-tibial-cartilage": {
+   "name": "Articular cartilage of the medial tibial plateau",
+   "system": "Articular cartilage",
+   "made_of": [
+    "the layer on the inner half of the tibial plateau"
+   ]
+  },
+  "lateral-tibial-cartilage": {
+   "name": "Articular cartilage of the lateral tibial plateau",
+   "system": "Articular cartilage",
+   "made_of": [
+    "the layer on the outer half of the tibial plateau"
+   ]
+  },
+  "patellar-cartilage": {
+   "name": "Articular cartilage of the patella",
+   "system": "Articular cartilage",
+   "made_of": [
+    "the layer on the back of the patella, the thickest in the knee"
+   ]
+  },
+  "medial-meniscus": {
+   "name": "Medial meniscus",
+   "system": "Articular cartilage",
+   "made_of": [
+    "the C-shaped wedge of fibrocartilage on the inner side"
+   ]
+  },
+  "lateral-meniscus": {
+   "name": "Lateral meniscus",
+   "system": "Articular cartilage",
+   "made_of": [
+    "the nearly round wedge of fibrocartilage on the outer side"
+   ]
+  },
+  "transverse-ligament": {
+   "name": "Transverse ligament of the knee",
+   "system": "Ligaments and tendons",
+   "made_of": [
+    "the thin band that joins the fronts of both menisci"
+   ]
+  },
+  "meniscofemoral-ligament": {
+   "name": "Posterior meniscofemoral ligament",
+   "system": "Ligaments and tendons",
+   "made_of": [
+    "the band from the back of the lateral meniscus to the medial condyle of the femur, behind the posterior cruciate ligament"
+   ]
+  },
+  "anterior-cruciate": {
+   "name": "Anterior cruciate ligament",
+   "system": "Ligaments and tendons",
+   "made_of": [
+    "anterior cruciate ligament"
+   ]
+  },
+  "posterior-cruciate": {
+   "name": "Posterior cruciate ligament",
+   "system": "Ligaments and tendons",
+   "made_of": [
+    "posterior cruciate ligament"
+   ]
+  },
+  "tibial-collateral": {
+   "name": "Tibial collateral ligament",
+   "system": "Ligaments and tendons",
+   "made_of": [
+    "the long superficial part, from the medial epicondyle of the femur to the tibia",
+    "its short deep part, tied to the medial meniscus"
+   ]
+  },
+  "fibular-collateral": {
+   "name": "Fibular collateral ligament",
+   "system": "Ligaments and tendons",
+   "made_of": [
+    "the cord from the lateral epicondyle of the femur to the head of the fibula"
+   ]
+  },
+  "quadriceps-tendon": {
+   "name": "Tendon of quadriceps femoris",
+   "system": "Ligaments and tendons",
+   "made_of": [
+    "the common tendon of the four heads, from a few cm above the patella down to its upper edge"
+   ]
+  },
+  "patellar-ligament": {
+   "name": "Patellar ligament",
+   "system": "Ligaments and tendons",
+   "made_of": [
+    "from the lower tip of the patella to the tuberosity of the tibia"
+   ]
+  },
+  "patellar-retinacula": {
+   "name": "Patellar retinacula",
+   "system": "Ligaments and tendons",
+   "made_of": [
+    "the medial and the lateral retinaculum, sheets at both sides of the patella"
+   ]
+  },
+  "popliteus-tendon": {
+   "name": "Tendon of popliteus",
+   "system": "Ligaments and tendons",
+   "made_of": [
+    "the tendon from the side of the lateral condyle of the femur, past the lateral meniscus"
+   ]
+  },
+  "fibrous-capsule": {
+   "name": "Fibrous membrane of the joint capsule",
+   "system": "Around the joint",
+   "made_of": [
+    "the outer, tough layer of the capsule; it is missing above the patella"
+   ]
+  },
+  "oblique-popliteal-ligament": {
+   "name": "Oblique popliteal ligament",
+   "system": "Ligaments and tendons",
+   "made_of": [
+    "the band that runs aslant over the back of the capsule"
+   ]
+  },
+  "synovial-membrane": {
+   "name": "Synovial membrane",
+   "system": "Around the joint",
+   "made_of": [
+    "the thin inner lining of the capsule",
+    "the suprapatellar bursa, its pouch above the patella"
+   ]
+  },
+  "fat-pad": {
+   "name": "Infrapatellar fat pad",
+   "system": "Around the joint",
+   "made_of": [
+    "the pad of fat behind the patellar ligament"
+   ]
+  },
+  "popliteal-artery": {
+   "name": "Popliteal artery",
+   "system": "Vessels and nerve",
+   "made_of": [
+    "its stretch behind the knee"
+   ]
+  },
+  "popliteal-vein": {
+   "name": "Popliteal vein",
+   "system": "Vessels and nerve",
+   "made_of": [
+    "its stretch behind the knee"
+   ]
+  },
+  "tibial-nerve": {
+   "name": "Tibial nerve",
+   "system": "Vessels and nerve",
+   "made_of": [
+    "its stretch behind the knee"
+   ]
+  },
+  "superficial-zone": {
+   "name": "Superficial zone",
+   "system": "Cartilage, enlarged",
+   "made_of": [
+    "the top zone of articular cartilage: flat cells, collagen fibers that lie along the surface"
+   ]
+  },
+  "middle-zone": {
+   "name": "Middle zone",
+   "system": "Cartilage, enlarged",
+   "made_of": [
+    "the zone below it: rounder cells, fibers that arch over"
+   ]
+  },
+  "deep-zone": {
+   "name": "Deep zone",
+   "system": "Cartilage, enlarged",
+   "made_of": [
+    "the lowest soft zone: cells in columns, fibers that stand upright"
+   ]
+  },
+  "calcified-cartilage": {
+   "name": "Calcified cartilage and tidemark",
+   "system": "Cartilage, enlarged",
+   "made_of": [
+    "the thin hard layer that ties cartilage to bone",
+    "the tidemark, the line between soft and calcified cartilage"
+   ]
+  },
+  "subchondral-bone": {
+   "name": "Subchondral bone",
+   "system": "Cartilage, enlarged",
+   "made_of": [
+    "the dense bone plate under the cartilage",
+    "the spongy bone below it"
+   ]
+  },
+  "chondrocytes": {
+   "name": "Chondrocytes",
+   "system": "Cartilage, enlarged",
+   "made_of": [
+    "the cells of the cartilage, in all zones"
+   ]
+  },
+  "collagen-fibers": {
+   "name": "Collagen fibers",
+   "system": "Cartilage, enlarged",
+   "made_of": [
+    "the arches of type II collagen that run through the zones"
+   ]
+  }
+ },
+ "skin": {
+  "horny-layer": {
+   "name": "Horny layer",
+   "system": "Epidermis",
+   "made_of": [
+    "stratum corneum: flat dead cells; on the finger pad thick, with ridges and sweat pores"
+   ]
+  },
+  "living-epidermis": {
+   "name": "Living epidermis",
+   "system": "Epidermis",
+   "made_of": [
+    "granular, spiny and basal layers"
+   ]
+  },
+  "pigment-cells": {
+   "name": "Pigment cells",
+   "system": "Epidermis",
+   "made_of": [
+    "melanocytes among the lowest cells"
+   ]
+  },
+  "papillary-dermis": {
+   "name": "Upper dermis",
+   "system": "Dermis",
+   "made_of": [
+    "papillary dermis with its papillae"
+   ]
+  },
+  "reticular-dermis": {
+   "name": "Deep dermis",
+   "system": "Dermis",
+   "made_of": [
+    "reticular dermis: thick bundles of collagen, elastic fibers"
+   ]
+  },
+  "fat-layer": {
+   "name": "Fat layer",
+   "system": "Under the skin",
+   "made_of": [
+    "subcutaneous fat in lobules"
+   ]
+  },
+  "fat-sheets": {
+   "name": "Sheets in the fat",
+   "system": "Under the skin",
+   "made_of": [
+    "the bands and sheets of tough tissue between the lobules, which tie the skin to what lies below"
+   ]
+  },
+  "hair": {
+   "name": "Hair",
+   "system": "Hair and glands",
+   "made_of": [
+    "hair shaft and root"
+   ]
+  },
+  "follicle": {
+   "name": "Hair follicle",
+   "system": "Hair and glands",
+   "made_of": [
+    "the root sheaths",
+    "the bulb with its papilla, where the hair grows"
+   ]
+  },
+  "hair-muscle": {
+   "name": "Goosebump muscle",
+   "system": "Hair and glands",
+   "made_of": [
+    "arrector pili muscle"
+   ]
+  },
+  "oil-gland": {
+   "name": "Oil gland",
+   "system": "Hair and glands",
+   "made_of": [
+    "sebaceous gland opening into the follicle"
+   ]
+  },
+  "sweat-gland": {
+   "name": "Sweat gland",
+   "system": "Hair and glands",
+   "made_of": [
+    "eccrine gland: coil, duct, pore"
+   ]
+  },
+  "skin-arteries": {
+   "name": "Arteries of the skin",
+   "system": "Vessels and nerves",
+   "made_of": [
+    "deep and upper network of small arteries",
+    "capillary loops in the papillae"
+   ]
+  },
+  "skin-veins": {
+   "name": "Veins of the skin",
+   "system": "Vessels and nerves",
+   "made_of": [
+    "the networks of small veins beside them"
+   ]
+  },
+  "skin-nerves": {
+   "name": "Nerves of the skin",
+   "system": "Vessels and nerves",
+   "made_of": [
+    "nerve bundles that climb through the fat and branch under the papillae",
+    "the ring of fibers round a hair root"
+   ]
+  },
+  "bare-endings": {
+   "name": "Bare nerve endings",
+   "system": "Vessels and nerves",
+   "made_of": [
+    "free endings: single threads that reach up between the cells of the epidermis"
+   ]
+  },
+  "touch-corpuscles": {
+   "name": "Touch corpuscles",
+   "system": "Vessels and nerves",
+   "made_of": [
+    "Meissner corpuscles in the papillae of the finger pad"
+   ]
+  },
+  "pressure-corpuscles": {
+   "name": "Pressure corpuscle",
+   "system": "Vessels and nerves",
+   "made_of": [
+    "a Pacinian corpuscle deep under the dermis of the finger pad"
+   ]
+  }
+ },
+ "ear": {
+  "outer-ear": {
+   "name": "Outer ear",
+   "system": "Outer ear",
+   "made_of": [
+    "the shell of the ear: its folds, bowl and lobe"
+   ]
+  },
+  "ear-cartilage": {
+   "name": "Cartilage of the outer ear",
+   "system": "Outer ear",
+   "made_of": [
+    "the one springy plate inside the shell, and the gutter it forms round the outer third of the ear canal"
+   ]
+  },
+  "ear-canal": {
+   "name": "Ear canal",
+   "system": "Outer ear",
+   "made_of": [
+    "the skin tube from the bowl to the eardrum, with its wax glands in the outer third"
+   ]
+  },
+  "eardrum": {
+   "name": "Eardrum",
+   "system": "Middle ear",
+   "made_of": [
+    "tympanic membrane"
+   ]
+  },
+  "hammer": {
+   "name": "Hammer",
+   "system": "Middle ear",
+   "made_of": [
+    "malleus"
+   ]
+  },
+  "anvil": {
+   "name": "Anvil",
+   "system": "Middle ear",
+   "made_of": [
+    "incus"
+   ]
+  },
+  "stirrup": {
+   "name": "Stirrup",
+   "system": "Middle ear",
+   "made_of": [
+    "stapes, its footplate in the oval window"
+   ]
+  },
+  "tensor-tympani": {
+   "name": "Muscle of the hammer",
+   "system": "Middle ear",
+   "made_of": [
+    "tensor tympani, in a bony half pipe above the hearing tube, its tendon bent round a hook to the hammer"
+   ]
+  },
+  "stapedius": {
+   "name": "Muscle of the stirrup",
+   "system": "Middle ear",
+   "made_of": [
+    "stapedius, hidden in a hollow bony cone, only its tendon in the open"
+   ]
+  },
+  "hearing-tube": {
+   "name": "Eustachian tube",
+   "system": "Middle ear",
+   "made_of": [
+    "auditory (Eustachian) tube, one third in bone and two thirds in cartilage, from the middle ear to the throat"
+   ]
+  },
+  "temporal-bone": {
+   "name": "Temporal bone (part)",
+   "system": "Bone",
+   "made_of": [
+    "the block of the temporal bone around middle and inner ear, cut in two halves"
+   ]
+  },
+  "semicircular-canals": {
+   "name": "Bony canals",
+   "system": "Inner ear",
+   "made_of": [
+    "the front, back and side semicircular canals in the bone"
+   ]
+  },
+  "vestibule": {
+   "name": "Vestibule",
+   "system": "Inner ear",
+   "made_of": [
+    "the chamber between canals and cochlea, with the oval window, in which the stirrup sits"
+   ]
+  },
+  "cochlea": {
+   "name": "Cochlea",
+   "system": "Inner ear",
+   "made_of": [
+    "the bony spiral with its core and the thin shelf that winds up it, and the round window at its base"
+   ]
+  },
+  "soft-canals": {
+   "name": "Soft canals",
+   "system": "Inside the inner ear",
+   "made_of": [
+    "the thin semicircular ducts inside the bony canals, each with a swelling and the crest that senses turning"
+   ]
+  },
+  "utricle-saccule": {
+   "name": "Utricle and saccule",
+   "system": "Inside the inner ear",
+   "made_of": [
+    "the two sacs in the vestibule, each with a sensory patch under fine crystals"
+   ]
+  },
+  "cochlear-ducts": {
+   "name": "Three ducts of the cochlea",
+   "system": "Inside the inner ear",
+   "made_of": [
+    "the upper duct (scala vestibuli), the wedge between (cochlear duct) and the lower duct (scala tympani)"
+   ]
+  },
+  "hearing-organ": {
+   "name": "Organ of Corti",
+   "system": "Inside the inner ear",
+   "made_of": [
+    "the strip of sensory cells that runs along the whole spiral"
+   ]
+  },
+  "hearing-nerve": {
+   "name": "Hearing nerve",
+   "system": "Nerves",
+   "made_of": [
+    "cochlear nerve"
+   ]
+  },
+  "balance-nerve": {
+   "name": "Balance nerve",
+   "system": "Nerves",
+   "made_of": [
+    "vestibular nerve"
+   ]
+  },
+  "facial-nerve": {
+   "name": "Facial nerve",
+   "system": "Nerves",
+   "made_of": [
+    "the stretch that passes through the ear"
+   ]
+  },
+  "chorda-tympani": {
+   "name": "Taste branch of the facial nerve",
+   "system": "Nerves",
+   "made_of": [
+    "chorda tympani: the thin branch that crosses behind the eardrum"
+   ]
+  },
+  "inner-hair-cells": {
+   "name": "Inner hair cells",
+   "system": "Up close",
+   "made_of": [
+    "the one row of sensory cells next to the core, in the enlarged slice of the organ of Corti"
+   ]
+  },
+  "outer-hair-cells": {
+   "name": "Outer hair cells",
+   "system": "Up close",
+   "made_of": [
+    "the three rows of cells beyond the tunnel, in the enlarged slice"
+   ]
+  },
+  "supporting-cells": {
+   "name": "Supporting cells",
+   "system": "Up close",
+   "made_of": [
+    "pillar cells with the tunnel between them, and the cells the hair cells stand on, in the enlarged slice"
+   ]
+  },
+  "basilar-membrane": {
+   "name": "Basilar membrane",
+   "system": "Up close",
+   "made_of": [
+    "the thin floor that swings with the sound, in the enlarged slice"
+   ]
+  },
+  "covering-membrane": {
+   "name": "Covering membrane",
+   "system": "Up close",
+   "made_of": [
+    "tectorial membrane: the clear flap that lies over the hair cells, in the enlarged slice"
+   ]
+  },
+  "hearing-fibers": {
+   "name": "Nerve fibers of hearing",
+   "system": "Up close",
+   "made_of": [
+    "the fibers that come through the shelf to the hair cells, in the enlarged slice"
+   ]
+  }
+ },
+ "pancreas": {
+  "head": {
+   "name": "Head of the pancreas",
+   "system": "Gland",
+   "made_of": [
+    "the widest part, in the bend of the duodenum, without the uncinate process"
+   ]
+  },
+  "uncinate-process": {
+   "name": "Uncinate process",
+   "system": "Gland",
+   "made_of": [
+    "the hook of the head that reaches behind the superior mesenteric vessels"
+   ]
+  },
+  "neck": {
+   "name": "Neck of the pancreas",
+   "system": "Gland",
+   "made_of": [
+    "the narrow stretch in front of the start of the portal vein"
+   ]
+  },
+  "body": {
+   "name": "Body of the pancreas",
+   "system": "Gland",
+   "made_of": [
+    "body"
+   ]
+  },
+  "tail": {
+   "name": "Tail of the pancreas",
+   "system": "Gland",
+   "made_of": [
+    "the end near the spleen"
+   ]
+  },
+  "pancreatic-duct": {
+   "name": "Pancreatic duct",
+   "system": "Ducts",
+   "made_of": [
+    "the main duct from tail to papilla, with its side branches"
+   ]
+  },
+  "accessory-duct": {
+   "name": "Accessory pancreatic duct",
+   "system": "Ducts",
+   "made_of": [
+    "the smaller duct from the head to the minor papilla"
+   ]
+  },
+  "bile-duct": {
+   "name": "Bile duct",
+   "system": "Ducts",
+   "made_of": [
+    "its lower end, behind and through the head, to where it meets the pancreatic duct"
+   ]
+  },
+  "duodenum": {
+   "name": "Duodenum",
+   "system": "Duodenum",
+   "made_of": [
+    "the bend of the duodenum around the head, opened lengthwise, with its circular folds"
+   ]
+  },
+  "major-papilla": {
+   "name": "Major duodenal papilla",
+   "system": "Duodenum",
+   "made_of": [
+    "the bump in the wall of the duodenum where bile duct and pancreatic duct open",
+    "the hepatopancreatic ampulla, their short common end"
+   ]
+  },
+  "minor-papilla": {
+   "name": "Minor duodenal papilla",
+   "system": "Duodenum",
+   "made_of": [
+    "the smaller bump above it, where the accessory duct opens"
+   ]
+  },
+  "splenic-artery": {
+   "name": "Splenic artery",
+   "system": "Arteries",
+   "made_of": [
+    "the winding artery along the upper edge of the pancreas to the spleen"
+   ]
+  },
+  "gastroduodenal-artery": {
+   "name": "Gastroduodenal artery",
+   "system": "Arteries",
+   "made_of": [
+    "the artery that runs down in front of the head, behind the duodenum, and gives the upper arches"
+   ]
+  },
+  "pancreaticoduodenal-arteries": {
+   "name": "Pancreaticoduodenal arteries",
+   "system": "Arteries",
+   "made_of": [
+    "the arches in front of and behind the head, fed from above and below"
+   ]
+  },
+  "superior-mesenteric-artery": {
+   "name": "Superior mesenteric artery",
+   "system": "Arteries",
+   "made_of": [
+    "its start, which passes behind the neck and in front of the uncinate process"
+   ]
+  },
+  "dorsal-pancreatic-artery": {
+   "name": "Dorsal pancreatic artery",
+   "system": "Arteries",
+   "made_of": [
+    "dorsal pancreatic artery"
+   ]
+  },
+  "great-pancreatic-artery": {
+   "name": "Great pancreatic artery",
+   "system": "Arteries",
+   "made_of": [
+    "the largest branch of the splenic artery to the body of the gland"
+   ]
+  },
+  "tail-artery": {
+   "name": "Artery of the tail of the pancreas",
+   "system": "Arteries",
+   "made_of": [
+    "caudal pancreatic artery"
+   ]
+  },
+  "portal-vein": {
+   "name": "Portal vein",
+   "system": "Veins",
+   "made_of": [
+    "its start behind the neck"
+   ]
+  },
+  "splenic-vein": {
+   "name": "Splenic vein",
+   "system": "Veins",
+   "made_of": [
+    "the vein behind the body and tail"
+   ]
+  },
+  "superior-mesenteric-vein": {
+   "name": "Superior mesenteric vein",
+   "system": "Veins",
+   "made_of": [
+    "its upper end"
+   ]
+  },
+  "pancreaticoduodenal-veins": {
+   "name": "Pancreaticoduodenal veins",
+   "system": "Veins",
+   "made_of": [
+    "the veins of the head"
+   ]
+  },
+  "acini": {
+   "name": "Pancreatic acini",
+   "system": "Lobule, enlarged",
+   "made_of": [
+    "a small wedge of a lobule: some 30 to 50 round clusters of cells"
+   ]
+  },
+  "acinar-cells": {
+   "name": "Acinar cells",
+   "system": "Lobule, enlarged",
+   "made_of": [
+    "the cells of one opened acinus"
+   ]
+  },
+  "zymogen-granules": {
+   "name": "Zymogen granules",
+   "system": "Lobule, enlarged",
+   "made_of": [
+    "the grains of enzyme precursors packed at the inner end of the acinar cells"
+   ]
+  },
+  "intercalated-duct": {
+   "name": "Intercalated duct",
+   "system": "Lobule, enlarged",
+   "made_of": [
+    "the first tiny duct that drains an acinus",
+    "the centroacinar cells at its start"
+   ]
+  },
+  "beta-cells": {
+   "name": "Beta cells",
+   "system": "Islet, enlarged",
+   "made_of": [
+    "the beta cells of one islet"
+   ]
+  },
+  "alpha-cells": {
+   "name": "Alpha cells",
+   "system": "Islet, enlarged",
+   "made_of": [
+    "the alpha cells of one islet"
+   ]
+  },
+  "delta-cells": {
+   "name": "Delta cells",
+   "system": "Islet, enlarged",
+   "made_of": [
+    "the delta cells of one islet"
+   ]
+  },
+  "islet-capillaries": {
+   "name": "Capillaries of the islet",
+   "system": "Islet, enlarged",
+   "made_of": [
+    "the winding capillaries through one islet"
+   ]
+  }
+ },
+ "muscle": {
+  "muscle-sheath": {
+   "name": "Sheath of the muscle",
+   "system": "Whole muscle",
+   "made_of": [
+    "the epimysium: the thin glossy film round the whole biceps"
+   ]
+  },
+  "long-head": {
+   "name": "Long head",
+   "system": "Whole muscle",
+   "made_of": [
+    "the outer one of the two bellies of the biceps"
+   ]
+  },
+  "short-head": {
+   "name": "Short head",
+   "system": "Whole muscle",
+   "made_of": [
+    "the inner belly, a fleshy strap that starts at the hook of the shoulder blade (coracoid process)"
+   ]
+  },
+  "long-head-tendon": {
+   "name": "Tendon of the long head",
+   "system": "Tendons",
+   "made_of": [
+    "the round to flat cord from the top of the shoulder socket, over the ball of the upper arm bone and down its groove"
+   ]
+  },
+  "short-head-sheet": {
+   "name": "Front sheet of the short head",
+   "system": "Tendons",
+   "made_of": [
+    "the flat sheet of tendon on the front of the short head, its aponeurosis at the shoulder"
+   ]
+  },
+  "elbow-tendon": {
+   "name": "Tendon at the elbow",
+   "system": "Tendons",
+   "made_of": [
+    "the distal biceps tendon: two strands, one from each head, to the radius",
+    "the thin sheet inside the lower belly in which it starts"
+   ]
+  },
+  "side-sheet": {
+   "name": "Side sheet at the elbow",
+   "system": "Tendons",
+   "made_of": [
+    "bicipital aponeurosis (lacertus fibrosus): the thin fan that leaves the elbow tendon toward the inner side of the forearm"
+   ]
+  },
+  "muscle-nerve": {
+   "name": "Nerve of the muscle",
+   "system": "Nerve and vessels",
+   "made_of": [
+    "the stretch of the musculocutaneous nerve behind the biceps, with its branches into both heads"
+   ]
+  },
+  "muscle-vessels": {
+   "name": "Artery and veins of the muscle",
+   "system": "Nerve and vessels",
+   "made_of": [
+    "the branch of the brachial artery that enters the biceps, and the veins beside it"
+   ]
+  },
+  "fascicles": {
+   "name": "Bundles of fibers",
+   "system": "One bundle, enlarged",
+   "made_of": [
+    "muscle fascicles in their sheaths (perimysium), one of them enlarged"
+   ]
+  },
+  "muscle-capillaries": {
+   "name": "Capillaries",
+   "system": "One bundle, enlarged",
+   "made_of": [
+    "the finest blood vessels, a long mesh along every fiber"
+   ]
+  },
+  "muscle-spindle": {
+   "name": "Muscle spindle",
+   "system": "One bundle, enlarged",
+   "made_of": [
+    "the stretch sensor: a few thin fibers in a capsule, with the nerve ending wound round them"
+   ]
+  },
+  "fiber": {
+   "name": "Muscle fiber",
+   "system": "One fiber, enlarged",
+   "made_of": [
+    "one muscle cell: a long tube with its membrane (sarcolemma)"
+   ]
+  },
+  "fiber-nuclei": {
+   "name": "Nuclei",
+   "system": "One fiber, enlarged",
+   "made_of": [
+    "the many nuclei of the one cell, all just under its membrane"
+   ]
+  },
+  "motor-end-plate": {
+   "name": "Motor end plate",
+   "system": "One fiber, enlarged",
+   "made_of": [
+    "the few round patches in which one nerve fiber ends on the muscle fiber"
+   ]
+  },
+  "myofibrils": {
+   "name": "Myofibrils",
+   "system": "One fiber, enlarged",
+   "made_of": [
+    "the striped rods that fill the fiber"
+   ]
+  },
+  "calcium-store": {
+   "name": "Calcium store",
+   "system": "A few myofibrils",
+   "made_of": [
+    "sarcoplasmic reticulum: the lacy sleeve of flat sacs round every myofibril"
+   ]
+  },
+  "transverse-tubules": {
+   "name": "Transverse tubules",
+   "system": "A few myofibrils",
+   "made_of": [
+    "T tubules: fine nets that run from the membrane straight across the fiber, two per sarcomere"
+   ]
+  },
+  "mitochondria": {
+   "name": "Mitochondria",
+   "system": "A few myofibrils",
+   "made_of": [
+    "mitochondria between the myofibrils, in pairs beside the Z discs"
+   ]
+  },
+  "thick-filaments": {
+   "name": "Thick filaments",
+   "system": "One sarcomere",
+   "made_of": [
+    "myosin with its heads"
+   ]
+  },
+  "thin-filaments": {
+   "name": "Thin filaments",
+   "system": "One sarcomere",
+   "made_of": [
+    "actin with tropomyosin and troponin"
+   ]
+  },
+  "z-discs": {
+   "name": "Z discs",
+   "system": "One sarcomere",
+   "made_of": [
+    "the nets at both ends of a sarcomere in which the thin filaments are anchored"
+   ]
+  },
+  "m-line": {
+   "name": "M line",
+   "system": "One sarcomere",
+   "made_of": [
+    "the fine cross links in the middle that hold the thick filaments together"
+   ]
+  },
+  "titin": {
+   "name": "Titin",
+   "system": "One sarcomere",
+   "made_of": [
+    "the springy thread from the Z disc along the thick filament to the M line"
+   ]
+  },
+  "arm-bones": {
+   "name": "Bones of the arm",
+   "system": "Around it",
+   "made_of": [
+    "shoulder blade, upper arm bone, radius and ulna, shown as thin glass: what the biceps hangs on and what it pulls"
+   ]
+  },
+  "heads-rest": {
+   "name": "Myosin heads",
+   "system": "Sarcomere",
+   "made_of": [
+    "the myosin heads in a resting muscle"
+   ]
+  },
+  "heads-work": {
+   "name": "Myosin heads",
+   "system": "Sarcomere",
+   "made_of": [
+    "the myosin heads during a pull"
+   ]
+  }
+ },
+ "lymph-node": {
+  "afferent-vessels": {
+   "name": "Afferent lymphatic vessels",
+   "system": "Lymph vessels",
+   "made_of": [
+    "several lymph vessels that enter over the round side"
+   ]
+  },
+  "efferent-vessel": {
+   "name": "Efferent lymphatic vessel",
+   "system": "Lymph vessels",
+   "made_of": [
+    "the vessel that leaves at the hilum, with two roots that join"
+   ]
+  },
+  "capsule": {
+   "name": "Capsule of the lymph node",
+   "system": "Tissue of the node",
+   "made_of": [
+    "the thin fibrous skin of the node"
+   ]
+  },
+  "trabeculae": {
+   "name": "Trabeculae of the lymph node",
+   "system": "Tissue of the node",
+   "made_of": [
+    "the fine beams that run inward from the capsule"
+   ]
+  },
+  "fat": {
+   "name": "Fat around the lymph node",
+   "system": "Tissue of the node",
+   "made_of": [
+    "the fat a node lies bedded in",
+    "the plug of fat in the hilum"
+   ]
+  },
+  "follicles": {
+   "name": "Lymphoid follicles",
+   "system": "Tissue of the node",
+   "made_of": [
+    "round clusters of B cells in a row under the capsule",
+    "the paler germinal centers in some of them"
+   ]
+  },
+  "cortex": {
+   "name": "Cortex between the follicles",
+   "system": "Tissue of the node",
+   "made_of": [
+    "the outer zone between and around the follicles"
+   ]
+  },
+  "paracortex": {
+   "name": "Paracortex",
+   "system": "Tissue of the node",
+   "made_of": [
+    "the deeper zone below the follicles, where T cells gather"
+   ]
+  },
+  "medullary-cords": {
+   "name": "Medullary cords",
+   "system": "Tissue of the node",
+   "made_of": [
+    "the strands of cells in the middle of the node"
+   ]
+  },
+  "subcapsular-sinus": {
+   "name": "Subcapsular sinus",
+   "system": "Sinuses",
+   "made_of": [
+    "the narrow space under the capsule into which the lymph empties"
+   ]
+  },
+  "trabecular-sinuses": {
+   "name": "Trabecular sinuses",
+   "system": "Sinuses",
+   "made_of": [
+    "the channels along the trabeculae"
+   ]
+  },
+  "medullary-sinuses": {
+   "name": "Medullary sinuses",
+   "system": "Sinuses",
+   "made_of": [
+    "the wide channels between the medullary cords"
+   ]
+  },
+  "node-artery": {
+   "name": "Artery of the lymph node",
+   "system": "Blood vessels",
+   "made_of": [
+    "the small artery that enters at the hilum, and its branches"
+   ]
+  },
+  "node-vein": {
+   "name": "Vein of the lymph node",
+   "system": "Blood vessels",
+   "made_of": [
+    "the small vein that leaves at the hilum, and its branches"
+   ]
+  },
+  "high-endothelial-venules": {
+   "name": "High endothelial venules",
+   "system": "Blood vessels",
+   "made_of": [
+    "the special small veins of the paracortex through which lymphocytes enter from the blood"
+   ]
+  },
+  "mantle-zone": {
+   "name": "Mantle zone",
+   "system": "Follicle, enlarged",
+   "made_of": [
+    "the cap of resting B cells around a germinal center"
+   ]
+  },
+  "light-zone": {
+   "name": "Light zone of the germinal center",
+   "system": "Follicle, enlarged",
+   "made_of": [
+    "the half where B cells are tested and chosen"
+   ]
+  },
+  "dark-zone": {
+   "name": "Dark zone of the germinal center",
+   "system": "Follicle, enlarged",
+   "made_of": [
+    "the half where B cells divide"
+   ]
+  },
+  "dendritic-cells": {
+   "name": "Follicular dendritic cells",
+   "system": "Follicle, enlarged",
+   "made_of": [
+    "the net of cells that hold antigens in the light zone"
+   ]
+  },
+  "valve-cusps": {
+   "name": "Cusps of the lymphatic valve",
+   "system": "Valve, enlarged",
+   "made_of": [
+    "the two thin flaps, shown open and shut"
+   ]
+  },
+  "valve-wall": {
+   "name": "Wall of the lymphatic vessel",
+   "system": "Valve, enlarged",
+   "made_of": [
+    "the wall of a collecting lymph vessel, which bulges out around the valve"
+   ]
+  }
+ },
+ "liver": {
+  "caudate-lobe": {
+   "name": "Caudate lobe (segment 1)",
+   "system": "Segments",
+   "made_of": [
+    "caudate lobe of liver"
+   ]
+  },
+  "segment-6": {
+   "name": "Segment 6",
+   "system": "Segments",
+   "made_of": [
+    "right posteroinferior segment"
+   ]
+  },
+  "segment-7": {
+   "name": "Segment 7",
+   "system": "Segments",
+   "made_of": [
+    "right posterosuperior segment"
+   ]
+  },
+  "segment-8": {
+   "name": "Segment 8",
+   "system": "Segments",
+   "made_of": [
+    "right anterosuperior segment"
+   ]
+  },
+  "segment-5": {
+   "name": "Segment 5",
+   "system": "Segments",
+   "made_of": [
+    "right anteroinferior segment"
+   ]
+  },
+  "segment-3": {
+   "name": "Segment 3",
+   "system": "Segments",
+   "made_of": [
+    "left anterolateral segment"
+   ]
+  },
+  "segment-2": {
+   "name": "Segment 2",
+   "system": "Segments",
+   "made_of": [
+    "left posterolateral segment"
+   ]
+  },
+  "segment-4a": {
+   "name": "Segment 4a",
+   "system": "Segments",
+   "made_of": [
+    "left superiomedial segment"
+   ]
+  },
+  "segment-4b": {
+   "name": "Segment 4b (quadrate lobe)",
+   "system": "Segments",
+   "made_of": [
+    "left inferomedial segment",
+    "quadrate lobe of liver"
+   ]
+  },
+  "round-ligament": {
+   "name": "Round ligament",
+   "system": "Ligaments",
+   "made_of": [
+    "round ligament of liver"
+   ]
+  },
+  "coronary-ligament": {
+   "name": "Coronary and triangular ligaments",
+   "system": "Ligaments",
+   "made_of": [
+    "triangular ligament of liver",
+    "coronary ligament of liver"
+   ]
+  },
+  "falciform-ligament": {
+   "name": "Falciform ligament",
+   "system": "Ligaments",
+   "made_of": [
+    "falciform ligament"
+   ]
+  },
+  "gallbladder": {
+   "name": "Gallbladder",
+   "system": "Bile",
+   "made_of": [
+    "gallbladder with its neck; opened, with its folded lining"
+   ]
+  },
+  "bile-ducts": {
+   "name": "Bile ducts",
+   "system": "Bile",
+   "made_of": [
+    "ducts from both halves of the liver",
+    "cystic duct with its spiral fold",
+    "common bile duct"
+   ]
+  },
+  "portal-vein": {
+   "name": "Portal vein and its branches",
+   "system": "Vessels",
+   "made_of": [
+    "portal vein",
+    "its branches into each segment"
+   ]
+  },
+  "hepatic-artery": {
+   "name": "Hepatic artery and its branches",
+   "system": "Vessels",
+   "made_of": [
+    "hepatic artery",
+    "its branches beside those of the portal vein"
+   ]
+  },
+  "hepatic-veins": {
+   "name": "Hepatic veins",
+   "system": "Vessels",
+   "made_of": [
+    "right, middle and left hepatic vein, between the segments"
+   ]
+  },
+  "vena-cava": {
+   "name": "Inferior vena cava",
+   "system": "Vessels",
+   "made_of": [
+    "the stretch behind the liver"
+   ]
+  },
+  "lobule": {
+   "name": "A liver lobule, enlarged",
+   "system": "Up close",
+   "made_of": [
+    "plates of liver cells",
+    "sinusoids",
+    "central vein",
+    "portal triads at the corners",
+    "bile canaliculi"
+   ]
+  },
+  "capsule": {
+   "name": "Capsule",
+   "system": "Capsule and ligaments",
+   "made_of": [
+    "the thin skin of connective tissue that wraps the liver, drawn as a clear film that lifts off; at the gate it runs inward round the vessels"
+   ]
+  },
+  "bare-area": {
+   "name": "Bare area",
+   "system": "Capsule and ligaments",
+   "made_of": [
+    "a dull patch at the back of segment 7, framed by the coronary ligament, where liver and diaphragm are grown together"
+   ]
+  },
+  "liver-cells": {
+   "name": "Plates of liver cells",
+   "system": "Up close",
+   "made_of": [
+    "plates of liver cells (hepatocytes), one cell thick, that run from the rim of the enlarged lobule to its middle"
+   ]
+  },
+  "sinusoids": {
+   "name": "Sinusoids",
+   "system": "Up close",
+   "made_of": [
+    "the blood channels between the plates of the enlarged lobule"
+   ]
+  },
+  "central-vein": {
+   "name": "Central vein",
+   "system": "Up close",
+   "made_of": [
+    "the vein in the middle of the enlarged lobule"
+   ]
+  },
+  "portal-triads": {
+   "name": "Portal triads",
+   "system": "Up close",
+   "made_of": [
+    "at the corners of the enlarged lobule: a branch each of portal vein, hepatic artery and bile duct in a bed of fibers"
+   ]
+  },
+  "bile-canaliculi": {
+   "name": "Bile canaliculi",
+   "system": "Up close",
+   "made_of": [
+    "the finest bile channels: a net of gaps between touching liver cells, in the enlarged lobule"
+   ]
+  }
+ },
+ "stomach": {
+  "serosa": {
+   "name": "Outer coat (serosa)",
+   "system": "Wall",
+   "made_of": [
+    "the smooth outer coat of the stomach"
+   ]
+  },
+  "long-muscle": {
+   "name": "Lengthwise muscle layer",
+   "system": "Wall",
+   "made_of": [
+    "outer muscle layer"
+   ]
+  },
+  "circular-muscle": {
+   "name": "Circular muscle layer",
+   "system": "Wall",
+   "made_of": [
+    "middle muscle layer"
+   ]
+  },
+  "oblique-muscle": {
+   "name": "Oblique muscle layer",
+   "system": "Wall",
+   "made_of": [
+    "inner muscle layer, two bands that hook over the notch between esophagus and dome"
+   ]
+  },
+  "submucosa": {
+   "name": "Submucosa",
+   "system": "Wall",
+   "made_of": [
+    "the loose layer that carries the vessels"
+   ]
+  },
+  "lining": {
+   "name": "Lining with its folds",
+   "system": "Wall",
+   "made_of": [
+    "mucosa",
+    "gastric folds (rugae)",
+    "gastric canal along the lesser curve"
+   ]
+  },
+  "pyloric-sphincter": {
+   "name": "Pyloric sphincter",
+   "system": "Way in and out",
+   "made_of": [
+    "the ring of muscle at the outlet"
+   ]
+  },
+  "esophagus-end": {
+   "name": "End of the esophagus",
+   "system": "Way in and out",
+   "made_of": [
+    "the last stretch of the esophagus, the jagged line where its lining changes"
+   ]
+  },
+  "duodenum-start": {
+   "name": "Start of the duodenum",
+   "system": "Way in and out",
+   "made_of": [
+    "duodenal bulb, opened, with its first folds"
+   ]
+  },
+  "stomach-arteries": {
+   "name": "Arteries of the stomach",
+   "system": "Vessels and nerves",
+   "made_of": [
+    "left and right gastric arteries along the lesser curve",
+    "left and right gastroepiploic arteries along the greater curve",
+    "short gastric arteries"
+   ]
+  },
+  "stomach-veins": {
+   "name": "Veins of the stomach",
+   "system": "Vessels and nerves",
+   "made_of": [
+    "the veins beside them, which lead to the portal vein"
+   ]
+  },
+  "vagus-branches": {
+   "name": "Vagus nerve on the stomach",
+   "system": "Vessels and nerves",
+   "made_of": [
+    "front and back vagal trunk",
+    "their branches along the lesser curve"
+   ]
+  },
+  "gastric-gland": {
+   "name": "A gastric gland, enlarged",
+   "system": "Up close",
+   "made_of": [
+    "pit",
+    "mucous neck cells",
+    "parietal cells",
+    "chief cells",
+    "hormone cells"
+   ]
+  },
+  "curve-fat": {
+   "name": "Fat along the curves",
+   "system": "Vessels and nerves",
+   "made_of": [
+    "strips of fat along the inner and the outer curve of the stomach, in which its vessels run: the near edges of the lesser and the greater omentum, cut off close to the stomach"
+   ]
+  },
+  "pit-cells": {
+   "name": "Pit cells",
+   "system": "Up close",
+   "made_of": [
+    "the tall mucous cells that line the pit of the enlarged gland and the surface of the stomach"
+   ]
+  },
+  "neck-cells": {
+   "name": "Mucous neck cells",
+   "system": "Up close",
+   "made_of": [
+    "the small cells in the neck of the enlarged gland, below the pit"
+   ]
+  },
+  "parietal-cells": {
+   "name": "Parietal cells",
+   "system": "Up close",
+   "made_of": [
+    "the large round cells of the enlarged gland that make acid and intrinsic factor"
+   ]
+  },
+  "chief-cells": {
+   "name": "Chief cells",
+   "system": "Up close",
+   "made_of": [
+    "the grainy cells at the bottom of the enlarged gland that make pepsinogen"
+   ]
+  },
+  "hormone-cells": {
+   "name": "Hormone cells",
+   "system": "Up close",
+   "made_of": [
+    "the few small cells at the outer side of the enlarged gland that release hormones; an acid making gland of the dome or body, so without gastrin cells"
+   ]
+  },
+  "lesser-fat": {
+   "name": "Fat along the curves",
+   "system": "Vessels and nerves",
+   "made_of": [
+    "strips of fat along the inner and the outer curve of the stomach, in which its vessels run: the near edges of the lesser and the greater omentum, cut off close to the stomach"
+   ]
+  },
+  "lesser-arteries": {
+   "name": "Arteries of the stomach",
+   "system": "Vessels and nerves",
+   "made_of": [
+    "left and right gastric arteries along the lesser curve",
+    "left and right gastroepiploic arteries along the greater curve",
+    "short gastric arteries"
+   ]
+  },
+  "lesser-veins": {
+   "name": "Veins of the stomach",
+   "system": "Vessels and nerves",
+   "made_of": [
+    "the veins beside them, which lead to the portal vein"
+   ]
+  }
+ },
+ "eye": {
+  "retina": {
+   "name": "Retina",
+   "system": "Layers of the wall",
+   "made_of": [
+    "retina L",
+    "ora serrata of retina L"
+   ]
+  },
+  "macula": {
+   "name": "Macula",
+   "system": "Layers of the wall",
+   "made_of": [
+    "fovea L",
+    "macula lutea L"
+   ]
+  },
+  "optic-disc": {
+   "name": "Optic disc",
+   "system": "Layers of the wall",
+   "made_of": [
+    "optic disc L"
+   ]
+  },
+  "conjunctiva": {
+   "name": "Conjunctiva",
+   "system": "Front of the eye",
+   "made_of": [
+    "palpebral conjunctiva of upper eyelid L",
+    "palpebral conjunctiva of lower eyelid L",
+    "bulbar conjunctiva L"
+   ]
+  },
+  "vitreous": {
+   "name": "Vitreous body",
+   "system": "Inside",
+   "made_of": [
+    "vitreous humor L"
+   ]
+  },
+  "cornea": {
+   "name": "Cornea",
+   "system": "Front of the eye",
+   "made_of": [
+    "cornea L"
+   ]
+  },
+  "iris": {
+   "name": "Iris",
+   "system": "Front of the eye",
+   "made_of": [
+    "iris L"
+   ]
+  },
+  "drainage-ring": {
+   "name": "Drainage ring",
+   "system": "Front of the eye",
+   "made_of": [
+    "trabecular meshwork L",
+    "schlemms canal L",
+    "corneo scleral junction L"
+   ]
+  },
+  "ciliary-body": {
+   "name": "Ciliary body",
+   "system": "Front of the eye",
+   "made_of": [
+    "ciliary body L",
+    "ciliary muscle L",
+    "ciliary processes L"
+   ]
+  },
+  "lens": {
+   "name": "Lens",
+   "system": "Inside",
+   "made_of": [
+    "lens L"
+   ]
+  },
+  "lens-fibers": {
+   "name": "Threads that hold the lens (zonular fibers)",
+   "system": "Front of the eye",
+   "made_of": [
+    "suspensory ligament of lens L"
+   ]
+  },
+  "choroid": {
+   "name": "Choroid",
+   "system": "Layers of the wall",
+   "made_of": [
+    "optic choroid L"
+   ]
+  },
+  "sclera": {
+   "name": "White of the eye (sclera)",
+   "system": "Layers of the wall",
+   "made_of": [
+    "sclera L"
+   ]
+  },
+  "optic-nerve": {
+   "name": "Optic nerve",
+   "system": "Around the eye",
+   "made_of": [
+    "optic nerve, from the eyeball to where it leaves the socket"
+   ]
+  },
+  "superior-rectus": {
+   "name": "Superior rectus",
+   "system": "Around the eye",
+   "made_of": [
+    "superior rectus"
+   ]
+  },
+  "inferior-rectus": {
+   "name": "Inferior rectus",
+   "system": "Around the eye",
+   "made_of": [
+    "inferior rectus"
+   ]
+  },
+  "medial-rectus": {
+   "name": "Medial rectus",
+   "system": "Around the eye",
+   "made_of": [
+    "medial rectus"
+   ]
+  },
+  "lateral-rectus": {
+   "name": "Lateral rectus",
+   "system": "Around the eye",
+   "made_of": [
+    "lateral rectus"
+   ]
+  },
+  "inferior-oblique": {
+   "name": "Inferior oblique",
+   "system": "Around the eye",
+   "made_of": [
+    "inferior oblique"
+   ]
+  },
+  "levator": {
+   "name": "Lifter of the upper lid (levator palpebrae superioris)",
+   "system": "Around the eye",
+   "made_of": [
+    "lifter of the upper lid (levator palpebrae superioris)"
+   ]
+  },
+  "superior-oblique": {
+   "name": "Superior oblique and its pulley",
+   "system": "Around the eye",
+   "made_of": [
+    "superior oblique",
+    "trochlea, the ring its tendon runs through"
+   ]
+  },
+  "tear-gland": {
+   "name": "Tear gland",
+   "system": "Around the eye",
+   "made_of": [
+    "lacrimal gland"
+   ]
+  },
+  "tendon-ring": {
+   "name": "Ring of tendon (common tendinous ring)",
+   "system": "Around the eye",
+   "made_of": [
+    "modeled ring around the optic nerve at the back of the socket"
+   ]
+  }
+ },
+ "brain": {
+  "olfactory-bulb": {
+   "name": "Olfactory bulb and tract",
+   "system": "Hidden cortex",
+   "made_of": [
+    "olfactory bulb L",
+    "anterior olfactory nucleus L",
+    "piriform region L",
+    "olfactory tract L",
+    "lateral olfactory gyrus L",
+    "olfactory bulb R",
+    "anterior olfactory nucleus R",
+    "piriform region R",
+    "olfactory tract R",
+    "lateral olfactory gyrus R"
+   ]
+  },
+  "insula": {
+   "name": "Insula",
+   "system": "Hidden cortex",
+   "made_of": [
+    "frontal agranular insular cortex area Fl L",
+    "temporal agranular insular cortex area Tl L",
+    "long insular gyri L",
+    "short insular gyri L",
+    "limen insula L",
+    "frontal agranular insular cortex area Fl R",
+    "temporal agranular insular cortex area Tl R",
+    "long insular gyri R",
+    "short insular gyri R",
+    "limen insula R"
+   ]
+  },
+  "caudate-nucleus": {
+   "name": "Caudate nucleus",
+   "system": "Deep gray matter",
+   "made_of": [
+    "head of caudate L",
+    "body of caudate L",
+    "tail of caudate L",
+    "head of caudate R",
+    "body of caudate R",
+    "tail of caudate R"
+   ]
+  },
+  "putamen": {
+   "name": "Putamen",
+   "system": "Deep gray matter",
+   "made_of": [
+    "putamen L",
+    "posteroventral putamen L",
+    "putamen R",
+    "posteroventral putamen R"
+   ]
+  },
+  "nucleus-accumbens": {
+   "name": "Nucleus accumbens",
+   "system": "Deep gray matter",
+   "made_of": [
+    "nucleus accumbens L",
+    "nucleus accumbens R"
+   ]
+  },
+  "globus-pallidus": {
+   "name": "Globus pallidus",
+   "system": "Deep gray matter",
+   "made_of": [
+    "external segment of globus pallidus L",
+    "internal segment of globus pallidus L",
+    "external segment of globus pallidus R",
+    "internal segment of globus pallidus R"
+   ]
+  },
+  "claustrum": {
+   "name": "Claustrum",
+   "system": "Deep gray matter",
+   "made_of": [
+    "claustrum L",
+    "claustrum R"
+   ]
+  },
+  "basal-forebrain": {
+   "name": "Basal forebrain and septal nuclei",
+   "system": "Deep gray matter",
+   "made_of": [
+    "basal forebrain L",
+    "septal nuclei L",
+    "bed nucleus of stria terminalis L",
+    "basal forebrain R",
+    "septal nuclei R",
+    "bed nucleus of stria terminalis R"
+   ]
+  },
+  "amygdala": {
+   "name": "Amygdala",
+   "system": "Deep gray matter",
+   "made_of": [
+    "amygdaloid complex L",
+    "anterior amygdaloid area L",
+    "central nuclear group L",
+    "lateral nucleus L",
+    "basolateral nucleus basal nucleus L",
+    "basomedial nucleus accessory basal nucleus L",
+    "anterior cortical nucleus L",
+    "posterior cortical nucleus L",
+    "medial nucleus L",
+    "amygdalohippocampal area L",
+    "amygdaloid complex R",
+    "anterior amygdaloid area R",
+    "central nuclear group R",
+    "lateral nucleus R",
+    "basolateral nucleus basal nucleus R",
+    "basomedial nucleus accessory basal nucleus R",
+    "anterior cortical nucleus R",
+    "posterior cortical nucleus R",
+    "medial nucleus R",
+    "amygdalohippocampal area R"
+   ]
+  },
+  "thalamus": {
+   "name": "Thalamus",
+   "system": "Deep gray matter",
+   "made_of": [
+    "thalamus L",
+    "anterior nuclear complex of thalamus L",
+    "lateral dorsal nucleus of thalamus L",
+    "mediodorsal nucleus of thalamus L",
+    "reuniens nucleus medioventral nucleus of thalamus L",
+    "lateral posterior nucleus of thalamus L",
+    "pulvinar of thalamus L",
+    "ventral anterior nucleus of thalamus L",
+    "ventral lateral nucleus of thalamus L",
+    "ventral posterior lateral nucleus L",
+    "ventral posterior medial nucleus L",
+    "dorsal lateral geniculate nucleus L",
+    "medial geniculate nuclei L",
+    "centromedian nucleus of thalamus L",
+    "parafascicular nucleus of thalamus L",
+    "midline nuclear complex L",
+    "thalamus R",
+    "anterior nuclear complex of thalamus R",
+    "lateral dorsal nucleus of thalamus R",
+    "mediodorsal nucleus of thalamus R",
+    "reuniens nucleus medioventral nucleus of thalamus R",
+    "lateral posterior nucleus of thalamus R",
+    "pulvinar of thalamus R",
+    "ventral anterior nucleus of thalamus R",
+    "ventral lateral nucleus of thalamus R",
+    "ventral posterior lateral nucleus R",
+    "ventral posterior medial nucleus R",
+    "dorsal lateral geniculate nucleus R",
+    "medial geniculate nuclei R",
+    "centromedian nucleus of thalamus R",
+    "parafascicular nucleus of thalamus R",
+    "midline nuclear complex R"
+   ]
+  },
+  "pineal-gland": {
+   "name": "Pineal gland and habenula",
+   "system": "Deep gray matter",
+   "made_of": [
+    "habenular nuclei L",
+    "pineal body L",
+    "habenular nuclei R",
+    "pineal body R"
+   ]
+  },
+  "subthalamic-nucleus": {
+   "name": "Subthalamic nucleus and zona incerta",
+   "system": "Deep gray matter",
+   "made_of": [
+    "zona incerta L",
+    "zona incerta R",
+    "subthalamic nucleus R",
+    "subthalamic nucleus L"
+   ]
+  },
+  "hypothalamus": {
+   "name": "Hypothalamus",
+   "system": "Deep gray matter",
+   "made_of": [
+    "supraoptic region of HTH L",
+    "preoptic region of HTH L",
+    "tuberal region of HTH L",
+    "supraoptic region of HTH R",
+    "hypothalamus L",
+    "hypothalamus R",
+    "mammillary region of HTH R",
+    "tuberal region of HTH R",
+    "preoptic region of HTH R",
+    "mammillary region of HTH L"
+   ]
+  },
+  "white-matter": {
+   "name": "White matter of the cerebrum",
+   "system": "White matter",
+   "made_of": [
+    "white matter of forebrain L",
+    "white matter of forebrain R"
+   ]
+  },
+  "anterior-commissure": {
+   "name": "Anterior commissure",
+   "system": "White matter",
+   "made_of": [
+    "anterior commissure L",
+    "anterior commissure R"
+   ]
+  },
+  "corpus-callosum": {
+   "name": "Corpus callosum",
+   "system": "White matter",
+   "made_of": [
+    "corpus callosum L",
+    "corpus callosum R"
+   ]
+  },
+  "fornix": {
+   "name": "Fornix and mammillothalamic tract",
+   "system": "White matter",
+   "made_of": [
+    "fornix L",
+    "mammillothalamic tract L",
+    "fornix R",
+    "mammillothalamic tract R"
+   ]
+  },
+  "optic-chiasm": {
+   "name": "Optic chiasm and tracts",
+   "system": "White matter",
+   "made_of": [
+    "optic tract L",
+    "optic tract R",
+    "optic chiasm"
+   ]
+  },
+  "lateral-ventricle": {
+   "name": "Lateral ventricle",
+   "system": "Fluid spaces",
+   "made_of": [
+    "anterior horn of lateral ventricle L",
+    "body of lateral ventricle L",
+    "posterior horn of lateral ventricle L",
+    "inferior horn of lateral ventricle L",
+    "atrium of lateral ventricle L",
+    "anterior horn of lateral ventricle R",
+    "body of lateral ventricle R",
+    "posterior horn of lateral ventricle R",
+    "inferior horn of lateral ventricle R",
+    "atrium of lateral ventricle R"
+   ]
+  },
+  "third-ventricle": {
+   "name": "Third ventricle",
+   "system": "Fluid spaces",
+   "made_of": [
+    "third ventricle L",
+    "third ventricle R"
+   ]
+  },
+  "vermis": {
+   "name": "Vermis",
+   "system": "Cerebellum",
+   "made_of": [
+    "cerebellar vermis L",
+    "cerebellar vermis R"
+   ]
+  },
+  "deep-cerebellar-nuclei": {
+   "name": "Deep cerebellar nuclei",
+   "system": "Cerebellum",
+   "made_of": [
+    "cerebellar deep nuclei L",
+    "cerebellar deep nuclei R"
+   ]
+  },
+  "cerebellar-peduncles": {
+   "name": "White matter and peduncles of the cerebellum",
+   "system": "Cerebellum",
+   "made_of": [
+    "white matter of hindbrain L",
+    "superior cerebellar peduncle brachium conjunctivum L",
+    "middle cerebellar peduncle L",
+    "inferior cerebellar peduncle L",
+    "white matter of hindbrain R",
+    "superior cerebellar peduncle brachium conjunctivum R",
+    "inferior cerebellar peduncle R",
+    "middle cerebellar peduncle R"
+   ]
+  },
+  "precentral-gyrus": {
+   "name": "Precentral gyrus",
+   "system": "Frontal lobe",
+   "made_of": [
+    "primary motor cortex L",
+    "primary motor cortex R"
+   ]
+  },
+  "superior-frontal-gyrus": {
+   "name": "Superior frontal gyrus",
+   "system": "Frontal lobe",
+   "made_of": [
+    "superior frontal gyrus L",
+    "superior frontal gyrus R"
+   ]
+  },
+  "middle-frontal-gyrus": {
+   "name": "Middle frontal gyrus",
+   "system": "Frontal lobe",
+   "made_of": [
+    "middle frontal gyrus L",
+    "middle frontal gyrus R"
+   ]
+  },
+  "inferior-frontal-gyrus": {
+   "name": "Inferior frontal gyrus",
+   "system": "Frontal lobe",
+   "made_of": [
+    "inferior frontal gyrus triangular part L",
+    "inferior frontal gyrus opercular part L",
+    "frontal operculum L",
+    "inferior frontal gyrus triangular part R",
+    "inferior frontal gyrus opercular part R",
+    "frontal operculum R"
+   ]
+  },
+  "straight-gyrus": {
+   "name": "Straight gyrus",
+   "system": "Frontal lobe",
+   "made_of": [
+    "gyrus rectus straight gyrus L",
+    "gyrus rectus straight gyrus R"
+   ]
+  },
+  "orbital-gyri": {
+   "name": "Orbital gyri",
+   "system": "Frontal lobe",
+   "made_of": [
+    "medial orbital gyrus L",
+    "anterior intermediate orbital gyrus L",
+    "posterior intermediate orbital gyrus L",
+    "lateral orbital gyrus L",
+    "medial orbital gyrus R",
+    "anterior intermediate orbital gyrus R",
+    "posterior intermediate orbital gyrus R",
+    "lateral orbital gyrus R"
+   ]
+  },
+  "paracentral-lobule": {
+   "name": "Paracentral lobule",
+   "system": "Frontal lobe",
+   "made_of": [
+    "paracentral lobule rostral part L",
+    "paracentral lobule caudal part L",
+    "paracentral lobule rostral part R",
+    "paracentral lobule caudal part R"
+   ]
+  },
+  "postcentral-gyrus": {
+   "name": "Postcentral gyrus",
+   "system": "Parietal lobe",
+   "made_of": [
+    "postcentral gyrus L",
+    "parietal operculum L",
+    "postcentral gyrus R",
+    "parietal operculum R"
+   ]
+  },
+  "superior-parietal-lobule": {
+   "name": "Superior parietal lobule",
+   "system": "Parietal lobe",
+   "made_of": [
+    "supraparietal lobule L",
+    "supraparietal lobule R"
+   ]
+  },
+  "supramarginal-gyrus": {
+   "name": "Supramarginal gyrus",
+   "system": "Parietal lobe",
+   "made_of": [
+    "supramarginal gyrus L",
+    "supramarginal gyrus R"
+   ]
+  },
+  "angular-gyrus": {
+   "name": "Angular gyrus",
+   "system": "Parietal lobe",
+   "made_of": [
+    "angular gyrus L",
+    "angular gyrus R"
+   ]
+  },
+  "precuneus": {
+   "name": "Precuneus",
+   "system": "Parietal lobe",
+   "made_of": [
+    "precuneus L",
+    "precuneus R"
+   ]
+  },
+  "superior-temporal-gyrus": {
+   "name": "Superior temporal gyrus",
+   "system": "Temporal lobe",
+   "made_of": [
+    "superior temporal gyrus L",
+    "planum temporale L",
+    "planum polare L",
+    "superior temporal gyrus R",
+    "planum temporale R",
+    "planum polare R"
+   ]
+  },
+  "middle-temporal-gyrus": {
+   "name": "Middle temporal gyrus",
+   "system": "Temporal lobe",
+   "made_of": [
+    "middle temporal gyrus L",
+    "middle temporal gyrus R"
+   ]
+  },
+  "inferior-temporal-gyrus": {
+   "name": "Inferior temporal gyrus",
+   "system": "Temporal lobe",
+   "made_of": [
+    "inferior temporal gyrus L",
+    "inferior temporal gyrus R"
+   ]
+  },
+  "fusiform-gyrus": {
+   "name": "Fusiform gyrus",
+   "system": "Temporal lobe",
+   "made_of": [
+    "occipitotemporal fusiform gyrus temporal part L",
+    "lateral occipitotemporal fusiform gyrus occipital part L",
+    "occipitotemporal fusiform gyrus temporal part R",
+    "lateral occipitotemporal fusiform gyrus occipital part R"
+   ]
+  },
+  "heschls-gyrus": {
+   "name": "Heschl's gyrus",
+   "system": "Temporal lobe",
+   "made_of": [
+    "transverse temporal gyrus Heschls gyrus L",
+    "transverse temporal gyrus Heschls gyrus R"
+   ]
+  },
+  "temporal-pole": {
+   "name": "Temporal pole",
+   "system": "Temporal lobe",
+   "made_of": [
+    "temporal pole L",
+    "temporal pole R"
+   ]
+  },
+  "occipital-pole": {
+   "name": "Occipital pole",
+   "system": "Occipital lobe",
+   "made_of": [
+    "occipital pole L",
+    "occipital pole R"
+   ]
+  },
+  "cuneus": {
+   "name": "Cuneus",
+   "system": "Occipital lobe",
+   "made_of": [
+    "cuneus L",
+    "cuneus R"
+   ]
+  },
+  "lingual-gyrus": {
+   "name": "Lingual gyrus",
+   "system": "Occipital lobe",
+   "made_of": [
+    "lingual gyrus medial occipitotemporal gyrus L",
+    "lingual gyrus medial occipitotemporal gyrus R"
+   ]
+  },
+  "outer-occipital-gyri": {
+   "name": "Outer occipital gyri",
+   "system": "Occipital lobe",
+   "made_of": [
+    "inferior occipital gyrus L",
+    "superior occipital gyrus L",
+    "inferior occipital gyrus R",
+    "superior occipital gyrus R"
+   ]
+  },
+  "cingulate-gyrus": {
+   "name": "Cingulate gyrus",
+   "system": "Hidden cortex",
+   "made_of": [
+    "cingulate gyrus rostral anterior part L",
+    "cingulate gyrus caudal posterior part L",
+    "ingulo parahippocampal isthmus L",
+    "subcallosal gyrus parolfactory gyrus L",
+    "paracingulate gyrus L",
+    "rostral gyrus L",
+    "cingulate gyrus rostral anterior part R",
+    "cingulate gyrus caudal posterior part R",
+    "ingulo parahippocampal isthmus R",
+    "subcallosal gyrus parolfactory gyrus R",
+    "paracingulate gyrus R",
+    "rostral gyrus R"
+   ]
+  },
+  "parahippocampal-gyrus": {
+   "name": "Parahippocampal gyrus",
+   "system": "Temporal lobe",
+   "made_of": [
+    "anterior parahippocampal gyrus L",
+    "posterior parahippocampal gyrus L",
+    "gyrus ambiens L",
+    "perirhinal gyrus rostral part of FuGt L",
+    "anterior parahippocampal gyrus R",
+    "posterior parahippocampal gyrus R",
+    "gyrus ambiens R",
+    "perirhinal gyrus rostral part of FuGt R"
+   ]
+  },
+  "midbrain": {
+   "name": "Midbrain",
+   "system": "Brain stem",
+   "made_of": [
+    "pretectal region L",
+    "pretectal region R",
+    "midbrain tegmentum R",
+    "midbrain tegmentum L"
+   ]
+  },
+  "substantia-nigra": {
+   "name": "Substantia nigra",
+   "system": "Brain stem",
+   "made_of": [
+    "substantia nigra L",
+    "substantia nigra R"
+   ]
+  },
+  "colliculi": {
+   "name": "Colliculi",
+   "system": "Brain stem",
+   "made_of": [
+    "superior colliculus L",
+    "superior colliculus R",
+    "inferior colliculus R",
+    "inferior colliculus L"
+   ]
+  },
+  "cerebral-peduncle": {
+   "name": "Cerebral peduncle",
+   "system": "Brain stem",
+   "made_of": [
+    "cerebral peduncle crus cerebri L",
+    "cerebral peduncle crus cerebri R"
+   ]
+  },
+  "cerebral-aqueduct": {
+   "name": "Cerebral aqueduct",
+   "system": "Fluid spaces",
+   "made_of": [
+    "cerebral aqueduct L",
+    "cerebral aqueduct R"
+   ]
+  },
+  "cerebellar-hemisphere": {
+   "name": "Cerebellar hemisphere",
+   "system": "Cerebellum",
+   "made_of": [
+    "paravermis of cerebellum L",
+    "lateral hemisphere of cerebellum L",
+    "paravermis of cerebellum R",
+    "lateral hemisphere of cerebellum R"
+   ]
+  },
+  "pons": {
+   "name": "Pons",
+   "system": "Brain stem",
+   "made_of": [
+    "basilar part of pons L",
+    "pontine tegmentum L",
+    "basilar part of pons R",
+    "pontine tegmentum R"
+   ]
+  },
+  "medulla": {
+   "name": "Medulla oblongata",
+   "system": "Brain stem",
+   "made_of": [
+    "pyramidal part of medulla oblongata L",
+    "tegmentum of medulla oblongata L",
+    "pyramidal part of medulla oblongata R",
+    "tegmentum of medulla oblongata R"
+   ]
+  },
+  "inferior-olive": {
+   "name": "Inferior olive",
+   "system": "Brain stem",
+   "made_of": [
+    "inferior olive L",
+    "inferior olive R"
+   ]
+  },
+  "fourth-ventricle": {
+   "name": "Fourth ventricle",
+   "system": "Fluid spaces",
+   "made_of": [
+    "fourth ventricle L",
+    "central canal of medulla oblongata L",
+    "fourth ventricle R",
+    "central canal of medulla oblongata R"
+   ]
+  },
+  "frontal-pole": {
+   "name": "Frontal pole",
+   "system": "Frontal lobe",
+   "made_of": [
+    "frontomarginal gyrus L",
+    "frontal pole L",
+    "frontomarginal gyrus R",
+    "frontal pole R"
+   ]
+  },
+  "optic-radiation": {
+   "name": "Optic radiation",
+   "system": "White matter",
+   "made_of": [
+    "optic radiation L",
+    "optic radiation R"
+   ]
+  },
+  "hippocampus": {
+   "name": "Hippocampus",
+   "system": "Hidden cortex",
+   "made_of": [
+    "head of hippocampus L",
+    "body of hippocampus L",
+    "tail of hippocampus L",
+    "head of hippocampus R",
+    "body of hippocampus R",
+    "tail of hippocampus R"
+   ]
+  },
+  "red-nucleus": {
+   "name": "Red nucleus",
+   "system": "Brain stem",
+   "made_of": [
+    "red nucleus R",
+    "red nucleus L"
+   ]
+  }
+ },
+ "lungs": {
+  "hilum": {
+   "name": "Hilum",
+   "system": "Airways",
+   "made_of": [
+    "hilum L",
+    "hilum upper L",
+    "hilum lower L",
+    "hilum R",
+    "hilum middle R",
+    "hilum lower R",
+    "hilum upper R"
+   ]
+  },
+  "superior-lingular-segment": {
+   "name": "Superior lingular segment",
+   "system": "Upper lobes",
+   "made_of": [
+    "left lingula superior bronchopulmonary segment"
+   ]
+  },
+  "posterior-segment": {
+   "name": "Posterior segment",
+   "system": "Upper lobes",
+   "made_of": [
+    "left posterior bronchopulmonary segment",
+    "right posterior bronchopulmonary segment"
+   ]
+  },
+  "anterior-segment": {
+   "name": "Anterior segment",
+   "system": "Upper lobes",
+   "made_of": [
+    "left anterior bronchopulmonary segment",
+    "right anterior bronchopulmonary segment"
+   ]
+  },
+  "apical-segment": {
+   "name": "Apical segment",
+   "system": "Upper lobes",
+   "made_of": [
+    "left apical bronchopulmonary segment",
+    "right apical bronchopulmonary segment"
+   ]
+  },
+  "inferior-lingular-segment": {
+   "name": "Inferior lingular segment",
+   "system": "Upper lobes",
+   "made_of": [
+    "left lingula inferior bronchopulmonary segment"
+   ]
+  },
+  "anterior-basal-segment": {
+   "name": "Anterior basal segment",
+   "system": "Lower lobes",
+   "made_of": [
+    "left anterior basal bronchopulmonary segment",
+    "right anterior basal bronchopulmonary segment"
+   ]
+  },
+  "lateral-basal-segment": {
+   "name": "Lateral basal segment",
+   "system": "Lower lobes",
+   "made_of": [
+    "left lateral basal bronchopulmonary segment",
+    "right lateral basal bronchopulmonary segment"
+   ]
+  },
+  "medial-basal-segment": {
+   "name": "Medial basal segment",
+   "system": "Lower lobes",
+   "made_of": [
+    "left medial basal bronchopulmonary segment",
+    "right medial basal bronchopulmonary segment"
+   ]
+  },
+  "posterior-basal-segment": {
+   "name": "Posterior basal segment",
+   "system": "Lower lobes",
+   "made_of": [
+    "left posetrior basal bronchopulmonary segment",
+    "right posterior basal bronchopulmonary segment"
+   ]
+  },
+  "superior-segment": {
+   "name": "Superior segment",
+   "system": "Lower lobes",
+   "made_of": [
+    "left superior bronchopulmonary segment",
+    "right superior bronchopulmonary segment"
+   ]
+  },
+  "lateral-segment": {
+   "name": "Lateral segment",
+   "system": "Middle lobe of the right lung",
+   "made_of": [
+    "right lateral bronchopulmonary segment"
+   ]
+  },
+  "medial-segment": {
+   "name": "Medial segment",
+   "system": "Middle lobe of the right lung",
+   "made_of": [
+    "right medial bronchopulmonary segment"
+   ]
+  },
+  "lobar-bronchi": {
+   "name": "Lobar bronchi",
+   "system": "Airways",
+   "made_of": [
+    "cartilage of the lobar bronchus L",
+    "left superior lobar bronchus",
+    "left inferior lobar bronchus",
+    "left lingular bronchus",
+    "cartilage of the lobar bronchus R",
+    "right intermediate bronchus",
+    "right middle lobar bronchus",
+    "right superior lobar bronchus",
+    "right lower lobar bronchus"
+   ]
+  },
+  "segmental-bronchi": {
+   "name": "Segmental bronchi and their branches",
+   "system": "Airways",
+   "made_of": [
+    "cartilage of the tertiary bronchus L",
+    "left superior bronchus",
+    "left posterior basal bronchus",
+    "left medial basal bronchus",
+    "left apical bronchus",
+    "left anterior bronchus",
+    "left lingula superior bronchus",
+    "left lingula inferior bronchus",
+    "left lateral basal bronchus",
+    "left anterior basal bronchus",
+    "cartilage of the tertiary bronchus R",
+    "right anterior bronchus",
+    "right lateral basal bronchus",
+    "right lateral bronchus",
+    "right medial basal bronchus",
+    "right medial bronchus",
+    "right posterior basal",
+    "right posterior bronchus",
+    "right superior bronchus",
+    "right apical bronchus",
+    "right anterior basal bronchus"
+   ]
+  },
+  "main-bronchus": {
+   "name": "Main bronchi",
+   "system": "Airways",
+   "made_of": [
+    "bronchus",
+    "left main bronchus",
+    "cartilage of the main bronchus L",
+    "right main bronchus",
+    "cartilage of the main bronchus R"
+   ]
+  },
+  "trachea": {
+   "name": "Windpipe (trachea)",
+   "system": "Airways",
+   "made_of": [
+    "trachea",
+    "tracheal cartilage"
+   ]
+  },
+  "carina": {
+   "name": "Carina",
+   "system": "Airways",
+   "made_of": [
+    "carina"
+   ]
+  },
+  "lung-arteries": {
+   "name": "Pulmonary arteries",
+   "system": "Vessels",
+   "made_of": [
+    "pulmonary artery and its branches inside the lung"
+   ]
+  },
+  "lung-veins": {
+   "name": "Pulmonary veins",
+   "system": "Vessels",
+   "made_of": [
+    "superior and inferior pulmonary vein and their branches inside the lung"
+   ]
+  },
+  "right-upper-lobe": {
+   "name": "Upper lobe of the right lung",
+   "system": "Lobes",
+   "made_of": [
+    "apical, posterior and anterior segments of the right lung"
+   ]
+  },
+  "right-middle-lobe": {
+   "name": "Middle lobe of the right lung",
+   "system": "Lobes",
+   "made_of": [
+    "lateral and medial segments"
+   ]
+  },
+  "right-lower-lobe": {
+   "name": "Lower lobe of the right lung",
+   "system": "Lobes",
+   "made_of": [
+    "superior segment and four basal segments of the right lung"
+   ]
+  },
+  "left-upper-lobe": {
+   "name": "Upper lobe of the left lung",
+   "system": "Lobes",
+   "made_of": [
+    "apical, posterior, anterior and two lingular segments of the left lung"
+   ]
+  },
+  "left-lower-lobe": {
+   "name": "Lower lobe of the left lung",
+   "system": "Lobes",
+   "made_of": [
+    "superior segment and the basal segments of the left lung"
+   ]
+  }
+ },
+ "kidney": {
+  "capsule": {
+   "name": "Capsule",
+   "system": "Outside",
+   "made_of": [
+    "kidney capsule L"
+   ]
+  },
+  "hilum": {
+   "name": "Hilum",
+   "system": "Outside",
+   "made_of": [
+    "hilum of kidney L"
+   ]
+  },
+  "columns": {
+   "name": "Renal columns",
+   "system": "Inside",
+   "made_of": [
+    "renal column L"
+   ]
+  },
+  "cortex": {
+   "name": "Cortex",
+   "system": "Outside",
+   "made_of": [
+    "outer cortex of kidney L"
+   ]
+  },
+  "papilla": {
+   "name": "Renal papillae",
+   "system": "Inside",
+   "made_of": [
+    "renal papilla L a",
+    "renal papilla L b",
+    "renal papilla L c",
+    "renal papilla L d",
+    "renal papilla L e",
+    "renal papilla L f",
+    "renal papilla L g",
+    "renal papilla L h",
+    "renal papilla L i"
+   ]
+  },
+  "pyramid": {
+   "name": "Renal pyramids",
+   "system": "Inside",
+   "made_of": [
+    "renal pyramid L a",
+    "renal pyramid L b",
+    "renal pyramid L c",
+    "renal pyramid L d",
+    "renal pyramid L e",
+    "renal pyramid L f",
+    "renal pyramid L g",
+    "renal pyramid L h",
+    "renal pyramid L i"
+   ]
+  },
+  "renal-pelvis": {
+   "name": "Renal pelvis",
+   "system": "The way out",
+   "made_of": [
+    "renal pelvis L"
+   ]
+  },
+  "major-calyx": {
+   "name": "Major calyces",
+   "system": "The way out",
+   "made_of": [
+    "major calyx L a",
+    "major calyx L b",
+    "major calyx L c"
+   ]
+  },
+  "minor-calyx": {
+   "name": "Minor calyces",
+   "system": "The way out",
+   "made_of": [
+    "minor calyx L a",
+    "minor calyx L b",
+    "minor calyx L c",
+    "minor calyx L d",
+    "minor calyx L e",
+    "minor calyx L f",
+    "minor calyx L g",
+    "minor calyx L h",
+    "minor calyx L i"
+   ]
+  },
+  "ureter": {
+   "name": "Ureter",
+   "system": "The way out",
+   "made_of": [
+    "ureter L"
+   ]
+  },
+  "renal-artery": {
+   "name": "Renal artery",
+   "system": "Vessels",
+   "made_of": [
+    "renal artery and its branches"
+   ]
+  },
+  "renal-vein": {
+   "name": "Renal vein",
+   "system": "Vessels",
+   "made_of": [
+    "renal vein"
+   ]
+  },
+  "adrenal-gland": {
+   "name": "Adrenal gland",
+   "system": "Beside the kidney",
+   "made_of": [
+    "adrenal gland, a gland of its own that sits against the kidney"
+   ]
+  }
+ },
+ "female": {
+  "uterus": {
+   "name": "Uterus",
+   "system": "Uterus",
+   "made_of": [
+    "body and rounded top (fundus) of the uterus: the thick muscle wall with its thin outer skin"
+   ]
+  },
+  "uterine-lining": {
+   "name": "Lining of the uterus (endometrium)",
+   "system": "Uterus",
+   "made_of": [
+    "lining of the cavity of the uterus"
+   ]
+  },
+  "cervix": {
+   "name": "Cervix",
+   "system": "Uterus",
+   "made_of": [
+    "neck of the uterus with the canal that runs through it"
+   ]
+  },
+  "fallopian-tube": {
+   "name": "Fallopian tube",
+   "system": "Tubes and ovaries",
+   "made_of": [
+    "tube from the uterus to the ovary: narrow inner part, wide outer part, funnel"
+   ]
+  },
+  "fimbriae": {
+   "name": "Fimbriae",
+   "system": "Tubes and ovaries",
+   "made_of": [
+    "fringe around the open end of the fallopian tube"
+   ]
+  },
+  "ovary": {
+   "name": "Ovary",
+   "system": "Tubes and ovaries",
+   "made_of": [
+    "ovary, its surface and its cut face"
+   ]
+  },
+  "follicles": {
+   "name": "Follicles",
+   "system": "Tubes and ovaries",
+   "made_of": [
+    "sacs of several sizes inside the ovary, each with an egg cell"
+   ]
+  },
+  "corpus-luteum": {
+   "name": "Corpus luteum",
+   "system": "Tubes and ovaries",
+   "made_of": [
+    "yellow body left in the ovary after an egg is released"
+   ]
+  },
+  "vagina": {
+   "name": "Vagina",
+   "system": "Vagina and clitoris",
+   "made_of": [
+    "muscular canal from the cervix to the outside, with its cross folds"
+   ]
+  },
+  "clitoris": {
+   "name": "Clitoris",
+   "system": "Vagina and clitoris",
+   "made_of": [
+    "glans, body and the two legs (crura) of the clitoris"
+   ]
+  },
+  "vestibular-bulbs": {
+   "name": "Bulbs of the vestibule",
+   "system": "Vagina and clitoris",
+   "made_of": [
+    "two masses of spongy tissue on either side of the opening of the vagina"
+   ]
+  },
+  "vestibular-glands": {
+   "name": "Greater vestibular glands (Bartholin glands)",
+   "system": "Vagina and clitoris",
+   "made_of": [
+    "two pea-sized glands beside the opening of the vagina, also called Bartholin glands"
+   ]
+  },
+  "broad-ligament": {
+   "name": "Broad ligament",
+   "system": "Ligaments",
+   "made_of": [
+    "double sheet of lining that drapes over the uterus and tubes and reaches the walls of the pelvis"
+   ]
+  },
+  "ovarian-ligament": {
+   "name": "Ligament of the ovary",
+   "system": "Ligaments",
+   "made_of": [
+    "cord from the ovary to the uterus"
+   ]
+  },
+  "round-ligament": {
+   "name": "Round ligament of the uterus",
+   "system": "Ligaments",
+   "made_of": [
+    "cord from the uterus through the groin"
+   ]
+  },
+  "suspensory-ligament": {
+   "name": "Suspensory ligament of the ovary",
+   "system": "Ligaments",
+   "made_of": [
+    "fold of lining that carries the vessels of the ovary"
+   ]
+  },
+  "uterosacral-ligament": {
+   "name": "Uterosacral ligament",
+   "system": "Ligaments",
+   "made_of": [
+    "band from the cervix back to the sacrum"
+   ]
+  },
+  "uterine-artery": {
+   "name": "Uterine artery",
+   "system": "Vessels",
+   "made_of": [
+    "uterine artery and its branches to uterus, cervix and vagina"
+   ]
+  },
+  "uterine-veins": {
+   "name": "Uterine veins",
+   "system": "Vessels",
+   "made_of": [
+    "veins along the sides of the uterus"
+   ]
+  },
+  "ovarian-artery": {
+   "name": "Ovarian artery",
+   "system": "Vessels",
+   "made_of": [
+    "ovarian artery"
+   ]
+  },
+  "ovarian-vein": {
+   "name": "Ovarian vein",
+   "system": "Vessels",
+   "made_of": [
+    "ovarian vein"
+   ]
+  },
+  "bladder": {
+   "name": "Bladder",
+   "system": "Neighbors",
+   "made_of": [
+    "urinary bladder, in front of the uterus"
+   ]
+  },
+  "urethra": {
+   "name": "Urethra",
+   "system": "Neighbors",
+   "made_of": [
+    "the short urethra of a woman"
+   ]
+  },
+  "rectum": {
+   "name": "Rectum",
+   "system": "Neighbors",
+   "made_of": [
+    "rectum, behind the uterus and vagina"
+   ]
+  },
+  "pelvic-floor": {
+   "name": "Pelvic floor (levator ani)",
+   "system": "Neighbors",
+   "made_of": [
+    "levator ani, the main muscle of the pelvic floor, in a woman"
+   ]
+  },
+  "pelvis": {
+   "name": "Pelvis",
+   "system": "Neighbors",
+   "made_of": [
+    "hip bones, sacrum and tailbone of a woman"
+   ]
+  }
+ },
+ "male": {
+  "testis": {
+   "name": "Testis",
+   "system": "Testis",
+   "made_of": [
+    "testis with its tough white coat (tunica albuginea)"
+   ]
+  },
+  "seminiferous-tubules": {
+   "name": "Seminiferous tubules",
+   "system": "Testis",
+   "made_of": [
+    "coiled threads packed in wedge-shaped lobules inside the testis"
+   ]
+  },
+  "rete-testis": {
+   "name": "Rete testis",
+   "system": "Testis",
+   "made_of": [
+    "net of channels at the back edge of the testis, and the small ducts that lead out of it"
+   ]
+  },
+  "epididymis": {
+   "name": "Epididymis",
+   "system": "Testis",
+   "made_of": [
+    "head, body and tail of the coiled tube behind the testis"
+   ]
+  },
+  "sperm-duct": {
+   "name": "Sperm duct (vas deferens)",
+   "system": "The way out",
+   "made_of": [
+    "sperm duct from the tail of the epididymis to the prostate, with its wide end part (ampulla)"
+   ]
+  },
+  "ejaculatory-duct": {
+   "name": "Ejaculatory duct",
+   "system": "The way out",
+   "made_of": [
+    "short duct through the prostate, formed where sperm duct and seminal vesicle join"
+   ]
+  },
+  "urethra": {
+   "name": "Urethra",
+   "system": "The way out",
+   "made_of": [
+    "the long urethra of a man: its part in the prostate, its short part in the pelvic floor, its part in the penis"
+   ]
+  },
+  "seminal-vesicle": {
+   "name": "Seminal vesicle",
+   "system": "Prostate and glands",
+   "made_of": [
+    "seminal vesicle, a folded tube behind the bladder"
+   ]
+  },
+  "prostate-outer-zone": {
+   "name": "Outer zone of the prostate (peripheral zone)",
+   "system": "Prostate and glands",
+   "made_of": [
+    "peripheral zone of the prostate"
+   ]
+  },
+  "prostate-central-zone": {
+   "name": "Central zone of the prostate",
+   "system": "Prostate and glands",
+   "made_of": [
+    "central zone of the prostate, around the ejaculatory ducts"
+   ]
+  },
+  "prostate-transition-zone": {
+   "name": "Transition zone of the prostate",
+   "system": "Prostate and glands",
+   "made_of": [
+    "transition zone of the prostate, on both sides of the urethra"
+   ]
+  },
+  "prostate-front": {
+   "name": "Front of the prostate (fibromuscular stroma)",
+   "system": "Prostate and glands",
+   "made_of": [
+    "anterior fibromuscular stroma: the part of the prostate without glands"
+   ]
+  },
+  "bulbourethral-glands": {
+   "name": "Bulbourethral glands",
+   "system": "Prostate and glands",
+   "made_of": [
+    "two pea-sized glands below the prostate, also called Cowper glands"
+   ]
+  },
+  "corpora-cavernosa": {
+   "name": "Corpora cavernosa",
+   "system": "Penis",
+   "made_of": [
+    "two columns of spongy tissue side by side, with the legs (crura) that fix them to the hip bones"
+   ]
+  },
+  "corpus-spongiosum": {
+   "name": "Corpus spongiosum",
+   "system": "Penis",
+   "made_of": [
+    "column of spongy tissue around the urethra, with the bulb at its back end"
+   ]
+  },
+  "glans": {
+   "name": "Glans",
+   "system": "Penis",
+   "made_of": [
+    "glans: the rounded end of the corpus spongiosum"
+   ]
+  },
+  "cremaster": {
+   "name": "Cremaster muscle",
+   "system": "Cord and vessels",
+   "made_of": [
+    "thin loops of muscle around the spermatic cord"
+   ]
+  },
+  "testicular-artery": {
+   "name": "Testicular artery",
+   "system": "Cord and vessels",
+   "made_of": [
+    "testicular artery"
+   ]
+  },
+  "testicular-veins": {
+   "name": "Testicular veins",
+   "system": "Cord and vessels",
+   "made_of": [
+    "net of veins around the testicular artery (pampiniform plexus) and the vein it joins into"
+   ]
+  },
+  "penile-vessels": {
+   "name": "Vessels of the penis",
+   "system": "Cord and vessels",
+   "made_of": [
+    "dorsal arteries, deep arteries and deep dorsal vein of the penis"
+   ]
+  },
+  "bladder": {
+   "name": "Bladder",
+   "system": "Neighbors",
+   "made_of": [
+    "urinary bladder, above the prostate"
+   ]
+  },
+  "rectum": {
+   "name": "Rectum",
+   "system": "Neighbors",
+   "made_of": [
+    "rectum, behind the prostate"
+   ]
+  },
+  "pelvic-floor": {
+   "name": "Pelvic floor (levator ani)",
+   "system": "Neighbors",
+   "made_of": [
+    "levator ani, the main muscle of the pelvic floor, in a man"
+   ]
+  },
+  "pelvis": {
+   "name": "Pelvis",
+   "system": "Neighbors",
+   "made_of": [
+    "hip bones, sacrum and tailbone of a man"
+   ]
+  },
+  "sperm-duct-end": {
+   "name": "Pelvic part of the ductus deferens",
+   "system": "The way out",
+   "made_of": [
+    "the last stretch of the sperm duct, behind the bladder"
+   ]
+  },
+  "urethra-penis": {
+   "name": "Spongy urethra",
+   "system": "The way out",
+   "made_of": [
+    "the part of the urethra inside the corpus spongiosum"
+   ]
+  },
+  "deep-arteries": {
+   "name": "Deep arteries of the penis",
+   "system": "Cord and vessels",
+   "made_of": [
+    "the artery in the middle of each corpus cavernosum"
+   ]
+  }
+ },
+ "heart": {
+  "left-ventricle": {
+   "name": "Left ventricle",
+   "system": "Left ventricle",
+   "made_of": [
+    "left ventricle"
+   ]
+  },
+  "right-ventricle": {
+   "name": "Right ventricle",
+   "system": "Right ventricle",
+   "made_of": [
+    "right ventricle"
+   ]
+  },
+  "aorta": {
+   "name": "Aorta",
+   "system": "Great vessels",
+   "made_of": [
+    "aorta"
+   ]
+  },
+  "pulmonary-arteries": {
+   "name": "Pulmonary trunk and arteries",
+   "system": "Great vessels",
+   "made_of": [
+    "pulmonary trunk and arteries"
+   ]
+  },
+  "right-atrium-front": {
+   "name": "Right atrium, front",
+   "system": "Atria",
+   "made_of": [
+    "right atrium, front"
+   ]
+  },
+  "mitral-valve": {
+   "name": "Mitral valve",
+   "system": "Septum and valves",
+   "made_of": [
+    "mitral valve"
+   ]
+  },
+  "tricuspid-valve": {
+   "name": "Tricuspid valve",
+   "system": "Septum and valves",
+   "made_of": [
+    "tricuspid valve"
+   ]
+  },
+  "aortic-valve": {
+   "name": "Aortic valve",
+   "system": "Septum and valves",
+   "made_of": [
+    "aortic valve"
+   ]
+  },
+  "pulmonary-valve": {
+   "name": "Pulmonary valve",
+   "system": "Septum and valves",
+   "made_of": [
+    "pulmonary valve"
+   ]
+  },
+  "interventricular-septum": {
+   "name": "Wall between the ventricles",
+   "system": "Septum and valves",
+   "made_of": [
+    "wall between the ventricles"
+   ]
+  },
+  "left-atrium": {
+   "name": "Left atrium",
+   "system": "Atria",
+   "made_of": [
+    "left atrium"
+   ]
+  },
+  "superior-vena-cava": {
+   "name": "Superior vena cava",
+   "system": "Great vessels",
+   "made_of": [
+    "superior vena cava"
+   ]
+  },
+  "left-anterior-descending-artery": {
+   "name": "Left anterior descending artery",
+   "system": "Left ventricle",
+   "made_of": [
+    "left anterior descending artery"
+   ]
+  },
+  "right-coronary-artery": {
+   "name": "Right coronary artery",
+   "system": "Right ventricle",
+   "made_of": [
+    "right coronary artery"
+   ]
+  },
+  "surface-fat": {
+   "name": "Surface fat",
+   "system": "Fat",
+   "made_of": [
+    "surface fat"
+   ]
+  },
+  "mitral-cords": {
+   "name": "Cords of the mitral valve",
+   "system": "Septum and valves",
+   "made_of": [
+    "cords of the mitral valve"
+   ]
+  },
+  "tricuspid-cords": {
+   "name": "Cords of the tricuspid valve",
+   "system": "Septum and valves",
+   "made_of": [
+    "cords of the tricuspid valve"
+   ]
+  },
+  "papillary-muscles-left": {
+   "name": "Papillary muscles, left",
+   "system": "Septum and valves",
+   "made_of": [
+    "papillary muscles, left"
+   ]
+  },
+  "papillary-muscles-right": {
+   "name": "Papillary muscles, right",
+   "system": "Septum and valves",
+   "made_of": [
+    "papillary muscles, right"
+   ]
+  },
+  "right-atrium-back": {
+   "name": "Right atrium, back",
+   "system": "Atria",
+   "made_of": [
+    "right atrium, back"
+   ]
+  },
+  "oval-fossa": {
+   "name": "Oval fossa",
+   "system": "Atria",
+   "made_of": [
+    "oval fossa"
+   ]
+  },
+  "left-auricle": {
+   "name": "Left auricle",
+   "system": "Atria",
+   "made_of": [
+    "left auricle"
+   ]
+  },
+  "pulmonary-veins-left": {
+   "name": "Left pulmonary veins",
+   "system": "Atria",
+   "made_of": [
+    "left pulmonary veins"
+   ]
+  },
+  "pulmonary-veins-right": {
+   "name": "Right pulmonary veins",
+   "system": "Atria",
+   "made_of": [
+    "right pulmonary veins"
+   ]
+  },
+  "inferior-vena-cava": {
+   "name": "Inferior vena cava",
+   "system": "Atria",
+   "made_of": [
+    "inferior vena cava"
+   ]
+  },
+  "arch-branches": {
+   "name": "Arteries of the arch",
+   "system": "Great vessels",
+   "made_of": [
+    "arteries of the arch"
+   ]
+  },
+  "left-main-coronary-artery": {
+   "name": "Left main coronary artery",
+   "system": "Left ventricle",
+   "made_of": [
+    "left main coronary artery"
+   ]
+  },
+  "circumflex-artery": {
+   "name": "Circumflex artery",
+   "system": "Left ventricle",
+   "made_of": [
+    "circumflex artery"
+   ]
+  },
+  "posterior-interventricular-artery": {
+   "name": "Posterior interventricular artery",
+   "system": "Septum and valves",
+   "made_of": [
+    "posterior interventricular artery"
+   ]
+  },
+  "great-cardiac-vein": {
+   "name": "Great cardiac vein",
+   "system": "Left ventricle",
+   "made_of": [
+    "great cardiac vein"
+   ]
+  },
+  "coronary-sinus": {
+   "name": "Coronary sinus",
+   "system": "Left ventricle",
+   "made_of": [
+    "coronary sinus"
+   ]
+  },
+  "middle-cardiac-vein": {
+   "name": "Middle cardiac vein",
+   "system": "Septum and valves",
+   "made_of": [
+    "middle cardiac vein"
+   ]
+  },
+  "small-cardiac-veins": {
+   "name": "Small and anterior cardiac veins",
+   "system": "Right ventricle",
+   "made_of": [
+    "small and anterior cardiac veins"
+   ]
+  },
+  "sinoatrial-node": {
+   "name": "Sinoatrial node",
+   "system": "Conducting system"
+  },
+  "atrioventricular-node": {
+   "name": "Atrioventricular node",
+   "system": "Conducting system"
+  },
+  "atrioventricular-bundle": {
+   "name": "Atrioventricular bundle",
+   "system": "Conducting system"
+  },
+  "left-bundle-branch": {
+   "name": "Left bundle branch",
+   "system": "Conducting system"
+  },
+  "right-bundle-branch": {
+   "name": "Right bundle branch",
+   "system": "Conducting system"
+  },
+  "subendocardial-branches": {
+   "name": "Subendocardial branches",
+   "system": "Conducting system"
+  }
+ },
+ "additions": {
+  "pituitary-gland": {
+   "name": "Pituitary gland",
+   "system": "Brain",
+   "made_of": [
+    "the gland on its stalk below the hypothalamus, front and back lobe in one piece, 13 mm wide and 5 mm high"
+   ]
+  },
+  "surface-arteries": {
+   "name": "Surface arteries",
+   "system": "Brain",
+   "made_of": [
+    "branches of the front, middle and back cerebral arteries that lie in the grooves on the outside of one half of the brain"
+   ]
+  },
+  "surface-veins": {
+   "name": "Surface veins",
+   "system": "Brain",
+   "made_of": [
+    "veins that lie in the grooves on the outside of one half of the brain and run to its top edge or to the side groove; the large channel they empty into is not shown"
+   ]
+  },
+  "arachnoid": {
+   "name": "Arachnoid membrane",
+   "system": "Brain",
+   "made_of": [
+    "the thin membrane that bridges the grooves of one half of the brain, shown only where it bridges a groove"
+   ]
+  },
+  "base-arteries": {
+   "name": "Arteries at the base",
+   "system": "Brain",
+   "made_of": [
+    "the two vertebral arteries, the basilar artery, the ends of the two internal carotid arteries, the arterial circle and the starts of the cerebral arteries and of branches to the cerebellum, all cut short"
+   ]
+  },
+  "nerve-roots": {
+   "name": "Cranial nerve stumps (III, V, VI)",
+   "system": "Brain",
+   "made_of": [
+    "the stumps of three of the twelve cranial nerves of one side where they leave the brain stem: oculomotor (third), trigeminal (fifth) and abducens (sixth)"
+   ]
+  },
+  "sinus-fat": {
+   "name": "Renal sinus fat",
+   "system": "Kidney",
+   "made_of": [
+    "the fat that fills the hollow of the kidney around the cups, the funnel and the vessels"
+   ]
+  },
+  "cardinal-ligament": {
+   "name": "Cardinal ligament",
+   "system": "Female",
+   "made_of": [
+    "fan of connective tissue on each side, from the cervix and the top of the vagina to the side wall of the pelvis, at the foot of the broad ligament and around the vessels of the uterus"
+   ]
+  },
+  "female-ureters": {
+   "name": "Lower ends of the ureters",
+   "system": "Female",
+   "made_of": [
+    "the lower ends of the two ureters of a woman, shown as neighbors: they pass under the uterine arteries beside the cervix and enter the bladder"
+   ]
+  },
+  "clitoral-nerves": {
+   "name": "Dorsal nerves of the clitoris",
+   "system": "Female",
+   "made_of": [
+    "the two nerves that run along the legs and on top of the body of the clitoris to its tip"
+   ]
+  },
+  "male-ureters": {
+   "name": "Lower ends of the ureters",
+   "system": "Male",
+   "made_of": [
+    "the lower ends of the two ureters of a man, shown as neighbors: the sperm ducts cross in front of them behind the bladder"
+   ]
+  },
+  "penile-nerves": {
+   "name": "Dorsal nerves of the penis",
+   "system": "Male",
+   "made_of": [
+    "the two nerves that run along the top of the penis, beside its arteries, and fan out into many strands on the way to the glans"
+   ]
+  },
+  "prostate-nerves": {
+   "name": "Nerve bundles of the prostate",
+   "system": "Male",
+   "made_of": [
+    "the bundles of nerves and small vessels that run down along the two back corners of the prostate, on to the spongy bodies of the penis (cavernous nerves)"
+   ]
+  },
+  "perineal-membrane": {
+   "name": "Perineal membrane",
+   "system": "Male",
+   "made_of": [
+    "the three-cornered sheet of tissue stretched between the arms of the pubic arch, with the muscle that lies on it: the urethra passes through it, the bulb hangs on it and the bulbourethral glands sit just above it"
+   ]
+  },
+  "root-muscles": {
+   "name": "Muscles of the root",
+   "system": "Male",
+   "made_of": [
+    "the thin muscles that wrap the bulb (bulbospongiosus) and the two legs (ischiocavernosus) at the root of the penis"
+   ]
+  },
+  "testis-sac": {
+   "name": "Sac around the testis (tunica vaginalis)",
+   "system": "Male",
+   "made_of": [
+    "the thin, clear, double-walled sac that covers the front and sides of the testis"
+   ]
+  },
+  "peritoneum": {
+   "name": "Peritoneum",
+   "system": "Female",
+   "made_of": [
+    "the thin clear skin that lines the pelvis of a woman from above and drapes over the bladder, the uterus and the front of the rectum; between them it dips into two pouches, a shallow one between bladder and uterus and a deeper one between uterus and rectum; on each side it goes on into the broad ligament"
+   ]
+  }
+ },
+ "additions-2": {
+  "cardinal-ligament": {
+   "name": "Cardinal ligament",
+   "system": "Female",
+   "made_of": [
+    "fan of connective tissue on each side, from the cervix and the top of the vagina to the side wall of the pelvis, at the foot of the broad ligament and around the vessels of the uterus"
+   ]
+  },
+  "female-ureters": {
+   "name": "Lower ends of the ureters",
+   "system": "Female",
+   "made_of": [
+    "the lower ends of the two ureters of a woman, shown as neighbors: they pass under the uterine arteries beside the cervix and enter the bladder"
+   ]
+  },
+  "clitoral-nerves": {
+   "name": "Dorsal nerves of the clitoris",
+   "system": "Female",
+   "made_of": [
+    "the two nerves that run along the legs and on top of the body of the clitoris to its tip"
+   ]
+  },
+  "male-ureters": {
+   "name": "Lower ends of the ureters",
+   "system": "Male",
+   "made_of": [
+    "the lower ends of the two ureters of a man, shown as neighbors: the sperm ducts cross in front of them behind the bladder"
+   ]
+  },
+  "penile-nerves": {
+   "name": "Dorsal nerves of the penis",
+   "system": "Male",
+   "made_of": [
+    "the two nerves that run along the top of the penis, beside its arteries, and fan out into many strands on the way to the glans"
+   ]
+  },
+  "prostate-nerves": {
+   "name": "Nerve bundles of the prostate",
+   "system": "Male",
+   "made_of": [
+    "the bundles of nerves and small vessels that run down along the two back corners of the prostate, on to the spongy bodies of the penis (cavernous nerves)"
+   ]
+  },
+  "perineal-membrane": {
+   "name": "Perineal membrane",
+   "system": "Male",
+   "made_of": [
+    "the three-cornered sheet of tissue stretched between the arms of the pubic arch, with the muscle that lies on it: the urethra passes through it, the bulb hangs on it and the bulbourethral glands sit just above it"
+   ]
+  },
+  "root-muscles": {
+   "name": "Muscles of the root",
+   "system": "Male",
+   "made_of": [
+    "the thin muscles that wrap the bulb (bulbospongiosus) and the two legs (ischiocavernosus) at the root of the penis"
+   ]
+  },
+  "testis-sac": {
+   "name": "Sac around the testis (tunica vaginalis)",
+   "system": "Male",
+   "made_of": [
+    "the thin, clear, double-walled sac that covers the front and sides of the testis"
+   ]
+  }
+ },
+ "additions-3": {
+  "peritoneum": {
+   "name": "Peritoneum",
+   "system": "Female",
+   "made_of": [
+    "the thin clear skin that lines the pelvis of a woman from above and drapes over the bladder, the uterus and the front of the rectum; between them it dips into two pouches, a shallow one between bladder and uterus and a deeper one between uterus and rectum; on each side it goes on into the broad ligament"
+   ]
+  }
+ },
+ "additions-4": {
+  "curve-fat": {
+   "name": "Fat along the curves",
+   "system": "Vessels and nerves",
+   "made_of": [
+    "strips of fat along the inner and the outer curve of the stomach, in which its vessels run: the near edges of the lesser and the greater omentum, cut off close to the stomach"
+   ]
+  }
+ },
+ "additions-5": {
+  "capsule": {
+   "name": "Capsule",
+   "system": "Capsule and ligaments",
+   "made_of": [
+    "the thin skin of connective tissue that wraps the liver, drawn as a clear film that lifts off; at the gate it runs inward round the vessels"
+   ]
+  },
+  "bare-area": {
+   "name": "Bare area",
+   "system": "Capsule and ligaments",
+   "made_of": [
+    "a dull patch at the back of segment 7, framed by the coronary ligament, where liver and diaphragm are grown together"
+   ]
+  },
+  "liver-cells": {
+   "name": "Plates of liver cells",
+   "system": "Up close",
+   "made_of": [
+    "plates of liver cells (hepatocytes), one cell thick, that run from the rim of the enlarged lobule to its middle"
+   ]
+  },
+  "sinusoids": {
+   "name": "Sinusoids",
+   "system": "Up close",
+   "made_of": [
+    "the blood channels between the plates of the enlarged lobule"
+   ]
+  },
+  "central-vein": {
+   "name": "Central vein",
+   "system": "Up close",
+   "made_of": [
+    "the vein in the middle of the enlarged lobule"
+   ]
+  },
+  "portal-triads": {
+   "name": "Portal triads",
+   "system": "Up close",
+   "made_of": [
+    "at the corners of the enlarged lobule: a branch each of portal vein, hepatic artery and bile duct in a bed of fibers"
+   ]
+  },
+  "bile-canaliculi": {
+   "name": "Bile canaliculi",
+   "system": "Up close",
+   "made_of": [
+    "the finest bile channels: a net of gaps between touching liver cells, in the enlarged lobule"
+   ]
+  },
+  "pit-cells": {
+   "name": "Pit cells",
+   "system": "Up close",
+   "made_of": [
+    "the tall mucous cells that line the pit of the enlarged gland and the surface of the stomach"
+   ]
+  },
+  "neck-cells": {
+   "name": "Mucous neck cells",
+   "system": "Up close",
+   "made_of": [
+    "the small cells in the neck of the enlarged gland, below the pit"
+   ]
+  },
+  "parietal-cells": {
+   "name": "Parietal cells",
+   "system": "Up close",
+   "made_of": [
+    "the large round cells of the enlarged gland that make acid and intrinsic factor"
+   ]
+  },
+  "chief-cells": {
+   "name": "Chief cells",
+   "system": "Up close",
+   "made_of": [
+    "the grainy cells at the bottom of the enlarged gland that make pepsinogen"
+   ]
+  },
+  "hormone-cells": {
+   "name": "Hormone cells",
+   "system": "Up close",
+   "made_of": [
+    "the few small cells at the outer side of the enlarged gland that release hormones; an acid making gland of the dome or body, so without gastrin cells"
+   ]
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "about": "must: what the credits of a page have to hold for each source that assets.md, section 3, names for it (© and (c) count as the same); an empty list means that nobody asks for a credit there. new: the credits as they should read. In the manifest of a page they stand in \"credits\"; the last line of an organ, which its build script calls CREDIT, also goes into the model file (asset.copyright), and for the body the lines \"Shapes\" and \"Lungs\". tools/build_release.mjs compares \"must\" with the pages.",
+ "must": {
+  "BodyParts3D": [
+   "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+  ],
+  "HRA lung": [
+   "Browne, Kristen, and Heidi Schlehlein",
+   "HBM532.KLZD.394"
+  ],
+  "HRA heart": [
+   "Browne, Kristen, and Heidi Schlehlein",
+   "HBM564.WKNG.249"
+  ],
+  "HRA blood vasculature": [
+   "HBM473.XTPP.725"
+  ],
+  "HRA brain": [
+   "Browne",
+   "Schlehlein",
+   "HBM538.NKCT.649"
+  ],
+  "HRA knee": [
+   "Browne",
+   "HBM984.JRHT.838"
+  ],
+  "HRA kidney": [
+   "Browne, Kristen, and Heidi Schlehlein",
+   "HBM759.JKKF.434"
+  ],
+  "HRA pelvis": [
+   "Browne, Kristen, and Heidi Schlehlein",
+   "HBM853.VCFM.778"
+  ],
+  "HRA bladder": [
+   "Browne, Kristen, and Heidi Schlehlein",
+   "HBM595.LMKX.573"
+  ],
+  "HRA prostate": [
+   "Browne, Kristen, and Heidi Schlehlein",
+   "HBM545.CTNV.442"
+  ],
+  "Allen atlas": [
+   "Allen Institute for Brain Science",
+   "RRID:SCR_017764"
+  ],
+  "OpenEar": [
+   "Sieber",
+   "OpenEar"
+  ],
+  "FABIAN": [
+   "Brinkmann",
+   "depositonce-5718.5"
+  ],
+  "IE-Map": [
+   "Ahmadi",
+   "IE-Map"
+  ],
+  "David 2016": [
+   "David",
+   "32772"
+  ],
+  "Green iris": [
+   "Lizapopova143",
+   "Green iris"
+  ],
+  "Fundus Image Database": [
+   "Budai",
+   "High-Resolution Fundus Image Database"
+  ],
+  "colors from Alexperf's photograph": [
+   "Alexperf"
+  ],
+  "one CC0 photograph": [],
+  "old drawings": [],
+  "measurements": []
+ },
+ "new": {
+  "body": [
+   "Shapes: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html). Joined, thinned, smoothed at the groin and painted for this page.",
+   "Lungs: Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Lung, Male v1.4.\" https://doi.org/10.48539/HBM532.KLZD.394 HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human Male, courtesy of the U.S. National Library of Medicine. Changed: bent to fit this chest, painted.",
+   "Skin areas of the nerves and the pale middle of the diaphragm drawn after plates in Gray's Anatomy, 20th edition, 1918.",
+   "Terms: Medical Subject Headings (MeSH), 2027 version, courtesy of the U.S. National Library of Medicine, which has not reviewed or endorsed this page."
+  ],
+  "brain": [
+   "Shapes: Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Brain, Male v1.4.\" https://doi.org/10.48539/HBM538.NKCT.649 HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Based on the Allen Human Reference Atlas – 3D, 2020, © 2019 Allen Institute for Brain Science, S.-L. Ding and others, RRID:SCR_017764, CC BY 4.0, https://community.brain-map.org/t/allen-human-reference-atlas-3d-2020-new/405. Changed: set straight, grooves opened, some names put right, cut, painted. Arteries at the base and some details of the brainstem and cerebellum drawn by rule after Gray's Anatomy, 20th edition, 1918, and Cunningham's Manual of Practical Anatomy, 1920."
+  ],
+  "ear": [
+   "Lighting: Sergej Majboroda, Poly Haven (CC0)",
+   "Bone, ear bones, eardrum and inner ear: D. Sieber and others, The OpenEar library of 3D models of the human temporal bone based on computed tomography and micro-slicing, Scientific Data 2019;6:180297, specimen ZETA, https://zenodo.org/records/1473724, CC BY 4.0, repacked by geemod01/temporal-bone-atlas; turned to the position of the head and changed for this project. Shell: F. Brinkmann and others, The FABIAN head-related transfer function data base, TU Berlin 2017, https://doi.org/10.14279/depositonce-5718.5, CC BY 4.0; right ear cut out, given a thickness and changed. Soft canals and sacs after S.-A. Ahmadi and others, IE-Map, Scientific Reports 2021;11:3293, https://github.com/pydsgz/IEMap, and R. David and others, Scientific Reports 2016;6:32772, https://pmc.ncbi.nlm.nih.gov/articles/PMC5015051/, both CC BY 4.0; turned, scaled and bent to fit. Outline of the oval window and cells of the spiral organ drawn after plates in Gray's Anatomy, 20th edition, 1918."
+  ],
+  "eye": [
+   "Modeled from published measurements; places of the ring of tendon, the pulley, the lid lifter, the start of the inferior oblique and the tear gland with the help of BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html); iris after \"Green iris\" by Lizapopova143, via Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Green_iris.jpg, CC BY 4.0, cut out, unrolled and recolored; back of the eye after picture 12_h of the High-Resolution Fundus Image Database, A. Budai and others 2013, https://doi.org/10.1155/2013/154860, https://www5.cs.fau.de/research/data/fundus-images/, CC BY 4.0, its light evened out after a CC0 photograph by Mikael Häggström and its vessels carried on beyond its edge"
+  ],
+  "female": [
+   "Terms: Medical Subject Headings (MeSH), 2027 version, courtesy of the U.S. National Library of Medicine, which has not reviewed or endorsed this page.",
+   "Bones: Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Pelvis, Female v1.3.\" https://doi.org/10.48539/HBM853.VCFM.778 Outline of the bladder: Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Urinary Bladder, Female v1.2.\" https://doi.org/10.48539/HBM595.LMKX.573 Both HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human data, courtesy of the U.S. National Library of Medicine. Changed: bones cut, thinned and painted; the bladder modeled anew inside its outline. Uterus, tubes, ovaries, vagina, clitoris, ligaments and vessels modeled from published measurements, the fringes of the tubes after a plate in Human Anatomy, edited by G. A. Piersol, 1907."
+  ],
+  "female-pelvis": [
+   "Terms: Medical Subject Headings (MeSH), 2027 version, courtesy of the U.S. National Library of Medicine, which has not reviewed or endorsed this page.",
+   "Bones: Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Pelvis, Female v1.3.\" https://doi.org/10.48539/HBM853.VCFM.778 HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human data, courtesy of the U.S. National Library of Medicine. Changed: tilted upright, cut, thinned and painted. All organs modeled from published measurements, the fringes of the tubes after a plate in Human Anatomy, edited by G. A. Piersol, 1907."
+  ],
+  "heart": [
+   "Lighting: Sergej Majboroda, Poly Haven (CC0)",
+   "Color of muscle and fat measured in: Alexperf, 'Corazón Humano preparado para canular', Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Coraz%C3%B3n_Humano_preparado_para_canular.JPG, CC BY 3.0",
+   "Terms: Medical Subject Headings (MeSH), 2027 version, courtesy of the U.S. National Library of Medicine, which has not reviewed or endorsed this page.",
+   "Shapes: Browne, Kristen, and Heidi Schlehlein. 2024. '3D Reference Organ for Heart, Male v1.3.' https://doi.org/10.48539/HBM564.WKNG.249 and '3D Reference Organ for Blood Vasculature, Male v1.3.' https://doi.org/10.48539/HBM473.XTPP.725. HuBMAP CCF 3D Reference Object Library. CC BY 4.0. Made from the Visible Human Male, courtesy of the U.S. National Library of Medicine. Changed: valves shut, walls cut, thin vessels rebuilt as round tubes, coronary vessels widened, fat laid on, surfaces painted."
+  ],
+  "kidney": [
+   "Outline: Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Kidney, Male, Left v1.3.\" https://doi.org/10.48539/HBM759.JKKF.434 HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human Male, courtesy of the U.S. National Library of Medicine. Changed: made a little narrower and thinner, rounder at the lower end, painted. Place, tilt and course of the ureter after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html). The inside and the adrenal gland modeled from published measurements."
+  ],
+  "knee": [
+   "Femur, tibia, fibula and the courses of ligaments, vessels and nerve after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html). Patella and the outlines of the joint surfaces after Browne, Kristen. 2024. \"3D Reference Organ for Knee, Male, Right v1.2.\" https://doi.org/10.48539/HBM984.JRHT.838 HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human Male, courtesy of the U.S. National Library of Medicine. Both changed: reshaped, scaled to fit each other, painted. A few outlines at the ends of the bones after Gray's Anatomy, 20th edition, 1918. Everything else modeled for this page."
+  ],
+  "liver": [
+   "Liver, gallbladder, ducts and large vessels after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html); cut, smoothed, rebuilt in part and painted. The lobule drawn by rule after figure 1444 of Human Anatomy, edited by G. A. Piersol, 1907."
+  ],
+  "lungs": [
+   "Bronchi, lung arteries and lung veins after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html); rebuilt as smooth tubes and painted. Lobes: Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Lung, Male v1.4.\" https://doi.org/10.48539/HBM532.KLZD.394 HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human Male, courtesy of the U.S. National Library of Medicine. Changed: scaled and bent to fit this chest, the fissures moved, painted. Trachea, cartilage, the pleura round the root and the finest twigs modeled from published measurements."
+  ],
+  "male": [
+   "Modeled from published measurements. Places and courses of the organs, penis, pelvis and floor muscles after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html); changed. Zones of the prostate: Browne, Kristen, and Heidi Schlehlein. 2024. \"3D Reference Organ for Prostate, Male v1.2.\" https://doi.org/10.48539/HBM545.CTNV.442 HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human Male, courtesy of the U.S. National Library of Medicine. Changed: fitted into a modeled gland, tinted."
+  ],
+  "muscle": [
+   "Bellies, tendon paths and bones after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html); the ends rebuilt, painted. Everything else modeled for this page."
+  ],
+  "pancreas": [
+   "Outline of the gland, course of the duodenum, ducts and large vessels after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html); remodeled and painted. Everything else modeled for this page."
+  ],
+  "stomach": [
+   "Outline after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html); remodeled and painted. Everything else modeled for this page."
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+#!/bin/bash
+# The heart from the atlas to the page. models/inside/heart/make.sh [from step] [to step]    steps 1 to 17; the shapes take about 6 minutes, the pictures about 1
+# 1 atlas  2 center lines  3 cut  4 valves  5 right atrium  6 clear paths  7 coronary courses  8 fine branches  9 fat  10 aorta  11 atria  12 parts  13 layout  14 pictures  15 export  16 page  17 conducting system (on the finished model.glb, so it can be built alone: make.sh 17; half a minute)
+set -e; cd "$(dirname "$0")/../../.."; S="$PWD/models/inside/heart/steps"; W="${HEART_WORK:-$PWD/models/inside/heart/tmp/work}"; mkdir -p "$W"; A=${1:-1}; B=${2:-17}; HDR="$PWD/web/env/studio_small_08_1k.hdr"
+b() { tools/blender-run.sh --python "$S/$1" -- "$S" "$W" "$HDR" > "$W/$1.log" 2>&1 || { grep -E "Error|line " "$W/$1.log" | tail -8; exit 1; }; }
+p() { python3 "$S/$1" "$S" "$W" "${@:2}" > "$W/$1.log" 2>&1 || { tail -8 "$W/$1.log"; exit 1; }; }
+for i in $(seq "$A" "$B"); do t=$(date +%s); case $i in
+  1) cp "$S/nodes.txt" "$W/"; A_=research/heart/models; tools/blender-run.sh --python "$S/s01_atlas.py" -- "$PWD/$A_/hra-vh-m-heart/3d-vh-m-heart.glb" "$PWD/$A_/hra-vh-m-blood-vasculature/3d-vh-m-blood-vasculature.glb" "$W" > "$W/s01_atlas.py.log" 2>&1;; 2) python3 "$S/s02_lines.py" "$W" > "$W/s02_lines.py.log" 2>&1;; 3) b s03_cut.py;; 4) b s04_valves.py;; 5) b s05_right_atrium.py;; 6) b s06_clear.py;; 7) b s07_courses.py;; 8) p s08_tree.py;; 9) p s09_fat.py;;
+  10) b s10_aorta.py;; 11) b s11_atria.py;; 12) b s12_parts.py;; 13) b s13_layout.py; p s13b_vasa.py;; 14) python3 models/inside/heart/paint.py "$W" ${SCALE:-1} > "$W/paint.log" 2>&1 || { tail -8 "$W/paint.log"; exit 1; };; 15) b s15_export.py;; 16) p s16_page.py; tail -3 "$W/s16_page.py.log";; 17) b s17_walls.py; p s18_conduction.py; b s19_conduction_glb.py; p s20_conduction_page.py; tail -3 "$W/s20_conduction_page.py.log"; python3 tools/notice.py heart;; esac; echo "step $i done in $(( $(date +%s) - t )) s"; done

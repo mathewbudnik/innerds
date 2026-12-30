@@ -1,0 +1,594 @@
+[
+ {
+  "id": "model",
+  "title": "Measured on this model",
+  "url": "models/body/head-vessels/measure.json",
+  "licence": "CC BY 4.0, like the body it is fitted to",
+  "used_for": "Widths, lengths, levels and distances as they are modeled here",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "bodyparts3d",
+  "title": "BodyParts3D 4.0, is-a element set. Credit: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "licence": "CC BY 4.0",
+  "used_for": "The body itself: the ends of its cut vessels, and every bone, muscle, vessel and convolution that the new vessels were laid between",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "gray-1918",
+  "title": "Anatomy of the Human Body, 20th edition (Henry Gray, 1918)",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "Courses, levels, branches and neighbors of all vessels: arteries pp. 549 to 568, 578 and 581, veins of head and neck pp. 643 to 649, veins of the brain pp. 652 to 653, sinuses pp. 654 to 660; what lies beside them: thoracic duct p. 690, vagus and superior laryngeal nerve pp. 648, 911 and 912, skin nerve that passes beneath the external jugular vein p. 927",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "krejza-2006",
+  "title": "Carotid artery diameter in men and women and the relation to body and neck size (Krejza J and others, Stroke, 2006)",
+  "url": "https://doi.org/10.1161/01.str.0000206440.48756.f7",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Widths of the common and the internal carotid artery in men",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sasikumar-2023",
+  "title": "Morphometric Study and Branching Patterns of External Carotid Artery Using Computed Tomography Angiography Among the South Indian Population: A Retrospective Study (Sasikumar N and others, Cureus, 2023)",
+  "url": "https://doi.org/10.7759/cureus.35624",
+  "licence": "CC BY",
+  "used_for": "Width of the common and the external carotid artery in men; order of the branches of the external carotid",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "manta-2024",
+  "title": "The vertical topography of the carotid bifurcation - original study and review (Manta MD and others, Surgical and radiologic anatomy, 2024)",
+  "url": "https://doi.org/10.1007/s00276-024-03404-y",
+  "licence": "CC BY",
+  "used_for": "Level of the fork of the common carotid artery against neck vertebrae, hyoid bone and thyroid cartilage",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "cihan-2022",
+  "title": "Topography of the Anatomical Landmarks of Carotid Bifurcation and Clinical Significance (Ci Han ÖF and others, Cureus, 2022)",
+  "url": "https://doi.org/10.7759/cureus.31715",
+  "licence": "CC BY",
+  "used_for": "Read for comparison: level of the fork of the common carotid artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "amarttayakong-2024",
+  "title": "Is low carotid bifurcation determined by vertebral level always convenient for surgical approach? (Amarttayakong S and others, PloS one, 2024)",
+  "url": "https://doi.org/10.1371/journal.pone.0294072",
+  "licence": "CC BY",
+  "used_for": "Read for comparison: level of the fork of the common carotid artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "tudose-2026",
+  "title": "A critical reappraisal of the carotid sinus and carotid bulb: Distinguishing neurohistological function from vascular geometry (Tudose RC and others, Anatomical record, 2026)",
+  "url": "https://doi.org/10.1002/ar.70149",
+  "licence": "CC BY",
+  "used_for": "Shape of the carotid bulb: the widening takes in the end of the common and the start of the internal carotid artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "metilda-2024",
+  "title": "Analyzing the Anatomical Characteristics of the Facial Artery Branches: A Human Cadaveric Study (Metilda G and others, Cureus, 2024)",
+  "url": "https://doi.org/10.7759/cureus.71149",
+  "licence": "CC BY",
+  "used_for": "Lengths and widths of the branches of the facial artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "nguyen-2023",
+  "title": "Facial artery: anatomical variations in the perioral region in cadavers (Nguyen VH and others, Archives of craniofacial surgery, 2023)",
+  "url": "https://doi.org/10.7181/acfs.2023.00493",
+  "licence": "CC BY-NC; facts used",
+  "used_for": "Read for comparison: branches of the facial artery at the mouth",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "pourani-2025",
+  "title": "Evaluation of Facial Artery Course Variations, Diameters, and Depth Using Doppler Ultrasonography: A Systematic Review and Meta-Analysis (Pourani MR and others, Journal of cosmetic dermatology, 2025)",
+  "url": "https://doi.org/10.1111/jocd.70431",
+  "licence": "CC BY",
+  "used_for": "Width of the facial artery and its depth under the skin at the jaw, the mouth and the nose",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "pistoia-2023",
+  "title": "High-resolution US of the facial vessels with new facial vein landmarks for reconstructive surgery and dermal injection (Pistoia F and others, European radiology experimental, 2023)",
+  "url": "https://doi.org/10.1186/s41747-023-00363-8",
+  "licence": "CC BY",
+  "used_for": "Course, width and depth of the facial vein beside the facial artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "patel-2021",
+  "title": "Potential of the common facial vein as a recipient vein in free flap reconstruction (Patel C and others, Clinical anatomy, 2021)",
+  "url": "https://doi.org/10.1002/ca.23778",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Width of the common facial vein where it ends",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "nguyen-2026",
+  "title": "Topographic and morphometric anatomy of the superficial temporal artery for STA-MCA bypass in Vietnamese adults (Nguyen PD and others, Surgical and radiologic anatomy, 2026)",
+  "url": "https://doi.org/10.1007/s00276-026-03979-8",
+  "licence": "CC BY-NC-ND; facts used",
+  "used_for": "Width of the superficial temporal artery and its two branches; level of its fork; its distance to the ear; the vein lies behind it",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "durongphan-2025",
+  "title": "Superficial temporal artery and branches in thai cadavers: anatomical variations, ethnic considerations, and filler injection safety (Durongphan A and others, Scientific reports, 2025)",
+  "url": "https://doi.org/10.1038/s41598-025-30644-8",
+  "licence": "CC BY-NC-ND; facts used",
+  "used_for": "Read for comparison: branches of the superficial temporal artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "palmiero-2026",
+  "title": "Angiographic anatomy of the superficial temporal artery in patients undergoing bypass for moyamoya (de Oliveira Manduca Palmiero H and others, Neurosurgical review, 2026)",
+  "url": "https://doi.org/10.1007/s10143-026-04623-0",
+  "licence": "CC BY",
+  "used_for": "Read for comparison: course of the superficial temporal artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "salman-2026",
+  "title": "Transverse Facial Artery Morphometry Based on Head Dimensions and Palpable Anatomical Landmarks (Salman N and others, Aesthetic surgery journal, 2026)",
+  "url": "https://doi.org/10.1093/asj/sjaf227",
+  "licence": "CC BY-NC-ND; facts used",
+  "used_for": "Place and width of the transverse facial artery below the zygomatic arch",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "koziej-2019",
+  "title": "The transverse facial artery anatomy: Implications for plastic surgery procedures (Koziej M and others, PloS one, 2019)",
+  "url": "https://doi.org/10.1371/journal.pone.0211974",
+  "licence": "CC BY",
+  "used_for": "Width of the transverse facial artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "dinca-2026",
+  "title": "Anatomical variability of the lingual artery: a comprehensive narrative review with clinical and surgical applications (Dincă V and others, Surgical and radiologic anatomy, 2026)",
+  "url": "https://doi.org/10.1007/s00276-026-03846-6",
+  "licence": "CC BY",
+  "used_for": "Origin and width of the lingual artery beside the hyoid bone",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ozgur-2009",
+  "title": "Clinically relevant variations of the superior thyroid artery: an anatomic guide for surgical neck dissection (Ozgur Z and others, Surgical and radiologic anatomy, 2009)",
+  "url": "https://doi.org/10.1007/s00276-008-0405-7",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Width of the superior thyroid artery and of its branches to the gland",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "calota-2025",
+  "title": "Anatomical Variables of the Superior Thyroid Artery on Computed Tomography Angiograms (Calotă RN and others, Medicina, 2025)",
+  "url": "https://doi.org/10.3390/medicina61050775",
+  "licence": "CC BY",
+  "used_for": "Read for comparison: origin of the superior thyroid artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "muthana-2023",
+  "title": "Occipital artery: Anatomical variations and neurosurgical applications (Muthana A and others, Surgical neurology international, 2023)",
+  "url": "https://doi.org/10.25259/sni_598_2023",
+  "licence": "CC BY-NC-SA; facts used",
+  "used_for": "Course, length and width of the occipital artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "wen-2026",
+  "title": "Posterior Auricular Artery as a Landmark to the Facial Nerve During Parotidectomy: A Cadaver Study (Wen F and others, The Laryngoscope, 2026)",
+  "url": "https://doi.org/10.1002/lary.70148",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Width of the posterior auricular artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "trzeciak-2024",
+  "title": "The topographical anatomy of the posterior auricular artery: a computed tomography angiography analysis with implications for reconstructive surgery (Trzeciak M and others, Folia morphologica, 2024)",
+  "url": "https://doi.org/10.5603/fm.96993",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Read for comparison: length of the posterior auricular artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "cavalcanti-2009",
+  "title": "The ascending pharyngeal artery and its relevance for neurosurgical and endovascular procedures (Cavalcanti DD and others, Neurosurgery, 2009)",
+  "url": "https://doi.org/10.1227/01.neu.0000339172.78949.5b",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Origin and width of the ascending pharyngeal artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "lovasz-2023",
+  "title": "A radioanatomical study of 3rd segment terminal branches of the maxillary artery in the pterygopalatine fossa (Lovász K and others, Scientific reports, 2023)",
+  "url": "https://doi.org/10.1038/s41598-023-29975-1",
+  "licence": "CC BY",
+  "used_for": "Width of the end of the maxillary artery in the pterygopalatine fossa",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "akpinar-2026",
+  "title": "Direct Graftless Internal Maxillary Artery-Middle Cerebral Artery Bypass via a Combined Sublabial Transmaxillary-Pterional Corridor: Cadaveric Study With 3-Dimensional Models (Akpınar E and others, Operative neurosurgery, 2026)",
+  "url": "https://doi.org/10.1227/ons.0000000000002195",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Width of the maxillary artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "oz-2022",
+  "title": "Radiological evaluation of maxillary artery and descending palatine artery in the pterygopalatine fossa by 3D rotational angiography (Oz II and others, Surgical and radiologic anatomy, 2022)",
+  "url": "https://doi.org/10.1007/s00276-022-02916-9",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Width of the maxillary artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "schonegg-2022",
+  "title": "Proximity of the middle meningeal artery and maxillary artery to the mandibular head and mandibular neck as revealed by three-dimensional time-of-flight magnetic resonance angiography (Schönegg D and others, Oral and maxillofacial surgery, 2022)",
+  "url": "https://doi.org/10.1007/s10006-021-00960-0",
+  "licence": "CC BY",
+  "used_for": "Where the maxillary and the middle meningeal artery pass the head and neck of the jaw, and on which side of the lateral pterygoid muscle",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "senol-2025",
+  "title": "Are orbital branches of the middle meningeal artery underestimated? A human cadaveric angiographic study (Senol YC and others, Interventional neuroradiology, 2025)",
+  "url": "https://doi.org/10.1177/15910199251349658",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Width of the middle meningeal artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sarikaya-2026",
+  "title": "Evaluation of inferior alveolar artery and its variations using three-dimensional rotational angiography (Sarıkaya ER and others, Interventional neuroradiology, 2026)",
+  "url": "https://doi.org/10.1177/15910199251380363",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Width of the inferior alveolar artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "pu-2025",
+  "title": "Contrast-Enhanced Ultrasonography for Clinical Assessment of Vertebral Artery Origin Pathologies (Pu YH and others, Ultrasound in medicine & biology, 2025)",
+  "url": "https://doi.org/10.1016/j.ultrasmedbio.2025.08.018",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Width of the vertebral artery at its origin",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "vanzandwijk-2022",
+  "title": "Internal Jugular Vein Geometry Under Multiple Inclination Angles with 3D Low-Field MRI in Healthy Volunteers (van Zandwijk JK and others, Journal of magnetic resonance imaging, 2022)",
+  "url": "https://doi.org/10.1002/jmri.28182",
+  "licence": "CC BY-NC; facts used",
+  "used_for": "Width of the internal jugular vein lying down",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "rusu-2023",
+  "title": "Anatomical Variations of the External Jugular Vein: A Pictorial and Critical Review (Rusu MC and others, Medicina, 2023)",
+  "url": "https://doi.org/10.3390/medicina59030622",
+  "licence": "CC BY",
+  "used_for": "Course, endings and width of the external jugular vein",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "rusu-2026",
+  "title": "Venous valves of the head and neck: a narrative review (Rusu MC and others, Surgical and radiologic anatomy, 2026)",
+  "url": "https://doi.org/10.1007/s00276-026-03910-1",
+  "licence": "CC BY",
+  "used_for": "Read for comparison: valves and widths of the veins of head and neck",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "kamasak-2026",
+  "title": "Morphological variations of the dural venous sinuses: a cadaveric study (Kamaşak Arpaçay B and others, Frontiers in surgery, 2026)",
+  "url": "https://doi.org/10.3389/fsurg.2026.1800026",
+  "licence": "CC BY",
+  "used_for": "Widths of the superior sagittal and the transverse sinuses",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "boddu-2018",
+  "title": "Anatomic measurements of cerebral venous sinuses in idiopathic intracranial hypertension patients (Boddu SR and others, PloS one, 2018)",
+  "url": "https://doi.org/10.1371/journal.pone.0196275",
+  "licence": "CC BY",
+  "used_for": "Greatest widths of the sagittal, transverse and sigmoid sinuses",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "paudel-2024",
+  "title": "Dural Venous Sinus Variations Observed in Magnetic Resonance Venography at a Tertiary Care Hospital: An Observational Study (Paudel S and others, JNMA; journal of the Nepal Medical Association, 2024)",
+  "url": "https://doi.org/10.31729/jnma.8795",
+  "licence": "CC BY",
+  "used_for": "Width of the superior sagittal sinus",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "medisoglu-2026",
+  "title": "Morphologic variations of the sigmoid sinus on computed tomography: a classification-based study (Medişoğlu MS and others, Surgical and radiologic anatomy, 2026)",
+  "url": "https://doi.org/10.1007/s00276-026-03894-y",
+  "licence": "CC BY",
+  "used_for": "Read for comparison: the groove of the sigmoid sinus",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "jurgaitis-2024",
+  "title": "Anatomical Landmarks for Transverse-Sigmoid Sinus Junction: A Cadaveric Study (Jurgaitis J and others, Cureus, 2024)",
+  "url": "https://doi.org/10.7759/cureus.59278",
+  "licence": "CC BY",
+  "used_for": "Read for comparison: where the transverse sinus turns into the sigmoid sinus",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "juskys-2022",
+  "title": "Anatomical Variations of Superior Sagittal Sinus and Tributary Bridging Veins: A Cadaveric Study (Juskys R and others, Cureus, 2022)",
+  "url": "https://doi.org/10.7759/cureus.21979",
+  "licence": "CC BY",
+  "used_for": "Number and width of the veins that enter the superior sagittal sinus, and its distance from the midline",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "colasurdo-2026",
+  "title": "Morphometric analysis of the inferior petrosal sinus and cerebellopontine angle cistern to assess feasibility of endovascular shunting in pediatric patients (Colasurdo M and others, Journal of neurointerventional surgery, 2026)",
+  "url": "https://doi.org/10.1136/jnis-2025-023137",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Width of the inferior petrosal sinus",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "tsutsumi-2021",
+  "title": "Inferior sagittal sinus: magnetic resonance imaging study (Tsutsumi S and others, Surgical and radiologic anatomy, 2021)",
+  "url": "https://doi.org/10.1007/s00276-021-02701-0",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Course of the inferior sagittal sinus",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "hou-2021",
+  "title": "CT angiographic study of the cerebral deep veins around the vein of Galen (Hou K and others, International journal of medical sciences, 2021)",
+  "url": "https://doi.org/10.7150/ijms.54891",
+  "licence": "CC BY",
+  "used_for": "Lengths and widths of the internal cerebral veins, the great cerebral vein and the straight sinus",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "chin-2026",
+  "title": "The angioarchitecture of the vein of Labbé: a population-based-study of 200 Asian hemispheres (Chin YH and others, Neuroradiology, 2026)",
+  "url": "https://doi.org/10.1007/s00234-026-03978-x",
+  "licence": "CC BY-NC-ND; facts used",
+  "used_for": "Width and ending of the inferior anastomotic vein (vein of Labbé)",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "brannigan-2024",
+  "title": "Superior cortical venous anatomy for endovascular device implantation: a systematic review (Brannigan J and others, Journal of neurointerventional surgery, 2024)",
+  "url": "https://doi.org/10.1136/jnis-2023-021434",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Width of the superior anastomotic vein (vein of Trolard)",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ozkal-2025",
+  "title": "Morphometric evaluation of superficial anastomatic veins of the brain using venous MR angiography (Ozkal B and others, Surgical and radiologic anatomy, 2025)",
+  "url": "https://doi.org/10.1007/s00276-025-03800-y",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Places of the two anastomotic veins on the brain",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "tubbs-2007",
+  "title": "Surgical anatomy and landmarks for the basal vein of rosenthal (Tubbs RS and others, Journal of neurosurgery, 2007)",
+  "url": "https://doi.org/10.3171/jns.2007.106.5.900",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Course of the basal vein beside the midbrain and the posterior cerebral artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "silawal-2026",
+  "title": "Anatomical variations in internal jugular vein splitting patterns: a theoretical framework for a classification system (Silawal S and others, Anatomy & cell biology, 2026)",
+  "url": "https://doi.org/10.5115/acb.25.387",
+  "licence": "CC BY-NC; facts used",
+  "used_for": "Level at which the common facial vein opens into the internal jugular vein: the line of the hyoid bone",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "siwetz-2023",
+  "title": "The Course and Variation of the Facial Vein in the Face-Known and Unknown Facts: An Anatomical Study (Siwetz M and others, Medicina, 2023)",
+  "url": "https://doi.org/10.3390/medicina59081479",
+  "licence": "CC BY",
+  "used_for": "Place of the facial vein on the foremost fibers of the masseter muscle where it crosses the jaw",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "wang-2023",
+  "title": "An Orientational Harvesting Occipital Artery Technique via far Lateral Approach: A Cadaveric Study (Wang X and others, World neurosurgery, 2023)",
+  "url": "https://doi.org/10.1016/j.wneu.2023.08.091",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Distance of the occipital artery from the midline where it crosses the nuchal line",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "shimizu-2007",
+  "title": "Can proximity of the occipital artery to the greater occipital nerve act as a cause of idiopathic greater occipital neuralgia? An anatomical and histological evaluation of the artery-nerve relationship (Shimizu S and others, Plastic and reconstructive surgery, 2007)",
+  "url": "https://doi.org/10.1097/01.prs.0000260588.33902.23",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "The occipital artery passes beneath the greater occipital nerve where the two cross",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "thomas-2005",
+  "title": "Variation in the carotid bifurcation geometry of young versus older adults: implications for geometric risk of atherosclerosis (Thomas JB and others, Stroke, 2005)",
+  "url": "https://doi.org/10.1161/01.str.0000185679.62634.0a",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Angle of the carotid fork; widths of the internal and the external carotid artery as shares of the common one",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "kawai-2016",
+  "title": "Anomalous course of the external carotid artery (Kawai K, Anatomical science international, 2016)",
+  "url": "https://doi.org/10.1007/s12565-015-0304-z",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "The external carotid artery passes beneath the digastric and the stylohyoid muscle: it ran between the two in 42 of 1086 sides and outside the digastric in 4",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "yokoya-2026",
+  "title": "The styloid diaphragm: An underrecognized anatomical landmark for transcervical styloidectomy (Yokoya S, Journal of clinical neuroscience, 2026)",
+  "url": "https://doi.org/10.1016/j.jocn.2026.112203",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Internal carotid artery, internal jugular vein and vagus nerve lie deep to the muscles of the styloid process and the posterior belly of the digastric",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "dinca-2025",
+  "title": "Anatomical Reasons for an Impaired Internal Jugular Flow (Dincă V and others, Medicina, 2025)",
+  "url": "https://doi.org/10.3390/medicina61091627",
+  "licence": "CC BY",
+  "used_for": "Course of the internal jugular vein and the muscles that press on it",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "bruno-2017",
+  "title": "Microsurgical anatomy of the superior sagittal sinus and draining veins (Bruno-Mascarenhas MA and others, Neurology India, 2017)",
+  "url": "https://doi.org/10.4103/neuroindia.ni_644_16",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Where the superior sagittal sinus starts, its length, and the side to which it drains",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "stickle-1997",
+  "title": "Prediction of a small internal jugular vein by external jugular vein diameter (Stickle BR and McFarlane H, Anaesthesia, 1997)",
+  "url": "https://doi.org/10.1111/j.1365-2044.1997.078-az0076.x",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "The patients behind the mean width of the external jugular vein that rusu-2023 gives",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "piagkou-2025",
+  "title": "Mapping the Maxillary Artery and Lateral Pterygoid Muscle Relationship: Insights from Radiological and Meta-Analytic Evidence (Piagkou M and others, Medicina, 2025)",
+  "url": "https://doi.org/10.3390/medicina61071201",
+  "licence": "CC BY",
+  "used_for": "Side of the lateral pterygoid muscle on which the maxillary artery runs: the outer one in 64.2 % of 500 sides and in 79.6 % of all studies pooled",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "iwanaga-2022",
+  "title": "'Valves' of the angular vein: Orbicularis oculi, depressor supercilii, and zygomaticus minor (Iwanaga J and others, PloS one, 2022)",
+  "url": "https://doi.org/10.1371/journal.pone.0276121",
+  "licence": "CC BY",
+  "used_for": "Between which muscles of the cheek the upper stretch of the facial vein runs",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "kim-2024",
+  "title": "Use of the frontal branch of the superficial temporal artery and the postauricular vein to overcome anatomic variations of superficial temporal vessels in scalp reconstruction with free tissue transfer: a case report (Kim DJ and Park H, Archives of craniofacial surgery, 2024)",
+  "url": "https://doi.org/10.7181/acfs.2024.00073",
+  "licence": "CC BY-NC; facts used",
+  "used_for": "Width of the posterior auricular vein",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "nakamura-2025",
+  "title": "Computed Tomography-based Classification of External Jugular Vein Confluence Patterns: Suitability as a Recipient Vein (Nakamura S and others, Plastic and reconstructive surgery global open, 2025)",
+  "url": "https://doi.org/10.1097/GOX.0000000000007019",
+  "licence": "CC BY-NC-ND; facts used",
+  "used_for": "The external jugular vein starts where the posterior auricular vein joins the retromandibular vein",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "baz-2021",
+  "title": "Morphometry of the Entire Internal Carotid Artery on CT Angiography (Baz RA and others, Medicina, 2021)",
+  "url": "https://doi.org/10.3390/medicina57080832",
+  "licence": "CC BY",
+  "used_for": "Width of the carotid bulb",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "zhan-2022",
+  "title": "Expanded endoscopic endonasal transsphenoidal approach to determine morphological characteristics and clinical considerations of the cavernous sinus venous spaces (Zhan G and others, Scientific reports, 2022)",
+  "url": "https://doi.org/10.1038/s41598-022-21254-9",
+  "licence": "CC BY",
+  "used_for": "The internal carotid artery runs inside the cavernous sinus and divides it into spaces on all its sides",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "matur-2026",
+  "title": "Venous Drainage Patterns of the Cavernous Sinus: A Retrospective Angiographic Analysis (Matur AV and others, American journal of neuroradiology, 2026)",
+  "url": "https://doi.org/10.3174/ajnr.a9152",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Widths of the superior and the inferior petrosal sinuses",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "li-2020",
+  "title": "Microsurgical Techniques for Exposing the Internal Maxillary Artery in Cerebral Revascularization Surgery: A Comparative Cadaver Study (Li X and others, World neurosurgery, 2020)",
+  "url": "https://doi.org/10.1016/j.wneu.2020.07.112",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Width of the maxillary artery below the temple",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "zhou-2026",
+  "title": "Infraorbital Artery Perforator Flap: A Viable Option for Facial Defect Reconstruction Clinical Case Analysis and Preliminary Anatomical Study (Zhou L and others, Aesthetic plastic surgery, 2026)",
+  "url": "https://doi.org/10.1007/s00266-025-05392-9",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Width of the infraorbital artery where it comes out below the eye",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "naidoo-2021",
+  "title": "Anatomical Configurations of Dominant Anastomotic Veins of the Superficial Cortical Venous System (Naidoo J and others, Research Square, preprint, 2021)",
+  "url": "https://doi.org/10.21203/rs.3.rs-779736/v1",
+  "licence": "CC BY",
+  "used_for": "Width of the superficial middle cerebral vein",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "nokovitch-2021",
+  "title": "Anatomical characteristics of the superficial temporal venous system and implications in microsurgery, in French (Nokovitch L and others, Annales de chirurgie plastique et esthétique, 2021)",
+  "url": "https://doi.org/10.1016/j.anplas.2020.09.002",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Width of the superficial temporal vein",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "qu-2001",
+  "title": "Anatomical study of reconstruction of vertebral artery with neighboring non-trunk arteries, in Chinese (Qu DB and others, Chinese journal of reparative and reconstructive surgery, 2001)",
+  "url": "https://europepmc.org/article/MED/11393950",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Width of the inferior thyroid artery",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "qin-2010",
+  "title": "Anatomic relationship of the internal jugular vein and the common carotid artery in Chinese people (Qin XH and others, Chinese medical journal, 2010)",
+  "url": "https://europepmc.org/article/MED/21163120",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Place of the internal jugular vein beside the common carotid artery at three levels of the neck",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "turba-2005",
+  "title": "Anatomic relationship of the internal jugular vein and the common carotid artery applied to percutaneous transjugular procedures (Turba UC and others, Cardiovascular and interventional radiology, 2005)",
+  "url": "https://doi.org/10.1007/s00270-004-0039-z",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Place of the internal jugular vein beside the common carotid artery: on its outer side in 187 of 188 patients",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "goswami-2025",
+  "title": "Simulating a Bloodless Surgical Field: A Study on Varying Relationship of Internal Jugular Vein and Common Carotid Artery with Neck Rotation (Goswami P and Metgudmath RB, Indian journal of otolaryngology and head and neck surgery, 2025)",
+  "url": "https://doi.org/10.1007/s12070-025-05459-8",
+  "licence": "All rights reserved; abstract read, facts used",
+  "used_for": "Place of the internal jugular vein beside the common carotid artery in 104 veins (given as percent, but the four numbers add up to the 104 veins)",
+  "checked": "2026-12-27"
+ }
+]

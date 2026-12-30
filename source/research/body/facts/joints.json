@@ -1,0 +1,716 @@
+{
+ "parts": {
+  "pubic-symphysis": {
+   "summary": "A pad of tough cartilage between the two halves of the pelvis in front, where the pubic bones meet. It softens the jolts of walking and lets the bones shift only slightly. In pregnancy it loosens and widens, which makes room for the birth.",
+   "facts": [
+    {
+     "label": "Movement",
+     "value": "At most about 2 mm of shift and 1 degree of turn in most adults",
+     "source": "X3"
+    },
+    {
+     "label": "Holds against",
+     "value": "Forces that pull the two bones apart, press them together or slide them past each other",
+     "source": "X3"
+    },
+    {
+     "label": "Gap on X-rays",
+     "value": "About 4.7 mm (0.2 in) at mid height, the average of 784 people in Korea",
+     "source": "X4"
+    },
+    {
+     "label": "Shape",
+     "value": "Wider in front: about 15 mm at the front edge, 2 mm at the back, on scans of 498 people",
+     "source": "X4"
+    },
+    {
+     "label": "In pregnancy",
+     "value": "The gap grows from about 4 mm in week 8 to about 7 mm by the end",
+     "source": "X2"
+    }
+   ],
+   "sources": [
+    "X1",
+    "X2",
+    "X3"
+   ]
+  },
+  "patellar-ligament": {
+   "summary": "A strong band from the lower tip of the patella to the bump on the tibia just below the knee. Through it the big muscle on the front of the thigh, the quadriceps, straightens the leg.",
+   "facts": [
+    {
+     "label": "Also called",
+     "value": "Patellar tendon: it is the last stretch of the quadriceps tendon, past the patella",
+     "source": "X20"
+    },
+    {
+     "label": "Knee jerk",
+     "value": "A tap on it, just below the patella, makes the quadriceps tighten by reflex",
+     "source": "X21"
+    },
+    {
+     "label": "Length",
+     "value": "About 41 mm (1.6 in), the average on MRI scans of 157 people in China",
+     "source": "X11"
+    },
+    {
+     "label": "Strength",
+     "value": "A healthy one is thought to hold until about 17.5 times body weight",
+     "source": "X20"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "Jumping: about 45 percent of elite jumping athletes get jumper's knee at some point",
+     "source": "X22"
+    }
+   ],
+   "sources": [
+    "X20",
+    "X80"
+   ]
+  },
+  "obturator-membrane": {
+   "summary": "The coxal bone has one large opening, and this thin sheet stretches over nearly all of it. The gap left at the top, the obturator canal, lets a nerve and blood vessels through to the thigh.",
+   "facts": [
+    {
+     "label": "Muscles",
+     "value": "The two obturator muscles, which help turn the thigh outward, start partly from it",
+     "source": "X28"
+    },
+    {
+     "label": "Passes through",
+     "value": "Obturator nerve, artery and vein, by the canal at the top",
+     "source": "X27"
+    },
+    {
+     "label": "Fibers",
+     "value": "Woven together, most of them running from side to side",
+     "source": "X26"
+    },
+    {
+     "label": "Weak spot",
+     "value": "Intestine can push out along the canal, a hernia seen mostly in thin older women",
+     "source": "X81"
+    }
+   ],
+   "sources": [
+    "X26",
+    "X27"
+   ]
+  },
+  "plantar-aponeurosis": {
+   "summary": "A tough sheet of fiber, not a muscle, that starts at the calcaneus and splits toward the front of the sole into five strips, one for each toe. It helps hold up the arch of the foot and absorbs shock.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "Middle part about 14.6 cm (5.8 in), the average of 8 feet",
+     "source": "X37"
+    },
+    {
+     "label": "Thickness",
+     "value": "About 3 mm at the heel, from 1.8 to 4.3 mm in 113 people without foot pain",
+     "source": "X38"
+    },
+    {
+     "label": "Load",
+     "value": "Highest late in the step, close to body weight on average, in tests on 7 feet",
+     "source": "X39"
+    },
+    {
+     "label": "Toes bent up",
+     "value": "It winds around the ball of the foot, which pulls the arch higher",
+     "source": "X40"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "Overuse; about 10 percent of people get the heel pain called plantar fasciitis",
+     "source": "X36"
+    }
+   ],
+   "sources": [
+    "X35",
+    "X36"
+   ]
+  },
+  "ankle-retinacula": {
+   "summary": "Straps around the ankle, formed where the wrapping of the leg muscles thickens. They hold the tendons that run down to the foot in place; without them the tendons would spring out like a bowstring when the muscles pull.",
+   "facts": [
+    {
+     "label": "In front",
+     "value": "Two bands, one low on the shin and one across the front of the ankle",
+     "source": "X41"
+    },
+    {
+     "label": "Inner side",
+     "value": "One, from the ankle bump to the calcaneus; tendons, vessels and a nerve pass under it",
+     "source": "X43"
+    },
+    {
+     "label": "Outer side",
+     "value": "Two, over the tendons of the fibularis longus and brevis",
+     "source": "X43"
+    },
+    {
+     "label": "Thickness",
+     "value": "About 1 mm on scans; the averages of the bands ran from 0.8 to 1.5 mm in 10 ankles",
+     "source": "X44"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Rich in nerve fibers, so they may help the body sense how the foot moves",
+     "source": "X45"
+    }
+   ],
+   "sources": [
+    "X41",
+    "X42"
+   ]
+  },
+  "nuchal-ligament": {
+   "summary": "A band of fibers down the midline of the back of the neck, from the bump at the back of the skull to the seventh cervical vertebra. It helps keep the neck from bending too far forward.",
+   "facts": [
+    {
+     "label": "If cut",
+     "value": "Without it, necks from 12 bodies bent 28 percent farther forward in tests",
+     "source": "X47"
+    },
+    {
+     "label": "Made from",
+     "value": "Fibers of the trapezius and two other muscles, woven together from left and right",
+     "source": "X46"
+    },
+    {
+     "label": "Deeper part",
+     "value": "A thin sheet that runs in from it, between the neck muscles of the two sides",
+     "source": "X48"
+    },
+    {
+     "label": "Bone inside",
+     "value": "Bits of bone had formed in it in 44 of 481 people who had neck scans",
+     "source": "X49"
+    },
+    {
+     "label": "In some animals",
+     "value": "A stretchy version carries the weight of the head",
+     "source": "X48"
+    }
+   ],
+   "sources": [
+    "X46",
+    "X47"
+   ]
+  },
+  "wrist-disc": {
+   "summary": "A small triangle of tough cartilage between the end of the ulna and the carpal bones. It ties the ulna to the radius, keeps the ulna out of the wrist joint and cushions the little finger side of the wrist.",
+   "facts": [
+    {
+     "label": "Carries",
+     "value": "Together with the ligaments around it, about 20 percent of the load on the wrist",
+     "source": "X61"
+    },
+    {
+     "label": "Thickness",
+     "value": "About 1 mm at its thinnest, the middle value of 84 adults",
+     "source": "X63"
+    },
+    {
+     "label": "Often hurt by",
+     "value": "A fall on an outstretched arm with the palm turned down",
+     "source": "X61"
+    },
+    {
+     "label": "Holes",
+     "value": "23 of 84 adults without wrist pain had a hole or tear in it",
+     "source": "X63"
+    },
+    {
+     "label": "Before birth",
+     "value": "The ulna starts out as part of the wrist joint, then shrinks back; the disc fills the gap",
+     "source": "X62"
+    }
+   ],
+   "sources": [
+    "X60",
+    "X61",
+    "X62"
+   ]
+  },
+  "extensor-retinaculum": {
+   "summary": "A strap of fiber across the back of the wrist. It holds down the tendons that straighten the fingers and lift the hand; without it they would spring away from the wrist when those muscles pull.",
+   "facts": [
+    {
+     "label": "Tunnels",
+     "value": "Six run beneath it and keep the tendons sorted in groups",
+     "source": "X64"
+    },
+    {
+     "label": "Runs from",
+     "value": "Thumb side of the radius, slanting to the ulna and two small carpal bones",
+     "source": "X66"
+    },
+    {
+     "label": "Width",
+     "value": "About 3 cm (1.2 in) on the thumb side, 2 cm (0.8 in) on the other, in 12 wrists",
+     "source": "X67"
+    },
+    {
+     "label": "If cut away",
+     "value": "The middle finger tendon stood out about 61 mm (2.4 in) in tests on 6 specimens",
+     "source": "X68"
+    },
+    {
+     "label": "Worth knowing",
+     "value": "Inflamed tendons in the first tunnel, by the thumb: de Quervain tenosynovitis",
+     "source": "X64"
+    }
+   ],
+   "sources": [
+    "X64",
+    "X65"
+   ]
+  },
+  "hand-sesamoids": {
+   "summary": "Two bones about 5 mm (0.2 in) long on the palm side of the thumb's knuckle, where the thumb joins the palm. Each sits inside a tendon and is thought to help it glide and to shift the direction of its pull.",
+   "facts": [
+    {
+     "label": "How common",
+     "value": "At this joint in 99.85 percent of hands, pooled from 29 studies (15,011 hands)",
+     "source": "X72"
+    },
+    {
+     "label": "Set in",
+     "value": "Tendons of two short thumb muscles, flexor pollicis brevis and adductor pollicis",
+     "source": "X69"
+    },
+    {
+     "label": "Size",
+     "value": "About 5 mm long and 4 mm wide, averages from X-rays of 102 hands",
+     "source": "X71"
+    },
+    {
+     "label": "Turn to bone",
+     "value": "Seen on X-rays in half of girls by about age 10, half of boys by about age 12",
+     "source": "X73"
+    },
+    {
+     "label": "Named after",
+     "value": "The sesame seed, since many bones of this kind are small",
+     "source": "X69"
+    }
+   ],
+   "sources": [
+    "X69",
+    "X70",
+    "X71"
+   ]
+  },
+  "jaw-disc": {
+   "summary": "An oval pad of cartilage between the head of the mandible and the skull, just in front of the ear. It splits the joint in two: below the pad the mandible turns like a hinge, above it pad and mandible slide forward.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "About 2 mm in front and 3 mm behind, thinner in the middle",
+     "source": "X77"
+    },
+    {
+     "label": "Clicking",
+     "value": "Can come from a disc that sits too far forward and snaps back as the mouth opens",
+     "source": "X75"
+    },
+    {
+     "label": "Without pain",
+     "value": "Clicks and pops in this joint are common and count as normal",
+     "source": "X76"
+    },
+    {
+     "label": "Out of place",
+     "value": "In 19 of 56 volunteers aged 6 to 25 who had no trouble with the joint",
+     "source": "X78"
+    }
+   ],
+   "sources": [
+    "X74",
+    "X75",
+    "X76"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "X1",
+   "title": "SEER Training Modules: Articulations",
+   "url": "https://training.seer.cancer.gov/anatomy/skeletal/articulations.html",
+   "licence": "Text free of copyright unless otherwise indicated; credit the National Cancer Institute (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X2",
+   "title": "StatPearls: Postpartum Pubic Symphysis Diastasis",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537043/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Karen Carlson, Elsa S. Vadakekut; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X3",
+   "title": "The adult human pubic symphysis: a systematic review (Journal of Anatomy, 2010, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20840351/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Becker I, Woodley SJ, Stringer MD; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X4",
+   "title": "Width of pubic symphysis relating to age and sex in Koreans (Journal of Orthopaedic Surgery and Research, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8254372/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Hwang K, Wu X, Park CY; doi 10.1186/s13018-021-02561-9; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X11",
+   "title": "Measurement of normal patellar ligament and anterior cruciate ligament by MRI and data analysis (Experimental and Therapeutic Medicine, 2013)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3570255/",
+   "licence": "CC BY-NC 3.0; used for facts only, no text copied",
+   "credit": "Wang H, Hua C, Cui H, Li Y, Qin H, Han D, Yue J, Liang C, Yang R; doi 10.3892/etm.2013.906; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X20",
+   "title": "StatPearls: Patellar Tendon Rupture",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513275/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ahmed Mabrouk, Ryan M. Siwiec; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X21",
+   "title": "StatPearls: Deep Tendon Reflexes",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK531502/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Barret Zimmerman, John B. Hubbard; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X22",
+   "title": "StatPearls: Patellar Tendinopathy (Jumper's Knee)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532969/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ahmed Mabrouk, Chia-Yuan M. Lee, Andrew L. Sherman; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X26",
+   "title": "Gray's Anatomy, 1918 edition, page 476: the obturator membrane",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/476/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X27",
+   "title": "StatPearls: Obturator Hernia",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554529/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kathleen McMahon, Parth J. Patel; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X28",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Obturator Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK589636/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Maddy R. Larson, Weston Ryan; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X35",
+   "title": "Gray's Anatomy, 1918 edition, pages 490 to 491: the plantar aponeurosis",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/490/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X36",
+   "title": "StatPearls: Plantar Fasciitis",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK431073/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Benjamin K. Buchanan, Reddog E. Sina, Donald Kushner; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X37",
+   "title": "Anatomy and Biomechanical Properties of the Plantar Aponeurosis: A Cadaveric Study (PLoS ONE, 2014)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3879302/",
+   "licence": "Creative Commons Attribution License, as the article states; used for facts only, no text copied",
+   "credit": "Chen DW, Li B, Aubeeluck A, Yang YF, Huang YG, Zhou JQ, Yu GR; doi 10.1371/journal.pone.0084347; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X38",
+   "title": "Thickness of the Plantar Fascia in Asymptomatic Subjects (Journal of Medical Ultrasound, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6905272/",
+   "licence": "CC BY-NC-SA 4.0; used for facts only, no text copied",
+   "credit": "Narindra LHRNO, Herinirina NF, Rakotonirina H, Andrianah GE, Ranoharison HD, Randriamboavonjy R, Ahmad A; doi 10.4103/JMU.JMU_72_18; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X39",
+   "title": "Dynamic loading of the plantar aponeurosis in walking (Journal of Bone and Joint Surgery, American volume, 2004, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14996881/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Erdemir A, Hamel AJ, Fauth AR, Piazza SJ, Sharkey NA; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X40",
+   "title": "Direct visualization and measurement of the plantar aponeurosis behavior in foot arch deformation via the windlass mechanism (Clinical Anatomy, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11826301/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Matsumoto Y, Ogihara N; doi 10.1002/ca.24171; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X41",
+   "title": "Gray's Anatomy, 1918 edition, page 488: the bands over the tendons at the front of the ankle (there called crural ligaments)",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/488/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X42",
+   "title": "Ultrasound Imaging of Ankle Retinacula: A Comprehensive Review (Tomography, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11359401/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Pirri C, Pirri N, Macchi V, Porzionato A, De Caro R, Stecco C; doi 10.3390/tomography10080095; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X43",
+   "title": "Gray's Anatomy, 1918 edition, page 489: the bands at the inner and outer side of the ankle (laciniate ligament, peroneal retinacula)",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/489/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X44",
+   "title": "Retinacula of the foot and ankle: MRI with anatomic correlation in cadavers (American Journal of Roentgenology, 2007, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17377003/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Numkarunarunrote N, Malik A, Aguiar RO, Trudell DJ, Resnick D; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X45",
+   "title": "The ankle retinacula: morphological evidence of the proprioceptive role of the fascial system (Cells Tissues Organs, 2010, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20197652/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Stecco C, Macchi V, Porzionato A, Morra A, Parenti A, Stecco A, Delmas V, De Caro R; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X46",
+   "title": "Clinical anatomy of ligamentum nuchae (Clinical Anatomy, 2003, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14566894/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Mercer SR, Bogduk N; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X47",
+   "title": "The nuchal ligament restrains cervical spine flexion (Spine, 2004, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15371718/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Takeshita K, Peterson ET, Bylski-Austrow D, Crawford AH, Nakamura K; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X48",
+   "title": "Gray's Anatomy, 1918 edition, pages 290 to 291: the ligament of the nape",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/290/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X49",
+   "title": "Evaluating Ossifications of the Nuchal Ligament with Cervical Computed Tomography (Eurasian Journal of Medicine, 2018, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29531487/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Gokce E, Beyhan M; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X60",
+   "title": "Gray's Anatomy, 1918 edition, page 325: the triangular disk of the wrist",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/325/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X61",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Forearm Triangular Fibrocartilage Complex",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554564/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tiago Martins, Raghavendra Marappa-Ganeshan; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X62",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Wrist Joint",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534779/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jace Erwin, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X63",
+   "title": "Relationships between age, gender, ulnar variance and triangular fibrocartilage disc on high-resolution MRI in asymptomatic adults’ wrist (Journal of Orthopaedic Surgery and Research, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11863456/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Zhan H, Qian Z, Cui J, Wang P, Bai R, Yin Y; doi 10.1186/s13018-025-05618-1; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X64",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Wrist Extensor Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534805/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nicole Reeves, Tyler Crow, Matthew A. Varacallo; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X65",
+   "title": "The extensor retinaculum of the wrist: an anatomical and biomechanical study (Journal of Hand Surgery, Edinburgh, 1985, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3998587/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Palmer AK, Skahen JR, Werner FW, Glisson RR; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X66",
+   "title": "Gray's Anatomy, 1918 edition, pages 458 to 459: the band across the back of the wrist (there called dorsal carpal ligament)",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/458/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X67",
+   "title": "Topographic Localization of the Extensor Retinaculum: A Cadaveric Study (Bulletin of the Hospital for Joint Disease, 2022, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35643478/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Azad A, Mathews SD, Lee SK, Posner MA; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X68",
+   "title": "The Effect of Progressive Extensor Retinaculum Excision on Wrist Biomechanics and Bowstringing (Journal of Hand Surgery, American volume, 2015, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/26432768/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Brody MJ, Merrell GA; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X69",
+   "title": "StatPearls: Anatomy, Sesamoid Bones",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK578171/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Anthony Y. Yeung, Tafline C. Arbor, Rohin Garg; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X70",
+   "title": "Sesamoid bones of the hand: A multicenter study (Joint Diseases and Related Surgery, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7489130/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Civan O, Şekerci R, Ercıktı N, Özer Ş, Güvenç İ, Keleş Çevik N, Özcanlı H; doi 10.5606/ehc.2020.70955; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X71",
+   "title": "Morphological and topographic analysis of the sesamoid bones of the hand: A radiographic institution-based descriptive cross-sectional study (JPRAS Open, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12863041/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Rai PVS, Balaji RA, Yadav M, Prince J, Prabhu LV, Punja R, Hosapatna M, Murlimanju BV; doi 10.1016/j.jpra.2025.10.017; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X72",
+   "title": "Prevalence, variability, and clinical anatomy of the sesamoid bones of the hand: A systematic review and meta-analysis (Annals of Anatomy, 2026, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41271181/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Fibiger G, Majka K, Tempski J, Czeliński M, Obrzut J, Osiowski M, Osiowski A, Matejuk S, Tkachuk T, Kozioł T, Taterra D, Walocha JA, Pękala P, Fibiger W; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X73",
+   "title": "[Value of the sesamoid bone of the thumb in the determination of bone age] (Journal de Radiologie, 2008, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19106849/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Chaumoître K, Adalian P, Colavolpe N, Ramis O, Marciano S, Leonetti G, Boëtsch G, Panuel M; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X74",
+   "title": "Gray's Anatomy, 1918 edition, pages 298 to 299: the disk of the jaw joint and how the joint moves",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/298/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X75",
+   "title": "StatPearls: Temporomandibular Syndrome",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551612/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kushagra Maini, Anterpreet Dua; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X76",
+   "title": "TMD (Temporomandibular Disorders), National Institute of Dental and Craniofacial Research",
+   "url": "https://www.nidcr.nih.gov/health-info/tmd",
+   "licence": "Most of the site is in the public domain unless otherwise noted; NIDCR asks for credit (nidcr.nih.gov/about-us/web-policies)",
+   "credit": "National Institute of Dental and Craniofacial Research, U.S. National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X77",
+   "title": "StatPearls: Anatomy, Head and Neck, Temporomandibular Joint",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538486/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bruno Bordoni, Melina Brizuela; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X78",
+   "title": "The prevalence of disc displacement in symptomatic and asymptomatic volunteers aged 6 to 25 years (Journal of Orofacial Pain, 1997, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10332309/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Ribeiro RF, Tallents RH, Katzberg RW, Murphy WC, Moss ME, Magalhaes AC, Tavano O; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X80",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Anterior Thigh Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538425/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ayesha Khan, Abdul Arain; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "X81",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Obturator Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551640/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Matthew Koh, Brian Markovich; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

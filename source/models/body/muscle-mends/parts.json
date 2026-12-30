@@ -1,0 +1,233 @@
+[
+ {
+  "id": "inner-intercostal-muscles",
+  "name": "Inner rib muscles (internal and innermost intercostals)",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "The source body has no inner rib muscles beside the sternum in the first two rib spaces, so these were added with the slant that published descriptions give, a little thinner than the average measured in living people.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "sp-thorax",
+   "wallbridge2018",
+   "formenti2020"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "linea-alba",
+  "name": "Linea alba",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "The seam was modeled to fill the gap between the two rectus abdominis muscles of this body, so its width is particular to him, while its thickness and the ring at the umbilicus follow published sizes.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "hubner2024",
+   "martonovich2026",
+   "woxnerud2023",
+   "rath1996",
+   "merh2021",
+   "oh2008"
+  ],
+  "in_place_of": [
+   "FJ1448"
+  ]
+ },
+ {
+  "id": "left-extensor-digitorum",
+  "name": "Left extensor digitorum",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "In the source body these tendons stop at the middle joints of the fingers, so the thin sheets from the knuckles to the last bones were added after published descriptions.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "sp-extensors",
+   "sp-hand",
+   "schweitzer2004"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "right-extensor-digitorum",
+  "name": "Right extensor digitorum",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "In the source body these tendons stop at the middle joints of the fingers, so the thin sheets from the knuckles to the last bones were added after published descriptions.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "sp-extensors",
+   "sp-hand",
+   "schweitzer2004"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "left-erector-spinae",
+  "name": "Left erector spinae",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "In the source body the long part of this muscle ends short beside the spine, so the flat tendon that holds it to the sacrum and the lower spine was added, and the lower ends of its long and outer parts were moved or thinned to make room for the multifidus.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "sp-back"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "right-erector-spinae",
+  "name": "Right erector spinae",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "tendon",
+  "status": "schematic",
+  "note": "In the source body the long part of this muscle ends short beside the spine, so the flat tendon that holds it to the sacrum and the lower spine was added, and the lower ends of its long and outer parts were moved or thinned to make room for the multifidus.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "sp-back"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "left-multifidus",
+  "name": "Left multifidus",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "The source body does not have this muscle, so it was modeled as 70 separate bundles that fill the groove beside the spine, fewer than in life and slimmer in the lower back, where this body has a shallow groove.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "sp-back",
+   "hofste2020",
+   "harano2026",
+   "liu2024",
+   "varol2023lumbar",
+   "varol2023neck",
+   "wang2025"
+  ]
+ },
+ {
+  "id": "right-multifidus",
+  "name": "Right multifidus",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "The source body does not have this muscle, so it was modeled as 70 separate bundles that fill the groove beside the spine, fewer than in life and slimmer in the lower back, where this body has a shallow groove.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "sp-back",
+   "hofste2020",
+   "harano2026",
+   "liu2024",
+   "varol2023lumbar",
+   "varol2023neck",
+   "wang2025"
+  ]
+ },
+ {
+  "id": "left-foot-dorsal-interossei",
+  "name": "Dorsal interossei of the left foot",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "The source body does not have these muscles, so they were shaped to fill the gaps between its foot bones, which are narrow toward the little toe and leave the outer muscles slim.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "sp-foot",
+   "franettovich2021",
+   "kura1997"
+  ]
+ },
+ {
+  "id": "right-foot-dorsal-interossei",
+  "name": "Dorsal interossei of the right foot",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "The source body does not have these muscles, so they were shaped to fill the gaps between its foot bones, which are narrow toward the little toe and leave the outer muscles slim.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "sp-foot",
+   "franettovich2021",
+   "kura1997"
+  ]
+ },
+ {
+  "id": "left-extensor-digitorum-brevis",
+  "name": "Left extensor digitorum brevis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "The source body does not have this muscle, so its flat body and three slips were shaped between the calcaneus and the tendons of the toes, about a quarter smaller than in a published measurement.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "sp-foot",
+   "franettovich2021",
+   "kura1997"
+  ]
+ },
+ {
+  "id": "right-extensor-digitorum-brevis",
+  "name": "Right extensor digitorum brevis",
+  "systems": [
+   "muscular"
+  ],
+  "kind": "muscle",
+  "status": "schematic",
+  "note": "The source body does not have this muscle, so its flat body and three slips were shaped between the calcaneus and the tendons of the toes, about a quarter smaller than in a published measurement.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray1918",
+   "sp-foot",
+   "franettovich2021",
+   "kura1997"
+  ]
+ }
+]

@@ -1,0 +1,225 @@
+[
+ {
+  "id": "left-femoral-artery",
+  "name": "Left femoral artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The four perforating arteries behind the femur were modeled new, because the original body has only short stubs there; the levels of the first two follow published averages, while the levels of the lower two, the widths and the branches are estimated and differ from person to person.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "perforating",
+   "perforating-levels"
+  ],
+  "in_place_of": [
+   "FJ2090"
+  ]
+ },
+ {
+  "id": "right-femoral-artery",
+  "name": "Right femoral artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The four perforating arteries behind the femur were modeled new, because the original body has only short stubs there; the levels of the first two follow published averages, while the levels of the lower two, the widths and the branches are estimated and differ from person to person.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "perforating",
+   "perforating-levels"
+  ],
+  "in_place_of": [
+   "FJ2127"
+  ]
+ },
+ {
+  "id": "left-femoral-vein",
+  "name": "Left femoral vein",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "vein",
+  "status": "schematic",
+  "note": "The four perforating veins behind the femur were modeled new beside the arteries of the same name; their exact widths are estimated from those arteries.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "perforating"
+  ],
+  "in_place_of": [
+   "FJ2190"
+  ]
+ },
+ {
+  "id": "right-femoral-vein",
+  "name": "Right femoral vein",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "vein",
+  "status": "schematic",
+  "note": "The four perforating veins behind the femur were modeled new beside the arteries of the same name; their exact widths are estimated from those arteries.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "perforating"
+  ],
+  "in_place_of": [
+   "FJ2192"
+  ]
+ },
+ {
+  "id": "left-ulnar-artery",
+  "name": "Left ulnar artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The posterior interosseous artery on the back of the forearm was modeled new to its published course and width, because the original body lacks it; its lower end was led to the arteries behind the wrist.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "pia",
+   "pia-width"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "right-ulnar-artery",
+  "name": "Right ulnar artery",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The posterior interosseous artery on the back of the forearm was modeled new to its published course and width, because the original body lacks it; its lower end was led to the arteries behind the wrist.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "pia",
+   "pia-width"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "left-hand-veins",
+  "name": "Veins of the left hand",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "vein",
+  "status": "schematic",
+  "note": "The veins on the back of the fingers and thumb were modeled new, because in the original body the network on the back of the hand begins without them; their pattern is simplified and differs from hand to hand.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "hand-veins"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "right-hand-veins",
+  "name": "Veins of the right hand",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "vein",
+  "status": "schematic",
+  "note": "The veins on the back of the fingers and thumb were modeled new, because in the original body the network on the back of the hand begins without them; their pattern is simplified and differs from hand to hand.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "hand-veins"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "left-chest-wall-veins",
+  "name": "Left internal thoracic, anterior intercostal and epigastric veins",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "vein",
+  "status": "schematic",
+  "note": "The internal thoracic vein was modeled as a mirror image of the right one, because the original body lacks it, and the superior epigastric vein was modeled new beside its artery; the width of the first is published, that of the second is estimated from its artery. The inferior epigastric vein was laid anew in front of the bowel, up to the level where the two meet.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "itv-left",
+   "itv-both",
+   "itv-anatomy",
+   "sea-vein"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "right-chest-wall-veins",
+  "name": "Right internal thoracic, anterior intercostal and epigastric veins",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "vein",
+  "status": "schematic",
+  "note": "The superior epigastric vein was modeled new beside its artery, with a width estimated from that artery, because the original body lacks it, and the internal thoracic vein was moved by up to 4 millimeters, out of the sternum and the clavicle. The inferior epigastric vein was laid anew in front of the bowel, up to the level where the two meet.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "itv-both",
+   "itv-anatomy",
+   "sea-vein"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "coronary-arteries",
+  "name": "Coronary arteries",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "artery",
+  "status": "schematic",
+  "note": "The left marginal artery and two short stretches of a diagonal branch were modeled new, to tie loose branches of the original body to their vessels; their courses follow the veins beside them and their widths are estimated from the branches.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "coronary-width",
+   "heart-zones"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "heart-veins",
+  "name": "Cardiac veins",
+  "systems": [
+   "circulatory"
+  ],
+  "kind": "vein",
+  "status": "schematic",
+  "note": "The main stretch of the right marginal vein was modeled new, to tie loose branches of the original body to the small cardiac vein; its course follows the artery beside it and its width is estimated from the branches.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray",
+   "heart-veins",
+   "heart-zones"
+  ],
+  "in_place_of": []
+ }
+]

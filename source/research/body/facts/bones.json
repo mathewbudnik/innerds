@@ -1,0 +1,4653 @@
+{
+ "parts": {
+  "lower-teeth": {
+   "summary": "Fourteen adult teeth set in the mandible. The front ones cut, and the broad molars at the back grind. The two wisdom teeth of a full set are not shown here.",
+   "facts": [
+    {
+     "label": "Full adult set",
+     "value": "32 teeth. In each jaw: 4 incisors, 2 canines, 4 premolars, 6 molars",
+     "source": "B1"
+    },
+    {
+     "label": "Largest",
+     "value": "The molars, which are bigger here than in the maxillae",
+     "source": "B1"
+    },
+    {
+     "label": "Molar roots",
+     "value": "Two each",
+     "source": "B1"
+    },
+    {
+     "label": "Made of",
+     "value": "Mostly dentin, with enamel over the part above the gum",
+     "source": "B1"
+    }
+   ],
+   "sources": [
+    "B1"
+   ]
+  },
+  "upper-teeth": {
+   "summary": "Fourteen adult teeth set in the two maxillae. They follow a wider curve than the lower teeth, so when the mouth closes they sit slightly outside them. The two wisdom teeth of a full set are not shown here.",
+   "facts": [
+    {
+     "label": "Full adult set",
+     "value": "32 teeth. In each jaw: 4 incisors, 2 canines, 4 premolars, 6 molars",
+     "source": "B1"
+    },
+    {
+     "label": "Molar roots",
+     "value": "Three each, two on the cheek side and one on the tongue side",
+     "source": "B1"
+    },
+    {
+     "label": "Eye teeth",
+     "value": "A popular name for the two upper canines, which are longer than the lower ones",
+     "source": "B1"
+    }
+   ],
+   "sources": [
+    "B1"
+   ]
+  },
+  "nose-cartilages": {
+   "summary": "Five pieces of cartilage that shape the flexible part of the nose, below the bony bridge. One forms the front of the middle wall, two form the sides, and two curl around the nostrils.",
+   "facts": [
+    {
+     "label": "Around nostrils",
+     "value": "One thin plate on each side, bent to form both walls of the nostril",
+     "source": "B2"
+    },
+    {
+     "label": "Middle wall",
+     "value": "One four-sided plate that separates the two sides of the nose in front",
+     "source": "B2"
+    },
+    {
+     "label": "Meets",
+     "value": "The nasal bones, the maxillae, the ethmoid and the vomer",
+     "source": "B2"
+    }
+   ],
+   "sources": [
+    "B3",
+    "B4",
+    "B2"
+   ]
+  },
+  "hyoid-bone": {
+   "summary": "A horseshoe of bone at the front of the neck, at the root of the tongue. Ligaments hang it from the base of the skull, and muscles bind it to the larynx below.",
+   "facts": [
+    {
+     "label": "Hangs from",
+     "value": "The temporal bones, by one ligament on each side",
+     "source": "B5"
+    },
+    {
+     "label": "Parts",
+     "value": "A central body, two large horns and two small ones",
+     "source": "B5"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "In the angle below the chin; follow it with a finger to the tip of its horn",
+     "source": "B73"
+    }
+   ],
+   "sources": [
+    "B5",
+    "B7",
+    "B8"
+   ]
+  },
+  "sternum": {
+   "summary": "The flat bone down the middle of the chest, in three parts: a broad top, a long body and a small tip. It holds up the inner ends of the clavicles and anchors the first seven pairs of ribs.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Both clavicles and, through their cartilages, ribs 1 to 7 on each side",
+     "source": "B9"
+    },
+    {
+     "label": "Parts",
+     "value": "Manubrium, body and xiphoid process, from top to bottom",
+     "source": "B9"
+    },
+    {
+     "label": "Length",
+     "value": "About 17 cm (6.7 in) on average, a little more in men than in women",
+     "source": "B9"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Along its whole length, at the bottom of the furrow in the middle of the chest",
+     "source": "B24"
+    }
+   ],
+   "sources": [
+    "B9",
+    "B10"
+   ]
+  },
+  "tenth-thoracic-vertebra": {
+   "summary": "The esophagus passes through the diaphragm level with this vertebra. It usually holds only the tenth pair of ribs, while most of the thoracic vertebrae above it share in holding two pairs.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "T9 and T11, and usually only the tenth ribs",
+     "source": "B11"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B13",
+    "B11",
+    "B14"
+   ]
+  },
+  "eleventh-thoracic-vertebra": {
+   "summary": "This low in the chest, the main block of the vertebra already has much of the bulk and form of one in the lower back. The wings at its sides are short stubs and, unlike those higher up, have no joint for the ribs.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "T10, T12 and the eleventh ribs",
+     "source": "B11"
+    },
+    {
+     "label": "Rib joints",
+     "value": "One large one on each side, mostly on the stalk behind the body",
+     "source": "B11"
+    },
+    {
+     "label": "Spinous process",
+     "value": "The point at its back, short and nearly level",
+     "source": "B11"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B11",
+    "B14"
+   ]
+  },
+  "twelfth-thoracic-vertebra": {
+   "summary": "The last vertebra with ribs, where the chest changes over to the lower back. The joints on its underside already follow the lower back pattern: they are rounded and turned outward.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "T11, the first lumbar vertebra (L1) and the twelfth ribs",
+     "source": "B11"
+    },
+    {
+     "label": "Level with",
+     "value": "The opening behind the diaphragm where the aorta leaves the chest",
+     "source": "B13"
+    },
+    {
+     "label": "Side wings",
+     "value": "Each one is split into three small bumps",
+     "source": "B11"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B11",
+    "B15"
+   ]
+  },
+  "first-lumbar-vertebra": {
+   "summary": "The first of the five lumbar vertebrae, the largest movable ones in the spine. In adults the spinal cord ends level with its lower edge or just below.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "T12 above and L2 below, with a disc at each joint",
+     "source": "B16"
+    },
+    {
+     "label": "Rare extra rib",
+     "value": "Now and then a side wing stays separate and forms a lumbar rib",
+     "source": "B17"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B11",
+    "B18"
+   ]
+  },
+  "first-thoracic-vertebra": {
+   "summary": "The first vertebra that carries ribs. Its body is wide like a cervical vertebra's, and the thick, nearly level spinous process, the point at its back, helps make the bump at the base of the neck.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "C7, T2, the first ribs and, in part, the second ribs",
+     "source": "B11"
+    },
+    {
+     "label": "Frames",
+     "value": "The upper opening of the chest, with the first ribs and the sternum",
+     "source": "B19"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B14",
+    "B11",
+    "B20"
+   ]
+  },
+  "second-lumbar-vertebra": {
+   "summary": "This lumbar vertebra sits behind the pancreas. At its level two veins join to form the portal vein, which carries blood from the intestines to the liver.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "L1 above and L3 below, with a disc at each joint",
+     "source": "B16"
+    },
+    {
+     "label": "Side wings",
+     "value": "Long, thin and level",
+     "source": "B11"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B21",
+    "B22"
+   ]
+  },
+  "second-thoracic-vertebra": {
+   "summary": "The second of the twelve thoracic vertebrae. The notch at the top of the sternum lies level with the lower edge of its body.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "T1 and T3, and the second and third ribs on each side",
+     "source": "B14"
+    },
+    {
+     "label": "Turning point",
+     "value": "The neck's curve ends and the chest's curve begins at its middle",
+     "source": "B23"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B24",
+    "B15"
+   ]
+  },
+  "third-cervical-vertebra": {
+   "summary": "The first of four cervical vertebrae built to one plain pattern (C3 to C6). The front edge of the axis hangs down over its upper rim.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "C2 above and C4 below, with a disc at each joint",
+     "source": "B16"
+    },
+    {
+     "label": "Shape",
+     "value": "Small body, broader across than it is deep",
+     "source": "B25"
+    },
+    {
+     "label": "Side holes",
+     "value": "One in each side wing, for the vertebral artery and vein",
+     "source": "B25"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B25",
+    "B26"
+   ]
+  },
+  "third-lumbar-vertebra": {
+   "summary": "The middle vertebra of the lower back. The umbilicus (navel) is level with the disc under it, and the lower ends of the kidneys reach down to its level.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "L2 above and L4 below, with a disc at each joint",
+     "source": "B16"
+    },
+    {
+     "label": "Curve",
+     "value": "From here down, the lower back bulges forward more than it does above",
+     "source": "B23"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B27",
+    "B28",
+    "B11"
+   ]
+  },
+  "third-thoracic-vertebra": {
+   "summary": "The third of the twelve thoracic vertebrae. The tip of its spinous process, the point at its back, is level with the inner end of the ridge that crosses the scapula.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "T2 and T4, and the third and fourth ribs on each side",
+     "source": "B14"
+    },
+    {
+     "label": "Rib joints",
+     "value": "Two on each side of the body and one on each side wing",
+     "source": "B14"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B20",
+    "B15"
+   ]
+  },
+  "fourth-cervical-vertebra": {
+   "summary": "One of the four plain cervical vertebrae. The nerve that leaves the spine just above it is the main source of the nerve to the diaphragm, the chief muscle for breathing in.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "C3 above and C5 below, with a disc at each joint",
+     "source": "B16"
+    },
+    {
+     "label": "Spinous process",
+     "value": "The point at its back, short and split in two at the tip",
+     "source": "B25"
+    },
+    {
+     "label": "Side holes",
+     "value": "One in each side wing, for the vertebral artery and vein",
+     "source": "B25"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B25",
+    "B29",
+    "B30",
+    "B13"
+   ]
+  },
+  "fourth-lumbar-vertebra": {
+   "summary": "The aorta, the body's main artery, runs down in front of the spine as far as this lumbar vertebra. There it splits in two, one branch for each side.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "L3 above and L5 below, with a disc at each joint",
+     "source": "B16"
+    },
+    {
+     "label": "Level with",
+     "value": "The highest points of the coxal bones",
+     "source": "B20"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B31",
+    "B32"
+   ]
+  },
+  "fourth-thoracic-vertebra": {
+   "summary": "The arch of the aorta, the body's main artery, ends against the left side of this thoracic vertebra. From its lower edge the artery runs on down the chest.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "T3 and T5, and the fourth and fifth ribs on each side",
+     "source": "B14"
+    },
+    {
+     "label": "Rib joints",
+     "value": "Two on each side of the body and one on each side wing",
+     "source": "B14"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B32"
+   ]
+  },
+  "fifth-cervical-vertebra": {
+   "summary": "One of the four plain cervical vertebrae, with a small body and a short spinous process at the back, often split at the tip. The nerve that leaves just above it is the top main root of the nerve network that serves the arm.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "C4 above and C6 below, with a disc at each joint",
+     "source": "B16"
+    },
+    {
+     "label": "Side holes",
+     "value": "One in each side wing, for the vertebral artery and vein",
+     "source": "B25"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B25",
+    "B29",
+    "B33",
+    "B34",
+    "B160"
+   ]
+  },
+  "fifth-lumbar-vertebra": {
+   "summary": "The lowest of the movable vertebrae, resting on the sacrum. The spine turns a corner here to meet the pelvis, and the body of this one is shaped to match: much taller in front than behind.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "L4 above and the sacrum below, with a disc at each joint",
+     "source": "B16"
+    },
+    {
+     "label": "On its right side",
+     "value": "Two large veins join to begin the inferior vena cava",
+     "source": "B35"
+    },
+    {
+     "label": "Side wings",
+     "value": "Thick, and rooted partly in the body itself",
+     "source": "B11"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B11"
+   ]
+  },
+  "fifth-thoracic-vertebra": {
+   "summary": "The trachea ends level with the top of this thoracic vertebra, where it forks toward the two lungs.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "T4 and T6, and the fifth and sixth ribs on each side",
+     "source": "B14"
+    },
+    {
+     "label": "Spinous process",
+     "value": "The point at its back; it slopes down over the next one, as they do from here to T8",
+     "source": "B14"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B36"
+   ]
+  },
+  "sixth-cervical-vertebra": {
+   "summary": "The last of the four plain cervical vertebrae. Two tubes begin in front of it, at its level: the trachea and the esophagus.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "C5 above and C7 below, with a disc at each joint",
+     "source": "B16"
+    },
+    {
+     "label": "Level with",
+     "value": "The cricoid cartilage, where the larynx meets the trachea",
+     "source": "B37"
+    },
+    {
+     "label": "Side holes",
+     "value": "Usually the lowest pair the vertebral arteries climb through to the head",
+     "source": "B38"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B25",
+    "B36",
+    "B39"
+   ]
+  },
+  "sixth-thoracic-vertebra": {
+   "summary": "The main airway to the left lung enters it opposite this thoracic vertebra, one level lower than the airway on the right.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "T5 and T7, and the sixth and seventh ribs on each side",
+     "source": "B14"
+    },
+    {
+     "label": "Body",
+     "value": "Heart shaped, as in the other vertebrae of the middle chest",
+     "source": "B14"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B36"
+   ]
+  },
+  "seventh-cervical-vertebra": {
+   "summary": "The last cervical vertebra, marked by a long, nearly level spinous process (the point at its back) that is not split at the tip. With the one below, it makes the bump at the base of the neck.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "C6 above and T1 below, with a disc at each joint",
+     "source": "B16"
+    },
+    {
+     "label": "Nickname",
+     "value": "Vertebra prominens, after its long spinous process",
+     "source": "B40"
+    },
+    {
+     "label": "Extra rib",
+     "value": "In about 1 percent of people an extra rib grows from it",
+     "source": "B159"
+    },
+    {
+     "label": "Side holes",
+     "value": "Often small; the vertebral artery usually passes in front of them",
+     "source": "B40"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B40",
+    "B20"
+   ]
+  },
+  "seventh-thoracic-vertebra": {
+   "summary": "Its spinous process, the point at its back, stands out farthest in the backward curve of the chest. The tip of that point is level with the lower corner of the scapula.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "T6 and T8, and the seventh and eighth ribs on each side",
+     "source": "B14"
+    },
+    {
+     "label": "Spinous process",
+     "value": "Long and sloping, overlapping the one below",
+     "source": "B14"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B23",
+    "B20"
+   ]
+  },
+  "eighth-thoracic-vertebra": {
+   "summary": "The inferior vena cava, the large vein that returns blood from the lower body, passes through the diaphragm about level with the disc under this thoracic vertebra.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "T7 and T9, and the eighth and ninth ribs on each side",
+     "source": "B14"
+    },
+    {
+     "label": "Spinous process",
+     "value": "The point at its back, the last of the steeply sloped ones; below here they slope less",
+     "source": "B14"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B13",
+    "B35"
+   ]
+  },
+  "ninth-thoracic-vertebra": {
+   "summary": "The body of the sternum ends level with the disc under this thoracic vertebra. It may lack the lower rib joints that the vertebrae above it have.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "T8, T10, the ninth ribs and, in some people, the tenth ribs",
+     "source": "B11"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B24",
+    "B11"
+   ]
+  },
+  "atlas": {
+   "summary": "The ring of bone at the top of the spine that carries the skull. It has no solid body like the vertebrae below it, and two cups on its upper side let the head nod.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The occipital bone above and the axis (C2) below",
+     "source": "B42"
+    },
+    {
+     "label": "Movement",
+     "value": "The head nods on its upper joints and turns at its lower ones",
+     "source": "B42"
+    },
+    {
+     "label": "Name",
+     "value": "It was named for its job of holding up the head",
+     "source": "B42"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B42"
+   ]
+  },
+  "axis": {
+   "summary": "The pivot for turning the head. A strong peg of bone, the dens, stands up from it inside the ring of the atlas, and the atlas turns around that peg with the skull.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The atlas (C1) above and the third cervical vertebra (C3) below",
+     "source": "B26"
+    },
+    {
+     "label": "Peg held by",
+     "value": "A ligament stretched across the ring of the atlas",
+     "source": "B42"
+    },
+    {
+     "label": "Spinous process",
+     "value": "The point at its back, big and sturdy, forked at the tip",
+     "source": "B26"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B26",
+    "B42",
+    "B43"
+   ]
+  },
+  "ethmoid": {
+   "summary": "A light bone of thin plates and small air pockets, tucked between the eyes at the top of the nose. The nerves of smell pass through tiny holes in it.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The frontal, sphenoid, vomer, nasals, maxillae, lacrimals, palatines, inferior conchae",
+     "source": "B44"
+    },
+    {
+     "label": "Middle wall",
+     "value": "One thin plate of it helps divide the two sides of the nose",
+     "source": "B44"
+    },
+    {
+     "label": "Eye socket",
+     "value": "Much of the inner wall is this bone",
+     "source": "B44"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B44",
+    "B45"
+   ]
+  },
+  "frontal-bone": {
+   "summary": "The bone of the forehead, which also helps roof the orbits and the nose. A baby is born with two halves, and the seam between them usually closes within the first year.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Twelve bones, among them the parietals, nasal bones, maxillae and zygomatic bones",
+     "source": "B46"
+    },
+    {
+     "label": "Air spaces",
+     "value": "The frontal sinuses, absent at birth and full size only after puberty",
+     "source": "B46"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "The upper edge of the orbit, and the forehead through the thin scalp",
+     "source": "B73"
+    }
+   ],
+   "sources": [
+    "B46",
+    "B47",
+    "B153"
+   ]
+  },
+  "spinal-discs": {
+   "summary": "Pads of tough, springy cartilage between the vertebrae, from below the axis (C2) down to the sacrum. They bind the bones together and absorb shocks.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "23",
+     "source": "B48"
+    },
+    {
+     "label": "Share of spine",
+     "value": "About a quarter of its length, leaving out the top two vertebrae",
+     "source": "B16"
+    },
+    {
+     "label": "Inside",
+     "value": "A soft, springy core within rings of tough fiber",
+     "source": "B16"
+    },
+    {
+     "label": "Shape",
+     "value": "Thicker in front in the neck and lower back, which helps them curve forward",
+     "source": "B16"
+    }
+   ],
+   "sources": [
+    "B16",
+    "B48"
+   ]
+  },
+  "rib-10": {
+   "summary": "The books show it as the last rib with a link to the front of the rib cage, through the cartilage of the ninth. In recent dissections, though, about half had no such link and floated like the two ribs below.",
+   "facts": [
+    {
+     "label": "Group",
+     "value": "False rib, or a floating one where the link to the ninth is missing",
+     "source": "B158"
+    },
+    {
+     "label": "Meets",
+     "value": "Usually T10 alone; in some people T9 as well",
+     "source": "B11"
+    },
+    {
+     "label": "On the left",
+     "value": "The spleen lies along it",
+     "source": "B21"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Along the side of the chest, through the muscles",
+     "source": "B24"
+    }
+   ],
+   "sources": [
+    "B49",
+    "B158"
+   ]
+  },
+  "rib-11": {
+   "summary": "A floating rib. Its front end tapers to a point and is not tied to the sternum or to the other ribs.",
+   "facts": [
+    {
+     "label": "Group",
+     "value": "False rib of the floating kind",
+     "source": "B49"
+    },
+    {
+     "label": "Meets",
+     "value": "T11 only",
+     "source": "B50"
+    },
+    {
+     "label": "Lacks",
+     "value": "The neck and the bump that most ribs have near the spine",
+     "source": "B51"
+    },
+    {
+     "label": "On the left",
+     "value": "The kidney usually rests on this rib and the twelfth",
+     "source": "B28"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B49",
+    "B51"
+   ]
+  },
+  "rib-12": {
+   "summary": "The last rib, a floating one with a pointed front end. It falls well short of the eleventh in length, and in some people it is the shortest rib of all.",
+   "facts": [
+    {
+     "label": "Group",
+     "value": "False rib of the floating kind",
+     "source": "B49"
+    },
+    {
+     "label": "Meets",
+     "value": "T12 only",
+     "source": "B50"
+    },
+    {
+     "label": "In front of it",
+     "value": "The kidney of the same side, which rests on it",
+     "source": "B28"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B49",
+    "B51"
+   ]
+  },
+  "rib-01": {
+   "summary": "No rib bends more sharply, and as a rule none is shorter. It lies flat, with its broad side up, and the subclavian artery and vein cross over it in two shallow grooves.",
+   "facts": [
+    {
+     "label": "Group",
+     "value": "True rib, joined to the sternum by its own cartilage",
+     "source": "B49"
+    },
+    {
+     "label": "Meets",
+     "value": "The first thoracic vertebra (T1) only",
+     "source": "B51"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Only a small part; the clavicle covers nearly all the rest",
+     "source": "B24"
+    }
+   ],
+   "sources": [
+    "B51",
+    "B52",
+    "B53"
+   ]
+  },
+  "rib-02": {
+   "summary": "Its cartilage meets the sternum at a ridge you can feel through the skin, so ribs are counted from this one down. Its curve is almost that of the first rib, drawn out over a much longer bone.",
+   "facts": [
+    {
+     "label": "Group",
+     "value": "True rib, joined to the sternum by its own cartilage",
+     "source": "B49"
+    },
+    {
+     "label": "Meets",
+     "value": "T1 and T2 behind",
+     "source": "B14"
+    },
+    {
+     "label": "Rough patch",
+     "value": "On its outer side; part of the serratus anterior muscle starts there",
+     "source": "B51"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Beside the ridge across the sternum",
+     "source": "B24"
+    }
+   ],
+   "sources": [
+    "B51",
+    "B24"
+   ]
+  },
+  "rib-03": {
+   "summary": "A true rib, tied to the sternum by its own cartilage. At the front of the chest, the gap between it and the second rib is the widest of all.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "T2 and T3 behind",
+     "source": "B14"
+    },
+    {
+     "label": "Muscle",
+     "value": "The pectoralis minor starts on ribs 3, 4 and 5",
+     "source": "B54"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Along the front and the side of the chest, through the muscles",
+     "source": "B24"
+    }
+   ],
+   "sources": [
+    "B49",
+    "B24"
+   ]
+  },
+  "rib-04": {
+   "summary": "A true rib, tied to the sternum by its own cartilage. The nipple is about level with the gap just below it.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "T3 and T4 behind",
+     "source": "B14"
+    },
+    {
+     "label": "Muscle",
+     "value": "The pectoralis minor starts on ribs 3, 4 and 5",
+     "source": "B54"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Along the front and the side of the chest, through the muscles",
+     "source": "B24"
+    }
+   ],
+   "sources": [
+    "B49",
+    "B55"
+   ]
+  },
+  "rib-05": {
+   "summary": "A true rib, tied to the sternum by its own cartilage. On the left side, the tip of the heart lies behind the gap just below it.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "T4 and T5 behind",
+     "source": "B14"
+    },
+    {
+     "label": "Heart tip",
+     "value": "8 to 9 cm (3.1 to 3.5 in) left of the midline",
+     "source": "B56"
+    },
+    {
+     "label": "Muscle",
+     "value": "The pectoralis minor starts on ribs 3, 4 and 5",
+     "source": "B54"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Along the front and the side of the chest, through the muscles",
+     "source": "B24"
+    }
+   ],
+   "sources": [
+    "B49",
+    "B56"
+   ]
+  },
+  "rib-06": {
+   "summary": "A true rib, tied to the sternum by its own cartilage. It and the seventh are the first ribs to start turning to bone, near the end of the second month in the uterus.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "T5 and T6 behind",
+     "source": "B14"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Along the front and the side of the chest, through the muscles",
+     "source": "B24"
+    }
+   ],
+   "sources": [
+    "B49",
+    "B51"
+   ]
+  },
+  "rib-07": {
+   "summary": "The longest rib, and the last one with its own cartilage link to the sternum.",
+   "facts": [
+    {
+     "label": "Group",
+     "value": "True rib, the last of the seven pairs",
+     "source": "B49"
+    },
+    {
+     "label": "Meets",
+     "value": "T6 and T7 behind",
+     "source": "B14"
+    },
+    {
+     "label": "Joins in front",
+     "value": "Where the body of the sternum meets its small tip",
+     "source": "B9"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Along the front and the side of the chest, through the muscles",
+     "source": "B24"
+    }
+   ],
+   "sources": [
+    "B49"
+   ]
+  },
+  "rib-08": {
+   "summary": "The first of the false ribs: its cartilage joins the cartilage of the seventh rib and stops short of the sternum. In some people it does reach the sternum, more often on the right.",
+   "facts": [
+    {
+     "label": "Group",
+     "value": "False rib, linked in front to the rib above",
+     "source": "B49"
+    },
+    {
+     "label": "Meets",
+     "value": "T7 and T8 behind",
+     "source": "B14"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Along the front and the side of the chest, through the muscles",
+     "source": "B24"
+    }
+   ],
+   "sources": [
+    "B49"
+   ]
+  },
+  "rib-09": {
+   "summary": "The most steeply slanted rib. Its cartilage joins the cartilage of the eighth rib and stops short of the sternum.",
+   "facts": [
+    {
+     "label": "Group",
+     "value": "False rib, linked in front to the rib above",
+     "source": "B49"
+    },
+    {
+     "label": "Meets",
+     "value": "T8 and T9 behind",
+     "source": "B14"
+    },
+    {
+     "label": "On the right",
+     "value": "The bottom of the gallbladder lies behind the front end of its cartilage",
+     "source": "B21"
+    },
+    {
+     "label": "On the left",
+     "value": "The spleen lies under ribs 9 to 11, with the diaphragm between",
+     "source": "B57"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B49"
+   ]
+  },
+  "rib-cartilages": {
+   "summary": "Strips of cartilage that carry the ribs on toward the sternum. The first seven pairs reach it. In the classic textbook form, shown here, the next three each join the cartilage above. Much of the spring in the chest wall comes from them.",
+   "facts": [
+    {
+     "label": "Longest",
+     "value": "The seventh pair; they lengthen from the first pair down",
+     "source": "B58"
+    },
+    {
+     "label": "First pair",
+     "value": "Grows straight into the sternum, with no gap",
+     "source": "B58"
+    },
+    {
+     "label": "With age",
+     "value": "Their surface tends to turn to bone",
+     "source": "B58"
+    },
+    {
+     "label": "Tenth pair",
+     "value": "Ended free, not joined to the ninth, in over half of 30 bodies studied",
+     "source": "B158"
+    },
+    {
+     "label": "Last two pairs",
+     "value": "Only short, pointed tips on ribs 11 and 12",
+     "source": "B58"
+    }
+   ],
+   "sources": [
+    "B58",
+    "B59",
+    "B158"
+   ]
+  },
+  "inferior-nasal-concha": {
+   "summary": "A curl of spongy bone on the side wall of the nose. With the other curled shelves there, it gives the nose more surface for warming and dampening the air you breathe in.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The ethmoid, maxilla, lacrimal and palatine bones",
+     "source": "B60"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B60",
+    "B61"
+   ]
+  },
+  "lacrimal-bone": {
+   "summary": "No bone of the face is smaller or more delicate. It sits in the inner wall of the orbit, near the front, and shares with the maxilla a groove for the sac that passes tears down into the nose.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The frontal, the ethmoid, the maxilla and the inferior nasal concha",
+     "source": "B62"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B62",
+    "B63"
+   ]
+  },
+  "maxilla": {
+   "summary": "Half of the upper jaw, joined to its twin in the middle. It holds the upper teeth of its side and helps form the orbit, the nose and the roof of the mouth.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Nine bones: its twin, the frontal, the ethmoid and six more of the face",
+     "source": "B64"
+    },
+    {
+     "label": "Teeth",
+     "value": "Eight sockets in an adult; the one for the canine is the deepest",
+     "source": "B64"
+    },
+    {
+     "label": "Air space",
+     "value": "A large one, the maxillary sinus, inside its body",
+     "source": "B64"
+    },
+    {
+     "label": "Hard palate",
+     "value": "The two maxillae form the front three quarters",
+     "source": "B64"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B64",
+    "B65"
+   ]
+  },
+  "nasal-bone": {
+   "summary": "Half of the bony bridge of the nose; its twin makes the other half. How big it is and what shape it takes differ from person to person.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Its twin, the frontal bone, the ethmoid and the maxilla",
+     "source": "B66"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "From the root of the nose down to where the cartilage starts",
+     "source": "B73"
+    }
+   ],
+   "sources": [
+    "B66",
+    "B67"
+   ]
+  },
+  "palatine-bone": {
+   "summary": "An L-shaped bone behind the maxilla. The foot of the L and that of its twin make up the back quarter of the hard palate, and the upright runs up the side of the nose as far as the floor of the orbit.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Its twin, the maxilla, sphenoid, ethmoid, vomer and inferior nasal concha",
+     "source": "B68"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B68"
+   ]
+  },
+  "parietal-bone": {
+   "summary": "With its twin it makes the top of the skull and comes down over the sides. The soft spot on top of a baby's head is where the two meet the frontal bone. It usually closes before the second birthday.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Its twin and the frontal, occipital, temporal and sphenoid bones",
+     "source": "B69"
+    },
+    {
+     "label": "Soft spot size",
+     "value": "About 2 cm (0.8 in) across on average, though babies differ a lot",
+     "source": "B154"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Through the thin scalp; it bulges most where the head is widest",
+     "source": "B73"
+    }
+   ],
+   "sources": [
+    "B69",
+    "B71",
+    "B154"
+   ]
+  },
+  "temporal-bone": {
+   "summary": "Part of the side and base of the skull. The parts of the ear that do the hearing lie inside it, and the mandible fits into a hollow on its underside.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The occipital, parietal, sphenoid, zygomatic bone and mandible",
+     "source": "B72"
+    },
+    {
+     "label": "Bump behind ear",
+     "value": "The mastoid process, a part of this bone",
+     "source": "B73"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "The mastoid process behind the ear, and the arch in front of the ear",
+     "source": "B73"
+    }
+   ],
+   "sources": [
+    "B72",
+    "B74"
+   ]
+  },
+  "zygomatic-bone": {
+   "summary": "The bone that makes the cheek stand out. It also builds part of the orbit (eye socket), on the outer side and underneath.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The maxilla and the frontal, sphenoid and temporal bones",
+     "source": "B75"
+    },
+    {
+     "label": "Cheek arch",
+     "value": "It forms the front of the arch from cheek to ear; the temporal bone forms the back",
+     "source": "B76"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Below and to the side of the eye; its back edge is the clearest",
+     "source": "B73"
+    }
+   ],
+   "sources": [
+    "B75",
+    "B77"
+   ]
+  },
+  "mandible": {
+   "summary": "The only one of the 22 bones of the skull that moves freely. No bone of the face is larger or stronger, and it carries the lower teeth.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Both temporal bones",
+     "source": "B78"
+    },
+    {
+     "label": "Teeth",
+     "value": "Sixteen sockets in an adult",
+     "source": "B78"
+    },
+    {
+     "label": "At birth",
+     "value": "Two halves, which join during the first year",
+     "source": "B78"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Nearly all of its outline, from the joint in front of the ear to the chin",
+     "source": "B73"
+    }
+   ],
+   "sources": [
+    "B78",
+    "B79",
+    "B80"
+   ]
+  },
+  "occipital-bone": {
+   "summary": "The bone at the back and underside of the skull. Its large hole joins the space for the brain to the canal of the spine, and two bulges beside the hole rest on the atlas (C1).",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Both parietals, both temporals, the sphenoid and the atlas (C1)",
+     "source": "B7"
+    },
+    {
+     "label": "Large hole",
+     "value": "The foramen magnum; the spinal cord leaves the skull this way",
+     "source": "B152"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "The bump in the midline where the skin of the neck meets that of the head",
+     "source": "B73"
+    }
+   ],
+   "sources": [
+    "B7",
+    "B81"
+   ]
+  },
+  "sacrum": {
+   "summary": "Five vertebrae fused into one wedge that sits between the two coxal bones. The shape here also includes the coccyx, the small fused vertebrae at its lower tip.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "L5 above and a coxal bone on each side",
+     "source": "B82"
+    },
+    {
+     "label": "Becomes one bone",
+     "value": "Bit by bit from around puberty, all of it by age 25 to 30",
+     "source": "B161"
+    },
+    {
+     "label": "Men and women",
+     "value": "Shorter and wider in women",
+     "source": "B82"
+    },
+    {
+     "label": "Coccyx",
+     "value": "Three to five vertebrae, seen as the remains of a tail",
+     "source": "B83"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B84",
+    "B83",
+    "B82"
+   ]
+  },
+  "sphenoid-bone": {
+   "summary": "It looks like a bat, with two big wings and two small ones, set across the base of the skull. It touches all seven other bones that enclose the brain, and a dip in its top holds the pituitary gland.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Twelve bones, including every other bone of the braincase",
+     "source": "B85"
+    },
+    {
+     "label": "Passing through",
+     "value": "The optic nerve, on its way to the eye",
+     "source": "B85"
+    },
+    {
+     "label": "Air spaces",
+     "value": "Two large ones, side by side in its body",
+     "source": "B85"
+    },
+    {
+     "label": "Type",
+     "value": "Irregular bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B85",
+    "B79",
+    "B86"
+   ]
+  },
+  "vomer": {
+   "summary": "The lower rear part of the wall that splits the nose in two. It is a thin blade, and toward the front it often leans to one side.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The sphenoid, the ethmoid, both maxillae and both palatine bones",
+     "source": "B87"
+    },
+    {
+     "label": "Also joined to",
+     "value": "The septal cartilage, the front part of the same wall",
+     "source": "B87"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B87",
+    "B88"
+   ]
+  },
+  "hip-bone": {
+   "summary": "One side of the pelvis. In childhood it is still three bones, the ilium, the ischium and the pubis. They meet at the cup that holds the ball of the femur and grow into one by adulthood.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The other coxal bone in front, the sacrum behind and the femur",
+     "source": "B89"
+    },
+    {
+     "label": "Last parts join",
+     "value": "Between about age 20 and 25",
+     "source": "B89"
+    },
+    {
+     "label": "Sitting",
+     "value": "Its lower part, the ischium, carries your weight",
+     "source": "B90"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Its crest, from the front spine to the back; and the bump you sit on, with the hip bent",
+     "source": "B111"
+    }
+   ],
+   "sources": [
+    "B89",
+    "B91",
+    "B92"
+   ]
+  },
+  "distal-phalanx-of-second-toe": {
+   "summary": "The bone in the tip of the second toe. The nail rests on its front end, which is flat and broad.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Only the middle phalanx of the second toe",
+     "source": "B93"
+    },
+    {
+     "label": "Bent by",
+     "value": "The long toe flexor, a muscle at the back of the lower leg",
+     "source": "B94"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B93"
+   ]
+  },
+  "distal-phalanx-of-third-toe": {
+   "summary": "The bone in the tip of the third toe. The long tendon that bends it runs down from the back of the leg, behind the inner ankle and through the sole.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Only the middle phalanx of the third toe",
+     "source": "B93"
+    },
+    {
+     "label": "Bent by",
+     "value": "The long toe flexor, a muscle at the back of the lower leg",
+     "source": "B94"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B93",
+    "B94"
+   ]
+  },
+  "distal-phalanx-of-fourth-toe": {
+   "summary": "The bone in the tip of the fourth toe. The long tendon that bends it pulls at a slant, and a muscle in the sole corrects this so that the toe curls straight back.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Only the middle phalanx of the fourth toe",
+     "source": "B93"
+    },
+    {
+     "label": "Bent by",
+     "value": "The long toe flexor, a muscle at the back of the lower leg",
+     "source": "B94"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B93",
+    "B95"
+   ]
+  },
+  "distal-phalanx-of-big-toe": {
+   "summary": "The bone in the tip of the great toe. Two long muscles of the lower leg reach its base, one to lift the toe and one to bend it.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Only the proximal phalanx of the great toe",
+     "source": "B93"
+    },
+    {
+     "label": "Front end",
+     "value": "Broad; the nail and the end of the toe rest on it",
+     "source": "B93"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B93",
+    "B96",
+    "B94"
+   ]
+  },
+  "distal-phalanx-of-index-finger": {
+   "summary": "The bone in the tip of the index finger. The deep forearm muscle that bends all four fingertips usually keeps a separate part for this one.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Only the middle phalanx of the index finger",
+     "source": "B97"
+    },
+    {
+     "label": "Under the pad",
+     "value": "A rough horseshoe of bone supports the soft pad of the fingertip",
+     "source": "B97"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "About week 8 in the uterus; tip bones are the first in the hand to start",
+     "source": "B97"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B97",
+    "B98"
+   ]
+  },
+  "distal-phalanx-of-little-finger": {
+   "summary": "The bone in the tip of the little finger. The muscle that bends it lies deep in the forearm, on the little finger side, and works the other three fingertips too.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Only the middle phalanx of the little finger",
+     "source": "B97"
+    },
+    {
+     "label": "Under the pad",
+     "value": "A rough horseshoe of bone supports the soft pad of the fingertip",
+     "source": "B97"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "About week 8 in the uterus; tip bones are the first in the hand to start",
+     "source": "B97"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B97",
+    "B99",
+    "B98"
+   ]
+  },
+  "distal-phalanx-of-little-toe": {
+   "summary": "The bone in the tip of the little toe, a smaller and flatter version of a fingertip bone.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Only the middle phalanx of the little toe",
+     "source": "B93"
+    },
+    {
+     "label": "Bent by",
+     "value": "The long toe flexor, a muscle at the back of the lower leg",
+     "source": "B94"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B93"
+   ]
+  },
+  "distal-phalanx-of-middle-finger": {
+   "summary": "The bone in the tip of the middle finger. The tendon that bends it is tied to those of the ring and little fingers as far as the palm.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Only the middle phalanx of the middle finger",
+     "source": "B97"
+    },
+    {
+     "label": "Under the pad",
+     "value": "A rough horseshoe of bone supports the soft pad of the fingertip",
+     "source": "B97"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "About week 8 in the uterus; tip bones are the first in the hand to start",
+     "source": "B97"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B97",
+    "B98"
+   ]
+  },
+  "distal-phalanx-of-ring-finger": {
+   "summary": "The bone in the tip of the ring finger. Its bending tendon comes from deep in the forearm and reaches it through an opening in the tendon that bends the finger's middle bone.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Only the middle phalanx of the ring finger",
+     "source": "B97"
+    },
+    {
+     "label": "Under the pad",
+     "value": "A rough horseshoe of bone supports the soft pad of the fingertip",
+     "source": "B97"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "About week 8 in the uterus; tip bones are the first in the hand to start",
+     "source": "B97"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B97",
+    "B98"
+   ]
+  },
+  "distal-phalanx-of-thumb": {
+   "summary": "The bone in the tip of the thumb. The muscle that bends it sits in the forearm and reaches it by a tendon that runs through the wrist.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Only the proximal phalanx of the thumb",
+     "source": "B97"
+    },
+    {
+     "label": "Straightened by",
+     "value": "The long thumb extensor, another forearm muscle",
+     "source": "B100"
+    },
+    {
+     "label": "Under the pad",
+     "value": "A rough horseshoe of bone supports the soft pad at the end of the thumb",
+     "source": "B97"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "About week 8 in the uterus; tip bones are the first in the hand to start",
+     "source": "B97"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B97",
+    "B98"
+   ]
+  },
+  "clavicle": {
+   "summary": "A curved strut between the sternum and the scapula, just above the first rib. The joint at its inner end is the only one that links the shoulder and arm to the trunk.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The sternum, the scapula and the cartilage of the first rib",
+     "source": "B101"
+    },
+    {
+     "label": "First to harden",
+     "value": "Starts turning to bone before any other, in week 5 or 6 in the uterus",
+     "source": "B101"
+    },
+    {
+     "label": "Full grown",
+     "value": "Its ends can keep growing until age 20 to 25, later than in most bones",
+     "source": "B162"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Along its whole length, right under the skin",
+     "source": "B107"
+    }
+   ],
+   "sources": [
+    "B101",
+    "B102"
+   ]
+  },
+  "first-metacarpal-bone": {
+   "summary": "The palm bone of the thumb, shorter and thicker than the other four. The saddle-shaped joint at its base lets it move far more freely than they can.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The trapezium and the proximal phalanx of the thumb",
+     "source": "B103"
+    },
+    {
+     "label": "Odd one out",
+     "value": "It hardens the way finger bones do, so some count it as one of them",
+     "source": "B97"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Behind the base of the thumb; its body is easy to follow to its head",
+     "source": "B107"
+    }
+   ],
+   "sources": [
+    "B103",
+    "B104"
+   ]
+  },
+  "first-metatarsal-bone": {
+   "summary": "The shortest of the five metatarsals and a very thick one, behind the great toe. It helps carry the weight of the body and moves very little.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The medial cuneiform and the great toe",
+     "source": "B105"
+    },
+    {
+     "label": "Under its head",
+     "value": "Two grooves in which a pair of small sesamoid bones slide",
+     "source": "B105"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "On the inner side of the foot, forward to its wide head",
+     "source": "B111"
+    }
+   ],
+   "sources": [
+    "B105",
+    "B106"
+   ]
+  },
+  "second-metacarpal-bone": {
+   "summary": "The palm bone of the index finger, and the longest of the five. Its broad base meets three carpal (wrist) bones.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Trapezium, trapezoid, capitate, third metacarpal and the index finger",
+     "source": "B103"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Its head is a knuckle, clearest when you make a fist",
+     "source": "B107"
+    }
+   ],
+   "sources": [
+    "B103"
+   ]
+  },
+  "second-metatarsal-bone": {
+   "summary": "The longest metatarsal. Its rear end slots in among the three cuneiforms, with one behind it and one on either side.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "All three cuneiforms, the third metatarsal and the second toe",
+     "source": "B105"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Along the top of the foot",
+     "source": "B111"
+    }
+   ],
+   "sources": [
+    "B105"
+   ]
+  },
+  "third-metacarpal-bone": {
+   "summary": "The palm bone of the middle finger, slightly smaller than the second. When you make a fist, its head is the knuckle that stands out most.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The capitate, the second and fourth metacarpals and the middle finger",
+     "source": "B103"
+    },
+    {
+     "label": "Point at its base",
+     "value": "The styloid process, now and then a separate little bone",
+     "source": "B97"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Its head is a knuckle, clearest when you make a fist",
+     "source": "B107"
+    }
+   ],
+   "sources": [
+    "B103",
+    "B107"
+   ]
+  },
+  "third-metatarsal-bone": {
+   "summary": "The middle one of the five metatarsals. It forms the front of the basic lengthwise arch of the foot, which needs only four bones and would stand even if all the others were taken away.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The lateral cuneiform, second and fourth metatarsals and the third toe",
+     "source": "B105"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Along the top of the foot",
+     "source": "B111"
+    }
+   ],
+   "sources": [
+    "B105",
+    "B108"
+   ]
+  },
+  "fourth-metacarpal-bone": {
+   "summary": "The palm bone of the ring finger. It falls short of the third in both length and size, and its base spans two carpal (wrist) bones, resting mostly on the hamate.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Capitate, hamate, third and fifth metacarpals and the ring finger",
+     "source": "B103"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Its head is a knuckle, clearest when you make a fist",
+     "source": "B107"
+    }
+   ],
+   "sources": [
+    "B103"
+   ]
+  },
+  "fourth-metatarsal-bone": {
+   "summary": "Smaller than the third metatarsal, on the outer half of the foot. With the fifth it forms the front of the low, firm arch along the outer side.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Cuboid, lateral cuneiform, third and fifth metatarsals and the fourth toe",
+     "source": "B105"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Along the top of the foot",
+     "source": "B111"
+    }
+   ],
+   "sources": [
+    "B105",
+    "B108"
+   ]
+  },
+  "fifth-metacarpal-bone": {
+   "summary": "The palm bone of the little finger. A bump at its base, on the edge of the hand, anchors a muscle that straightens the wrist and tilts the hand to that side.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The hamate, the fourth metacarpal and the little finger",
+     "source": "B103"
+    },
+    {
+     "label": "Feel it",
+     "value": "Along almost its whole length, on the back of the hand",
+     "source": "B107"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B103",
+    "B109"
+   ]
+  },
+  "fifth-metatarsal-bone": {
+   "summary": "The metatarsal of the little toe. The bump you can feel along the outer edge of the foot is part of its base, and it is the mark that sets this bone apart from the other four.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The cuboid, the fourth metatarsal and the little toe",
+     "source": "B105"
+    },
+    {
+     "label": "Bump at its base",
+     "value": "Anchors the fibularis brevis, a muscle of the outer lower leg",
+     "source": "B110"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Its base on the outer side of the foot, then forward along the bone to its head",
+     "source": "B111"
+    }
+   ],
+   "sources": [
+    "B105",
+    "B111"
+   ]
+  },
+  "calcaneus": {
+   "summary": "The calf muscles use it as a lever, and when you stand your weight passes through it into the ground. It is the largest of the seven tarsal bones, which make up the rear part of the foot.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The talus and the cuboid",
+     "source": "B112"
+    },
+    {
+     "label": "Pulled by",
+     "value": "The calcaneal tendon, which ties the calf muscles to it",
+     "source": "B113"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "First of the tarsal bones, from the sixth month in the uterus",
+     "source": "B93"
+    },
+    {
+     "label": "Type",
+     "value": "Short bone",
+     "source": "B12"
+    },
+    {
+     "label": "Feel it",
+     "value": "Its outer side, and the bumps on both sides of the heel",
+     "source": "B111"
+    }
+   ],
+   "sources": [
+    "B112",
+    "B114"
+   ]
+  },
+  "capitate": {
+   "summary": "Its round head sits in a hollow formed by the scaphoid and the lunate, right at the center of the wrist. No other carpal bone is as big.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Scaphoid, lunate, trapezoid, hamate and the second to fourth metacarpals",
+     "source": "B115"
+    },
+    {
+     "label": "Row",
+     "value": "The second of two, next to the palm",
+     "source": "B116"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "First of the carpal bones, in the first year of life",
+     "source": "B97"
+    },
+    {
+     "label": "Type",
+     "value": "Short bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B115"
+   ]
+  },
+  "cuboid-bone": {
+   "summary": "It lies on the outer side of the foot, between the calcaneus and the two outer metatarsals. A groove underneath guides a tendon that crosses the sole and helps hold up the arch.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Calcaneus, lateral cuneiform, fourth and fifth metatarsals, at times the navicular",
+     "source": "B117"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "From the ninth month in the uterus",
+     "source": "B93"
+    },
+    {
+     "label": "Type",
+     "value": "Short bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B117",
+    "B110"
+   ]
+  },
+  "femur": {
+   "summary": "No bone in the body is longer or stronger. The two femurs slant toward each other on the way down, so the knees sit closer together than the hips, nearer to where your weight falls.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The coxal bone above, in a ball and socket joint",
+     "source": "B118"
+    },
+    {
+     "label": "At the knee",
+     "value": "It meets the tibia, and the patella fits a groove on its front",
+     "source": "B119"
+    },
+    {
+     "label": "Neck",
+     "value": "Meets the shaft at about 128 degrees in adults, wider in children",
+     "source": "B164"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "The greater trochanter at the side of the hip, and both sides of the knee",
+     "source": "B111"
+    }
+   ],
+   "sources": [
+    "B119",
+    "B120"
+   ]
+  },
+  "fibula": {
+   "summary": "The slim bone on the outer side of the lower leg. It has no part in the knee joint, but its lower end makes the bump on the outer side of the ankle.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The tibia, near both ends, and the talus",
+     "source": "B121"
+    },
+    {
+     "label": "Slimmest",
+     "value": "Thinner for its length than any other long bone",
+     "source": "B121"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "Its head below the outer side of the knee, and its lower end at the ankle",
+     "source": "B111"
+    }
+   ],
+   "sources": [
+    "B121",
+    "B122"
+   ]
+  },
+  "hamate": {
+   "summary": "A wedge-shaped carpal (wrist) bone with a hook on its palm side. Tendons that bend the fingers run past the hook on their way into the palm.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The lunate, triquetrum, capitate and the fourth and fifth metacarpals",
+     "source": "B103"
+    },
+    {
+     "label": "Row",
+     "value": "The second of two, next to the palm",
+     "source": "B116"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "In the first year of life, after the capitate",
+     "source": "B97"
+    },
+    {
+     "label": "Type",
+     "value": "Short bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B103"
+   ]
+  },
+  "humerus": {
+   "summary": "The bone of the upper arm, longer and larger than any other in the limb. Its head, close to half a ball, turns in the shoulder socket, and its lower end carries the radius and the ulna at the elbow.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The scapula, the radius and the ulna",
+     "source": "B123"
+    },
+    {
+     "label": "Often breaks at",
+     "value": "The narrowing below the two bumps near its top, called the surgical neck",
+     "source": "B123"
+    },
+    {
+     "label": "Ulnar nerve",
+     "value": "Runs in a groove behind the bump on the inner side of the elbow",
+     "source": "B123"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "The bumps on both sides of the elbow; at the shoulder its tubercles, through the muscle",
+     "source": "B107"
+    }
+   ],
+   "sources": [
+    "B123",
+    "B124"
+   ]
+  },
+  "intermediate-cuneiform-bone": {
+   "summary": "Set between the other two cuneiforms like a wedge, thin edge down, and smaller than either. It carries the second metatarsal.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The navicular, the other two cuneiforms and the second metatarsal",
+     "source": "B125"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "In the third year of life",
+     "source": "B156"
+    },
+    {
+     "label": "Type",
+     "value": "Short bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B125"
+   ]
+  },
+  "foot-sesamoids": {
+   "summary": "Two small, rounded bones set in tendons under the ball of the foot, at the base of the great toe. They probably change how pressure is taken there and cut down friction.",
+   "facts": [
+    {
+     "label": "Sit in",
+     "value": "The two tendons of a short muscle that bends the great toe",
+     "source": "B126"
+    },
+    {
+     "label": "Slide on",
+     "value": "Two grooves under the head of the first metatarsal",
+     "source": "B105"
+    },
+    {
+     "label": "Not shown",
+     "value": "Some people have others, under the smaller toes",
+     "source": "B106"
+    }
+   ],
+   "sources": [
+    "B106",
+    "B127"
+   ]
+  },
+  "lateral-cuneiform-bone": {
+   "summary": "The middle-sized cuneiform, in front of the navicular and beside the cuboid. With the calcaneus, the cuboid and the third metatarsal it forms the basic lengthwise arch of the foot.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Navicular, intermediate cuneiform, cuboid, and second to fourth metatarsals",
+     "source": "B125"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "From the first year of life",
+     "source": "B93"
+    },
+    {
+     "label": "Type",
+     "value": "Short bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B125",
+    "B108"
+   ]
+  },
+  "lunate": {
+   "summary": "A crescent-shaped bone in the middle of the first row of the wrist. The rounded head of the capitate rests in its hollow side.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The radius, scaphoid, triquetrum, capitate and hamate",
+     "source": "B128"
+    },
+    {
+     "label": "Row",
+     "value": "The first of two, next to the forearm",
+     "source": "B116"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "At age 6 it has begun in about 9 of 10 boys and nearly all girls",
+     "source": "B163"
+    },
+    {
+     "label": "Type",
+     "value": "Short bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B128",
+    "B129"
+   ]
+  },
+  "medial-cuneiform-bone": {
+   "summary": "The metatarsal of the great toe rests against this bone, the biggest of the three cuneiforms. It lies on the inner side of the foot.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The navicular, intermediate cuneiform, and first and second metatarsals",
+     "source": "B125"
+    },
+    {
+     "label": "Wedge",
+     "value": "Thin edge up, the other way round from the other two cuneiforms",
+     "source": "B125"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "In the second year of life",
+     "source": "B156"
+    },
+    {
+     "label": "Type",
+     "value": "Short bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B125"
+   ]
+  },
+  "patella": {
+   "summary": "A flat triangle of bone that grows inside the tendon of the large muscle on the front of the thigh. It shields the knee and gives that muscle better leverage.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Only the femur",
+     "source": "B130"
+    },
+    {
+     "label": "Type",
+     "value": "Sesamoid bone: it sits inside a tendon; the largest one in the leg",
+     "source": "B106"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "Anywhere from age 2 or 3 to age 5 or 6",
+     "source": "B155"
+    },
+    {
+     "label": "Moves",
+     "value": "From side to side when the leg is straight and the thigh relaxed",
+     "source": "B111"
+    },
+    {
+     "label": "Feel it",
+     "value": "Its whole front, right under the skin",
+     "source": "B111"
+    }
+   ],
+   "sources": [
+    "B130",
+    "B131",
+    "B151"
+   ]
+  },
+  "pisiform": {
+   "summary": "Small and round, like a pea, and set inside a tendon at the front of the wrist. It is the only carpal bone that touches just one other.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "Only the triquetrum",
+     "source": "B132"
+    },
+    {
+     "label": "Row",
+     "value": "The first of two, next to the forearm",
+     "source": "B116"
+    },
+    {
+     "label": "Feel it",
+     "value": "The bump on the front of the wrist, little finger side",
+     "source": "B107"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "Last of the carpal bones: at about 9 in girls and 11 in boys",
+     "source": "B163"
+    },
+    {
+     "label": "Type",
+     "value": "Short bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B133",
+    "B132"
+   ]
+  },
+  "radius": {
+   "summary": "The forearm bone on the thumb side. It carries most of the wrist joint but little of the elbow, and it swings around the ulna to turn the palm up or down.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The humerus, the ulna, the scaphoid and the lunate",
+     "source": "B134"
+    },
+    {
+     "label": "Feel it",
+     "value": "Its head turns in the dimple at the back of the elbow while you turn your hand over",
+     "source": "B107"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B134",
+    "B135",
+    "B136"
+   ]
+  },
+  "scaphoid": {
+   "summary": "Boat shaped, or so the people who named it thought. It lies on the thumb side of the wrist and is the biggest of the four bones that sit next to the forearm.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The radius, lunate, trapezium, trapezoid and capitate",
+     "source": "B116"
+    },
+    {
+     "label": "Row",
+     "value": "The first of two, next to the forearm",
+     "source": "B116"
+    },
+    {
+     "label": "Feel it",
+     "value": "As part of the wide bump on the front of the wrist, thumb side",
+     "source": "B107"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "Starts at about age 6 in boys, sooner in girls",
+     "source": "B163"
+    },
+    {
+     "label": "Type",
+     "value": "Short bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B116",
+    "B137"
+   ]
+  },
+  "scapula": {
+   "summary": "A flat triangle of bone at the back of the shoulder. No joint ties it to the ribs, only muscles, so it can glide over the chest wall when the shoulder moves.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The humerus and the clavicle",
+     "source": "B138"
+    },
+    {
+     "label": "Point of shoulder",
+     "value": "The end of the ridge across its back, called the acromion",
+     "source": "B107"
+    },
+    {
+     "label": "Thinnest parts",
+     "value": "Usually so thin that light shows through",
+     "source": "B138"
+    },
+    {
+     "label": "Type",
+     "value": "Flat bone",
+     "source": "B6"
+    },
+    {
+     "label": "Feel it",
+     "value": "The ridge across its back, the acromion, its inner edge and its lower corner",
+     "source": "B107"
+    }
+   ],
+   "sources": [
+    "B138",
+    "B101",
+    "B102"
+   ]
+  },
+  "talus": {
+   "summary": "The link between leg and foot. The tibia rests on top of it, the bumps of the ankle hold it on both sides, and it sits on the calcaneus.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The tibia, fibula, calcaneus and navicular",
+     "source": "B139"
+    },
+    {
+     "label": "Arch",
+     "value": "Its top is the highest point of the arch on the inner side of the foot",
+     "source": "B108"
+    },
+    {
+     "label": "Feel it",
+     "value": "Point the foot down and its head bulges in front of the ankle",
+     "source": "B111"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "From about the seventh month in the uterus",
+     "source": "B93"
+    },
+    {
+     "label": "Type",
+     "value": "Short bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B139",
+    "B140"
+   ]
+  },
+  "tibia": {
+   "summary": "The larger of the two bones of the lower leg, and the longest in the body after the femur. Its lower end makes the bump on the inner side of the ankle.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The femur, the fibula and the talus",
+     "source": "B141"
+    },
+    {
+     "label": "Feel it",
+     "value": "Its front edge, right under the skin except in the lowest third",
+     "source": "B111"
+    },
+    {
+     "label": "Bump below knee",
+     "value": "Anchors the ligament that runs down from the patella",
+     "source": "B142"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B142",
+    "B121",
+    "B141"
+   ]
+  },
+  "trapezium": {
+   "summary": "The carpal (wrist) bone at the base of the thumb. Its saddle-shaped surface fits a matching one on the first metacarpal, and that joint gives the thumb its freedom to move.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The scaphoid, the trapezoid and the first and second metacarpals",
+     "source": "B132"
+    },
+    {
+     "label": "Row",
+     "value": "The second of two, next to the palm",
+     "source": "B116"
+    },
+    {
+     "label": "Groove",
+     "value": "On the palm side, for the tendon of the flexor carpi radialis muscle",
+     "source": "B132"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "Starts at about age 6 in boys, sooner in girls",
+     "source": "B163"
+    },
+    {
+     "label": "Type",
+     "value": "Short bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B132",
+    "B104"
+   ]
+  },
+  "trapezoid": {
+   "summary": "A small wedge, broad on the back of the hand and narrow on the palm side. It carries the metacarpal of the index finger.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The scaphoid, trapezium, capitate and second metacarpal",
+     "source": "B132"
+    },
+    {
+     "label": "Row",
+     "value": "The second of two, next to the palm",
+     "source": "B116"
+    },
+    {
+     "label": "Size",
+     "value": "Smallest of the four bones in its row",
+     "source": "B132"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "Starts at about age 6 in boys, sooner in girls",
+     "source": "B163"
+    },
+    {
+     "label": "Type",
+     "value": "Short bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B132"
+   ]
+  },
+  "triquetral": {
+   "summary": "A pyramid of bone on the little finger side of the wrist. The pea-shaped pisiform rests on its palm side, and a disc separates it from the ulna.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The lunate, the pisiform and the hamate",
+     "source": "B128"
+    },
+    {
+     "label": "Row",
+     "value": "The first of two, next to the forearm",
+     "source": "B116"
+    },
+    {
+     "label": "Feel it",
+     "value": "On the back of the wrist, where no other carpal bone stands out clearly",
+     "source": "B107"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "From the third year of life; it is cartilage at birth",
+     "source": "B97"
+    },
+    {
+     "label": "Type",
+     "value": "Short bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B128",
+    "B133"
+   ]
+  },
+  "ulna": {
+   "summary": "The longer of the two forearm bones, on the little finger side. At the elbow it is thick and makes up much of the joint; at the wrist it is thin, and a disc shuts it out of the joint.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The humerus and the radius",
+     "source": "B143"
+    },
+    {
+     "label": "Point of elbow",
+     "value": "Its upper end, called the olecranon",
+     "source": "B107"
+    },
+    {
+     "label": "Feel it",
+     "value": "Its back edge, all the way from the elbow to the wrist",
+     "source": "B107"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B143",
+    "B144"
+   ]
+  },
+  "middle-phalanx-of-ring-finger": {
+   "summary": "The middle bone of the ring finger. The forearm muscle that bends it ends in two strips of tendon, one on each side of the bone.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The proximal and distal phalanges of the ring finger",
+     "source": "B97"
+    },
+    {
+     "label": "Bent by",
+     "value": "The superficial finger flexor, a muscle of the forearm",
+     "source": "B99"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B97",
+    "B99"
+   ]
+  },
+  "middle-phalanx-of-second-toe": {
+   "summary": "The middle bone of the second toe, stubby and a little wider than the one behind it. A muscle in the sole is fixed to both of its sides.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The proximal and distal phalanges of the second toe",
+     "source": "B93"
+    },
+    {
+     "label": "Bent by",
+     "value": "The short toe flexor, a muscle in the sole",
+     "source": "B145"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B93",
+    "B145"
+   ]
+  },
+  "middle-phalanx-of-third-toe": {
+   "summary": "The middle bone of the third toe. The tendon that bends it opens to let a deeper tendon through, then ends on both sides of the bone.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The proximal and distal phalanges of the third toe",
+     "source": "B93"
+    },
+    {
+     "label": "Bent by",
+     "value": "The short toe flexor, a muscle in the sole",
+     "source": "B145"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B93",
+    "B145"
+   ]
+  },
+  "middle-phalanx-of-fourth-toe": {
+   "summary": "The middle bone of the fourth toe. It is very short, yet a little broader than the bone behind it.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The proximal and distal phalanges of the fourth toe",
+     "source": "B93"
+    },
+    {
+     "label": "Bent by",
+     "value": "The short toe flexor, a muscle in the sole",
+     "source": "B145"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B93"
+   ]
+  },
+  "middle-phalanx-of-index-finger": {
+   "summary": "The middle bone of the index finger. A tendon from the forearm splits in two to hold it on both sides, and its pull bends the finger at the middle joint.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The proximal and distal phalanges of the index finger",
+     "source": "B97"
+    },
+    {
+     "label": "Bent by",
+     "value": "The superficial finger flexor, a muscle of the forearm",
+     "source": "B99"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B97",
+    "B99"
+   ]
+  },
+  "middle-phalanx-of-little-finger": {
+   "summary": "The middle bone of the little finger. Some people lack the forearm tendon that usually ends on its two sides and bends it.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The proximal and distal phalanges of the little finger",
+     "source": "B97"
+    },
+    {
+     "label": "Bent by",
+     "value": "The superficial finger flexor, a muscle of the forearm",
+     "source": "B99"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B97",
+    "B99"
+   ]
+  },
+  "middle-phalanx-of-little-toe": {
+   "summary": "The middle bone of the little toe. About 23 percent of the time, the muscle in the sole that bends the middle bones of the small toes sends no tendon to this one.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The proximal and distal phalanges of the little toe",
+     "source": "B93"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B93",
+    "B145"
+   ]
+  },
+  "middle-phalanx-of-middle-finger": {
+   "summary": "The middle bone of the middle finger. The tendon that bends it opens to let a deeper tendon through, then ends on both sides of the bone.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The proximal and distal phalanges of the middle finger",
+     "source": "B97"
+    },
+    {
+     "label": "Bent by",
+     "value": "The superficial finger flexor, a muscle of the forearm",
+     "source": "B99"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B97",
+    "B99"
+   ]
+  },
+  "navicular-bone-of-foot": {
+   "summary": "The round head of the talus fits into a hollow in the back of this one. In front it meets all three cuneiforms, on the inner side of the foot.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The talus and the three cuneiforms, at times the cuboid too",
+     "source": "B125"
+    },
+    {
+     "label": "Feel it",
+     "value": "A bump 2.5 to 3 cm (about 1 in) in front of the knob on the ankle's inner side",
+     "source": "B111"
+    },
+    {
+     "label": "Weak spot",
+     "value": "Its joint with the talus is where the inner arch gives way most easily",
+     "source": "B108"
+    },
+    {
+     "label": "Turns to bone",
+     "value": "Last of the tarsal bones, in about the third year of life",
+     "source": "B157"
+    },
+    {
+     "label": "Type",
+     "value": "Short bone",
+     "source": "B12"
+    }
+   ],
+   "sources": [
+    "B125"
+   ]
+  },
+  "proximal-phalanx-of-big-toe": {
+   "summary": "The first of the great toe's two bones; the toe has no middle one. Short muscles of the foot end at its base, one of them by two tendons that each hold a small sesamoid bone.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The first metatarsal and the distal phalanx of the great toe",
+     "source": "B93"
+    },
+    {
+     "label": "Lifted by",
+     "value": "A short muscle on top of the foot",
+     "source": "B146"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B93",
+    "B126"
+   ]
+  },
+  "proximal-phalanx-of-third-toe": {
+   "summary": "The first bone of the third toe. One small muscle of the foot pulls it toward the second toe, and another pulls it away.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The third metatarsal and the middle phalanx of the third toe",
+     "source": "B93"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B93",
+    "B95"
+   ]
+  },
+  "proximal-phalanx-of-fourth-toe": {
+   "summary": "The first bone of the fourth toe. One small muscle of the foot pulls it toward the little toe, and another pulls it back toward the third.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The fourth metatarsal and the middle phalanx of the fourth toe",
+     "source": "B93"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B93",
+    "B95"
+   ]
+  },
+  "proximal-phalanx-of-index-finger": {
+   "summary": "The first bone of the index finger, just beyond the knuckle. One small muscle of the hand pulls it toward the thumb, and another pulls it back toward the middle finger.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The second metacarpal and the middle phalanx of the index finger",
+     "source": "B97"
+    },
+    {
+     "label": "Own muscle",
+     "value": "An extra forearm muscle joins the tendon that straightens this finger",
+     "source": "B109"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B97",
+    "B147",
+    "B107"
+   ]
+  },
+  "proximal-phalanx-of-little-finger": {
+   "summary": "The first bone of the little finger, just beyond the knuckle. A muscle along the little finger's edge of the palm pulls on its base and spreads the finger away from the ring finger.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The fifth metacarpal and the middle phalanx of the little finger",
+     "source": "B97"
+    },
+    {
+     "label": "Own muscle",
+     "value": "An extra forearm muscle joins the tendon that straightens this finger",
+     "source": "B148"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B97",
+    "B149",
+    "B107"
+   ]
+  },
+  "proximal-phalanx-of-little-toe": {
+   "summary": "The first bone of the little toe. A muscle along the outer edge of the foot pulls on its base, bending the toe and spreading it away from the fourth.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The fifth metatarsal and the middle phalanx of the little toe",
+     "source": "B93"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B93",
+    "B145",
+    "B95"
+   ]
+  },
+  "proximal-phalanx-of-middle-finger": {
+   "summary": "The first bone of the middle finger, just beyond the knuckle. A small muscle pulls on each side of its base, so this finger can lean either way.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The third metacarpal and the middle phalanx of the middle finger",
+     "source": "B97"
+    },
+    {
+     "label": "Center line",
+     "value": "The other fingers spread away from this one and close toward it",
+     "source": "B147"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B97",
+    "B147",
+    "B107"
+   ]
+  },
+  "proximal-phalanx-of-ring-finger": {
+   "summary": "The first bone of the ring finger, just beyond the knuckle. One small muscle of the hand pulls it toward the little finger, and another pulls it back toward the middle finger.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The fourth metacarpal and the middle phalanx of the ring finger",
+     "source": "B97"
+    },
+    {
+     "label": "Shared tendons",
+     "value": "On the back of the hand, its straightening tendon is tied to both neighbors",
+     "source": "B148"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B97",
+    "B147",
+    "B107"
+   ]
+  },
+  "proximal-phalanx-of-thumb": {
+   "summary": "The first of the thumb's two bones; there is no middle one as in the fingers. Short muscles of the hand pull on its base to bend the thumb, lift it off the palm and bring it back.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The first metacarpal and the distal phalanx of the thumb",
+     "source": "B97"
+    },
+    {
+     "label": "Straightened by",
+     "value": "The short thumb extensor, a forearm muscle that ends at its base",
+     "source": "B100"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B97",
+    "B150"
+   ]
+  },
+  "proximal-phalanx-of-second-toe": {
+   "summary": "The first bone of the second toe. A small muscle of the foot pulls on each side of its base, so the toe can lean either way.",
+   "facts": [
+    {
+     "label": "Meets",
+     "value": "The second metatarsal and the middle phalanx of the second toe",
+     "source": "B93"
+    },
+    {
+     "label": "Center line",
+     "value": "The other toes spread away from this one and close toward it",
+     "source": "B95"
+    },
+    {
+     "label": "Type",
+     "value": "Long bone, in spite of its size",
+     "source": "B6"
+    }
+   ],
+   "sources": [
+    "B93",
+    "B95"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "B1",
+   "title": "Gray's Anatomy, 1918 edition, pages 1113 to 1119: the teeth",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1113/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B2",
+   "title": "Gray's Anatomy, 1918 edition, pages 992 to 993: the external nose",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/992/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B3",
+   "title": "Medical Subject Headings (MeSH) 2027: Nasal Cartilages",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D055171",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B4",
+   "title": "SEER Training Modules: Nose, Nasal Cavities, and Paranasal Sinuses",
+   "url": "https://training.seer.cancer.gov/anatomy/respiratory/passages/nose.html",
+   "licence": "Text free of copyright; the National Cancer Institute asks for credit (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B5",
+   "title": "Gray's Anatomy, 1918 edition, pages 177 to 178: the hyoid bone",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/177/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B6",
+   "title": "Gray's Anatomy, 1918 edition, pages 79 to 80: long, short, flat and irregular bones",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/79/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B7",
+   "title": "Gray's Anatomy, 1918 edition, pages 129 to 133: the bones of the head in general, and the occipital bone",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/129/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B8",
+   "title": "Medical Subject Headings (MeSH) 2027: Hyoid Bone",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D006928",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B9",
+   "title": "Gray's Anatomy, 1918 edition, pages 119 to 123: the sternum",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/119/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B10",
+   "title": "Medical Subject Headings (MeSH) 2027: Sternum",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D013249",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B11",
+   "title": "Gray's Anatomy, 1918 edition, pages 104 to 106: the first and ninth to twelfth thoracic vertebrae, and the lumbar vertebrae",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/104/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B12",
+   "title": "SEER Training Modules: Classification of Bones",
+   "url": "https://training.seer.cancer.gov/anatomy/skeletal/classification.html",
+   "licence": "Text free of copyright; the National Cancer Institute asks for credit (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B13",
+   "title": "Gray's Anatomy, 1918 edition, page 406: the openings in the diaphragm",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/406/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B14",
+   "title": "Gray's Anatomy, 1918 edition, pages 102 to 104: the thoracic vertebrae",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/102/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B15",
+   "title": "Medical Subject Headings (MeSH) 2027: Thoracic Vertebrae",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D013904",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B16",
+   "title": "Gray's Anatomy, 1918 edition, page 289: the intervertebral discs (there \"fibrocartilages\")",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/289/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B17",
+   "title": "Gray's Anatomy, 1918 edition, pages 113 to 114: how the vertebrae turn to bone",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/113/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B18",
+   "title": "Gray's Anatomy, 1918 edition, page 735: where the spinal cord ends",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/735/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B19",
+   "title": "Gray's Anatomy, 1918 edition, page 117: the thorax",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/117/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B20",
+   "title": "Gray's Anatomy, 1918 edition, pages 1305 to 1306: landmarks of the back",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1305/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B21",
+   "title": "Gray's Anatomy, 1918 edition, page 1320: surface markings of the gallbladder, pancreas and spleen",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1320/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B22",
+   "title": "Gray's Anatomy, 1918 edition, pages 680 to 681: the portal vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/680/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B23",
+   "title": "Gray's Anatomy, 1918 edition, page 114: the vertebral column as a whole",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/114/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B24",
+   "title": "Gray's Anatomy, 1918 edition, pages 1307 to 1308: landmarks of the chest",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1307/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B25",
+   "title": "Gray's Anatomy, 1918 edition, pages 97 to 98: the cervical vertebrae",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/97/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B26",
+   "title": "Gray's Anatomy, 1918 edition, pages 100 to 101: the second cervical vertebra, or axis (there also \"epistropheus\")",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/100/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B27",
+   "title": "Gray's Anatomy, 1918 edition, page 1315: landmarks of the abdomen",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1315/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B28",
+   "title": "Gray's Anatomy, 1918 edition, pages 1215 to 1218: the kidneys",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1215/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B29",
+   "title": "Gray's Anatomy, 1918 edition, page 916: the spinal nerves",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/916/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B30",
+   "title": "Gray's Anatomy, 1918 edition, page 928: the phrenic nerve",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/928/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B31",
+   "title": "Gray's Anatomy, 1918 edition, page 602: the abdominal aorta",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/602/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B32",
+   "title": "Gray's Anatomy, 1918 edition, pages 545 to 547: the aorta and its arch",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/545/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B33",
+   "title": "Gray's Anatomy, 1918 edition, page 930: the brachial plexus",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/930/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B34",
+   "title": "Medical Subject Headings (MeSH) 2027: Brachial Plexus",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D001917",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B35",
+   "title": "Gray's Anatomy, 1918 edition, page 677: the inferior vena cava",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/677/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B36",
+   "title": "Gray's Anatomy, 1918 edition, pages 1084 to 1085: the trachea and bronchi",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1084/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B37",
+   "title": "Gray's Anatomy, 1918 edition, page 1302: landmarks of the neck",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1302/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B38",
+   "title": "Gray's Anatomy, 1918 edition, page 578: the vertebral artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/578/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B39",
+   "title": "Gray's Anatomy, 1918 edition, page 1144: the esophagus",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1144/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B40",
+   "title": "Gray's Anatomy, 1918 edition, pages 101 to 102: the seventh cervical vertebra",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/101/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B42",
+   "title": "Gray's Anatomy, 1918 edition, pages 99 to 100: the first cervical vertebra, or atlas",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/99/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B43",
+   "title": "Medical Subject Headings (MeSH) 2027: Odontoid Process",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D009809",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B44",
+   "title": "Gray's Anatomy, 1918 edition, pages 153 to 156: the ethmoid bone",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/153/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B45",
+   "title": "Medical Subject Headings (MeSH) 2027: Ethmoid Bone",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D005004",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B46",
+   "title": "Gray's Anatomy, 1918 edition, pages 135 to 138: the frontal bone",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/135/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B47",
+   "title": "Medical Subject Headings (MeSH) 2027: Frontal Bone",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D005624",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B48",
+   "title": "Medical Subject Headings (MeSH) 2027: Intervertebral Disc",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D007403",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B49",
+   "title": "Gray's Anatomy, 1918 edition, pages 123 to 125: the ribs",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/123/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B50",
+   "title": "Gray's Anatomy, 1918 edition, page 299: the joints of the heads of the ribs",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/299/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B51",
+   "title": "Gray's Anatomy, 1918 edition, pages 125 to 127: the first, second, tenth, eleventh and twelfth ribs",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/125/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B52",
+   "title": "Gray's Anatomy, 1918 edition, page 575: the arteries of the upper extremity",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/575/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B53",
+   "title": "Gray's Anatomy, 1918 edition, pages 663 to 664: the main veins of the arm",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/663/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B54",
+   "title": "Gray's Anatomy, 1918 edition, page 438: the pectoralis minor muscle",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/438/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B55",
+   "title": "Gray's Anatomy, 1918 edition, page 1267: the breast",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1267/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B56",
+   "title": "Gray's Anatomy, 1918 edition, page 527: the apex of the heart",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/527/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B57",
+   "title": "Gray's Anatomy, 1918 edition, page 1282: the spleen",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1282/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B58",
+   "title": "Gray's Anatomy, 1918 edition, page 127: the costal cartilages",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/127/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B59",
+   "title": "Medical Subject Headings (MeSH) 2027: Costal Cartilage",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D066186",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B60",
+   "title": "Gray's Anatomy, 1918 edition, pages 169 to 170: the inferior nasal concha",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/169/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B61",
+   "title": "Medical Subject Headings (MeSH) 2027: Turbinates",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D014420",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B62",
+   "title": "Gray's Anatomy, 1918 edition, pages 163 to 164: the lacrimal bone",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/163/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B63",
+   "title": "Gray's Anatomy, 1918 edition, page 1028: the tear ducts",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1028/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B64",
+   "title": "Gray's Anatomy, 1918 edition, pages 157 to 163: the maxillae, or upper jaw",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/157/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B65",
+   "title": "Medical Subject Headings (MeSH) 2027: Maxilla",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D008437",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B66",
+   "title": "Gray's Anatomy, 1918 edition, pages 156 to 157: the nasal bones",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/156/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B67",
+   "title": "Medical Subject Headings (MeSH) 2027: Nasal Bone",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D009295",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B68",
+   "title": "Gray's Anatomy, 1918 edition, pages 166 to 169: the palatine bone",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/166/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B69",
+   "title": "Gray's Anatomy, 1918 edition, pages 133 to 135: the parietal bone",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/133/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B71",
+   "title": "Medical Subject Headings (MeSH) 2027: Parietal Bone",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D010294",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B72",
+   "title": "Gray's Anatomy, 1918 edition, pages 138 to 147: the temporal bone",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/138/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B73",
+   "title": "Gray's Anatomy, 1918 edition, pages 1287 to 1288: landmarks of the skull",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1287/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B74",
+   "title": "Medical Subject Headings (MeSH) 2027: Temporal Bone",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D013701",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B75",
+   "title": "Gray's Anatomy, 1918 edition, pages 164 to 166: the zygomatic bone",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/164/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B76",
+   "title": "Gray's Anatomy, 1918 edition, page 183: the side of the skull",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/183/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B77",
+   "title": "Medical Subject Headings (MeSH) 2027: Zygoma",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D015050",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B78",
+   "title": "Gray's Anatomy, 1918 edition, pages 172 to 177: the mandible, or lower jaw",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/172/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B79",
+   "title": "Gray's Anatomy, 1918 edition, page 128: the skull, introduction",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/128/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B80",
+   "title": "Medical Subject Headings (MeSH) 2027: Mandible",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D008334",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B81",
+   "title": "Medical Subject Headings (MeSH) 2027: Occipital Bone",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D009777",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B82",
+   "title": "Gray's Anatomy, 1918 edition, pages 106 to 111: the sacrum and coccyx",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/106/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B83",
+   "title": "Medical Subject Headings (MeSH) 2027: Coccyx",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D003050",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B84",
+   "title": "Medical Subject Headings (MeSH) 2027: Sacrum",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D012447",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B85",
+   "title": "Gray's Anatomy, 1918 edition, pages 147 to 153: the sphenoid bone",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/147/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B86",
+   "title": "Medical Subject Headings (MeSH) 2027: Pituitary Gland",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D010902",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B87",
+   "title": "Gray's Anatomy, 1918 edition, pages 170 to 172: the vomer",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/170/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B88",
+   "title": "Medical Subject Headings (MeSH) 2027: Vomer",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D055172",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B89",
+   "title": "Gray's Anatomy, 1918 edition, pages 231 to 238: the hip bone",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/231/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B90",
+   "title": "Medical Subject Headings (MeSH) 2027: Ischium",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D007512",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B91",
+   "title": "Medical Subject Headings (MeSH) 2027: Pelvic Bones",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D010384",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B92",
+   "title": "Medical Subject Headings (MeSH) 2027: Acetabulum",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D000077",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B93",
+   "title": "Gray's Anatomy, 1918 edition, pages 275 to 276: the toe bones, and how the bones of the foot harden",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/275/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B94",
+   "title": "Gray's Anatomy, 1918 edition, pages 485 to 486: the long muscles that bend the toes",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/485/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B95",
+   "title": "Gray's Anatomy, 1918 edition, pages 495 to 496: the interosseous muscles of the foot, and what the muscles of the foot do",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/495/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B96",
+   "title": "Gray's Anatomy, 1918 edition, pages 481 to 482: the long muscles that lift the toes",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/481/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B97",
+   "title": "Gray's Anatomy, 1918 edition, pages 230 to 231: the finger bones, and how the bones of the hand harden",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/230/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B98",
+   "title": "Gray's Anatomy, 1918 edition, pages 449 to 451: the deep finger flexor and the long thumb flexor",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/449/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B99",
+   "title": "Gray's Anatomy, 1918 edition, pages 448 to 450: the superficial and deep finger flexors, and what they do",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/448/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B100",
+   "title": "Gray's Anatomy, 1918 edition, pages 455 to 456: the muscles that straighten the thumb",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/455/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B101",
+   "title": "Gray's Anatomy, 1918 edition, pages 200 to 202: the shoulder girdle and the clavicle",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/200/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B102",
+   "title": "Gray's Anatomy, 1918 edition, page 314: movements of the collarbone",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/314/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B103",
+   "title": "Gray's Anatomy, 1918 edition, pages 227 to 229: the hamate and the metacarpal bones",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/227/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B104",
+   "title": "Gray's Anatomy, 1918 edition, pages 330 to 331: the joints at the base of the thumb and of the fingers",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/330/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B105",
+   "title": "Gray's Anatomy, 1918 edition, pages 272 to 274: the metatarsal bones",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/272/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B106",
+   "title": "Gray's Anatomy, 1918 edition, pages 277 to 278: the foot compared with the hand, and the sesamoid bones",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/277/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B107",
+   "title": "Gray's Anatomy, 1918 edition, pages 1326 to 1328: landmarks of the shoulder, arm and hand",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1326/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B108",
+   "title": "Gray's Anatomy, 1918 edition, page 360: the arches of the foot",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/360/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B109",
+   "title": "Gray's Anatomy, 1918 edition, page 456: the extensor of the index finger, and what the forearm muscles do",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/456/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B110",
+   "title": "Gray's Anatomy, 1918 edition, pages 487 to 488: the peroneal muscles",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/487/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B111",
+   "title": "Gray's Anatomy, 1918 edition, pages 1336 to 1338: landmarks of the hip, leg and foot",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1336/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B112",
+   "title": "Gray's Anatomy, 1918 edition, pages 263 to 266: the tarsal bones as a group and the calcaneus",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/263/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B113",
+   "title": "Medical Subject Headings (MeSH) 2027: Achilles Tendon",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D000125",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B114",
+   "title": "Medical Subject Headings (MeSH) 2027: Calcaneus",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D002111",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B115",
+   "title": "Gray's Anatomy, 1918 edition, pages 226 to 227: the capitate",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/226/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B116",
+   "title": "Gray's Anatomy, 1918 edition, pages 221 to 224: the wrist as a whole and the scaphoid (there \"navicular\")",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/221/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B117",
+   "title": "Gray's Anatomy, 1918 edition, pages 269 to 270: the cuboid",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/269/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B118",
+   "title": "Gray's Anatomy, 1918 edition, page 333: the hip joint",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/333/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B119",
+   "title": "Gray's Anatomy, 1918 edition, pages 242 to 248: the femur",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/242/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B120",
+   "title": "Medical Subject Headings (MeSH) 2027: Femur",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D005269",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B121",
+   "title": "Gray's Anatomy, 1918 edition, pages 260 to 262: the fibula",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/260/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B122",
+   "title": "Medical Subject Headings (MeSH) 2027: Fibula",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D005360",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B123",
+   "title": "Gray's Anatomy, 1918 edition, pages 209 to 213: the humerus",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/209/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B124",
+   "title": "Medical Subject Headings (MeSH) 2027: Shoulder Joint",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D012785",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B125",
+   "title": "Gray's Anatomy, 1918 edition, pages 270 to 272: the navicular and the three cuneiforms (there \"first\", \"second\" and \"third\")",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/270/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B126",
+   "title": "Gray's Anatomy, 1918 edition, page 493: the short flexor of the big toe",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/493/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B127",
+   "title": "Medical Subject Headings (MeSH) 2027: Sesamoid Bones",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D012716",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B128",
+   "title": "Gray's Anatomy, 1918 edition, pages 224 to 225: the lunate and the triquetral (there \"triangular\")",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/224/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B129",
+   "title": "Medical Subject Headings (MeSH) 2027: Lunate Bone",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D012667",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B130",
+   "title": "Gray's Anatomy, 1918 edition, pages 255 to 256: the patella",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/255/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B131",
+   "title": "Medical Subject Headings (MeSH) 2027: Patella",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D010329",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B132",
+   "title": "Gray's Anatomy, 1918 edition, pages 225 to 226: the pisiform, trapezium and trapezoid (the last two there \"greater\" and \"lesser multangular\")",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/225/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B133",
+   "title": "Medical Subject Headings (MeSH) 2027: Pisiform Bone",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D051220",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B134",
+   "title": "Gray's Anatomy, 1918 edition, pages 219 to 221: the radius",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/219/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B135",
+   "title": "Gray's Anatomy, 1918 edition, page 326: how the radius turns",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/326/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B136",
+   "title": "Medical Subject Headings (MeSH) 2027: Radius",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D011884",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B137",
+   "title": "Medical Subject Headings (MeSH) 2027: Scaphoid Bone",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D021361",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B138",
+   "title": "Gray's Anatomy, 1918 edition, pages 202 to 208: the scapula",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/202/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B139",
+   "title": "Gray's Anatomy, 1918 edition, pages 266 to 269: the talus",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/266/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B140",
+   "title": "Medical Subject Headings (MeSH) 2027: Talus",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D013628",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B141",
+   "title": "Medical Subject Headings (MeSH) 2027: Tibia",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D013977",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B142",
+   "title": "Gray's Anatomy, 1918 edition, pages 256 to 260: the tibia",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/256/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B143",
+   "title": "Gray's Anatomy, 1918 edition, pages 214 to 219: the ulna",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/214/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B144",
+   "title": "Medical Subject Headings (MeSH) 2027: Ulna",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D014457",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B145",
+   "title": "Gray's Anatomy, 1918 edition, page 492: the short toe flexor and the abductor of the little toe",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/492/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B146",
+   "title": "Gray's Anatomy, 1918 edition, page 490: the short muscle that lifts the toes",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/490/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B147",
+   "title": "Gray's Anatomy, 1918 edition, pages 464 to 465: the interosseous muscles of the hand",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/464/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B148",
+   "title": "Gray's Anatomy, 1918 edition, pages 452 to 454: the muscles that straighten the fingers",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/452/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B149",
+   "title": "Gray's Anatomy, 1918 edition, pages 463 to 464: the short muscles of the little finger",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/463/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B150",
+   "title": "Gray's Anatomy, 1918 edition, pages 461 to 462: the short muscles of the thumb",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/461/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B151",
+   "title": "Gray's Anatomy, 1918 edition, page 470: the muscles on the front of the thigh",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/470/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B152",
+   "title": "Medical Subject Headings (MeSH) 2027: Foramen Magnum",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D005539",
+   "licence": "Free to use; credit the library, claim no endorsement, name the version used (nlm.nih.gov/databases/download/terms_and_conditions_mesh.html)",
+   "credit": "Source: National Library of Medicine, U.S. National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B153",
+   "title": "StatPearls: Anatomy, Head and Neck, Skull",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499834/",
+   "licence": "CC BY-NC-ND 4.0, as stated in the chapter; used for facts only, no text copied",
+   "credit": "Anderson BW, Kortz MW, Black AC, Al Kharazi KA (StatPearls Publishing, 2023)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B154",
+   "title": "StatPearls: Anatomy, Head and Neck: Fontanelles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542197/",
+   "licence": "CC BY-NC-ND 4.0, as stated in the chapter; used for facts only, no text copied",
+   "credit": "Lipsett BJ, Reddy V, Steanson K (StatPearls Publishing, 2023)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B155",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Knee Patella",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519534/",
+   "licence": "CC BY-NC-ND 4.0, as stated in the chapter; used for facts only, no text copied",
+   "credit": "Cox CF, Sinkler MA, Black AC, Launico MV, Hubbard JB (StatPearls Publishing, 2023)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B156",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Foot Bones (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557447/",
+   "licence": "CC BY-NC-ND 4.0, as stated in the chapter; used for facts only, no text copied",
+   "credit": "MacGregor R, Byerly DW (StatPearls Publishing, 2026)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B157",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Navicular Bone",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547675/",
+   "licence": "CC BY-NC-ND 4.0, as stated in the chapter; used for facts only, no text copied",
+   "credit": "Prapto D, Dreyer MA (StatPearls Publishing, 2023)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B158",
+   "title": "StatPearls: Anatomy, Thorax, Ribs",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538328/",
+   "licence": "CC BY-NC-ND 4.0, as stated in the chapter; used for facts only, no text copied",
+   "credit": "Safarini OA, Bordoni B (StatPearls Publishing, 2026)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B159",
+   "title": "StatPearls: Anatomy, Thorax, Cervical Rib",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK541001/",
+   "licence": "CC BY-NC-ND 4.0, as stated in the chapter; used for facts only, no text copied",
+   "credit": "Fliegel BE, Menezes RG (StatPearls Publishing, 2023)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B160",
+   "title": "StatPearls: Anatomy, Back, Cervical Vertebrae",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459200/",
+   "licence": "CC BY-NC-ND 4.0, as stated in the chapter; used for facts only, no text copied",
+   "credit": "Waxenbaum JA, Reddy V, Margetis K (StatPearls Publishing, 2026)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B161",
+   "title": "StatPearls: Anatomy, Back, Sacral Vertebrae",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551653/",
+   "licence": "CC BY-NC-ND 4.0, as stated in the chapter; used for facts only, no text copied",
+   "credit": "Sattar MH, Guthrie ST (StatPearls Publishing, 2023)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B162",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Clavicle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK525990/",
+   "licence": "CC BY-NC-ND 4.0, as stated in the chapter; used for facts only, no text copied",
+   "credit": "La Rose J, Charlick M, Varacallo MA (StatPearls Publishing, 2026)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B163",
+   "title": "Skeletal Maturity of Children 6-11 Years, United States (Vital and Health Statistics, Series 11, No. 140), pages 18, 19, 48 and 49",
+   "url": "https://www.cdc.gov/nchs/data/series/sr_11/sr11_140.pdf",
+   "licence": "U.S. government publication (DHEW No. (HRA) 75-1622); the report states no licence",
+   "credit": "Roche AF, Roberts J, Hamill PVV (National Center for Health Statistics, 1974)",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "B164",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Femur",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532982/",
+   "licence": "CC BY-NC-ND 4.0, as stated in the chapter; used for facts only, no text copied",
+   "credit": "Chang A, Breeland G, Black AC, Hubbard JB (StatPearls Publishing, 2023)",
+   "accessed": "2026-12-23"
+  }
+ ]
+}

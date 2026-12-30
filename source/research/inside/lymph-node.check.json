@@ -1,0 +1,27 @@
+{
+ "about": "The second reading of the texts beside this file. ok: nothing to say. remark: something was corrected, reworded or noted.",
+ "checked_on": "2026-12-29",
+ "entries": {
+  "afferent-vessels": "remark",
+  "efferent-vessel": "remark",
+  "capsule": "remark",
+  "trabeculae": "remark",
+  "fat": "remark",
+  "follicles": "remark",
+  "cortex": "ok",
+  "paracortex": "remark",
+  "medullary-cords": "remark",
+  "subcapsular-sinus": "remark",
+  "trabecular-sinuses": "remark",
+  "medullary-sinuses": "remark",
+  "node-artery": "remark",
+  "node-vein": "remark",
+  "high-endothelial-venules": "remark",
+  "mantle-zone": "ok",
+  "light-zone": "remark",
+  "dark-zone": "remark",
+  "dendritic-cells": "remark",
+  "valve-cusps": "ok",
+  "valve-wall": "remark"
+ }
+}

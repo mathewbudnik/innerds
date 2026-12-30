@@ -1,0 +1,658 @@
+[
+ {
+  "id": "bodyparts3d",
+  "title": "BodyParts3D 4.0, is-a element set. Credit: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "licence": "CC BY 4.0",
+  "used_for": "The body itself: the bones that the bands grip and the muscles, tendons, vessels, nerves and skin they were fitted between; fourteen of its shapes were bent or cut",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "gray1918",
+  "title": "Anatomy of the Human Body, 20th edition (Henry Gray, 1918), pages 247 to 257, 309 to 311, 334 to 336, 339 to 344, 348 to 352, 476 to 477 and 488 to 491",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "licence": "Public domain",
+  "used_for": "Attachments, course and neighbors of every ligament, disc, membrane and band of this piece",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "hubmap-knee",
+  "title": "3D Reference Organ for Knee, Male, Left v1.2 (Browne, Kristen, and Heidi Schlehlein. 2024. HuBMAP CCF 3D Reference Object Library)",
+  "url": "https://doi.org/10.48539/HBM839.JJQF.873",
+  "licence": "CC BY 4.0",
+  "used_for": "Guide to the shape and place of the menisci and to the marks of the cruciate and collateral ligaments on the thigh bone, after laying it over this knee; none of its surfaces is in the model",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "stolarczyk2021",
+  "title": "Peripartum Pubic Symphysis Diastasis-Practical Guidelines (Stolarczyk A and others, Journal of clinical medicine, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8198205/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Width of the gap between the pubic bones, 3 to 6 mm, wider in front",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "becker2010",
+  "title": "The adult human pubic symphysis: a systematic review (Becker I and others, Journal of anatomy, 2010; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20840351/",
+  "licence": "Abstract read for facts only",
+  "used_for": "What the pubic symphysis is made of",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "beeler2020",
+  "title": "Three-dimensional meniscus allograft sizing-a study of 280 healthy menisci (Beeler S and others, Journal of orthopaedic surgery and research, 2020)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7041285/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Length and width of both menisci",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "hamdan2020",
+  "title": "Use of magnetic resonance imaging to determine laterality of meniscal size in healthy volunteers (Hamdan M and others, PloS one, 2020)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6977720/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Width and height of the horns and the middle of both menisci",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "barnes2026",
+  "title": "Quantitative mapping of meniscus morphology using advanced imaging analysis in young patients (Barnes DA and others, Scientific reports, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13187349/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Volume of both menisci",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "perelli2022",
+  "title": "Anatomy of lateral meniscus (Perelli S and others, Annals of joint, 2022)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10929306/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Width and nearly closed form of the outer meniscus",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "johannsen2012",
+  "title": "Qualitative and quantitative anatomic analysis of the posterior root attachments of the medial and lateral menisci (Johannsen AM and others, The American journal of sports medicine, 2012; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22962297/",
+  "licence": "Abstract read for facts only",
+  "used_for": "Where the back ends of the menisci are fixed to the shin bone",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "laprade2014",
+  "title": "Anatomy of the anterior root attachments of the medial and lateral menisci: a quantitative analysis (LaPrade CM and others, The American journal of sports medicine, 2014; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25106782/",
+  "licence": "Abstract read for facts only",
+  "used_for": "Where the front ends of the menisci are fixed to the shin bone",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "runer2023",
+  "title": "Current trends in graft choice for anterior cruciate ligament reconstruction - part I: anatomy, biomechanics, graft incorporation and fixation (Runer A and others, Journal of experimental orthopaedics, 2023)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10067784/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Length and cross section of the anterior cruciate ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "winkler2021",
+  "title": "Evolving evidence in the treatment of primary and recurrent posterior cruciate ligament injuries, part 1: anatomy, biomechanics and diagnostics (Winkler PW and others, Knee surgery, sports traumatology, arthroscopy, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7917041/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Length, cross section and course of the posterior cruciate ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "gali2013",
+  "title": "Tibial Insertions of the Posterior Cruciate Ligament: Topographic Anatomy and Morphometric Study (Gali JC and others, Revista brasileira de ortopedia, 2013)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6565906/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Place and size of the grip of the posterior cruciate ligament on the shin bone",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "laprade2007",
+  "title": "The anatomy of the medial part of the knee (LaPrade RF and others, The Journal of bone and joint surgery, 2007; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17768198/",
+  "licence": "Abstract read for facts only",
+  "used_for": "Length and attachments of the inner collateral ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "laprade2026",
+  "title": "The Deep Medial Collateral Ligament, Part 1: Quantitative, Qualitative, and Radiographic Anatomy (LaPrade RF and others, The American journal of sports medicine, 2026; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42929523/",
+  "licence": "Abstract read for facts only",
+  "used_for": "Attachments and width of the deep layer of the inner collateral ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "laprade2003",
+  "title": "The posterolateral attachments of the knee: a qualitative and quantitative morphologic analysis of the fibular collateral ligament, popliteus tendon, popliteofibular ligament, and lateral gastrocnemius tendon (LaPrade RF and others, The American journal of sports medicine, 2003; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/14623649/",
+  "licence": "Abstract read for facts only",
+  "used_for": "Attachments of the outer collateral ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "figueroa2021",
+  "title": "Posterolateral corner knee injuries: a narrative review (Figueroa F and others, EFORT open reviews, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8419800/",
+  "licence": "CC BY-NC 4.0; read for facts only",
+  "used_for": "Where the outer collateral ligament ends on the head of the fibula",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "shetty2021",
+  "title": "Lateral collateral ligament and anterolateral ligament of the knee - A morphological analysis with orthopedic significance (Shetty A and others, The Knee, 2021; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33421692/",
+  "licence": "Abstract read for facts only",
+  "used_for": "Length and width of the outer collateral ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "chappell2014",
+  "title": "Morphometry of the fibular collateral ligament: anatomic study with comprehensive review of the literature (Chappell TM and others, Clinical anatomy, 2014; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24840861/",
+  "licence": "Abstract read for facts only",
+  "used_for": "Length and width of the outer collateral ligament and how far from the joint surfaces it ends, in seventy knees",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "meister2000",
+  "title": "Anatomy and kinematics of the lateral collateral ligament of the knee (Meister BR and others, The American journal of sports medicine, 2000; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11101111/",
+  "licence": "Abstract read for facts only",
+  "used_for": "Length of the outer collateral ligament and its place on the thigh bone",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "chaware2021",
+  "title": "Correlation Between the Thickness of Anterolateral Ligament and Lateral Collateral Ligament of the Knee (Chaware P and others, Cureus, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7878636/",
+  "licence": "CC BY 3.0; read for facts only",
+  "used_for": "Thickness of the outer collateral ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "aithal2021",
+  "title": "Morphometric analysis of patella and patellar ligament: a cadaveric study to aid patellar tendon grafts (Aithal Padur A and others, Surgical and radiologic anatomy, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8536615/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Length and thickness of the patellar ligament and its width below the kneecap and above the bump on the shin bone",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "basso2001",
+  "title": "The anatomy of the patellar tendon (Basso O and others, Knee surgery, sports traumatology, arthroscopy, 2001; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11269580/",
+  "licence": "Abstract read for facts only",
+  "used_for": "How the fibers of the patellar ligament rise from the kneecap and draw together toward the shin bone",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "aldabe2019",
+  "title": "A systematic review of the morphology and function of the sacrotuberous ligament (Aldabe D and others, Clinical anatomy, 2019; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30592090/",
+  "licence": "Abstract read for facts only",
+  "used_for": "Length, width and depth of the sacrotuberous ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "hammer2009",
+  "title": "The sacrotuberous and the sacrospinous ligament--a virtual reconstruction (Hammer N and others, Annals of anatomy, 2009; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/19457648/",
+  "licence": "Abstract read for facts only",
+  "used_for": "Length of the sacrotuberous and sacrospinous ligaments in men",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "nyangoh2015",
+  "title": "Determination of a Central Avascular Triangle within the Obturator Foramen: A Radioanatomic Study (Nyangoh Timoh K and others, PloS one, 2015)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4666647/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "The obturator membrane and the canal at its top",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "jo2016",
+  "title": "A Morphometric Study of the Obturator Nerve around the Obturator Foramen (Jo SY and others, Journal of Korean Neurosurgical Society, 2016)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877552/",
+  "licence": "CC BY-NC 3.0; read for facts only",
+  "used_for": "Where the obturator nerve leaves the opening, measured from the pubic tubercle; length of the inguinal ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ng2019",
+  "title": "Hip Joint Capsular Anatomy, Mechanics, and Surgical Management (Ng KCG and others, The Journal of bone and joint surgery, 2019)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7406151/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Layers of the hip capsule, its ring of fibers and its thickness in front",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "telleria2014",
+  "title": "A quantitative assessment of the insertional footprints of the hip joint capsular ligaments and their spanning fibers for reconstruction (Telleria JJ and others, Clinical anatomy, 2014; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24293171/",
+  "licence": "Abstract read for facts only",
+  "used_for": "Places and areas in which the three hip ligaments grip the bones",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "tamaki2020",
+  "title": "Anatomic evaluation of the insertional footprints of the iliofemoral and ischiofemoral ligaments: a cadaveric study (Tamaki Y and others, BMC musculoskeletal disorders, 2020)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7727247/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Width of the two limbs of the iliofemoral ligament on the thigh bone, of the gap between them and of their common origin",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "wagner2012",
+  "title": "Capsular ligaments of the hip: anatomic, histologic, and positional study in cadaveric specimens with MR arthrography (Wagner FV and others, Radiology, 2012; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22371607/",
+  "licence": "Abstract read for facts only",
+  "used_for": "How the capsule of the hip ends on the thigh bone in front and behind",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "dambrosi2021",
+  "title": "The role of the iliofemoral ligament as a stabilizer of the hip joint (D'Ambrosi R and others, EFORT open reviews, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8335960/",
+  "licence": "CC BY-NC 4.0; read for facts only",
+  "used_for": "Origin and the two arms of the iliofemoral ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "karunaseelan2026",
+  "title": "Multi-axial strain mapping to characterise structure and material properties of the human hip capsule (Karunaseelan KJ and others, PloS one, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12974790/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Size of the whole hip capsule",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "golano2010",
+  "title": "Anatomy of the ankle ligaments: a pictorial essay (Golanó P and others, Knee surgery, sports traumatology, arthroscopy, 2010)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2855022/",
+  "licence": "CC BY-NC 4.0; read for facts only",
+  "used_for": "Course and attachments of all ligaments of the ankle, width of the anterior talofibular ligament, and the calcaneofibular ligament as a rounded cord 6 to 8 mm through and about 20 mm long",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "yang2021",
+  "title": "Anatomic Measurement and Variability Analysis of the Anterior Talofibular Ligament and Calcaneofibular Ligament of the Ankle (Yang H and others, Orthopaedic journal of sports medicine, 2021)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8607490/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Length and width of the anterior talofibular ligament and where the calcaneofibular ligament starts on the fibula; the paper gives no width for the second one",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "tanaka2024",
+  "title": "Morphology of the Calcaneofibular Ligament Reflects Degeneration of the Talonavicular Articular Surface: A Cadaver Study (Tanaka R and others, Journal of clinical medicine, 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11728160/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Length, width and thickness of the calcaneofibular ligament, length of the anterior talofibular ligament, sizes of the parts of the deltoid ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "lim2025",
+  "title": "Morphometric and Anatomical Analysis of the Deltoid Ligament Complex: A Cadaveric Study in the Southeast Asian Population (Lim HA and others, Cureus, 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12038298/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Sizes of the parts of the deltoid ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "fujimoto2020",
+  "title": "Tibial Plafond Attachment of the Posterior-Inferior Tibiofibular Ligament: A Cadaveric Study (Fujimoto S and others, Foot & ankle orthopaedics, 2020)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8702662/",
+  "licence": "CC BY-NC 4.0; read for facts only",
+  "used_for": "Where the posterior tibiofibular ligament grips the shin bone",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "yuen2017",
+  "title": "Distal Tibiofibular Syndesmosis: Anatomy, Biomechanics, Injury and Management (Yuen CP and others, The open orthopaedics journal, 2017)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5633698/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Course and size of the ligaments between the lower ends of shin bone and fibula",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "chen2014",
+  "title": "Anatomy and biomechanical properties of the plantar aponeurosis: a cadaveric study (Chen DW and others, PloS one, 2014)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3879302/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Length, width and thickness of the plantar aponeurosis and of its five slips",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "stecco2013",
+  "title": "Plantar fascia anatomy and its relationship with Achilles tendon and paratenon (Stecco C and others, Journal of anatomy, 2013; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/24028383/",
+  "licence": "Abstract read for facts only",
+  "used_for": "Thickness of a healthy plantar aponeurosis",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "stecco2010",
+  "title": "The ankle retinacula: morphological evidence of the proprioceptive role of the fascial system (Stecco C and others, Cells, tissues, organs, 2010; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20197652/",
+  "licence": "Abstract read for facts only",
+  "used_for": "Attachments and thickness of the ankle retinacula",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "abuhijleh2007",
+  "title": "Deep fascia on the dorsum of the ankle and foot: extensor retinacula revisited (Abu-Hijleh MF and Harris PF, Clinical anatomy, 2007)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16944522/",
+  "licence": "Abstract read for facts only",
+  "used_for": "How high above the ankle the superior extensor retinaculum lies, and that its edges fade into the wrapping of the leg",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "pirri2024",
+  "title": "Ultrasound Imaging of Ankle Retinacula: A Comprehensive Review (Pirri C and others, Tomography, 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11359401/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Thickness of the ankle retinacula; its value for the superior fibular one was measured in patients with rheumatoid arthritis",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "numkarunarunrote2007",
+  "title": "Retinacula of the foot and ankle: MRI with anatomic correlation in cadavers (Numkarunarunrote N and others, AJR. American journal of roentgenology, 2007; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17377003/",
+  "licence": "Abstract read for facts only",
+  "used_for": "Thickness of the ankle retinacula in ten cadaver ankles",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "extensor2025",
+  "title": "Thickness of the Extensor Retinaculum and Crural Fascia of the Ankle: Zone Specific Cadaveric Analysis to Optimize Surgical Repair Following an Anterior Approach to the Ankle (Shi X and others, Foot & ankle orthopaedics, 2025)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12744182/",
+  "licence": "CC BY-NC 4.0; read for facts only",
+  "used_for": "Thickness of the extensor retinaculum at the ankle and how often it is shaped like a Y",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "banu2024",
+  "title": "Unravelling the Anatomy of the Anterior Tarsal Tunnel and Its Clinical Implications (Banu J and others, Cureus, 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11316679/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Height of the inferior extensor retinaculum along the tendons of the long extensors of the big toe and of the other toes",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "zeng2022",
+  "title": "Anatomical study of the inferior extensor retinaculum and the oblique superolateral band: implications for the Brostrom-Gould procedure (Zeng G and others, BMC musculoskeletal disorders, 2022)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8729066/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Stem of the inferior extensor retinaculum, its grip on the heel bone and its distance from the fibula",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "zhang2024",
+  "title": "The precision of technical aspects in the minimally invasive Broström-Gould procedure: a cadaveric anatomical study (Zhang G and others, Journal of orthopaedic surgery and research, 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11289923/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Width of the stem of the inferior extensor retinaculum, and how far it lies from the front ligament between fibula and talus",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sun2024",
+  "title": "Safety and efficacy of ultrasound-guided percutaneous flexor retinaculum release of the ankle: an anatomical study (Sun X and others, Quantitative imaging in medicine and surgery, 2024)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11151242/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only",
+  "used_for": "Width and thickness of the flexor retinaculum",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "bruechert2026",
+  "title": "Fibrous and muscular components of the tarsal tunnel roof; a quantitative 3D anatomical study using dissection and a digital microscribe (Bruechert GK and others, Surgical and radiologic anatomy, 2026)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13461760/",
+  "licence": "CC BY 4.0; read for facts only",
+  "used_for": "Which structures cover the tunnel behind the inner ankle",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "dangintawat2019a",
+  "title": "Morphometric study of inferior peroneal retinaculum and contents of inferior peroneal tunnel (Dangintawat P and others, Folia morphologica, 2019; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30484271/",
+  "licence": "Abstract read for facts only",
+  "used_for": "Length, width at three places, thickness and slant of the inferior fibular retinaculum",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "dangintawat2019b",
+  "title": "New aspect of morphometric study of the superior peroneal retinaculum: pertinent data for surgical repair and reconstruction (Dangintawat P and others, Folia morphologica, 2019; abstract)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/31724148/",
+  "licence": "Abstract read for facts only",
+  "used_for": "Attachments and width of the superior fibular retinaculum",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-pelvis",
+  "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Pelvic Joints",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK538523/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only (through Europe PMC)",
+  "used_for": "Attachments of the pubic disc and of the sacrotuberous and sacrospinous ligaments",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-hip",
+  "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Hip Joint",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK470555/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only (through Europe PMC)",
+  "used_for": "Attachments of the three hip ligaments and of the capsule",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-medial-meniscus",
+  "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Medial Meniscus",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK537276/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only (through Europe PMC)",
+  "used_for": "Form and ends of the inner meniscus",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-lateral-meniscus",
+  "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Knee Lateral Meniscus",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK519494/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only (through Europe PMC)",
+  "used_for": "Form and ends of the outer meniscus",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-acl",
+  "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Knee Anterior Cruciate Ligament",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK559233/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only (through Europe PMC)",
+  "used_for": "Attachments, length and width of the anterior cruciate ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-pcl",
+  "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Knee Posterior Cruciate Ligament",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK535416/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only (through Europe PMC)",
+  "used_for": "Attachments and course of the posterior cruciate ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-mcl",
+  "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Knee Medial Collateral Ligament",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK507780/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only (through Europe PMC)",
+  "used_for": "Layers and attachments of the inner collateral ligament",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-patella",
+  "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Knee Patella",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK519534/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only (through Europe PMC)",
+  "used_for": "The kneecap and the ligament below it",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-ankle",
+  "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Ankle Joint",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK545158/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only (through Europe PMC)",
+  "used_for": "Attachments of the ankle ligaments",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-syndesmosis",
+  "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Distal Tibiofibular Joint (Tibiofibular Syndesmosis)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK547655/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only (through Europe PMC)",
+  "used_for": "Ligaments between the lower ends of shin bone and fibula",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sp-foot-fascia",
+  "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Foot Fascia",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK526043/",
+  "licence": "CC BY-NC-ND 4.0; read for facts only (through Europe PMC)",
+  "used_for": "Attachments and parts of the plantar aponeurosis",
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "santiago2019",
+  "title": "Intra and Inter-rater Reliability between Ultrasound Imaging and Caliper Measures to determine Spring Ligament Dimensions in Cadavers (Santiago-Nuño and others, Sci Rep, 2019)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6794374/",
+  "licence": "CC BY 4.0",
+  "used_for": "Length, width and thickness of the plantar calcaneonavicular ligament in 62 feet",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "ajoy2023",
+  "title": "Foot length, a reliable predictor of posterior tibial tendon thickness (Ajoy and others, J Clin Orthop Trauma, 2023)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10561053/",
+  "licence": "abstract, read for facts only",
+  "used_for": "Thickness of the plantar calcaneonavicular ligament",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "taniguchi2003",
+  "title": "Anatomy of the spring ligament (Taniguchi and others, J Bone Joint Surg Am, 2003)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/14630849/",
+  "licence": "abstract, read for facts only",
+  "used_for": "Its three parts and where they start and end",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "mengiardi2016",
+  "title": "Spring Ligament Complex and Posterior Tibial Tendon (Mengiardi and others, Semin Musculoskelet Radiol, 2016)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/27077591/",
+  "licence": "abstract, read for facts only",
+  "used_for": "Its parts, and the range of its thickness on scans",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "sarna2020",
+  "title": "Variations of the Anatomy and Bony Landmarks of Deep Circumflex Iliac Artery (Sarna and others, Craniomaxillofac Trauma Reconstr, 2020)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7797989/",
+  "licence": "abstract, read for facts only",
+  "used_for": "Length of the inguinal ligament",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "steinke2010",
+  "title": "Novel insights into the sacroiliac joint ligaments (Steinke and others, Spine, 2010)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20075779/",
+  "licence": "abstract, read for facts only",
+  "used_for": "Which ligaments the sacroiliac joint has",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "legoff2011",
+  "title": "Ultrasound assessment of the posterior sacroiliac ligaments (Le Goff and others, Clin Exp Rheumatol, 2011)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22206650/",
+  "licence": "abstract, read for facts only",
+  "used_for": "Length of the short and the long posterior sacroiliac ligament",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "moore2010",
+  "title": "An anatomical ultrasound study of the long posterior sacro-iliac ligament (Moore and others, Clin Anat, 2010)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/20803568/",
+  "licence": "abstract, read for facts only",
+  "used_for": "Ends, length and thickness of the long posterior sacroiliac ligament",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "perumal2019",
+  "title": "Clinical Anatomy of the Ligament of the Head of Femur (Perumal and others, Clin Anat, 2019)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/30318771/",
+  "licence": "abstract, read for facts only",
+  "used_for": "Form, ends and length of the ligament of the head of the femur in 229 hips",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "chang2015",
+  "title": "Use of MR arthrography in detecting tears of the ligamentum teres (Chang and others, Skeletal Radiol, 2015)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/25527467/",
+  "licence": "abstract, read for facts only",
+  "used_for": "Length and thickness of the same ligament on scans",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "perumal2017",
+  "title": "The morphology and morphometry of the fovea capitis femoris (Perumal and others, Surg Radiol Anat, 2017)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/28097394/",
+  "licence": "abstract, read for facts only",
+  "used_for": "Size and place of the pit in the head of the femur, and which half of it the ligament takes",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "martino1992",
+  "title": "The normal aspect of the suprapatellar bursa in echography of the knee (Martino and others, Radiol Med, 1992)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/1557543/",
+  "licence": "abstract, read for facts only",
+  "used_for": "Place, length and thickness of the suprapatellar bursa",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "aguiar2007",
+  "title": "The prepatellar bursa (Aguiar and others, AJR, 2007)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/17377004/",
+  "licence": "abstract, read for facts only",
+  "used_for": "Size and layers of the prepatellar bursa",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "dye2003",
+  "title": "Soft-tissue anatomy anterior to the human patella (Dye and others, J Bone Joint Surg Am, 2003)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/12783996/",
+  "licence": "abstract, read for facts only",
+  "used_for": "The spaces in front of the kneecap",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "viegas2007",
+  "title": "Deep and superficial infrapatellar bursae (Viegas and others, Skeletal Radiol, 2007)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/16715242/",
+  "licence": "abstract, read for facts only",
+  "used_for": "Size of the deep infrapatellar bursa",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "laprade1998",
+  "title": "The anatomy of the deep infrapatellar bursa of the knee (LaPrade, Am J Sports Med, 1998)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/9474413/",
+  "licence": "abstract, read for facts only",
+  "used_for": "Place of the deep infrapatellar bursa in 50 knees",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "aydingoz2004",
+  "title": "The deep infrapatellar bursa (Aydingoz and others, J Comput Assist Tomogr, 2004)",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15232391/",
+  "licence": "abstract, read for facts only",
+  "used_for": "Size of the unfilled bursa on scans",
+  "checked": "2026-12-29"
+ }
+]

@@ -1,0 +1,3976 @@
+{
+ "parts": {
+  "sciatic-nerve": {
+   "facts": [
+    {
+     "label": "If hurt",
+     "value": "Foot drop, a weak calf and a numb foot; the knee may also bend weakly",
+     "source": "NV1"
+    }
+   ]
+  },
+  "brachial-plexus": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "The shoulder, arm and hand",
+     "source": "NV2"
+    },
+    {
+     "label": "Feels",
+     "value": "The shoulder, arm and hand",
+     "source": "NV2"
+    },
+    {
+     "label": "If hurt",
+     "value": "Upper roots, as in a hard birth: arm turned in, elbow straight, wrist bent (Erb palsy)",
+     "source": "NV3"
+    },
+    {
+     "label": "Long thoracic",
+     "value": "If this branch is hurt, the scapula sticks out like a wing (winged scapula)",
+     "source": "NV4"
+    },
+    {
+     "label": "To the scapula",
+     "value": "Dorsal scapular nerve: rhomboids. Suprascapular nerve: supraspinatus, infraspinatus",
+     "source": "NV2"
+    },
+    {
+     "label": "To the chest",
+     "value": "Long thoracic nerve: serratus anterior. Pectoral nerves: pectoralis major and minor",
+     "source": "NV2"
+    },
+    {
+     "label": "To the back",
+     "value": "Thoracodorsal nerve: latissimus dorsi. Subscapular nerves: subscapularis, teres major",
+     "source": "NV2"
+    }
+   ]
+  },
+  "median-nerve": {
+   "facts": [
+    {
+     "label": "If hurt",
+     "value": "The thumb meets the fingertips weakly, its pad wastes, and the fingers it feels go numb",
+     "source": "NV5"
+    }
+   ]
+  },
+  "femoral-nerve": {
+   "facts": [
+    {
+     "label": "If hurt",
+     "value": "The knee cannot straighten, the front of the thigh wastes, and the hip bends weakly",
+     "source": "NV6"
+    }
+   ]
+  },
+  "tibial-nerve": {
+   "facts": [
+    {
+     "label": "If hurt",
+     "value": "The sole goes numb; the toes bend down weakly and the foot points down weakly",
+     "source": "NV7"
+    }
+   ]
+  },
+  "ulnar-nerve": {
+   "facts": [
+    {
+     "label": "If hurt",
+     "value": "Little and ring fingers tingle, grip and pinch weaken; if severe, those two claw",
+     "source": "NV8"
+    }
+   ]
+  },
+  "vagus-nerve": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Medulla, in the brainstem; leaves the skull through the jugular foramen",
+     "source": "NV9"
+    },
+    {
+     "label": "Moves",
+     "value": "Muscles of the soft palate, pharynx and larynx; also the heart, lungs and esophagus",
+     "source": "NV9"
+    },
+    {
+     "label": "If hurt",
+     "value": "Hoarse voice, trouble swallowing; the uvula points away from the hurt side",
+     "source": "NV9"
+    }
+   ]
+  },
+  "cauda-equina": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The lower end of the spinal cord",
+     "source": "NV10"
+    },
+    {
+     "label": "Moves",
+     "value": "The legs, the bladder and the anus",
+     "source": "NV10"
+    },
+    {
+     "label": "Feels",
+     "value": "The legs, the bladder, the anus and the perineum",
+     "source": "NV10"
+    },
+    {
+     "label": "If hurt",
+     "value": "An emergency: weak legs, a numb perineum, urine held back or leaking",
+     "source": "NV10"
+    }
+   ]
+  },
+  "eye-socket-nerves": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Oculomotor: front of the midbrain. Trochlear: its back. Ophthalmic (V1): trigeminal",
+     "source": "NV11"
+    },
+    {
+     "label": "Moves",
+     "value": "Upper eyelid, most of the muscles that turn the eye, the pupil and the lens (oculomotor)",
+     "source": "NV12"
+    },
+    {
+     "label": "Feels",
+     "value": "The eye, the skin above it and part of the nasal cavity (ophthalmic nerve, V1)",
+     "source": "NV13"
+    },
+    {
+     "label": "If hurt",
+     "value": "Oculomotor: the eyelid droops, the eye points down and out, the pupil may widen",
+     "source": "NV14"
+    },
+    {
+     "label": "Trochlear hurt",
+     "value": "Double vision, worse when looking down, as on stairs or in reading",
+     "source": "NV15"
+    }
+   ]
+  },
+  "optic-nerves": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Nerve cells of the retina, whose fibers meet at the optic disc",
+     "source": "NV16"
+    },
+    {
+     "label": "Moves",
+     "value": "No muscle: all its fibers carry signals to the brain",
+     "source": "NV16"
+    },
+    {
+     "label": "Feels",
+     "value": "Light: it carries what the retina sees",
+     "source": "NV16"
+    },
+    {
+     "label": "If hurt",
+     "value": "That eye goes blind; at the crossing, each eye loses the outer half of its view",
+     "source": "NV16"
+    }
+   ]
+  },
+  "accessory-nerve": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Trapezius and sternocleidomastoid",
+     "source": "NV17"
+    },
+    {
+     "label": "Feels",
+     "value": "Very little: it is mainly a nerve for moving",
+     "source": "NV17"
+    },
+    {
+     "label": "If hurt",
+     "value": "The shoulder droops, the scapula sticks out, and lifting the arm to the side is hard",
+     "source": "NV17"
+    }
+   ]
+  },
+  "axillary-nerve": {
+   "facts": [
+    {
+     "label": "If hurt",
+     "value": "The arm lifts to the side weakly; its patch of skin, the regimental badge area, goes numb",
+     "source": "NV18"
+    }
+   ]
+  },
+  "cervical-plexus": {
+   "facts": [
+    {
+     "label": "If numbed",
+     "value": "Skin of the neck, lower ear and clavicle goes numb; half of the diaphragm may weaken",
+     "source": "NV19"
+    }
+   ]
+  },
+  "cervical-spinal-nerves": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "An anterior (ventral) and a posterior (dorsal) root, which join between two vertebrae",
+     "source": "NV29"
+    },
+    {
+     "label": "If hurt",
+     "value": "C5: weak deltoid. C6: weak wrist lift. C7: weak triceps. C8: weak fine hand movements",
+     "source": "NV21"
+    }
+   ]
+  },
+  "common-fibular-nerve": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Muscles that lift the foot and those that turn the sole outward",
+     "source": "NV22"
+    },
+    {
+     "label": "If hurt",
+     "value": "Foot drop: the foot cannot be lifted, the toes drag, and the top of the foot goes numb",
+     "source": "NV22"
+    }
+   ]
+  },
+  "facial-nerve": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Brainstem, at the angle between the pons and the cerebellum",
+     "source": "NV23"
+    },
+    {
+     "label": "Moves",
+     "value": "Muscles that change the expression of the face, and the stapedius in the ear",
+     "source": "NV23"
+    },
+    {
+     "label": "Feels",
+     "value": "Part of the outer ear and of the ear canal",
+     "source": "NV23"
+    },
+    {
+     "label": "If hurt",
+     "value": "That half of the face droops: the mouth sags, the eye cannot close, the brow is smooth",
+     "source": "NV23"
+    },
+    {
+     "label": "Damage above it",
+     "value": "Harm in the brain weakens the lower face on the other side; the forehead still moves",
+     "source": "NV23"
+    }
+   ]
+  },
+  "greater-occipital-nerve": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "No muscle: it is a nerve for feeling only",
+     "source": "NV24"
+    },
+    {
+     "label": "Feels",
+     "value": "Skin of the back of the head, up to the crown",
+     "source": "NV24"
+    },
+    {
+     "label": "If hurt",
+     "value": "Stabs of pain in the back of the head that last seconds to minutes (occipital neuralgia)",
+     "source": "NV25"
+    }
+   ]
+  },
+  "intercostal-nerves": {
+   "facts": [
+    {
+     "label": "If hurt",
+     "value": "Lower ones: that part of the abdominal wall weakens and bulges, and coughing is weaker",
+     "source": "NV26"
+    }
+   ]
+  },
+  "lateral-femoral-cutaneous-nerve": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "No muscle: it is a nerve for feeling only",
+     "source": "NV27"
+    },
+    {
+     "label": "If hurt",
+     "value": "The outer thigh burns, tingles or goes numb; no muscle weakens (meralgia paresthetica)",
+     "source": "NV27"
+    }
+   ]
+  },
+  "lumbar-plexus": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "With its large branches: bends the hip, straightens the knee, draws the thigh inward",
+     "source": "NV28"
+    },
+    {
+     "label": "Feels",
+     "value": "With its large branches: front and inner thigh, and the inner side of the lower leg",
+     "source": "NV28"
+    },
+    {
+     "label": "If hurt",
+     "value": "Weak hip bending or knee straightening, a weaker knee jerk, a numb front or inner thigh",
+     "source": "NV28"
+    }
+   ]
+  },
+  "lumbar-spinal-nerves": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "An anterior (ventral) and a posterior (dorsal) root, which join between two vertebrae",
+     "source": "NV29"
+    },
+    {
+     "label": "If hurt",
+     "value": "L4: the knee straightens weakly. L5: the foot and the great toe lift weakly",
+     "source": "NV30"
+    }
+   ]
+  },
+  "musculocutaneous-nerve": {
+   "facts": [
+    {
+     "label": "If hurt",
+     "value": "The elbow bends weakly and the outer side of the forearm goes numb",
+     "source": "NV31"
+    }
+   ]
+  },
+  "obturator-nerve": {
+   "facts": [
+    {
+     "label": "If hurt",
+     "value": "The thigh pulls inward weakly, and the inner thigh feels less",
+     "source": "NV32"
+    }
+   ]
+  },
+  "phrenic-nerve": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "The diaphragm: it brings all the signals that make it contract",
+     "source": "NV33"
+    },
+    {
+     "label": "If hurt",
+     "value": "One side: that half of the diaphragm stops; often short of breath only on effort",
+     "source": "NV34"
+    }
+   ]
+  },
+  "pudendal-nerve": {
+   "facts": [
+    {
+     "label": "Feels",
+     "value": "Penis or clitoris, the back of the scrotum or labia majora, and skin next to the anus",
+     "source": "NV35"
+    },
+    {
+     "label": "If hurt",
+     "value": "Numbness in its area, leaking of stool and urine, and trouble with sexual function",
+     "source": "NV35"
+    }
+   ]
+  },
+  "radial-nerve": {
+   "facts": [
+    {
+     "label": "If hurt",
+     "value": "Wrist drop: the hand cannot be lifted at the wrist",
+     "source": "NV36"
+    }
+   ]
+  },
+  "sacral-plexus": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Gluteal muscles; by the sciatic nerve, the back of the thigh and the lower leg",
+     "source": "NV37"
+    },
+    {
+     "label": "Feels",
+     "value": "With its branches: back of the thigh, perineum and nearly all skin below the knee",
+     "source": "NV173"
+    },
+    {
+     "label": "If hurt",
+     "value": "Numb back of the thigh, top of the foot or perineum, and a weaker ankle jerk",
+     "source": "NV28"
+    },
+    {
+     "label": "Upper nerve hurt",
+     "value": "Superior gluteal: the pelvis drops on the other side at each step (Trendelenburg gait)",
+     "source": "NV38"
+    },
+    {
+     "label": "Lower nerve hurt",
+     "value": "Inferior gluteal: hard to rise from a seat and to climb stairs",
+     "source": "NV39"
+    }
+   ]
+  },
+  "sacral-spinal-nerves": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Roots from the lower end of the cord, which run down in the cauda equina",
+     "source": "NV40"
+    },
+    {
+     "label": "Moves",
+     "value": "S1: the gastrocnemius, which points the foot down",
+     "source": "NV30"
+    },
+    {
+     "label": "If hurt",
+     "value": "S1: the foot points down weakly and the ankle jerk fades",
+     "source": "NV30"
+    }
+   ]
+  },
+  "sural-nerve": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "No muscle: it is a nerve for feeling only",
+     "source": "NV41"
+    },
+    {
+     "label": "If hurt",
+     "value": "Only feeling is lost; in one study 91% had it back by 18 months after the nerve was cut",
+     "source": "NV41"
+    }
+   ]
+  },
+  "sympathetic-trunk": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "No skeletal muscle; it works sweat glands, skin vessels and the tiny muscles of hairs",
+     "source": "NV42"
+    },
+    {
+     "label": "Feels",
+     "value": "Nothing by itself: its own nerve cells only send signals outward",
+     "source": "NV43"
+    },
+    {
+     "label": "If hurt",
+     "value": "In the neck: eyelid droops, pupil narrows, that half of the face stops sweating (Horner)",
+     "source": "NV44"
+    }
+   ]
+  },
+  "thoracic-spinal-nerves": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "An anterior (ventral) and a posterior (dorsal) root, which join between two vertebrae",
+     "source": "NV29"
+    },
+    {
+     "label": "Moves",
+     "value": "Muscles of the chest wall, the abdominal wall and the deep back",
+     "source": "NV29"
+    },
+    {
+     "label": "If hurt",
+     "value": "Pain, tingling or numbness in one band around the chest or the abdomen",
+     "source": "NV45"
+    }
+   ]
+  },
+  "trigeminal-nerve": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Front and side of the pons: a large root for feeling and a small one to move",
+     "source": "NV13"
+    },
+    {
+     "label": "Moves",
+     "value": "Muscles of mastication",
+     "source": "NV13"
+    },
+    {
+     "label": "Feels",
+     "value": "Most of the face",
+     "source": "NV13"
+    },
+    {
+     "label": "If hurt",
+     "value": "Numb skin in its area, at times pain; less often, weak chewing",
+     "source": "NV46"
+    }
+   ]
+  },
+  "abducens-nerve": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lateral rectus, the muscle that turns the eye outward",
+     "source": "NV47"
+    },
+    {
+     "label": "Feels",
+     "value": "Nothing: it is a nerve for moving only",
+     "source": "NV47"
+    },
+    {
+     "label": "If hurt",
+     "value": "The eye cannot turn outward, which gives double vision",
+     "source": "NV47"
+    }
+   ]
+  },
+  "glossopharyngeal-nerve": {
+   "facts": [
+    {
+     "label": "Feels",
+     "value": "Back third of the tongue, the upper pharynx and inner side of the tympanic membrane",
+     "source": "NV48"
+    },
+    {
+     "label": "If hurt",
+     "value": "Trouble swallowing; less feeling in the pharynx, palate and back third of the tongue",
+     "source": "NV48"
+    }
+   ]
+  },
+  "hypoglossal-nerve": {
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "All muscles of the tongue but the palatoglossus",
+     "source": "NV49"
+    },
+    {
+     "label": "Feels",
+     "value": "Very little: it is mainly a nerve for moving",
+     "source": "NV49"
+    },
+    {
+     "label": "If hurt",
+     "value": "A stuck-out tongue points to the hurt side; in time its muscles waste",
+     "source": "NV49"
+    }
+   ]
+  },
+  "olfactory-nerve": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Smell cells in the lining at the top of the nasal cavity",
+     "source": "NV50"
+    },
+    {
+     "label": "Moves",
+     "value": "No muscle: all its fibers carry signals to the brain",
+     "source": "NV50"
+    },
+    {
+     "label": "Feels",
+     "value": "Smell",
+     "source": "NV50"
+    },
+    {
+     "label": "If hurt",
+     "value": "Smell fades or is lost (anosmia), and food is enjoyed less; a head injury can do it",
+     "source": "NV51"
+    }
+   ]
+  },
+  "vestibulocochlear-nerve": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Cochlea and balance organs of the inner ear; meets the brainstem below the pons",
+     "source": "NV52"
+    },
+    {
+     "label": "Moves",
+     "value": "No muscle: it is a nerve of the senses only",
+     "source": "NV53"
+    },
+    {
+     "label": "Feels",
+     "value": "Sound, and how the head turns and moves",
+     "source": "NV52"
+    },
+    {
+     "label": "If hurt",
+     "value": "Hearing loss, ringing in the ear (tinnitus) and a feeling of spinning (vertigo)",
+     "source": "NV52"
+    }
+   ]
+  },
+  "nerves-of-the-pelvis": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Sacral and pelvic splanchnic nerves, and the plexus just above the pelvis",
+     "source": "NV54"
+    }
+   ]
+  },
+  "aorta": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The left ventricle of the heart",
+     "source": "NV55"
+    },
+    {
+     "label": "Branches",
+     "value": "Abdomen: celiac, 2 mesenteric, adrenal, renal, testicular or ovarian, lumbar, common iliac",
+     "source": "NV56"
+    },
+    {
+     "label": "In the chest",
+     "value": "Branches to the pericardium, airways, esophagus, ribs and diaphragm",
+     "source": "NV57"
+    },
+    {
+     "label": "Supplies",
+     "value": "The whole body, by way of its branches",
+     "source": "NV58"
+    }
+   ]
+  },
+  "femoral-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Deep femoral, descending genicular, and small ones to the groin and lower abdominal wall",
+     "source": "NV59"
+    },
+    {
+     "label": "Deep femoral",
+     "value": "Large branch, 2 to 5 cm below the inguinal ligament; ends in the hamstrings",
+     "source": "NV60"
+    },
+    {
+     "label": "Supplies",
+     "value": "The thigh and hip, mostly by its deep branch, and part of the knee",
+     "source": "NV61"
+    }
+   ]
+  },
+  "brachial-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Deep brachial, superior and inferior ulnar collateral arteries",
+     "source": "NV62"
+    },
+    {
+     "label": "Supplies",
+     "value": "Biceps, triceps and coracobrachialis; by its end branches, the forearm and hand",
+     "source": "NV62"
+    }
+   ]
+  },
+  "carotid-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Two: the external and the internal carotid artery",
+     "source": "NV63"
+    },
+    {
+     "label": "Supplies",
+     "value": "Neck and face by the external carotid, the inside of the skull by the internal",
+     "source": "NV63"
+    }
+   ]
+  },
+  "external-carotid-artery": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Fork of the common carotid, usually level with the 4th or 5th cervical vertebra",
+     "source": "NV63"
+    },
+    {
+     "label": "Branches",
+     "value": "Superior thyroid, lingual, facial, occipital, posterior auricular, ascending pharyngeal",
+     "source": "NV64"
+    },
+    {
+     "label": "Supplies",
+     "value": "The face, the outside of the head and most of the neck",
+     "source": "NV171"
+    }
+   ]
+  },
+  "facial-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Neck: ascending palatine, tonsillar, submental. Face: labial, lateral nasal, angular",
+     "source": "NV66"
+    },
+    {
+     "label": "Supplies",
+     "value": "Muscles of the face, soft palate, palatine tonsil and submandibular gland",
+     "source": "NV66"
+    }
+   ]
+  },
+  "brain-arteries": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Anterior, middle and posterior cerebral arteries, and those of the cerebellum",
+     "source": "NV67"
+    },
+    {
+     "label": "Supplies",
+     "value": "The brain; the eye too, through a branch of the internal carotid",
+     "source": "NV67"
+    }
+   ]
+  },
+  "vertebral-arteries": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Neck: to spinal cord and muscles. Skull: spinal arteries, posterior inferior cerebellar",
+     "source": "NV68"
+    }
+   ]
+  },
+  "small-aorta-branches": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The aorta, in the chest and in the abdomen",
+     "source": "NV69"
+    },
+    {
+     "label": "Branches",
+     "value": "In the abdomen: inferior phrenic, lumbar and median sacral arteries",
+     "source": "NV70"
+    },
+    {
+     "label": "Supplies",
+     "value": "Bronchial tubes, esophagus, diaphragm, and muscles and skin of the back",
+     "source": "NV69"
+    }
+   ]
+  },
+  "rib-arteries": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "One to the back and spinal cord, one along the next rib, and some to muscle and skin",
+     "source": "NV71"
+    },
+    {
+     "label": "Supplies",
+     "value": "Muscles between the ribs, skin of the chest, back muscles, vertebrae and spinal cord",
+     "source": "NV71"
+    }
+   ]
+  },
+  "chest-wall-arteries": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Internal thoracic: subclavian artery. Inferior epigastric: external iliac artery",
+     "source": "NV72"
+    },
+    {
+     "label": "Branches",
+     "value": "Internal thoracic: to ribs and breast, then superior epigastric and musculophrenic",
+     "source": "NV73"
+    },
+    {
+     "label": "Supplies",
+     "value": "Breast, sternum, front of the chest and front of the abdominal wall",
+     "source": "NV74"
+    }
+   ]
+  },
+  "shoulder-arteries": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Axillary: superior and lateral thoracic, thoracoacromial, subscapular, two circumflex",
+     "source": "NV75"
+    },
+    {
+     "label": "Supplies",
+     "value": "Pectoral muscles, latissimus dorsi, deltoid, shoulder joint and head of the humerus",
+     "source": "NV76"
+    }
+   ]
+  },
+  "foot-arteries": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Top: the anterior tibial artery. Sole: the posterior tibial artery",
+     "source": "NV77"
+    },
+    {
+     "label": "Branches",
+     "value": "Dorsalis pedis: lateral and medial tarsal, arcuate, first dorsal metatarsal",
+     "source": "NV78"
+    },
+    {
+     "label": "Supplies",
+     "value": "Top of the foot, sole, heel and toes",
+     "source": "NV79"
+    }
+   ]
+  },
+  "anterior-tibial-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Two recurrent ones to the knee, muscular ones, and a malleolar one to each side",
+     "source": "NV80"
+    },
+    {
+     "label": "Supplies",
+     "value": "Front of the lower leg and, as the dorsalis pedis, the top of the foot",
+     "source": "NV79"
+    }
+   ]
+  },
+  "popliteal-artery": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The femoral artery, at the gap in the adductor magnus (adductor hiatus)",
+     "source": "NV61"
+    },
+    {
+     "label": "Branches",
+     "value": "Five genicular arteries to the knee, and the sural arteries to the calf",
+     "source": "NV81"
+    },
+    {
+     "label": "Supplies",
+     "value": "Knee, soleus, gastrocnemius, plantaris and the lower ends of the hamstrings",
+     "source": "NV81"
+    }
+   ]
+  },
+  "posterior-tibial-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Fibular artery, one into the tibia, and small ones to the inner ankle and heel",
+     "source": "NV82"
+    },
+    {
+     "label": "Supplies",
+     "value": "Back of the lower leg and, by the plantar arteries, the sole of the foot",
+     "source": "NV77"
+    }
+   ]
+  },
+  "fibular-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "One into the fibula, one through to the front of the lower leg; ends at the outer heel",
+     "source": "NV82"
+    },
+    {
+     "label": "Supplies",
+     "value": "Soleus, tibialis posterior, flexor hallucis longus, the fibular muscles and the fibula",
+     "source": "NV82"
+    }
+   ]
+  },
+  "neck-arteries": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The subclavian artery",
+     "source": "NV83"
+    },
+    {
+     "label": "Branches",
+     "value": "Inferior thyroid, suprascapular, transverse cervical; deep cervical, highest intercostal",
+     "source": "NV84"
+    },
+    {
+     "label": "Supplies",
+     "value": "Organs and muscles of the neck, and the brachial plexus",
+     "source": "NV85"
+    }
+   ]
+  },
+  "ulnar-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Two recurrent ones to the elbow, the common interosseous, and ones to wrist and palm",
+     "source": "NV86"
+    },
+    {
+     "label": "Supplies",
+     "value": "Muscles at the front of the forearm, and most of the fingers",
+     "source": "NV87"
+    }
+   ]
+  },
+  "axillary-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Superior and lateral thoracic, thoracoacromial, subscapular, two humeral circumflex",
+     "source": "NV75"
+    },
+    {
+     "label": "Supplies",
+     "value": "The arm: it is the main artery of the upper limb",
+     "source": "NV76"
+    }
+   ]
+  },
+  "hand-arteries": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The radial and the ulnar artery",
+     "source": "NV88"
+    },
+    {
+     "label": "Branches",
+     "value": "One to the thumb, one to the index finger, three shared ones that fork to the fingers",
+     "source": "NV89"
+    },
+    {
+     "label": "Supplies",
+     "value": "Palm, fingers and thumb, and the back of the hand",
+     "source": "NV88"
+    }
+   ]
+  },
+  "radial-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "A recurrent one to the elbow, small ones at the wrist, one each to thumb and index finger",
+     "source": "NV90"
+    },
+    {
+     "label": "Pulse",
+     "value": "Felt at the front of the wrist, on the thumb side, beside the flexor carpi radialis tendon",
+     "source": "NV91"
+    }
+   ]
+  },
+  "coronary-arteries": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Right: marginal, posterior descending. Left: anterior descending, circumflex",
+     "source": "NV92"
+    },
+    {
+     "label": "Supplies",
+     "value": "The heart: they are its main blood supply",
+     "source": "NV93"
+    }
+   ]
+  },
+  "lung-arteries": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Lobar arteries, then smaller and smaller ones, down to capillaries around the air sacs",
+     "source": "NV94"
+    },
+    {
+     "label": "Supplies",
+     "value": "The lungs, with blood that comes to take up oxygen",
+     "source": "NV94"
+    }
+   ]
+  },
+  "pulmonary-trunk": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "The right and the left pulmonary artery",
+     "source": "NV94"
+    },
+    {
+     "label": "Supplies",
+     "value": "Both lungs, with blood that comes to take up oxygen",
+     "source": "NV94"
+    }
+   ]
+  },
+  "celiac-arteries": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "Front of the aorta, just below its opening in the diaphragm",
+     "source": "NV56"
+    },
+    {
+     "label": "Branches",
+     "value": "Left gastric, common hepatic and splenic arteries",
+     "source": "NV70"
+    },
+    {
+     "label": "Supplies",
+     "value": "Stomach, liver, gallbladder, spleen, pancreas, lowest esophagus, start of the duodenum",
+     "source": "NV70"
+    }
+   ]
+  },
+  "inferior-mesenteric-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Left colic, sigmoid and superior rectal arteries",
+     "source": "NV95"
+    }
+   ]
+  },
+  "superior-mesenteric-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Inferior pancreaticoduodenal, intestinal, ileocolic, right colic and middle colic",
+     "source": "NV96"
+    }
+   ]
+  },
+  "brachiocephalic-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Right common carotid and right subclavian arteries",
+     "source": "NV97"
+    },
+    {
+     "label": "Supplies",
+     "value": "The right arm, and the right side of the head and neck",
+     "source": "NV97"
+    }
+   ]
+  },
+  "renal-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Segmental ones in the kidney; small ones to its capsule, the adrenal gland and the ureter",
+     "source": "NV98"
+    }
+   ]
+  },
+  "iliac-arteries": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The aorta, which forks, most often at the fourth lumbar vertebra",
+     "source": "NV99"
+    },
+    {
+     "label": "Branches",
+     "value": "The common one forks into external and internal; the internal, into front and back trunks",
+     "source": "NV99"
+    },
+    {
+     "label": "Supplies",
+     "value": "The lower limb by the external; pelvis, genitals and inner thigh by the internal",
+     "source": "NV100"
+    }
+   ]
+  },
+  "subclavian-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Vertebral, internal thoracic, thyrocervical and costocervical",
+     "source": "NV83"
+    },
+    {
+     "label": "Supplies",
+     "value": "The arm, with branches to the head, neck and chest",
+     "source": "NV85"
+    }
+   ]
+  },
+  "testicular-arteries": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Ones to the testis and the epididymis; twigs to the ureter and the cremaster muscle",
+     "source": "NV101"
+    }
+   ]
+  },
+  "maxillary-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Middle meningeal, inferior alveolar, deep temporal, masseteric, infraorbital and others",
+     "source": "NV102"
+    },
+    {
+     "label": "Supplies",
+     "value": "Muscles of mastication, tympanic membrane, nasal cavity, palate and teeth",
+     "source": "NV65"
+    }
+   ]
+  },
+  "superficial-temporal-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Transverse facial, middle temporal, anterior auricular, frontal and parietal",
+     "source": "NV103"
+    },
+    {
+     "label": "Supplies",
+     "value": "Parotid gland, masseter, temporalis, front of the ear and the scalp",
+     "source": "NV103"
+    }
+   ]
+  },
+  "gluteal-arteries": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Superior one: a superficial and a deep branch, once it is out of the pelvis",
+     "source": "NV104"
+    },
+    {
+     "label": "Supplies",
+     "value": "Superior: all gluteal muscles, tensor fasciae latae. Inferior: maximus, muscles beneath it",
+     "source": "NV105"
+    }
+   ]
+  },
+  "internal-pudendal-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "Inferior rectal, perineal, and ones to the urethra and the penis",
+     "source": "NV106"
+    },
+    {
+     "label": "Supplies",
+     "value": "The perineum: it is the main artery there",
+     "source": "NV107"
+    }
+   ]
+  },
+  "obturator-artery": {
+   "facts": [
+    {
+     "label": "Branches",
+     "value": "In the pelvis: iliac, vesical, pubic. In the thigh: a front and a back branch",
+     "source": "NV108"
+    }
+   ]
+  },
+  "pelvic-arteries": {
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The internal iliac artery",
+     "source": "NV107"
+    },
+    {
+     "label": "Branches",
+     "value": "Front: umbilical, inferior vesical, middle rectal. Back: iliolumbar, lateral sacral",
+     "source": "NV107"
+    },
+    {
+     "label": "Supplies",
+     "value": "Bladder, prostate, rectum and the walls of the pelvis",
+     "source": "NV107"
+    }
+   ]
+  },
+  "inferior-vena-cava": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The parts of the body below the diaphragm",
+     "source": "NV109"
+    }
+   ]
+  },
+  "jugular-vein": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The brain, the surface of the face, and the neck",
+     "source": "NV110"
+    },
+    {
+     "label": "Ends in",
+     "value": "The brachiocephalic vein, with the subclavian vein, behind the sternoclavicular joint",
+     "source": "NV111"
+    }
+   ]
+  },
+  "venous-sinuses": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The brain, and the bone of the skull",
+     "source": "NV112"
+    },
+    {
+     "label": "Ends in",
+     "value": "The internal jugular vein, which carries on from them at the jugular foramen",
+     "source": "NV112"
+    }
+   ]
+  },
+  "azygos-veins": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "Back of the chest wall, spine, esophagus and airways",
+     "source": "NV113"
+    },
+    {
+     "label": "Ends in",
+     "value": "The superior vena cava, after arching over the root of the right lung",
+     "source": "NV114"
+    }
+   ]
+  },
+  "chest-wall-veins": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The gaps between the ribs, the front of the chest and the front of the abdominal wall",
+     "source": "NV170"
+    },
+    {
+     "label": "Ends in",
+     "value": "Ribs: azygos. Upper front: brachiocephalic. Lower front: external iliac, great saphenous",
+     "source": "NV170"
+    }
+   ]
+  },
+  "foot-veins": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The toes, the top of the foot and the sole",
+     "source": "NV116"
+    },
+    {
+     "label": "Ends in",
+     "value": "Great and small saphenous veins, and the anterior and posterior tibial veins",
+     "source": "NV116"
+    }
+   ]
+  },
+  "lower-leg-veins": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "Most of the lower leg",
+     "source": "NV117"
+    },
+    {
+     "label": "Ends in",
+     "value": "The popliteal vein, behind the knee",
+     "source": "NV117"
+    }
+   ]
+  },
+  "femoral-vein": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The thigh, and the lower leg through the popliteal and great saphenous veins",
+     "source": "NV118"
+    },
+    {
+     "label": "Ends in",
+     "value": "The external iliac vein, which carries on from it at the inguinal ligament",
+     "source": "NV118"
+    }
+   ]
+  },
+  "popliteal-vein": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "Most of the lower leg",
+     "source": "NV117"
+    },
+    {
+     "label": "Ends in",
+     "value": "The femoral vein",
+     "source": "NV117"
+    }
+   ]
+  },
+  "small-saphenous-vein": {
+   "facts": [
+    {
+     "label": "Ends in",
+     "value": "The popliteal vein, behind the knee",
+     "source": "NV117"
+    }
+   ]
+  },
+  "shoulder-veins": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "Shoulder, scapula and side of the chest",
+     "source": "NV119"
+    }
+   ]
+  },
+  "subclavian-vein": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The arm: it is the main vein of the upper limb",
+     "source": "NV111"
+    },
+    {
+     "label": "Ends in",
+     "value": "The brachiocephalic vein, which starts where it meets the internal jugular vein",
+     "source": "NV111"
+    }
+   ]
+  },
+  "basilic-vein": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The little finger side of the arm, near the skin",
+     "source": "NV120"
+    },
+    {
+     "label": "Ends in",
+     "value": "The axillary vein, which carries on from it",
+     "source": "NV119"
+    }
+   ]
+  },
+  "cephalic-vein": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The thumb side of the arm, near the skin",
+     "source": "NV120"
+    }
+   ]
+  },
+  "hand-veins": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The fingers, the thumb, the palm and the back of the hand",
+     "source": "NV121"
+    },
+    {
+     "label": "Ends in",
+     "value": "The cephalic and basilic veins, from the back of the hand",
+     "source": "NV120"
+    }
+   ]
+  },
+  "deep-arm-veins": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The deeper parts of the arm",
+     "source": "NV120"
+    }
+   ]
+  },
+  "heart-veins": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The muscle of the heart",
+     "source": "NV122"
+    },
+    {
+     "label": "Ends in",
+     "value": "Mostly the right atrium, by way of the coronary sinus",
+     "source": "NV122"
+    }
+   ]
+  },
+  "lung-veins": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The lungs: this blood is rich in oxygen",
+     "source": "NV123"
+    }
+   ]
+  },
+  "portal-vein": {
+   "facts": [
+    {
+     "label": "Ends in",
+     "value": "Two branches, right and left, that feed the tiny blood channels of the liver (sinusoids)",
+     "source": "NV124"
+    }
+   ]
+  },
+  "hepatic-veins": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The liver",
+     "source": "NV125"
+    },
+    {
+     "label": "Ends in",
+     "value": "The inferior vena cava",
+     "source": "NV126"
+    }
+   ]
+  },
+  "iliac-veins": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The lower limb by the external; the pelvis and buttock by the internal",
+     "source": "NV127"
+    },
+    {
+     "label": "Ends in",
+     "value": "The inferior vena cava, which starts where the two common iliac veins join",
+     "source": "NV128"
+    }
+   ]
+  },
+  "renal-vein": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The kidney; the left one also the testis and the adrenal gland of its side",
+     "source": "NV126"
+    },
+    {
+     "label": "Ends in",
+     "value": "The inferior vena cava",
+     "source": "NV126"
+    }
+   ]
+  },
+  "superior-vena-cava": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The upper half of the body",
+     "source": "NV129"
+    }
+   ]
+  },
+  "testicular-veins": {
+   "facts": [
+    {
+     "label": "Ends in",
+     "value": "Right: the inferior vena cava. Left: the left renal vein",
+     "source": "NV126"
+    }
+   ]
+  },
+  "brain-veins": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "The brain",
+     "source": "NV130"
+    },
+    {
+     "label": "Ends in",
+     "value": "The sinuses of the dura mater; the deep ones reach them by the great cerebral vein",
+     "source": "NV130"
+    }
+   ]
+  },
+  "external-jugular-vein": {
+   "facts": [
+    {
+     "label": "Ends in",
+     "value": "Usually the subclavian vein, at about the middle of the clavicle",
+     "source": "NV131"
+    }
+   ]
+  },
+  "face-veins": {
+   "facts": [
+    {
+     "label": "Drains",
+     "value": "Forehead, eyelids, nose, lips, cheek and temple",
+     "source": "NV132"
+    },
+    {
+     "label": "Ends in",
+     "value": "Usually the internal jugular vein; one branch leads to the external jugular vein",
+     "source": "NV133"
+    }
+   ]
+  },
+  "appendix": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes in its own fold, then the ileocolic and superior mesenteric nodes",
+     "source": "NV134"
+    },
+    {
+     "label": "Blood from",
+     "value": "Appendicular artery, a branch of the ileocolic artery",
+     "source": "NV134"
+    }
+   ]
+  },
+  "ears": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Outer ear: nodes in front of and behind it, then the deep nodes of the neck",
+     "source": "NV135"
+    },
+    {
+     "label": "Blood from",
+     "value": "Outer ear: posterior auricular, superficial temporal and occipital arteries",
+     "source": "NV198"
+    }
+   ]
+  },
+  "bile-ducts": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Hepatic nodes beside the duct, and nodes between the pancreas and the duodenum",
+     "source": "NV136"
+    },
+    {
+     "label": "Blood from",
+     "value": "Branches of the celiac trunk",
+     "source": "NV144"
+    }
+   ]
+  },
+  "cerebrum": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes in the neck: a tracer in the fluid around the brain reached them in scans",
+     "source": "NV137"
+    },
+    {
+     "label": "Blood from",
+     "value": "Anterior, middle and posterior cerebral arteries",
+     "source": "NV67"
+    }
+   ]
+  },
+  "cerebellum": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "No lymph vessels inside it, as in all of the brain",
+     "source": "NV138"
+    },
+    {
+     "label": "Blood from",
+     "value": "Superior, anterior inferior and posterior inferior cerebellar arteries",
+     "source": "NV182"
+    }
+   ]
+  },
+  "brain-stem": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "No lymph vessels inside it, as in all of the brain",
+     "source": "NV138"
+    },
+    {
+     "label": "Blood from",
+     "value": "Vertebral and basilar arteries and their branches",
+     "source": "NV183"
+    }
+   ]
+  },
+  "hypothalamus": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "No lymph vessels inside it, as in all of the brain",
+     "source": "NV138"
+    }
+   ]
+  },
+  "spinal-cord": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "No lymph vessels inside it, as in all of the central nervous system",
+     "source": "NV138"
+    },
+    {
+     "label": "Inside",
+     "value": "Gray matter in the shape of a butterfly, with anterior and posterior horns",
+     "source": "NV174"
+    },
+    {
+     "label": "Around it",
+     "value": "White matter: the tracts, long bundles of fibers that run up and down",
+     "source": "NV175"
+    },
+    {
+     "label": "Way down",
+     "value": "Corticospinal tract, the main tract for movement",
+     "source": "NV175"
+    },
+    {
+     "label": "Ways up",
+     "value": "Posterior columns: sense of position. Spinothalamic tract: pain, temperature, crude touch",
+     "source": "NV174"
+    },
+    {
+     "label": "Covers",
+     "value": "Three meninges: dura mater outside, then arachnoid mater, then pia mater on the cord",
+     "source": "NV175"
+    },
+    {
+     "label": "Spaces",
+     "value": "Epidural space outside the dura mater; subarachnoid space beneath the arachnoid mater",
+     "source": "NV176"
+    },
+    {
+     "label": "Blood from",
+     "value": "One anterior and two posterior spinal arteries, which run along its length",
+     "source": "NV175"
+    }
+   ]
+  },
+  "ascending-colon": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes beside it, then those along the superior mesenteric artery",
+     "source": "NV139"
+    },
+    {
+     "label": "Blood from",
+     "value": "Ileocolic and right colic arteries, from the superior mesenteric artery",
+     "source": "NV96"
+    }
+   ]
+  },
+  "transverse-colon": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Superior mesenteric nodes; from its last part, inferior mesenteric nodes",
+     "source": "NV140"
+    },
+    {
+     "label": "Blood from",
+     "value": "Left half: inferior mesenteric artery. The rest: superior mesenteric artery",
+     "source": "NV96"
+    }
+   ]
+  },
+  "descending-colon": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes beside it, then those at the start of the inferior mesenteric artery",
+     "source": "NV139"
+    },
+    {
+     "label": "Blood from",
+     "value": "Left colic and sigmoid arteries, from the inferior mesenteric artery",
+     "source": "NV95"
+    }
+   ]
+  },
+  "colon-bands": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "As for the rest of the colon: nodes along the arteries that feed it",
+     "source": "NV140"
+    }
+   ]
+  },
+  "sperm-ducts": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "External iliac nodes, in the pelvis",
+     "source": "NV141"
+    },
+    {
+     "label": "Blood from",
+     "value": "Artery of the ductus deferens, from the superior vesical artery",
+     "source": "NV194"
+    }
+   ]
+  },
+  "duodenum": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes beside the pancreas, then the superior mesenteric nodes",
+     "source": "NV142"
+    },
+    {
+     "label": "Blood from",
+     "value": "Start: gastroduodenal artery. End: branches of the superior mesenteric artery",
+     "source": "NV142"
+    }
+   ]
+  },
+  "esophagus": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Top: deep neck nodes. Middle: chest nodes. Lower end: gastric and celiac nodes",
+     "source": "NV143"
+    },
+    {
+     "label": "Blood from",
+     "value": "Neck: inferior thyroid artery. Chest: aorta. Abdomen: left gastric artery",
+     "source": "NV143"
+    }
+   ]
+  },
+  "gallbladder": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "The cystic node, then the hepatic and celiac nodes",
+     "source": "NV144"
+    },
+    {
+     "label": "Blood from",
+     "value": "Cystic artery, most often from the right hepatic artery",
+     "source": "NV189"
+    }
+   ]
+  },
+  "gums": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Submandibular nodes, under the mandible",
+     "source": "NV145"
+    },
+    {
+     "label": "Blood from",
+     "value": "Small branches of the carotid arteries",
+     "source": "NV196"
+    }
+   ]
+  },
+  "heart": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Tracheobronchial nodes, where the trachea divides",
+     "source": "NV146"
+    },
+    {
+     "label": "Blood from",
+     "value": "Right and left coronary arteries, from the aorta",
+     "source": "NV180"
+    }
+   ]
+  },
+  "jejunum": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes in the mesentery, then along the superior mesenteric artery, then celiac nodes",
+     "source": "NV147"
+    },
+    {
+     "label": "Blood from",
+     "value": "Superior mesenteric artery",
+     "source": "NV187"
+    }
+   ]
+  },
+  "ileum": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes in the mesentery, then along the superior mesenteric artery, then celiac nodes",
+     "source": "NV147"
+    },
+    {
+     "label": "Blood from",
+     "value": "Superior mesenteric artery",
+     "source": "NV187"
+    }
+   ]
+  },
+  "left-upper-lobe": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes inside the lung, then along the bronchi, then beside the trachea",
+     "source": "NV148"
+    },
+    {
+     "label": "Blood from",
+     "value": "For its own tissue, the bronchial arteries; the pulmonary arteries bring blood for oxygen",
+     "source": "NV148"
+    }
+   ]
+  },
+  "left-lower-lobe": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes inside the lung, then along the bronchi, then beside the trachea",
+     "source": "NV148"
+    },
+    {
+     "label": "Blood from",
+     "value": "For its own tissue, the bronchial arteries; the pulmonary arteries bring blood for oxygen",
+     "source": "NV148"
+    }
+   ]
+  },
+  "right-upper-lobe": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes inside the lung, then along the bronchi, then beside the trachea",
+     "source": "NV148"
+    },
+    {
+     "label": "Blood from",
+     "value": "For its own tissue, the bronchial arteries; the pulmonary arteries bring blood for oxygen",
+     "source": "NV148"
+    }
+   ]
+  },
+  "right-middle-lobe": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes inside the lung, then along the bronchi, then beside the trachea",
+     "source": "NV148"
+    },
+    {
+     "label": "Blood from",
+     "value": "For its own tissue, the bronchial arteries; the pulmonary arteries bring blood for oxygen",
+     "source": "NV148"
+    }
+   ]
+  },
+  "right-lower-lobe": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes inside the lung, then along the bronchi, then beside the trachea",
+     "source": "NV148"
+    },
+    {
+     "label": "Blood from",
+     "value": "For its own tissue, the bronchial arteries; the pulmonary arteries bring blood for oxygen",
+     "source": "NV148"
+    }
+   ]
+  },
+  "bronchial-tree": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Tracheobronchial nodes, along the bronchi and the trachea",
+     "source": "NV149"
+    },
+    {
+     "label": "Blood from",
+     "value": "Bronchial arteries, most often from the aorta",
+     "source": "NV186"
+    }
+   ]
+  },
+  "larynx": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Deep nodes of the neck; from below the vocal cords, first nodes beside the trachea",
+     "source": "NV150"
+    },
+    {
+     "label": "Blood from",
+     "value": "Superior and inferior laryngeal arteries, from the arteries of the thyroid",
+     "source": "NV150"
+    }
+   ]
+  },
+  "liver": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Hepatic and celiac nodes, and chest nodes by the vena cava and behind the heart",
+     "source": "NV138"
+    }
+   ]
+  },
+  "pancreas": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Mostly nodes along the splenic artery; some by the duodenum or in front of the aorta",
+     "source": "NV136"
+    },
+    {
+     "label": "Blood from",
+     "value": "Branches of the splenic, common hepatic and superior mesenteric arteries",
+     "source": "NV188"
+    }
+   ]
+  },
+  "parathyroid-glands": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Deep nodes of the neck and nodes beside the trachea",
+     "source": "NV151"
+    }
+   ]
+  },
+  "penis": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Skin: superficial inguinal nodes. Glans: deep inguinal nodes. Rest: internal iliac nodes",
+     "source": "NV152"
+    },
+    {
+     "label": "Blood from",
+     "value": "Branches of the internal pudendal arteries",
+     "source": "NV152"
+    }
+   ]
+  },
+  "urethra": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "End part: deep inguinal nodes. The rest: internal iliac nodes",
+     "source": "NV152"
+    },
+    {
+     "label": "Sphincters",
+     "value": "The internal one, at the bladder neck, works on its own; the external one obeys your will",
+     "source": "NV177"
+    },
+    {
+     "label": "Blood from",
+     "value": "Below the prostate: bulbourethral artery",
+     "source": "NV177"
+    }
+   ]
+  },
+  "pharynx": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Deep nodes of the neck, either directly or by nodes behind it or beside the trachea",
+     "source": "NV153"
+    },
+    {
+     "label": "Blood from",
+     "value": "Ascending pharyngeal, facial, maxillary and lingual arteries",
+     "source": "NV153"
+    }
+   ]
+  },
+  "prostate": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Internal iliac and sacral nodes",
+     "source": "NV154"
+    },
+    {
+     "label": "Blood from",
+     "value": "Mainly the inferior vesical artery",
+     "source": "NV154"
+    }
+   ]
+  },
+  "rectum": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Inferior mesenteric nodes; from the middle and lower part also internal iliac nodes",
+     "source": "NV155"
+    },
+    {
+     "label": "Sphincters",
+     "value": "Internal anal sphincter: works on its own. External anal sphincter: under your control",
+     "source": "NV178"
+    },
+    {
+     "label": "Blood from",
+     "value": "Superior, middle and inferior rectal arteries",
+     "source": "NV155"
+    }
+   ]
+  },
+  "seminal-vesicles": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Internal and external iliac nodes",
+     "source": "NV156"
+    },
+    {
+     "label": "Blood from",
+     "value": "Vesical and middle rectal arteries",
+     "source": "NV156"
+    }
+   ]
+  },
+  "skin": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "On the trunk: axillary nodes from above the umbilicus, inguinal nodes from below it",
+     "source": "NV138"
+    }
+   ]
+  },
+  "stomach": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes along its two curves, and in the end the celiac nodes",
+     "source": "NV157"
+    },
+    {
+     "label": "Blood from",
+     "value": "Gastric, gastroomental and short gastric arteries, all from branches of the celiac trunk",
+     "source": "NV157"
+    }
+   ]
+  },
+  "testes": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes beside and in front of the aorta, in the abdomen",
+     "source": "NV141"
+    },
+    {
+     "label": "Blood from",
+     "value": "Testicular arteries, from the aorta",
+     "source": "NV193"
+    }
+   ]
+  },
+  "thyroid-gland": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes in front of the larynx and trachea, beside the trachea, and low in the neck",
+     "source": "NV159"
+    },
+    {
+     "label": "Blood from",
+     "value": "Superior and inferior thyroid arteries",
+     "source": "NV159"
+    }
+   ]
+  },
+  "tongue": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Tip and sides: nodes under the chin and mandible. Back: deep nodes of the neck",
+     "source": "NV160"
+    },
+    {
+     "label": "Blood from",
+     "value": "Lingual artery, a branch of the external carotid artery",
+     "source": "NV160"
+    }
+   ]
+  },
+  "trachea": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes in front of and beside it, then deep neck nodes; lower down, chest nodes",
+     "source": "NV161"
+    },
+    {
+     "label": "Blood from",
+     "value": "Inferior thyroid and bronchial arteries",
+     "source": "NV161"
+    }
+   ]
+  },
+  "bladder": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Mostly the external iliac nodes",
+     "source": "NV162"
+    },
+    {
+     "label": "Blood from",
+     "value": "Superior and inferior vesical arteries, from the internal iliac artery",
+     "source": "NV162"
+    }
+   ]
+  },
+  "adrenal-gland": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes beside the aorta",
+     "source": "NV138"
+    },
+    {
+     "label": "Blood from",
+     "value": "Three adrenal arteries: from the inferior phrenic artery, the aorta and the renal artery",
+     "source": "NV192"
+    }
+   ]
+  },
+  "kidney": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Left: nodes beside the aorta. Right: nodes beside the inferior vena cava",
+     "source": "NV163"
+    },
+    {
+     "label": "Loop of Henle",
+     "value": "The hairpin bend of each nephron, which dips into the medulla and returns to the cortex",
+     "source": "NV179"
+    },
+    {
+     "label": "Blood from",
+     "value": "Renal artery, a branch of the aorta",
+     "source": "NV98"
+    }
+   ]
+  },
+  "ureter": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Upper part: nodes beside the aorta or vena cava. Lower part: iliac nodes",
+     "source": "NV172"
+    },
+    {
+     "label": "Blood from",
+     "value": "In turn the renal, testicular, internal iliac and inferior vesical arteries",
+     "source": "NV190"
+    }
+   ]
+  },
+  "eye": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "The eyeball itself has no lymph vessels",
+     "source": "NV138"
+    },
+    {
+     "label": "Blood from",
+     "value": "Ophthalmic artery, a branch of the internal carotid artery",
+     "source": "NV197"
+    }
+   ]
+  },
+  "tear-gland": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes in front of the ear",
+     "source": "NV165"
+    }
+   ]
+  },
+  "sublingual-gland": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Submandibular nodes, under the mandible",
+     "source": "NV166"
+    },
+    {
+     "label": "Blood from",
+     "value": "Branches of the lingual and facial arteries",
+     "source": "NV166"
+    }
+   ]
+  },
+  "submandibular-gland": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Submandibular nodes, under the mandible",
+     "source": "NV167"
+    },
+    {
+     "label": "Blood from",
+     "value": "Branches of the facial and lingual arteries",
+     "source": "NV167"
+    }
+   ]
+  },
+  "parotid-gland": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes in and around the gland, then superficial and deep nodes of the neck",
+     "source": "NV168"
+    },
+    {
+     "label": "Blood from",
+     "value": "External carotid artery and the transverse facial artery",
+     "source": "NV165"
+    }
+   ]
+  },
+  "spleen": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Nodes along the splenic artery, behind the pancreas",
+     "source": "NV136"
+    },
+    {
+     "label": "Blood from",
+     "value": "Splenic artery, a branch of the celiac trunk",
+     "source": "NV70"
+    }
+   ]
+  },
+  "thymus": {
+   "facts": [
+    {
+     "label": "Lymph goes to",
+     "value": "Chest nodes: at the front, around the bronchi, and beside the sternum",
+     "source": "NV169"
+    },
+    {
+     "label": "Blood from",
+     "value": "Most often the inferior thyroid and internal thoracic arteries",
+     "source": "NV191"
+    }
+   ]
+  },
+  "pituitary-gland": {
+   "facts": [
+    {
+     "label": "Blood from",
+     "value": "Front lobe: superior hypophyseal artery, from the internal carotid artery or its branch",
+     "source": "NV184"
+    }
+   ]
+  },
+  "pineal-gland": {
+   "facts": [
+    {
+     "label": "Blood from",
+     "value": "Choroidal branches of the posterior cerebral artery",
+     "source": "NV185"
+    }
+   ]
+  },
+  "palatine-tonsil": {
+   "facts": [
+    {
+     "label": "Blood from",
+     "value": "Branches of the external carotid artery, among them a branch of the facial artery",
+     "source": "NV195"
+    }
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "NV1",
+   "title": "StatPearls: Foot Drop",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554393/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Subhadra L. Nori, Michael F. Stretanski; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV2",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Brachial Plexus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK500016/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Marlon L. Bayot, Ali Nassereddin, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV3",
+   "title": "StatPearls: Erb Palsy",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513260/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Supriya Bisht, Sharon F. Daley, Neal B. Madhani; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV4",
+   "title": "StatPearls: Anatomy, Thorax, Long Thoracic Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535396/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kirsten Lung, Forshing Lui; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV5",
+   "title": "StatPearls: Median Nerve Injury",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK553109/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Michael F. Stretanski, Alexander M. Dydyk, Marco Cascella; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV6",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Thigh Femoral Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556065/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nader A. Refai, Asa C. Black, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV7",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Tibial Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537028/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sohil S. Desai, James La Rose; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV8",
+   "title": "StatPearls: Ulnar Neuropathy",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534226/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jan Michael C. Lleva, Sunil Munakomi, Chichun E. Sun, Ke-Vin Chang; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV9",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 10 (Vagus Nerve)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537171/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Brian J. Kenny, Bruno Bordoni; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV10",
+   "title": "StatPearls: Cauda Equina and Conus Medullaris Syndromes",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537200/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Loana S. Rider, Erin M. Marra; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV11",
+   "title": "StatPearls: Neuroanatomy, Mesencephalon Midbrain",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551509/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Francheska Caminero, Marco Cascella; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV12",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 3 (Oculomotor)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537126/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Christopher Joyce, Patrick H. Le, Diana C. Peterson; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV13",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 5 (Trigeminal)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482283/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Trevor Huff, Luke J. Weisbrod, Daniel T. Daly; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV14",
+   "title": "StatPearls: Cranial Nerve III Palsy (Oculomotor Palsy)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526112/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Pranav Modi, Jagkirat Singh; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV15",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 4 (Trochlear)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537244/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Seung Y. Kim, Mahsaw Motlagh, Imama A. Naqvi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV16",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 2 (Optic)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK507907/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Austen M. Smith, Craig N. Czyz; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV17",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 11 (Accessory)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK507722/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bruno Bordoni, Matthew A. Varacallo; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV18",
+   "title": "StatPearls: Axillary Nerve Injury",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539895/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Joseph Tessler, Swapnil Singh, Raja Talati; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV19",
+   "title": "StatPearls: Cervical Plexus Block",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557382/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "John E. Hipskind, Justine Barrett, Joseph Maxwell Hendrix; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV21",
+   "title": "StatPearls: Brachial Plexus Injuries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482305/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tameka Dean, Michael L. Levy, T David Luo, Zhongyu Li; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV22",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Calf Common Peroneal Nerve (Common Fibular Nerve)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532968/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jonathan M. Hardin, Shruti Devendra; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV23",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 7 (Facial) (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526119/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Dominika Dulak, Imama A. Naqvi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV24",
+   "title": "StatPearls: Anatomy, Head and Neck, Occipital Nerves",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542213/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Megan Yu, Shu-Min Wang; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV25",
+   "title": "StatPearls: Occipital Neuralgia",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538281/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Derek M. Djavaherian, Kevin B. Guthmiller; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV26",
+   "title": "Rehabilitation strategies for abdominal wall reinnervation after intercostal nerve injury: A narrative review",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13338506/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Bagheri K, Reid A, Daley DN, Eriksson E, Kolski MC, Sherrier MC; The Journal of International Medical Research 2026; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV27",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Lateral Femoral Cutaneous Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532301/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Dr. Rohin Garg, Daniel Li, Bruno Bordoni; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV28",
+   "title": "StatPearls: Lumbosacral Plexopathy",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556030/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Alexander M. Dydyk, Young Hu, Sajid Hameed; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV29",
+   "title": "StatPearls: Neuroanatomy, Spinal Nerves",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542218/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Joshua T. Kaiser, Julian G. Lugo-Pico; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV30",
+   "title": "StatPearls: Lumbosacral Radiculopathy (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK430837/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Christopher E. Alexander, Luke J. Weisbrod, Matthew A. Varacallo; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV31",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Musculocutaneous Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534199/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sohil S. Desai, Tafline C. Arbor, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV32",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Posterior Abdominal Wall Nerves",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557605/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "James F. Nunn, Yusuf S. Khan; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV33",
+   "title": "StatPearls: Anatomy, Thorax, Phrenic Nerves",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513325/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kaitlin A. Oliver, John V. Ashurst; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV34",
+   "title": "StatPearls: Phrenic Nerve Injury",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482227/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sohaib Mandoorah, Therese Mead; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV35",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Pudendal Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554736/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kevin J. Kinter, Bruce W. Newton; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV36",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Radial Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534840/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nicholas M. Glover, Asa C. Black, Patrick B. Murphy; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV37",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Nerves",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532304/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kevin T. Spence, Stephen D. Forro; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV38",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Superior Gluteal Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535408/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kirsten Lung, Forshing Lui; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV39",
+   "title": "StatPearls: Anatomy, Back, Lumbosacral Trunk",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539878/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mohammed A. Miniato, Asa C. Black, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV40",
+   "title": "StatPearls: Anatomy, Back, Cauda Equina",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513251/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Erich J. Berg, John V. Ashurst; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV41",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Sural Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546638/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mohammed A. Miniato, Nicholas Nedeff; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV42",
+   "title": "StatPearls: Anatomy, Autonomic Nervous System",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539845/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Joshua A. Waxenbaum, Vamsi Reddy, Joe M. Das; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV43",
+   "title": "StatPearls: Anatomy, Head and Neck, Sympathetic Chain",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK563206/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nrusheel Kattar, Thomas Flowers; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV44",
+   "title": "StatPearls: Horner Syndrome",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK500000/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Zalan Khan, Pradeep C. Bollu; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV45",
+   "title": "The Efficacy of Physical Therapy to Alleviate Symptomatic Thoracic Radiculopathy: A Systematic Review and Meta-Narrative Analysis",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11058367/",
+   "licence": "CC BY-NC 4.0; used for facts only, no text copied",
+   "credit": "Karson A Mostert, Jacob Perera, Jennifer Dens Higano, Patrick T Davis, Ryan J Buus, Danielle Gerberi, James Meiling, Cara Prideaux; Annals of Rehabilitation Medicine 2024; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV46",
+   "title": "StatPearls: Trigeminal Neuropathy",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556126/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Karthika Durga Veerapaneni, Nidhi Kapoor, Poornachand Veerapaneni, Forshing Lui, Krishna Nalleballe; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV47",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 6 (Abducens)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK430711/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Van Nguyen, Vamsi Reddy, Matthew A. Varacallo; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV48",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 9 (Glossopharyngeal)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539877/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kathryn Thomas, Katrina Minutello, Joe M. Das; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV49",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 12 (Hypoglossal)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532869/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Seung Y. Kim, Imama A. Naqvi; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV50",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 1 (Olfactory)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556051/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Muhammad Helwany, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV51",
+   "title": "StatPearls: Anosmia",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482152/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Xi Li, Forshing Lui; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV52",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 8 (Vestibulocochlear)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537359/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bruno Bordoni, Adekunle E. Omole, Daniel T. Daly; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV53",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470353/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "James Sonne, Adekunle E. Omole, Wilfredo Lopez-Ojeda; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV54",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Inferior Hypogastric Plexus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK567711/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Athina L. Yoham, Bruno Bordoni; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV55",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Abdominal Aorta",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK525964/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Clement T. Tran, Cheng Ying Wu, Stephen J. Bordes, Forshing Lui; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV56",
+   "title": "Gray's Anatomy, 1918 edition, page 603: branches of the abdominal aorta",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/603/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV57",
+   "title": "Gray's Anatomy, 1918 edition, page 600: branches of the thoracic aorta",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/600/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV58",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Aorta",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537319/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hunter J. White, Stephen J. Bordes, Judith Borger; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV59",
+   "title": "Gray's Anatomy, 1918 edition, page 629: branches of the femoral artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/629/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV60",
+   "title": "Gray's Anatomy, 1918 edition, page 630: the deep femoral artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/630/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV61",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Femoral Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538262/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hilary Swift, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV62",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Brachial Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537145/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Thomas N. Epperson, Matthew A. Varacallo; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV63",
+   "title": "StatPearls: Anatomy, Head and Neck: Carotid Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545238/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Felix Jozsa, Sunil Munakomi; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV64",
+   "title": "Gray's Anatomy, 1918 edition, page 552: branches of the external carotid artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/552/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV65",
+   "title": "StatPearls: Anatomy, Head and Neck, Maxillary Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542301/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Melina Brizuela, Yasir Al Khalili; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV66",
+   "title": "StatPearls: Anatomy, Head and Neck: Facial Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK536932/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adegbenro O. Fakoya, Trevor A. Nessel, Brian W. Downs; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV67",
+   "title": "StatPearls: Neuroanatomy, Brain Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK549894/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Richard Yu, Forshing Lui; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV68",
+   "title": "Gray's Anatomy, 1918 edition, page 579: branches of the vertebral artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/579/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV69",
+   "title": "Gray's Anatomy, 1918 edition, pages 600 and 612: the bronchial and esophageal, inferior phrenic and lumbar arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/600/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV70",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK525959/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kirsten Lung, Forshing Lui; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV71",
+   "title": "Gray's Anatomy, 1918 edition, page 601: the intercostal arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/601/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV72",
+   "title": "Gray's Anatomy, 1918 edition, pages 583 and 623: where the internal thoracic (there called internal mammary) and inferior epigastric arteries start",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/583/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV73",
+   "title": "Gray's Anatomy, 1918 edition, page 584: branches of the internal thoracic artery (there called internal mammary)",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/584/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV74",
+   "title": "StatPearls: Anatomy, Thorax, Internal Mammary (Internal Thoracic) Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537337/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "James S. Shahoud, Bracken Burns; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV75",
+   "title": "Gray's Anatomy, 1918 edition, page 586: branches of the axillary artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/586/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV76",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Axillary Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482174/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Robert Thiel, Akul Munjal, Daniel T. Daly; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV77",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Foot Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560912/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Carolina Guillot, Travis Smith; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV78",
+   "title": "Gray's Anatomy, 1918 edition, page 637: branches of the dorsalis pedis artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/637/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV79",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Tibial Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532871/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mohammad Azam, Chase J. Wehrle, Palma M. Shaw; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV80",
+   "title": "Gray's Anatomy, 1918 edition, page 635: branches of the anterior tibial artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/635/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV81",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Popliteal Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537125/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Zach Bowers, Ali Nassereddin, Margaret A. Sinkler, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV82",
+   "title": "Gray's Anatomy, 1918 edition, page 638: branches of the posterior tibial and fibular arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/638/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV83",
+   "title": "Gray's Anatomy, 1918 edition, page 578: branches of the subclavian artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/578/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV84",
+   "title": "Gray's Anatomy, 1918 edition, pages 581 and 585: branches of the thyrocervical and costocervical trunks",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/581/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV85",
+   "title": "StatPearls: Anatomy, Thorax, Thyrocervical Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK555996/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Bruno Bordoni; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV86",
+   "title": "Gray's Anatomy, 1918 edition, page 596: branches of the ulnar artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/596/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV87",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Ulnar Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546619/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Erik Marques, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV88",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Hand Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546583/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "John D. Nguyen, Asa C. Black, Hieu Duong; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV89",
+   "title": "Gray's Anatomy, 1918 edition, pages 595 and 598: the arteries of the thumb and fingers",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/595/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV90",
+   "title": "Gray's Anatomy, 1918 edition, page 594: branches of the radial artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/594/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV91",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Forearm Radial Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546626/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Richard M. Marchese, Marjorie V. Launico, Zachary Geiger; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV92",
+   "title": "Gray's Anatomy, 1918 edition, page 547: the coronary arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/547/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV93",
+   "title": "StatPearls: Anatomy, Thorax, Heart Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470522/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Raheel Chaudhry, Sajedur Rahman, Mark A. Law; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV94",
+   "title": "StatPearls: Anatomy, Thorax, Heart Pulmonary Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534812/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "William D. Tucker, Carly Weber, Bracken Burns; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV95",
+   "title": "Gray's Anatomy, 1918 edition, page 610: branches of the inferior mesenteric artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/610/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV96",
+   "title": "Gray's Anatomy, 1918 edition, pages 607 to 609: branches of the superior mesenteric artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/607/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV97",
+   "title": "StatPearls: Anatomy, Thorax, Brachiocephalic (Right Innominate) Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557678/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bryce A. Dugas, Navdeep S. Samra; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV98",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Renal Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459158/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Stephen W. Leslie, Hussain Sajjad; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV99",
+   "title": "Gray's Anatomy, 1918 edition, page 614: the common and internal iliac arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/614/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV100",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: External Iliac Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519552/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Eric Hammond, Ali Nassereddin, Michael Costanza; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV101",
+   "title": "Gray's Anatomy, 1918 edition, page 611: the testicular arteries (there called internal spermatic)",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/611/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV102",
+   "title": "Gray's Anatomy, 1918 edition, pages 559 and 561: branches of the maxillary artery (there called internal maxillary)",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/559/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV103",
+   "title": "Gray's Anatomy, 1918 edition, page 558: branches of the superficial temporal artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/558/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV104",
+   "title": "Gray's Anatomy, 1918 edition, page 622: the superior gluteal artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/622/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV105",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544319/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Daniel G. Arias, Raghavendra Marappa-Ganeshan; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV106",
+   "title": "Gray's Anatomy, 1918 edition, page 618: branches of the internal pudendal artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/618/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV107",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Internal Iliac Arteries",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537311/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nicolas Zaunbrecher, Tafline C. Arbor, Navdeep S. Samra; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV108",
+   "title": "Gray's Anatomy, 1918 edition, pages 616 and 617: branches of the obturator artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/616/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV109",
+   "title": "StatPearls: Anatomy, Thorax, Superior Vena Cava",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545255/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hunter J. White, Michael P. Soos; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV110",
+   "title": "Gray's Anatomy, 1918 edition, page 648: the internal jugular vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/648/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV111",
+   "title": "StatPearls: Anatomy, Thorax, Subclavian Veins",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532885/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Vincent Sicari; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV112",
+   "title": "StatPearls: Neuroanatomy, Dural Venous Sinuses",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482257/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Marlon L. Bayot, Vamsi Reddy, Matthew K. Zabel; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV113",
+   "title": "StatPearls: Anatomy, Thorax, Azygos Veins",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554430/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "James R. Donohue, Daniel T. Daly; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV114",
+   "title": "Gray's Anatomy, 1918 edition, page 667: the azygos vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/667/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV116",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb, Foot Veins",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542295/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bradley Lezak, Adegbenro O. Fakoya; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV117",
+   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Popliteal Vein",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK541078/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ethan Sawyer, Margaret A. Sinkler, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV118",
+   "title": "Gray's Anatomy, 1918 edition, page 672: the femoral vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/672/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV119",
+   "title": "Gray's Anatomy, 1918 edition, page 663: the deep veins of the arm and the axillary vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/663/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV120",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Veins",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546676/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "John D. Nguyen, Hieu Duong; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV121",
+   "title": "Gray's Anatomy, 1918 edition, pages 660 and 662: the veins of the hand",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/660/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV122",
+   "title": "StatPearls: Anatomy, Thorax, Heart Veins",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK549786/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Julia H. Miao, Amgad N. Makaryus; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV123",
+   "title": "StatPearls: Anatomy, Thorax, Lung Veins",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545205/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Dakota Poschel, Bruno Bordoni; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV124",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Portal Venous System (Hepatic Portal System)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554589/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Joshua M. Harkins, Bareeqah Ahmad; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV125",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Liver",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK500014/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hamilton Vernon, Chase J. Wehrle, Valentine Sampson K. Alia, Anup Kasi; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV126",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Inferior Vena Cava",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482353/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "William D. Tucker, Abigail Owens, Bracken Burns; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV127",
+   "title": "Gray's Anatomy, 1918 edition, pages 672 and 673: the external and internal iliac veins",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/672/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV128",
+   "title": "Gray's Anatomy, 1918 edition, page 677: the common iliac veins",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/677/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV129",
+   "title": "Gray's Anatomy, 1918 edition, page 666: the superior vena cava",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/666/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV130",
+   "title": "StatPearls: Neuroanatomy, Brain Veins",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546605/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "John J. Hufnagle, Prasanna Tadi; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV131",
+   "title": "StatPearls: Anatomy, Head and Neck, External Jugular Veins",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538222/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Samuel Bechmann, Sajedur Rahman, Varun Kashyap; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV132",
+   "title": "Gray's Anatomy, 1918 edition, page 645: the anterior facial vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/645/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV133",
+   "title": "Gray's Anatomy, 1918 edition, page 646: the posterior facial vein",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/646/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV134",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Appendix",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459205/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jordan Brown, Tafline C. Arbor; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV135",
+   "title": "Gray's Anatomy, 1918 edition, pages 694 and 695: the lymph vessels of the outer ear",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/694/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV136",
+   "title": "Gray's Anatomy, 1918 edition, page 711: the lymph vessels of the liver, gallbladder, pancreas and spleen",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/711/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV137",
+   "title": "Magnetic resonance imaging provides evidence of glymphatic drainage from human brain to cervical lymph nodes",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5940793/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Eide PK, Vatnehol SAS, Emblem KE, Ringstad G; Scientific Reports 2018; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV138",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Lymphatic Drainage",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557720/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mirna Mikhael, Yusuf S. Khan; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV139",
+   "title": "Gray's Anatomy, 1918 edition, pages 710 and 711: the lymph vessels of the colon",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/710/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV140",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Large Intestine",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470577/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Pujyitha Mandiga, Preet Kahai, Stany Lobo; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV141",
+   "title": "Gray's Anatomy, 1918 edition, page 713: the lymph vessels of the testes and the ductus deferens",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/713/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV142",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Duodenum",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482390/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Shekhar Gogna, Arshia Khorasani-Zadeh; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV143",
+   "title": "StatPearls: Anatomy, Thorax, Esophagus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482513/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Bruno Bordoni; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV144",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Biliary Ducts",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459246/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Melanie Hundt, Cheng Ying Wu, Michael Young; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV145",
+   "title": "Gray's Anatomy, 1918 edition, page 695: the lymph vessels of the gums",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/695/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV146",
+   "title": "Gray's Anatomy, 1918 edition, page 718: the lymph vessels of the heart",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/718/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV147",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Small Intestine",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459366/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jason T. Collins, Amanda Nguyen, Adekunle E. Omole, Madhu Badireddy; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV148",
+   "title": "StatPearls: Anatomy, Thorax, Lungs",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470197/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Raheel Chaudhry, Adekunle E. Omole, Bruno Bordoni; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV149",
+   "title": "Gray's Anatomy, 1918 edition, page 717: the tracheobronchial lymph nodes",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/717/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV150",
+   "title": "StatPearls: Anatomy, Head and Neck: Larynx",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538202/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Juan Suárez-Quintanilla, Alejandro Fernández Cabrera, Sandeep Sharma; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV151",
+   "title": "StatPearls: Anatomy, Head and Neck, Parathyroid",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537203/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ali Ilahi, Erind Muco, Tahir B. Ilahi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV152",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Penis",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482236/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Peter Sam, Chad A. LaGrange; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV153",
+   "title": "StatPearls: Anatomy, Head and Neck, Pharynx",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544271/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Khaled S. Albahout, Richard A. Lopez; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV154",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Prostate",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK540987/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Omesh Singh, Srinivasa Rao Bolla; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV155",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Rectum",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537245/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Yun Hwa W. Wang, Jeffrey Wiseman; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV156",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Seminal Vesicle",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499854/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Alastair C. McKay, Nkiruka Odeluga, Jay Jiang, Sandeep Sharma; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV157",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Stomach",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482334/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Shazia R. Chaudhry, Maria Nataly P. Liman, Adekunle E. Omole, Diana C. Peterson; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV159",
+   "title": "StatPearls: Anatomy, Head and Neck, Thyroid",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470452/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Evan Allen, Abbey Fingeret; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV160",
+   "title": "StatPearls: Anatomy, Head and Neck, Tongue",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK507782/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ary K. Dotiwala, Navdeep S. Samra; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV161",
+   "title": "StatPearls: Anatomy, Head and Neck, Trachea",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK448070/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hayley Derricott, Jonathan Jimenez, James La Rose; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV162",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Bladder",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK531465/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Esra S. Shermadou, Sajedur Rahman, Stephen W. Leslie; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV163",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Kidneys",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482385/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Felix A. Garza, Stephen W. Leslie; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV165",
+   "title": "StatPearls: Anatomy, Head and Neck, Parotid Gland",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534225/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hannah M. Chason, Brian W. Downs; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV166",
+   "title": "StatPearls: Anatomy, Head and Neck, Sublingual Gland",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535426/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jeewanjot S. Grewal, Bruno Bordoni, Jamie Shah, Jesse Ryan; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV167",
+   "title": "StatPearls: Anatomy, Head and Neck, Submandibular Gland",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542272/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "James La Rose, Jesse Ryan; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV168",
+   "title": "StatPearls: Anatomy, Head and Neck, Salivary Glands",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538325/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mousa G. Ghannam, Paramvir Singh; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV169",
+   "title": "Gray's Anatomy, 1918 edition, page 719: the lymph vessels of the thymus",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/719/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV170",
+   "title": "Gray's Anatomy, 1918 edition, pages 666, 667, 670 and 673: the internal thoracic (there called internal mammary), intercostal, superficial and inferior epigastric veins",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/666/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV171",
+   "title": "Gray's Anatomy, 1918 edition, page 549: the arteries of the head and neck",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/549/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV172",
+   "title": "Gray's Anatomy, 1918 edition, page 712: the lymph vessels of the ureter",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/712/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV173",
+   "title": "Gray's Anatomy, 1918 edition, page 960: the posterior femoral cutaneous and sciatic nerves",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/960/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV174",
+   "title": "StatPearls: Neuroanatomy, Spinal Cord Morphology",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545206/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Muthu Kuzhali Ganapathy, Vamsi Reddy, Prasanna Tadi; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "NV175",
+   "title": "StatPearls: Neuroanatomy, Spinal Cord",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559056/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Yusuf S. Khan, Forshing Lui; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV176",
+   "title": "StatPearls: Anatomy, Back, Spinal Meninges",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547755/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Imran Sehgal, Joe M. Das; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV177",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Sphincter Urethrae",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482438/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Peter Sam, Jay Jiang, Stephen W. Leslie, Chad A. LaGrange; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV178",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Anal Canal",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554531/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Abdelwahab Ahmed, Tafline C. Arbor, Waqar A. Qureshi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "NV179",
+   "title": "StatPearls: Histology, Nephron",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554411/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Antonio Madrazo-Ibarra, Pradeep Vaitla; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV180",
+   "title": "Gray's Anatomy, 1918 edition, page 538: the vessels of the heart",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/538/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV182",
+   "title": "StatPearls: Neuroanatomy, Cerebellum",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538167/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sopiko Jimsheleishvili, Marine Dididze; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "NV183",
+   "title": "StatPearls: Neuroanatomy, Brainstem",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK544297/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Hayden Basinger, Jeffery P. Hogg; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "NV184",
+   "title": "StatPearls: Anatomy, Head and Neck, Pituitary Gland",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551529/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Muthu Kuzhali Ganapathy, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "NV185",
+   "title": "StatPearls: Physiology, Pineal Gland",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK525955/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Sadia Ilahi, Nitya Beriwal, Tahir B. Ilahi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "NV186",
+   "title": "StatPearls: Anatomy, Thorax, Tracheobronchial Tree",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556044/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ryan P. Downey, Navdeep S. Samra; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV187",
+   "title": "Medical Subject Headings (MeSH) 2027: Mesenteric Artery, Superior",
+   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D017538",
+   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
+   "credit": "National Library of Medicine, National Institutes of Health",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "NV188",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Pancreas",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532912/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Saurabh S. Talathi, Adekunle E. Omole, Michael Young; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "NV189",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Gallbladder",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459288/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Mark W. Jones, Bradley Boget, Tafline C. Arbor, Michael Young; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "NV190",
+   "title": "Gray's Anatomy, 1918 edition, page 1227: the vessels of the ureter",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1227/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV191",
+   "title": "StatPearls: Anatomy, Head and Neck, Thymus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539748/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Kailey Remien, Felix Jozsa, Arif Jan; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "NV192",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis: Adrenal Glands (Suprarenal Glands)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482264/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Rishi Megha, Chase J. Wehrle, Sarang Kashyap, Stephen W. Leslie; Copyright © 2022, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "NV193",
+   "title": "Gray's Anatomy, 1918 edition, page 611: the spermatic (testicular) arteries",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/611/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "NV194",
+   "title": "Gray's Anatomy, 1918 edition, page 615: the superior vesical artery",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/615/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV195",
+   "title": "StatPearls: Anatomy, Head and Neck, Palatine Tonsil (Faucial Tonsils)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538296/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Nuwan Meegalla, Brian W. Downs; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "NV196",
+   "title": "StatPearls: Anatomy, Head and Neck, Oral Gingiva",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK560662/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adam Koller, Amit Sapra; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "NV197",
+   "title": "StatPearls: Anatomy, Head and Neck, Eye",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482428/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ibraheem Rehman, Bita Hazhirkarzar, Bhupendra C. Patel; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV198",
+   "title": "Gray's Anatomy, 1918 edition, page 1036: the vessels of the auricula",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1036/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-29"
+  }
+ ],
+ "replaces": {
+  "brachial-plexus": [
+   "Supplies",
+   "Worth knowing"
+  ],
+  "axillary-nerve": [
+   "Worth knowing"
+  ],
+  "common-fibular-nerve": [
+   "If injured"
+  ],
+  "radial-nerve": [
+   "Worth knowing"
+  ],
+  "hypoglossal-nerve": [
+   "Exception",
+   "Worth knowing"
+  ],
+  "greater-occipital-nerve": [
+   "Worth knowing"
+  ],
+  "aorta": [
+   "Feeds"
+  ],
+  "external-carotid-artery": [
+   "Starts at"
+  ],
+  "popliteal-artery": [
+   "Starts at"
+  ],
+  "celiac-arteries": [
+   "Three branches"
+  ],
+  "brachiocephalic-artery": [
+   "Ends as"
+  ],
+  "chest-wall-arteries": [
+   "Upper one"
+  ],
+  "gluteal-arteries": [
+   "Superior feeds",
+   "Inferior feeds"
+  ],
+  "jugular-vein": [
+   "Ends as"
+  ],
+  "azygos-veins": [
+   "Azygos ends in"
+  ],
+  "lower-leg-veins": [
+   "Ends as"
+  ],
+  "femoral-vein": [
+   "Becomes"
+  ],
+  "popliteal-vein": [
+   "Becomes"
+  ],
+  "subclavian-vein": [
+   "Ends as"
+  ],
+  "basilic-vein": [
+   "Becomes"
+  ],
+  "testicular-veins": [
+   "Right one ends in",
+   "Left one ends in"
+  ],
+  "external-jugular-vein": [
+   "Ends at"
+  ],
+  "face-veins": [
+   "Empty into"
+  ],
+  "iliac-veins": [
+   "Internal drains"
+  ]
+ },
+ "sets": {
+  "pulse-points": {
+   "name": "Pulse points",
+   "parts": [
+    "superficial-temporal-artery",
+    "facial-artery",
+    "carotid-artery",
+    "axillary-artery",
+    "brachial-artery",
+    "radial-artery",
+    "femoral-artery",
+    "popliteal-artery",
+    "posterior-tibial-artery",
+    "anterior-tibial-artery",
+    "foot-arteries"
+   ]
+  }
+ }
+}

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this atlas, please cite it as below. For a single fact, cite the source that stands beside it."
+title: "Innerds"
+abstract: "A free anatomy atlas in 3D for study and reference: a whole body and 16 organs. Code under MIT, models and texts under CC BY 4.0; see README.md."
+type: software
+authors:
+  - name: "Mathew Budnik"
+version: "1.0"
+date-released: "2026-12-29"
+url: "https://innerds.pages.dev/"
+keywords:
+  - anatomy
+  - 3D
+  - education

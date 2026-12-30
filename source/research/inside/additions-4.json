@@ -1,0 +1,105 @@
+{
+ "parts": {
+  "curve-fat": {
+   "summary": "Two fatty folds of the peritoneum, cut off near the stomach. The lesser omentum links the lesser curvature to the liver. The greater omentum drops from the greater curvature like an apron in front of the intestines. Vessels and nerves run inside both.",
+   "facts": [
+    {
+     "label": "Lesser curvature",
+     "value": "The left and right gastric vessels run inside the fold, close to the stomach",
+     "source": "DF4"
+    },
+    {
+     "label": "Greater curvature",
+     "value": "The gastroomental arteries usually run about 2 cm (0.8 in) away from the stomach",
+     "source": "DF5"
+    },
+    {
+     "label": "Thickness",
+     "value": "Greater omentum: 5 to 15.5 mm (0.2 to 0.6 in) in a study of 100 bodies",
+     "source": "DF6"
+    },
+    {
+     "label": "What the rest does",
+     "value": "The greater omentum stores fat, and clings to infected or injured spots, sealing them off",
+     "source": "DF7"
+    },
+    {
+     "label": "How far it hangs",
+     "value": "The greater omentum usually drops 14 to 36 cm (5.5 to 14 in), then folds back up",
+     "source": "DF9"
+    }
+   ],
+   "sources": [
+    "DF1",
+    "DF2",
+    "DF3"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "DF1",
+   "title": "Imaging of peritoneal ligaments by endoscopic ultrasound (with videos) (Endoscopic Ultrasound, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4361999/",
+   "licence": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported (CC BY-NC-SA 3.0)",
+   "credit": "Malay Sharma, Praveer Rai, Chittapuram Srinivasan Rameshbabu, Baiju Senadhipan",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "DF2",
+   "title": "Anatomy, Abdomen and Pelvis, Peritoneum (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534788/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Arjun Kalra, Chase J. Wehrle, Faiz Tuma; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "DF3",
+   "title": "Gray's Anatomy, 1918 edition, page 1164: The Stomach",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1164/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "DF4",
+   "title": "Gray's Anatomy, 1918 edition, page 1157: The Peritoneum",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1157/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "DF5",
+   "title": "Anatomy, Abdomen and Pelvis: Stomach Gastroepiploic Artery (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545306/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Joseph O'Malley, Bruno Bordoni; StatPearls Publishing LLC, 2022",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "DF6",
+   "title": "Surgical anatomy of the right gastro-omental artery: a study on 100 cadaver dissections (Surgical and Radiologic Anatomy, 2018), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29209990/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "N. Settembre, M. Labrousse, P. E. Magnan, A. Branchereau, P. Champsaur, R. Bussani, M. Braun, S. Malikov; doi 10.1007/s00276-017-1951-7",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "DF7",
+   "title": "Omentum a powerful biological source in regenerative surgery (Regenerative Therapy, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6700267/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 (CC BY-NC-ND 4.0)",
+   "credit": "Valerio Di Nicola",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "DF9",
+   "title": "Follicular dendritic cell sarcoma of the omentum: multidetector computed tomography findings (Korean Journal of Radiology, 2013), discussion",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3590332/",
+   "licence": "Creative Commons Attribution Non-Commercial 3.0 (CC BY-NC 3.0)",
+   "credit": "Jerry Chin-Wei Chien, Wilson T. Lao, Chi-Long Chen, Wing P. Chan",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

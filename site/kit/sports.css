@@ -1,0 +1,281 @@
+/* Sports (sports.js): the panel of the quiz, whose rules stand in quiz.css, with its own rows, and the numbered discs on the body. */
+.ex[data-sheet="sports"] .ex-sheet-body {
+  scroll-padding: 0 0 16px;
+}
+.ex-sports .ex-tick-head {
+  margin: 0;
+  padding: 14px 0 4px;
+}
+.ex-sports h4 {
+  margin: 12px 0 2px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.ex-sports .ex-text {
+  padding: 0;
+}
+.ex-sports .ex-text + .ex-text {
+  margin-top: 8px;
+}
+.ex-sports sup {
+  margin-left: 3px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 0;
+  color: var(--accent);
+}
+.ex-sports .ex-note {
+  margin: 12px 0 0;
+  padding: 0;
+}
+.ex-sports .ex-source {
+  padding: 10px 0;
+  border-color: var(--hair);
+  font-size: 13px;
+}
+.ex-sports > .ex-word {
+  padding: 0;
+}
+
+/* ---- the way back, before the title; in an area with the name of the sport, on a line of its own ---- */
+.ex-sheet .ex-sports-back {
+  flex: none;
+  gap: 4px;
+  min-width: 48px;
+  height: 48px;
+  margin: -12px -16px -12px -14px;
+  border-radius: 24px;
+  font-size: 16px;
+}
+.ex[data-sports="area"][data-sheet="sports"] .ex-sheet-head {
+  flex-wrap: wrap;
+}
+.ex[data-sports="area"][data-sheet="sports"] .ex-sheet-head > div {
+  order: 1;
+  flex-basis: 100%;
+}
+.ex[data-sports="area"] .ex-sports-back {
+  margin-right: auto;
+  padding: 0 14px 0 10px;
+}
+.ex[data-sheet="sports"] .ex-sub {
+  font-size: 14px;
+}
+
+/* ---- the list, and rows that open ---- */
+.ex-sports-list > button {
+  min-height: 52px;
+  gap: 12px;
+}
+.ex-sports-list > button > svg:first-child {
+  width: 24px;
+  height: 24px;
+}
+.ex-sports-list span {
+  flex: 1;
+}
+.ex-sports .ex-quiz-rows {
+  margin-top: 0;
+}
+.ex-sports :is(.ex-quiz-rows, .ex-sports-rank) svg:last-child {
+  color: var(--fg-muted);
+}
+.ex-sports-folds > button {
+  min-height: 44px;
+  border-top: 1px solid var(--hair);
+}
+.ex-sports-folds > button > svg {
+  transition: rotate 160ms var(--ease);
+}
+.ex-sports-folds > [aria-expanded="true"] > svg {
+  rotate: 90deg;
+}
+.ex-sports-folds > div {
+  padding: 0 0 14px;
+}
+
+/* ---- whose injuries: two words, the one that is on underlined ---- */
+.ex-sports-tabs {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--hair);
+}
+.ex-sports-tabs > button {
+  height: 44px;
+  margin-bottom: -1px;
+  border-bottom: 2px solid transparent;
+  color: var(--fg-muted);
+  font-size: 16px;
+}
+.ex-sports-tabs > [aria-pressed="true"] {
+  border-color: var(--accent);
+  color: var(--fg);
+  font-weight: 600;
+}
+.ex-sports-who {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--fg-muted);
+  text-wrap: pretty;
+}
+
+/* ---- the areas: number, name, bar, value ---- */
+.ex-sports-rank > button {
+  display: grid;
+  grid-template-columns: 24px 118px 1fr 36px 18px;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  border-top: 1px solid var(--hair);
+  border-radius: 0;
+  font-size: 16px;
+  text-align: left;
+}
+.ex-sports-rank i {
+  height: 8px;
+  background: var(--fg-muted);
+}
+.ex-sports-rank span:nth-of-type(2) {
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  color: var(--fg-muted);
+}
+.ex-sports-rank svg {
+  width: 18px;
+  height: 18px;
+}
+.ex-disc {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--fg);
+  color: var(--bg);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- the numbers on the body ---- */
+.ex-discs {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.ex-discs > button {
+  position: absolute;
+  left: -22px;
+  top: -22px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  pointer-events: auto;
+}
+.ex-discs .ex-disc {
+  width: 26px;
+  height: 26px;
+  box-shadow: 0 0 0 2px var(--bg);
+  transition: width 160ms var(--ease), height 160ms var(--ease);
+}
+.ex-discs[data-away] .ex-disc {
+  border: 2px solid var(--fg);
+  background: var(--bg);
+  color: var(--fg);
+}
+.ex[data-sports="area"] .ex-discs > button:not([data-on], [data-lit], :focus-visible) {
+  opacity: 0.5;
+}
+.ex-discs > [data-on] {
+  z-index: 1;
+}
+.ex-discs > [data-on] .ex-disc {
+  width: 32px;
+  height: 32px;
+}
+:is(.ex-discs, .ex-sports-rank) > :is([data-on], [data-lit]) .ex-disc {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.ex-discs[data-away] > :is([data-on], [data-lit]) .ex-disc {
+  background: var(--bg);
+  color: var(--accent);
+}
+
+/* ---- a phone: the body above, the panel under it ---- */
+@media (max-width: 559.98px), (max-width: 759.98px) and (min-height: 500px) {
+  .ex[data-sheet="sports"]:not([data-sports="list"]) .ex-sheet {
+    height: 49%;
+    max-height: none;
+    box-shadow: none;
+  }
+}
+/* Where the panel is low, the two words stand on the line of the title, if there is room; then all six areas are in view on a phone. */
+@media (min-width: 360px) and (max-width: 559.98px), (min-width: 560px) and (max-width: 759.98px) and (min-height: 500px), (min-width: 760px) and (max-height: 499.98px) {
+  .ex-sports-tabs {
+    position: absolute;
+    top: 7px;
+    right: 76px;
+    margin: 0;
+    border: 0;
+  }
+  .ex-sports-tabs > button {
+    padding-top: 6px;
+  }
+}
+@media (min-width: 760px) and (max-height: 499.98px) {
+  .ex-sports-tabs {
+    top: 0;
+    right: 80px;
+  }
+}
+/* Five buttons in the bar: the longest word keeps to one line. */
+@media (max-width: 359.98px) {
+  .ex-bar:has(.ex-bar-sports) .ex-bar-apart {
+    flex-grow: 1.15;
+  }
+}
+@media (hover: hover) {
+  .ex-sports-tabs > button:hover {
+    background: none;
+    color: var(--fg);
+  }
+}
+@media (forced-colors: active) {
+  .ex-disc {
+    border: 1px solid ButtonText;
+  }
+  .ex-discs > [data-on] .ex-disc {
+    border: 3px solid Highlight;
+  }
+  .ex-sports-rank i {
+    background: ButtonText;
+  }
+  .ex-sports :is(.ex-quiz-rows, .ex-sports-rank) svg:last-child {
+    color: inherit;
+  }
+  .ex-sports-tabs > [aria-pressed]:not(#x) {
+    border: 0;
+  }
+  .ex-sports-tabs > [aria-pressed="true"]:not(#x) {
+    border-bottom: 3px solid Highlight;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ex-discs .ex-disc,
+  .ex-sports-folds > button > svg {
+    transition: none;
+  }
+}

@@ -1,0 +1,3202 @@
+{
+ "id": "ear",
+ "category": "The body",
+ "model": "model.glb",
+ "environment": "../env/studio_small_08_1k.hdr",
+ "environmentIntensity": 0.7,
+ "autoRotate": false,
+ "scale": "Life size",
+ "liftLabel": "Take apart",
+ "keyLight": {
+  "azimuth": -34,
+  "elevation": 38,
+  "intensity": 2.2,
+  "color": "#fff3e6",
+  "follow": true
+ },
+ "order": 12.5,
+ "title": "The human ear",
+ "kicker": "A right ear",
+ "blurb": "An organ for two senses. Sound crosses the tympanic membrane and three tiny bones into a spiral full of fluid, where hair cells turn it into nerve signals. Next to it, three canals and two small sacs feel every turn and tilt of the head.",
+ "camera": {
+  "azimuth": -30,
+  "elevation": 8,
+  "fov": 24
+ },
+ "context": 0.05,
+ "tissue": {
+  "shell skin": {
+   "mottle": 0.1,
+   "over": 6,
+   "relief": 0.22,
+   "fine": 0.22
+  },
+  "ear cartilage": {
+   "mottle": 0.08,
+   "over": 3,
+   "relief": 0.06,
+   "fine": 0.5
+  },
+  "canal skin": {
+   "mottle": 0.14,
+   "over": 1.6,
+   "relief": 0.05,
+   "fine": 0.25
+  },
+  "canal back": {
+   "mottle": 0.12,
+   "over": 1.6,
+   "relief": 0.1,
+   "fine": 0.3
+  },
+  "airway": {
+   "mottle": 0.08,
+   "over": 0.7,
+   "relief": 0.05,
+   "fine": 0.2
+  },
+  "drum": {
+   "clear": [
+    0.34,
+    0.8
+   ],
+   "mottle": 0,
+   "over": 1,
+   "relief": 0,
+   "fine": 1
+  },
+  "light": {
+   "clear": [
+    0.86,
+    0.86
+   ],
+   "mottle": 0,
+   "over": 1,
+   "relief": 0,
+   "fine": 1
+  },
+  "light edge": {
+   "clear": [
+    0.6,
+    0.7
+   ],
+   "mottle": 0,
+   "over": 1,
+   "relief": 0,
+   "fine": 1
+  },
+  "drum rim": {
+   "mottle": 0.06,
+   "over": 1,
+   "relief": 0.05,
+   "fine": 0.2
+  },
+  "cornea": {
+   "mottle": 0.1,
+   "over": 1.3,
+   "relief": 0.035,
+   "fine": 0.22
+  },
+  "ear muscle": {
+   "strands": [
+    0.34,
+    0.11
+   ],
+   "second": "#d8c2b2",
+   "glint": [
+    0.05,
+    0.03,
+    0.03
+   ]
+  },
+  "tube lining": {
+   "mottle": 0.12,
+   "over": 1.5,
+   "relief": 0.06,
+   "fine": 0.25
+  },
+  "tube wall": {
+   "strands": [
+    0.5,
+    0.12
+   ],
+   "second": "#d3b9aa",
+   "glint": [
+    0.012,
+    0.01,
+    0.008
+   ]
+  },
+  "cut bone": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.04,
+   "fine": 0.16,
+   "shine": 0.4
+  },
+  "cut lateral": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.04,
+   "fine": 0.2,
+   "shine": 0.4
+  },
+  "cut medial": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.04,
+   "fine": 0.2,
+   "shine": 0.4
+  },
+  "cut back": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.04,
+   "fine": 0.2,
+   "shine": 0.4
+  },
+  "cut below": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.04,
+   "fine": 0.2,
+   "shine": 0.4
+  },
+  "outer bone": {
+   "mottle": 0.12,
+   "over": 3,
+   "relief": 0.08,
+   "fine": 0.4
+  },
+  "lined bone": {
+   "mottle": 0.16,
+   "over": 1.4,
+   "relief": 0.03,
+   "fine": 0.3
+  },
+  "lining vessel": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0,
+   "fine": 1
+  },
+  "canal bone": {
+   "mottle": 0.08,
+   "over": 1.5,
+   "relief": 0.05,
+   "fine": 0.3
+  },
+  "dense bone": {
+   "mottle": 0.06,
+   "over": 1.5,
+   "relief": 0.04,
+   "fine": 0.3
+  },
+  "brainstem": {
+   "mottle": 0.08,
+   "over": 1.8,
+   "relief": 0.04,
+   "fine": 0.25
+  },
+  "hypothalamus": {
+   "mottle": 0.08,
+   "over": 1.2,
+   "relief": 0.03,
+   "fine": 0.2
+  },
+  "window skin": {
+   "mottle": 0.1,
+   "over": 0.8,
+   "relief": 0.02,
+   "fine": 0.2
+  },
+  "iris": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.04,
+   "fine": 0.12
+  },
+  "sclera": {
+   "mottle": 0.05,
+   "over": 0.6,
+   "relief": 0.04,
+   "fine": 0.15
+  },
+  "lung": {
+   "mottle": 0.05,
+   "over": 0.8,
+   "relief": 0.02,
+   "fine": 0.15
+  },
+  "thymus": {
+   "mottle": 0.05,
+   "over": 0.8,
+   "relief": 0.02,
+   "fine": 0.15
+  },
+  "gland": {
+   "mottle": 0.05,
+   "over": 0.8,
+   "relief": 0.02,
+   "fine": 0.15
+  },
+  "organ strip": {
+   "mottle": 0.05,
+   "over": 0.8,
+   "relief": 0.02,
+   "fine": 0.15
+  },
+  "sense": {
+   "mottle": 0.05,
+   "over": 0.8,
+   "relief": 0.02,
+   "fine": 0.15
+  },
+  "soft wall": {
+   "mottle": 0.05,
+   "over": 0.8,
+   "relief": 0.02,
+   "fine": 0.15
+  },
+  "jelly": {
+   "clear": [
+    0.25,
+    0.7
+   ],
+   "mottle": 0,
+   "over": 1,
+   "relief": 0,
+   "fine": 1
+  },
+  "crystals": {
+   "mottle": 0.06,
+   "over": 0.15,
+   "relief": 0.3,
+   "fine": 0.05
+  },
+  "ear nerve": {
+   "strands": [
+    0.3,
+    0.1
+   ],
+   "second": "#f3e3ab",
+   "glint": [
+    0.04,
+    0.04,
+    0.03
+   ]
+  },
+  "nerve ends": {
+   "mottle": 0.08,
+   "over": 0.2,
+   "relief": 0.1,
+   "fine": 0.08
+  },
+  "shelf bone": {
+   "mottle": 0.08,
+   "over": 5,
+   "relief": 0.05,
+   "fine": 0.8
+  },
+  "cushion": {
+   "mottle": 0.1,
+   "over": 3,
+   "relief": 0.05,
+   "fine": 0.7
+  },
+  "floor": {
+   "mottle": 0.04,
+   "over": 4,
+   "relief": 0.02,
+   "fine": 0.5
+  },
+  "hairs": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0,
+   "fine": 1
+  },
+  "plate": {
+   "mottle": 0.05,
+   "over": 1.5,
+   "relief": 0.02,
+   "fine": 0.3
+  },
+  "inner hair cell": {
+   "mottle": 0.1,
+   "over": 0.9,
+   "relief": 0.03,
+   "fine": 0.35
+  },
+  "outer hair cell": {
+   "mottle": 0.1,
+   "over": 0.9,
+   "relief": 0.03,
+   "fine": 0.35
+  },
+  "pillar": {
+   "mottle": 0.1,
+   "over": 0.9,
+   "relief": 0.03,
+   "fine": 0.35
+  },
+  "holding cell": {
+   "mottle": 0.1,
+   "over": 0.9,
+   "relief": 0.03,
+   "fine": 0.35
+  },
+  "tooth": {
+   "mottle": 0.1,
+   "over": 0.9,
+   "relief": 0.03,
+   "fine": 0.35
+  },
+  "cartilage": {
+   "mottle": 0.1,
+   "over": 0.9,
+   "relief": 0.03,
+   "fine": 0.35
+  },
+  "nerve fiber": {
+   "mottle": 0.05,
+   "over": 1,
+   "relief": 0,
+   "fine": 1
+  },
+  "flap": {
+   "clear": [
+    0.1,
+    0.5
+   ],
+   "mottle": 0,
+   "over": 1,
+   "relief": 0,
+   "fine": 1
+  }
+ },
+ "notes": [
+  "This ear is put together from several people. The temporal bone, the malleus, the incus and the hollow of the inner ear come from a CT scan of one donor. The auricle comes from a model of a head made for sound measurements. The semicircular ducts, the utricle and the saccule follow a scan of another donor, scaled and bent to fit.",
+  "The temporal bone is shown as a block of 4.2 by 3.7 by 2.6 cm (1.7 by 1.5 by 1 in), cut out of a larger bone and cut in two along the external acoustic meatus. The front half is left out at first, so that you can look in. When you take the ear apart, it appears above the back half, folded up like a lid, and then clears away.",
+  "Nobody knows what color the soft parts inside the inner ear have in life. Their colors here are a code. In the opened cochlea, the upper duct (scala vestibuli) is blue, the wedge (cochlear duct) violet and the lower duct (scala tympani) green. The nerves are yellow, as on the map of the whole body. For the cartilage, the two muscles and the auditory tube no photograph from life was found, so their colors are approximate.",
+  "The cochlea lies on its side in the head, its tip pointing forward and outward (J49). The upper duct is the one toward the tip, the lower duct the one toward the base. Sources count two and three quarter turns (J50) or two and a half (J35). This one has two and three quarters.",
+  "Built for this page along lines read in the scan, with measured sizes: the tympanic membrane, the stapes, the two muscles, the auditory tube and the nerves.",
+  "Drawn by rule: the cartilage, everything inside the cochlea, the crests of the ducts, the patches of the two sacs, the lining of the hollows in the bone and all fine vessels. The deeper air cells of the bone are filled in.",
+  "Drawn by eye: the color of the thin skin over the round window, and how much redder the skin gets toward the rim, the lobe and the meatus. The bright wedge on the tympanic membrane is the reflection of a lamp in life. Here it is laid on.",
+  "Left out: the ligaments that hold the malleus, the incus and the stapes, the knot of the facial nerve at its first bend (geniculate ganglion), and the endolymphatic duct.",
+  "The slice of the spiral organ at the last stop is 0.1 mm (0.004 in) long in life and stands here 200 times as large. Its three rows of outer hair cells stand for the lower part of the spiral. Toward the tip two patchy rows are added (J75). That the hair cells sit on top of other cells is described in mice (J78).",
+  "It is debated whether the hairs of the inner hair cells touch the tectorial membrane (J82). The small gap left here is not meant to settle it.",
+  "The descriptions were written from named sources, and a second reader compared most of them with those sources. Both are AI agents. No physician or teacher has looked at this page yet."
+ ],
+ "lenses": [
+  {
+   "id": "sound",
+   "name": "Path of sound",
+   "icon": "route",
+   "series": 4,
+   "reachTitle": "Its place on the path",
+   "partsTitle": "Passes through",
+   "checked": "2026-12-27",
+   "intro": "On its way in, sound is first trembling air, then moving bones, then a wave in fluid, and at last a signal in a nerve. The sense of balance shares the inner ear.",
+   "options": [
+    {
+     "id": "air",
+     "name": "Air",
+     "detail": "Auricle to tympanic membrane",
+     "color": "#9cc3d4",
+     "source": "J1",
+     "summary": "The auricle sends sound into the external acoustic meatus, and at the far end the trembling air shakes the tympanic membrane.",
+     "parts": [
+      "outer-ear",
+      "ear-cartilage",
+      "ear-canal",
+      "ear-canal-front",
+      "eardrum"
+     ],
+     "facts": [
+      {
+       "label": "Boost",
+       "value": "Strengthens tones of about 2,000 to 4,000 hertz, a range that matters for speech",
+       "source": "J1"
+      },
+      {
+       "label": "Faintest sound",
+       "value": "Moves it by roughly a hundredth of the width of a hydrogen atom",
+       "source": "J11"
+      }
+     ]
+    },
+    {
+     "id": "bones",
+     "name": "Bones",
+     "detail": "Malleus to stapes",
+     "color": "#d8b48c",
+     "source": "J13",
+     "summary": "Malleus, incus and stapes pass the movement on, and the footplate of the stapes pushes into the oval window.",
+     "parts": [
+      "hammer",
+      "anvil",
+      "stirrup"
+     ],
+     "facts": [
+      {
+       "label": "Gain",
+       "value": "Drum and bones together raise the pressure by about 20 to 30 decibels",
+       "source": "J13"
+      },
+      {
+       "label": "Without them",
+       "value": "Going straight from air to fluid, over 99.9% of the sound energy would bounce back",
+       "source": "J14"
+      }
+     ]
+    },
+    {
+     "id": "fluid",
+     "name": "Fluid",
+     "detail": "Vestibule to cochlea",
+     "color": "#5f97c9",
+     "source": "J35",
+     "summary": "The push becomes a wave in the fluid of the cochlea, and each tone shakes one place on the basilar membrane most.",
+     "parts": [
+      "vestibule",
+      "vestibule-front",
+      "cochlea",
+      "cochlea-front",
+      "cochlear-ducts",
+      "cochlear-ducts-front",
+      "basilar-membrane"
+     ],
+     "facts": [
+      {
+       "label": "Wave",
+       "value": "A ripple runs from base to tip and peaks where the tone belongs",
+       "source": "J77"
+      },
+      {
+       "label": "Range",
+       "value": "About 20 to 20,000 hertz in people, that is, vibrations a second",
+       "source": "J58"
+      }
+     ]
+    },
+    {
+     "id": "nerve",
+     "name": "Nerve",
+     "detail": "Hair cells to brain",
+     "color": "#e8cf82",
+     "source": "J35",
+     "summary": "There the hairs of the inner hair cells bend, and the cells pass a signal to the cochlear nerve, which carries it to the brainstem.",
+     "parts": [
+      "hearing-organ",
+      "hearing-organ-front",
+      "hearing-organ-slice",
+      "inner-hair-cells",
+      "hearing-fibers",
+      "hearing-nerve"
+     ],
+     "facts": [
+      {
+       "label": "Fibers",
+       "value": "31,000 to 32,000 myelinated (insulated) ones in people with normal hearing",
+       "source": "J63"
+      },
+      {
+       "label": "Share",
+       "value": "90 to 95% of what reaches the hearing nerve comes from them",
+       "source": "J35"
+      }
+     ]
+    },
+    {
+     "id": "balance",
+     "name": "Balance",
+     "detail": "A sense of its own",
+     "color": "#8fbf95",
+     "source": "J40",
+     "summary": "The semicircular ducts feel turns of the head, the utricle and the saccule feel tilt and straight motion, and the vestibular nerve carries it all to the brain.",
+     "parts": [
+      "semicircular-canals",
+      "semicircular-canals-front",
+      "soft-canals",
+      "utricle-saccule",
+      "balance-nerve"
+     ],
+     "facts": [
+      {
+       "label": "Division of labor",
+       "value": "The utricle follows level motion, the saccule motion up and down",
+       "source": "J40"
+      },
+      {
+       "label": "Reacts to",
+       "value": "Changes in turning speed; once the speed is steady, the hairs settle back",
+       "source": "J40"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "credits": [
+  "Lighting: Sergej Majboroda, Poly Haven (CC0)",
+  "Bone, ear bones, eardrum and inner ear: D. Sieber and others, The OpenEar library of 3D models of the human temporal bone based on computed tomography and micro-slicing, Scientific Data 2019;6:180297, specimen ZETA, https://zenodo.org/records/1473724, CC BY 4.0, repacked by geemod01/temporal-bone-atlas; turned to the position of the head and changed for this project. Shell: F. Brinkmann and others, The FABIAN head-related transfer function data base, TU Berlin 2017, https://doi.org/10.14279/depositonce-5718.5, CC BY 4.0; right ear cut out, given a thickness and changed. Soft canals and sacs after S.-A. Ahmadi and others, IE-Map, Scientific Reports 2021;11:3293, https://github.com/pydsgz/IEMap, and R. David and others, Scientific Reports 2016;6:32772, https://pmc.ncbi.nlm.nih.gov/articles/PMC5015051/, both CC BY 4.0; turned, scaled and bent to fit. Outline of the oval window and cells of the spiral organ drawn after plates in Gray's Anatomy, 20th edition, 1918."
+ ],
+ "checked": "2026-12-27",
+ "groups": [
+  {
+   "id": "organ-of-corti",
+   "name": "Spiral organ",
+   "appears": true,
+   "view": {
+    "azimuth": -12,
+    "elevation": 16,
+    "on": [
+     "inner-hair-cells",
+     "outer-hair-cells",
+     "supporting-cells",
+     "basilar-membrane",
+     "covering-membrane",
+     "hearing-fibers",
+     "hearing-organ-slice"
+    ],
+    "names": [
+     "inner-hair-cells",
+     "outer-hair-cells",
+     "covering-membrane",
+     "basilar-membrane",
+     "supporting-cells",
+     "hearing-fibers"
+    ]
+   }
+  },
+  {
+   "id": "inside-the-inner-ear",
+   "name": "Membranous labyrinth",
+   "view": {
+    "azimuth": 32,
+    "elevation": 18,
+    "on": [
+     "cochlea",
+     "semicircular-canals",
+     "cochlea-front",
+     "semicircular-canals-front"
+    ],
+    "names": [
+     "cochlear-ducts",
+     "utricle-saccule",
+     "cochlea"
+    ]
+   }
+  },
+  {
+   "id": "inner-ear",
+   "name": "Internal ear",
+   "view": {
+    "azimuth": 20,
+    "elevation": 12,
+    "on": [
+     "cochlea",
+     "semicircular-canals",
+     "vestibule",
+     "hearing-nerve",
+     "facial-nerve"
+    ],
+    "names": [
+     "cochlea",
+     "semicircular-canals",
+     "vestibule",
+     "hearing-nerve",
+     "balance-nerve",
+     "facial-nerve",
+     "chorda-tympani"
+    ]
+   }
+  },
+  {
+   "id": "middle-ear",
+   "name": "Middle ear",
+   "view": {
+    "azimuth": -14,
+    "elevation": 6,
+    "on": [
+     "eardrum",
+     "hammer",
+     "anvil",
+     "stirrup",
+     "tensor-tympani",
+     "stapedius"
+    ],
+    "names": [
+     "hammer",
+     "anvil",
+     "stirrup",
+     "eardrum",
+     "tensor-tympani",
+     "stapedius",
+     "cochlea",
+     "hearing-tube"
+    ]
+   }
+  },
+  {
+   "id": "bone",
+   "name": "Temporal bone",
+   "appears": true,
+   "clears": "middle-ear",
+   "view": {
+    "azimuth": -4,
+    "elevation": 3,
+    "on": [
+     "temporal-bone",
+     "temporal-bone-front"
+    ]
+   }
+  },
+  {
+   "id": "outer-ear",
+   "name": "External ear",
+   "view": {
+    "azimuth": -30,
+    "elevation": 8,
+    "on": [
+     "outer-ear",
+     "ear-cartilage",
+     "ear-canal",
+     "temporal-bone"
+    ]
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "outer-ear",
+   "name": "External ear",
+   "detail": "With the temporal bone and the tube"
+  },
+  {
+   "id": "ear-bones",
+   "name": "Auditory ossicles",
+   "detail": "With their two muscles",
+   "view": {
+    "azimuth": -14,
+    "elevation": 6
+   }
+  },
+  {
+   "id": "inner-ear",
+   "name": "Internal ear",
+   "detail": "For hearing and balance",
+   "view": {
+    "azimuth": 32,
+    "elevation": 18
+   }
+  },
+  {
+   "id": "nerves",
+   "name": "Nerves",
+   "detail": "Hearing, balance, face, taste"
+  },
+  {
+   "id": "up-close",
+   "name": "Spiral organ",
+   "detail": "A slice, 200 times as large"
+  }
+ ],
+ "parts": [
+  {
+   "id": "outer-ear",
+   "name": "Auricle",
+   "also": [
+    "pinna"
+   ],
+   "find": [
+    "outer ear"
+   ],
+   "group": "outer-ear",
+   "status": "reconstruction",
+   "summary": "Its ridges and its bowl reflect sound into the external acoustic meatus, making some tones stronger and others weaker. The mix depends on where the sound comes from, which tells the brain above from below and front from behind.",
+   "facts": [
+    {
+     "label": "Left or right",
+     "value": "Judged with both ears: the nearer one gets the sound sooner and louder",
+     "source": "J1"
+    },
+    {
+     "label": "Reshaped ears",
+     "value": "With molds in their ears, people got up and down wrong, then steadily relearned it",
+     "source": "J2"
+    },
+    {
+     "label": "Length",
+     "value": "About 60 mm (2.4 in) at ages 18 to 50, 65 mm (2.6 in) after that, in north India",
+     "source": "J3"
+    },
+    {
+     "label": "Lobe",
+     "value": "The one part without cartilage: fat and loose tissue under the skin",
+     "source": "J1"
+    }
+   ],
+   "sources": [
+    "J1"
+   ],
+   "note": "This one is 61 mm (2.4 in) long. It is cut off where it joins the head.",
+   "label": true,
+   "systems": [
+    "outer-ear"
+   ],
+   "explode": [
+    -0.03,
+    0.0,
+    0.004
+   ],
+   "explodeWide": [
+    -0.076,
+    0.0,
+    0.004
+   ]
+  },
+  {
+   "id": "eardrum",
+   "name": "Tympanic membrane",
+   "also": [
+    "eardrum"
+   ],
+   "group": "middle-ear",
+   "status": "reconstruction",
+   "summary": "A thin, half see-through skin that closes off the external acoustic meatus. Sound makes it tremble, and because the malleus's handle is fixed to its inner side, the small bones behind it tremble too.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "9 to 10 mm by 8 to 9 mm (about 0.4 by 0.3 in)",
+     "source": "J8"
+    },
+    {
+     "label": "Thickness",
+     "value": "0.08 to 0.1 mm (0.003 to 0.004 in), the averages of five healthy drums",
+     "source": "J10"
+    },
+    {
+     "label": "Shape",
+     "value": "A cone: the malleus's handle draws the center inward",
+     "source": "J12"
+    },
+    {
+     "label": "Faintest sound",
+     "value": "Moves it by roughly a hundredth of the width of a hydrogen atom",
+     "source": "J11"
+    },
+    {
+     "label": "After a tear",
+     "value": "The hole can grow shut by itself, as long as infection stays away",
+     "source": "J12"
+    }
+   ],
+   "sources": [
+    "J8",
+    "J9"
+   ],
+   "note": "That of this donor is larger than most: 11.2 by 9.8 mm (0.44 by 0.39 in). It is drawn as an even sheet 0.1 mm thick, and its vessels follow a rule.",
+   "label": true,
+   "systems": [
+    "outer-ear"
+   ],
+   "explode": [
+    0.0,
+    -0.004,
+    0.0665
+   ],
+   "explodeWide": [
+    -0.0095,
+    -0.004,
+    0.075
+   ],
+   "view": {
+    "azimuth": -30,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "cochlea",
+   "name": "Cochlea",
+   "group": "inner-ear",
+   "status": "reconstruction",
+   "summary": "A tunnel wound like a snail shell that sorts sound: high tones near the wide start, low ones toward the tip. At its base a thin skin closes the round window and gives way when the stapes pushes in.",
+   "facts": [
+    {
+     "label": "Turns",
+     "value": "Two and three quarters",
+     "source": "J50"
+    },
+    {
+     "label": "Size",
+     "value": "About 9 mm (0.35 in) wide at the base and 5 mm (0.2 in) high",
+     "source": "J49"
+    },
+    {
+     "label": "Unrolled",
+     "value": "Its duct measures 35.5 to 43.1 mm (1.4 to 1.7 in), depending on the method",
+     "source": "J51"
+    },
+    {
+     "label": "Shelf",
+     "value": "Winds around the core and reaches about halfway across the tunnel",
+     "source": "J50"
+    },
+    {
+     "label": "Full size",
+     "value": "Reached before birth, like the rest of the inner ear",
+     "source": "J52"
+    }
+   ],
+   "sources": [
+    "J9",
+    "J48",
+    "J22",
+    "J49"
+   ],
+   "note": "A layer of bone 0.4 mm (0.016 in) thick stands here for the dense bone around the tunnel. The round window is closed by a thin skin, drawn here by rule.",
+   "label": true,
+   "systems": [
+    "inner-ear"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": -30,
+    "elevation": -60
+   }
+  },
+  {
+   "id": "ear-canal",
+   "name": "External acoustic meatus",
+   "also": [
+    "ear canal"
+   ],
+   "short": "Acoustic meatus",
+   "group": "middle-ear",
+   "status": "reconstruction",
+   "summary": "An S-shaped tube of skin that cleans itself. New skin creeps outward from the tympanic membrane and carries wax and debris along, helped by chewing and talking.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 2.5 cm (1 in); one third of it in cartilage, two thirds in bone",
+     "source": "J1"
+    },
+    {
+     "label": "Wax",
+     "value": "About 60% is shed skin; the rest comes from glands in the outer third of the canal",
+     "source": "J7"
+    },
+    {
+     "label": "Boost",
+     "value": "Strengthens tones of about 2,000 to 4,000 hertz, a range that matters for speech",
+     "source": "J1"
+    },
+    {
+     "label": "Inner part",
+     "value": "Thin skin, tight on the bone, without hairs or glands and quick to hurt",
+     "source": "J1"
+    },
+    {
+     "label": "Cough",
+     "value": "Touching the canal can set off a cough, by way of a branch of the vagus nerve",
+     "source": "J1"
+    }
+   ],
+   "sources": [
+    "J1",
+    "J7"
+   ],
+   "note": "Here it is 2.7 cm (1.1 in) long, measured along its middle. Its hairs and glands are not shown.",
+   "label": true,
+   "systems": [
+    "outer-ear"
+   ],
+   "explode": [
+    -0.032,
+    -0.01,
+    -0.06
+   ]
+  },
+  {
+   "id": "hammer",
+   "name": "Malleus",
+   "also": [
+    "hammer"
+   ],
+   "group": "middle-ear",
+   "status": "reconstruction",
+   "summary": "The first and longest of the three small bones that carry sound across the middle ear. Its handle is fixed to the tympanic membrane and its head is jointed to the incus; the two turn together as a lever.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 8 mm (0.3 in), the average of eight donor bones",
+     "source": "J16"
+    },
+    {
+     "label": "Weight",
+     "value": "About 30 mg (0.001 oz)",
+     "source": "J16"
+    },
+    {
+     "label": "Lever",
+     "value": "Its arm is about 1.4 times the incus's, so the push arrives stronger but shorter",
+     "source": "J17"
+    },
+    {
+     "label": "Growth",
+     "value": "Practically full size at birth, like the other two",
+     "source": "J15"
+    },
+    {
+     "label": "From outside",
+     "value": "Of the three bones, the easiest to make out through the tympanic membrane",
+     "source": "J15"
+    }
+   ],
+   "sources": [
+    "J13",
+    "J14",
+    "J15"
+   ],
+   "note": "This one is 8.6 mm (0.34 in) long.",
+   "label": true,
+   "systems": [
+    "ear-bones"
+   ],
+   "explode": [
+    -0.0025,
+    -0.004,
+    0.072
+   ]
+  },
+  {
+   "id": "anvil",
+   "name": "Incus",
+   "also": [
+    "anvil"
+   ],
+   "group": "middle-ear",
+   "status": "reconstruction",
+   "summary": "The middle link, shaped rather like a tooth with two roots. Only mammals have this bone and the malleus in the ear. In reptiles and birds the matching bones form the hinge of the jaw.",
+   "facts": [
+    {
+     "label": "Why three bones",
+     "value": "They help mammals hear a wider range of tones than other vertebrates",
+     "source": "J14"
+    },
+    {
+     "label": "Broken chain",
+     "value": "With the bones parted, the drive to the cochlea fell 30 to 50 decibels in donor ears",
+     "source": "J20"
+    },
+    {
+     "label": "Length",
+     "value": "About 6.4 to 6.5 mm (0.25 in)",
+     "source": "J15"
+    },
+    {
+     "label": "Weight",
+     "value": "About 32 mg (0.001 oz), nearly half the weight of the three bones together",
+     "source": "J16"
+    },
+    {
+     "label": "Joints",
+     "value": "A saddle-shaped one with the malleus, a tiny ball and socket with the stapes",
+     "source": "J21"
+    }
+   ],
+   "sources": [
+    "J18",
+    "J19"
+   ],
+   "note": "This one is 6.7 mm (0.26 in) long.",
+   "label": true,
+   "systems": [
+    "ear-bones"
+   ],
+   "explode": [
+    0.0054,
+    -0.004,
+    0.0725
+   ]
+  },
+  {
+   "id": "stirrup",
+   "name": "Stapes",
+   "also": [
+    "stirrup"
+   ],
+   "group": "middle-ear",
+   "status": "reconstruction",
+   "summary": "The smallest bone in the body. Its footplate fills the oval window and pushes in and out, so the tremble of the drum becomes waves in the fluid of the inner ear.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 3.3 mm (0.13 in) tall and 3 mg",
+     "source": "J16"
+    },
+    {
+     "label": "Drum to footplate",
+     "value": "The drum's area is about 24 times the footplate's, so the push lands on a small spot",
+     "source": "J16"
+    },
+    {
+     "label": "Gain",
+     "value": "Drum and bones together raise the pressure by about 20 to 30 decibels",
+     "source": "J13"
+    },
+    {
+     "label": "Without them",
+     "value": "Going straight from air to fluid, over 99.9% of the sound energy would bounce back",
+     "source": "J14"
+    },
+    {
+     "label": "When it sticks",
+     "value": "In otosclerosis it is often stuck and hearing fades; over 3 million Americans have it",
+     "source": "J23"
+    }
+   ],
+   "sources": [
+    "J13",
+    "J22"
+   ],
+   "note": "The scan shows it too thick, so it was built anew from measured sizes. It is 3.4 mm (0.13 in) tall.",
+   "label": true,
+   "systems": [
+    "ear-bones"
+   ],
+   "explode": [
+    0.0095,
+    -0.004,
+    0.073
+   ]
+  },
+  {
+   "id": "semicircular-canals",
+   "name": "Semicircular canals",
+   "find": [
+    "bony canals"
+   ],
+   "group": "inner-ear",
+   "status": "reconstruction",
+   "summary": "Three looped tunnels in the bone, turned in three different directions, with a soft canal inside each. Together they cover turns of the head every way, and each has a partner in the other ear.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "Back 16.7, front 15, side 12.6 mm (0.5 to 0.7 in) on average, in a study of 31 ears",
+     "source": "J41"
+    },
+    {
+     "label": "Width",
+     "value": "About 0.8 mm (0.03 in), and more than twice that at the swelling",
+     "source": "J42"
+    },
+    {
+     "label": "Angles",
+     "value": "Close to right angles: 87 to 92 degrees on average, in a study of 31 donor ears",
+     "source": "J41"
+    },
+    {
+     "label": "Openings",
+     "value": "Five, not six: the front and back canals join and share one",
+     "source": "J42"
+    },
+    {
+     "label": "A hole in the bone",
+     "value": "If one opens over the front canal, loud sound can bring on dizziness",
+     "source": "J44"
+    }
+   ],
+   "sources": [
+    "J38",
+    "J39",
+    "J40"
+   ],
+   "note": "In the head these are tunnels, not tubes. A layer of bone 0.4 mm (0.016 in) thick stands here for the dense bone around them. In this donor the tunnels are 1.1 to 1.6 mm (0.04 to 0.06 in) wide. The back one is 17 mm, the front one 14.7 mm and the side one 11.3 mm long.",
+   "label": true,
+   "systems": [
+    "inner-ear"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "hearing-tube",
+   "name": "Auditory tube",
+   "also": [
+    "Eustachian tube",
+    "pharyngotympanic tube"
+   ],
+   "group": "middle-ear",
+   "status": "approximate",
+   "summary": "An air duct from the middle ear to the pharynx behind the nose. It is shut at rest; swallowing or yawning opens it for a moment, and the pressure on the two sides of the tympanic membrane evens out.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 12 mm (0.5 in) in bone and 24 mm (0.9 in) in cartilage",
+     "source": "J30"
+    },
+    {
+     "label": "Why ears pop",
+     "value": "Going up or down changes the outside pressure; the pop is the tube opening to even it out",
+     "source": "J31"
+    },
+    {
+     "label": "In children",
+     "value": "Smaller, with less of a slope, so fluid drains poorly; one reason for more ear infections",
+     "source": "J32"
+    },
+    {
+     "label": "Narrowest spot",
+     "value": "About 1.2 mm (0.05 in), on CT scans of 20 adults with healthy ears",
+     "source": "J33"
+    },
+    {
+     "label": "If it stays open",
+     "value": "People hear their own voice and breathing too loudly",
+     "source": "J34"
+    }
+   ],
+   "sources": [
+    "J13",
+    "J34"
+   ],
+   "note": "Here about 11 mm (0.4 in) in bone and 27 mm (1.1 in) in cartilage. It is drawn open, though it is shut at rest. On this outer and lower side the cartilage leaves a gap, and the pale sheet is the membrane that closes it.",
+   "label": true,
+   "systems": [
+    "outer-ear"
+   ],
+   "explode": [
+    0.042,
+    -0.008,
+    -0.045
+   ]
+  },
+  {
+   "id": "hearing-nerve",
+   "name": "Cochlear nerve",
+   "find": [
+    "hearing nerve",
+    "vestibulocochlear nerve",
+    "auditory nerve",
+    "acoustic nerve",
+    "eighth cranial nerve"
+   ],
+   "group": "inner-ear",
+   "status": "approximate",
+   "summary": "Its fibers carry the signals of the hair cells to the brainstem and stay in order of pitch: those from the base of the spiral bring high tones, those from the tip low ones.",
+   "facts": [
+    {
+     "label": "Fibers",
+     "value": "31,000 to 32,000 myelinated (insulated) ones in people with normal hearing",
+     "source": "J63"
+    },
+    {
+     "label": "Thickness",
+     "value": "About 1.3 by 1.1 mm (0.05 by 0.04 in), in scans of eight volunteers",
+     "source": "J64"
+    },
+    {
+     "label": "Cell bodies",
+     "value": "Lined up in a spiral channel in the core of the cochlea",
+     "source": "J65"
+    },
+    {
+     "label": "With age",
+     "value": "About 100 nerve cells lost per year of life, in 100 donors with hair cells intact",
+     "source": "J66"
+    },
+    {
+     "label": "Implants",
+     "value": "Cochlear implants stimulate it directly; about 736,900 fitted worldwide by late 2019",
+     "source": "J67"
+    }
+   ],
+   "sources": [
+    "J62",
+    "J35"
+   ],
+   "note": "Cut short at the inner side of the bone.",
+   "label": true,
+   "systems": [
+    "nerves"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": 30,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "temporal-bone",
+   "name": "Temporal bone",
+   "group": "inner-ear",
+   "status": "reconstruction",
+   "summary": "A block of skull that shelters the working parts of hearing and balance. The bone right around the inner ear is very dense; it hardens before birth and, unlike most bone, is hardly rebuilt later.",
+   "facts": [
+    {
+     "label": "Name",
+     "value": "This inner part is called petrous, from the Latin for rocky",
+     "source": "J11"
+    },
+    {
+     "label": "Hardens",
+     "value": "The part around the inner ear, between about weeks 16 and 24 of pregnancy",
+     "source": "J35"
+    },
+    {
+     "label": "Ancient DNA",
+     "value": "One study got up to 183 times more from it than from other bones of the same body",
+     "source": "J36"
+    },
+    {
+     "label": "Neighbor",
+     "value": "The temporomandibular joint, just in front of the external acoustic meatus",
+     "source": "J37"
+    }
+   ],
+   "sources": [
+    "J35"
+   ],
+   "note": "Only a block of it, not the whole bone. Its top is the floor of the skull; most of its other sides are cuts. Walls too thin for the scan were closed.",
+   "label": true,
+   "systems": [
+    "outer-ear"
+   ],
+   "explode": [
+    0.14,
+    0.04,
+    -0.095
+   ],
+   "view": {
+    "azimuth": -8,
+    "elevation": 10
+   }
+  },
+  {
+   "id": "ear-cartilage",
+   "name": "Auricular cartilage",
+   "find": [
+    "cartilage of the outer ear"
+   ],
+   "group": "outer-ear",
+   "status": "approximate",
+   "summary": "One springy plate gives the shell its folds. It carries on inward as a gutter around the outer third of the external acoustic meatus, where a membrane closes the gap at the top and back.",
+   "facts": [
+    {
+     "label": "In the canal",
+     "value": "About 8 mm (0.3 in) long",
+     "source": "J5"
+    },
+    {
+     "label": "Blood supply",
+     "value": "Few vessels of its own; it lives off the thin layer that covers it",
+     "source": "J6"
+    },
+    {
+     "label": "Cauliflower ear",
+     "value": "Bleeding after a blow can cut that supply, so cartilage dies and the ear heals lumpy",
+     "source": "J6"
+    },
+    {
+     "label": "In fighters",
+     "value": "A study found cauliflower ear in 84% of the men among top Finnish martial artists",
+     "source": "J6"
+    }
+   ],
+   "sources": [
+    "J4",
+    "J5",
+    "J1"
+   ],
+   "note": "Drawn by rule under the skin of this auricle. The membrane that closes its gap in the meatus is not shown.",
+   "label": true,
+   "systems": [
+    "outer-ear"
+   ],
+   "explode": [
+    -0.013,
+    0.0,
+    0.002
+   ],
+   "explodeWide": [
+    -0.044,
+    0.0,
+    0.002
+   ]
+  },
+  {
+   "id": "facial-nerve",
+   "name": "Facial nerve",
+   "group": "inner-ear",
+   "status": "approximate",
+   "summary": "On its way to the muscles of the face this nerve crosses the ear in a tunnel of bone. It passes above the oval window, then curves down behind it and sends a twig to the stapedius, a tiny muscle.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "Three parts of about 4, 9 and 13 mm (0.2, 0.4 and 0.5 in), in 50 donor bones",
+     "source": "J71"
+    },
+    {
+     "label": "Narrowest part",
+     "value": "A stretch of 3 to 5 mm (0.1 to 0.2 in), on average about 0.7 mm (0.03 in) wide",
+     "source": "J70"
+    },
+    {
+     "label": "Bell palsy",
+     "value": "Swelling in the narrow part is thought to paralyze half the face, often noticed on waking",
+     "source": "J70"
+    },
+    {
+     "label": "Recovery",
+     "value": "From Bell palsy: 70 to 80% get fully better untreated, over 95% with prompt drug treatment",
+     "source": "J70"
+    },
+    {
+     "label": "Gaps",
+     "value": "Holes in the tunnel wall: 3 of 50 bones in one study, 57% of people in another",
+     "source": "J71"
+    }
+   ],
+   "sources": [
+    "J25",
+    "J24",
+    "J70"
+   ],
+   "note": "Cut short at both ends. In this donor the middle one of its three parts is longer, about 13 mm (0.5 in). The twig to the stapedius is not shown.",
+   "label": true,
+   "systems": [
+    "nerves"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "balance-nerve",
+   "name": "Vestibular nerve",
+   "find": [
+    "balance nerve"
+   ],
+   "group": "inner-ear",
+   "status": "approximate",
+   "summary": "Collects signals from the three canals and the two sacs, then runs with the hearing nerve to the brain, which uses them to keep the body upright and the gaze steady.",
+   "facts": [
+    {
+     "label": "Upper branch",
+     "value": "Serves the utricle and the front and side canals",
+     "source": "J35"
+    },
+    {
+     "label": "Lower branch",
+     "value": "Serves the saccule and the back canal",
+     "source": "J35"
+    },
+    {
+     "label": "Nerve cells",
+     "value": "About 20,000, gathered in a knot along the nerve",
+     "source": "J40"
+    },
+    {
+     "label": "When it fails",
+     "value": "The room spins for days, and walking can feel unsteady for weeks or months after",
+     "source": "J69"
+    }
+   ],
+   "sources": [
+    "J68",
+    "J40",
+    "J38"
+   ],
+   "note": "Cut short at the inner side of the bone.",
+   "label": true,
+   "systems": [
+    "nerves"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "vestibule",
+   "name": "Vestibule",
+   "group": "inner-ear",
+   "status": "reconstruction",
+   "summary": "The small hall in the middle of the inner ear, with the canals behind it and the cochlea in front. In its wall is the oval window, where the stapes hands sound over to the fluid inside.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 5 mm (0.2 in) long and high, 3 mm (0.1 in) wide",
+     "source": "J45"
+    },
+    {
+     "label": "Oval window",
+     "value": "Kidney-shaped, its long side level; a ring of fibers holds the footplate in it",
+     "source": "J22"
+    },
+    {
+     "label": "Openings",
+     "value": "Five from the canals at the back, one into the cochlea at the front",
+     "source": "J46"
+    },
+    {
+     "label": "Inside",
+     "value": "Two soft sacs, held in place by many bands of fiber",
+     "source": "J47"
+    },
+    {
+     "label": "If fluid leaks",
+     "value": "A leak toward the middle ear leaves people dizzy and unsteady on their feet",
+     "source": "J38"
+    }
+   ],
+   "sources": [
+    "J45",
+    "J13"
+   ],
+   "note": "A layer of bone 0.4 mm (0.016 in) thick stands here for the dense bone around it.",
+   "label": true,
+   "systems": [
+    "inner-ear"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "chorda-tympani",
+   "name": "Chorda tympani",
+   "find": [
+    "taste branch of the facial nerve"
+   ],
+   "group": "inner-ear",
+   "status": "approximate",
+   "summary": "This thin branch of the facial nerve crosses the middle ear between the malleus and the incus, just behind the tympanic membrane. It carries taste from the front two thirds of the tongue.",
+   "facts": [
+    {
+     "label": "Why it runs here",
+     "value": "Before birth the air space of the middle ear grows around the nerve and the bones",
+     "source": "J73"
+    },
+    {
+     "label": "Other job",
+     "value": "Drives two salivary glands, one under the mandible and one under the tongue",
+     "source": "J72"
+    },
+    {
+     "label": "Comes from",
+     "value": "The facial nerve, 2 to 6 mm (0.1 to 0.2 in) above its way out of the skull",
+     "source": "J71"
+    },
+    {
+     "label": "After surgery",
+     "value": "Often damaged in middle ear operations, yet people seldom notice a loss of taste",
+     "source": "J72"
+    }
+   ],
+   "sources": [
+    "J72",
+    "J45"
+   ],
+   "note": "Cut short where it leaves the middle ear.",
+   "label": true,
+   "systems": [
+    "nerves"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "tensor-tympani",
+   "name": "Tensor tympani",
+   "find": [
+    "muscle of the hammer"
+   ],
+   "group": "middle-ear",
+   "status": "approximate",
+   "summary": "A small muscle in a bony half pipe above the auditory tube. Its tendon bends around a hook and pulls the malleus inward, which tightens the tympanic membrane. Chewing, talking or a fright set it off more often than noise does.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "The cartilage of the auditory tube, the nearby sphenoid bone and its own canal",
+     "source": "J24"
+    },
+    {
+     "label": "Ends at",
+     "value": "The top of the malleus's handle",
+     "source": "J24"
+    },
+    {
+     "label": "Nerve",
+     "value": "A branch of the mandibular division of the trigeminal nerve",
+     "source": "J13"
+    },
+    {
+     "label": "On purpose",
+     "value": "Five people able to tense it heard a low tone 22 decibels worse while they did",
+     "source": "J26"
+    },
+    {
+     "label": "Spasms",
+     "value": "Rare; they can make a clicking or fluttering noise in the ear",
+     "source": "J27"
+    }
+   ],
+   "sources": [
+    "J24",
+    "J25",
+    "J13"
+   ],
+   "note": "With its tendon it is 25 mm (1 in) long here.",
+   "label": true,
+   "systems": [
+    "ear-bones"
+   ],
+   "explode": [
+    -0.0025,
+    -0.004,
+    0.072
+   ]
+  },
+  {
+   "id": "stapedius",
+   "name": "Stapedius",
+   "find": [
+    "muscle of the stirrup"
+   ],
+   "group": "middle-ear",
+   "status": "approximate",
+   "summary": "A loud sound in either ear makes this muscle tug the stapes backward on both sides, which stiffens the chain and dampens low tones most. Its belly hides in a hollow cone of bone; only the tendon shows.",
+   "facts": [
+    {
+     "label": "Known as",
+     "value": "Often listed as the body's smallest muscle",
+     "source": "J28"
+    },
+    {
+     "label": "Size",
+     "value": "Belly about 3 mm (0.12 in), tendon 1.3 mm (0.05 in), in 16 donor ears",
+     "source": "J28"
+    },
+    {
+     "label": "Ends at",
+     "value": "The back of the stapes's neck",
+     "source": "J24"
+    },
+    {
+     "label": "Nerve",
+     "value": "A twig of the facial nerve; if that is damaged, sounds can seem too loud",
+     "source": "J13"
+    },
+    {
+     "label": "Too slow for",
+     "value": "Gunshots and bangs: it takes 25 to 150 thousandths of a second to act",
+     "source": "J13"
+    }
+   ],
+   "sources": [
+    "J13",
+    "J24",
+    "J25"
+   ],
+   "label": true,
+   "systems": [
+    "ear-bones"
+   ],
+   "explode": [
+    0.0095,
+    -0.004,
+    0.073
+   ],
+   "view": {
+    "azimuth": 30,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "soft-canals",
+   "name": "Semicircular ducts",
+   "find": [
+    "soft canals",
+    "membranous canals"
+   ],
+   "group": "inner-ear",
+   "status": "approximate",
+   "summary": "Thin tubes of fluid inside the bony canals. When the head turns, the fluid lags behind and pushes a jelly flap in the swelling, which bends the hairs of the cells beneath it, and those signal the turn.",
+   "facts": [
+    {
+     "label": "Share of space",
+     "value": "On average their thin parts fill only 10 to 15% of the bony canal's cross section",
+     "source": "J41"
+    },
+    {
+     "label": "Steady eyes",
+     "value": "Their signals turn the eyes opposite to the head, so the view stays still",
+     "source": "J53"
+    },
+    {
+     "label": "Reacts to",
+     "value": "Changes in turning speed; once the speed is steady, the hairs settle back",
+     "source": "J40"
+    },
+    {
+     "label": "Flap",
+     "value": "Made of gel; it shuts one end of the canal, so any flow of the fluid bends it",
+     "source": "J38"
+    }
+   ],
+   "sources": [
+    "J38",
+    "J40"
+   ],
+   "note": "In the thin parts they are 0.36 mm (0.014 in) wide here, from the cross section measured in 31 ears (J41).",
+   "label": true,
+   "systems": [
+    "inner-ear"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "utricle-saccule",
+   "name": "Utricle and saccule",
+   "group": "inner-ear",
+   "status": "approximate",
+   "summary": "Two small sacs that feel tilt and straight-line motion. In each, a gel loaded with tiny crystals lies on a patch of hair cells; gravity, a start or a stop shifts the gel, and the hairs bend.",
+   "facts": [
+    {
+     "label": "Division of labor",
+     "value": "The utricle follows level motion, the saccule motion up and down",
+     "source": "J40"
+    },
+    {
+     "label": "Crystals",
+     "value": "Calcium carbonate, about 0.01 mm (0.0004 in) in size on average",
+     "source": "J54"
+    },
+    {
+     "label": "Loose crystals",
+     "value": "If some drift into a canal, certain head moves bring brief bouts of spinning",
+     "source": "J38"
+    },
+    {
+     "label": "Volume",
+     "value": "The utricle holds about 8 cubic mm, the saccule 2, measured in donor ears",
+     "source": "J55"
+    }
+   ],
+   "sources": [
+    "J38",
+    "J40"
+   ],
+   "note": "Fitted to the bone of this donor, the two hold about 8.5 cubic mm together. The bands of fiber around them are not shown.",
+   "label": true,
+   "systems": [
+    "inner-ear"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "cochlear-ducts",
+   "name": "Scala vestibuli, cochlear duct and scala tympani",
+   "find": [
+    "scala media",
+    "three ducts of the cochlea"
+   ],
+   "short": "Cochlear duct and scalae",
+   "group": "inner-ear",
+   "status": "schematic",
+   "summary": "The upper duct takes in the pressure of each sound and the lower one lets it out at the round window. The wedge between them houses the hearing cells and holds a different fluid, rich in potassium and charged like a battery.",
+   "facts": [
+    {
+     "label": "Voltage",
+     "value": "80 to 90 millivolts higher in the wedge than in the two ducts around it",
+     "source": "J56"
+    },
+    {
+     "label": "Kept up by",
+     "value": "A strip full of small blood vessels on the wedge's outer wall",
+     "source": "J56"
+    },
+    {
+     "label": "Where they meet",
+     "value": "The upper and the lower duct join at the tip of the spiral",
+     "source": "J56"
+    },
+    {
+     "label": "Meniere's disease",
+     "value": "Bouts of spinning and hearing loss, in which the wedge is usually swollen",
+     "source": "J57"
+    },
+    {
+     "label": "Implant",
+     "value": "The wire of a cochlear implant goes into the lower duct through the round window",
+     "source": "J56"
+    }
+   ],
+   "sources": [
+    "J35",
+    "J56"
+   ],
+   "note": "Each duct is shown as the lining of its space. The thin walls between them are drawn by rule.",
+   "label": true,
+   "systems": [
+    "inner-ear"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "hearing-organ",
+   "name": "Spiral organ",
+   "also": [
+    "organ of Corti"
+   ],
+   "group": "inner-ear",
+   "status": "schematic",
+   "summary": "A strip of sensory cells riding on a thin membrane, all along the spiral of the cochlea. Here movement turns into electrical signals that the hearing nerve can carry.",
+   "facts": [
+    {
+     "label": "Range",
+     "value": "About 20 to 20,000 hertz in people, that is, vibrations a second",
+     "source": "J58"
+    },
+    {
+     "label": "With age",
+     "value": "The loss of hair cells starts near the base, so high tones fade first",
+     "source": "J59"
+    },
+    {
+     "label": "Noise",
+     "value": "At 85 decibels and up, long or frequent noise can cost some of our hearing",
+     "source": "J60"
+    },
+    {
+     "label": "Named after",
+     "value": "Alfonso Corti, who first described its sensory cells in 1850 and 1851",
+     "source": "J61"
+    }
+   ],
+   "sources": [
+    "J9",
+    "J35"
+   ],
+   "note": "Drawn as a plain strip in the opened cochlea. The last stop shows a slice of it 200 times as large.",
+   "label": true,
+   "systems": [
+    "inner-ear"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "inner-hair-cells",
+   "name": "Inner hair cells",
+   "group": "organ-of-corti",
+   "status": "schematic",
+   "summary": "The cells that do the actual hearing, in a single row next to the core. When their hairs bend, tiny channels open, charged particles rush in, and the cell passes a chemical signal to the nerve.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "About 3,400 in each ear",
+     "source": "J75"
+    },
+    {
+     "label": "Share",
+     "value": "90 to 95% of what reaches the hearing nerve comes from them",
+     "source": "J35"
+    },
+    {
+     "label": "Hairs",
+     "value": "40 to 60 on each cell, in three or four nearly straight rows",
+     "source": "J75"
+    },
+    {
+     "label": "If lost",
+     "value": "People cannot replace them, though birds and amphibians can",
+     "source": "J60"
+    }
+   ],
+   "sources": [
+    "J35",
+    "J9",
+    "J74"
+   ],
+   "note": "Eleven cells in this slice, each with 45 hairs in three rows.",
+   "label": true,
+   "systems": [
+    "up-close"
+   ]
+  },
+  {
+   "id": "outer-hair-cells",
+   "name": "Outer hair cells",
+   "group": "organ-of-corti",
+   "status": "schematic",
+   "summary": "These cells act as motors. They shorten and lengthen in step with the sound and add to the swing of the floor beneath them, so faint tones reach the inner hair cells louder and more sharply tuned.",
+   "facts": [
+    {
+     "label": "Number",
+     "value": "About 12,000 in each ear, in three rows; toward the tip two patchy rows are added",
+     "source": "J75"
+    },
+    {
+     "label": "Boost",
+     "value": "About 40 to 60 decibels",
+     "source": "J35"
+    },
+    {
+     "label": "Speed",
+     "value": "In mammals they can keep time with 80,000 beats a second, far faster than muscle",
+     "source": "J76"
+    },
+    {
+     "label": "Echo",
+     "value": "Their work makes the ear give off faint sounds, which newborn hearing tests pick up",
+     "source": "J77"
+    },
+    {
+     "label": "Noise",
+     "value": "When loud sound kills hair cells, these are hit hardest",
+     "source": "J76"
+    }
+   ],
+   "sources": [
+    "J35",
+    "J76"
+   ],
+   "note": "Three rows of twelve cells in this slice, each with 39 hairs set in a V.",
+   "label": true,
+   "systems": [
+    "up-close"
+   ]
+  },
+  {
+   "id": "covering-membrane",
+   "name": "Tectorial membrane",
+   "find": [
+    "covering membrane"
+   ],
+   "group": "organ-of-corti",
+   "status": "schematic",
+   "summary": "A clear, jelly-like flap, fixed along one edge and resting over the hair cells. When the floor swings, flap and cells slide past each other, and that sideways pull bends the hairs.",
+   "facts": [
+    {
+     "label": "Made of",
+     "value": "About 97% water, held together by collagen and other proteins",
+     "source": "J82"
+    },
+    {
+     "label": "Grip",
+     "value": "The hairs of the outer cells are set in it; for the inner cells this is debated",
+     "source": "J82"
+    },
+    {
+     "label": "Inherited faults",
+     "value": "Changes in TECTA, the gene for one of its proteins, can cause hearing loss",
+     "source": "J82"
+    }
+   ],
+   "sources": [
+    "J68",
+    "J35",
+    "J82"
+   ],
+   "note": "Drawn with its free edge lifted a little, so that you can see the hairs beneath it.",
+   "label": true,
+   "systems": [
+    "up-close"
+   ],
+   "view": {
+    "azimuth": -30,
+    "elevation": 60
+   }
+  },
+  {
+   "id": "basilar-membrane",
+   "name": "Basilar membrane",
+   "group": "organ-of-corti",
+   "status": "schematic",
+   "summary": "The floor that swings with the sound. It is narrow and stiff at the base, wider and looser toward the tip, so each tone shakes one place most: high ones near the base, low ones near the tip.",
+   "facts": [
+    {
+     "label": "Width",
+     "value": "0.13 mm (0.005 in) at the base, 0.42 mm (0.016 in) at the tip, in one woman's ear",
+     "source": "J80"
+    },
+    {
+     "label": "Wave",
+     "value": "A ripple runs from base to tip and peaks where the tone belongs",
+     "source": "J77"
+    },
+    {
+     "label": "Faintest sound",
+     "value": "Is thought to move it by about the width of a hydrogen atom",
+     "source": "J11"
+    },
+    {
+     "label": "Ends early",
+     "value": "About 1.6 mm (0.06 in) short of the tip, the average of 14 donor ears",
+     "source": "J81"
+    }
+   ],
+   "sources": [
+    "J35"
+   ],
+   "note": "In this slice it is 0.25 mm (0.01 in) wide, between the two widths given.",
+   "label": true,
+   "systems": [
+    "up-close"
+   ],
+   "view": {
+    "azimuth": -30,
+    "elevation": -60
+   }
+  },
+  {
+   "id": "supporting-cells",
+   "name": "Supporting cells",
+   "group": "organ-of-corti",
+   "status": "schematic",
+   "summary": "They hold the hair cells in place. Two rows of pillars lean together to form a tunnel, and other cells sit beneath the hair cells. When a hair cell dies, its neighbors clear it away and seal the gap.",
+   "facts": [
+    {
+     "label": "Pillars",
+     "value": "Nearly 6,000 in the inner row and 4,000 in the outer",
+     "source": "J74"
+    },
+    {
+     "label": "Tunnel",
+     "value": "Some nerve fibers cross it to reach the outer hair cells",
+     "source": "J65"
+    },
+    {
+     "label": "No replacements",
+     "value": "In a grown mammal's cochlea they cannot turn into new hair cells; in non-mammals they can",
+     "source": "J79"
+    }
+   ],
+   "sources": [
+    "J35",
+    "J74",
+    "J78",
+    "J79"
+   ],
+   "note": "The pillars are blue here, the other cells violet and pink. The slice has 20 inner and 13 outer pillars.",
+   "label": true,
+   "systems": [
+    "up-close"
+   ]
+  },
+  {
+   "id": "hearing-fibers",
+   "name": "Cochlear nerve fibers",
+   "find": [
+    "nerve fibers of hearing"
+   ],
+   "group": "organ-of-corti",
+   "status": "schematic",
+   "summary": "These threads pass through small holes at the rim of the bony shelf and end at the hair cells. Each inner hair cell has 10 to 20 of them, while a few cross the tunnel to the outer ones.",
+   "facts": [
+    {
+     "label": "Share",
+     "value": "About 95% go to the inner hair cells",
+     "source": "J76"
+    },
+    {
+     "label": "Messenger",
+     "value": "Glutamate, which the hair cell releases when its hairs bend",
+     "source": "J35"
+    },
+    {
+     "label": "From the brain",
+     "value": "Other fibers run the opposite way and turn down the outer cells' boost",
+     "source": "J76"
+    },
+    {
+     "label": "Hidden loss",
+     "value": "Noise cut over half of them off in mice and guinea pigs, yet hearing tests recovered",
+     "source": "J83"
+    }
+   ],
+   "sources": [
+    "J65",
+    "J76"
+   ],
+   "note": "Ten for each inner hair cell in this slice. The fibers that come from the brain are not shown.",
+   "label": true,
+   "systems": [
+    "up-close"
+   ]
+  },
+  {
+   "id": "cochlea-front",
+   "name": "Cochlea",
+   "pieceOf": "cochlea",
+   "group": "inside-the-inner-ear",
+   "status": "reconstruction",
+   "summary": "A tunnel wound like a snail shell that sorts sound: high tones near the wide start, low ones toward the tip. At its base a thin skin closes the round window and gives way when the stapes pushes in.",
+   "facts": [
+    {
+     "label": "Turns",
+     "value": "Two and three quarters",
+     "source": "J50"
+    },
+    {
+     "label": "Size",
+     "value": "About 9 mm (0.35 in) wide at the base and 5 mm (0.2 in) high",
+     "source": "J49"
+    },
+    {
+     "label": "Unrolled",
+     "value": "Its duct measures 35.5 to 43.1 mm (1.4 to 1.7 in), depending on the method",
+     "source": "J51"
+    },
+    {
+     "label": "Shelf",
+     "value": "Winds around the core and reaches about halfway across the tunnel",
+     "source": "J50"
+    },
+    {
+     "label": "Full size",
+     "value": "Reached before birth, like the rest of the inner ear",
+     "source": "J52"
+    }
+   ],
+   "sources": [
+    "J9",
+    "J48",
+    "J22",
+    "J49"
+   ],
+   "systems": [
+    "inner-ear"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.0016
+   ],
+   "turn": [
+    [
+     -0.4775043787352296,
+     -0.8785080559558098,
+     0
+    ],
+    -180,
+    [
+     0.00179,
+     -0.00309,
+     -0.00612
+    ]
+   ],
+   "view": {
+    "azimuth": 30,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "vestibule-front",
+   "name": "Vestibule",
+   "pieceOf": "vestibule",
+   "group": "inside-the-inner-ear",
+   "status": "reconstruction",
+   "summary": "The small hall in the middle of the inner ear, with the canals behind it and the cochlea in front. In its wall is the oval window, where the stapes hands sound over to the fluid inside.",
+   "facts": [
+    {
+     "label": "Size",
+     "value": "About 5 mm (0.2 in) long and high, 3 mm (0.1 in) wide",
+     "source": "J45"
+    },
+    {
+     "label": "Oval window",
+     "value": "Kidney-shaped, its long side level; a ring of fibers holds the footplate in it",
+     "source": "J22"
+    },
+    {
+     "label": "Openings",
+     "value": "Five from the canals at the back, one into the cochlea at the front",
+     "source": "J46"
+    },
+    {
+     "label": "Inside",
+     "value": "Two soft sacs, held in place by many bands of fiber",
+     "source": "J47"
+    },
+    {
+     "label": "If fluid leaks",
+     "value": "A leak toward the middle ear leaves people dizzy and unsteady on their feet",
+     "source": "J38"
+    }
+   ],
+   "sources": [
+    "J45",
+    "J13"
+   ],
+   "systems": [
+    "inner-ear"
+   ],
+   "explode": [
+    -0.00212,
+    -0.00132,
+    0.0
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    180,
+    [
+     -0.0076,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "semicircular-canals-front",
+   "name": "Semicircular canals",
+   "find": [
+    "bony canals"
+   ],
+   "pieceOf": "semicircular-canals",
+   "group": "inside-the-inner-ear",
+   "status": "reconstruction",
+   "summary": "Three looped tunnels in the bone, turned in three different directions, with a soft canal inside each. Together they cover turns of the head every way, and each has a partner in the other ear.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "Back 16.7, front 15, side 12.6 mm (0.5 to 0.7 in) on average, in a study of 31 ears",
+     "source": "J41"
+    },
+    {
+     "label": "Width",
+     "value": "About 0.8 mm (0.03 in), and more than twice that at the swelling",
+     "source": "J42"
+    },
+    {
+     "label": "Angles",
+     "value": "Close to right angles: 87 to 92 degrees on average, in a study of 31 donor ears",
+     "source": "J41"
+    },
+    {
+     "label": "Openings",
+     "value": "Five, not six: the front and back canals join and share one",
+     "source": "J42"
+    },
+    {
+     "label": "A hole in the bone",
+     "value": "If one opens over the front canal, loud sound can bring on dizziness",
+     "source": "J44"
+    }
+   ],
+   "sources": [
+    "J38",
+    "J39",
+    "J40"
+   ],
+   "systems": [
+    "inner-ear"
+   ],
+   "explode": [
+    -0.00212,
+    -0.00132,
+    0.0
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    180,
+    [
+     -0.0076,
+     0.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "cochlear-ducts-front",
+   "name": "Scala vestibuli, cochlear duct and scala tympani",
+   "find": [
+    "scala media",
+    "three ducts of the cochlea"
+   ],
+   "short": "Cochlear duct and scalae",
+   "pieceOf": "cochlear-ducts",
+   "group": "inside-the-inner-ear",
+   "status": "schematic",
+   "summary": "The upper duct takes in the pressure of each sound and the lower one lets it out at the round window. The wedge between them houses the hearing cells and holds a different fluid, rich in potassium and charged like a battery.",
+   "facts": [
+    {
+     "label": "Voltage",
+     "value": "80 to 90 millivolts higher in the wedge than in the two ducts around it",
+     "source": "J56"
+    },
+    {
+     "label": "Kept up by",
+     "value": "A strip full of small blood vessels on the wedge's outer wall",
+     "source": "J56"
+    },
+    {
+     "label": "Where they meet",
+     "value": "The upper and the lower duct join at the tip of the spiral",
+     "source": "J56"
+    },
+    {
+     "label": "Meniere's disease",
+     "value": "Bouts of spinning and hearing loss, in which the wedge is usually swollen",
+     "source": "J57"
+    },
+    {
+     "label": "Implant",
+     "value": "The wire of a cochlear implant goes into the lower duct through the round window",
+     "source": "J56"
+    }
+   ],
+   "sources": [
+    "J35",
+    "J56"
+   ],
+   "systems": [
+    "inner-ear"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.0016
+   ],
+   "turn": [
+    [
+     -0.4775043787352296,
+     -0.8785080559558098,
+     0
+    ],
+    -180,
+    [
+     0.00179,
+     -0.00309,
+     -0.00612
+    ]
+   ]
+  },
+  {
+   "id": "hearing-organ-front",
+   "name": "Spiral organ",
+   "also": [
+    "organ of Corti"
+   ],
+   "pieceOf": "hearing-organ",
+   "group": "inside-the-inner-ear",
+   "status": "schematic",
+   "summary": "A strip of sensory cells riding on a thin membrane, all along the spiral of the cochlea. Here movement turns into electrical signals that the hearing nerve can carry.",
+   "facts": [
+    {
+     "label": "Range",
+     "value": "About 20 to 20,000 hertz in people, that is, vibrations a second",
+     "source": "J58"
+    },
+    {
+     "label": "With age",
+     "value": "The loss of hair cells starts near the base, so high tones fade first",
+     "source": "J59"
+    },
+    {
+     "label": "Noise",
+     "value": "At 85 decibels and up, long or frequent noise can cost some of our hearing",
+     "source": "J60"
+    },
+    {
+     "label": "Named after",
+     "value": "Alfonso Corti, who first described its sensory cells in 1850 and 1851",
+     "source": "J61"
+    }
+   ],
+   "sources": [
+    "J9",
+    "J35"
+   ],
+   "systems": [
+    "inner-ear"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    -0.0016
+   ],
+   "turn": [
+    [
+     -0.4775043787352296,
+     -0.8785080559558098,
+     0
+    ],
+    -180,
+    [
+     0.00179,
+     -0.00309,
+     -0.00612
+    ]
+   ]
+  },
+  {
+   "id": "ear-canal-front",
+   "name": "External acoustic meatus",
+   "also": [
+    "ear canal"
+   ],
+   "short": "Acoustic meatus",
+   "pieceOf": "ear-canal",
+   "group": "bone",
+   "status": "reconstruction",
+   "summary": "An S-shaped tube of skin that cleans itself. New skin creeps outward from the tympanic membrane and carries wax and debris along, helped by chewing and talking.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "About 2.5 cm (1 in); one third of it in cartilage, two thirds in bone",
+     "source": "J1"
+    },
+    {
+     "label": "Wax",
+     "value": "About 60% is shed skin; the rest comes from glands in the outer third of the canal",
+     "source": "J7"
+    },
+    {
+     "label": "Boost",
+     "value": "Strengthens tones of about 2,000 to 4,000 hertz, a range that matters for speech",
+     "source": "J1"
+    },
+    {
+     "label": "Inner part",
+     "value": "Thin skin, tight on the bone, without hairs or glands and quick to hurt",
+     "source": "J1"
+    },
+    {
+     "label": "Cough",
+     "value": "Touching the canal can set off a cough, by way of a branch of the vagus nerve",
+     "source": "J1"
+    }
+   ],
+   "sources": [
+    "J1",
+    "J7"
+   ],
+   "systems": [
+    "outer-ear"
+   ]
+  },
+  {
+   "id": "ear-cartilage-front",
+   "name": "Auricular cartilage",
+   "find": [
+    "cartilage of the outer ear"
+   ],
+   "pieceOf": "ear-cartilage",
+   "group": "bone",
+   "status": "approximate",
+   "summary": "One springy plate gives the shell its folds. It carries on inward as a gutter around the outer third of the external acoustic meatus, where a membrane closes the gap at the top and back.",
+   "facts": [
+    {
+     "label": "In the canal",
+     "value": "About 8 mm (0.3 in) long",
+     "source": "J5"
+    },
+    {
+     "label": "Blood supply",
+     "value": "Few vessels of its own; it lives off the thin layer that covers it",
+     "source": "J6"
+    },
+    {
+     "label": "Cauliflower ear",
+     "value": "Bleeding after a blow can cut that supply, so cartilage dies and the ear heals lumpy",
+     "source": "J6"
+    },
+    {
+     "label": "In fighters",
+     "value": "A study found cauliflower ear in 84% of the men among top Finnish martial artists",
+     "source": "J6"
+    }
+   ],
+   "sources": [
+    "J4",
+    "J5",
+    "J1"
+   ],
+   "systems": [
+    "outer-ear"
+   ],
+   "view": {
+    "azimuth": -120,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "hearing-organ-slice",
+   "name": "Spiral organ, enlarged",
+   "also": [
+    "organ of Corti"
+   ],
+   "short": "Spiral organ",
+   "group": "organ-of-corti",
+   "status": "schematic",
+   "summary": "A strip of sensory cells riding on a thin membrane, all along the spiral of the cochlea. Here movement turns into electrical signals that the hearing nerve can carry.",
+   "facts": [
+    {
+     "label": "Range",
+     "value": "About 20 to 20,000 hertz in people, that is, vibrations a second",
+     "source": "J58"
+    },
+    {
+     "label": "With age",
+     "value": "The loss of hair cells starts near the base, so high tones fade first",
+     "source": "J59"
+    },
+    {
+     "label": "Noise",
+     "value": "At 85 decibels and up, long or frequent noise can cost some of our hearing",
+     "source": "J60"
+    },
+    {
+     "label": "Named after",
+     "value": "Alfonso Corti, who first described its sensory cells in 1850 and 1851",
+     "source": "J61"
+    }
+   ],
+   "sources": [
+    "J9",
+    "J35"
+   ],
+   "systems": [
+    "up-close"
+   ],
+   "view": {
+    "azimuth": -12,
+    "elevation": 16
+   }
+  },
+  {
+   "id": "temporal-bone-front",
+   "name": "Temporal bone",
+   "pieceOf": "temporal-bone",
+   "group": "bone",
+   "status": "reconstruction",
+   "summary": "A block of skull that shelters the working parts of hearing and balance. The bone right around the inner ear is very dense; it hardens before birth and, unlike most bone, is hardly rebuilt later.",
+   "facts": [
+    {
+     "label": "Name",
+     "value": "This inner part is called petrous, from the Latin for rocky",
+     "source": "J11"
+    },
+    {
+     "label": "Hardens",
+     "value": "The part around the inner ear, between about weeks 16 and 24 of pregnancy",
+     "source": "J35"
+    },
+    {
+     "label": "Ancient DNA",
+     "value": "One study got up to 183 times more from it than from other bones of the same body",
+     "source": "J36"
+    },
+    {
+     "label": "Neighbor",
+     "value": "The temporomandibular joint, just in front of the external acoustic meatus",
+     "source": "J37"
+    }
+   ],
+   "sources": [
+    "J35"
+   ],
+   "systems": [
+    "outer-ear"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "J1",
+   "title": "StatPearls: External Ear Anatomy",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470359/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Andrew E. Sutton, Zachary Geiger; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J2",
+   "title": "Relearning sound localization with new ears (Nature Neuroscience, 1998, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10196533/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Hofman PM, Van Riswick JG, Van Opstal AJ; doi 10.1038/1633; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J3",
+   "title": "A Pilot Study of the Anthropometric Growth Pattern of the Human Auricle of the North Indian Region (Cureus, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11743906/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Parvez Husain, Shaheen K Ahmed, Shikhar Saxena, Benazeer Husain, Aditya Jain, Aravind Madhwacharya; doi 10.7759/cureus.76085; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J4",
+   "title": "Gray's Anatomy, 1918 edition, page 1034: The External Ear",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1034/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J5",
+   "title": "Gray's Anatomy, 1918 edition, page 1036: The External Acoustic Meatus",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1036/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J6",
+   "title": "StatPearls: Cauliflower Ear",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470424/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bhupendra C. Patel, Marc H. Hohman, Julia Hutchison, Jason D. Hatcher; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J7",
+   "title": "StatPearls: Cerumen Impaction Removal",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK448155/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Grant R. Turley, Marc H. Hohman, Anumeha Singh; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J8",
+   "title": "Gray's Anatomy, 1918 edition, page 1039: The Tympanic Membrane",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1039/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J9",
+   "title": "How Do We Hear?",
+   "url": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+   "licence": "Public domain unless otherwise stated on the page (NIDCD copyright policy)",
+   "credit": "National Institute on Deafness and Other Communication Disorders, National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J10",
+   "title": "Full-field thickness distribution of human tympanic membrane obtained with optical coherence tomography (Journal of the Association for Research in Otolaryngology, 2013, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/23673509/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Van der Jeught S, Dirckx JJ, Aerts JR, Bradu A, Podoleanu AG, Buytaert JA; doi 10.1007/s10162-013-0394-z; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J11",
+   "title": "How Exceptional Is the Ear? (Journal of the Association for Research in Otolaryngology, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12133661/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Christopher Bergevin, Dennis M. Freeman, Allison Coffin; doi 10.1007/s10162-025-00988-z; read through NCBI",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J12",
+   "title": "StatPearls: Anatomy, Head and Neck, Ear Tympanic Membrane (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK448117/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Alice Szymanski, Joseph Toth, Marin Ogorevc, Zachary Geiger; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J13",
+   "title": "StatPearls: Middle Ear Anatomy and Physiology",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482338/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Diana C. Peterson, Andrew E. Sutton; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J14",
+   "title": "Mammalian middle ear mechanics: A review (Frontiers in Bioengineering and Biotechnology, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9589510/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Maialen Ugarteburu, Robert H. Withnell, Luis Cardoso, Alessandra Carriero, Claus-Peter Richter; doi 10.3389/fbioe.2022.983510; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J15",
+   "title": "Morphological and Morphometrical Study of the Human Ossicular Chain: A Review of the Literature and a Meta-Analysis of Experience Over 50 Years (Journal of Clinical Medicine Research, 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4701061/",
+   "licence": "CC BY 2.0; used for facts only, no text copied",
+   "credit": "George Noussios, Pantelis Chouridis, Lazaros Kostretzis, Konstantinos Natsis; doi 10.14740/jocmr2369w; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J16",
+   "title": "Comparison of sheep and human middle-ear ossicles: anatomy and inertial properties (Journal of Comparative Physiology A, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7392934/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Dominik Péus, Ivo Dobrev, Flurin Pfiffner, Jae Hoon Sim; doi 10.1007/s00359-020-01430-w; read through NCBI",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J17",
+   "title": "The impact of size on middle-ear sound transmission in elephants, the largest terrestrial mammal (PLOS ONE, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11006165/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Caitlin E. O'Connell-Rodwell, Jodie L. Berezin, Anbuselvan Dharmarajan, Michael E. Ravicz, Yihan Hu, Xiying Guan, Kevin N. O'Connor, Sunil Puria; doi 10.1371/journal.pone.0298535; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J18",
+   "title": "Gray's Anatomy, 1918 edition, page 1044: The Auditory Ossicles",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1044/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J19",
+   "title": "Evolution of the mammalian middle ear and jaw: adaptations and novel structures (Journal of Anatomy, 2013, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22686855/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Anthwal N, Joshi L, Tucker AS; doi 10.1111/j.1469-7580.2012.01526.x; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J20",
+   "title": "Differential intracochlear sound pressure measurements in normal human temporal bones (Journal of the Association for Research in Otolaryngology, 2009, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19067078/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Nakajima HH, Dong W, Olson ES, Merchant SN, Ravicz ME, Rosowski JJ; doi 10.1007/s10162-008-0150-y; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J21",
+   "title": "Gray's Anatomy, 1918 edition, page 1045: The Auditory Ossicles",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1045/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J22",
+   "title": "Gray's Anatomy, 1918 edition, page 1040: The Middle Ear or Tympanic Cavity",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1040/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J23",
+   "title": "Otosclerosis",
+   "url": "https://www.nidcd.nih.gov/health/otosclerosis",
+   "licence": "Public domain unless otherwise stated on the page (NIDCD copyright policy)",
+   "credit": "National Institute on Deafness and Other Communication Disorders, National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J24",
+   "title": "Gray's Anatomy, 1918 edition, page 1046: The Muscles of the Tympanic Cavity",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1046/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J25",
+   "title": "Gray's Anatomy, 1918 edition, page 1042: The Middle Ear or Tympanic Cavity",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1042/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J26",
+   "title": "Audiometric findings with voluntary tensor tympani contraction (Journal of Otolaryngology - Head & Neck Surgery, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5217611/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Brandon Wickens, Duncan Floyd, Manohar Bance; doi 10.1186/s40463-016-0182-y; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J27",
+   "title": "StatPearls: Tensor Tympani Syndrome",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519055/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Andrew E. Sutton, Russell De Jong, Gary Kwartowitz; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J28",
+   "title": "Microtomographic morphometry of the stapedius muscle and its tendon (Anatomical Science International, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6942563/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Tomasz Wojciechowski, Tymon Skadorwa, Jean-Gualbert Nève de Mévergnies, Kazimierz Niemczyk; doi 10.1007/s12565-019-00490-6; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J30",
+   "title": "Gray's Anatomy, 1918 edition, page 1043: The Auditory Tube",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1043/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J31",
+   "title": "StatPearls: Physiology, Eustachian Tube Function (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532284/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jarett Casale, Karlie R. Shumway, Jason D. Hatcher; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J32",
+   "title": "Ear Infections in Children",
+   "url": "https://www.nidcd.nih.gov/health/ear-infections-children",
+   "licence": "Public domain unless otherwise stated on the page (NIDCD copyright policy)",
+   "credit": "National Institute on Deafness and Other Communication Disorders, National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J33",
+   "title": "High Resolution Computed Tomography Study of the Length, Width & Angle of Eustachian Tube in Normal Ear and in Chronic Otitis Media (Indian Journal of Otolaryngology and Head & Neck Surgery, 2024, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39559066/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Udagatti VD, Dinesh Kumar R, Kumbar V, John KP; doi 10.1007/s12070-024-04984-2; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J34",
+   "title": "StatPearls: Eustachian Tube Physiology and Dysfunction",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK555908/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Andrew E. Sutton, Jimmy Ng; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J35",
+   "title": "StatPearls: Inner Ear Anatomy and Cochlear Physiology",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538335/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Andrew E. Sutton, Diana C. Peterson; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J36",
+   "title": "Optimal Ancient DNA Yields from the Inner Ear Part of the Human Petrous Bone (PLoS ONE, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4472748/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Ron Pinhasi, Daniel Fernandes, Kendra Sirak, and others; doi 10.1371/journal.pone.0129102; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J37",
+   "title": "Gray's Anatomy, 1918 edition, page 1037: The Middle Ear or Tympanic Cavity",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1037/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J38",
+   "title": "Balance Disorders",
+   "url": "https://www.nidcd.nih.gov/health/balance-disorders",
+   "licence": "Public domain unless otherwise stated on the page (NIDCD copyright policy)",
+   "credit": "National Institute on Deafness and Other Communication Disorders, National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J39",
+   "title": "StatPearls: Neuroanatomy, Vestibulo-ocular Reflex",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK545297/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Swathi Somisetty, Joe M. Das; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J40",
+   "title": "StatPearls: Physiology, Vestibular System",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532978/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jarett Casale, Tivon Browne, Ian V. Murray, Gunjan Gupta; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J41",
+   "title": "Analysis of Vestibular Labyrinthine Geometry and Variation in the Human Temporal Bone (Frontiers in Neuroscience, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5834493/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Lejo Johnson Chacko, Dominik T. Schmidbauer, Stephan Handschuh, and others; doi 10.3389/fnins.2018.00107; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J42",
+   "title": "Gray's Anatomy, 1918 edition, page 1049: The Bony Semicircular Canals",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1049/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J44",
+   "title": "StatPearls: Tullio Phenomenon",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513229/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Olivia Matz, Andrew E. Sutton, Carl Shermetaro; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J45",
+   "title": "Gray's Anatomy, 1918 edition, page 1047: The Internal Ear or Labyrinth",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1047/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J46",
+   "title": "Gray's Anatomy, 1918 edition, page 1048: The Internal Ear or Labyrinth",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1048/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J47",
+   "title": "Gray's Anatomy, 1918 edition, page 1052: The Membranous Labyrinth",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1052/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J48",
+   "title": "StatPearls: Physiology, Ear",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK540992/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Arturo Sánchez López de Nava, Savita Lasrado; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J49",
+   "title": "Gray's Anatomy, 1918 edition, page 1050: The Cochlea",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1050/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J50",
+   "title": "Gray's Anatomy, 1918 edition, page 1051: The Cochlea",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1051/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J51",
+   "title": "CT imaging-based approaches to cochlear duct length estimation: a human temporal bone study (European Radiology, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8794899/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Tabita Breitsprecher, Anandhan Dhanasingh, Marko Schulze, and others; doi 10.1007/s00330-021-08189-x; read through NCBI",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J52",
+   "title": "Evolution of the Mammalian Ear: An Evolvability Hypothesis (Evolutionary Biology, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7399675/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Anne Le Maître, Nicole D. S. Grunstra, Cathrin Pfaff, Philipp Mitteroecker; doi 10.1007/s11692-020-09502-0; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J53",
+   "title": "StatPearls: Vestibular Pathways",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557380/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Tanner J. Jefferies, Felix Jozsa; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J54",
+   "title": "The sense of balance in humans: Structural features of otoconia and their response to linear acceleration (PLoS ONE, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5391102/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Rüdiger Kniep, Dirk Zahn, Jana Wulfes, Leif Erik Walther; doi 10.1371/journal.pone.0175769; read through NCBI",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J55",
+   "title": "Utricular and saccular volumetry in human temporal bones (Acta Oto-Laryngologica, 1983, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/6829305/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Igarashi M, O-Uchi T, Isago H, Wright WK; doi 10.3109/00016488309130918; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J56",
+   "title": "StatPearls: Physiology, Cochlear Function (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK531483/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jarett Casale, Patricia F. Kandle, Ian V. Murray, Najib I. Murr; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J57",
+   "title": "StatPearls: Meniere Disease",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK536955/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Elizabeth Bowers, Ryan Winters; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J58",
+   "title": "StatPearls: Auditory Pathway",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532311/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Diana C. Peterson, Vamsi Reddy, Debra A. Mayes, Renee N. Hamel; Copyright © 2025, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J59",
+   "title": "StatPearls: Neuroanatomy, Ear (Archived)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK551658/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "David M. Bruss, Jack A. Shohet; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J60",
+   "title": "Noise-Induced Hearing Loss",
+   "url": "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss",
+   "licence": "Public domain unless otherwise stated on the page (NIDCD copyright policy)",
+   "credit": "National Institute on Deafness and Other Communication Disorders, National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J61",
+   "title": "Alfonso Corti (1822-1876): discoverer of the sensory end organ of hearing in Würzburg (ORL, 1986, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3517746/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Kley W; doi 10.1159/000275847; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J62",
+   "title": "StatPearls: Neuroanatomy, Cranial Nerve 8 (Vestibulocochlear)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537359/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Bruno Bordoni, Adekunle E. Omole, Daniel T. Daly; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J63",
+   "title": "Analysis of the human auditory nerve (Hearing Research, 1989, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2613564/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Spoendlin H, Schrott A; doi 10.1016/0378-5955(89)90056-7; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J64",
+   "title": "Morphology of the human inner ear and vestibulocochlear nerve assessed using 7 T MRI (MAGMA, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11790716/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Kingkarn Aphiwatthanasumet, Ketan Jethwa, Paul Glover, Gerard O’Donoghue, Dorothee Auer, Penny Gowland; doi 10.1007/s10334-024-01213-3; read through NCBI",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J65",
+   "title": "Gray's Anatomy, 1918 edition, page 1059: The Cochlear Nerve",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1059/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J66",
+   "title": "Age-related primary cochlear neuronal degeneration in human temporal bones (Journal of the Association for Research in Otolaryngology, 2011, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21748533/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Makary CA, Shin J, Kujawa SG, Liberman MC, Merchant SN; doi 10.1007/s10162-011-0283-2; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J67",
+   "title": "Cochlear Implants",
+   "url": "https://www.nidcd.nih.gov/health/cochlear-implants",
+   "licence": "Public domain unless otherwise stated on the page (NIDCD copyright policy)",
+   "credit": "National Institute on Deafness and Other Communication Disorders, National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J68",
+   "title": "Gray's Anatomy, 1918 edition, page 1058: The Spiral Organ of Corti; the Acoustic Nerve",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1058/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J69",
+   "title": "StatPearls: Vestibular Neuritis",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK549866/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Elizabeth Bowers, Andrew E. Sutton, Judith Borger; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J70",
+   "title": "StatPearls: Bell Palsy",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482290/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Marc H. Hohman, Matthew J. Warner, Matthew A. Varacallo; Copyright © 2024, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J71",
+   "title": "Anatomical Features of Intratemporal Course of Facial Nerve and its Variations (Cureus, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6171777/",
+   "licence": "CC BY 3.0; used for facts only, no text copied",
+   "credit": "Raja Kalaiarasi, Avvaru Satya Kiran, Chellappa Vijayakumar, Ramakrishnan Venkataramanan, Manusrut Manusrut, Ravi Prabhu; doi 10.7759/cureus.3085; read through NCBI",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J72",
+   "title": "StatPearls: Anatomy, Head and Neck, Chorda Tympani",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546586/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Ashnaa Rao, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J73",
+   "title": "StatPearls: Embryology, Ear",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557588/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Muhammad Helwany, Tafline C. Arbor, Prasanna Tadi; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J74",
+   "title": "Gray's Anatomy, 1918 edition, page 1057: The Spiral Organ of Corti",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1057/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J75",
+   "title": "Supernumerary human hair cells: signs of regeneration or impaired development? A field emission scanning electron microscopy study (Upsala Journal of Medical Sciences, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5361427/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Helge Rask-Andersen, Hao Li, Hubert Löwenheim, Marcus Müller, Kristian Pfaller, Annelies Schrott-Fischer, Rudolf Glueckert; doi 10.1080/03009734.2016.1271843; read through NCBI",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J76",
+   "title": "Hair cell transduction, tuning and synaptic transmission in the mammalian cochlea (Comprehensive Physiology, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5658794/",
+   "licence": "\"This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.\"; used for facts only",
+   "credit": "Robert Fettiplace; doi 10.1002/cphy.c160049; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J77",
+   "title": "StatPearls: Otoacoustic Emissions",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK580483/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Allen Young, Matthew Ng; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J78",
+   "title": "TRPA1 activation in non-sensory supporting cells contributes to regulation of cochlear sensitivity after acoustic trauma (Nature Communications, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10313773/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "A. Catalina Vélez-Ortega, Ruben Stepanyan, Stephanie E. Edelmann, and others; doi 10.1038/s41467-023-39589-w; read through NCBI",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J79",
+   "title": "Roles of supporting cells in the maintenance and regeneration of the damaged inner ear: A literature review (Journal of Otology, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11701326/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Jing-Ying Guo, Jun-Yi Xu, Shu-Sheng Gong, Guo-Peng Wang; doi 10.1016/j.joto.2024.07.007; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J80",
+   "title": "Macromolecular organization and fine structure of the human basilar membrane: relevance for cochlear implantation (Cell and Tissue Research, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4412841/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Wei Liu, Francesca Atturo, Robair Aldaya, Peter Santi, Sebahattin Cureoglu, Sabrina Obwegeser, Rudolf Glueckert, Kristian Pfaller, Annelies Schrott-Fischer, Helge Rask-Andersen; doi 10.1007/s00441-014-2098-z; read through NCBI",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J81",
+   "title": "Characterization of the human helicotrema: implications for cochlear duct length and frequency mapping (Journal of Otolaryngology - Head & Neck Surgery, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6945762/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Luke Helpard, Hao Li, Helge Rask-Andersen, Hanif M. Ladak, Sumit K. Agrawal; doi 10.1186/s40463-019-0398-8; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J82",
+   "title": "Tectorial membrane: structure, function, and its implications for hearing loss (Frontiers in Neurology, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12399869/",
+   "licence": "CC BY 4.0; used for facts only, no text copied",
+   "credit": "Panpan Bian, Jiong Dang, Bai-cheng Xu; doi 10.3389/fneur.2025.1630549; read through Europe PMC",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "J83",
+   "title": "Synaptopathy in the noise-exposed and aging cochlea (Hearing Research, 2015, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25769437/",
+   "licence": "No licence stated in the record; only the abstract was read, for facts",
+   "credit": "Kujawa SG, Liberman MC; doi 10.1016/j.heares.2015.02.009; read through Europe PMC",
+   "accessed": "2026-12-27"
+  }
+ ]
+}

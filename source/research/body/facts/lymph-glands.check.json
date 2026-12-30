@@ -1,0 +1,22 @@
+{
+ "about": "The second reading of the texts beside this file. ok: nothing to say. remark: something was corrected, reworded or noted.",
+ "checked_on": "2026-12-23",
+ "entries": {
+  "thyroid-gland": "remark",
+  "parotid-gland": "remark",
+  "palatine-tonsil": "remark",
+  "thoracic-duct": "remark",
+  "lymphatic-duct": "remark",
+  "aortic-lymph-nodes": "remark",
+  "neck-lymph-nodes": "remark",
+  "armpit-lymph-nodes": "remark",
+  "elbow-lymph-nodes": "remark",
+  "chest-lymph-nodes": "remark",
+  "iliac-lymph-nodes": "ok",
+  "groin-lymph-nodes": "remark",
+  "knee-lymph-nodes": "ok",
+  "arm-lymph-vessels": "ok",
+  "leg-lymph-vessels": "ok",
+  "fibular-artery": "remark"
+ }
+}

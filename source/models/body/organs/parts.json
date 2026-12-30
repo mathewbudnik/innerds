@@ -1,0 +1,1069 @@
+[
+ {
+  "id": "right-upper-lobe",
+  "name": "Right upper lobe of the lung",
+  "systems": [
+   "respiratory"
+  ],
+  "kind": "lung",
+  "status": "approximate",
+  "note": "Fitted from another man's lung: scaled, turned and bent to fill this chest, with its fissures moved by 4 to 5 mm on average so that this body's own bronchi and vessels lie in the lobes they belong to.",
+  "facts": [
+   {
+    "label": "Volume in this body",
+    "value": "464 ml, after a quiet breath out",
+    "source": "model"
+   },
+   {
+    "label": "Average lying down",
+    "value": "786 ml breathed in, 538 ml breathed out",
+    "source": "yamada-2020"
+   },
+   {
+    "label": "Lower edge",
+    "value": "The level fissure, which meets the 4th costal cartilage in front",
+    "source": "gray-1918"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "hra-lung-male",
+   "kim-2017",
+   "model",
+   "yamada-2020"
+  ]
+ },
+ {
+  "id": "right-middle-lobe",
+  "name": "Right middle lobe of the lung",
+  "systems": [
+   "respiratory"
+  ],
+  "kind": "lung",
+  "status": "approximate",
+  "note": "Fitted from another man's lung: scaled, turned and bent to fill this chest, with its fissures moved by 4 to 5 mm on average so that this body's own bronchi and vessels lie in the lobes they belong to.",
+  "facts": [
+   {
+    "label": "Volume in this body",
+    "value": "339 ml, after a quiet breath out",
+    "source": "model"
+   },
+   {
+    "label": "Average lying down",
+    "value": "383 ml breathed in, 283 ml breathed out",
+    "source": "yamada-2020"
+   },
+   {
+    "label": "Only on the right",
+    "value": "It lies between the two fissures of the right lung; the left lung has one fissure and no middle lobe",
+    "source": "gray-1918"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "hra-lung-male",
+   "kim-2017",
+   "model",
+   "yamada-2020"
+  ]
+ },
+ {
+  "id": "right-lower-lobe",
+  "name": "Right lower lobe of the lung",
+  "systems": [
+   "respiratory"
+  ],
+  "kind": "lung",
+  "status": "approximate",
+  "note": "Fitted from another man's lung: scaled, turned and bent to fill this chest, with its fissures moved by 4 to 5 mm on average so that this body's own bronchi and vessels lie in the lobes they belong to.",
+  "facts": [
+   {
+    "label": "Volume in this body",
+    "value": "593 ml, after a quiet breath out",
+    "source": "model"
+   },
+   {
+    "label": "Average lying down",
+    "value": "1117 ml breathed in, 640 ml breathed out",
+    "source": "yamada-2020"
+   },
+   {
+    "label": "Upper edge",
+    "value": "The slanting fissure, which starts at the back about 6 cm below the top of the lung",
+    "source": "gray-1918"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "hra-lung-male",
+   "kim-2017",
+   "model",
+   "yamada-2020"
+  ]
+ },
+ {
+  "id": "left-upper-lobe",
+  "name": "Left upper lobe of the lung",
+  "systems": [
+   "respiratory"
+  ],
+  "kind": "lung",
+  "status": "approximate",
+  "note": "Fitted from another man's lung: scaled, turned and bent to fill this chest, with its fissures moved by 4 to 5 mm on average so that this body's own bronchi and vessels lie in the lobes they belong to.",
+  "facts": [
+   {
+    "label": "Volume in this body",
+    "value": "589 ml, after a quiet breath out",
+    "source": "model"
+   },
+   {
+    "label": "Average lying down",
+    "value": "1009 ml breathed in, 685 ml breathed out",
+    "source": "yamada-2020"
+   },
+   {
+    "label": "Notch for the heart",
+    "value": "At the 4th costal cartilage its front edge swings out about 3.5 cm round the heart; the small tongue below the notch is called the lingula",
+    "source": "complete-anatomy"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "complete-anatomy",
+   "hra-lung-male",
+   "kim-2017",
+   "model",
+   "yamada-2020"
+  ]
+ },
+ {
+  "id": "left-lower-lobe",
+  "name": "Left lower lobe of the lung",
+  "systems": [
+   "respiratory"
+  ],
+  "kind": "lung",
+  "status": "approximate",
+  "note": "Fitted from another man's lung: scaled, turned and bent to fill this chest, with its fissures moved by 4 to 5 mm on average so that this body's own bronchi and vessels lie in the lobes they belong to.",
+  "facts": [
+   {
+    "label": "Volume in this body",
+    "value": "663 ml, after a quiet breath out",
+    "source": "model"
+   },
+   {
+    "label": "Average lying down",
+    "value": "991 ml breathed in, 543 ml breathed out",
+    "source": "yamada-2020"
+   },
+   {
+    "label": "Upper edge",
+    "value": "The slanting fissure, which starts at the back about 6 cm below the top of the lung",
+    "source": "gray-1918"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "hra-lung-male",
+   "kim-2017",
+   "model",
+   "yamada-2020"
+  ]
+ },
+ {
+  "id": "thyroid-gland",
+  "name": "Thyroid gland",
+  "systems": [
+   "endocrine"
+  ],
+  "kind": "gland",
+  "status": "schematic",
+  "note": "Drawn from published size and position into the room this body leaves for it, not copied from a scan, so its exact outline is a guess; the great neck vessels of this body lie in front of its lower ends, where they usually lie behind them.",
+  "facts": [
+   {
+    "label": "Volume in this body",
+    "value": "8.5 ml",
+    "source": "model"
+   },
+   {
+    "label": "Typical volume in men",
+    "value": "9 ml by ultrasound, from 4 to 19",
+    "source": "lin-2023"
+   },
+   {
+    "label": "Where it sits",
+    "value": "Its bridge crosses the 2nd and 3rd rings of the trachea; its lobes reach down to the 5th or 6th",
+    "source": "gray-1918"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "gurleyik-2012",
+   "lin-2023",
+   "model",
+   "morna-2020"
+  ]
+ },
+ {
+  "id": "left-parotid-gland",
+  "name": "Left parotid gland",
+  "systems": [
+   "digestive"
+  ],
+  "kind": "gland",
+  "status": "schematic",
+  "note": "Drawn from published size and position into the room this body leaves for it, not copied from a scan, and only about a third of the average size, because there is little of that room between the mandible, the ear and the sternocleidomastoid.",
+  "facts": [
+   {
+    "label": "Volume in this body",
+    "value": "9 ml",
+    "source": "model"
+   },
+   {
+    "label": "Average in men",
+    "value": "28 ml by MRI",
+    "source": "brzoska-2022"
+   },
+   {
+    "label": "Its duct",
+    "value": "Runs forward over the masseter and opens into the mouth beside the second upper molar tooth",
+    "source": "gray-1918"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "brzoska-2022",
+   "chason-2024",
+   "erbil-2007",
+   "gray-1918",
+   "model"
+  ]
+ },
+ {
+  "id": "left-palatine-tonsil",
+  "name": "Left palatine tonsil",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "gland",
+  "status": "schematic",
+  "note": "Drawn from published size and position into the room this body leaves for it, not copied from a scan, so its exact outline and its pits are a guess.",
+  "facts": [
+   {
+    "label": "Volume in this body",
+    "value": "2.6 ml",
+    "source": "model"
+   },
+   {
+    "label": "Average in adults",
+    "value": "3.0 ml by MRI",
+    "source": "mao-2025"
+   },
+   {
+    "label": "Longest side",
+    "value": "About 20 mm",
+    "source": "fenech-2026"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "fenech-2026",
+   "gray-1918",
+   "mao-2025",
+   "model"
+  ]
+ },
+ {
+  "id": "right-parotid-gland",
+  "name": "Right parotid gland",
+  "systems": [
+   "digestive"
+  ],
+  "kind": "gland",
+  "status": "schematic",
+  "note": "Drawn from published size and position into the room this body leaves for it, not copied from a scan, and only about a third of the average size, because there is little of that room between the mandible, the ear and the sternocleidomastoid.",
+  "facts": [
+   {
+    "label": "Volume in this body",
+    "value": "9 ml",
+    "source": "model"
+   },
+   {
+    "label": "Average in men",
+    "value": "28 ml by MRI",
+    "source": "brzoska-2022"
+   },
+   {
+    "label": "Its duct",
+    "value": "Runs forward over the masseter and opens into the mouth beside the second upper molar tooth",
+    "source": "gray-1918"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "brzoska-2022",
+   "chason-2024",
+   "erbil-2007",
+   "gray-1918",
+   "model"
+  ]
+ },
+ {
+  "id": "right-palatine-tonsil",
+  "name": "Right palatine tonsil",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "gland",
+  "status": "schematic",
+  "note": "Drawn from published size and position into the room this body leaves for it, not copied from a scan, so its exact outline and its pits are a guess.",
+  "facts": [
+   {
+    "label": "Volume in this body",
+    "value": "2.6 ml",
+    "source": "model"
+   },
+   {
+    "label": "Average in adults",
+    "value": "3.0 ml by MRI",
+    "source": "mao-2025"
+   },
+   {
+    "label": "Longest side",
+    "value": "About 20 mm",
+    "source": "fenech-2026"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "fenech-2026",
+   "gray-1918",
+   "mao-2025",
+   "model"
+  ]
+ },
+ {
+  "id": "thoracic-duct",
+  "name": "Thoracic duct",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "Laid along the published course between this body's own vessels and spine, with its many side branches reduced to the six main trunks; it starts one vertebra higher than Gray describes and so is only 37 cm long, because the root of the right renal artery is sunk into this spine.",
+  "facts": [
+   {
+    "label": "Usual length",
+    "value": "38 to 45 cm",
+    "source": "gray-1918"
+   },
+   {
+    "label": "Where it starts",
+    "value": "As a small sac in front of the spine in about half of people, mostly between the 12th thoracic and the 2nd lumbar vertebra",
+    "source": "plutecki-2024"
+   },
+   {
+    "label": "Where it ends",
+    "value": "In the angle between the left neck and arm veins in 45% of people",
+    "source": "plutecki-2024"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "model",
+   "padberg-2026",
+   "plutecki-2024"
+  ]
+ },
+ {
+  "id": "right-lymphatic-duct",
+  "name": "Right lymphatic duct",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "Drawn from published descriptions as one short duct with three trunks, although these trunks often open into the veins separately.",
+  "facts": [
+   {
+    "label": "Length",
+    "value": "About 1.25 cm",
+    "source": "gray-1918"
+   },
+   {
+    "label": "Width at its end",
+    "value": "4.0 mm on average",
+    "source": "kammerer-2016"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "kammerer-2016",
+   "kanavaros-2024",
+   "model"
+  ]
+ },
+ {
+  "id": "aortic-lymph-nodes",
+  "name": "Lymph nodes along the belly aorta",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan.",
+  "facts": [
+   {
+    "label": "In this body",
+    "value": "26 nodes, 8 to 12 mm long",
+    "source": "model"
+   },
+   {
+    "label": "Usual number",
+    "value": "26, from 15 to 48, in a surgical study of women",
+    "source": "panici-1992"
+   },
+   {
+    "label": "Greatest normal width",
+    "value": "9 mm high up, 11 mm lower down",
+    "source": "dorfman-1991"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "donners-2021",
+   "dorfman-1991",
+   "gray-1918",
+   "model",
+   "panici-1992",
+   "takiar-2013"
+  ]
+ },
+ {
+  "id": "left-neck-lymph-nodes",
+  "name": "Left neck lymph nodes",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan, and the few nodes in front of and behind the ear are left out.",
+  "facts": [
+   {
+    "label": "In this body",
+    "value": "24 nodes, 8 to 16 mm long",
+    "source": "model"
+   },
+   {
+    "label": "Usual number",
+    "value": "About 24 on each side, counted in cadavers",
+    "source": "friedman-1999"
+   },
+   {
+    "label": "Shape",
+    "value": "Oval and flat, about a third as thick as long",
+    "source": "okumus-2017"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "donners-2021",
+   "friedman-1999",
+   "gray-1918",
+   "model",
+   "okumus-2017"
+  ]
+ },
+ {
+  "id": "right-neck-lymph-nodes",
+  "name": "Right neck lymph nodes",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan, and the few nodes in front of and behind the ear are left out.",
+  "facts": [
+   {
+    "label": "In this body",
+    "value": "24 nodes, 8 to 16 mm long",
+    "source": "model"
+   },
+   {
+    "label": "Usual number",
+    "value": "About 24 on each side, counted in cadavers",
+    "source": "friedman-1999"
+   },
+   {
+    "label": "Shape",
+    "value": "Oval and flat, about a third as thick as long",
+    "source": "okumus-2017"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "donners-2021",
+   "friedman-1999",
+   "gray-1918",
+   "model",
+   "okumus-2017"
+  ]
+ },
+ {
+  "id": "left-armpit-lymph-nodes",
+  "name": "Left armpit lymph nodes",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan.",
+  "facts": [
+   {
+    "label": "In this body",
+    "value": "23 nodes, 7 to 16 mm long",
+    "source": "model"
+   },
+   {
+    "label": "Usual number",
+    "value": "20 to 30",
+    "source": "gray-1918"
+   },
+   {
+    "label": "Longest side",
+    "value": "16 mm on average for those that ultrasound shows",
+    "source": "igual-rouilleault-2026"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "donners-2021",
+   "gray-1918",
+   "igual-rouilleault-2026",
+   "model"
+  ]
+ },
+ {
+  "id": "right-armpit-lymph-nodes",
+  "name": "Right armpit lymph nodes",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan.",
+  "facts": [
+   {
+    "label": "In this body",
+    "value": "23 nodes, 7 to 16 mm long",
+    "source": "model"
+   },
+   {
+    "label": "Usual number",
+    "value": "20 to 30",
+    "source": "gray-1918"
+   },
+   {
+    "label": "Longest side",
+    "value": "16 mm on average for those that ultrasound shows",
+    "source": "igual-rouilleault-2026"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "donners-2021",
+   "gray-1918",
+   "igual-rouilleault-2026",
+   "model"
+  ]
+ },
+ {
+  "id": "left-elbow-lymph-nodes",
+  "name": "Left elbow lymph nodes",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "The number of nodes follows published descriptions, but their size is a guess because no published one was found.",
+  "facts": [
+   {
+    "label": "In this body",
+    "value": "2 nodes, 8 to 10 mm long",
+    "source": "model"
+   },
+   {
+    "label": "Usual number",
+    "value": "One or two, just above the inner knob of the elbow",
+    "source": "gray-1918"
+   },
+   {
+    "label": "What they drain",
+    "value": "In 21% of 1,400 patients, lymph from a spot on the hand or forearm reached them first",
+    "source": "fanning-2024"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "fanning-2024",
+   "gray-1918",
+   "model"
+  ]
+ },
+ {
+  "id": "right-elbow-lymph-nodes",
+  "name": "Right elbow lymph nodes",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "The number of nodes follows published descriptions, but their size is a guess because no published one was found.",
+  "facts": [
+   {
+    "label": "In this body",
+    "value": "2 nodes, 8 to 10 mm long",
+    "source": "model"
+   },
+   {
+    "label": "Usual number",
+    "value": "One or two, just above the inner knob of the elbow",
+    "source": "gray-1918"
+   },
+   {
+    "label": "What they drain",
+    "value": "In 21% of 1,400 patients, lymph from a spot on the hand or forearm reached them first",
+    "source": "fanning-2024"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "fanning-2024",
+   "gray-1918",
+   "model"
+  ]
+ },
+ {
+  "id": "left-chest-lymph-nodes",
+  "name": "Left chest lymph nodes",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan, and only those round the trachea, its branches and the aorta are shown.",
+  "facts": [
+   {
+    "label": "In this body",
+    "value": "14 nodes, 7 to 19 mm long",
+    "source": "model"
+   },
+   {
+    "label": "Usual number",
+    "value": "23 on both sides together, from 11 to 54",
+    "source": "ziyade-2013"
+   },
+   {
+    "label": "Largest",
+    "value": "The ones under the fork of the trachea, with a median length of 27 mm",
+    "source": "ziyade-2013"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "model",
+   "ziyade-2013"
+  ]
+ },
+ {
+  "id": "right-chest-lymph-nodes",
+  "name": "Right chest lymph nodes",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan, and only those round the trachea, its branches and the aorta are shown.",
+  "facts": [
+   {
+    "label": "In this body",
+    "value": "13 nodes, 8 to 24 mm long",
+    "source": "model"
+   },
+   {
+    "label": "Usual number",
+    "value": "23 on both sides together, from 11 to 54",
+    "source": "ziyade-2013"
+   },
+   {
+    "label": "Largest",
+    "value": "The ones under the fork of the trachea, with a median length of 27 mm",
+    "source": "ziyade-2013"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "model",
+   "ziyade-2013"
+  ]
+ },
+ {
+  "id": "left-iliac-lymph-nodes",
+  "name": "Left pelvic lymph nodes",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan, and they are drawn larger than most real ones, half of which are under about 4 mm, so that they can be seen.",
+  "facts": [
+   {
+    "label": "In this body",
+    "value": "23 nodes, 6 to 10 mm long",
+    "source": "model"
+   },
+   {
+    "label": "Usual number",
+    "value": "46 on both sides together",
+    "source": "tunksakul-2025"
+   },
+   {
+    "label": "Normal thickness",
+    "value": "Mostly 5 mm or less, seldom more than 10",
+    "source": "vinnicombe-1995"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "donners-2021",
+   "gray-1918",
+   "model",
+   "tunksakul-2025",
+   "vinnicombe-1995"
+  ]
+ },
+ {
+  "id": "right-iliac-lymph-nodes",
+  "name": "Right pelvic lymph nodes",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan, and they are drawn larger than most real ones, half of which are under about 4 mm, so that they can be seen.",
+  "facts": [
+   {
+    "label": "In this body",
+    "value": "23 nodes, 6 to 10 mm long",
+    "source": "model"
+   },
+   {
+    "label": "Usual number",
+    "value": "46 on both sides together",
+    "source": "tunksakul-2025"
+   },
+   {
+    "label": "Normal thickness",
+    "value": "Mostly 5 mm or less, seldom more than 10",
+    "source": "vinnicombe-1995"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "donners-2021",
+   "gray-1918",
+   "model",
+   "tunksakul-2025",
+   "vinnicombe-1995"
+  ]
+ },
+ {
+  "id": "left-groin-lymph-nodes",
+  "name": "Left groin lymph nodes",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan.",
+  "facts": [
+   {
+    "label": "In this body",
+    "value": "16 nodes, 9 to 15 mm long",
+    "source": "model"
+   },
+   {
+    "label": "Usual number",
+    "value": "14 under the skin and 2 deep on each side",
+    "source": "de-carvalho-2011"
+   },
+   {
+    "label": "Where they lie",
+    "value": "99% are within 6 cm of the point where the great saphenous vein ends",
+    "source": "marshall-2020"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "de-carvalho-2011",
+   "donners-2021",
+   "gray-1918",
+   "marshall-2020",
+   "model"
+  ]
+ },
+ {
+  "id": "right-groin-lymph-nodes",
+  "name": "Right groin lymph nodes",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan.",
+  "facts": [
+   {
+    "label": "In this body",
+    "value": "16 nodes, 9 to 15 mm long",
+    "source": "model"
+   },
+   {
+    "label": "Usual number",
+    "value": "14 under the skin and 2 deep on each side",
+    "source": "de-carvalho-2011"
+   },
+   {
+    "label": "Where they lie",
+    "value": "99% are within 6 cm of the point where the great saphenous vein ends",
+    "source": "marshall-2020"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "de-carvalho-2011",
+   "donners-2021",
+   "gray-1918",
+   "marshall-2020",
+   "model"
+  ]
+ },
+ {
+  "id": "left-knee-lymph-nodes",
+  "name": "Left knee lymph nodes",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan.",
+  "facts": [
+   {
+    "label": "In this body",
+    "value": "6 nodes, 7 to 10 mm long",
+    "source": "model"
+   },
+   {
+    "label": "Usual number",
+    "value": "Six or seven",
+    "source": "gray-1918"
+   },
+   {
+    "label": "Size",
+    "value": "About 8 x 7 x 6 mm where MRI shows them, which is in 37% of knees",
+    "source": "musters-2011"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "model",
+   "musters-2011"
+  ]
+ },
+ {
+  "id": "right-knee-lymph-nodes",
+  "name": "Right knee lymph nodes",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "The number and size of the nodes follow published counts, but their exact places were chosen to fit this body and are not from a scan.",
+  "facts": [
+   {
+    "label": "In this body",
+    "value": "6 nodes, 7 to 10 mm long",
+    "source": "model"
+   },
+   {
+    "label": "Usual number",
+    "value": "Six or seven",
+    "source": "gray-1918"
+   },
+   {
+    "label": "Size",
+    "value": "About 8 x 7 x 6 mm where MRI shows them, which is in 37% of knees",
+    "source": "musters-2011"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "model",
+   "musters-2011"
+  ]
+ },
+ {
+  "id": "left-arm-lymph-vessels",
+  "name": "Left arm lymph vessels",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "Only five main collecting vessels are drawn where a real arm has many more, and their beads, the stretches from valve to valve, are longer than the 1 to 3 mm measured in the head and neck; no figure for a limb was found.",
+  "facts": [
+   {
+    "label": "Course",
+    "value": "They follow the thumb-side, middle and little-finger-side veins of the arm",
+    "source": "gray-1918"
+   },
+   {
+    "label": "Where they join",
+    "value": "More than 90% of the forearm channels run on to the inner side of the upper arm",
+    "source": "granoff-2022"
+   },
+   {
+    "label": "In this body",
+    "value": "The longest is 50 cm",
+    "source": "model"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "chang-2026",
+   "granoff-2022",
+   "gray-1918",
+   "model",
+   "suami-2007"
+  ]
+ },
+ {
+  "id": "left-leg-lymph-vessels",
+  "name": "Left leg lymph vessels",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "Only five main collecting vessels are drawn where a real leg has many more, and their beads, the stretches from valve to valve, are longer than the 1 to 3 mm measured in the head and neck; no figure for a limb was found.",
+  "facts": [
+   {
+    "label": "Width",
+    "value": "0.2 to 2.2 mm",
+    "source": "pan-2013"
+   },
+   {
+    "label": "Two ways up",
+    "value": "Only the vessels behind the outer ankle pass through the nodes behind the knee; the others go straight to the groin",
+    "source": "shinaoka-2020"
+   },
+   {
+    "label": "In this body",
+    "value": "The longest is 83 cm",
+    "source": "model"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "chang-2026",
+   "gray-1918",
+   "hasselhof-2016",
+   "model",
+   "pan-2013",
+   "shinaoka-2020",
+   "shinaoka-2023"
+  ]
+ },
+ {
+  "id": "right-arm-lymph-vessels",
+  "name": "Right arm lymph vessels",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "Only five main collecting vessels are drawn where a real arm has many more, and their beads, the stretches from valve to valve, are longer than the 1 to 3 mm measured in the head and neck; no figure for a limb was found.",
+  "facts": [
+   {
+    "label": "Course",
+    "value": "They follow the thumb-side, middle and little-finger-side veins of the arm",
+    "source": "gray-1918"
+   },
+   {
+    "label": "Where they join",
+    "value": "More than 90% of the forearm channels run on to the inner side of the upper arm",
+    "source": "granoff-2022"
+   },
+   {
+    "label": "In this body",
+    "value": "The longest is 50 cm",
+    "source": "model"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "chang-2026",
+   "granoff-2022",
+   "gray-1918",
+   "model",
+   "suami-2007"
+  ]
+ },
+ {
+  "id": "right-leg-lymph-vessels",
+  "name": "Right leg lymph vessels",
+  "systems": [
+   "lymphatic"
+  ],
+  "kind": "lymph",
+  "status": "schematic",
+  "note": "Only five main collecting vessels are drawn where a real leg has many more, and their beads, the stretches from valve to valve, are longer than the 1 to 3 mm measured in the head and neck; no figure for a limb was found.",
+  "facts": [
+   {
+    "label": "Width",
+    "value": "0.2 to 2.2 mm",
+    "source": "pan-2013"
+   },
+   {
+    "label": "Two ways up",
+    "value": "Only the vessels behind the outer ankle pass through the nodes behind the knee; the others go straight to the groin",
+    "source": "shinaoka-2020"
+   },
+   {
+    "label": "In this body",
+    "value": "The longest is 83 cm",
+    "source": "model"
+   }
+  ],
+  "sources": [
+   "bodyparts3d",
+   "chang-2026",
+   "gray-1918",
+   "hasselhof-2016",
+   "model",
+   "pan-2013",
+   "shinaoka-2020",
+   "shinaoka-2023"
+  ]
+ }
+]

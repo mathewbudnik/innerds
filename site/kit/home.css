@@ -1,0 +1,363 @@
+/* The home page: words over the atlas of the body (home.js). Phone first; from 900 px on a column at each side. */
+html {
+  scroll-behavior: smooth;
+}
+.hm {
+  position: relative;
+  pointer-events: none; /* between the words one has the body in hand */
+  font-size: 16px;
+  line-height: 24px;
+  transition:
+    opacity 180ms linear,
+    visibility 0s;
+}
+.hm[data-off] {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  transition-delay: 0s, 180ms;
+}
+.hm :is(a, section, nav) {
+  pointer-events: auto;
+}
+.hm :is(h1, p, ul) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.hm a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 150ms linear;
+}
+.hm a:focus-visible {
+  outline: 2px solid var(--fg);
+  outline-offset: 2px;
+}
+
+/* ---- the name, behind the body, which stands in front of its letters ---- */
+body {
+  --size: min(22.4vw, 38svh);
+  --under: calc(var(--size) * 0.3); /* the head reaches into the letters from below, between the E and the R, so that all can be read */
+  --beside: calc(var(--size) * 0.42);
+}
+.hm-word {
+  position: absolute;
+  inset: 64px 0 auto;
+  margin: 0;
+  font-size: var(--size);
+  line-height: 0.74;
+  font-weight: 900;
+  letter-spacing: -0.035em;
+  text-indent: -0.035em; /* the space after the last letter */
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--fg);
+  user-select: none;
+  transition:
+    opacity 180ms linear,
+    visibility 0s;
+}
+.hm-word[data-off] {
+  opacity: 0;
+  visibility: hidden;
+  transition-delay: 0s, 180ms;
+}
+
+/* ---- the atlas under it ---- */
+.hm-first,
+.ex[data-home] {
+  min-height: max(100svh, 560px);
+}
+.ex[data-home] {
+  background: none;
+  position: absolute; /* it scrolls along with the page */
+  inset: 0 0 auto;
+  isolation: isolate;
+}
+.ex[data-home] > :not(.ex-stage, .ex-tag, .hm-room) {
+  display: none;
+}
+.ex[data-home] .ex-stage {
+  transition: none; /* it is the picture before it that fades */
+}
+.ex[data-home] :is(.ex-stage, canvas) {
+  touch-action: pan-y !important; /* the camera controls set theirs on the element */
+}
+.ex:not([data-home]) > :is(.ex-top, .ex-panel, .ex-view, .ex-bar, .ex-strip:not([data-off])) {
+  animation: hm-in 280ms 160ms linear backwards; /* once the words are nearly gone */
+}
+@keyframes hm-in {
+  from {
+    opacity: 0;
+  }
+}
+.hm-room {
+  position: absolute;
+  visibility: hidden;
+}
+.hm-top {
+  inset: 0 0 auto;
+}
+.hm-bottom {
+  inset: auto 0 0;
+}
+.hm-left {
+  inset: 0 auto 0 0;
+}
+.hm-right {
+  inset: 0 0 0 auto;
+}
+.ex:not([data-home]) > .hm-room {
+  display: none;
+}
+
+/* ---- the first screen ---- */
+.hm-first {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.hm-head {
+  flex: none;
+  box-sizing: border-box;
+  height: 56px;
+  padding: 0 max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left));
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  font-size: 15px;
+}
+.hm-head nav {
+  flex: none;
+  display: flex;
+  gap: 20px;
+}
+.hm-head a {
+  padding: 12px 0;
+  color: #b9b9be;
+}
+.hm-stage {
+  position: relative;
+  flex: 1;
+  min-height: 200px;
+  margin: var(--under) 0 0 var(--beside);
+}
+.hm-stage img {
+  position: absolute;
+  left: 50%;
+  height: 100%;
+  width: auto;
+  max-width: none;
+  translate: -50%;
+  transition: opacity 400ms linear;
+}
+.hm-first {
+  overflow: clip; /* the picture is wider than a phone */
+}
+.hm-stage[data-live] img {
+  opacity: 0;
+}
+.hm-intro {
+  flex: none;
+  padding: 12px max(16px, env(safe-area-inset-right)) 8px max(16px, env(safe-area-inset-left));
+  background: var(--bg);
+}
+.hm h1 {
+  font-size: 26px;
+  line-height: 30px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+.hm-intro > p {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 20px;
+  color: #b9b9be;
+}
+.hm .hm-go {
+  box-sizing: border-box;
+  height: 48px;
+  margin: 16px 0;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 600;
+}
+.hm .hm-go:active {
+  background: var(--accent-dim);
+}
+.hm-row {
+  min-height: 51px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid #2c2c31;
+}
+.hm-row span {
+  font-size: 14px;
+  line-height: 18px;
+  text-align: right;
+  text-wrap: balance;
+  color: #b9b9be;
+}
+
+@media (max-width: 359.98px) {
+  .hm-head {
+    font-size: 14px;
+  }
+  .hm-head nav {
+    gap: 16px;
+  }
+}
+@media (max-width: 319.98px) {
+  .hm-head {
+    flex-wrap: wrap; /* a phone at 200 percent */
+    height: auto;
+    padding-top: 16px;
+    row-gap: 0;
+  }
+}
+
+/* ---- the organs ---- */
+.hm-organs {
+  position: relative;
+  padding: 16px max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  background: var(--bg);
+}
+.hm-organs a {
+  display: flex;
+  align-items: center;
+  height: 47px;
+  border-top: 1px solid #2c2c31;
+}
+.hm-organs .hm-group {
+  margin-top: 16px;
+}
+@media (hover: hover) {
+  .hm :is(.hm-head, .hm-organs) a:hover,
+  .hm-row:hover {
+    color: var(--accent);
+  }
+  .hm .hm-go:hover {
+    background: #98c8e1;
+  }
+}
+
+/* ---- a phone on its side: the words at the left, the body at the right ---- */
+@media (min-width: 560px) and (max-width: 899.98px) and (max-height: 499.98px) {
+  .hm-first,
+  .ex[data-home] {
+    min-height: max(100svh, 376px);
+  }
+  body {
+    --size: 32px;
+  }
+  .hm-word {
+    inset: 16px auto auto 16px;
+    text-indent: 0;
+  }
+  .hm-first {
+    justify-content: flex-start;
+  }
+  .hm-stage {
+    position: absolute;
+    margin: 0;
+    inset: 0 0 0 384px;
+  }
+  .hm-intro {
+    width: 344px;
+    padding-top: 0;
+    background: none;
+  }
+}
+
+/* ---- a computer: the words at the foot of the page, the body between them ---- */
+@media (min-width: 900px) {
+  .hm-word {
+    inset-block-start: 72px;
+  }
+  .hm-first,
+  .ex[data-home] {
+    min-height: max(100svh, 640px);
+  }
+  .hm-head {
+    padding: 0 40px;
+  }
+  .hm-stage {
+    position: absolute;
+    margin: 0;
+    inset: calc(72px + var(--under)) 0 0 344px; /* the body stands beside the words */
+  }
+  .hm-intro {
+    position: absolute;
+    left: 40px;
+    bottom: 32px;
+    width: 328px;
+    padding: 0;
+    background: none;
+  }
+  .hm h1 {
+    font-size: 36px;
+    line-height: 40px;
+  }
+  .hm-intro > p {
+    margin-top: 12px;
+  }
+  .hm-organs ul {
+    columns: 4;
+    column-gap: 40px;
+    padding: 0 24px;
+  }
+  .hm-organs li {
+    break-inside: avoid;
+  }
+  .hm-organs .hm-group {
+    margin-top: 0;
+  }
+}
+@media (min-width: 1240px) {
+  .hm-stage {
+    left: var(--beside);
+  }
+  .hm-more {
+    display: none;
+  }
+  .hm-organs {
+    position: absolute;
+    right: 40px;
+    bottom: 32px;
+    padding: 0;
+    background: none;
+  }
+  .hm-organs ul {
+    display: grid;
+    grid: repeat(8, 32px) / auto-flow auto;
+    column-gap: 32px;
+    padding: 0;
+  }
+  .hm-organs a {
+    height: 32px;
+    border: 0;
+    font-size: 15px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hm,
+  .hm-word,
+  .hm *,
+  .ex > * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

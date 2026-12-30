@@ -1,0 +1,304 @@
+[
+ {
+  "id": "left-olfactory-nerve",
+  "name": "Left olfactory bulb and tract",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "Modeled from descriptions; in this body the brain sits higher above the ethmoid bone than in life, so the front of the tract hangs free where it should lie against the frontal lobe, and the fine threads from the lining of the nose are not shown.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "sp-cn1",
+   "low-2024"
+  ]
+ },
+ {
+  "id": "right-olfactory-nerve",
+  "name": "Right olfactory bulb and tract",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "Modeled from descriptions; in this body the brain sits higher above the ethmoid bone than in life, so the front of the tract hangs free where it should lie against the frontal lobe, and the fine threads from the lining of the nose are not shown.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "sp-cn1",
+   "low-2024"
+  ]
+ },
+ {
+  "id": "left-eye-socket-nerves",
+  "name": "Nerves of the left eye socket",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "The original body has these nerves only in and just behind the eye socket; the way of the oculomotor and trochlear nerves back to the brainstem was modeled from descriptions.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "sp-cn3",
+   "sp-cn4",
+   "tomala-2026",
+   "koshiishi-2026"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "right-eye-socket-nerves",
+  "name": "Nerves of the right eye socket",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "The original body has these nerves only in and just behind the eye socket; the way of the oculomotor and trochlear nerves back to the brainstem was modeled from descriptions.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "sp-cn3",
+   "sp-cn4",
+   "tomala-2026",
+   "koshiishi-2026"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "left-abducens-nerve",
+  "name": "Left abducens nerve",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "Modeled from descriptions and fitted between the bones and vessels of this body.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "sp-cn6",
+   "bach-2025"
+  ]
+ },
+ {
+  "id": "right-abducens-nerve",
+  "name": "Right abducens nerve",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "Modeled from descriptions and fitted between the bones and vessels of this body.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "sp-cn6",
+   "bach-2025"
+  ]
+ },
+ {
+  "id": "left-vestibulocochlear-nerve",
+  "name": "Left vestibulocochlear nerve",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "Modeled from descriptions; it ends in the temporal bone, because this body has no inner ear.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "sp-cn8",
+   "reimann-2024"
+  ]
+ },
+ {
+  "id": "right-vestibulocochlear-nerve",
+  "name": "Right vestibulocochlear nerve",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "Modeled from descriptions; it ends in the temporal bone, because this body has no inner ear.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "sp-cn8",
+   "reimann-2024"
+  ]
+ },
+ {
+  "id": "left-glossopharyngeal-nerve",
+  "name": "Left glossopharyngeal nerve",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "Modeled from descriptions and fitted between the vessels of this body; only the larger branches are shown.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "sp-cn9",
+   "wang-2016",
+   "triantafyllou-2025"
+  ]
+ },
+ {
+  "id": "right-glossopharyngeal-nerve",
+  "name": "Right glossopharyngeal nerve",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "Modeled from descriptions and fitted between the vessels of this body; only the larger branches are shown.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "sp-cn9",
+   "wang-2016",
+   "triantafyllou-2025"
+  ]
+ },
+ {
+  "id": "left-hypoglossal-nerve",
+  "name": "Left hypoglossal nerve",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "Modeled from descriptions; the canal through the occipital bone is closed in this skull, so the nerve runs through solid bone there, and its links with the upper cervical nerves are left out.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "sp-cn12",
+   "guarna-2023",
+   "fenech-2025",
+   "delaey-2017"
+  ]
+ },
+ {
+  "id": "right-hypoglossal-nerve",
+  "name": "Right hypoglossal nerve",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "Modeled from descriptions; the canal through the occipital bone is closed in this skull, so the nerve runs through solid bone there, and its links with the upper cervical nerves are left out.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "sp-cn12",
+   "guarna-2023",
+   "fenech-2025",
+   "delaey-2017"
+  ]
+ },
+ {
+  "id": "left-sympathetic-trunk",
+  "name": "Left sympathetic trunk",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "The fine links between the three neck ganglia and the cervical nerves were modeled from descriptions; each stands for one or more threads that vary from person to person.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "mitsuoka-2017"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "right-sympathetic-trunk",
+  "name": "Right sympathetic trunk",
+  "systems": [
+   "nervous"
+  ],
+  "kind": "nerve",
+  "status": "schematic",
+  "note": "The fine links between the three neck ganglia and the cervical nerves were modeled from descriptions; each stands for one or more threads that vary from person to person.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "mitsuoka-2017"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "left-submandibular-gland",
+  "name": "Left submandibular gland",
+  "systems": [
+   "digestive"
+  ],
+  "kind": "duct",
+  "status": "schematic",
+  "note": "The gland was modeled anew below the edge of the mandible, at about half the usual size, and its duct was added from descriptions.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "sp-submandibular",
+   "wang-2020"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "right-submandibular-gland",
+  "name": "Right submandibular gland",
+  "systems": [
+   "digestive"
+  ],
+  "kind": "duct",
+  "status": "schematic",
+  "note": "The gland was modeled anew below the edge of the mandible, at about half the usual size, and its duct was added from descriptions.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "sp-submandibular",
+   "wang-2020"
+  ],
+  "in_place_of": []
+ },
+ {
+  "id": "parathyroid-glands",
+  "name": "Parathyroid glands",
+  "systems": [
+   "endocrine"
+  ],
+  "kind": "gland",
+  "status": "schematic",
+  "note": "Modeled from descriptions; four are usual, but their number and their places on the thyroid gland vary from person to person.",
+  "facts": [],
+  "sources": [
+   "bodyparts3d",
+   "gray-1918",
+   "chiardi-2025"
+  ]
+ }
+]

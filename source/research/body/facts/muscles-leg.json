@@ -1,0 +1,2090 @@
+{
+ "parts": {
+  "foot-lumbricals": {
+   "summary": "Four small muscles in the sole, one for each of the smaller toes. They start on a tendon instead of a bone, and each can bend its toe at the base and straighten it farther out at the same time.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends toes 2 to 5 at the base (flexion) and straightens the joints beyond it (extension)",
+     "source": "L1"
+    },
+    {
+     "label": "Starts at",
+     "value": "Tendons of the flexor digitorum longus, not bone",
+     "source": "L2"
+    },
+    {
+     "label": "Ends at",
+     "value": "Inner side of the extensor expansions, the tendon sheets on top of toes 2 to 5",
+     "source": "L1"
+    },
+    {
+     "label": "Nerve",
+     "value": "Medial plantar nerve for the first, lateral plantar nerve for the other three",
+     "source": "L1"
+    }
+   ],
+   "sources": [
+    "L1",
+    "L2",
+    "L53"
+   ]
+  },
+  "foot-plantar-interossei": {
+   "summary": "Three muscles in the deepest layer of the sole, one for each of the three outer toes. They close those toes in toward the second, help bend them at the base and help straighten them farther out.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Pulls toes 3 to 5 toward the second toe (adduction)",
+     "source": "L55"
+    },
+    {
+     "label": "Starts at",
+     "value": "Inner sides of metatarsals 3 to 5, the long bones behind those toes",
+     "source": "L1"
+    },
+    {
+     "label": "Ends at",
+     "value": "Proximal phalanges of the same three toes",
+     "source": "L1"
+    },
+    {
+     "label": "Nerve",
+     "value": "Lateral plantar nerve",
+     "source": "L1"
+    }
+   ],
+   "sources": [
+    "L1",
+    "L51",
+    "L55"
+   ]
+  },
+  "foot-abductor-digiti-minimi": {
+   "summary": "Lies along the outer edge of the sole, from the heel to the little toe. It pulls that toe away from its neighbor, bends it at the base and helps hold up the outer arch of the foot.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Pulls the little toe away from the fourth (abduction) and bends it at the base (flexion)",
+     "source": "L55"
+    },
+    {
+     "label": "Starts at",
+     "value": "Calcaneus and plantar aponeurosis, the tough sheet in the sole",
+     "source": "L1"
+    },
+    {
+     "label": "Ends at",
+     "value": "Outer side of the base of the little toe's proximal phalanx",
+     "source": "L52"
+    },
+    {
+     "label": "Nerve",
+     "value": "Lateral plantar nerve",
+     "source": "L1"
+    }
+   ],
+   "sources": [
+    "L52",
+    "L55",
+    "L2"
+   ]
+  },
+  "foot-flexor-digiti-minimi-brevis": {
+   "summary": "A short muscle under the outer edge of the forefoot, just below the long bone behind the little toe. It bends that toe and helps support the outer arch.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the little toe (flexion)",
+     "source": "L1"
+    },
+    {
+     "label": "Starts at",
+     "value": "Base of the fifth metatarsal, the long bone behind the little toe",
+     "source": "L1"
+    },
+    {
+     "label": "Ends at",
+     "value": "Proximal phalanx of the little toe",
+     "source": "L1"
+    },
+    {
+     "label": "Nerve",
+     "value": "Lateral plantar nerve",
+     "source": "L1"
+    }
+   ],
+   "sources": [
+    "L54",
+    "L2"
+   ]
+  },
+  "leg-membrane": {
+   "summary": "A thin sheet of fibers stretched between the two bones of the lower leg, the tibia and the fibula. It works as a wall between the front and back muscles and gives several of them a place to start.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Sheet of slanting fibers, not a muscle",
+     "source": "L37"
+    },
+    {
+     "label": "Joins",
+     "value": "Ridges on the facing sides of the tibia and the fibula",
+     "source": "L37"
+    },
+    {
+     "label": "Opening",
+     "value": "A large gap near the top lets the anterior tibial vessels through to the front",
+     "source": "L37"
+    },
+    {
+     "label": "Muscles",
+     "value": "All four muscles on the front of the leg start partly from it",
+     "source": "L31"
+    }
+   ],
+   "sources": [
+    "L37",
+    "L31"
+   ]
+  },
+  "flexor-hallucis-brevis": {
+   "summary": "A short muscle in the sole that bends the great toe. Near the toe it splits in two. Each half has a tendon with a sesamoid bone embedded in it, and the longer flexor's tendon passes between the halves.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the great toe (flexion)",
+     "source": "L1"
+    },
+    {
+     "label": "Starts at",
+     "value": "Cuboid and lateral cuneiform bones",
+     "source": "L1"
+    },
+    {
+     "label": "Ends at",
+     "value": "Both sides of the base of the great toe's proximal phalanx",
+     "source": "L53"
+    },
+    {
+     "label": "Nerve",
+     "value": "Medial plantar nerve",
+     "source": "L1"
+    }
+   ],
+   "sources": [
+    "L53",
+    "L1"
+   ]
+  },
+  "gastrocnemius": {
+   "summary": "The calf muscle nearest the skin, with two heads that start on the lower end of the femur. It points the foot down and helps bend the knee, and is used most in quick, forceful movements such as sprinting.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Points the foot down (plantar flexion); helps bend the knee (flexion)",
+     "source": "L25"
+    },
+    {
+     "label": "Starts at",
+     "value": "Back of the two condyles of the femur, its knobs at the knee",
+     "source": "L27"
+    },
+    {
+     "label": "Ends at",
+     "value": "Calcaneus, through the calcaneal tendon",
+     "source": "L25"
+    },
+    {
+     "label": "Nerve",
+     "value": "Tibial nerve",
+     "source": "L25"
+    },
+    {
+     "label": "Fibers",
+     "value": "Mostly white (anaerobic) fibers, called on for fast, strong effort",
+     "source": "L25"
+    }
+   ],
+   "sources": [
+    "L25",
+    "L26"
+   ]
+  },
+  "biceps-femoris": {
+   "summary": "The outer hamstring, at the back of the thigh. One of its two heads starts on the ischial tuberosity (sit bone), the other on the femur itself. They join and cross the outer side of the knee to reach the fibula.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the knee (flexion), turns it out (lateral rotation); long head also extends the hip",
+     "source": "L23"
+    },
+    {
+     "label": "Starts at",
+     "value": "Ischial tuberosity (long head) and back of the femur (short head)",
+     "source": "L23"
+    },
+    {
+     "label": "Ends at",
+     "value": "Mainly the head of the fibula, at the outer side of the knee",
+     "source": "L23"
+    },
+    {
+     "label": "Nerve",
+     "value": "Tibial nerve (long head) and common fibular nerve (short head)",
+     "source": "L21"
+    },
+    {
+     "label": "Length",
+     "value": "Long head about 42 cm on average, short head about 30 cm",
+     "source": "L21"
+    }
+   ],
+   "sources": [
+    "L23",
+    "L22"
+   ]
+  },
+  "adductor-hallucis": {
+   "summary": "Pulls the great toe toward the second. It has two heads in the sole: one slants across under the long bones of the foot, the other runs sideways at the base of the toes and helps keep the forefoot arched.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Pulls the great toe toward the second toe (adduction) and helps bend it (flexion)",
+     "source": "L55"
+    },
+    {
+     "label": "Starts at",
+     "value": "Metatarsals 2 to 4 (oblique head); joint ligaments of toes 3 to 5 (transverse head)",
+     "source": "L1"
+    },
+    {
+     "label": "Ends at",
+     "value": "Outer side of the base of the great toe's proximal phalanx",
+     "source": "L54"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep branch of the lateral plantar nerve",
+     "source": "L1"
+    }
+   ],
+   "sources": [
+    "L1",
+    "L53",
+    "L54",
+    "L55"
+   ]
+  },
+  "foot-opponens-digiti-minimi": {
+   "summary": "A few deep fibers of the little toe's short flexor that end on the long bone behind the toe instead of on the toe itself. Only some feet have them, and only some anatomists count them as a muscle.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Base of the fifth metatarsal, with the flexor digiti minimi brevis",
+     "source": "L54"
+    },
+    {
+     "label": "Ends at",
+     "value": "Outer part of the front half of the fifth metatarsal",
+     "source": "L54"
+    }
+   ],
+   "sources": [
+    "L54"
+   ]
+  },
+  "abductor-hallucis": {
+   "summary": "Lies along the inner edge of the foot from the heel to the great toe. It draws the great toe away from the second toe and braces the arch on the inner side of the foot.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Pulls the great toe away from the second (abduction) and bends it at the base (flexion)",
+     "source": "L55"
+    },
+    {
+     "label": "Starts at",
+     "value": "Calcaneus, flexor retinaculum of the ankle and plantar aponeurosis, the sheet in the sole",
+     "source": "L1"
+    },
+    {
+     "label": "Ends at",
+     "value": "Inner side of the base of the great toe's proximal phalanx",
+     "source": "L51"
+    },
+    {
+     "label": "Nerve",
+     "value": "Medial plantar nerve",
+     "source": "L1"
+    }
+   ],
+   "sources": [
+    "L51",
+    "L55",
+    "L2"
+   ]
+  },
+  "adductor-brevis": {
+   "summary": "Hidden from the front by the pectineus and adductor longus, this small muscle sits high on the inside of the thigh. It draws the thigh inward and gives a little help in lifting it forward.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Draws the thigh inward (adduction); helps a little in bending the hip (flexion)",
+     "source": "L3"
+    },
+    {
+     "label": "Starts at",
+     "value": "Body and inferior ramus (lower branch) of the pubis",
+     "source": "L3"
+    },
+    {
+     "label": "Ends at",
+     "value": "Upper third of the femur, at the back",
+     "source": "L18"
+    },
+    {
+     "label": "Nerve",
+     "value": "Obturator nerve",
+     "source": "L3"
+    },
+    {
+     "label": "Landmark",
+     "value": "Separates the obturator nerve into front and back branches",
+     "source": "L3"
+    }
+   ],
+   "sources": [
+    "L3"
+   ]
+  },
+  "adductor-longus": {
+   "summary": "The frontmost of the adductors, the muscles that draw the thigh inward. From the pubis it widens toward the middle of the femur, and its edge forms the inner side of the femoral triangle, a space at the top of the thigh.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Draws the thigh inward (adduction)",
+     "source": "L3"
+    },
+    {
+     "label": "Starts at",
+     "value": "Front of the pubis",
+     "source": "L3"
+    },
+    {
+     "label": "Ends at",
+     "value": "Middle third of the linea aspera, the ridge down the back of the femur",
+     "source": "L18"
+    },
+    {
+     "label": "Nerve",
+     "value": "Obturator nerve",
+     "source": "L3"
+    }
+   ],
+   "sources": [
+    "L3",
+    "L18"
+   ]
+  },
+  "adductor-magnus": {
+   "summary": "The largest muscle on the inner side of the thigh. It draws the thigh inward, and the part that drops almost straight down from the ischial tuberosity (sit bone) works like a hamstring and straightens the hip.",
+   "facts": [
+    {
+     "label": "Starts at",
+     "value": "Lower edge of the coxal bone, back to the ischial tuberosity (sit bone)",
+     "source": "L19"
+    },
+    {
+     "label": "Ends at",
+     "value": "Linea aspera down the back of the femur, and the adductor tubercle at its inner lower end",
+     "source": "L19"
+    },
+    {
+     "label": "Nerve",
+     "value": "Obturator nerve and the tibial part of the sciatic nerve",
+     "source": "L19"
+    },
+    {
+     "label": "Opening",
+     "value": "A large gap lets the femoral artery and vein through to the hollow behind the knee",
+     "source": "L19"
+    },
+    {
+     "label": "Estimated strength",
+     "value": "Over twice as strong at straightening the hip as at pulling inward (scans of 15 adults)",
+     "source": "L19"
+    }
+   ],
+   "sources": [
+    "L19"
+   ]
+  },
+  "adductor-minimus": {
+   "summary": "The uppermost part of the adductor magnus, which runs more sideways than the rest. Not every anatomist counts it as a muscle of its own: in one study of 40 adult bodies it stood apart in about half.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Draws the thigh inward (adduction) and helps bend the hip (flexion)",
+     "source": "L19"
+    },
+    {
+     "label": "Starts at",
+     "value": "Inferior ramus (lower branch) of the pubis",
+     "source": "L19"
+    },
+    {
+     "label": "Ends at",
+     "value": "Back of the upper femur, on the inner side of the gluteus maximus attachment",
+     "source": "L19"
+    },
+    {
+     "label": "Nerve",
+     "value": "Obturator nerve",
+     "source": "L19"
+    }
+   ],
+   "sources": [
+    "L19"
+   ]
+  },
+  "achilles-tendon": {
+   "summary": "The thick cord that joins the calf muscles to the calcaneus. When they contract it pulls the heel up and points the foot, carrying loads of up to ten times body weight in walking, running and jumping.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Tendon shared by the gastrocnemius and the soleus",
+     "source": "L27"
+    },
+    {
+     "label": "Ends at",
+     "value": "Middle of the back of the calcaneus",
+     "source": "L27"
+    },
+    {
+     "label": "Size",
+     "value": "Thickest tendon in the body",
+     "source": "L27"
+    },
+    {
+     "label": "Length",
+     "value": "About 15 cm, narrowest about 4 cm above where it meets the calcaneus",
+     "source": "L47"
+    },
+    {
+     "label": "Blood supply",
+     "value": "Poorest 2 to 6 cm above its end on the heel, where many injuries happen",
+     "source": "L27"
+    }
+   ],
+   "sources": [
+    "L27",
+    "L47"
+   ]
+  },
+  "extensor-digitorum-longus": {
+   "summary": "Runs down the front of the leg and divides into four tendons on top of the foot, one for each toe but the big one. It straightens those toes and helps lift the foot.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens toes 2 to 5 (extension); helps lift the foot (dorsiflexion)",
+     "source": "L31"
+    },
+    {
+     "label": "Starts at",
+     "value": "Lateral condyle of the tibia, front of the fibula and interosseous membrane between them",
+     "source": "L31"
+    },
+    {
+     "label": "Ends at",
+     "value": "Middle and distal phalanges of toes 2 to 5",
+     "source": "L31"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep fibular nerve",
+     "source": "L31"
+    }
+   ],
+   "sources": [
+    "L31",
+    "L46"
+   ]
+  },
+  "extensor-hallucis-brevis": {
+   "summary": "A short muscle on top of the foot that straightens the great toe at its base. It is the innermost slip of the extensor digitorum brevis, which also serves the next three toes, but it is often counted as a muscle of its own.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens the great toe at its base joint (extension)",
+     "source": "L50"
+    },
+    {
+     "label": "Starts at",
+     "value": "Top of the calcaneus",
+     "source": "L1"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the great toe's proximal phalanx",
+     "source": "L1"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep fibular nerve",
+     "source": "L1"
+    }
+   ],
+   "sources": [
+    "L50",
+    "L1"
+   ]
+  },
+  "extensor-hallucis-longus": {
+   "summary": "A narrow muscle deep in the front of the leg. Its tendon crosses the ankle to the end of the great toe, lifting the toe and helping raise the foot so it clears the ground with each step.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens the great toe (extension); helps lift the foot (dorsiflexion)",
+     "source": "L33"
+    },
+    {
+     "label": "Starts at",
+     "value": "Middle of the front of the fibula and the interosseous membrane beside it",
+     "source": "L33"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the great toe's distal phalanx",
+     "source": "L33"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep fibular nerve",
+     "source": "L33"
+    },
+    {
+     "label": "Tendon ends",
+     "value": "One in 65 percent of cases; two or three in the rest",
+     "source": "L33"
+    }
+   ],
+   "sources": [
+    "L31",
+    "L33"
+   ]
+  },
+  "fibularis-brevis": {
+   "summary": "The shorter of the two muscles on the outer side of the leg, lying under the longer one. Its tendon passes behind the ankle's outer bump to the outer edge of the foot and tilts the sole to face outward.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Turns the sole outward (eversion); helps point the foot a little (plantar flexion)",
+     "source": "L36"
+    },
+    {
+     "label": "Starts at",
+     "value": "Lower two thirds of the outer side of the fibula",
+     "source": "L36"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the fifth metatarsal, on the outer edge of the foot",
+     "source": "L36"
+    },
+    {
+     "label": "Nerve",
+     "value": "Superficial fibular nerve",
+     "source": "L36"
+    }
+   ],
+   "sources": [
+    "L36",
+    "L35"
+   ]
+  },
+  "fibularis-longus": {
+   "summary": "Runs down the outer side of the leg. Its tendon passes behind the ankle's outer bump and then crosses under the foot to the inner side, so it tilts the sole outward, helps point the foot and supports the arches.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Turns the sole outward (eversion); helps point the foot down (plantar flexion)",
+     "source": "L34"
+    },
+    {
+     "label": "Starts at",
+     "value": "Head and upper outer side of the fibula",
+     "source": "L35"
+    },
+    {
+     "label": "Ends at",
+     "value": "Medial cuneiform and base of the first metatarsal, under the inner side of the foot",
+     "source": "L35"
+    },
+    {
+     "label": "Nerve",
+     "value": "Superficial fibular nerve",
+     "source": "L35"
+    }
+   ],
+   "sources": [
+    "L34",
+    "L35"
+   ]
+  },
+  "fibularis-tertius": {
+   "summary": "A small muscle low on the front of the leg, often just a lower offshoot of the extensor digitorum longus. It helps lift the foot and turn the sole outward. Some people do not have one.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Helps lift the foot (dorsiflexion) and turn the sole outward (eversion)",
+     "source": "L31"
+    },
+    {
+     "label": "Starts at",
+     "value": "Lower front of the fibula and the interosseous membrane beside it",
+     "source": "L31"
+    },
+    {
+     "label": "Ends at",
+     "value": "Top of the base of the fifth metatarsal",
+     "source": "L31"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep fibular nerve",
+     "source": "L31"
+    }
+   ],
+   "sources": [
+    "L31"
+   ]
+  },
+  "quadratus-plantae": {
+   "summary": "Connects the calcaneus to the tendon of the long toe flexor. That tendon crosses the sole at a slant and would drag the smaller toes inward; this muscle evens out the pull so they bend straight.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Helps bend the end joints of the smaller toes (flexion)",
+     "source": "L1"
+    },
+    {
+     "label": "Starts at",
+     "value": "Two heads on the calcaneus",
+     "source": "L53"
+    },
+    {
+     "label": "Ends at",
+     "value": "Tendon of the flexor digitorum longus",
+     "source": "L1"
+    },
+    {
+     "label": "Nerve",
+     "value": "Lateral plantar nerve",
+     "source": "L1"
+    }
+   ],
+   "sources": [
+    "L49",
+    "L53",
+    "L55"
+   ]
+  },
+  "flexor-digitorum-brevis": {
+   "summary": "Sits in the middle of the sole and bends the four smaller toes. At each toe its tendon has a slot, and the tendon of the longer flexor threads through it on the way to the tip.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the middle and base joints of toes 2 to 5 (flexion)",
+     "source": "L2"
+    },
+    {
+     "label": "Starts at",
+     "value": "Calcaneus and plantar aponeurosis, the tough sheet in the sole",
+     "source": "L1"
+    },
+    {
+     "label": "Ends at",
+     "value": "Middle phalanges of toes 2 to 5",
+     "source": "L1"
+    },
+    {
+     "label": "Nerve",
+     "value": "Medial plantar nerve",
+     "source": "L1"
+    }
+   ],
+   "sources": [
+    "L2",
+    "L48",
+    "L51",
+    "L52"
+   ]
+  },
+  "flexor-digitorum-longus": {
+   "summary": "Runs down the back of the tibia, passes behind the bump on the inner side of the ankle and divides under the foot into four tendons. It curls the four smaller toes and helps point the foot.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends toes 2 to 5 (flexion); helps point the foot (plantar flexion)",
+     "source": "L24"
+    },
+    {
+     "label": "Starts at",
+     "value": "Middle third of the back of the tibia",
+     "source": "L24"
+    },
+    {
+     "label": "Ends at",
+     "value": "Distal phalanges of toes 2 to 5",
+     "source": "L24"
+    },
+    {
+     "label": "Nerve",
+     "value": "Tibial nerve",
+     "source": "L1"
+    }
+   ],
+   "sources": [
+    "L24",
+    "L48"
+   ]
+  },
+  "flexor-hallucis-longus": {
+   "summary": "Starts on the back of the fibula and sends a long tendon behind the ankle and under the foot to the end of the great toe. It bends that toe, helps point the foot and supports the inner arch.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the great toe (flexion); helps point the foot (plantar flexion)",
+     "source": "L24"
+    },
+    {
+     "label": "Starts at",
+     "value": "Lower two thirds of the back of the fibula",
+     "source": "L24"
+    },
+    {
+     "label": "Ends at",
+     "value": "Base of the great toe's distal phalanx",
+     "source": "L24"
+    },
+    {
+     "label": "Nerve",
+     "value": "Tibial nerve",
+     "source": "L30"
+    }
+   ],
+   "sources": [
+    "L24",
+    "L30",
+    "L48"
+   ]
+  },
+  "gemellus-inferior": {
+   "summary": "The lower of two small muscles deep in the buttock, one on each side of the obturator internus tendon. It helps turn the thigh outward and helps keep the ball of the hip in its socket.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Helps turn the thigh outward (lateral rotation)",
+     "source": "L11"
+    },
+    {
+     "label": "Starts at",
+     "value": "Ischial tuberosity (sit bone)",
+     "source": "L11"
+    },
+    {
+     "label": "Ends at",
+     "value": "Inner face of the greater trochanter, the large knob at the top of the femur",
+     "source": "L11"
+    },
+    {
+     "label": "Nerve",
+     "value": "Nerve to the quadratus femoris",
+     "source": "L11"
+    }
+   ],
+   "sources": [
+    "L11",
+    "L44"
+   ]
+  },
+  "gemellus-superior": {
+   "summary": "The upper and smaller of a pair of muscles that border the obturator internus tendon deep in the buttock. It helps turn the thigh outward and steadies the hip joint. Some people do not have one.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Helps turn the thigh outward (lateral rotation)",
+     "source": "L11"
+    },
+    {
+     "label": "Starts at",
+     "value": "Ischial spine, a point on the back of the coxal bone",
+     "source": "L11"
+    },
+    {
+     "label": "Ends at",
+     "value": "Inner face of the greater trochanter, the large knob at the top of the femur",
+     "source": "L11"
+    },
+    {
+     "label": "Nerve",
+     "value": "Nerve to the obturator internus",
+     "source": "L11"
+    }
+   ],
+   "sources": [
+    "L11",
+    "L44"
+   ]
+  },
+  "gluteus-maximus": {
+   "summary": "The largest muscle of the buttock and the one nearest the skin. It straightens the hip when real force is needed: getting up from a chair, climbing stairs or running. It also helps hold up the trunk when you stand on one leg.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens the hip (extension) and turns the thigh outward (lateral rotation)",
+     "source": "L5"
+    },
+    {
+     "label": "Starts at",
+     "value": "Back of the ilium, the upper part of the coxal bone, and the side of the sacrum",
+     "source": "L5"
+    },
+    {
+     "label": "Ends at",
+     "value": "Iliotibial tract, and the gluteal tuberosity, a rough ridge on the upper femur",
+     "source": "L5"
+    },
+    {
+     "label": "Nerve",
+     "value": "Inferior gluteal nerve, which supplies no other muscle",
+     "source": "L5"
+    }
+   ],
+   "sources": [
+    "L5"
+   ]
+  },
+  "gluteus-medius": {
+   "summary": "Spreads over the outer side of the hip, with its rear third hidden under the gluteus maximus. It moves the thigh out to the side and keeps the pelvis from dropping when the other foot leaves the ground.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Swings the thigh out to the side (abduction); front fibers turn it in (medial rotation)",
+     "source": "L6"
+    },
+    {
+     "label": "Starts at",
+     "value": "Outer surface of the ilium, the broad upper part of the coxal bone",
+     "source": "L6"
+    },
+    {
+     "label": "Ends at",
+     "value": "Outer side of the greater trochanter, at the top of the femur",
+     "source": "L6"
+    },
+    {
+     "label": "Nerve",
+     "value": "Superior gluteal nerve",
+     "source": "L6"
+    }
+   ],
+   "sources": [
+    "L6",
+    "L43"
+   ]
+  },
+  "gluteus-minimus": {
+   "summary": "The smallest of the three gluteal muscles, shaped like a fan and lying under the gluteus medius. The two work together to move the thigh out to the side and keep the pelvis level as the other leg swings forward.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Swings the thigh out to the side (abduction); front part turns it in (medial rotation)",
+     "source": "L7"
+    },
+    {
+     "label": "Starts at",
+     "value": "Outer surface of the ilium, beneath the gluteus medius",
+     "source": "L7"
+    },
+    {
+     "label": "Ends at",
+     "value": "Front edge of the greater trochanter, at the top of the femur",
+     "source": "L7"
+    },
+    {
+     "label": "Nerve",
+     "value": "Superior gluteal nerve",
+     "source": "L7"
+    }
+   ],
+   "sources": [
+    "L7",
+    "L6"
+   ]
+  },
+  "gracilis": {
+   "summary": "Just under the skin of the inner thigh, this long, narrow muscle crosses both the hip and the knee. Surgeons often borrow it as a graft in reconstructive operations.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Draws the thigh in (adduction); bends the knee (flexion), turns it in (medial rotation)",
+     "source": "L20"
+    },
+    {
+     "label": "Starts at",
+     "value": "Body and inferior ramus (lower branch) of the pubis",
+     "source": "L3"
+    },
+    {
+     "label": "Ends at",
+     "value": "Inner side of the upper tibia, beside the sartorius and semitendinosus",
+     "source": "L20"
+    },
+    {
+     "label": "Nerve",
+     "value": "Obturator nerve, front branch",
+     "source": "L20"
+    }
+   ],
+   "sources": [
+    "L20",
+    "L42"
+   ]
+  },
+  "iliacus": {
+   "summary": "Spreads like a fan across the inner face of the coxal bone. It joins the psoas major on the way to the femur, and together they are the main lifters of the thigh.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lifts the thigh at the hip (flexion), together with the psoas major",
+     "source": "L12"
+    },
+    {
+     "label": "Starts at",
+     "value": "Iliac fossa, the hollow on the inside of the coxal bone, and the ala (wing) of the sacrum",
+     "source": "L12"
+    },
+    {
+     "label": "Ends at",
+     "value": "Lesser trochanter, a small knob high on the femur, with the psoas major tendon",
+     "source": "L12"
+    },
+    {
+     "label": "Nerve",
+     "value": "Femoral nerve",
+     "source": "L12"
+    }
+   ],
+   "sources": [
+    "L12",
+    "L40"
+   ]
+  },
+  "iliotibial-tract": {
+   "summary": "A long band of fibrous tissue, not a muscle, down the outer side of the thigh from the coxal bone to the tibia. Two hip muscles pull on it, and it helps steady the outer side of the knee.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Thickened strip of the fascia lata, the sheet that wraps the thigh muscles",
+     "source": "L3"
+    },
+    {
+     "label": "Starts at",
+     "value": "Ilium, the upper part of the coxal bone",
+     "source": "L9"
+    },
+    {
+     "label": "Ends at",
+     "value": "Tubercle of the iliotibial tract (Gerdy's), on the outer side of the upper tibia",
+     "source": "L9"
+    },
+    {
+     "label": "Pulled by",
+     "value": "Tensor fasciae latae and gluteus maximus",
+     "source": "L9"
+    },
+    {
+     "label": "At the knee",
+     "value": "Helps straighten a nearly straight knee and bend one already bent past 20 to 30 degrees",
+     "source": "L9"
+    }
+   ],
+   "sources": [
+    "L9",
+    "L3"
+   ]
+  },
+  "long-plantar-ligament": {
+   "summary": "A strong band along the sole, from the calcaneus to the cuboid and three of the long bones of the foot. It is the longest ligament of the tarsus, the rear part of the foot, and helps hold up the outer arch.",
+   "facts": [
+    {
+     "label": "Type",
+     "value": "Ligament, not a muscle",
+     "source": "L38"
+    },
+    {
+     "label": "Joins",
+     "value": "Calcaneus, cuboid and the bases of metatarsals 2 to 4",
+     "source": "L38"
+    },
+    {
+     "label": "Tunnel",
+     "value": "Forms a canal on the cuboid for the fibularis longus tendon",
+     "source": "L38"
+    },
+    {
+     "label": "Supports",
+     "value": "Outer arch of the foot",
+     "source": "L39"
+    }
+   ],
+   "sources": [
+    "L38",
+    "L39"
+   ]
+  },
+  "obturator-externus": {
+   "summary": "This triangle of muscle starts around the large opening in the coxal bone, on the outside, and its tendon passes behind the neck of the femur. It turns the thigh outward and helps hold the ball of the hip in its socket.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Turns the thigh outward (lateral rotation)",
+     "source": "L3"
+    },
+    {
+     "label": "Starts at",
+     "value": "Rim and membrane of the obturator foramen, the large opening in the coxal bone",
+     "source": "L3"
+    },
+    {
+     "label": "Ends at",
+     "value": "Trochanteric fossa, a pit at the top of the femur",
+     "source": "L3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Obturator nerve",
+     "source": "L3"
+    }
+   ],
+   "sources": [
+    "L44",
+    "L3",
+    "L56"
+   ]
+  },
+  "obturator-internus": {
+   "summary": "Starts on the inner wall of the pelvis, leaves through an opening at the back and turns a right angle over the edge of the coxal bone to reach the femur. It turns the thigh outward and steadies the hip.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Turns the thigh outward (lateral rotation)",
+     "source": "L11"
+    },
+    {
+     "label": "Starts at",
+     "value": "Inner wall of the pelvis around the obturator foramen, and the membrane across it",
+     "source": "L44"
+    },
+    {
+     "label": "Ends at",
+     "value": "Inner face of the greater trochanter, the large knob at the top of the femur",
+     "source": "L4"
+    },
+    {
+     "label": "Nerve",
+     "value": "Nerve to the obturator internus",
+     "source": "L4"
+    }
+   ],
+   "sources": [
+    "L44",
+    "L11"
+   ]
+  },
+  "pectineus": {
+   "summary": "A flat, four-sided muscle at the top of the thigh, on the border between the front muscles and the inner ones. It draws the thigh inward and helps lift it toward the body.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Draws the thigh inward (adduction) and bends the hip (flexion)",
+     "source": "L15"
+    },
+    {
+     "label": "Starts at",
+     "value": "Pectineal line, a ridge on the pubis",
+     "source": "L15"
+    },
+    {
+     "label": "Ends at",
+     "value": "Back of the femur, just below the lesser trochanter",
+     "source": "L15"
+    },
+    {
+     "label": "Nerve",
+     "value": "Femoral nerve, sometimes also the obturator nerve",
+     "source": "L15"
+    }
+   ],
+   "sources": [
+    "L15"
+   ]
+  },
+  "piriformis": {
+   "summary": "This pear-shaped muscle sits deep in the buttock and turns the thigh outward. In most people the sciatic nerve leaves the pelvis below it, but in some, part of the nerve passes through the muscle.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Turns the straight thigh outward (lateral rotation); moves the bent thigh out (abduction)",
+     "source": "L10"
+    },
+    {
+     "label": "Starts at",
+     "value": "Front of the sacrum",
+     "source": "L10"
+    },
+    {
+     "label": "Ends at",
+     "value": "Top of the greater trochanter of the femur",
+     "source": "L10"
+    },
+    {
+     "label": "Nerve",
+     "value": "Differs from person to person, but comes from the sacral plexus",
+     "source": "L10"
+    }
+   ],
+   "sources": [
+    "L10"
+   ]
+  },
+  "plantaris": {
+   "summary": "A short muscle behind the knee, drawn out into a long, slim tendon that slips down between the two big calf muscles to the heel. It adds very little strength, and about one person in ten does not have it.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Helps a little in pointing the foot (plantar flexion)",
+     "source": "L24"
+    },
+    {
+     "label": "Starts at",
+     "value": "Back of the femur, just above the outer side of the knee",
+     "source": "L24"
+    },
+    {
+     "label": "Ends at",
+     "value": "Calcaneus, beside the calcaneal tendon",
+     "source": "L24"
+    },
+    {
+     "label": "Nerve",
+     "value": "Tibial nerve",
+     "source": "L25"
+    },
+    {
+     "label": "Fleshy part",
+     "value": "7 to 10 cm long",
+     "source": "L47"
+    }
+   ],
+   "sources": [
+    "L24",
+    "L26",
+    "L47"
+   ]
+  },
+  "popliteus": {
+   "summary": "A small, flat muscle behind the knee. The other calf muscles all help move the ankle, but this one moves only the knee. It unlocks a straight knee so the joint can begin to bend.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Turns the tibia inward (medial rotation) and helps bend the knee (flexion)",
+     "source": "L28"
+    },
+    {
+     "label": "Starts at",
+     "value": "Lateral condyle of the femur, its outer knob at the knee",
+     "source": "L28"
+    },
+    {
+     "label": "Ends at",
+     "value": "Back of the upper tibia",
+     "source": "L28"
+    },
+    {
+     "label": "Nerve",
+     "value": "Tibial nerve",
+     "source": "L28"
+    },
+    {
+     "label": "Protects",
+     "value": "Lateral meniscus, the knee's outer cartilage pad, by pulling it clear as the knee bends",
+     "source": "L28"
+    }
+   ],
+   "sources": [
+    "L28",
+    "L24",
+    "L48"
+   ]
+  },
+  "psoas-major": {
+   "summary": "A long muscle that runs from the lower spine through the pelvis to the femur, linking the trunk to the leg. With the iliacus it is the main lifter of the thigh, and it steadies the lower back when you sit.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lifts the thigh at the hip; with the leg fixed, bends the trunk forward (both flexion)",
+     "source": "L12"
+    },
+    {
+     "label": "Starts at",
+     "value": "Last thoracic and all five lumbar vertebrae (T12 to L5)",
+     "source": "L4"
+    },
+    {
+     "label": "Ends at",
+     "value": "Lesser trochanter, a small knob high on the femur",
+     "source": "L12"
+    },
+    {
+     "label": "Nerve",
+     "value": "Branches of the lumbar plexus (spinal nerves L1 to L3)",
+     "source": "L12"
+    },
+    {
+     "label": "Size",
+     "value": "The right one is usually larger than the left",
+     "source": "L12"
+    }
+   ],
+   "sources": [
+    "L12",
+    "L13",
+    "L40"
+   ]
+  },
+  "quadratus-femoris": {
+   "summary": "A flat, four-sided muscle low in the buttock, running from the ischial tuberosity (sit bone) across to the back of the femur. It turns the thigh outward and helps keep the hip steady.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Turns the thigh outward (lateral rotation)",
+     "source": "L11"
+    },
+    {
+     "label": "Starts at",
+     "value": "Ischial tuberosity (sit bone)",
+     "source": "L4"
+    },
+    {
+     "label": "Ends at",
+     "value": "Intertrochanteric crest, a ridge at the back of the upper femur",
+     "source": "L4"
+    },
+    {
+     "label": "Nerve",
+     "value": "Nerve to the quadratus femoris",
+     "source": "L4"
+    }
+   ],
+   "sources": [
+    "L44",
+    "L4",
+    "L10"
+   ]
+  },
+  "rectus-femoris": {
+   "summary": "The central part of the quadriceps, the four-part muscle on the front of the thigh. Only this part starts on the coxal bone, so it lifts the thigh as well as straightening the knee.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens the knee (extension) and lifts the thigh at the hip (flexion)",
+     "source": "L15"
+    },
+    {
+     "label": "Starts at",
+     "value": "Two tendons: anterior inferior iliac spine, and just above the acetabulum (hip socket)",
+     "source": "L15"
+    },
+    {
+     "label": "Ends at",
+     "value": "Patella, through the quadriceps tendon",
+     "source": "L3"
+    },
+    {
+     "label": "Nerve",
+     "value": "Femoral nerve",
+     "source": "L3"
+    }
+   ],
+   "sources": [
+    "L15",
+    "L41"
+   ]
+  },
+  "sartorius": {
+   "summary": "The longest muscle in the body, a ribbon that crosses the thigh from the outer front of the hip to the inner side of the knee. It helps fold the leg into the figure-four pose of a working tailor, which gave it its name.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Bends the hip and the knee (flexion); turns the thigh outward (lateral rotation)",
+     "source": "L17"
+    },
+    {
+     "label": "Starts at",
+     "value": "Anterior superior iliac spine, the front point of the coxal bone",
+     "source": "L17"
+    },
+    {
+     "label": "Ends at",
+     "value": "Inner side of the upper tibia",
+     "source": "L17"
+    },
+    {
+     "label": "Nerve",
+     "value": "Femoral nerve",
+     "source": "L17"
+    },
+    {
+     "label": "Name",
+     "value": "From the Latin sartor, a patcher or tailor",
+     "source": "L17"
+    }
+   ],
+   "sources": [
+    "L17",
+    "L41"
+   ]
+  },
+  "semimembranosus": {
+   "summary": "The deeper of the two inner hamstrings, named for the sheetlike tendon it starts from. It straightens the hip and bends the knee, and with the knee bent it turns the leg inward.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens the hip (extension); bends the knee (flexion), turns it in (medial rotation)",
+     "source": "L23"
+    },
+    {
+     "label": "Starts at",
+     "value": "Ischial tuberosity (sit bone)",
+     "source": "L23"
+    },
+    {
+     "label": "Ends at",
+     "value": "Back of the medial condyle of the tibia",
+     "source": "L23"
+    },
+    {
+     "label": "Nerve",
+     "value": "Tibial part of the sciatic nerve",
+     "source": "L23"
+    },
+    {
+     "label": "Length",
+     "value": "About 39 cm on average",
+     "source": "L21"
+    }
+   ],
+   "sources": [
+    "L45",
+    "L22",
+    "L23"
+   ]
+  },
+  "semitendinosus": {
+   "summary": "The longest of the hamstrings, 44 cm on average, at the back and inner side of the thigh. Its tendon is unusually long: it takes over a little below mid thigh and borders the hollow behind the knee.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens the hip (extension); bends the knee (flexion), turns it in (medial rotation)",
+     "source": "L23"
+    },
+    {
+     "label": "Starts at",
+     "value": "Ischial tuberosity (sit bone), by a tendon shared with the biceps femoris",
+     "source": "L23"
+    },
+    {
+     "label": "Ends at",
+     "value": "Inner side of the upper tibia, with the gracilis and sartorius",
+     "source": "L23"
+    },
+    {
+     "label": "Nerve",
+     "value": "Tibial part of the sciatic nerve",
+     "source": "L23"
+    }
+   ],
+   "sources": [
+    "L21",
+    "L22",
+    "L45"
+   ]
+  },
+  "soleus": {
+   "summary": "Hidden under the gastrocnemius, this broad muscle points the foot down whether the knee is bent or straight. It does most of the steady work of standing and walking.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Points the foot down (plantar flexion)",
+     "source": "L24"
+    },
+    {
+     "label": "Starts at",
+     "value": "Back of the upper fibula, and the soleal line on the back of the tibia",
+     "source": "L24"
+    },
+    {
+     "label": "Ends at",
+     "value": "Calcaneus, through the calcaneal tendon",
+     "source": "L24"
+    },
+    {
+     "label": "Nerve",
+     "value": "Tibial nerve",
+     "source": "L25"
+    },
+    {
+     "label": "Fibers",
+     "value": "Larger share of red (aerobic) fibers than in the gastrocnemius",
+     "source": "L25"
+    }
+   ],
+   "sources": [
+    "L24",
+    "L25",
+    "L26"
+   ]
+  },
+  "tensor-fasciae-latae": {
+   "summary": "A small muscle at the front and side of the hip that acts by pulling on the iliotibial tract. It helps tilt the pelvis while walking, so the swinging leg clears the ground.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Helps bend the hip (flexion), move the thigh out (abduction), turn it in (medial rotation)",
+     "source": "L8"
+    },
+    {
+     "label": "Starts at",
+     "value": "Front of the iliac crest, the top edge of the coxal bone",
+     "source": "L8"
+    },
+    {
+     "label": "Ends at",
+     "value": "Iliotibial tract, which runs on to the tibia",
+     "source": "L8"
+    },
+    {
+     "label": "Nerve",
+     "value": "Superior gluteal nerve",
+     "source": "L8"
+    }
+   ],
+   "sources": [
+    "L8"
+   ]
+  },
+  "tibialis-anterior": {
+   "summary": "The largest muscle on the front of the leg, along the outer side of the tibia. It is the strongest muscle for lifting the foot, which it does at every step to clear the ground, and it tilts the sole inward.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Lifts the foot (dorsiflexion) and turns the sole inward (inversion)",
+     "source": "L32"
+    },
+    {
+     "label": "Starts at",
+     "value": "Outer side of the upper tibia and the interosseous membrane beside it",
+     "source": "L32"
+    },
+    {
+     "label": "Ends at",
+     "value": "Medial cuneiform and first metatarsal, on the inner edge of the foot",
+     "source": "L32"
+    },
+    {
+     "label": "Nerve",
+     "value": "Deep fibular nerve",
+     "source": "L32"
+    }
+   ],
+   "sources": [
+    "L32"
+   ]
+  },
+  "tibialis-posterior": {
+   "summary": "The deepest muscle of the calf. Its tendon passes behind the bump on the inner side of the ankle and spreads to many bones under the foot, so it tilts the sole inward and is the main support of the inner arch.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Turns the sole inward (inversion); helps point the foot down (plantar flexion)",
+     "source": "L29"
+    },
+    {
+     "label": "Starts at",
+     "value": "Backs of the tibia and fibula and the interosseous membrane between them",
+     "source": "L29"
+    },
+    {
+     "label": "Ends at",
+     "value": "Mainly the navicular bone, with slips to others across the sole",
+     "source": "L29"
+    },
+    {
+     "label": "Nerve",
+     "value": "Tibial nerve",
+     "source": "L29"
+    }
+   ],
+   "sources": [
+    "L29",
+    "L24"
+   ]
+  },
+  "vastus-intermedius": {
+   "summary": "The middle of the three vastus muscles, lying on the front of the femur beneath the rectus femoris. Like the rest of the quadriceps it straightens the knee.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens the knee (extension)",
+     "source": "L3"
+    },
+    {
+     "label": "Starts at",
+     "value": "Front and outer side of the femur's shaft",
+     "source": "L15"
+    },
+    {
+     "label": "Ends at",
+     "value": "Patella, as the deep part of the quadriceps tendon",
+     "source": "L15"
+    },
+    {
+     "label": "Nerve",
+     "value": "Femoral nerve",
+     "source": "L3"
+    }
+   ],
+   "sources": [
+    "L3"
+   ]
+  },
+  "vastus-lateralis": {
+   "summary": "The largest of the four quadriceps muscles, on the outer side of the thigh. It straightens the knee and shares the work of steadying the joint with the vastus medialis on the other side.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens the knee (extension)",
+     "source": "L16"
+    },
+    {
+     "label": "Starts at",
+     "value": "Greater trochanter, the knob at the top of the femur, and the linea aspera down its back",
+     "source": "L16"
+    },
+    {
+     "label": "Ends at",
+     "value": "Outer side of the patella, and through it the tibia",
+     "source": "L16"
+    },
+    {
+     "label": "Nerve",
+     "value": "Femoral nerve",
+     "source": "L16"
+    }
+   ],
+   "sources": [
+    "L16",
+    "L3"
+   ]
+  },
+  "vastus-medialis": {
+   "summary": "The part of the quadriceps on the inner side of the thigh. It helps straighten the knee and offsets the outward pull of the vastus lateralis on the patella.",
+   "facts": [
+    {
+     "label": "Moves",
+     "value": "Straightens the knee (extension) and helps hold the patella steady",
+     "source": "L15"
+    },
+    {
+     "label": "Starts at",
+     "value": "Intertrochanteric line on the upper femur, and the linea aspera, the ridge down its back",
+     "source": "L57"
+    },
+    {
+     "label": "Ends at",
+     "value": "Inner side of the patella, with the quadriceps tendon",
+     "source": "L15"
+    },
+    {
+     "label": "Nerve",
+     "value": "Femoral nerve",
+     "source": "L3"
+    }
+   ],
+   "sources": [
+    "L3",
+    "L14"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "id": "L1",
+   "title": "Anatomy, Bony Pelvis and Lower Limb, Foot Muscles (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539705/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Ryan K. Card, Bruno Bordoni; StatPearls Publishing LLC, 2025",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L2",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Arches of the Foot (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK587361/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Hiteshkumar M. Chauhan, Muhammad Taqi; StatPearls Publishing LLC, 2025",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L3",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Femoral Muscles (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK500008/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Marjorie V. Launico, Margaret A. Sinkler, Shivajee V. Nallamothu; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L4",
+   "title": "Anatomy, Bony Pelvis and Lower Limb, Hip (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526019/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Roland Glenister, Sandeep Sharma; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L5",
+   "title": "Anatomy, Bony Pelvis and Lower Limb, Gluteus Maximus Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538193/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Adel Elzanie, Judith Borger; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L6",
+   "title": "Anatomy, Bony Pelvis and Lower Limb, Gluteus Medius Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557509/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Aashin Shah, Bruno Bordoni; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L7",
+   "title": "Anatomy, Bony Pelvis and Lower Limb, Gluteus Minimus Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556144/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Anthony J. Greco, Renato C. Vilella; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L8",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Tensor Fasciae Latae Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499870/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Amy P. Trammell, Ahmed Nahian, Holly Pilson; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L9",
+   "title": "Anatomy, Bony Pelvis and Lower Limb, Iliotibial Band (Tract) (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537097/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Scott Hyland, Steven B. Graefe, Matthew A. Varacallo; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L10",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Piriformis Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519497/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Susan H. Jeno, Matthew A. Varacallo; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L11",
+   "title": "Anatomy, Bony Pelvis and Lower Limb, Gemelli Muscles (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557420/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Bradley Lezak, Dustin H. Massel; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L12",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Iliopsoas Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK531508/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Bruno Bordoni, Matthew A. Varacallo; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L13",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Psoas Major (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535418/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Marco A. Siccardi, Muhammad Ali Tariq, Cristina Valle; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L14",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Quadriceps Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513334/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Bruno Bordoni, Matthew A. Varacallo; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L15",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Anterior Thigh Muscles (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538425/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Ayesha Khan, Abdul Arain; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L16",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Vastus Lateralis Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532309/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Nicholas L. Biondi, Matthew A. Varacallo; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L17",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Sartorius Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532889/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Benjamin B. Walters, Matthew A. Varacallo; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L18",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Medial Thigh Muscles (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534775/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Jordan L. Ramage, Matthew A. Varacallo; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L19",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Adductor Magnus Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534842/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Susan H. Jeno, Marjorie V. Launico; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L20",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Gracilis Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK538229/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Irfan A. Khan, Bruno Bordoni, Matthew A. Varacallo; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L21",
+   "title": "Anatomy, Bony Pelvis and Lower Limb, Hamstring Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546688/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Young Hu, Avais Raja; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L22",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Thigh Semitendinosus Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539862/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Kevin Mathew, Leela Sharath Pillarisetty; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L23",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Posterior Thigh Muscles (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK542215/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Jacob E. Vaughn, Wayne B. Cohen-Levy; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L24",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Leg Posterior Compartment (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537340/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Rami Abuqubo, Steven B. Graefe, James La Rose; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L25",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Gastrocnemius Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK532946/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Bruno Bordoni, Matthew A. Varacallo; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L26",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Calf (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459362/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Justin T. Binstead, Matthew A. Varacallo; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L27",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Achilles Tendon (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK499917/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Michael Wong, Achraf H. Jardaly, John Kiel; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L28",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Popliteus Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK526084/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Scott Hyland, Matthew A. Varacallo; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L29",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Tibialis Posterior Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539913/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Nicholas M. Corcoran, Matthew A. Varacallo; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L30",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Calf Flexor Hallucis Longus Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539776/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Christopher J. Murdock, Akul Munjal, Kofi Agyeman; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L31",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Leg Anterior Compartment (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539725/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Bradley Lezak, Marjorie V. Launico; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L32",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Tibialis Anterior Muscles (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK513304/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Pallavi Juneja, John B. Hubbard; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L33",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Extensor Hallucis Longus Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539875/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Bradley Lezak, Marjorie V. Launico; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L34",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Leg Lateral Compartment (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519526/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Irfan A. Khan, Navid Mahabadi, Anthony D'Abarno, Matthew A. Varacallo; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L35",
+   "title": "Anatomy, Bony Pelvis and Lower Limb: Calf Peroneus Longus Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK546650/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Bradley Lezak, Matthew A. Varacallo; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L36",
+   "title": "Anatomy, Bony Pelvis and Lower Limb, Foot Peroneus Brevis Muscle (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535427/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)",
+   "credit": "Hajira Basit, Jamie Shah, Marco A. Siccardi; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L37",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 348: The joints and membrane between the tibia and the fibula",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/348/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L38",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 354: The long plantar ligament",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/354/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L39",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 360: The arches of the foot",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/360/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L40",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 467: Psoas major and iliacus",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/467/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L41",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 470: Sartorius and quadriceps femoris",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/470/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L42",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 471: Vastus medialis and gracilis",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/471/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L43",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 474: The gluteal muscles",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/474/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L44",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 477: Obturator muscles, gemelli and quadratus femoris",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/477/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L45",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 479: The hamstring muscles",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/479/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L46",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 481: The long extensors of the toes",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/481/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L47",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 483: Soleus, tendon of Achilles and plantaris",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/483/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L48",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 484 to 485: The deep muscles of the calf",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/484/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L49",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 486: Tibialis posterior and the actions of the deep calf muscles",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/486/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L50",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 490: Extensor digitorum brevis",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/490/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L51",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 491: The first layer of muscles in the sole",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/491/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L52",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 492: Flexor digitorum brevis and the abductor of the little toe",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/492/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L53",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 493: The second and third layers of muscles in the sole",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/493/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L54",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 494: The third layer of muscles in the sole",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/494/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L55",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 496: The actions of the muscles of the foot",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/496/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L56",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, page 237: The obturator foramen",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/237/mode/1up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "L57",
+   "title": "Anatomy of the Human Body (Gray's Anatomy), 20th edition, 1918, pages 245 to 246: The lines and ridges of the thigh bone",
+   "url": "https://archive.org/details/101532328.nlm.nih.gov/page/245/mode/2up",
+   "licence": "Catalog entry at the National Library of Medicine: \"The National Library of Medicine believes this item to be in the public domain\"",
+   "credit": "Henry Gray, edited by Warren H. Lewis; Lea and Febiger, Philadelphia; scan by the U.S. National Library of Medicine",
+   "accessed": "2026-12-23"
+  }
+ ]
+}

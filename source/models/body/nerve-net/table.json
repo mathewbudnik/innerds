@@ -1,0 +1,5086 @@
+[
+{
+"kind": "skin",
+"id": "forehead",
+"nerve": "Ophthalmic nerve: supraorbital, supratrochlear, infratrochlear, lacrimal and external nasal",
+"parts": [
+"eye-socket-nerves"
+],
+"area": [
+"ophthalmic"
+],
+"where": "forehead and scalp to the crown, upper eyelid, back and tip of the nose",
+"tubes": [
+"supraorbital",
+"supratrochlear",
+"infratrochlear",
+"lacrimal",
+"nasociliary"
+],
+"courses": [
+[
+784,
+"forehead, middle"
+],
+[
+784,
+"forehead, outer"
+],
+[
+784,
+"forehead, inner"
+]
+],
+"sources": [
+[
+"gray",
+"pp. 887 to 888, Fig. 784"
+],
+[
+"supraorbital-block",
+""
+]
+],
+"deepest": 7.5
+},
+{
+"kind": "skin",
+"id": "cheek",
+"nerve": "Maxillary nerve: infraorbital nerve",
+"parts": [
+"trigeminal-nerve"
+],
+"area": [
+"maxillary"
+],
+"where": "lower eyelid, side of the nose, upper lip, front of the cheek",
+"tubes": [
+"infraorbital.*"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"pp. 890 to 891, Fig. 784"
+],
+[
+"sp-maxillary",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "temple",
+"nerve": "Zygomatic nerve, from the maxillary nerve: a branch to the temple and one to the cheekbone",
+"parts": [
+"trigeminal-nerve"
+],
+"area": [
+"temple",
+"maxillary"
+],
+"where": "front of the temple, prominence of the cheek",
+"tubes": [
+"trigeminal root, ganglion and maxillary nerve"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"pp. 889 to 890, Fig. 784"
+],
+[
+"zygomatic",
+""
+]
+],
+"rule": "zygoma",
+"deepest": 0,
+"approximate": "the nerve has no tube of its own on the map: its way along the outer wall of the eye socket and through the cheekbone is drawn by rule"
+},
+{
+"kind": "skin",
+"id": "jaw",
+"nerve": "Mandibular nerve: auriculotemporal, buccal and mental",
+"parts": [
+"trigeminal-nerve"
+],
+"area": [
+"mandibular"
+],
+"where": "temple, front of the ear, cheek, lower lip and chin",
+"tubes": [
+"mental.*",
+"long nerve of the cheek.*",
+"nerve of the ear and temple.*"
+],
+"courses": [
+[
+784,
+"ear and temple"
+],
+[
+784,
+"cheek"
+]
+],
+"sources": [
+[
+"gray",
+"pp. 895 to 897, Fig. 784"
+],
+[
+"sp-mandibular",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "neck",
+"nerve": "Transverse nerve of the neck",
+"parts": [
+"cervical-plexus"
+],
+"area": [
+"neck front"
+],
+"where": "front and side of the neck",
+"tubes": [
+"transverse cervical.*"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"pp. 926 to 927, Figs. 784, 804"
+],
+[
+"cervical-nerves",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "ear",
+"nerve": "Great auricular nerve",
+"parts": [
+"cervical-plexus"
+],
+"area": [
+"great auricular"
+],
+"where": "skin over the parotid gland and the angle of the jaw, ear, bone behind the ear",
+"tubes": [
+"great auricular.*"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"pp. 926 to 927, Figs. 784, 804"
+],
+[
+"cervical-nerves",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "behind-the-ear",
+"nerve": "Lesser occipital nerve",
+"parts": [
+"cervical-plexus"
+],
+"area": [
+"lesser occipital"
+],
+"where": "side of the head behind the ear",
+"tubes": [
+"lesser occipital"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"p. 926, Figs. 784, 804"
+],
+[
+"cervical-nerves",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "collar",
+"nerve": "Supraclavicular nerves",
+"parts": [
+"cervical-plexus"
+],
+"area": [
+"supraclavicular"
+],
+"where": "top of the shoulder and of the chest down to about the second rib",
+"tubes": [
+"supraclavicular.*"
+],
+"courses": [
+[
+811,
+"supraclavicular"
+],
+[
+813,
+"supraclavicular"
+]
+],
+"sources": [
+[
+"gray",
+"pp. 927 to 928, Figs. 811 to 814"
+],
+[
+"cervical-nerves",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "back-of-head",
+"nerve": "Greater occipital nerve (back branch of C2)",
+"parts": [
+"greater-occipital-nerve"
+],
+"area": [
+"head back"
+],
+"where": "back of the head from the upper line of the skull, where the neck muscles end, to the crown",
+"tubes": [
+"greater occipital.*"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"p. 922, Fig. 784"
+],
+[
+"sp-occipital",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "back-of-neck",
+"nerve": "Back branches of C3 to C5 (C3: third occipital nerve)",
+"parts": [
+"cervical-spinal-nerves"
+],
+"area": [
+"neck back"
+],
+"where": "back of the neck and lowest part of the back of the head",
+"tubes": [
+"C[345] back branch"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"pp. 922 to 923, Fig. 801"
+],
+[
+"sp-occipital",
+""
+],
+[
+"third-occipital",
+""
+]
+],
+"rule": "neck_back",
+"deepest": 0
+},
+{
+"kind": "skin",
+"id": "chest-front",
+"nerve": "Rib nerves: front skin branches",
+"parts": [
+"intercostal-nerves"
+],
+"area": [
+"front T2",
+"front T3",
+"front T4",
+"front T5",
+"front T6",
+"front T7",
+"front T8",
+"front T9",
+"front T10",
+"front T11",
+"front T12"
+],
+"where": "a strip on each side of the middle of chest and belly",
+"tubes": [
+"T([2-9]|1[0-2])"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"pp. 945 to 948, Figs. 797, 819, 820"
+],
+[
+"sp-intercostal",
+""
+]
+],
+"rule": "ribs_front",
+"deepest": 7,
+"strip": "front"
+},
+{
+"kind": "skin",
+"id": "chest-side",
+"nerve": "Rib nerves: side skin branches, parting into a front and a back branch",
+"parts": [
+"intercostal-nerves"
+],
+"area": [
+"side T3",
+"side T4",
+"side T5",
+"side T6",
+"side T7",
+"side T8",
+"side T9",
+"side T10",
+"side T11"
+],
+"where": "side of chest and belly",
+"tubes": [
+"T([3-9]|1[01]), skin branch"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"pp. 945 to 948, Fig. 820"
+],
+[
+"lateral-branch",
+""
+]
+],
+"rule": "ribs_side",
+"deepest": 0,
+"strip": "side"
+},
+{
+"kind": "skin",
+"id": "hip-top",
+"nerve": "Side branch of the twelfth rib nerve",
+"parts": [
+"intercostal-nerves"
+],
+"area": [
+"twelfth rib side"
+],
+"where": "front of the buttock down to the bony point of the hip",
+"tubes": [
+"T12, skin branch"
+],
+"courses": [
+[
+830,
+"twelfth rib side"
+]
+],
+"sources": [
+[
+"gray",
+"p. 948, Figs. 830, 831"
+],
+[
+"sp-abdwallnerves",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "upper-back",
+"nerve": "Back branches of the chest nerves",
+"parts": [
+"thoracic-spinal-nerves"
+],
+"area": [
+"back T1",
+"back T2",
+"back T3",
+"back T4",
+"back T5",
+"back T6",
+"back T7",
+"back T8",
+"back T9",
+"back T10",
+"back T11",
+"back T12"
+],
+"where": "skin of the back beside the spine, each nerve a strip of its own",
+"tubes": [
+"T([1-9]|1[0-2]) back branch"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"pp. 923 to 924, Figs. 801, 802"
+],
+[
+"back-branches",
+""
+]
+],
+"rule": "back_chest",
+"deepest": 0,
+"strip": "back"
+},
+{
+"kind": "skin",
+"id": "buttock-top",
+"nerve": "Back branches of L1 to L3 (superior cluneal nerves)",
+"parts": [
+"lumbar-spinal-nerves"
+],
+"area": [
+"buttock top"
+],
+"where": "upper buttock",
+"tubes": [
+"L[123] back branch"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"p. 924, Figs. 801, 831"
+],
+[
+"cluneal",
+""
+]
+],
+"rule": "back_loins",
+"deepest": 0
+},
+{
+"kind": "skin",
+"id": "buttock-middle",
+"nerve": "Back branches of S1 to S3 (middle cluneal nerves)",
+"parts": [
+"sacral-spinal-nerves"
+],
+"area": [
+"sacral back"
+],
+"where": "inner buttock and skin over the sacrum and tail bone",
+"tubes": [
+"S[1-5]"
+],
+"courses": [
+[
+830,
+"sacral back"
+]
+],
+"sources": [
+[
+"gray",
+"p. 925, Figs. 830, 831"
+],
+[
+"sp-spinalnerves",
+""
+]
+],
+"deepest": 0
+},
+{
+"kind": "skin",
+"id": "loin-front",
+"nerve": "Iliohypogastric nerve, front branch",
+"parts": [
+"lumbar-plexus"
+],
+"area": [
+"iliohypogastric front"
+],
+"where": "skin above the pubic bone",
+"tubes": [
+"iliohypogastric"
+],
+"courses": [
+[
+825,
+"iliohypogastric front"
+]
+],
+"sources": [
+[
+"gray",
+"p. 951, Figs. 825, 827"
+],
+[
+"sp-lumbarplexus",
+""
+]
+],
+"deepest": 10
+},
+{
+"kind": "skin",
+"id": "loin-side",
+"nerve": "Iliohypogastric nerve, side branch",
+"parts": [
+"lumbar-plexus"
+],
+"area": [
+"iliohypogastric side"
+],
+"where": "outer buttock",
+"tubes": [
+"iliohypogastric"
+],
+"courses": [
+[
+830,
+"iliohypogastric side"
+]
+],
+"sources": [
+[
+"gray",
+"p. 951, Figs. 830, 831"
+],
+[
+"sp-lumbarplexus",
+""
+]
+],
+"deepest": 0
+},
+{
+"kind": "skin",
+"id": "groin-inner",
+"nerve": "Ilioinguinal nerve",
+"parts": [
+"lumbar-plexus"
+],
+"area": [
+"ilioinguinal"
+],
+"where": "uppermost inner thigh, root of the penis and upper scrotum; in women the mons and the front of the outer lips",
+"tubes": [
+"ilio-inguinal"
+],
+"courses": [
+[
+825,
+"ilioinguinal"
+]
+],
+"sources": [
+[
+"gray",
+"p. 951, Figs. 825, 826"
+],
+[
+"ilioinguinal",
+""
+]
+],
+"deepest": 10
+},
+{
+"kind": "skin",
+"id": "groin",
+"nerve": "Genitofemoral nerve, thigh branch",
+"parts": [
+"lumbar-plexus"
+],
+"area": [
+"groin"
+],
+"where": "front of the uppermost thigh",
+"tubes": [
+"genitofemoral, branch to the thigh"
+],
+"courses": [
+[
+825,
+"groin"
+]
+],
+"sources": [
+[
+"gray",
+"p. 952, Figs. 825, 826"
+],
+[
+"genitofemoral",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "scrotum",
+"nerve": "Genitofemoral nerve, genital branch",
+"parts": [
+"lumbar-plexus"
+],
+"area": [
+"genitofemoral"
+],
+"where": "front of the scrotum; in women the mons and the outer lips",
+"tubes": [
+"genitofemoral"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"p. 952"
+],
+[
+"genitofemoral",
+""
+]
+],
+"rule": "scrotum"
+},
+{
+"kind": "skin",
+"id": "genital",
+"nerve": "Pudendal nerve: dorsal nerve, branch to the back passage",
+"parts": [
+"pudendal-nerve"
+],
+"area": [
+"pudendal"
+],
+"where": "penis, skin round the back passage; in women the clitoris",
+"tubes": [
+"pudendal"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"p. 968"
+],
+[
+"sp-pudendal",
+""
+],
+[
+"penis-nerve",
+""
+]
+],
+"rule": "seat",
+"deepest": 10
+},
+{
+"kind": "skin",
+"id": "between-legs",
+"nerve": "Pudendal nerve: perineal branch (posterior scrotal nerves)",
+"parts": [
+"pudendal-nerve"
+],
+"area": [
+"perineal"
+],
+"where": "back half of the scrotum and skin between the legs; in women the back of the outer lips",
+"tubes": [
+"pudendal, perineal branch"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"p. 968"
+],
+[
+"sp-pudendal",
+""
+],
+[
+"sp-scrotum",
+""
+]
+],
+"rule": "perineum",
+"deepest": 10
+},
+{
+"kind": "skin",
+"id": "thigh-outer",
+"nerve": "Lateral femoral cutaneous nerve",
+"parts": [
+"lateral-femoral-cutaneous-nerve"
+],
+"area": [
+"lateral thigh"
+],
+"where": "outer thigh, front and back, to the knee",
+"tubes": [
+"lateral femoral cutaneous.*"
+],
+"courses": [
+[
+825,
+"lateral thigh"
+],
+[
+830,
+"lateral thigh"
+]
+],
+"sources": [
+[
+"gray",
+"p. 953, Figs. 825, 826, 830, 831"
+],
+[
+"sp-lfcn",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "thigh-front",
+"nerve": "Femoral nerve: front skin branches",
+"parts": [
+"femoral-nerve"
+],
+"area": [
+"front thigh"
+],
+"where": "front and inner side of the thigh to the knee",
+"tubes": [
+"front skin branch.*"
+],
+"courses": [
+[
+825,
+"front thigh, middle"
+],
+[
+825,
+"front thigh, inner"
+],
+[
+830,
+"front thigh, inner"
+]
+],
+"sources": [
+[
+"gray",
+"pp. 954 to 955, Figs. 825, 826"
+],
+[
+"sp-femoral",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "leg-inner",
+"nerve": "Saphenous nerve",
+"parts": [
+"femoral-nerve"
+],
+"area": [
+"saphenous"
+],
+"where": "inner and front lower leg, inner edge of the foot to the ball of the big toe",
+"tubes": [
+"saphenous.*"
+],
+"courses": [
+[
+825,
+"saphenous"
+],
+[
+830,
+"saphenous"
+]
+],
+"sources": [
+[
+"gray",
+"p. 956, Figs. 825, 826, 830, 831"
+],
+[
+"sp-saphenous",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "thigh-back",
+"nerve": "Posterior femoral cutaneous nerve",
+"parts": [
+"sacral-plexus"
+],
+"area": [
+"back thigh"
+],
+"where": "lower buttock, back of the thigh, hollow of the knee, upper calf",
+"tubes": [
+"back skin nerve of the thigh"
+],
+"courses": [
+[
+830,
+"buttock from below"
+],
+[
+830,
+"back thigh"
+]
+],
+"sources": [
+[
+"gray",
+"pp. 959 to 960, Figs. 830, 831"
+],
+[
+"back-thigh",
+""
+]
+],
+"deepest": 0
+},
+{
+"kind": "skin",
+"id": "calf-outer",
+"nerve": "Lateral skin nerve of the calf, from the common fibular nerve",
+"parts": [
+"common-fibular-nerve"
+],
+"area": [
+"lateral leg"
+],
+"where": "outer side of the upper lower leg",
+"tubes": [
+"common fibular"
+],
+"courses": [
+[
+830,
+"lateral leg"
+],
+[
+825,
+"lateral leg"
+]
+],
+"sources": [
+[
+"gray",
+"p. 964, Figs. 825, 826, 830, 831"
+],
+[
+"sp-comfib",
+""
+]
+],
+"deepest": 0
+},
+{
+"kind": "skin",
+"id": "foot-top",
+"nerve": "Superficial fibular nerve",
+"parts": [
+"common-fibular-nerve"
+],
+"area": [
+"superficial fibular"
+],
+"where": "lower outer leg, top of the foot and of the toes",
+"tubes": [
+"superficial fibular.*"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"p. 966, Figs. 825, 826"
+],
+[
+"foot-top",
+""
+]
+],
+"deepest": 8
+},
+{
+"kind": "skin",
+"id": "first-web",
+"nerve": "Deep fibular nerve",
+"parts": [
+"common-fibular-nerve"
+],
+"area": [
+"deep fibular"
+],
+"where": "facing sides of the big and second toes",
+"tubes": [
+"deep fibular, to.*"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"p. 965, Fig. 826"
+],
+[
+"foot-top",
+""
+]
+],
+"deepest": 10
+},
+{
+"kind": "skin",
+"id": "calf-back",
+"nerve": "Sural nerve",
+"parts": [
+"sural-nerve"
+],
+"area": [
+"sural"
+],
+"where": "lower calf, outer edge of the heel and foot, little toe",
+"tubes": [
+"sural.*"
+],
+"courses": [
+[
+830,
+"sural"
+]
+],
+"sources": [
+[
+"gray",
+"pp. 962 to 963, Figs. 830, 831"
+],
+[
+"sp-sural",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "heel",
+"nerve": "Tibial nerve: heel branch",
+"parts": [
+"tibial-nerve"
+],
+"area": [
+"heel"
+],
+"where": "heel, inner side and underneath",
+"tubes": [
+"heel branch"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"p. 963, Fig. 834"
+],
+[
+"foot-nerves",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "sole-inner",
+"nerve": "Medial plantar nerve",
+"parts": [
+"tibial-nerve"
+],
+"area": [
+"inner sole"
+],
+"where": "inner two thirds of the sole, big toe to the inner half of the fourth",
+"tubes": [
+"inner sole nerve",
+"inner side of big toe",
+"sole nerve to (big|second|third).*"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"p. 963, Fig. 834"
+],
+[
+"foot-nerves",
+""
+]
+],
+"deepest": 15
+},
+{
+"kind": "skin",
+"id": "sole-outer",
+"nerve": "Lateral plantar nerve",
+"parts": [
+"tibial-nerve"
+],
+"area": [
+"outer sole"
+],
+"where": "outer third of the sole, little toe and outer half of the fourth",
+"tubes": [
+"outer sole nerve",
+"outer side of little toe",
+"sole nerve to fourth.*"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"p. 964, Fig. 834"
+],
+[
+"foot-nerves",
+""
+]
+],
+"deepest": 15
+},
+{
+"kind": "skin",
+"id": "shoulder",
+"nerve": "Upper lateral cutaneous nerve of the arm (axillary nerve)",
+"parts": [
+"axillary-nerve"
+],
+"area": [
+"axillary"
+],
+"where": "skin over the lower deltoid",
+"tubes": [
+"axillary",
+"upper lateral cutaneous.*"
+],
+"courses": [
+[
+813,
+"axillary"
+],
+[
+811,
+"axillary"
+]
+],
+"sources": [
+[
+"gray",
+"p. 934, Figs. 811 to 814"
+],
+[
+"arm-skin",
+""
+]
+],
+"deepest": 0
+},
+{
+"kind": "skin",
+"id": "arm-back",
+"nerve": "Radial nerve: posterior and lower lateral cutaneous nerves of the arm, posterior cutaneous nerve of the forearm",
+"parts": [
+"radial-nerve"
+],
+"area": [
+"radial arm"
+],
+"where": "back and lower outer side of the upper arm, back of the forearm",
+"tubes": [
+"posterior cutaneous of forearm"
+],
+"courses": [
+[
+813,
+"radial upper arm"
+],
+[
+813,
+"radial forearm"
+],
+[
+811,
+"radial lower arm"
+]
+],
+"sources": [
+[
+"gray",
+"p. 943, Figs. 811 to 814"
+],
+[
+"arm-skin",
+""
+]
+],
+"from": [
+"radial and its superficial branch",
+"posterior cutaneous of forearm"
+]
+},
+{
+"kind": "skin",
+"id": "arm-inner",
+"nerve": "Medial cutaneous nerve of the arm",
+"parts": [
+"brachial-plexus"
+],
+"area": [
+"medial arm"
+],
+"where": "inner side of the upper arm",
+"tubes": [
+"medial cord"
+],
+"courses": [
+[
+811,
+"medial arm"
+],
+[
+813,
+"medial arm"
+]
+],
+"sources": [
+[
+"gray",
+"p. 937, Figs. 811 to 814"
+],
+[
+"medial-arm",
+""
+]
+],
+"deepest": 0
+},
+{
+"kind": "skin",
+"id": "armpit",
+"nerve": "Intercostobrachial nerve (side branch of the second rib nerve)",
+"parts": [
+"intercostal-nerves"
+],
+"area": [
+"intercostobrachial"
+],
+"where": "armpit and upper inner and back side of the arm",
+"tubes": [
+"T2, skin branch"
+],
+"courses": [
+[
+811,
+"intercostobrachial"
+],
+[
+813,
+"intercostobrachial"
+]
+],
+"sources": [
+[
+"gray",
+"pp. 945 to 946, Figs. 811 to 814, 820"
+],
+[
+"arm-skin",
+""
+]
+],
+"deepest": 14
+},
+{
+"kind": "skin",
+"id": "forearm-inner",
+"nerve": "Medial cutaneous nerve of the forearm",
+"parts": [
+"brachial-plexus"
+],
+"area": [
+"medial forearm"
+],
+"where": "front of the upper arm, inner half of the forearm, front and back",
+"tubes": [
+"medial cutaneous of forearm"
+],
+"courses": [
+[
+811,
+"medial forearm"
+],
+[
+813,
+"medial forearm"
+]
+],
+"sources": [
+[
+"gray",
+"p. 937, Figs. 811 to 814"
+],
+[
+"medial-forearm",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "forearm-outer",
+"nerve": "Lateral cutaneous nerve of the forearm (musculocutaneous nerve)",
+"parts": [
+"musculocutaneous-nerve"
+],
+"area": [
+"lateral forearm"
+],
+"where": "outer half of the forearm to the ball of the thumb",
+"tubes": [
+"lateral cutaneous of forearm.*"
+],
+"courses": [
+[
+811,
+"lateral forearm"
+],
+[
+813,
+"lateral forearm"
+]
+],
+"sources": [
+[
+"gray",
+"pp. 935 to 936, Figs. 811 to 814"
+],
+[
+"arm-skin",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "hand-back-outer",
+"nerve": "Radial nerve: superficial branch",
+"parts": [
+"radial-nerve"
+],
+"area": [
+"radial back"
+],
+"where": "outer back of the hand, back of the thumb and of the next two and a half fingers to the middle joint",
+"tubes": [
+"radial and its superficial branch",
+"radial, back of.*"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"pp. 943 to 944, Figs. 812, 814"
+],
+[
+"hand-skin",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "hand-back-inner",
+"nerve": "Ulnar nerve: back branch",
+"parts": [
+"ulnar-nerve"
+],
+"area": [
+"ulnar back"
+],
+"where": "inner back of the hand, back of the little finger and half of the ring finger",
+"tubes": [
+"ulnar, back.*"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"p. 940, Fig. 814"
+],
+[
+"hand-skin",
+""
+]
+]
+},
+{
+"kind": "skin",
+"id": "hand-palm-inner",
+"nerve": "Ulnar nerve: branch to the palm and superficial branch",
+"parts": [
+"ulnar-nerve"
+],
+"area": [
+"ulnar palm"
+],
+"where": "inner palm, little finger and half of the ring finger",
+"tubes": [
+"ulnar, (ring|little).*",
+"ulnar"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"p. 940, Figs. 811, 812"
+],
+[
+"hand-skin",
+""
+]
+],
+"rule": "palm",
+"palmX": [
+0.22,
+0.2,
+0.2,
+0.24
+],
+"deepest": 8.5
+},
+{
+"kind": "skin",
+"id": "hand-palm-outer",
+"nerve": "Median nerve: branch to the palm and finger nerves",
+"parts": [
+"median-nerve"
+],
+"area": [
+"median palm"
+],
+"where": "outer palm, thumb to the outer half of the ring finger, and the backs of their tips",
+"tubes": [
+"median",
+"median, (thumb (outer|inner)|index|middle).*"
+],
+"courses": [],
+"sources": [
+[
+"gray",
+"pp. 938 to 939, Figs. 811, 812, 814"
+],
+[
+"hand-skin",
+""
+]
+],
+"rule": "palm",
+"palmX": [
+0.5,
+0.5,
+0.5,
+0.52
+],
+"deepest": 9
+},
+{
+"kind": "muscle",
+"id": "rectus-femoris",
+"tubes": [
+[
+"femoral-nerve",
+"branch to rectus femoris"
+]
+],
+"mode": "one",
+"at": [
+0.12,
+0.35
+],
+"entry": "upper part, on its deep surface",
+"entrySource": [
+"gray",
+"p. 955"
+],
+"sides": 2,
+"nerve": "Femoral nerve",
+"nerveSource": "L3",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "sartorius",
+"tubes": [
+[
+"femoral-nerve",
+"front skin branch, middle|femoral"
+]
+],
+"mode": "one",
+"at": [
+0.1,
+0.3
+],
+"entry": "10 to 30 percent of the way from the hip bone spine to the inner knee",
+"entrySource": [
+"sartorius-entry",
+""
+],
+"sides": 2,
+"nerve": "Femoral nerve",
+"nerveSource": "L17",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "iliacus",
+"tubes": [
+[
+"femoral-nerve",
+"femoral"
+],
+[
+"lumbar-plexus",
+"L[34] to femoral"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Femoral nerve",
+"nerveSource": "L12",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "psoas-major",
+"tubes": [
+[
+"lumbar-spinal-nerves",
+"L[123]"
+],
+[
+"lumbar-plexus",
+"L2 to L4.*|loop L1 to L2|L3 to femoral"
+]
+],
+"mode": "many",
+"gap": 30,
+"near": 40,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 2,
+"nerve": "Branches of the lumbar plexus (spinal nerves L1 to L3)",
+"nerveSource": "L12",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "vastus-intermedius",
+"tubes": [
+[
+"femoral-nerve",
+"branch to vastus lateralis and intermedius"
+]
+],
+"mode": "one",
+"at": [
+0.3,
+0.55
+],
+"entry": "front surface, about the middle of the thigh",
+"entrySource": [
+"gray",
+"p. 955"
+],
+"sides": 2,
+"nerve": "Femoral nerve",
+"nerveSource": "L3",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "vastus-lateralis",
+"tubes": [
+[
+"femoral-nerve",
+"branch to vastus lateralis and intermedius"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Femoral nerve",
+"nerveSource": "L16",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "vastus-medialis",
+"tubes": [
+[
+"femoral-nerve",
+"branch to vastus medialis"
+]
+],
+"mode": "one",
+"at": [
+0.4,
+0.6
+],
+"entry": "about its middle",
+"entrySource": [
+"gray",
+"p. 955"
+],
+"sides": 2,
+"nerve": "Femoral nerve",
+"nerveSource": "L3",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "pectineus",
+"tubes": [
+[
+"femoral-nerve",
+"femoral"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Femoral nerve, sometimes also the obturator nerve",
+"nerveSource": "L15",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "adductor-longus",
+"tubes": [
+[
+"obturator-nerve",
+"obturator, front branch"
+]
+],
+"mode": "one",
+"at": [
+0.3,
+0.5
+],
+"entry": "about 31 percent of the way from the pubic joint to the inner knee",
+"entrySource": [
+"adductor-entry",
+""
+],
+"sides": 2,
+"nerve": "Obturator nerve",
+"nerveSource": "L3",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "adductor-brevis",
+"tubes": [
+[
+"obturator-nerve",
+"obturator, front branch"
+],
+[
+"obturator-nerve",
+"obturator, back branch"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Obturator nerve",
+"nerveSource": "L3",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "gracilis",
+"tubes": [
+[
+"obturator-nerve",
+"obturator, front branch"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Obturator nerve, front branch",
+"nerveSource": "L20",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "adductor-magnus",
+"tubes": [
+[
+"obturator-nerve",
+"obturator, back branch"
+]
+],
+"mode": "one",
+"also": [
+[
+"sciatic-nerve",
+"branch to the hamstring muscles"
+]
+],
+"at": [
+0.2,
+0.4
+],
+"entry": "upper second fifth of the muscle, front",
+"entrySource": [
+"adductor-entry",
+""
+],
+"sides": 2,
+"nerve": "Obturator nerve and the tibial part of the sciatic nerve",
+"nerveSource": "L19",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "adductor-minimus",
+"tubes": [
+[
+"obturator-nerve",
+"obturator, back branch"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Obturator nerve",
+"nerveSource": "L19",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "obturator-externus",
+"tubes": [
+[
+"obturator-nerve",
+"obturator, back branch"
+],
+[
+"obturator-nerve",
+"obturator"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Obturator nerve",
+"nerveSource": "L3",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "gluteus-maximus",
+"tubes": [
+[
+"sacral-plexus",
+"inferior gluteal"
+]
+],
+"mode": "one",
+"entry": "on its deep surface",
+"entrySource": [
+"gray",
+"p. 959"
+],
+"sides": 2,
+"nerve": "Inferior gluteal nerve, which supplies no other muscle",
+"nerveSource": "L5",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "gluteus-medius",
+"tubes": [
+[
+"sacral-plexus",
+"superior gluteal"
+]
+],
+"mode": "one",
+"entry": "on its deep surface",
+"entrySource": [
+"gray",
+"p. 959"
+],
+"sides": 2,
+"nerve": "Superior gluteal nerve",
+"nerveSource": "L6",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "gluteus-minimus",
+"tubes": [
+[
+"sacral-plexus",
+"superior gluteal"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Superior gluteal nerve",
+"nerveSource": "L7",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "tensor-fasciae-latae",
+"tubes": [
+[
+"sacral-plexus",
+"superior gluteal"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Superior gluteal nerve",
+"nerveSource": "L8",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "piriformis",
+"tubes": [
+[
+"sacral-plexus",
+"S[12] to plexus"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Differs from person to person, but comes from the sacral plexus",
+"nerveSource": "L10",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "obturator-internus",
+"tubes": [
+[
+"sacral-plexus",
+"sacral plexus, main band"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Nerve to the obturator internus",
+"nerveSource": "L4",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "gemellus-superior",
+"tubes": [
+[
+"sacral-plexus",
+"sacral plexus, main band"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Nerve to the obturator internus",
+"nerveSource": "L11",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "gemellus-inferior",
+"tubes": [
+[
+"sacral-plexus",
+"sacral plexus, main band"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Nerve to the quadratus femoris",
+"nerveSource": "L11",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "quadratus-femoris",
+"tubes": [
+[
+"sacral-plexus",
+"sacral plexus, main band"
+]
+],
+"mode": "one",
+"entry": "on its deep surface",
+"entrySource": [
+"gray",
+"p. 958"
+],
+"sides": 2,
+"nerve": "Nerve to the quadratus femoris",
+"nerveSource": "L4",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "biceps-femoris",
+"tubes": [
+[
+"sciatic-nerve",
+"branch to the hamstring muscles"
+]
+],
+"mode": "one",
+"heads": {
+"short": [
+[
+"sciatic-nerve",
+"sciatic"
+]
+]
+},
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Tibial nerve (long head) and common fibular nerve (short head)",
+"nerveSource": "L21",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "semitendinosus",
+"tubes": [
+[
+"sciatic-nerve",
+"branch to the hamstring muscles"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Tibial part of the sciatic nerve",
+"nerveSource": "L23",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "semimembranosus",
+"tubes": [
+[
+"sciatic-nerve",
+"branch to the hamstring muscles"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Tibial part of the sciatic nerve",
+"nerveSource": "L23",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "gastrocnemius",
+"tubes": [],
+"mode": "one",
+"heads": {
+"medial": [
+[
+"tibial-nerve",
+"branch to the inner calf muscle"
+]
+],
+"lateral": [
+[
+"tibial-nerve",
+"branch to the outer calf muscle"
+]
+]
+},
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Tibial nerve",
+"nerveSource": "L25",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "soleus",
+"tubes": [
+[
+"tibial-nerve",
+"tibial"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Tibial nerve",
+"nerveSource": "L25",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "plantaris",
+"tubes": [
+[
+"tibial-nerve",
+"tibial"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Tibial nerve",
+"nerveSource": "L25",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "popliteus",
+"tubes": [
+[
+"tibial-nerve",
+"tibial"
+]
+],
+"mode": "one",
+"entry": "surface that faces the nerve",
+"entrySource": [
+"popliteus-entry",
+""
+],
+"sides": 2,
+"nerve": "Tibial nerve",
+"nerveSource": "L28",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "tibialis-posterior",
+"tubes": [
+[
+"tibial-nerve",
+"tibial"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Tibial nerve",
+"nerveSource": "L29",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "flexor-digitorum-longus",
+"tubes": [
+[
+"tibial-nerve",
+"tibial"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Tibial nerve",
+"nerveSource": "L1",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "flexor-hallucis-longus",
+"tubes": [
+[
+"tibial-nerve",
+"tibial"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Tibial nerve",
+"nerveSource": "L30",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "tibialis-anterior",
+"tubes": [
+[
+"common-fibular-nerve",
+"deep fibular"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Deep fibular nerve",
+"nerveSource": "L32",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "extensor-digitorum-longus",
+"tubes": [
+[
+"common-fibular-nerve",
+"deep fibular"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Deep fibular nerve",
+"nerveSource": "L31",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "extensor-hallucis-longus",
+"tubes": [
+[
+"common-fibular-nerve",
+"deep fibular"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Deep fibular nerve",
+"nerveSource": "L33",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "fibularis-tertius",
+"tubes": [
+[
+"common-fibular-nerve",
+"deep fibular"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Deep fibular nerve",
+"nerveSource": "L31",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "fibularis-longus",
+"tubes": [
+[
+"common-fibular-nerve",
+"superficial fibular"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Superficial fibular nerve",
+"nerveSource": "L35",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "fibularis-brevis",
+"tubes": [
+[
+"common-fibular-nerve",
+"superficial fibular"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Superficial fibular nerve",
+"nerveSource": "L36",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "extensor-hallucis-brevis",
+"tubes": [
+[
+"common-fibular-nerve",
+"deep fibular.*"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Deep fibular nerve",
+"nerveSource": "L1",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "abductor-hallucis",
+"tubes": [
+[
+"tibial-nerve",
+"inner sole nerve"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Medial plantar nerve",
+"nerveSource": "L1",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "flexor-digitorum-brevis",
+"tubes": [
+[
+"tibial-nerve",
+"inner sole nerve"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Medial plantar nerve",
+"nerveSource": "L1",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "flexor-hallucis-brevis",
+"tubes": [
+[
+"tibial-nerve",
+"inner side of big toe"
+],
+[
+"tibial-nerve",
+"inner sole nerve"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Medial plantar nerve",
+"nerveSource": "L1",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "quadratus-plantae",
+"tubes": [
+[
+"tibial-nerve",
+"outer sole nerve"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Lateral plantar nerve",
+"nerveSource": "L1",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "foot-abductor-digiti-minimi",
+"tubes": [
+[
+"tibial-nerve",
+"outer sole nerve"
+],
+[
+"tibial-nerve",
+"outer side of little toe"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Lateral plantar nerve",
+"nerveSource": "L1",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "foot-flexor-digiti-minimi-brevis",
+"tubes": [
+[
+"tibial-nerve",
+"outer side of little toe"
+],
+[
+"tibial-nerve",
+"outer sole nerve"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Lateral plantar nerve",
+"nerveSource": "L1",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "adductor-hallucis",
+"tubes": [
+[
+"tibial-nerve",
+"outer sole nerve, deep branch"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Deep branch of the lateral plantar nerve",
+"nerveSource": "L1",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "foot-plantar-interossei",
+"tubes": [
+[
+"tibial-nerve",
+"outer sole nerve, deep branch"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Lateral plantar nerve",
+"nerveSource": "L1",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "foot-lumbricals",
+"tubes": [
+[
+"tibial-nerve",
+"outer sole nerve, deep branch"
+]
+],
+"mode": "one",
+"heads": {
+"first": [
+[
+"tibial-nerve",
+"sole nerve to big and second toe"
+],
+[
+"tibial-nerve",
+"inner sole nerve"
+]
+]
+},
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Medial plantar nerve for the first, lateral plantar nerve for the other three",
+"nerveSource": "L1",
+"nerveSourceFile": "muscles-leg"
+},
+{
+"kind": "muscle",
+"id": "deltoid",
+"tubes": [
+[
+"axillary-nerve",
+"axillary"
+]
+],
+"mode": "one",
+"entry": "on its deep surface",
+"entrySource": [
+"gray",
+"p. 934"
+],
+"sides": 2,
+"nerve": "Axillary nerve, from C5 and C6",
+"nerveSource": "M30",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "teres-minor",
+"tubes": [
+[
+"axillary-nerve",
+"axillary"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Axillary nerve, from C5 and C6",
+"nerveSource": "M103",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "supraspinatus",
+"tubes": [
+[
+"brachial-plexus",
+"suprascapular"
+]
+],
+"mode": "one",
+"entry": "second and third quarter of its length",
+"entrySource": [
+"supraspinatus-entry",
+""
+],
+"sides": 2,
+"nerve": "Suprascapular nerve, from C5 and C6",
+"nerveSource": "M30",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "infraspinatus",
+"tubes": [
+[
+"brachial-plexus",
+"suprascapular"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Suprascapular nerve, from C5 and C6",
+"nerveSource": "M30",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "subscapularis",
+"tubes": [
+[
+"brachial-plexus",
+"posterior cord"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Upper and lower subscapular nerves, from C5 and C6",
+"nerveSource": "M30",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "teres-major",
+"tubes": [
+[
+"brachial-plexus",
+"posterior cord"
+]
+],
+"mode": "one",
+"via": [
+"subscapular artery"
+],
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Lower subscapular nerve, from C5 and C6",
+"nerveSource": "M30",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "latissimus-dorsi",
+"tubes": [
+[
+"brachial-plexus",
+"posterior cord"
+]
+],
+"mode": "one",
+"via": [
+"subscapular artery",
+"thoracodorsal artery"
+],
+"at": [
+0.1,
+0.34
+],
+"entry": "20 to 40 percent of the way from the upper arm bone to the line between the fifth chest vertebra and the hip crest",
+"entrySource": [
+"latissimus-entry",
+""
+],
+"sides": 2,
+"nerve": "Thoracodorsal nerve, from C6 to C8, mostly C7",
+"nerveSource": "P5",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "pectoralis-major",
+"tubes": [
+[
+"brachial-plexus",
+"lateral cord"
+]
+],
+"mode": "one",
+"heads": {
+"abdominal": [
+[
+"brachial-plexus",
+"medial cord"
+]
+]
+},
+"entry": "on its deep surface",
+"entrySource": [
+"gray",
+"p. 933"
+],
+"sides": 2,
+"nerve": "Medial and lateral pectoral nerves",
+"nerveSource": "M97",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "pectoralis-minor",
+"tubes": [
+[
+"brachial-plexus",
+"medial cord"
+]
+],
+"mode": "one",
+"entry": "on its deep surface",
+"entrySource": [
+"gray",
+"p. 933"
+],
+"sides": 2,
+"nerve": "Medial pectoral nerve, from C8 and T1",
+"nerveSource": "M19",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "subclavius",
+"tubes": [
+[
+"brachial-plexus",
+"C5 and upper trunk"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "A fine branch from the fifth and sixth cervical nerves",
+"nerveSource": "M4",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "serratus-anterior",
+"tubes": [
+[
+"brachial-plexus",
+"long thoracic"
+]
+],
+"mode": "many",
+"gap": 26,
+"near": 60,
+"entry": "a twig to every slip, on its outer surface",
+"entrySource": [
+"gray",
+"p. 933"
+],
+"sides": 2,
+"nerve": "Long thoracic nerve, from C5, C6 and C7",
+"nerveSource": "M22",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "rhomboid-major",
+"tubes": [
+[
+"cervical-spinal-nerves",
+"C5"
+],
+[
+"brachial-plexus",
+"C5 and upper trunk"
+]
+],
+"mode": "one",
+"via": [
+"dorsal scapular artery"
+],
+"at": [
+0,
+0.35
+],
+"entry": "upper part, at the level of the last neck and first chest vertebra",
+"entrySource": [
+"rhomboid-entry",
+""
+],
+"sides": 2,
+"nerve": "Dorsal scapular nerve",
+"nerveSource": "M71",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "rhomboid-minor",
+"tubes": [
+[
+"cervical-spinal-nerves",
+"C5"
+],
+[
+"brachial-plexus",
+"C5 and upper trunk"
+]
+],
+"mode": "one",
+"via": [
+"dorsal scapular artery"
+],
+"entry": "its middle, at the level of the last neck and first chest vertebra",
+"entrySource": [
+"rhomboid-entry",
+""
+],
+"sides": 2,
+"nerve": "Dorsal scapular nerve",
+"nerveSource": "M71",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "levator-scapulae",
+"tubes": [
+[
+"cervical-spinal-nerves",
+"C5"
+],
+[
+"cervical-plexus",
+"loop C4.*|C3 to.*"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Dorsal scapular nerve, and branches of the third and fourth cervical nerves",
+"nerveSource": "M105",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "trapezius",
+"tubes": [
+[
+"accessory-nerve",
+"accessory"
+]
+],
+"mode": "many",
+"gap": 48,
+"near": 60,
+"entry": "on its deep surface",
+"entrySource": [
+"gray",
+"p. 914"
+],
+"sides": 2,
+"nerve": "Accessory nerve, the eleventh cranial nerve",
+"nerveSource": "M68",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "sternocleidomastoid",
+"tubes": [
+[
+"accessory-nerve",
+"accessory"
+]
+],
+"mode": "one",
+"at": [
+0.12,
+0.4
+],
+"entry": "upper part",
+"entrySource": [
+"gray",
+"p. 914"
+],
+"sides": 2,
+"nerve": "Accessory nerve (cranial nerve XI), with sensing fibers from the cervical plexus",
+"nerveSource": "M89",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "biceps-brachii",
+"tubes": [
+[
+"musculocutaneous-nerve",
+"branch to biceps"
+],
+[
+"musculocutaneous-nerve",
+"musculocutaneous"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Musculocutaneous nerve",
+"nerveSource": "M48",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "brachialis",
+"tubes": [
+[
+"musculocutaneous-nerve",
+"musculocutaneous"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Musculocutaneous nerve, usually with a small branch of the radial nerve",
+"nerveSource": "M46",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "coracobrachialis",
+"tubes": [
+[
+"musculocutaneous-nerve",
+"musculocutaneous"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Musculocutaneous nerve, which passes right through the muscle",
+"nerveSource": "M46",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "triceps-brachii",
+"tubes": [
+[
+"radial-nerve",
+"radial and its superficial branch"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Radial nerve",
+"nerveSource": "M37",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "anconeus",
+"tubes": [
+[
+"radial-nerve",
+"radial and its superficial branch"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Radial nerve",
+"nerveSource": "M37",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "brachioradialis",
+"tubes": [
+[
+"radial-nerve",
+"radial and its superficial branch"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Radial nerve",
+"nerveSource": "M53",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "extensor-carpi-radialis-longus",
+"tubes": [
+[
+"radial-nerve",
+"radial and its superficial branch"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Radial nerve",
+"nerveSource": "M37",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "extensor-carpi-radialis-brevis",
+"tubes": [
+[
+"radial-nerve",
+"radial and its superficial branch"
+],
+[
+"radial-nerve",
+"deep branch.*"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Radial nerve",
+"nerveSource": "M37",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "supinator",
+"tubes": [
+[
+"radial-nerve",
+"deep branch.*"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Radial nerve, whose deep branch runs between the muscle's two layers",
+"nerveSource": "M36",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "extensor-digitorum",
+"tubes": [
+[
+"radial-nerve",
+"deep branch.*"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Radial nerve, through its posterior interosseous branch",
+"nerveSource": "M37",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "extensor-digiti-minimi",
+"tubes": [
+[
+"radial-nerve",
+"deep branch.*"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Radial nerve, through its posterior interosseous branch",
+"nerveSource": "M37",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "extensor-carpi-ulnaris",
+"tubes": [
+[
+"radial-nerve",
+"deep branch.*"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Radial nerve, through its posterior interosseous branch",
+"nerveSource": "M37",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "abductor-pollicis-longus",
+"tubes": [
+[
+"radial-nerve",
+"deep branch.*"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Radial nerve, through its posterior interosseous branch",
+"nerveSource": "M37",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "extensor-pollicis-brevis",
+"tubes": [
+[
+"radial-nerve",
+"deep branch.*"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Radial nerve, through its posterior interosseous branch",
+"nerveSource": "M37",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "extensor-pollicis-longus",
+"tubes": [
+[
+"radial-nerve",
+"deep branch.*"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Radial nerve, through its posterior interosseous branch",
+"nerveSource": "M37",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "extensor-indicis",
+"tubes": [
+[
+"radial-nerve",
+"deep branch.*"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Radial nerve, through its posterior interosseous branch",
+"nerveSource": "M37",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "pronator-teres",
+"tubes": [
+[
+"median-nerve",
+"median"
+]
+],
+"mode": "one",
+"at": [
+0.1,
+0.4
+],
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Median nerve, which slips between the muscle's two heads on its way down",
+"nerveSource": "M41",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "flexor-carpi-radialis",
+"tubes": [
+[
+"median-nerve",
+"median"
+]
+],
+"mode": "one",
+"at": [
+0.1,
+0.4
+],
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Median nerve",
+"nerveSource": "M40",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "palmaris-longus",
+"tubes": [
+[
+"median-nerve",
+"median"
+]
+],
+"mode": "one",
+"at": [
+0.1,
+0.4
+],
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Median nerve",
+"nerveSource": "P44",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "flexor-digitorum-superficialis",
+"tubes": [
+[
+"median-nerve",
+"median"
+]
+],
+"mode": "one",
+"at": [
+0.1,
+0.4
+],
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Median nerve",
+"nerveSource": "M40",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "flexor-carpi-ulnaris",
+"tubes": [
+[
+"ulnar-nerve",
+"ulnar"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Ulnar nerve, which enters the forearm between the muscle's two heads",
+"nerveSource": "M28",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "flexor-digitorum-profundus",
+"tubes": [
+[
+"median-nerve",
+"anterior interosseous"
+]
+],
+"mode": "one",
+"also": [
+[
+"ulnar-nerve",
+"ulnar"
+]
+],
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Median nerve for the index and middle fingers, ulnar nerve for the other two",
+"nerveSource": "M28",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "flexor-pollicis-longus",
+"tubes": [
+[
+"median-nerve",
+"anterior interosseous"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Anterior interosseous nerve, a branch of the median nerve",
+"nerveSource": "M58",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "pronator-quadratus",
+"tubes": [
+[
+"median-nerve",
+"anterior interosseous"
+]
+],
+"mode": "one",
+"entry": "on its deep surface",
+"entrySource": [
+"gray",
+"p. 938"
+],
+"sides": 2,
+"nerve": "Anterior interosseous nerve, a branch of the median nerve",
+"nerveSource": "M58",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "abductor-pollicis-brevis",
+"tubes": [
+[
+"median-nerve",
+"median, thumb muscles"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Median nerve",
+"nerveSource": "M31",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "opponens-pollicis",
+"tubes": [
+[
+"median-nerve",
+"median, thumb muscles"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Median nerve",
+"nerveSource": "M31",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "flexor-pollicis-brevis",
+"tubes": [
+[
+"median-nerve",
+"median, thumb muscles"
+]
+],
+"mode": "one",
+"heads": {
+"^flexor": [
+[
+"ulnar-nerve",
+"ulnar, deep branch"
+]
+]
+},
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Median nerve for the surface part, ulnar nerve for the deep part",
+"nerveSource": "M31",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "adductor-pollicis",
+"tubes": [
+[
+"ulnar-nerve",
+"ulnar, deep branch"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Deep branch of the ulnar nerve",
+"nerveSource": "M28",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "hand-abductor-digiti-minimi",
+"tubes": [
+[
+"ulnar-nerve",
+"ulnar, deep branch"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Deep branch of the ulnar nerve",
+"nerveSource": "M28",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "hand-flexor-digiti-minimi-brevis",
+"tubes": [
+[
+"ulnar-nerve",
+"ulnar, deep branch"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Deep branch of the ulnar nerve",
+"nerveSource": "M28",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "hand-opponens-digiti-minimi",
+"tubes": [
+[
+"ulnar-nerve",
+"ulnar, deep branch"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Deep branch of the ulnar nerve",
+"nerveSource": "M28",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "hand-dorsal-interossei",
+"tubes": [
+[
+"ulnar-nerve",
+"ulnar, deep branch"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Deep branch of the ulnar nerve",
+"nerveSource": "M64",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "hand-palmar-interossei",
+"tubes": [
+[
+"ulnar-nerve",
+"ulnar, deep branch"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Deep branch of the ulnar nerve",
+"nerveSource": "M66",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "hand-lumbricals",
+"tubes": [
+[
+"ulnar-nerve",
+"ulnar, deep branch"
+]
+],
+"mode": "one",
+"heads": {
+"@1": [
+[
+"median-nerve",
+"median, index outer side"
+]
+],
+"@2": [
+[
+"median-nerve",
+"median, index and middle.*"
+]
+]
+},
+"count": true,
+"entry": "the two next to the thumb from the median nerve, the other two from the ulnar nerve",
+"entrySource": [
+"gray",
+"p. 465"
+],
+"sides": 2,
+"nerve": "Median nerve for the two nearest the thumb, ulnar nerve for the other two",
+"nerveSource": "M26",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "outer-intercostal-muscles",
+"tubes": [
+[
+"intercostal-nerves",
+"T1|T2|T3|T4|T5|T6|T7|T8|T9|T10|T11"
+]
+],
+"mode": "many",
+"gap": 40,
+"near": 24,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 1,
+"nerve": "Intercostal nerves, from T1 to T11",
+"nerveSource": "M16",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "inner-intercostal-muscles",
+"tubes": [
+[
+"intercostal-nerves",
+"T1|T2|T3|T4|T5|T6|T7|T8|T9|T10|T11"
+]
+],
+"mode": "many",
+"gap": 44,
+"near": 24,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 1,
+"nerve": "Intercostal nerves, from T1 to T11",
+"nerveSource": "M16",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "transversus-thoracis",
+"tubes": [
+[
+"intercostal-nerves",
+"T2|T3|T4|T5|T6"
+]
+],
+"mode": "many",
+"gap": 24,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 2,
+"nerve": "Intercostal nerves",
+"nerveSource": "M13",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "serratus-posterior-superior",
+"tubes": [
+[
+"intercostal-nerves",
+"T1|T2|T3|T4"
+]
+],
+"mode": "many",
+"gap": 24,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 2,
+"nerve": "Intercostal nerves",
+"nerveSource": "M13",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "serratus-posterior-inferior",
+"tubes": [
+[
+"intercostal-nerves",
+"T9|T10|T11|T12"
+]
+],
+"mode": "many",
+"gap": 32,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 2,
+"nerve": "Front branches of the last four chest nerves, T9 to T12",
+"nerveSource": "M105",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "external-oblique",
+"tubes": [
+[
+"intercostal-nerves",
+"T5|T6|T7|T8|T9|T10|T11|T12"
+],
+[
+"lumbar-plexus",
+"iliohypogastric"
+]
+],
+"mode": "many",
+"gap": 36,
+"sheet": true,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 2,
+"nerve": "Lower intercostal nerves",
+"nerveSource": "M5",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "internal-oblique",
+"tubes": [
+[
+"intercostal-nerves",
+"T7|T8|T9|T10|T11|T12"
+],
+[
+"lumbar-plexus",
+"iliohypogastric|ilio-inguinal"
+]
+],
+"mode": "many",
+"gap": 38,
+"sheet": true,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 2,
+"nerve": "Chest nerves T7 to T12; iliohypogastric and ilioinguinal nerves for its lower fibers",
+"nerveSource": "P4",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "transversus-abdominis",
+"tubes": [
+[
+"intercostal-nerves",
+"T7|T8|T9|T10|T11|T12"
+],
+[
+"lumbar-plexus",
+"iliohypogastric|ilio-inguinal"
+]
+],
+"mode": "many",
+"gap": 38,
+"sheet": true,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 2,
+"nerve": "Chest nerves T7 to T12; iliohypogastric and ilioinguinal nerves for its lower fibers",
+"nerveSource": "P4",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "rectus-abdominis",
+"tubes": [
+[
+"intercostal-nerves",
+"T7|T8|T9|T10|T11|T12"
+]
+],
+"mode": "many",
+"gap": 30,
+"near": 70,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 2,
+"nerve": "Lower chest nerves, T7 to T12",
+"nerveSource": "P7",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "quadratus-lumborum",
+"tubes": [
+[
+"intercostal-nerves",
+"T12"
+],
+[
+"lumbar-plexus",
+"iliohypogastric|ilio-inguinal"
+]
+],
+"mode": "many",
+"gap": 20,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 2,
+"nerve": "Last chest nerve (T12), iliohypogastric and ilioinguinal nerves",
+"nerveSource": "P13",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "erector-spinae",
+"tubes": [
+[
+"thoracic-spinal-nerves",
+"T1 back branch|T2 back branch|T3 back branch|T4 back branch|T5 back branch|T6 back branch|T7 back branch|T8 back branch|T9 back branch|T10 back branch|T11 back branch|T12 back branch"
+],
+[
+"lumbar-spinal-nerves",
+"L1 back branch|L2 back branch|L3 back branch|L4 back branch|L5 back branch"
+],
+[
+"cervical-spinal-nerves",
+"C3 back branch|C4 back branch|C5 back branch|C6 back branch|C7 back branch|C8 back branch"
+]
+],
+"mode": "many",
+"gap": 34,
+"near": 60,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 2,
+"nerve": "Rear branches of the spinal nerves",
+"nerveSource": "M25",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "deep-spine-muscles",
+"tubes": [
+[
+"thoracic-spinal-nerves",
+"T1 back branch|T2 back branch|T3 back branch|T4 back branch|T5 back branch|T6 back branch|T7 back branch|T8 back branch|T9 back branch|T10 back branch|T11 back branch|T12 back branch"
+],
+[
+"lumbar-spinal-nerves",
+"L1 back branch|L2 back branch|L3 back branch|L4 back branch|L5 back branch"
+],
+[
+"cervical-spinal-nerves",
+"C3 back branch|C4 back branch|C5 back branch|C6 back branch|C7 back branch|C8 back branch"
+]
+],
+"mode": "many",
+"gap": 26,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 1,
+"nerve": "Rear branches of the spinal nerves for some, front branches for others",
+"nerveSource": "M25",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "semispinalis",
+"tubes": [
+[
+"thoracic-spinal-nerves",
+"T1 back branch|T2 back branch|T3 back branch|T4 back branch|T5 back branch|T6 back branch"
+],
+[
+"cervical-spinal-nerves",
+"C3 back branch|C4 back branch|C5 back branch|C6 back branch|C7 back branch|C8 back branch"
+]
+],
+"mode": "many",
+"gap": 26,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 2,
+"nerve": "Rear branches of the spinal nerves",
+"nerveSource": "M25",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "splenius",
+"tubes": [
+[
+"cervical-spinal-nerves",
+"C3 back branch|C4 back branch|C5 back branch|C6 back branch|C7 back branch|C8 back branch"
+]
+],
+"mode": "many",
+"gap": 24,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 2,
+"nerve": "Rear branches of the cervical nerves",
+"nerveSource": "M69",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "suboccipital-muscles",
+"tubes": [
+[
+"cervical-spinal-nerves",
+"C1 back branch"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Suboccipital nerve, the rear branch of the first cervical nerve",
+"nerveSource": "M84",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "scalenes",
+"tubes": [
+[
+"cervical-spinal-nerves",
+"C[3-8]"
+]
+],
+"mode": "many",
+"gap": 22,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 2,
+"nerve": "Front branches of the third to eighth cervical nerves",
+"nerveSource": "M106",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "deep-neck-flexors",
+"tubes": [
+[
+"cervical-spinal-nerves",
+"C[1-7]"
+],
+[
+"cervical-plexus",
+"loop.*"
+]
+],
+"mode": "many",
+"gap": 20,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 2,
+"nerve": "Branches of the first to seventh cervical nerves",
+"nerveSource": "M76",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "pelvic-floor",
+"tubes": [
+[
+"pudendal-nerve",
+".*"
+],
+[
+"sacral-spinal-nerves",
+"S[34]"
+]
+],
+"mode": "many",
+"gap": 22,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 1,
+"nerve": "Pudendal nerve, with other branches of the sacral plexus",
+"nerveSource": "M7",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "anal-sphincter",
+"tubes": [
+[
+"pudendal-nerve",
+".*back passage"
+]
+],
+"mode": "many",
+"gap": 11,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 1,
+"nerve": "Pudendal nerve, from sacral nerves S2 to S4",
+"nerveSource": "M12",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "diaphragm",
+"tubes": [
+[
+"phrenic-nerve",
+"phrenic, branch.*"
+]
+],
+"mode": "many",
+"gap": 30,
+"near": 30,
+"stay": true,
+"nerve": "Phrenic nerve",
+"nerveSource": "gray",
+"entry": "its under surface",
+"entrySource": [
+"gray",
+"pp. 928 to 929"
+],
+"sides": 1
+},
+{
+"kind": "muscle",
+"id": "eye-muscles",
+"tubes": [
+[
+"eye-socket-nerves",
+"oculomotor, lower branch"
+]
+],
+"mode": "one",
+"heads": {
+"superior rectus|levator": [
+[
+"eye-socket-nerves",
+"oculomotor, upper branch"
+]
+],
+"superior oblique": [
+[
+"eye-socket-nerves",
+"trochlear"
+]
+]
+},
+"skip": "lateral rectus|[Tt]rochlea",
+"rear": true,
+"pulley": 21,
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule); the lateral rectus stays bare, its nerve is not on the map",
+"sides": 2,
+"nerve": "Oculomotor for most, trochlear for superior oblique, abducens for lateral rectus",
+"nerveSource": "M2",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "masseter",
+"tubes": [
+[
+"trigeminal-nerve",
+"mandibular and inferior alveolar"
+]
+],
+"mode": "one",
+"at": [
+0.05,
+0.45
+],
+"entry": "upper half, behind and in the middle, on its deep surface",
+"entrySource": [
+"masseter-entry",
+""
+],
+"sides": 2,
+"nerve": "Masseteric nerve, from the lower jaw division of the trigeminal nerve",
+"nerveSource": "P15",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "temporalis",
+"tubes": [
+[
+"trigeminal-nerve",
+"mandibular and inferior alveolar"
+]
+],
+"mode": "one",
+"at": [
+0.35,
+0.9
+],
+"entry": "on its deep surface",
+"entrySource": [
+"gray",
+"p. 895"
+],
+"sides": 2,
+"nerve": "Deep temporal branches of the lower jaw division of the trigeminal nerve",
+"nerveSource": "P18",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "medial-pterygoid",
+"tubes": [
+[
+"trigeminal-nerve",
+"mandibular and inferior alveolar"
+]
+],
+"mode": "one",
+"entry": "on its deep surface",
+"entrySource": [
+"gray",
+"p. 894"
+],
+"sides": 2,
+"nerve": "Medial pterygoid nerve, from the lower jaw division of the trigeminal nerve",
+"nerveSource": "P23",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "lateral-pterygoid",
+"tubes": [
+[
+"trigeminal-nerve",
+"mandibular and inferior alveolar"
+]
+],
+"mode": "one",
+"entry": "on its deep surface",
+"entrySource": [
+"gray",
+"p. 895"
+],
+"sides": 2,
+"nerve": "Nerve to the lateral pterygoid, from the lower jaw division of the trigeminal nerve",
+"nerveSource": "P22",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "mylohyoid",
+"tubes": [
+[
+"trigeminal-nerve",
+"mandibular and inferior alveolar"
+]
+],
+"mode": "one",
+"dive": 9,
+"below": true,
+"entry": "its under surface; the branch leaves just above the opening in the jaw bone and runs down along the inner face of the jaw",
+"entrySource": [
+"mylohyoid-nerve",
+""
+],
+"sides": 2,
+"nerve": "Mylohyoid nerve, from the lower jaw division of the trigeminal nerve",
+"nerveSource": "M83",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "digastric",
+"tubes": [
+[
+"facial-nerve",
+"facial, (trunk)"
+]
+],
+"mode": "one",
+"heads": {
+"front": [
+[
+"@mylohyoid",
+""
+]
+]
+},
+"entry": "front belly from the end of the branch to the mylohyoid, hind belly near its middle",
+"entrySource": [
+"gray",
+"p. 897"
+],
+"sides": 2,
+"nerve": "Mylohyoid nerve for the front part, facial nerve for the rear part",
+"nerveSource": "M74",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "stylohyoid",
+"tubes": [
+[
+"facial-nerve",
+"facial, (trunk)"
+]
+],
+"mode": "one",
+"skip": "ligament",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Facial nerve",
+"nerveSource": "M74",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "platysma",
+"tubes": [
+[
+"facial-nerve",
+"facial, (neck branch)"
+]
+],
+"mode": "many",
+"gap": 20,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 2,
+"nerve": "Cervical branch of the facial nerve",
+"nerveSource": "M78",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "buccinator",
+"tubes": [
+[
+"facial-nerve",
+"facial, ((upper|lower) cheek branch|cheek branch.*)"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Buccal branches of the facial nerve",
+"nerveSource": "P36",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "depressor-anguli-oris",
+"tubes": [
+[
+"facial-nerve",
+"facial, ((lower cheek branch|branch along the lower jaw))"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Lower buccal and marginal mandibular branches of the facial nerve",
+"nerveSource": "P41",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "mentalis",
+"tubes": [
+[
+"facial-nerve",
+"facial, (branch along the lower jaw)"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Marginal mandibular branch of the facial nerve",
+"nerveSource": "P25",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "frontal-belly-of-occipitofrontalis",
+"tubes": [
+[
+"facial-nerve",
+"facial, (temporal branch)"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Temporal branch of the facial nerve",
+"nerveSource": "P26",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "occipital-belly-of-occipitofrontalis",
+"tubes": [
+[
+"facial-nerve",
+"facial, (trunk)"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Posterior auricular branch of the facial nerve",
+"nerveSource": "P26",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "orbicularis-oculi",
+"tubes": [
+[
+"facial-nerve",
+"facial, (temporal branch|cheekbone branch)"
+]
+],
+"mode": "many",
+"gap": 13,
+"stay": true,
+"entry": "upper half from the temporal branch, lower half from the branch over the cheekbone",
+"entrySource": [
+"gray",
+"p. 905"
+],
+"sides": 2,
+"nerve": "Facial nerve: temporal branch for the upper half, zygomatic for the lower",
+"nerveSource": "P31",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "levator-labii-superioris",
+"tubes": [
+[
+"facial-nerve",
+"facial, ((cheekbone|upper cheek) branch|cheek branch.*)"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Zygomatic branch of the facial nerve, with help from the buccal branch",
+"nerveSource": "P37",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "zygomaticus-minor",
+"tubes": [
+[
+"facial-nerve",
+"facial, ((cheekbone|upper cheek) branch|cheek branch.*)"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Zygomatic branch of the facial nerve, with help from the buccal branch",
+"nerveSource": "P37",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "zygomaticus-major",
+"tubes": [
+[
+"facial-nerve",
+"facial, ((cheekbone|upper cheek) branch|cheek branch.*)"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Facial nerve: zygomatic branches in 64 of 96 half faces studied, buccal in the rest",
+"nerveSource": "P45",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "orbicularis-oris",
+"tubes": [
+[
+"facial-nerve",
+"facial, ((upper|lower) cheek branch|cheek branch.*|branch along the lower jaw)"
+]
+],
+"mode": "many",
+"gap": 12,
+"near": 60,
+"stay": true,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 1,
+"nerve": "Buccal and mandibular branches of the facial nerve",
+"nerveSource": "P32",
+"nerveSourceFile": "muscles-more"
+},
+{
+"kind": "muscle",
+"id": "omohyoid",
+"tubes": [
+[
+"cervical-plexus",
+"loop C2 to C3|C3 to the nerve point"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Branches of the first three cervical nerves",
+"nerveSource": "M85",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "sternohyoid",
+"tubes": [
+[
+"cervical-plexus",
+"loop C2 to C3|C3 to the nerve point"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Branches of the first three cervical nerves",
+"nerveSource": "M85",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "sternothyroid",
+"tubes": [
+[
+"cervical-plexus",
+"loop C2 to C3|C3 to the nerve point"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Branches of the first three cervical nerves",
+"nerveSource": "M85",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "geniohyoid",
+"tubes": [
+[
+"cervical-spinal-nerves",
+"C1"
+],
+[
+"cervical-plexus",
+"loop C1 to C2"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "First cervical nerve, whose fibers travel with the hypoglossal nerve",
+"nerveSource": "M101",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "thyrohyoid",
+"tubes": [
+[
+"cervical-spinal-nerves",
+"C1"
+],
+[
+"cervical-plexus",
+"loop C1 to C2"
+]
+],
+"mode": "one",
+"entry": "between a quarter and half way down the fleshy part, on the side of the nerve (rule)",
+"sides": 2,
+"nerve": "Fibers of the first two cervical nerves that travel with the hypoglossal nerve",
+"nerveSource": "M85",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "muscle",
+"id": "larynx-muscles",
+"tubes": [
+[
+"vagus-nerve",
+"recurrent laryngeal|superior laryngeal.*"
+]
+],
+"mode": "many",
+"gap": 9,
+"entry": "twigs all along the muscle, from the nerves that cross it",
+"sides": 1,
+"nerve": "Recurrent laryngeal nerve; superior laryngeal nerve for the cricothyroids",
+"nerveSource": "M94",
+"nerveSourceFile": "muscles-trunk-arm"
+},
+{
+"kind": "cord",
+"id": "greater-splanchnic",
+"nerve": "Greater splanchnic nerve",
+"parts": [
+"left-sympathetic-trunk",
+"right-sympathetic-trunk"
+],
+"start": "sympathetic trunk at the fifth to ninth chest nerve",
+"end": "upper part of the celiac ganglion",
+"sources": [
+[
+"gray",
+"p. 981, Fig. 845"
+],
+[
+"sp-greater-splanchnic",
+""
+]
+]
+},
+{
+"kind": "cord",
+"id": "lesser-splanchnic",
+"nerve": "Lesser splanchnic nerve",
+"parts": [
+"left-sympathetic-trunk",
+"right-sympathetic-trunk"
+],
+"start": "sympathetic trunk at the tenth and eleventh chest nerve",
+"end": "lower part of the celiac ganglion",
+"sources": [
+[
+"gray",
+"p. 981, Fig. 845"
+],
+[
+"sp-splanchnic",
+""
+]
+]
+},
+{
+"kind": "cord",
+"id": "lowest-splanchnic",
+"nerve": "Lowest splanchnic nerve",
+"parts": [
+"left-sympathetic-trunk",
+"right-sympathetic-trunk"
+],
+"start": "sympathetic trunk at the twelfth chest nerve",
+"end": "nerves around the kidney artery",
+"sources": [
+[
+"gray",
+"p. 981, Fig. 845"
+],
+[
+"sp-splanchnic",
+""
+]
+]
+},
+{
+"kind": "cord",
+"id": "lumbar-splanchnic",
+"nerve": "Branches of the sympathetic trunk in the loin",
+"parts": [
+"left-sympathetic-trunk",
+"right-sympathetic-trunk"
+],
+"start": "sympathetic trunk at the first to third loin nerve",
+"end": "nerves on the front of the aorta and in front of the lowest vertebra of the loin",
+"sources": [
+[
+"gray",
+"p. 984"
+],
+[
+"sp-splanchnic",
+""
+]
+]
+},
+{
+"kind": "cord",
+"id": "pelvic-splanchnic",
+"nerve": "Pelvic splanchnic nerves",
+"parts": [
+"left-sacral-spinal-nerves",
+"right-sacral-spinal-nerves"
+],
+"start": "second to fourth sacral nerve",
+"end": "network beside the rectum",
+"sources": [
+[
+"gray",
+"pp. 984, 987 to 988"
+],
+[
+"sp-hypogastric",
+""
+]
+]
+},
+{
+"kind": "cord",
+"id": "sacral-splanchnic",
+"nerve": "Sacral branches of the sympathetic trunk",
+"parts": [
+"left-sympathetic-trunk",
+"right-sympathetic-trunk"
+],
+"start": "sympathetic trunk at the first two sacral nerves",
+"end": "network beside the rectum",
+"sources": [
+[
+"gray",
+"pp. 984, 988"
+],
+[
+"sp-hypogastric",
+""
+]
+]
+},
+{
+"kind": "cord",
+"id": "cardiac-sympathetic",
+"nerve": "Upper, middle and lower cardiac nerve",
+"parts": [
+"left-sympathetic-trunk",
+"right-sympathetic-trunk"
+],
+"start": "neck part of the sympathetic trunk",
+"end": "networks at the base of the heart; the upper left one goes to the front network under the arch of the aorta",
+"sources": [
+[
+"gray",
+"pp. 979 to 980, 984 to 985, Fig. 838"
+],
+[
+"heart-review",
+""
+]
+]
+},
+{
+"kind": "cord",
+"id": "cardiac-vagus",
+"nerve": "Cardiac branches of the vagus nerve",
+"parts": [
+"left-vagus-nerve",
+"right-vagus-nerve"
+],
+"start": "vagus nerve in the neck, high and low",
+"end": "networks at the base of the heart; the lower left one goes to the front network under the arch of the aorta",
+"sources": [
+[
+"gray",
+"pp. 912, 984 to 985"
+],
+[
+"heart-review",
+""
+]
+]
+},
+{
+"kind": "cord",
+"id": "lung-sympathetic",
+"nerve": "Twigs of the sympathetic trunk to the lung",
+"parts": [
+"left-sympathetic-trunk",
+"right-sympathetic-trunk"
+],
+"start": "sympathetic trunk at the third and fourth chest nerve",
+"end": "nerves behind the root of the lung",
+"sources": [
+[
+"gray",
+"pp. 913, 981"
+],
+[
+"sp-lungs",
+""
+]
+]
+},
+{
+"kind": "cord",
+"id": "hepatic-vagus",
+"nerve": "Liver branch of the left vagus nerve",
+"parts": [
+"left-vagus-nerve"
+],
+"start": "left vagus nerve where the gullet meets the stomach",
+"end": "nerves around the liver artery",
+"sources": [
+[
+"gray",
+"p. 913"
+],
+[
+"sp-liver",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "heart",
+"ids": [
+"heart"
+],
+"nerve": "Cardiac plexus: vagus nerves and sympathetic trunk",
+"parts": [
+"nerves-of-the-heart"
+],
+"along": [
+"coronary-arteries"
+],
+"how": "threads along both coronary arteries, twigs from there over the outer face of the heart",
+"sources": [
+[
+"gray",
+"pp. 984 to 985, Fig. 838"
+],
+[
+"heart-review",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "left-lung",
+"ids": [
+"left-upper-lobe",
+"left-lower-lobe"
+],
+"nerve": "Pulmonary plexus: vagus nerve and sympathetic trunk",
+"parts": [
+"left-vagus-nerve"
+],
+"along": [
+"left-bronchial-tree"
+],
+"how": "one thread in front of the root of the lung and one behind it, then along the airways",
+"sources": [
+[
+"gray",
+"pp. 913, 981"
+],
+[
+"sp-lungs",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "right-lung",
+"ids": [
+"right-upper-lobe",
+"right-middle-lobe",
+"right-lower-lobe"
+],
+"nerve": "Pulmonary plexus: vagus nerve and sympathetic trunk",
+"parts": [
+"right-vagus-nerve"
+],
+"along": [
+"right-bronchial-tree"
+],
+"how": "one thread in front of the root of the lung and one behind it, then along the airways",
+"sources": [
+[
+"gray",
+"pp. 913, 981"
+],
+[
+"sp-lungs",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "trachea",
+"ids": [
+"trachea"
+],
+"nerve": "Vagus nerve: recurrent laryngeal nerve",
+"parts": [
+"left-vagus-nerve",
+"right-vagus-nerve"
+],
+"along": [],
+"how": "twigs straight from the nerve that climbs beside the windpipe",
+"sources": [
+[
+"gray",
+"p. 912"
+]
+]
+},
+{
+"kind": "organ",
+"id": "esophagus",
+"ids": [
+"esophagus"
+],
+"nerve": "Vagus nerves: esophageal plexus and recurrent laryngeal nerve",
+"parts": [
+"left-vagus-nerve",
+"right-vagus-nerve"
+],
+"along": [],
+"how": "twigs straight from the nerves that run along the gullet",
+"sources": [
+[
+"gray",
+"pp. 912 to 913"
+],
+[
+"sp-gullet",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "tongue",
+"ids": [
+"tongue"
+],
+"nerve": "Lingual nerve (front two thirds)",
+"parts": [
+"left-trigeminal-nerve",
+"right-trigeminal-nerve"
+],
+"along": [],
+"how": "twigs from the end of the lingual nerve into the front two thirds; the back third stays bare, its nerve is not on the map",
+"sources": [
+[
+"gray",
+"p. 895"
+],
+[
+"sp-mandibular",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "pharynx",
+"ids": [
+"pharynx"
+],
+"nerve": "Pharyngeal plexus: vagus nerve",
+"parts": [
+"left-vagus-nerve",
+"right-vagus-nerve"
+],
+"along": [],
+"how": "one branch to the middle constrictor of the throat, twigs from there over the back and side of the throat",
+"sources": [
+[
+"gray",
+"pp. 911 to 912"
+]
+]
+},
+{
+"kind": "organ",
+"id": "soft-palate",
+"ids": [
+"soft-palate"
+],
+"nerve": "Pharyngeal plexus: vagus nerve",
+"parts": [
+"left-vagus-nerve",
+"right-vagus-nerve"
+],
+"along": [],
+"how": "twigs from the branch to the throat",
+"sources": [
+[
+"gray",
+"p. 912"
+]
+]
+},
+{
+"kind": "organ",
+"id": "stomach",
+"ids": [
+"stomach"
+],
+"nerve": "Vagus nerves: the left one in front, the right one behind",
+"parts": [
+"left-vagus-nerve",
+"right-vagus-nerve"
+],
+"along": [],
+"how": "twigs straight from the vagus nerves on the front and back face",
+"sources": [
+[
+"gray",
+"p. 913"
+],
+[
+"sp-stomach",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "liver",
+"ids": [
+"liver"
+],
+"nerve": "Hepatic plexus: celiac plexus, with a branch of the left vagus nerve",
+"parts": [
+"solar-plexus"
+],
+"along": [
+"celiac-arteries"
+],
+"how": "threads along the liver artery and its branches inside the liver, twigs at their ends",
+"sources": [
+[
+"gray",
+"pp. 913, 986, Fig. 848"
+],
+[
+"sp-liver",
+""
+],
+[
+"liver-2025",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "gallbladder",
+"ids": [
+"gallbladder"
+],
+"nerve": "Hepatic plexus",
+"parts": [
+"solar-plexus"
+],
+"along": [
+"celiac-arteries"
+],
+"how": "twigs from the threads along the liver artery",
+"sources": [
+[
+"gray",
+"p. 986, Fig. 848"
+],
+[
+"sp-liver",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "duodenum",
+"ids": [
+"duodenum"
+],
+"nerve": "Plexus along the gastroduodenal artery",
+"parts": [
+"solar-plexus"
+],
+"along": [
+"celiac-arteries"
+],
+"how": "twigs from the threads along the arteries at the head of the pancreas",
+"sources": [
+[
+"gray",
+"p. 986"
+],
+[
+"sp-small-bowel",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "pancreas",
+"ids": [
+"pancreas"
+],
+"nerve": "Celiac plexus",
+"parts": [
+"solar-plexus"
+],
+"along": [
+"celiac-arteries"
+],
+"how": "twigs from the threads along the arteries of spleen and pancreas",
+"sources": [
+[
+"gray",
+"pp. 986 to 987"
+],
+[
+"sp-pancreas",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "spleen",
+"ids": [
+"spleen"
+],
+"nerve": "Splenic plexus",
+"parts": [
+"solar-plexus"
+],
+"along": [
+"celiac-arteries"
+],
+"how": "threads along the splenic artery, twigs into the spleen",
+"sources": [
+[
+"gray",
+"p. 986, Fig. 848"
+],
+[
+"sp-spleen",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "adrenal-gland",
+"ids": [
+"left-adrenal-gland",
+"right-adrenal-gland"
+],
+"nerve": "Suprarenal plexus",
+"parts": [
+"solar-plexus"
+],
+"along": [],
+"how": "short twigs straight from the celiac ganglion beside it",
+"sources": [
+[
+"gray",
+"p. 987, Fig. 848"
+],
+[
+"sp-celiac-ganglia",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "kidney",
+"ids": [
+"left-kidney",
+"right-kidney"
+],
+"nerve": "Renal plexus",
+"parts": [
+"solar-plexus"
+],
+"along": [
+"left-renal-artery",
+"right-renal-artery"
+],
+"how": "up to three threads along the kidney artery and its branches",
+"sources": [
+[
+"gray",
+"p. 987, Figs. 848, 849"
+],
+[
+"sp-kidney",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "jejunum",
+"ids": [
+"jejunum"
+],
+"nerve": "Superior mesenteric plexus",
+"parts": [
+"nerves-of-the-bowel"
+],
+"along": [
+"superior-mesenteric-artery"
+],
+"how": "threads along the upper bowel artery and its branches, twigs from there through the fold that carries the bowel",
+"sources": [
+[
+"gray",
+"p. 987, Fig. 848"
+],
+[
+"sp-small-bowel",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "ileum",
+"ids": [
+"ileum"
+],
+"nerve": "Superior mesenteric plexus",
+"parts": [
+"nerves-of-the-bowel"
+],
+"along": [
+"superior-mesenteric-artery"
+],
+"how": "threads along the upper bowel artery and its branches, twigs from there through the fold that carries the bowel",
+"sources": [
+[
+"gray",
+"p. 987, Fig. 848"
+],
+[
+"sp-small-bowel",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "appendix",
+"ids": [
+"appendix"
+],
+"nerve": "Superior mesenteric plexus",
+"parts": [
+"nerves-of-the-bowel"
+],
+"along": [
+"superior-mesenteric-artery"
+],
+"how": "threads along the upper bowel artery and its branches, twigs from there through the fold that carries the bowel",
+"sources": [
+[
+"gray",
+"p. 987, Fig. 848"
+],
+[
+"sp-celiac-ganglia",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "ascending-colon",
+"ids": [
+"ascending-colon"
+],
+"nerve": "Superior mesenteric plexus",
+"parts": [
+"nerves-of-the-bowel"
+],
+"along": [
+"superior-mesenteric-artery"
+],
+"how": "threads along the upper bowel artery and its branches, twigs from there through the fold that carries the bowel",
+"sources": [
+[
+"gray",
+"p. 987, Fig. 848"
+],
+[
+"sp-celiac-ganglia",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "transverse-colon",
+"ids": [
+"transverse-colon"
+],
+"nerve": "Superior mesenteric plexus",
+"parts": [
+"nerves-of-the-bowel"
+],
+"along": [
+"superior-mesenteric-artery"
+],
+"how": "threads along the upper bowel artery and its branches, twigs from there through the fold that carries the bowel",
+"sources": [
+[
+"gray",
+"p. 987, Fig. 848"
+],
+[
+"sp-celiac-ganglia",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "descending-colon",
+"ids": [
+"descending-colon"
+],
+"nerve": "Inferior mesenteric plexus",
+"parts": [
+"nerves-of-the-bowel"
+],
+"along": [
+"inferior-mesenteric-artery"
+],
+"how": "threads along the lower bowel artery, twigs from there to the descending and sigmoid bowel",
+"sources": [
+[
+"gray",
+"p. 987, Fig. 849"
+],
+[
+"sp-sigmoid",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "rectum",
+"ids": [
+"rectum"
+],
+"nerve": "Upper part: inferior mesenteric plexus. Lower part: pelvic plexus",
+"parts": [
+"nerves-of-the-bowel",
+"nerves-of-the-pelvis"
+],
+"along": [
+"inferior-mesenteric-artery"
+],
+"how": "from above along the artery, from the side straight from the network beside the rectum",
+"sources": [
+[
+"gray",
+"pp. 987 to 988"
+],
+[
+"sp-hypogastric",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "bladder",
+"ids": [
+"bladder"
+],
+"nerve": "Vesical plexus, part of the pelvic plexus",
+"parts": [
+"nerves-of-the-pelvis"
+],
+"along": [],
+"how": "twigs from the front of the network beside the rectum",
+"sources": [
+[
+"gray",
+"p. 988, Fig. 849"
+],
+[
+"sp-bladder",
+""
+],
+[
+"sp-hypogastric",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "prostate",
+"ids": [
+"prostate"
+],
+"nerve": "Prostatic plexus, part of the pelvic plexus",
+"parts": [
+"nerves-of-the-pelvis"
+],
+"along": [],
+"how": "twigs from the lower part of the network beside the rectum",
+"sources": [
+[
+"gray",
+"p. 988, Fig. 849"
+],
+[
+"sp-hypogastric",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "seminal-vesicles",
+"ids": [
+"seminal-vesicles"
+],
+"nerve": "Vesical and prostatic plexus",
+"parts": [
+"nerves-of-the-pelvis"
+],
+"along": [],
+"how": "twigs from the network beside the rectum",
+"sources": [
+[
+"gray",
+"p. 988, Fig. 849"
+],
+[
+"sp-hypogastric",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "sperm-ducts",
+"ids": [
+"sperm-ducts"
+],
+"nerve": "Vesical plexus",
+"parts": [
+"nerves-of-the-pelvis"
+],
+"along": [],
+"how": "twigs from the network beside the rectum to the part of the duct behind the bladder",
+"sources": [
+[
+"gray",
+"p. 988"
+]
+]
+},
+{
+"kind": "organ",
+"id": "penis",
+"ids": [
+"penis"
+],
+"nerve": "Cavernous nerves, from the prostatic plexus",
+"parts": [
+"nerves-of-the-pelvis"
+],
+"along": [],
+"how": "one cord on each side past the prostate and under the pubic arch into the erectile body; in women the same network goes on to the vagina, the vestibule and the clitoris",
+"sources": [
+[
+"gray",
+"pp. 988 to 989"
+],
+[
+"sp-hypogastric",
+""
+]
+]
+},
+{
+"kind": "organ",
+"id": "testes",
+"ids": [
+"testes"
+],
+"nerve": "Spermatic plexus",
+"parts": [
+"solar-plexus"
+],
+"along": [
+"testicular-arteries"
+],
+"how": "one thread from the nerves round the kidney artery, joined by one from the nerves on the aorta, all along the artery to the testis; in women the ovarian plexus runs from the nerves round the kidney artery to the ovary (where they come from: Gray only)",
+"sources": [
+[
+"gray",
+"pp. 985, 987, Fig. 848"
+],
+[
+"sp-testes",
+""
+],
+[
+"sp-ovary",
+""
+]
+]
+}
+]

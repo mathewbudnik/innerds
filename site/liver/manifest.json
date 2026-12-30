@@ -1,0 +1,2936 @@
+{
+ "id": "liver",
+ "category": "The body",
+ "model": "model.glb",
+ "environment": "../env/studio_small_08_1k.hdr",
+ "environmentIntensity": 0.7,
+ "autoRotate": false,
+ "scale": "Life size",
+ "liftLabel": "Take apart",
+ "keyLight": {
+  "azimuth": -34,
+  "elevation": 38,
+  "intensity": 2.2,
+  "color": "#fff3e6",
+  "follow": true
+ },
+ "title": "The human liver",
+ "order": 13.4,
+ "kicker": "With gallbladder",
+ "blurb": "The largest gland in the body. More than a liter of blood enters it every minute, most of it through the hepatic portal vein, which drains the intestines. It makes the bile that helps digest fat, and it can grow back after a piece is taken out.",
+ "camera": {
+  "azimuth": -8,
+  "elevation": 14,
+  "fov": 24
+ },
+ "apartView": {
+  "azimuth": 0,
+  "elevation": 8
+ },
+ "context": 0.1,
+ "tissue": {
+  "liver skin": {
+   "mottle": 0.17,
+   "over": 7,
+   "relief": 0.12,
+   "fine": 1.1,
+   "fields": [
+    1.7,
+    0.25
+   ],
+   "ink": "#54221f",
+   "shine": 0.8
+  },
+  "liver cut": {
+   "mottle": 0.26,
+   "over": 4,
+   "relief": 0.5,
+   "fine": 0.7,
+   "fields": [
+    1.7,
+    0.85
+   ],
+   "ink": "#581e10",
+   "shine": 0.8
+  },
+  "bare skin": {
+   "strands": [
+    3.4,
+    1.1
+   ],
+   "second": "#833f3f",
+   "glint": [
+    0.1,
+    0.08,
+    0.07
+   ],
+   "shine": 0.45
+  },
+  "gall skin": {
+   "mottle": 0,
+   "over": 6,
+   "relief": 0.06,
+   "fine": 0.8
+  },
+  "gall lining": {
+   "mottle": 0,
+   "over": 3,
+   "relief": 0.16,
+   "fine": 0.35
+  },
+  "gall cut": {
+   "mottle": 0.06,
+   "over": 1.5,
+   "relief": 0.08,
+   "fine": 0.3
+  },
+  "film": {
+   "mottle": 0,
+   "over": 1,
+   "relief": 0.1,
+   "fine": 1.3,
+   "clear": [
+    0.24,
+    0.62
+   ],
+   "sunk": 0.28
+  },
+  "fold": {
+   "mottle": 0.14,
+   "over": 3,
+   "relief": 0.12,
+   "fine": 1,
+   "clear": [
+    0.58,
+    0.9
+   ]
+  },
+  "fold edge": {
+   "mottle": 0.05,
+   "over": 4,
+   "relief": 0.05,
+   "fine": 0.8
+  },
+  "cord": {
+   "mottle": 0.16,
+   "over": 2.4,
+   "relief": 0.16,
+   "fine": 0.8
+  },
+  "cord cut": {
+   "mottle": 0.08,
+   "over": 0.5,
+   "relief": 0.15,
+   "fine": 0.35,
+   "fields": [
+    0.7,
+    0.4
+   ],
+   "ink": "#c08a72"
+  },
+  "cell": {
+   "mottle": 0.1,
+   "over": 1.6,
+   "relief": 0.1,
+   "fine": 0.35
+  },
+  "lobule side": {
+   "mottle": 0.08,
+   "over": 3,
+   "relief": 0.16,
+   "fine": 0.6,
+   "fields": [
+    3.6,
+    0.5
+   ],
+   "ink": "#6d3322"
+  },
+  "fibers": {
+   "mottle": 0.12,
+   "over": 1.2,
+   "relief": 0.3,
+   "fine": 0.35
+  },
+  "sheath": {
+   "mottle": 0.14,
+   "over": 1.4,
+   "relief": 0.22,
+   "fine": 0.35
+  },
+  "vein bed": {
+   "strands": [
+    60,
+    45
+   ],
+   "second": "#e2ab96",
+   "glint": [
+    0,
+    0,
+    0
+   ],
+   "shine": 0.35
+  },
+  "portal bed": {
+   "strands": [
+    60,
+    45
+   ],
+   "second": "#8468ad",
+   "glint": [
+    0,
+    0,
+    0
+   ],
+   "shine": 0.35
+  },
+  "artery bed": {
+   "strands": [
+    60,
+    45
+   ],
+   "second": "#b03a32",
+   "glint": [
+    0,
+    0,
+    0
+   ],
+   "shine": 0.35
+  },
+  "duct bed": {
+   "strands": [
+    60,
+    45
+   ],
+   "second": "#7b8c42",
+   "glint": [
+    0,
+    0,
+    0
+   ],
+   "shine": 0.35
+  },
+  "portal tube": {
+   "mottle": 0.1,
+   "over": 5,
+   "relief": 0.1,
+   "fine": 1.1
+  },
+  "artery tube": {
+   "mottle": 0.1,
+   "over": 5,
+   "relief": 0.1,
+   "fine": 1.1
+  },
+  "duct tube": {
+   "mottle": 0.1,
+   "over": 5,
+   "relief": 0.1,
+   "fine": 1.1
+  },
+  "vein tube": {
+   "mottle": 0.1,
+   "over": 5,
+   "relief": 0.1,
+   "fine": 1.1
+  },
+  "liver rim": {
+   "mottle": 0.05,
+   "over": 4,
+   "relief": 0.05,
+   "fine": 0.8
+  },
+  "pinhole": {
+   "mottle": 0.05,
+   "over": 4,
+   "relief": 0.05,
+   "fine": 0.8
+  },
+  "shred": {
+   "mottle": 0.05,
+   "over": 4,
+   "relief": 0.05,
+   "fine": 0.8
+  },
+  "cut wall": {
+   "mottle": 0.05,
+   "over": 4,
+   "relief": 0.05,
+   "fine": 0.8
+  },
+  "portal hollow": {
+   "mottle": 0.05,
+   "over": 4,
+   "relief": 0.05,
+   "fine": 0.8
+  },
+  "artery hollow": {
+   "mottle": 0.05,
+   "over": 4,
+   "relief": 0.05,
+   "fine": 0.8
+  },
+  "duct hollow": {
+   "mottle": 0.05,
+   "over": 4,
+   "relief": 0.05,
+   "fine": 0.8
+  },
+  "vein hollow": {
+   "mottle": 0.05,
+   "over": 4,
+   "relief": 0.05,
+   "fine": 0.8
+  },
+  "gall vessel": {
+   "mottle": 0.05,
+   "over": 4,
+   "relief": 0.05,
+   "fine": 0.8
+  },
+  "nucleus": {
+   "mottle": 0.05,
+   "over": 4,
+   "relief": 0.05,
+   "fine": 0.8
+  },
+  "blood": {
+   "mottle": 0.05,
+   "over": 4,
+   "relief": 0.05,
+   "fine": 0.8
+  },
+  "blood floor": {
+   "mottle": 0.05,
+   "over": 4,
+   "relief": 0.05,
+   "fine": 0.8
+  },
+  "bile net": {
+   "mottle": 0.05,
+   "over": 4,
+   "relief": 0.05,
+   "fine": 0.8
+  }
+ },
+ "lenses": [
+  {
+   "id": "flow",
+   "name": "Flow",
+   "icon": "route",
+   "reachTitle": "Flow in this part",
+   "partsTitle": "Runs through",
+   "checked": "2026-12-27",
+   "intro": "Blood comes in by two ways and leaves by one. Bile runs the other way, out to the gallbladder and the small intestine.",
+   "options": [
+    {
+     "id": "from-the-gut",
+     "name": "From the gut",
+     "detail": "Portal vein",
+     "color": "#8f6fc0",
+     "summary": "The portal vein brings most of the blood, which has already passed through the stomach, intestines, spleen and pancreas.",
+     "parts": [
+      "portal-vein"
+     ],
+     "source": "G24",
+     "facts": [
+      {
+       "label": "Share of blood",
+       "value": "About 75% of what the liver receives, but only half of its oxygen",
+       "source": "G5"
+      },
+      {
+       "label": "Flow",
+       "value": "13.5 mL a minute per kg (10 people, fasting), so about 945 mL (1 quart) at 70 kg (154 lb)",
+       "source": "G25"
+      }
+     ]
+    },
+    {
+     "id": "fresh-blood",
+     "name": "Fresh blood",
+     "detail": "Hepatic artery",
+     "color": "#d2473d",
+     "summary": "The hepatic artery brings oxygen-rich blood from the aorta, about a quarter of all the blood but about half of the oxygen.",
+     "parts": [
+      "hepatic-artery"
+     ],
+     "source": "G5",
+     "facts": [
+      {
+       "label": "Comes from",
+       "value": "The aorta, by way of the celiac trunk and the common hepatic artery",
+       "source": "G1"
+      },
+      {
+       "label": "Flow",
+       "value": "3.5 mL a minute per kg (10 people, fasting), so about 245 mL (8 fl oz) at 70 kg (154 lb)",
+       "source": "G25"
+      }
+     ]
+    },
+    {
+     "id": "back-to-the-heart",
+     "name": "Back to the heart",
+     "detail": "Hepatic veins, inferior vena cava",
+     "color": "#4a78c8",
+     "summary": "Three large hepatic veins carry the blood out of the liver into the inferior vena cava, the great vein to the heart.",
+     "parts": [
+      "hepatic-veins",
+      "vena-cava"
+     ],
+     "source": "G5",
+     "facts": [
+      {
+       "label": "Share of outflow",
+       "value": "Right about 40%, middle 33%, left 21%",
+       "source": "G4"
+      },
+      {
+       "label": "Where they end",
+       "value": "The left and middle shared one opening into the vena cava in 144 of 160 livers",
+       "source": "G27"
+      }
+     ]
+    },
+    {
+     "id": "bile",
+     "name": "Bile",
+     "detail": "Ducts, gallbladder",
+     "color": "#93a546",
+     "summary": "Ducts gather the bile from both halves of the liver and lead it to the small intestine; the gallbladder stores some of it between meals.",
+     "parts": [
+      "bile-ducts",
+      "gallbladder",
+      "gallbladder-front"
+     ],
+     "source": "G21",
+     "facts": [
+      {
+       "label": "Made each day",
+       "value": "600 to 1,000 mL (20 to 34 fl oz) of bile",
+       "source": "G22"
+      },
+      {
+       "label": "Gallbladder",
+       "value": "Holds 30 to 50 mL (1 to 1.7 fl oz) of bile in a sac 7 to 10 cm (2.8 to 3.9 in) long",
+       "source": "G20"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "This is the liver of BodyParts3D, the man the whole body map shows: its outline, size and place, the course of its large vessels and its gallbladder. It takes up 1.4 liters; in healthy adults the average is about that (S1). The liver is cut into pieces here so that you can look inside. It does not come apart like this.",
+  "In life no line and no color marks the segments. In the layer of the segments, shown by itself, each has a color of its own to tell them apart: that is a code. The borders were drawn by rule: along the hepatic veins, at the level of the fork of the portal vein, and at the falciform ligament. The planes bend where the vein in them bends. Nine pieces make eight segments, because 4a and 4b are the two halves of segment 4.",
+  "Violet, red, blue and green are a code: portal vein, artery, hepatic veins with the inferior vena cava, and bile ducts. In life the walls of all these vessels are pale. That shows where they are cut.",
+  "Drawn by rule, not taken from one person: every branch beyond the first forks. The trees grow toward evenly spread points until they fill each segment, the portal vein with an artery and a duct at its side into the middle of the segments, the hepatic veins in the borders between them. They end at about 0.7 mm (0.03 in) wide; real ones go on to far thinner twigs.",
+  "The large vessels and ducts were set to measured widths: portal vein 12 mm (S3) with branches of 10 and 9 mm (S14), common hepatic artery 5.5 mm (S4), cystic artery 1.6 mm (S5), hepatic veins about 9 mm (S6) with mouths of 15 and 12 mm (S7), cystic duct 4.5 mm (S8), common bile duct 5 mm (S9).",
+  "On the cut faces a hepatic vein is a bare hole that stays open, and a branch of the portal vein lies in a pale sheath with an artery and a duct (G36). They lie where the trees cross the cut. Where a large vessel runs along the cut, each piece keeps half of its bed.",
+  "The gallbladder was enlarged 1.1 times and turned a little, so that it lies between segments 4b and 5 and takes up about 22 mL, the average measured in living people who had not eaten (S10). Its wall, 2 mm thick, its lining with meshes of 1 to 2 mm, the folds in its neck and the six crescent folds in the cystic duct were built after measurements and drawings (S8, S11, S14, G38). The scan has none of them.",
+  "The cleft of the round ligament, up to 2 cm deep (S15), was carved into the model, because in the scan its sides lie flush. The ligaments, the capsule and the bare area were drawn by eye along lines from old textbooks (G34, S14).",
+  "The lobule follows a drawing of 1907 (S14) with sizes measured since: 1.2 mm from corner to corner (G28), 1.4 mm tall (S12), and a central vein that begins halfway up. Its plates are one cell thick (S13). It is drawn about 80 times larger than that, cells and channels about 160 times.",
+  "Left out: the diaphragm, the stomach, the right kidney and the intestine, which press the dents into the underside.",
+  "The descriptions were written from named sources, and a second reader compared most of them with those sources. Both are AI agents. No physician or teacher has looked at this page yet."
+ ],
+ "sources": [
+  {
+   "id": "S1",
+   "title": "Reference values of liver volume in Caucasian population and factors influencing liver size (European Journal of Radiology, 2018)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30150048/",
+   "licence": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "credit": "M. L. Kromrey and others: volume of the liver in healthy adults (abstract read)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S2",
+   "title": "Anatomical study on the morphology and blood supply of the falciform ligament and its clinical significance (Surgical and Radiologic Anatomy, 2004)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14586564/",
+   "licence": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "credit": "X. P. Li and others: length and width of the falciform ligament (abstract read)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S3",
+   "title": "All about portal vein: a pictorial display to anatomy, variants and physiopathology (Insights into Imaging, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6428891/",
+   "licence": "CC BY 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "credit": "C. Carneiro and others: width and length of the portal vein on CT scans",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S4",
+   "title": "The anatomy of the common hepatic artery: computed tomography angiography analysis (Folia Morphologica, 2026)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41257503/",
+   "licence": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "credit": "J. Gliwa and others: width of the common hepatic artery (abstract read)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S5",
+   "title": "Cystic Artery: Morphological Study and Surgical Significance (Anatomy Research International, 2016)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5086348/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for sizes and courses only; no text or picture copied",
+   "credit": "U. Dandekar and K. Dandekar: length and width of the artery of the gallbladder",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S6",
+   "title": "Relationship of the Presence of the Inferior Right Hepatic Vein with the Right Hepatic Vein Diameter and CT Liver Volumetry (Indian Journal of Radiology and Imaging, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10289848/",
+   "licence": "CC BY-NC-ND, as the article states without a version; PubMed Central lists CC BY-NC-ND 4.0; used for sizes and courses only; no text or picture copied",
+   "credit": "E. Gundogdu and others: width of the right hepatic vein",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S7",
+   "title": "Anatomy of retrohepatic segment of inferior vena cava and termination of hepatic veins (Indian Journal of Gastroenterology, 2009)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20177869/",
+   "licence": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "credit": "S. D. Joshi and others: width of the vena cava behind the liver and of the mouths of the hepatic veins (abstract read)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S8",
+   "title": "Surgical Considerations of the Cystic Duct and Heister Valves (Surgery Journal, 2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530626/",
+   "licence": "No open licence; © Georg Thieme Verlag; used for sizes and courses only; no text or picture copied",
+   "credit": "L. N. Pina and others: length, width and folds of the cystic duct",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S9",
+   "title": "Anatomical Variations of the Gallbladder and Bile Ducts: An MRI Study (International Journal of Hepatology, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11512644/",
+   "licence": "CC BY, as the article states without a version; PubMed Central lists CC BY 4.0; used for sizes and courses only; no text or picture copied",
+   "credit": "K. Yason and others: width of the common bile duct",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S10",
+   "title": "Relationship of gallbladder contour, fasting volume and emptying to body size indices in normal subjects and patients with gallstones (Digestion, 1995)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8549883/",
+   "licence": "No open licence found (Europe PMC lists none); used for sizes and courses only; no text or picture copied",
+   "credit": "N. C. Gourtsoyiannis and others: volume of the gallbladder in living people who had not eaten (abstract read)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S11",
+   "title": "Ultrasonographic Measurements of the Liver, Gallbladder, and Hepatic Vessels among University-aged Youth in Baghdad, Iraq (Journal of Medical Ultrasound, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12758875/",
+   "licence": "CC BY-NC-ND 4.0 (as the article states; PubMed Central lists CC BY-NC-SA 4.0); used for sizes and courses only; no text or picture copied",
+   "credit": "A. S. A. Khammas and others: thickness of the wall of the gallbladder",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S12",
+   "title": "Mapping the true 3D architecture: Quantitative morphological diversity of human hepatic functional unit revealed by fluorescence micro-optical section tomography (Tissue and Cell, 2027)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42721758/",
+   "licence": "CC BY-NC-ND (Europe PMC names no version); used for sizes and courses only; no text or picture copied",
+   "credit": "N. Chen and others: length of a lobule (abstract read)",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S13",
+   "title": "Histological and Molecular Evaluation of Liver Biopsies: A Practical and Updated Review (International Journal of Molecular Sciences, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12387026/",
+   "licence": "CC BY 4.0 (as the article states); used for sizes and courses only; no text or picture copied",
+   "credit": "J. H. Choi and others: plates one cell thick, width of the bile canaliculi",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S14",
+   "title": "Human Anatomy (1907)",
+   "url": "https://archive.org/details/humananatomyincl00pierrich",
+   "licence": "Public domain in the United States (published 1907); the archive page marks it as not in copyright; used for sizes and courses only; no text or picture copied",
+   "credit": "Edited by George A. Piersol: the drawing the lobule follows (figure 1444), the start of its central vein, width of the first branches of the portal vein, meshes of the lining of the gallbladder, the folds round the bare area",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "S15",
+   "title": "Text-book of Anatomy (1902)",
+   "url": "https://archive.org/details/b21458856",
+   "licence": "Public domain in the United States (published 1902); the archive page says that its copyright has not been evaluated; used for sizes and courses only; no text or picture copied",
+   "credit": "Edited by D. J. Cunningham: depth of the cleft of the round ligament, size of the bare area",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G1",
+   "title": "SEER Training Modules: Accessory Organs",
+   "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/accessory.html",
+   "licence": "\"Unless otherwise indicated, all text within National Cancer Institute (NCI) products is free of copyright and may be reused without our permission. Credit the National Cancer Institute as the source.\" (cancer.gov/policies/copyright-reuse)",
+   "credit": "National Cancer Institute, SEER Program",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G2",
+   "title": "Your Digestive System & How it Works",
+   "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+   "licence": "\"The majority of information on this site is copyright free and can be freely downloaded and reproduced.\" (niddk.nih.gov/copyright)",
+   "credit": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G3",
+   "title": "Definition & Facts of Liver Transplant",
+   "url": "https://www.niddk.nih.gov/health-information/liver-disease/liver-transplant/definition-facts",
+   "licence": "\"The majority of information on this site is copyright free and can be freely downloaded and reproduced.\" (niddk.nih.gov/copyright)",
+   "credit": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G4",
+   "title": "Anatomy, Abdomen and Pelvis: Liver (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK500014/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Hamilton Vernon, Chase J. Wehrle, Valentine Sampson K. Alia, Anup Kasi; StatPearls Publishing LLC, 2022",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G5",
+   "title": "Diagnostic Imaging of the Liver (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557460/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Shahrzad Azizaddini, Dawood Tafti, Nisha Mani; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G6",
+   "title": "Surgical Anatomy of the Liver: Significance in Ovarian Cancer Surgery (Diagnostics, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10378601/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Stoyan Kostov, Ilker Selçuk, Rafał Watrowski, Svetla Dineva, Yavor Kornovski, Stanislav Slavchev, Yonka Ivanova, Deyan Dzhenkov, Angel Yordanov",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G7",
+   "title": "Novel techniques of liver segmental and subsegmental pedicle anatomy from segment 1 to segment 8 (World Journal of Gastrointestinal Surgery, 2024)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11650225/",
+   "licence": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0); used for facts only, no text copied",
+   "credit": "Shao-Dong Wang, Li Wang, Heng Xiao, Kai Chen, Jia-Rui Liu, Zhu Chen, Xiang Lan",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G8",
+   "title": "Radiology for surgeons: liver anatomy (Frontiers in Surgery, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12916557/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Kristina Marcinkevičiūtė, Ugnė Šilinskaitė, Raminta Lukšaitė-Lukštė, Mindaugas Kvietkauskas",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G9",
+   "title": "Liver Anatomy (Surgical Clinics of North America, 2010)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4038911/",
+   "licence": "No open licence; the PMC file says it is available for text mining and fair use; used for facts only, no text copied",
+   "credit": "Sherif R. Z. Abdel-Misih, Mark Bloomston",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G10",
+   "title": "Three-dimensional volumetry in 107 normal livers reveals clinically relevant inter-segment variation in size (HPB, 2014)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24033584/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Yoshihiro Mise, Shouichi Satou, Junichi Shindoh, Claudius Conrad, Taku Aoki, Kiyoshi Hasegawa, Yasuhiko Sugawara, Norihiro Kokudo",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G11",
+   "title": "Anatomical Study of the Hepatic Veins in Segment 4 of the Liver Using Three-Dimensional Visualization (Frontiers in Surgery, 2021)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8369033/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Jun Zhang, Xiaochao Guo, Qilu Qiao, Jianxun Zhao, Xin Wang",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G12",
+   "title": "Analysis of Essential Liver Anatomy for Anatomical Segmentectomy 8: A Proposal for the Hybrid Glissonean Approach (World Journal of Surgery, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13020669/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Yosuke Uematsu, Yuta Abe, Yutaka Nakano, Minoru Kitago, Yasushi Hasegawa, Shutaro Hori, Masayuki Tanaka, Minoru Yamada, Masahiro Jinzaki, Yuko Kitagawa",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G13",
+   "title": "CT Quadrate Lobe Hot Spot Sign (Middle East Journal of Digestive Diseases, 2018)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6119838/",
+   "licence": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0); used for facts only, no text copied",
+   "credit": "Binit Sureka, Aditi Sullere, Pushpinder Singh Khera",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G14",
+   "title": "Structure and surgical dissection layers of the bare area of the liver (BMC Surgery, 2020)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7393883/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Takamichi Ishii, Satoru Seo, Takashi Ito, Satoshi Ogiso, Ken Fukumitsu, Kojiro Taura, Toshimi Kaido, Shinji Uemoto",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G15",
+   "title": "Budd-Chiari Syndrome (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK558941/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Asif A. Hitawala, Eric Goosenberg; StatPearls Publishing LLC, 2025",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G16",
+   "title": "Embryology, Ductus Venosus (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK547759/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Prabdit S. Sidhu, Forshing Lui; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G17",
+   "title": "Liver Transplantation (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK559161/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Vishnu Girish, Omar Y. Mousa; StatPearls Publishing LLC, 2025",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G18",
+   "title": "Gallbladder Carcinoma (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK442002/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Gopal Menon, Hani M. Babiker; StatPearls Publishing LLC, 2024",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G19",
+   "title": "Anatomy, Abdomen and Pelvis: Falciform Ligament (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539858/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Pradip R. Chauhan, Stephen W. Leslie; StatPearls Publishing LLC, 2025",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G20",
+   "title": "Anatomy, Abdomen and Pelvis: Gallbladder (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459288/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Mark W. Jones, Bradley Boget, Tafline C. Arbor, Michael Young; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G21",
+   "title": "Anatomy, Abdomen and Pelvis: Biliary Ducts (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK459246/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Melanie Hundt, Cheng Ying Wu, Michael Young; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G22",
+   "title": "Physiology, Biliary (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537107/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Heeransh D. Dave, Karlie R. Shumway, Nader M. Al Obaidi; StatPearls Publishing LLC, 2022",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G23",
+   "title": "Physiology, Bile Secretion (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK470209/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Melanie Hundt, Hajira Basit, Savio John; StatPearls Publishing LLC, 2022",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G24",
+   "title": "Anatomy, Abdomen and Pelvis, Portal Venous System (Hepatic Portal System) (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554589/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Joshua M. Harkins, Bareeqah Ahmad; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G25",
+   "title": "Estimation of total hepatic blood flow by duplex ultrasound (Gut, 1992)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1740284/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "K. M. Carlisle, M. Halliwell, A. E. Read, P. N. Wells",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G26",
+   "title": "Anatomy, Abdomen and Pelvis: Inferior Vena Cava (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482353/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "William D. Tucker, Abigail Owens, Bracken Burns; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G27",
+   "title": "Anatomy of the retrohepatic segment of the inferior vena cava and the ostia venae hepaticae with its clinical significance (Surgical and Radiologic Anatomy, 2012)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22146982/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "S. K. Ghosh, S. Paul",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G28",
+   "title": "3D reconstruction of human liver tissue at cellular resolution (Science Advances, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12915621/",
+   "licence": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0); used for facts only, no text copied",
+   "credit": "Wesley B. Fabyan, Chelsea L. Fortin, Dorice L. Goune, Heidi L. Kenerson, Susana P. Simmonds Bohorquez, Jonathan T. C. Liu, Matthew M. Yeh, Rotonya M. Carr, Raymond S. W. Yeung, Kelly R. Stevens",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G29",
+   "title": "Single-cell spatial proteomics maps human liver zonation patterns and their vulnerability to disruption in tissue architecture (Nature Metabolism, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13031132/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Caroline A. M. Weiss, Lauryn A. Brown, Lucas Miranda, Paolo Pellizzoni, Sophia Steigerwald, Kirsten Remmert, Jonathan M. Hernandez, Karsten Borgwardt, David E. Kleiner, Shani Ben-Moshe, Florian A. Rosenberger, Natalie Porat-Shliom, Matthias Mann",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G30",
+   "title": "Noninvasive in vivo analysis of the human hepatic microcirculation using orthogonal polarization spectral imaging (Transplantation, 2003)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12660497/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "G. Puhl, K. D. Schaser, B. Vollmar, M. D. Menger, U. Settmacher",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G31",
+   "title": "Gray's Anatomy, 1918 edition, page 1189: upper and lower surfaces of the liver",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1189/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G32",
+   "title": "Gray's Anatomy, 1918 edition, page 1190: back surface of the liver",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1190/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G33",
+   "title": "Gray's Anatomy, 1918 edition, page 1191: grooves of the liver",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1191/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G34",
+   "title": "Gray's Anatomy, 1918 edition, page 1192: lobes and ligaments of the liver",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1192/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G35",
+   "title": "Gray's Anatomy, 1918 edition, page 1193: ligaments and fixation of the liver",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1193/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G36",
+   "title": "Gray's Anatomy, 1918 edition, page 1194: vessels of the liver",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1194/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G37",
+   "title": "Gray's Anatomy, 1918 edition, page 1195: lobules of the liver",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1195/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G38",
+   "title": "Gray's Anatomy, 1918 edition, page 1198: the gall-bladder and the cystic duct",
+   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1198/mode/1up",
+   "licence": "Public domain in the United States (published 1918); the archive page states no licence",
+   "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G39",
+   "title": "Portal Hypertension (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK507718/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Tony I. Oliver, Bashar Sharma, Savio John; StatPearls Publishing LLC, 2025",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "G40",
+   "title": "Anatomy of the retrohepatic tunnel in a Chinese population and its clinical application in liver surgery (Scientific Reports, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5359567/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Zheng Wang, Zi-hai Ding, Jie Zhou, Shi-zhen Zhong, Jian-hua Lin, Yi-xiong Lin",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD1",
+   "title": "Glisson's capsule matrix structure and function is altered in patients with cirrhosis irrespective of aetiology (JHEP Reports, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10393548/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Jessica Llewellyn, Caterina Fede, Abigail E. Loneker, Chet S. Friday, Michael W. Hast, Neil D. Theise, Emma E. Furth, Maria Guido, Carla Stecco, Rebecca G. Wells",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD2",
+   "title": "Just How Small Is \"Nano\"? (nano.gov)",
+   "url": "https://www.nano.gov/about-nanotechnology/just-how-small-is-nano",
+   "licence": "\"government-produced materials appearing on this site are not copyright protected\" (nano.gov/copyrightinfo)",
+   "credit": "National Nanotechnology Coordination Office, National Nanotechnology Initiative",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD3",
+   "title": "Liver anatomy by Francis Glisson (Hepatobiliary Surgery and Nutrition, 2022)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9396083/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Thomas M. van Gulik",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD4",
+   "title": "Characterization of the nonlinear behaviour and the failure of human liver capsule through inflation tests (Journal of the Mechanical Behavior of Biomedical Materials, 2011), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22098859/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "A. Brunon, K. Bruyère-Garnier, M. Coret",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD5",
+   "title": "Mapping the hepatic neural niche: from three-dimensional innervation architecture to periportal interoception and human translation (Frontiers in Physiology, 2026)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13681172/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Kun Wang, Xiangkun Mei, Hongqiang Gao",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD7",
+   "title": "Traumatic laceration of the liver limited to the bare area: CT findings in 25 patients (AJR American Journal of Roentgenology, 1993), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/8470569/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "R. M. Patten, R. P. Spear, L. M. Vincent, R. B. Hesla, G. J. Jurkovich",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD8",
+   "title": "Right perirenal space. Computed tomography evidence of communication between the bare area of the liver (Clinical Imaging, 1990), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2224630/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "J. H. Lim, Y. H. Auh, S. J. Suh, K. W. Kim",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD10",
+   "title": "Histological and Molecular Evaluation of Liver Biopsies: A Practical and Updated Review (International Journal of Molecular Sciences, 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12387026/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Joon Hyuk Choi",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD11",
+   "title": "Metabolic zonation of the liver: The oxygen gradient revisited (Redox Biology, 2017)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5257182/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Thomas Kietzmann",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD12",
+   "title": "Physiology, Liver (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK535438/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Arjun Kalra, Ekrem Yetiskul, Chase J. Wehrle, Faiz Tuma; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD13",
+   "title": "Diploid hepatocytes drive physiological liver renewal in adult humans (Cell Systems, 2022), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/35649419/",
+   "licence": "Creative Commons Attribution (CC BY), according to Europe PMC; only the abstract was read",
+   "credit": "P. Heinke, F. Rost, J. Rode, P. Trus, I. Simonova, E. Lázár, J. Feddema, T. Welsch, K. Alkass, M. Salehpour, A. Zimmermann, D. Seehofer, G. Possnert, G. Damm, H. Druid, L. Brusch, O. Bergmann",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD17",
+   "title": "Shape and Biomechanical Characteristics of Human Red Blood Cells in Health and Disease (MRS Bulletin, 2010)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2998922/",
+   "licence": "No open licence; the PMC file says it is available for text mining and fair use; used for facts only, no text copied",
+   "credit": "Monica Diez-Silva, Ming Dao, Jongyoon Han, Chwee-Teck Lim, Subra Suresh",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD18",
+   "title": "Structural and functional aspects of liver sinusoidal endothelial cell fenestrae: a review (Comparative Hepatology, 2002)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC131011/",
+   "licence": "Open access: copying is permitted in all media if the notice and the original URL are kept (as stated in the article)",
+   "credit": "Filip Braet, Eddie Wisse",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD20",
+   "title": "The size of endothelial fenestrae in human liver sinusoids: implications for hepatocyte-directed gene transfer (Gene Therapy, 2008), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18401434/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "E. Wisse, F. Jacobs, B. Topal, P. Frederik, B. De Geest",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD21",
+   "title": "The sinusoidal lining cells in \"normal\" human liver. A scanning electron microscopic investigation (Liver, 1986), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3736357/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "T. Horn, J. H. Henriksen, P. Christoffersen",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD22",
+   "title": "Histology, Kupffer Cell (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK493226/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Hajira Basit, Michael L. Tan, Daniel R. Webster; StatPearls Publishing LLC, 2022",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD23",
+   "title": "3D spatially-resolved geometrical and functional models of human liver tissue reveal new aspects of NAFLD progression (Nature Medicine, 2019)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6899159/",
+   "licence": "No open licence; the author manuscript in PMC may be viewed, copied and text-mined for academic research under the publisher's terms; used for facts only, no text copied",
+   "credit": "Fabián Segovia-Miranda, Hernán Morales-Navarrete, Michael Kücken, Vincent Moser, Sarah Seifert, Urska Repnik, Fabian Rost, Mario Brosch, Alexander Hendricks, Sebastian Hinz, Christoph Röcken, Dieter Lütjohann, Yannis Kalaidzidis, Clemens Schafmayer, Lutz Brusch, Jochen Hampe, Marino Zerial",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD25",
+   "title": "Acetaminophen Toxicity (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441917/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "David H. Schaffer, Brian P. Murray, Babak Khazaeni; StatPearls Publishing LLC, 2026",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD26",
+   "title": "The normal adult human liver biopsy: a quantitative reference standard (Hepatology, 1998), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9695993/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "A. R. Crawford, X. Z. Lin, J. M. Crawford",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD27",
+   "title": "Definition & Facts of Primary Biliary Cholangitis (Primary Biliary Cirrhosis)",
+   "url": "https://www.niddk.nih.gov/health-information/liver-disease/primary-biliary-cholangitis/definition-facts",
+   "licence": "\"The majority of information on this site is copyright free and can be freely downloaded and reproduced.\" (niddk.nih.gov/copyright)",
+   "credit": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD28",
+   "title": "Bile Formation and Secretion (Comprehensive Physiology, 2013)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4091928/",
+   "licence": "No open licence; the PMC file says it is available for text mining and fair use; used for facts only, no text copied",
+   "credit": "James L. Boyer",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD30",
+   "title": "Intravital Dynamic and Correlative Imaging of Mouse Livers Reveals Diffusion-Dominated Canalicular and Flow-Augmented Ductular Bile Flux (Hepatology, 2021), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32558958/",
+   "licence": "Creative Commons Attribution-NonCommercial (CC BY-NC), according to Europe PMC; only the abstract was read; used for facts only, no text copied",
+   "credit": "N. Vartak, G. Guenther, F. Joly, A. Damle-Vartak, G. Wibbelt, J. Fickel, S. Jörs, B. Begher-Tibbe, A. Friebel, K. Wansing, A. Ghallab, M. Rosselin, N. Boissier, I. Vignon-Clementel, C. Hedberg, F. Geisler, H. Hofer, P. Jansen, S. Hoehme, D. Drasdo, J. G. Hengstler",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD57",
+   "title": "Anatomy, Abdomen and Pelvis, Peritoneum (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534788/",
+   "licence": "Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0); used for facts only, no text copied",
+   "credit": "Arjun Kalra, Chase J. Wehrle, Faiz Tuma; StatPearls Publishing LLC, 2023",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD59",
+   "title": "The total mass, number, and distribution of immune cells in the human body (PNAS, 2023)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10623016/",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "credit": "Ron Sender, Yarden Weiss, Yoav Navon, Idan Milo, Nofar Azulay, Leeat Keren, Shai Fuchs, Danny Ben-Zvi, Elad Noor, Ron Milo",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "GD63",
+   "title": "Hypertrophy and unconventional cell division of hepatocytes underlie liver regeneration (Current Biology, 2012), abstract",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22658593/",
+   "licence": "No open licence; only the abstract was read, through Europe PMC; used for facts only, no text copied",
+   "credit": "Yuichiro Miyaoka, Kazuki Ebato, Hidenori Kato, Satoko Arakawa, Shigeomi Shimizu, Atsushi Miyajima",
+   "accessed": "2026-12-27"
+  }
+ ],
+ "checked": "2026-12-29",
+ "groups": [
+  {
+   "id": "lobule",
+   "name": "Hepatic lobule",
+   "appears": true,
+   "view": {
+    "azimuth": 0,
+    "elevation": 8,
+    "on": [
+     "lobule"
+    ],
+    "names": [
+     "central-vein",
+     "portal-triads",
+     "liver-cells",
+     "sinusoids",
+     "bile-canaliculi"
+    ]
+   }
+  },
+  {
+   "id": "portal-vein",
+   "name": "Hepatic portal vein"
+  },
+  {
+   "id": "artery-and-ducts",
+   "name": "Hepatic artery and bile ducts",
+   "view": {
+    "azimuth": 0,
+    "elevation": 8,
+    "on": [
+     "hepatic-artery",
+     "bile-ducts",
+     "portal-vein"
+    ],
+    "names": [
+     "hepatic-artery",
+     "bile-ducts",
+     "portal-vein"
+    ]
+   }
+  },
+  {
+   "id": "hepatic-veins",
+   "name": "Hepatic veins, vena cava and caudate lobe",
+   "view": {
+    "azimuth": 0,
+    "elevation": 8,
+    "on": [
+     "hepatic-veins",
+     "vena-cava",
+     "caudate-lobe",
+     "portal-vein"
+    ],
+    "names": [
+     "hepatic-veins",
+     "vena-cava",
+     "caudate-lobe",
+     "portal-vein"
+    ]
+   }
+  },
+  {
+   "id": "segments",
+   "name": "Segments",
+   "view": {
+    "azimuth": 0,
+    "elevation": 8,
+    "on": [
+     "segment-2",
+     "segment-3",
+     "segment-4a",
+     "segment-4b",
+     "segment-5",
+     "segment-6",
+     "segment-7",
+     "segment-8",
+     "portal-vein"
+    ],
+    "names": [
+     "segment-2",
+     "segment-3",
+     "segment-4a",
+     "segment-4b",
+     "segment-5",
+     "segment-6",
+     "segment-7",
+     "segment-8"
+    ]
+   }
+  },
+  {
+   "id": "gallbladder",
+   "name": "Gallbladder",
+   "view": {
+    "azimuth": 0,
+    "elevation": -58,
+    "on": [
+     "segment-2",
+     "segment-3",
+     "segment-4a",
+     "segment-4b",
+     "segment-5",
+     "segment-6",
+     "segment-7",
+     "segment-8",
+     "gallbladder",
+     "gallbladder-front"
+    ],
+    "names": [
+     "gallbladder",
+     "bile-ducts",
+     "segment-4b",
+     "segment-6",
+     "segment-3",
+     "hepatic-artery",
+     "portal-vein",
+     "caudate-lobe"
+    ]
+   }
+  },
+  {
+   "id": "capsule-and-ligaments",
+   "name": "Capsule and ligaments",
+   "view": {
+    "azimuth": 172,
+    "elevation": 30,
+    "on": [
+     "segment-2",
+     "segment-3",
+     "segment-4a",
+     "segment-4b",
+     "segment-5",
+     "segment-6",
+     "segment-7",
+     "segment-8",
+     "caudate-lobe",
+     "vena-cava"
+    ],
+    "names": [
+     "bare-area",
+     "vena-cava",
+     "caudate-lobe",
+     "segment-7",
+     "segment-2"
+    ]
+   }
+  }
+ ],
+ "systems": [
+  {
+   "id": "segments",
+   "name": "Segments",
+   "detail": "Nine pieces, eight segments",
+   "tints": {
+    "caudate-lobe": "#8a5878",
+    "segment-2": "#f0b48c",
+    "segment-3": "#a8607c",
+    "segment-4a": "#e88a80",
+    "segment-4b": "#f3cdb0",
+    "segment-5": "#9e5c50",
+    "segment-6": "#d9b0d0",
+    "segment-7": "#d07a48",
+    "segment-8": "#f0d9a0"
+   },
+   "view": {
+    "azimuth": -8,
+    "elevation": 30
+   }
+  },
+  {
+   "id": "vessels",
+   "name": "Vessels",
+   "detail": "Two in, one out"
+  },
+  {
+   "id": "bile",
+   "name": "Biliary system",
+   "detail": "Ducts and gallbladder"
+  },
+  {
+   "id": "ligaments",
+   "name": "Ligaments",
+   "detail": "Folds, a cord and the film"
+  },
+  {
+   "id": "lobule",
+   "name": "Hepatic lobule",
+   "detail": "One unit, enlarged"
+  }
+ ],
+ "parts": [
+  {
+   "id": "falciform-ligament",
+   "name": "Falciform ligament",
+   "group": "capsule-and-ligaments",
+   "status": "approximate",
+   "summary": "A thin, sickle-shaped fold that joins the front of the liver to the abdominal wall and the diaphragm. It seems to divide the liver into a large right and a small left lobe, but the two working halves meet farther toward the body's right.",
+   "facts": [
+    {
+     "label": "Made of",
+     "value": "Two layers of peritoneum, the smooth lining of the abdomen, with no muscle in them",
+     "source": "G19"
+    },
+    {
+     "label": "In its free edge",
+     "value": "The round ligament and small veins from around the umbilicus (navel)",
+     "source": "G19"
+    },
+    {
+     "label": "True dividing line",
+     "value": "From the gallbladder to the vena cava, along the middle hepatic vein",
+     "source": "G5"
+    },
+    {
+     "label": "Support",
+     "value": "None: it hangs slack, though it probably keeps the liver from sliding sideways",
+     "source": "G35"
+    },
+    {
+     "label": "In surgery",
+     "value": "A flap of it can close a hole made by an ulcer at the start of the small intestine",
+     "source": "G19"
+    }
+   ],
+   "sources": [
+    "G19",
+    "G9",
+    "G5"
+   ],
+   "note": "Drawn to measured sizes (S2): up to 5 cm wide in front, about 1 cm over the top. Its line on the liver is approximate. The long curved edge is where it was cut from the abdominal wall and the diaphragm.",
+   "label": true,
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    0.1358,
+    0.0489,
+    0.3409
+   ],
+   "explodeWide": [
+    0.3548,
+    0.0489,
+    0.0049
+   ],
+   "turn": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    45.0,
+    [
+     0.0107,
+     -0.1748,
+     1.1251
+    ]
+   ],
+   "view": {
+    "azimuth": -30,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "gallbladder",
+   "name": "Gallbladder",
+   "group": "gallbladder",
+   "status": "approximate",
+   "summary": "A storage bag on the liver's underside. Between meals it fills with bile and thickens it by drawing out water. When fat reaches the small intestine, the bag squeezes and sends bile down to help digest that fat.",
+   "facts": [
+    {
+     "label": "Holds",
+     "value": "30 to 50 mL (1 to 1.7 fl oz) of bile in a sac 7 to 10 cm (2.8 to 3.9 in) long",
+     "source": "G20"
+    },
+    {
+     "label": "In storage",
+     "value": "Besides getting thicker, the stored bile grows more acidic",
+     "source": "G22"
+    },
+    {
+     "label": "Lining",
+     "value": "Covered in tiny folds; its color is a yellowish brown",
+     "source": "G38"
+    },
+    {
+     "label": "Neck",
+     "value": "Bends like an S; slanting folds inside it form the start of a spiral",
+     "source": "G38"
+    },
+    {
+     "label": "Lies between",
+     "value": "Segments 4 and 5, held to the liver by connective tissue",
+     "source": "G20"
+    }
+   ],
+   "sources": [
+    "G2",
+    "G20"
+   ],
+   "note": "This one is about 7 cm (2.8 in) long along its curve and 6 cm (2.4 in) straight, a little short, and takes up about 22 mL, wall and all; its hollow holds about 14 mL. The figures on this sheet are for a full one; in living people who had not eaten, 22 mL was the average (S10). It is cut in two lengthwise. Its inside is drawn yellowish brown, stained by bile, as books show it.",
+   "label": true,
+   "systems": [
+    "bile"
+   ],
+   "explode": [
+    -0.1422,
+    0.0358,
+    -0.1449
+   ],
+   "explodeWide": [
+    -0.0782,
+    0.0358,
+    -0.0909
+   ],
+   "turn": [
+    [
+     -0.724,
+     0.675,
+     -0.141
+    ],
+    100.8,
+    [
+     -0.0448,
+     -0.1575,
+     1.0697
+    ]
+   ],
+   "view": {
+    "azimuth": -150,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "round-ligament",
+   "name": "Round ligament of the liver and ligamentum venosum",
+   "find": [
+    "ligamentum teres"
+   ],
+   "short": "Round ligament",
+   "group": "capsule-and-ligaments",
+   "status": "approximate",
+   "summary": "A fibrous cord, all that is left of the vein that brought oxygen-rich blood from the placenta before birth. It runs up from the umbilicus (navel) in the edge of the falciform ligament and into a cleft on the liver's underside.",
+   "facts": [
+    {
+     "label": "Was once",
+     "value": "The left umbilical vein; the one on the right is gone by week 7 in the uterus",
+     "source": "G19"
+    },
+    {
+     "label": "Ends at",
+     "value": "The left branch of the portal vein, where it meets the ligamentum venosum",
+     "source": "G9"
+    },
+    {
+     "label": "Hidden stretch",
+     "value": "In 23 to 36% of people, depending on the study, a bridge of liver covers its cleft",
+     "source": "G6"
+    },
+    {
+     "label": "Can reopen",
+     "value": "When pressure in the portal vein runs high, blood may flow in it again",
+     "source": "G9"
+    }
+   ],
+   "sources": [
+    "G19",
+    "G35"
+   ],
+   "note": "The thin cord behind it, in the cleft beside the caudate lobe, is the ligamentum venosum. Both go into the liver and meet at the end of the left portal vein; the way inside is drawn by eye. They leave together here.",
+   "label": true,
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    0.1358,
+    0.0489,
+    0.3409
+   ],
+   "explodeWide": [
+    0.3548,
+    0.0489,
+    0.0049
+   ],
+   "turn": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    45.0,
+    [
+     0.0107,
+     -0.1748,
+     1.1251
+    ]
+   ],
+   "view": {
+    "azimuth": 150,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "segment-8",
+   "name": "Segment 8",
+   "also": [
+    "posterior medial segment"
+   ],
+   "group": "segments",
+   "status": "approximate",
+   "summary": "On average the largest segment. It fills the top of the right side, toward the front, just under the dome of the diaphragm. Two big veins, the middle and the right hepatic vein, run along its sides, and segment 5 lies below.",
+   "facts": [
+    {
+     "label": "Share of the liver",
+     "value": "About 26% (median of 107 people), with a range of 11 to 38%",
+     "source": "G10"
+    },
+    {
+     "label": "Border with 5",
+     "value": "A lesser vein that scans could not make out in 7 of 73 people",
+     "source": "G12"
+    },
+    {
+     "label": "For surgeons",
+     "value": "Hard to take out whole, partly because its supply branches in complex patterns",
+     "source": "G12"
+    },
+    {
+     "label": "Front and rear",
+     "value": "Each half has its own supply branch and can be taken out without the other",
+     "source": "G7"
+    }
+   ],
+   "sources": [
+    "G6",
+    "G31",
+    "G10"
+   ],
+   "note": "In this liver it is the largest too, with 24% of the whole.",
+   "label": true,
+   "systems": [
+    "segments"
+   ],
+   "explode": [
+    -0.1169,
+    0.0182,
+    0.2615
+   ],
+   "explodeWide": [
+    -0.2439,
+    0.0182,
+    -0.1655
+   ],
+   "turn": [
+    [
+     -0.731,
+     -0.431,
+     -0.529
+    ],
+    84.9,
+    [
+     -0.0627,
+     -0.1374,
+     1.1462
+    ]
+   ]
+  },
+  {
+   "id": "vena-cava",
+   "name": "Inferior vena cava",
+   "group": "hepatic-veins",
+   "status": "false-colour",
+   "summary": "The body's widest vein, on its way to the heart from the legs and abdomen. On this stretch it lies in a groove at the back of the liver, with the caudate lobe on its left, and takes in the hepatic veins near the top.",
+   "facts": [
+    {
+     "label": "This stretch",
+     "value": "About 7.3 cm (2.9 in) long, the median of 160 livers",
+     "source": "G27"
+    },
+    {
+     "label": "Width",
+     "value": "About 1.5 to 2.5 cm (0.6 to 1 in); it changes as you breathe",
+     "source": "G26"
+    },
+    {
+     "label": "Veins entering",
+     "value": "Besides the big hepatic veins, about 10 small ones: from 2 to 20 in 32 livers",
+     "source": "G40"
+    },
+    {
+     "label": "Groove",
+     "value": "Now and then a complete tunnel, with liver all around the vein",
+     "source": "G33"
+    }
+   ],
+   "sources": [
+    "G26",
+    "G33"
+   ],
+   "note": "The piece shown is 12 cm (4.7 in) long, since it goes on a little above and below the liver.",
+   "label": true,
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.278
+   ],
+   "explodeWide": [
+    -0.222,
+    0.0,
+    0.008
+   ],
+   "view": {
+    "azimuth": 120,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "lobule",
+   "name": "Hepatic lobule, enlarged",
+   "find": [
+    "liver lobule"
+   ],
+   "short": "Lobule",
+   "group": "lobule",
+   "status": "schematic",
+   "summary": "One of the liver's repeating units. Blood from the portal vein and hepatic artery enters at the corners, trades substances with plates of liver cells and leaves by a vein in the middle. Bile, which the cells make, flows outward to ducts at the corners.",
+   "facts": [
+    {
+     "label": "Real size",
+     "value": "About 1.2 mm (0.05 in) from corner to corner; 0.9 to 1.4 mm among 17 human lobules",
+     "source": "G28"
+    },
+    {
+     "label": "Liver cells",
+     "value": "0.02 to 0.03 mm across; near the corners they make sugar, near the middle they make fat",
+     "source": "G29"
+    },
+    {
+     "label": "Sinusoids",
+     "value": "The blood channels between the cells, about 0.009 mm wide (11 living donors)",
+     "source": "G30"
+    },
+    {
+     "label": "Bile canaliculi",
+     "value": "Gaps 0.001 to 0.002 mm wide between the cells, which carry the bile to the ducts",
+     "source": "G28"
+    },
+    {
+     "label": "Real shape",
+     "value": "Very irregular in people; sharp, many-sided outlines are seen in pigs",
+     "source": "G37"
+    }
+   ],
+   "sources": [
+    "G1",
+    "G4",
+    "G28"
+   ],
+   "note": "Enlarged about 80 times and simplified. In people lobules are irregular and have no walls of their own; a sharp hexagon is the shape in pigs. The colors are a code. Far fewer cells are drawn than there are.",
+   "label": true,
+   "systems": [
+    "lobule"
+   ],
+   "view": {
+    "azimuth": 120,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "portal-vein",
+   "name": "Hepatic portal vein",
+   "also": [
+    "portal vein"
+   ],
+   "short": "Portal vein",
+   "group": "portal-vein",
+   "status": "false-colour",
+   "summary": "Brings the liver most of its blood, which has already passed through the stomach, intestines, spleen and pancreas and carries nutrients from food. It splits into a right and a left branch, and these into branches for every segment.",
+   "facts": [
+    {
+     "label": "Share of blood",
+     "value": "About 75% of what the liver receives, but only half of its oxygen",
+     "source": "G5"
+    },
+    {
+     "label": "Flow",
+     "value": "13.5 mL a minute per kg (10 people, fasting), so about 945 mL (1 quart) at 70 kg (154 lb)",
+     "source": "G25"
+    },
+    {
+     "label": "Pressure",
+     "value": "Low: normally at most 5 mm of mercury above the pressure in the vena cava",
+     "source": "G39"
+    },
+    {
+     "label": "Branches",
+     "value": "Right: one to 5 and 8, one to 6 and 7. Left: first to 2, then to 3, 4a and 4b",
+     "source": "G9"
+    },
+    {
+     "label": "Also brings back",
+     "value": "Most of the bile acids, taken up again near the end of the small intestine",
+     "source": "G23"
+    }
+   ],
+   "sources": [
+    "G24",
+    "G1",
+    "G9"
+   ],
+   "note": "Violet is a code, as on the body map. The trunk was widened to 12 mm (S3); beyond the first forks the branches are drawn by rule.",
+   "label": true,
+   "unlined": true,
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "view": {
+    "azimuth": -8,
+    "elevation": 14,
+    "through": [
+     "segments"
+    ]
+   }
+  },
+  {
+   "id": "hepatic-veins",
+   "name": "Hepatic veins",
+   "group": "hepatic-veins",
+   "status": "false-colour",
+   "summary": "Three large veins that carry the blood back out of the liver. Each runs in a seam between segments, which gives a surgeon a line to follow. At the back they open into the vena cava, the great vein to the heart.",
+   "facts": [
+    {
+     "label": "Right vein",
+     "value": "Parts segments 5 and 8 from 6 and 7",
+     "source": "G6"
+    },
+    {
+     "label": "Middle vein",
+     "value": "Parts the right half from the left: 5 and 8 from 4a and 4b",
+     "source": "G6"
+    },
+    {
+     "label": "Left vein",
+     "value": "Some sources draw the border of segments 2 and 3 with 4 along it",
+     "source": "G6"
+    },
+    {
+     "label": "Share of outflow",
+     "value": "Right about 40%, middle 33%, left 21%",
+     "source": "G4"
+    },
+    {
+     "label": "Where they end",
+     "value": "The left and middle shared one opening into the vena cava in 144 of 160 livers",
+     "source": "G27"
+    }
+   ],
+   "sources": [
+    "G5",
+    "G7",
+    "G4"
+   ],
+   "note": "Blue is a code, as on the body map. The large veins were widened to about 9 mm (S6), and the left one was drawn anew, because in the scan it lay outside the liver. Here it soon turns into the border between segments 2 and 3 and runs along it, and no large vein lies on the border with segment 4. Some sources draw the border with segment 4 along the left vein itself (G6), others along a smaller one, the umbilical fissure vein (G7). The thin branches are drawn by rule.",
+   "label": true,
+   "unlined": true,
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.278
+   ],
+   "explodeWide": [
+    -0.222,
+    0.0,
+    0.008
+   ],
+   "view": {
+    "azimuth": -8,
+    "elevation": 14,
+    "through": [
+     "segments"
+    ]
+   }
+  },
+  {
+   "id": "bile-ducts",
+   "name": "Bile ducts",
+   "group": "artery-and-ducts",
+   "status": "false-colour",
+   "summary": "The way bile takes to the intestine. A right and a left duct gather it from the two halves of the liver and join. The gallbladder's duct comes in from the side, and the common bile duct leads on to the small intestine.",
+   "facts": [
+    {
+     "label": "Bile is for",
+     "value": "Splitting fat into fine drops that can be digested, and carrying wastes out of the body",
+     "source": "G23"
+    },
+    {
+     "label": "Made each day",
+     "value": "600 to 1,000 mL (20 to 34 fl oz) of bile",
+     "source": "G22"
+    },
+    {
+     "label": "Spiral fold",
+     "value": "Inside the gallbladder's duct; it helps control how bile flows through",
+     "source": "G20"
+    },
+    {
+     "label": "Common bile duct",
+     "value": "6 to 8 cm (2.4 to 3.1 in) long, normally under about 6 mm (0.24 in) wide",
+     "source": "G21"
+    },
+    {
+     "label": "Way out",
+     "value": "A ring of muscle, the sphincter of Oddi, opens to let bile into the intestine",
+     "source": "G21"
+    }
+   ],
+   "sources": [
+    "G21",
+    "G2"
+   ],
+   "note": "Green is a code. The common bile duct is cut off 6 cm (2.4 in) below the place where the cystic duct joins it; in the body it runs on to the small intestine.",
+   "label": true,
+   "unlined": true,
+   "systems": [
+    "bile"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.16
+   ],
+   "explodeWide": [
+    0.215,
+    0.0,
+    0.008
+   ],
+   "view": {
+    "azimuth": -8,
+    "elevation": 14,
+    "through": [
+     "segments"
+    ]
+   }
+  },
+  {
+   "id": "hepatic-artery",
+   "name": "Common and proper hepatic arteries",
+   "find": [
+    "hepatic artery proper"
+   ],
+   "short": "Hepatic artery",
+   "group": "artery-and-ducts",
+   "status": "false-colour",
+   "summary": "Brings fresh, oxygen-rich blood from the aorta. It carries only about a quarter of the liver's blood but about half of its oxygen. Inside, its branches keep beside those of the portal vein, each pair serving the same patch of liver.",
+   "facts": [
+    {
+     "label": "Comes from",
+     "value": "The aorta, by way of the celiac trunk and the common hepatic artery",
+     "source": "G1"
+    },
+    {
+     "label": "Flow",
+     "value": "3.5 mL a minute per kg (10 people, fasting), so about 245 mL (8 fl oz) at 70 kg (154 lb)",
+     "source": "G25"
+    },
+    {
+     "label": "Right branch",
+     "value": "Feeds segments 5 to 8 and usually the gallbladder",
+     "source": "G8"
+    },
+    {
+     "label": "Variations",
+     "value": "Usual pattern in 757 of 1,000; in most others a branch comes off another artery",
+     "source": "G8"
+    },
+    {
+     "label": "Where it enters",
+     "value": "Left of the bile duct and in front of the portal vein",
+     "source": "G36"
+    }
+   ],
+   "sources": [
+    "G1",
+    "G5",
+    "G36"
+   ],
+   "note": "Red is a code, as on the body map. The thicker first stretch is the common hepatic artery. Beyond the first forks the branches are drawn by rule, each beside a branch of the portal vein.",
+   "label": true,
+   "unlined": true,
+   "systems": [
+    "vessels"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.16
+   ],
+   "explodeWide": [
+    0.215,
+    0.0,
+    0.008
+   ],
+   "view": {
+    "azimuth": -8,
+    "elevation": 14,
+    "through": [
+     "segments"
+    ]
+   }
+  },
+  {
+   "id": "segment-5",
+   "name": "Segment 5",
+   "also": [
+    "anterior medial segment"
+   ],
+   "group": "segments",
+   "status": "approximate",
+   "summary": "The lower front corner of the right side, beside the gallbladder, which lies along its border with segment 4. When a surgeon shuts off its blood supply, a line on the liver's surface shows where the segment ends.",
+   "facts": [
+    {
+     "label": "Borders",
+     "value": "Middle hepatic vein toward 4b, right hepatic vein toward 6, a lesser vein toward 8",
+     "source": "G7"
+    },
+    {
+     "label": "Shared trunk",
+     "value": "In 69% of 107 people its portal branches spring from the trunk for segment 8",
+     "source": "G10"
+    },
+    {
+     "label": "Gallbladder cancer",
+     "value": "Beyond the earliest stage, the usual operation also takes a little of 5 and 4b",
+     "source": "G18"
+    },
+    {
+     "label": "Riedel's lobe",
+     "value": "In 3 to 31% of people the right lobe's front edge hangs down like a tongue",
+     "source": "G6"
+    }
+   ],
+   "sources": [
+    "G6",
+    "G20",
+    "G7"
+   ],
+   "label": true,
+   "systems": [
+    "segments"
+   ],
+   "explode": [
+    -0.0997,
+    0.0361,
+    0.0775
+   ],
+   "explodeWide": [
+    -0.2357,
+    0.0361,
+    -0.2045
+   ],
+   "turn": [
+    [
+     0.785,
+     0.137,
+     -0.604
+    ],
+    88.0,
+    [
+     -0.0677,
+     -0.1528,
+     1.0819
+    ]
+   ]
+  },
+  {
+   "id": "segment-6",
+   "name": "Segment 6",
+   "also": [
+    "anterior lateral segment"
+   ],
+   "group": "segments",
+   "status": "approximate",
+   "summary": "Low on the right side and facing back; from the front, segment 5 hides most of it. The lower stretch of the right hepatic vein runs between the two. Here the right kidney presses a hollow into the liver's underside.",
+   "facts": [
+    {
+     "label": "Border with 7",
+     "value": "A smaller vein that lies between the two",
+     "source": "G7"
+    },
+    {
+     "label": "Fed by",
+     "value": "The rear branch of the right portal vein, which it shares with segment 7",
+     "source": "G9"
+    },
+    {
+     "label": "Extra vein",
+     "value": "A second right hepatic vein, found in 21 to 48% of people, mostly drains 6 and 7",
+     "source": "G6"
+    },
+    {
+     "label": "Also touches",
+     "value": "The right bend of the colon, which leaves a shallow dent in front of the kidney",
+     "source": "G31"
+    }
+   ],
+   "sources": [
+    "G6",
+    "G31",
+    "G7"
+   ],
+   "label": true,
+   "systems": [
+    "segments"
+   ],
+   "explode": [
+    -0.1071,
+    -0.0096,
+    -0.0449
+   ],
+   "explodeWide": [
+    -0.1271,
+    -0.0096,
+    -0.1959
+   ],
+   "turn": [
+    [
+     0.936,
+     0.343,
+     -0.075
+    ],
+    27.8,
+    [
+     -0.07,
+     -0.1048,
+     1.0666
+    ]
+   ],
+   "view": {
+    "azimuth": 120,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "segment-2",
+   "name": "Segment 2",
+   "also": [
+    "left posterior lateral segment"
+   ],
+   "group": "segments",
+   "status": "approximate",
+   "summary": "The top and rear of the liver's flat left end, fitted to the underside of the diaphragm. Branches of the left hepatic vein run between it and segment 3 below. Each of the two has its own supply, so either can be removed alone.",
+   "facts": [
+    {
+     "label": "Own supply",
+     "value": "As a rule the left portal vein's first branch inside the liver",
+     "source": "G9"
+    },
+    {
+     "label": "Drains into",
+     "value": "The left hepatic vein",
+     "source": "G6"
+    },
+    {
+     "label": "Size",
+     "value": "Under 10% of the liver (median of 107 people); only the caudate lobe is smaller",
+     "source": "G10"
+    },
+    {
+     "label": "Numbering",
+     "value": "Clockwise from here, seen from the front, up to 8; the caudate lobe is 1",
+     "source": "G17"
+    }
+   ],
+   "sources": [
+    "G6",
+    "G34",
+    "G7"
+   ],
+   "note": "Here it makes up 7% of the liver, about as much as segment 3 and segment 5. In this model the left hepatic vein lies between it and segment 3: its open bed runs along the cut face. The line toward segment 4 follows the falciform ligament, not that vein.",
+   "label": true,
+   "systems": [
+    "segments"
+   ],
+   "explode": [
+    0.1101,
+    0.0123,
+    0.0948
+   ],
+   "explodeWide": [
+    0.1551,
+    0.0123,
+    -0.1622
+   ],
+   "turn": [
+    [
+     -0.566,
+     0.418,
+     0.71
+    ],
+    8.6,
+    [
+     0.0491,
+     -0.1343,
+     1.1394
+    ]
+   ],
+   "view": {
+    "azimuth": 90,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "segment-7",
+   "name": "Segment 7",
+   "also": [
+    "posterior lateral segment"
+   ],
+   "group": "segments",
+   "status": "approximate",
+   "summary": "Hidden from the front, this piece fills the upper rear corner of the right side. Part of its back is grown together with the diaphragm. The upper stretch of the right hepatic vein parts it from segment 8.",
+   "facts": [
+    {
+     "label": "Border with 6",
+     "value": "A vein between the two, laid bare when surgeons take out either one",
+     "source": "G7"
+    },
+    {
+     "label": "Size",
+     "value": "The second largest on average, after segment 8, in 107 healthy livers",
+     "source": "G10"
+    },
+    {
+     "label": "Small drains",
+     "value": "Some of its blood skips the large hepatic veins: small ones lead straight to the vena cava",
+     "source": "G6"
+    }
+   ],
+   "sources": [
+    "G6",
+    "G32",
+    "G14",
+    "G7"
+   ],
+   "note": "Here it makes up 21% of the liver.",
+   "label": true,
+   "systems": [
+    "segments"
+   ],
+   "explode": [
+    -0.1076,
+    -0.017,
+    0.1537
+   ],
+   "explodeWide": [
+    -0.1276,
+    -0.017,
+    -0.1503
+   ],
+   "turn": [
+    [
+     -0.936,
+     -0.33,
+     0.123
+    ],
+    15.3,
+    [
+     -0.0669,
+     -0.0983,
+     1.1393
+    ]
+   ]
+  },
+  {
+   "id": "segment-4a",
+   "name": "Segment 4a",
+   "find": [
+    "left medial segment"
+   ],
+   "group": "segments",
+   "status": "approximate",
+   "summary": "With 4b it forms segment 4, the strip between the falciform ligament and the middle hepatic vein; 4a is the upper half. By eye the strip looks like part of the right lobe, but the left portal vein feeds it.",
+   "facts": [
+    {
+     "label": "Borders",
+     "value": "The middle hepatic vein toward 8; on the surface, the falciform ligament toward 2",
+     "source": "G5"
+    },
+    {
+     "label": "4a and 4b",
+     "value": "Two halves of one segment, parted at the level of the portal vein",
+     "source": "G8"
+    },
+    {
+     "label": "Arteries",
+     "value": "In most people both the right and the left hepatic artery feed segment 4",
+     "source": "G8"
+    },
+    {
+     "label": "For surgeons",
+     "value": "In keyhole surgery its supply branches are among the hardest to free",
+     "source": "G7"
+    }
+   ],
+   "sources": [
+    "G6",
+    "G8",
+    "G5"
+   ],
+   "label": true,
+   "systems": [
+    "segments"
+   ],
+   "explode": [
+    0.169,
+    0.0404,
+    0.1961
+   ],
+   "explodeWide": [
+    0.125,
+    0.0404,
+    -0.1689
+   ],
+   "turn": [
+    [
+     -0.812,
+     0.426,
+     0.398
+    ],
+    109.7,
+    [
+     -0.0206,
+     -0.1608,
+     1.1493
+    ]
+   ]
+  },
+  {
+   "id": "segment-4b",
+   "name": "Segment 4b",
+   "also": [
+    "quadrate lobe"
+   ],
+   "find": [
+    "left medial segment"
+   ],
+   "group": "segments",
+   "status": "approximate",
+   "summary": "Seen from below, this is the quadrate lobe: an oblong patch with the gallbladder on one side and the round ligament on the other. It is the lower half of segment 4 and reaches the liver's front edge.",
+   "facts": [
+    {
+     "label": "Border with 5",
+     "value": "The middle hepatic vein, which runs from the gallbladder's bed to the vena cava",
+     "source": "G5"
+    },
+    {
+     "label": "Fed by",
+     "value": "The left portal vein, which ends in branches to 3, 4a and 4b",
+     "source": "G9"
+    },
+    {
+     "label": "Touches",
+     "value": "The stomach's outlet, the start of the small intestine and the colon",
+     "source": "G31"
+    }
+   ],
+   "sources": [
+    "G6",
+    "G13",
+    "G34"
+   ],
+   "label": true,
+   "systems": [
+    "segments"
+   ],
+   "explode": [
+    0.1714,
+    0.0607,
+    -0.0731
+   ],
+   "explodeWide": [
+    0.1264,
+    0.0607,
+    -0.2131
+   ],
+   "turn": [
+    [
+     0.768,
+     -0.124,
+     0.628
+    ],
+    45.6,
+    [
+     -0.0243,
+     -0.1679,
+     1.0939
+    ]
+   ],
+   "view": {
+    "azimuth": 90,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "segment-3",
+   "name": "Segment 3",
+   "also": [
+    "left anterior lateral segment"
+   ],
+   "group": "segments",
+   "status": "approximate",
+   "summary": "The liver's left end lies over the stomach, and this is its lower front part. The cleft that holds the round ligament parts it from segment 4b. With segment 2 it goes to the child when a child and an adult share one donor liver.",
+   "facts": [
+    {
+     "label": "Borders",
+     "value": "Branches of the left hepatic vein toward 2, the umbilical fissure vein toward 4",
+     "source": "G7"
+    },
+    {
+     "label": "Fissure vein",
+     "value": "Found in 43 of 52 people; it usually empties into the left hepatic vein",
+     "source": "G11"
+    },
+    {
+     "label": "Own supply",
+     "value": "After its branch to 2, the left portal vein divides into branches to 3, 4a and 4b",
+     "source": "G9"
+    },
+    {
+     "label": "Living donors",
+     "value": "After giving a piece away, the donor's liver soon regrows to its usual size",
+     "source": "G3"
+    }
+   ],
+   "sources": [
+    "G6",
+    "G31",
+    "G33",
+    "G17"
+   ],
+   "label": true,
+   "systems": [
+    "segments"
+   ],
+   "explode": [
+    0.1298,
+    0.0625,
+    0.0144
+   ],
+   "explodeWide": [
+    0.1708,
+    0.0625,
+    -0.2376
+   ],
+   "turn": [
+    [
+     0.555,
+     0.015,
+     0.832
+    ],
+    95.5,
+    [
+     0.0402,
+     -0.1754,
+     1.1292
+    ]
+   ],
+   "view": {
+    "azimuth": 120,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "caudate-lobe",
+   "name": "Caudate lobe",
+   "also": [
+    "segment 1"
+   ],
+   "group": "hepatic-veins",
+   "status": "approximate",
+   "summary": "A small lobe at the back, tucked against the vena cava, the great vein that runs up to the heart. Blood reaches it from both halves of the liver and leaves through short veins of its own, so it belongs to neither half.",
+   "facts": [
+    {
+     "label": "Borders",
+     "value": "The vena cava on its right, the cleft of the ligamentum venosum on its left",
+     "source": "G8"
+    },
+    {
+     "label": "Cord beside it",
+     "value": "The ligamentum venosum, once a vessel by which blood bypassed the liver before birth",
+     "source": "G16"
+    },
+    {
+     "label": "Size",
+     "value": "The smallest of the eight segments in a study of 107 healthy livers",
+     "source": "G10"
+    },
+    {
+     "label": "Blood leaves by",
+     "value": "1 to 5 short veins that open straight into the vena cava",
+     "source": "G6"
+    },
+    {
+     "label": "When veins block",
+     "value": "If the big hepatic veins clog, this lobe grows, since its own exits stay open",
+     "source": "G15"
+    }
+   ],
+   "sources": [
+    "G8",
+    "G6",
+    "G10",
+    "G26"
+   ],
+   "note": "Here it makes up about 2% of the liver. The strip of liver behind the porta hepatis, the gate of the liver, was counted to it.",
+   "label": true,
+   "systems": [
+    "segments"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.278
+   ],
+   "explodeWide": [
+    -0.222,
+    0.0,
+    0.008
+   ],
+   "view": {
+    "azimuth": 120,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "bare-area",
+   "name": "Bare area of the liver",
+   "short": "Bare area",
+   "group": "segments",
+   "status": "approximate",
+   "summary": "A patch at the back where liver and diaphragm are grown together. Elsewhere a little fluid lets the organs of the abdomen glide past each other; here a thin layer of connective tissue ties the two.",
+   "facts": [
+    {
+     "label": "Between them",
+     "value": "0.2 to 0.3 mm (about 0.01 in) of connective tissue, in a small study from 2020",
+     "source": "G14"
+    },
+    {
+     "label": "How it forms",
+     "value": "In the uterus the growing liver turns, and this side of it sticks to the diaphragm",
+     "source": "G14"
+    },
+    {
+     "label": "When it tears",
+     "value": "22 of 25 people had blood or fluid behind the peritoneum; only 5 had any inside it",
+     "source": "GD7"
+    },
+    {
+     "label": "Opens below",
+     "value": "Into the space around the right kidney, so fluid can pass between the two",
+     "source": "GD8"
+    },
+    {
+     "label": "Lymph",
+     "value": "Most lymph from the liver's front surface leaves this way, toward nodes in the chest",
+     "source": "G9"
+    }
+   ],
+   "sources": [
+    "G32",
+    "G14",
+    "GD57"
+   ],
+   "note": "In this model it is about 7 cm (2.8 in) wide and 8 cm (3.1 in) high at most. Its outline follows drawings in old textbooks and is approximate. The shreds of loose tissue are drawn by eye.",
+   "label": true,
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    -0.1076,
+    -0.017,
+    0.1537
+   ],
+   "explodeWide": [
+    -0.1276,
+    -0.017,
+    -0.1503
+   ],
+   "turn": [
+    [
+     -0.936,
+     -0.33,
+     0.123
+    ],
+    15.3,
+    [
+     -0.0669,
+     -0.0983,
+     1.1393
+    ]
+   ],
+   "on": "segment-7",
+   "view": {
+    "azimuth": 120,
+    "elevation": 0
+   }
+  },
+  {
+   "id": "coronary-ligament",
+   "name": "Coronary and triangular ligaments",
+   "short": "Coronary ligament",
+   "group": "capsule-and-ligaments",
+   "status": "approximate",
+   "summary": "Folds where the peritoneum turns from the diaphragm onto the liver. The coronary ligament rings the bare area, a patch at the back where liver and diaphragm are grown together. At the right and left ends the folds narrow into the triangular ligaments.",
+   "facts": [
+    {
+     "label": "Bare area",
+     "value": "About 7.5 cm (3 in) across at its widest",
+     "source": "G32"
+    },
+    {
+     "label": "Not quite bare",
+     "value": "A small study in 2020 found both smooth linings still there, fused into one",
+     "source": "G14"
+    },
+    {
+     "label": "Does",
+     "value": "Helps hold the back of the liver up against the diaphragm",
+     "source": "G35"
+    },
+    {
+     "label": "Left and right",
+     "value": "Of the two triangular ligaments, the one on the left is longer",
+     "source": "G6"
+    },
+    {
+     "label": "In surgery",
+     "value": "No blood vessels run in these folds, so they can be cut to free the liver",
+     "source": "G9"
+    }
+   ],
+   "sources": [
+    "G34",
+    "G6",
+    "G14"
+   ],
+   "note": "The lines along which these folds leave the liver follow drawings in old textbooks and are approximate. The folds are cut short, about 1 cm from the liver.",
+   "label": true,
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    -0.1415,
+    -0.0378,
+    0.3838
+   ],
+   "explodeWide": [
+    0.3955,
+    -0.0378,
+    -0.1162
+   ],
+   "turn": [
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    90.0,
+    [
+     -0.0285,
+     -0.0842,
+     1.1382
+    ]
+   ],
+   "view": {
+    "azimuth": -90,
+    "elevation": 60
+   }
+  },
+  {
+   "id": "capsule",
+   "name": "Fibrous capsule of the liver",
+   "also": [
+    "Glisson capsule"
+   ],
+   "short": "Fibrous capsule",
+   "group": "capsule-and-ligaments",
+   "status": "approximate",
+   "summary": "A thin skin, full of springy fibers, that wraps the liver. Thinner than a sheet of paper, it gives as the organ swells and shrinks by 10 to 15% over a day. Where the big vessels enter, it follows them inward as a sheath.",
+   "facts": [
+    {
+     "label": "Thickness",
+     "value": "About 0.07 mm (0.003 in) on average; anywhere from 0.03 to 0.1 mm is normal",
+     "source": "GD1"
+    },
+    {
+     "label": "Stretch",
+     "value": "In a lab test, human samples stretched by about half before they tore",
+     "source": "GD4"
+    },
+    {
+     "label": "Pain",
+     "value": "Its many nerves are thought to carry the ache at the upper right when the liver swells",
+     "source": "GD5"
+    },
+    {
+     "label": "In cirrhosis",
+     "value": "About 0.23 mm (0.009 in), more than three times as thick as normal",
+     "source": "GD1"
+    },
+    {
+     "label": "Also called",
+     "value": "Glisson's capsule, after a Cambridge professor whose book on the liver came out in 1654",
+     "source": "GD3"
+    }
+   ],
+   "sources": [
+    "GD1",
+    "GD2",
+    "GD3"
+   ],
+   "note": "Far thicker here than in life, where it is about 0.07 mm (0.003 in) thin (GD1): this film floats half a millimeter above the liver, so that it can be seen. It is shown over the front and the top only, with the sheath that goes in at the porta hepatis, the gate of the liver.",
+   "label": true,
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.412
+   ],
+   "explodeWide": [
+    0.42,
+    0.18,
+    -0.262
+   ]
+  },
+  {
+   "id": "central-vein",
+   "name": "Central vein",
+   "group": "lobule",
+   "status": "schematic",
+   "summary": "Gathers the blood from all sides of the lobule: the first twig of a hepatic vein. By the time blood gets here, the pressure of the oxygen in it has dropped by about half.",
+   "facts": [
+    {
+     "label": "Width",
+     "value": "About 0.04 mm (0.0016 in) in a study of 25 people, 15 of them with fatty livers",
+     "source": "GD23"
+    },
+    {
+     "label": "Oxygen",
+     "value": "60 to 65 mmHg where blood enters the lobule, 30 to 35 mmHg here",
+     "source": "GD11"
+    },
+    {
+     "label": "Cells beside it",
+     "value": "Turn ammonia, which is toxic when it builds up in the blood, into glutamine",
+     "source": "G28"
+    },
+    {
+     "label": "In an overdose",
+     "value": "Too much acetaminophen kills mainly the cells around this vein",
+     "source": "GD25"
+    },
+    {
+     "label": "In cirrhosis",
+     "value": "Fewer of these veins are left, as 3D images of three scarred livers showed",
+     "source": "G28"
+    }
+   ],
+   "sources": [
+    "GD12",
+    "GD11"
+   ],
+   "note": "It begins about halfway up, as drawn in Piersol's anatomy of 1907. Measured against the lobule, it widens from about 0.04 to 0.09 mm on its way down. Blue is a code for blood on its way out. The wide vein below is the one it opens into.",
+   "label": true,
+   "systems": [
+    "lobule"
+   ],
+   "on": "lobule",
+   "view": {
+    "azimuth": 0,
+    "elevation": -30
+   }
+  },
+  {
+   "id": "portal-triads",
+   "name": "Portal triads",
+   "group": "lobule",
+   "status": "schematic",
+   "summary": "A branch of the portal vein, one of the hepatic artery and a small bile duct, side by side in a bed of fibers. The two vessels bring in blood, which mixes in the sinusoids. The duct takes bile out, the opposite way.",
+   "facts": [
+    {
+     "label": "Not always three",
+     "value": "In thin slices of 16 normal livers, 38% of these bundles showed no vein",
+     "source": "GD26"
+    },
+    {
+     "label": "Often more",
+     "value": "On average two ducts, two arteries and one vein",
+     "source": "GD26"
+    },
+    {
+     "label": "Size",
+     "value": "Average width at the narrowest: vein 0.035 mm, duct 0.013 mm, artery 0.012 mm",
+     "source": "GD26"
+    },
+    {
+     "label": "The fibers",
+     "value": "Run on from the capsule around the whole liver",
+     "source": "GD1"
+    },
+    {
+     "label": "If ducts are lost",
+     "value": "Bile backs up and harms the liver, as in the disease primary biliary cholangitis",
+     "source": "GD27"
+    }
+   ],
+   "sources": [
+    "GD12",
+    "GD11",
+    "GD1"
+   ],
+   "note": "Four corners have one vein, one artery and one duct. At the back, one corner has two arteries and two ducts and another has no vein, because corners are uneven in people too. All are about twice as wide as measured, so that you can see that they are hollow. Violet, red and green are the code of the whole page: portal vein, artery and duct.",
+   "label": true,
+   "systems": [
+    "lobule"
+   ],
+   "on": "lobule"
+  },
+  {
+   "id": "liver-cells",
+   "name": "Hepatocyte plates",
+   "find": [
+    "plates of liver cells"
+   ],
+   "short": "Hepatocytes",
+   "group": "lobule",
+   "status": "schematic",
+   "summary": "Walls one cell thick, with a blood channel along each side. Their cells make bile, most of the proteins dissolved in the blood and most of the factors that let it clot. They also process drugs and poisons.",
+   "facts": [
+    {
+     "label": "Age",
+     "value": "Under 3 years on average: the liver renews them all life long (radiocarbon dating)",
+     "source": "GD13"
+    },
+    {
+     "label": "Corner to middle",
+     "value": "About 20 liver cells in a row",
+     "source": "G29"
+    },
+    {
+     "label": "In children",
+     "value": "The walls are often two cells thick",
+     "source": "GD10"
+    },
+    {
+     "label": "Regrowth",
+     "value": "In mice the cells just swell after a 30% loss of liver; after 70% they also divide",
+     "source": "GD63"
+    },
+    {
+     "label": "When hurt",
+     "value": "They spill enzymes into the blood, which common liver tests pick up",
+     "source": "GD12"
+    }
+   ],
+   "sources": [
+    "GD10",
+    "GD11",
+    "GD12"
+   ],
+   "note": "Drawn twice as large as the lobule around them, so that they can be told apart: about 10 from a corner to the middle, not 20.",
+   "label": true,
+   "systems": [
+    "lobule"
+   ],
+   "on": "lobule"
+  },
+  {
+   "id": "sinusoids",
+   "name": "Hepatic sinusoids",
+   "short": "Sinusoids",
+   "group": "lobule",
+   "status": "schematic",
+   "summary": "Blood channels hardly wider than a red blood cell. Tiny pores in their walls let fluid and the smallest particles through to the liver cells but keep the blood cells in. Scavenger cells along the walls clean the blood as it passes.",
+   "facts": [
+    {
+     "label": "Speed",
+     "value": "Red blood cells move about 1 mm (0.04 in) a second (11 living donors)",
+     "source": "G30"
+    },
+    {
+     "label": "Pores",
+     "value": "About 0.0001 mm (107 nanometers) wide in people without liver disease",
+     "source": "GD20"
+    },
+    {
+     "label": "How many pores",
+     "value": "About 19 to 24 million in each square millimeter, 8 to 9% of the wall (13 biopsies)",
+     "source": "GD21"
+    },
+    {
+     "label": "Scavenger cells",
+     "value": "Kupffer cells, a kind of macrophage. Macrophages are about 70% of the liver's immune cells",
+     "source": "GD59"
+    },
+    {
+     "label": "In cirrhosis",
+     "value": "The pores are lost early; in animal studies even before the scarring starts",
+     "source": "GD18"
+    }
+   ],
+   "sources": [
+    "G30",
+    "GD17",
+    "GD18",
+    "G1",
+    "GD22"
+   ],
+   "note": "Drawn wider than they are, like the cells beside them. Where the cut runs along a plate of cells, the plate hides them.",
+   "label": true,
+   "systems": [
+    "lobule"
+   ],
+   "on": "lobule"
+  },
+  {
+   "id": "bile-canaliculi",
+   "name": "Bile canaliculi",
+   "group": "lobule",
+   "status": "schematic",
+   "summary": "Gaps between neighboring liver cells, so fine that dozens would fit across the width of a hair. The cells pump bile salts into them and water follows, which makes the first bile. It leaves toward the ducts, against the direction of the blood.",
+   "facts": [
+    {
+     "label": "Walls",
+     "value": "None of their own, just the outer membranes of the liver cells, sealed at the edges",
+     "source": "GD28"
+    },
+    {
+     "label": "Share of bile",
+     "value": "About 75% of it starts here; cells of the bile ducts add the rest",
+     "source": "G23"
+    },
+    {
+     "label": "Speed",
+     "value": "Not yet measured in people; a model gives 0.005 to 0.01 mm a second near the ducts",
+     "source": "GD23"
+    },
+    {
+     "label": "In living mice",
+     "value": "Bile acids mostly spread by diffusion here; only in the ducts did a current help",
+     "source": "GD30"
+    },
+    {
+     "label": "If bile backs up",
+     "value": "The seals can break, and bile leaks out between the cells",
+     "source": "GD28"
+    }
+   ],
+   "sources": [
+    "GD28",
+    "GD2",
+    "G23",
+    "GD12"
+   ],
+   "note": "Drawn about three times wider than they are. Green is a code; the real gaps have no color and no wall of their own.",
+   "label": true,
+   "unlined": true,
+   "systems": [
+    "lobule"
+   ],
+   "on": "lobule"
+  },
+  {
+   "id": "gallbladder-front",
+   "name": "Gallbladder",
+   "pieceOf": "gallbladder",
+   "group": "gallbladder",
+   "status": "approximate",
+   "summary": "A storage bag on the liver's underside. Between meals it fills with bile and thickens it by drawing out water. When fat reaches the small intestine, the bag squeezes and sends bile down to help digest that fat.",
+   "facts": [
+    {
+     "label": "Holds",
+     "value": "30 to 50 mL (1 to 1.7 fl oz) of bile in a sac 7 to 10 cm (2.8 to 3.9 in) long",
+     "source": "G20"
+    },
+    {
+     "label": "In storage",
+     "value": "Besides getting thicker, the stored bile grows more acidic",
+     "source": "G22"
+    },
+    {
+     "label": "Lining",
+     "value": "Covered in tiny folds; its color is a yellowish brown",
+     "source": "G38"
+    },
+    {
+     "label": "Neck",
+     "value": "Bends like an S; slanting folds inside it form the start of a spiral",
+     "source": "G38"
+    },
+    {
+     "label": "Lies between",
+     "value": "Segments 4 and 5, held to the liver by connective tissue",
+     "source": "G20"
+    }
+   ],
+   "sources": [
+    "G2",
+    "G20"
+   ],
+   "systems": [
+    "bile"
+   ],
+   "explode": [
+    -0.1086,
+    0.0332,
+    -0.1519
+   ],
+   "explodeWide": [
+    -0.0446,
+    0.0332,
+    -0.0979
+   ],
+   "turn": [
+    [
+     -0.382,
+     -0.904,
+     0.191
+    ],
+    133.0,
+    [
+     -0.0401,
+     -0.1578,
+     1.0697
+    ]
+   ],
+   "view": {
+    "azimuth": 90,
+    "elevation": 0
+   }
+  }
+ ],
+ "credits": [
+  "Liver, gallbladder, ducts and large vessels after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html); cut, smoothed, rebuilt in part and painted. The lobule drawn by rule after figure 1444 of Human Anatomy, edited by G. A. Piersol, 1907."
+ ]
+}
