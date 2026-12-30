@@ -4,7 +4,7 @@
 if (navigator.serviceWorker && isSecureContext && location.hostname !== 'localhost') {
   navigator.serviceWorker.register(new URL('../sw.js', import.meta.url)).catch(() => {}); // the atlas works without it
   const site = new URL('../', import.meta.url).href;
-  const ahead = ['', 'kit/home.js', 'kit/home.css', 'body/cutout.webp', 'body/', 'study.json', 'quiz.json', 'quizfacts.json', 'sports.json'].map((file) => site + file);
+  const ahead = ['', 'kit/home.css', ...'brain ear heart kidney knee liver lungs pancreas stomach'.split(' ').map((organ) => `home/${organ}.webp`), 'body/', 'study.json', 'quiz.json', 'quizfacts.json', 'sports.json'].map((file) => site + file);
   if (navigator.serviceWorker.controller) {
     addEventListener('load', () => ahead.forEach((url) => fetch(url, { priority: 'low' }).catch(() => {}))); // sw.js keeps them
   } else {

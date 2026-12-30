@@ -36,24 +36,26 @@ const draw = async (file, title, line, poster) => {
   fs.writeFileSync(path.join(web, file), picture);
   console.log(`${file}: ${Math.round(picture.length / 1000)} KB`);
 };
-/** The picture of the home page: the name, and the body in front of it. */
+/** The picture of the home page: its first two fields, the name and the heart. */
 const drawHome = async () => {
   await page.setViewportSize({ width: 1200, height: 630 });
   await page.setContent(`<style>
     @font-face { font-family: Chivo; font-weight: 100 900; src: url(${inside('vendor/fonts/chivo/chivo-latin.woff2', 'font/woff2')}); }
-    body { margin: 0; background: #121214; color: #f2f2f3; font-family: Chivo; overflow: hidden; }
-    b { position: absolute; top: 72px; left: 0; width: 1200px; text-align: center; font-size: 262px; line-height: 0.74; font-weight: 900; letter-spacing: -0.035em; text-indent: -0.035em; text-transform: uppercase; }
-    img { position: absolute; left: 238px; top: 96px; width: 800px; }
-    span { position: absolute; left: 48px; bottom: 44px; font-size: 32px; line-height: 40px; }
-  </style><b>${safe(NAME)}</b><img src="${inside('body/cutout.webp', 'image/webp')}"><span>The human body in 3D.<br>Free and open source.</span>`);
+    body { margin: 0; background: linear-gradient(to right, #ffd447 800px, #a9d4f5 0); color: #17172b; font-family: Chivo; overflow: hidden; }
+    b { position: absolute; left: 44px; top: 128px; font-size: 166px; line-height: 0.8; font-weight: 900; letter-spacing: -0.055em; white-space: nowrap; }
+    em { display: inline-block; margin-right: 0.08em; padding: 0.13em 0.1em 0.12em; background: #c62f1d; color: #fff; font-style: normal; }
+    p { position: absolute; left: 46px; top: 340px; margin: 0; font-size: 44px; line-height: 50px; font-weight: 750; letter-spacing: -0.02em; }
+    span { position: absolute; left: 46px; top: 412px; font-size: 30px; line-height: 40px; }
+    img { position: absolute; left: 752px; top: 24px; height: 582px; transform: rotate(-8deg); clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 0 45.9%, 10.2% 45.9%, 12.3% 43.2%, 0 43.2%); }
+  </style><b><em>In</em>nerds</b><p>It’s what’s inside that counts.</p><span>The human body in 3D.<br>Free and open source.</span><img src="${inside('home/heart.webp', 'image/webp')}">`);
   await page.evaluate(() => Promise.all([document.fonts.ready, document.images[0].decode()]));
-  fs.writeFileSync(path.join(web, 'share.jpg'), await page.screenshot({ type: 'jpeg', quality: 86 }));
+  fs.writeFileSync(path.join(web, 'share.jpg'), await page.screenshot({ type: 'jpeg', quality: 88 }));
 };
 if (!wanted.length) await drawHome();
 for (const { id, title } of subjects) if (!GENERAL.includes(id) && (!wanted.length || wanted.includes(id))) await draw(`${id}/share.jpg`, title, NAME, `${id}/poster.jpg`);
 
 const svg = fs.readFileSync(path.join(web, 'icons/icon.svg'), 'utf8');
-const square = svg.replace(' rx="112"', ''); // where the system cuts the shape itself
+const square = svg.replace(' clip-path="url(#edge)"', '').replace('0 0 512 512', '-52 -52 616 616'); // where the system cuts the shape itself, with room for that
 for (const [file, size, words] of wanted.length ? [] : [['icon-32.png', 32, svg], ['icon-192.png', 192, svg], ['icon-512.png', 512, svg], ['icon-maskable.png', 512, square], ['apple-touch-icon.png', 180, square]]) {
   await page.setViewportSize({ width: size, height: size });
   await page.setContent(`<style>body { margin: 0; } svg { display: block; width: ${size}px; }</style>${words}`);

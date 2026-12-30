@@ -1,7 +1,7 @@
 // Open a page in WebKit, the engine of Safari and of every browser on an iPhone, and take pictures of it.
 //   swiftc -swift-version 5 -O tools/webkit-shot.swift -o <somewhere>/webkit-shot
 //   webkit-shot <url> <width> <height> <out prefix> ["js to run before the next picture" ...]
-// Writes <prefix>-0.png once the model stands still, then one picture after each snippet. Prints what the page
+// Writes <prefix>-0.png once the model stands still (a page without one: once it is loaded), then one picture after each snippet. Prints what the page
 // logs as errors or warnings, and ends with 1 if there was an error or the page never settled.
 import AppKit
 import WebKit
@@ -44,7 +44,7 @@ final class Runner: NSObject, WKScriptMessageHandler, WKNavigationDelegate {
     func settle() async {
         for _ in 0..<160 {
             try? await Task.sleep(nanoseconds: 250_000_000)
-            if (await js("!!(window.__explorer && window.__explorer.state().settled)")) as? Bool == true {
+            if (await js("window.__explorer ? !!window.__explorer.state().settled : location.protocol !== 'about:' && document.readyState === 'complete' && !document.querySelector('.ex')")) as? Bool == true {
                 try? await Task.sleep(nanoseconds: 500_000_000); return
             }
         }

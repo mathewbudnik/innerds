@@ -1742,7 +1742,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     newChoice();
     if (frame) say(state.on.has(whole) ? (systemOf.get(whole)?.name ?? 'Everything shown') : `Only ${systemOf.get(id).title ?? systemOf.get(id).name}`);
     if (state.selected) return;
-    const best = systemOf.get(named())?.view; // the side this system is best seen from
+    const best = state.on.has(whole) ? null : systemOf.get(named())?.view; // the side this system is best seen from; the whole stays as it stands
     const side = turn && (state.explode > 0 ? (sideApart() ?? best) : best);
     if (side) swing(viewFrom(side.azimuth, side.elevation));
     else if (frame) state.goal = overview();
@@ -1816,7 +1816,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     return { target: s.center, position: sideOf(azimuth, elevation, d).add(s.center), distance: d, all: true };
   };
   const openingView = (apart = false) => {
-    const side = (apart && manifest.apartView) || parts.get(state.only?.part)?.view || systemOf.get(named())?.view || manifest.camera;
+    const side = (apart && manifest.apartView) || parts.get(state.only?.part)?.view || systemOf.get(named())?.view || systemOf.get(whole)?.view || manifest.camera;
     const asked = (word, else_) => (query.get(word) && Number.isFinite(Number(query.get(word))) ? Number(query.get(word)) : else_);
     return viewFrom(asked('az', side?.azimuth ?? 35), asked('el', side?.elevation ?? 20));
   };

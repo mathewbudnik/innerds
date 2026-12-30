@@ -16,7 +16,7 @@
     <meta property="og:image" content="https://innerds.pages.dev/share.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="The upper half of a human body: muscles on one side, what they cover on the other." />
+    <meta property="og:image:alt" content="Innerds, the human body in 3D: the name on yellow, a human heart on blue." />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="../icons/icon.svg" type="image/svg+xml" />
     <link rel="icon" href="../icons/icon-32.png" sizes="32x32" />
@@ -40,13 +40,6 @@
     </main>
     <script type="module">
       const app = document.getElementById('app');
-      // The home page (kit/home.js) turns into this one without loading it. Loaded again here, going back to it has to load it too.
-      const here = location.pathname;
-      addEventListener('popstate', (e) => {
-        if (location.pathname === here) return;
-        e.stopImmediatePropagation();
-        location.reload();
-      });
       import('../kit/explorer.js').then(
         ({ mountExplorer }) => mountExplorer(app, 'manifest.json'),
         (e) => {

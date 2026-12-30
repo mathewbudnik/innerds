@@ -51,7 +51,7 @@ A few pages were also opened in WebKit, the engine of Safari: the heart, and the
 - **Text size.** The text follows the zoom of the browser, not a larger standard font set in the browser.
 - **Rows on the computer** are 36 pixels high. That is above the 24 that AA asks for and below the 44 we keep for fingers.
 - **Colors.** Some views tell arteries, veins and systems apart by color. The names say it too, but colors were not checked for color blindness.
-- **No light version.** The background is always dark, except in a high contrast mode, where the panels take the colors of the system.
+- **No choice of light or dark.** The home page is always light and the viewer always dark, except in a high contrast mode, where the panels take the colors of the system.
 - **It needs JavaScript.** Without it, only the home page, the page about the atlas and the page of credits and licences can be read.
 
 This page tells what was seen on the day above. When the viewer changes, test again and change the date.

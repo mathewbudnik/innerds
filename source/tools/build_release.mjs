@@ -194,7 +194,7 @@ const pages = fs
   .sort();
 const manifests = new Map(pages.map((p) => [p, json(at('web', p, 'manifest.json'))]));
 for (const name of ['index.html', '404.html', 'share.jpg', 'app.webmanifest', 'sw.js', 'models/index.html', 'subjects.json', 'search.json', 'study.json', 'quiz.json', 'quizfacts.json', 'sports.json']) copy(at('web', name), path.join(site, name));
-for (const p of [...pages, 'about', 'icons']) for (const f of files(at('web', p))) copy(at('web', p, f), path.join(site, p, f));
+for (const p of [...pages, 'about', 'home', 'icons']) for (const f of files(at('web', p))) copy(at('web', p, f), path.join(site, p, f));
 for (const env of new Set([...manifests].map(([p, m]) => m.environment && path.join(p, m.environment)).filter(Boolean))) copy(at('web', env), path.join(site, env));
 
 const kit = 'web/kit';

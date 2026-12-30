@@ -31,8 +31,8 @@ const between = (page, word, lines) => {
 
 // ---- the head of each page ----
 const LINE = 'Turn a whole human body in 3D, tap any part to read what it is, and test yourself. Free, no account.';
-const FIGURE = 'The upper half of a human body: muscles on one side, what they cover on the other.';
-const GENERAL = ['female', 'female-pelvis', 'male']; // these are shared with the picture of the whole body
+const FIGURE = 'Innerds, the human body in 3D: the name on yellow, a human heart on blue.';
+const GENERAL = ['female', 'female-pelvis', 'male']; // these are shared with the picture of the home page
 const head = ({ dir = '', title, line, picture = 'share.jpg', alt }) => {
   const up = dir ? '../' : '';
   const image = SITE ? SITE + picture : up + picture; // most sites that show it want the full address
@@ -68,8 +68,7 @@ for (const [i, p] of pages.entries()) {
   const page = between(text('web', p, 'index.html'), 'head', head({ dir: `${p}/`, title: `${m.title} in 3D: ${NAME}`, line, ...(own ? { picture: `${p}/share.jpg`, alt: `${m.title}, as the atlas shows it.` } : { alt: FIGURE }) }));
   write(`${p}/index.html`, page);
 }
-const named = (page) => page.replace(/( data-name>)[^<]*/, (_, tag) => tag + safe(NAME));
-write('index.html', named(between(text('web/index.html'), 'head', head({ title: `${NAME}: the human body in 3D`, line: LINE, alt: FIGURE }))));
+write('index.html', between(text('web/index.html'), 'head', head({ title: `${NAME}: the human body in 3D`, line: LINE, alt: FIGURE })));
 
 // ---- the page about the atlas ----
 const review = Object.values(json('web/review.json').pages);
@@ -145,12 +144,12 @@ const words = [
   '</section>',
 ];
 const about = between(text('web/about/index.html'), 'head', head({ dir: 'about/', title: `About: ${NAME}`, line: 'What the atlas is, who makes it, where the facts come from, what we know to be wrong, and how to report an error.', alt: FIGURE }));
-write('about/index.html', named(between(about, 'words', words)).replace(/^ +(What is wrong:|Where I read otherwise:)/gm, '$1'));
+write('about/index.html', between(about, 'words', words).replace(/^ +(What is wrong:|Where I read otherwise:)/gm, '$1'));
 
 // ---- the atlas as an app ----
 const icon = (file, size, purpose = 'any') => ({ src: `icons/${file}`, sizes: `${size}x${size}`, type: 'image/png', purpose });
 write('app.webmanifest', `${JSON.stringify({
-  id: './', name: NAME, short_name: NAME, description: LINE, lang: 'en', start_url: './', scope: './', display: 'standalone', background_color: '#121214', theme_color: '#121214',
+  id: './', name: NAME, short_name: NAME, description: LINE, lang: 'en', start_url: './', scope: './', display: 'standalone', background_color: '#ffd447', theme_color: '#ffd447',
   icons: [icon('icon-192.png', 192), icon('icon-512.png', 512), icon('icon-maskable.png', 512, 'maskable')],
 }, null, 2)}\n`);
 

@@ -13,7 +13,7 @@ gets one object, `atlas`, and has its own stylesheet.
 | `quizmake.js` | quiz | `mountMaker(atlas, …)`: the sheet a quiz is put together on (a list to tick: systems, sets, single parts, regions; menus for the kinds of question, how many and which), and its word in the address. Beside the sheet the model shows what is ticked (`show` in `quiz.js`). Checked by `node tools/check_quizmake.mjs` |
 | `sports.js`, `sports.css` | sports, on the body only | `mountSports(atlas)`. Reads `web/sports.json`, written by `python3 tools/build_sports.py`: never edit it, and never change the wording of a fact. The panel is that of the quiz (`quiz.css`), the numbered discs lie in `.ex-discs`. Checked by `node tools/check_sports.mjs` |
 | `systems.js`, `more.js`, `way.js` | the frame's own: Systems or Layers, More, address and back button | |
-| `home.js`, `home.css`, `offline.js` | home page | `web/index.html` lays its words over the atlas of the body; `offline.js` starts `web/sw.js` and names the files kept before they are opened |
+| `home.css`, `offline.js` | home page | `web/index.html` is a plain page of fields with the pictures in `web/home/`; `offline.js` starts `web/sw.js` and names the files kept before they are opened |
 | `atlas.js` | shared: `NAME` (the one place where the atlas has its name), `OWNER`, `REPORTS`, `SITE` (for the owner to fill in), `HOME`, `ABOUT`, `STATUS`, `lower()`, `stem()`, `icon()`, `el()`, `read()` (search.json, study.json, quiz.json), `store`, `copy()` | import it |
 
 They are mounted **once the manifest is there and before the model is**, so that the field and the bar work while it loads. Functions
@@ -49,14 +49,14 @@ They must do nothing while `atlas.root.inert` (this explorer rests under the oth
 - To ask: `solid(p)` there and tappable; `eye(systemId)`; `solidOn()`; `named()` the one name for what is on show, or null.
 
 ### Light and names on the model
-- `paint({ id: 'right' | 'lit' | 'wrong' | 'rest' })` blue, blue with nothing of the part's own color (the home page), amber or gray, the rest of the model darkens; `paint(null)`.
+- `paint({ id: 'right' | 'lit' | 'wrong' | 'rest' })` blue, blue with nothing of the part's own color, amber or gray, the rest of the model darkens; `paint(null)`.
 - `hover(id)` lights a part up as the mouse does; `hover(null)`.
 - `names(true | false)` the switch in More. `nameOnly([ids])` names for these only, the first ones first, `[]` for none, `null` as always.
 - `taps(fn)` gets the id (or null) and the place (x, y) of every tap on the model in place of the part's sheet; `taps(null)`. `taps(false)`: a tap does nothing, and nothing lights up under the mouse.
 - `quiet(true)` puts search, systems, bar and the name beside the mouse out of sight, for a quiz. View block and strip stay.
 
 ### The camera
-- `look(ids | null, { azimuth, elevation }, { wide })` frames these parts, or everything on show, from a side. Without a side: from where it stands. `wide: true` leaves room for what lies around them; `given: { center, radius, h, flat }` frames that room instead (the home page: head to hips). Of a point it frames the place it is at.
+- `look(ids | null, { azimuth, elevation }, { wide })` frames these parts, or everything on show, from a side. Without a side: from where it stands. `wide: true` leaves room for what lies around them; `given: { center, radius, h, flat }` frames that room instead. Of a point it frames the place it is at.
 - `uncover(id)` turns to glass what stands before a part, seen from where the camera is or is going, without choosing the part; `uncover(null)` ends it.
 - `turnTo(azimuth, elevation)`, `turnBy(azimuth, elevation)`, `zoom(steps)` (1 nearer, -1 farther), `side()` gives `{ azimuth, elevation }` now. Degrees: 0 front, 90 the body's own left, 180 back, -90 its right; elevation is up.
   `view.js` holds the pad (`.ex-pad`, `steps.pad`) and the keys of the stage. The sides of its buttons are `turnTo(0 | 180 | 90 | -90, 0)`; an arrow is

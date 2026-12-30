@@ -89,12 +89,13 @@ export function mountApart(atlas) {
   let from = manifest.camera ?? {}; // the side the whole was seen from
   /** Apart (all the way, or to the stop "liftTo"), turning to the side it is best seen from ("apartView"), or whole again, as it was seen before. */
   const pull = (yes) => {
+    if (yes && !open()) from = atlas.side();
     if (home && yes) return out();
     if (home) {
       together();
+      if (!state.selected) atlas.look(null, from);
       return announce(0);
     }
-    if (yes && !open()) from = atlas.side();
     go(yes ? (stops[atlas.liftTo] ?? 1) : 0);
     const side = yes ? manifest.apartView : from;
     if (side && !state.selected) atlas.look(null, { azimuth: side.azimuth ?? 35, elevation: side.elevation ?? 20 });

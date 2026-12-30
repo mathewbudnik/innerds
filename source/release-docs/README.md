@@ -36,7 +36,7 @@ The texts, and most of the shapes that are not from a scan, were made with the h
 
 {{page_list}}
 
-**For teachers.** The pages of the whole body, the male and female reproductive organs and the female pelvis show sex organs, as an anatomy book does. The home page shows the upper half of the whole body, opened on one side. It names the pages on the reproductive organs, without a picture of them. Look at all of them first and follow the rules of your school. Every page has its own address, so you can send a class straight to another one.
+**For teachers.** The pages of the whole body, the male and female reproductive organs and the female pelvis show sex organs, as an anatomy book does. The home page shows nine single organs. It names the pages on the reproductive organs, without a picture of them. Look at all of them first and follow the rules of your school. Every page has its own address, so you can send a class straight to another one.
 
 ## Open it on your own computer
 

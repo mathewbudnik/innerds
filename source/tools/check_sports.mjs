@@ -53,7 +53,7 @@ const run = async (device) => {
   const body = () => page.evaluate(() => {
     const { state, bound } = window.__explorer.atlas;
     const { target, distance, azimuth, elevation } = bound();
-    return JSON.stringify([[...state.on], [...state.off].sort(), [...state.hidden], [...(state.only?.ids ?? [])].length, state.only?.group ?? null, state.selected, [...target.toArray(), distance, azimuth, elevation].map((v) => Math.round(v * 100) / 100 + 0)]);
+    return JSON.stringify([[...state.on], [...state.off].sort(), [...state.hidden], [...(state.only?.ids ?? [])].length, state.only?.group ?? null, state.selected, [...target.toArray(), distance, azimuth < -179.99 ? azimuth + 360 : azimuth, elevation].map((v) => Math.round(v * 100) / 100 + 0)]);
   });
   const partsOf = (ids) => page.evaluate((ids) => [...new Set(ids.flatMap((id) => window.__explorer.atlas.membersOf([id])).map((p) => p.id))].sort().join(), ids.flatMap((id) => groups.get(id) ?? [id]));
   /** Exactly these are lit, and every single id of them stands for something to be seen. */

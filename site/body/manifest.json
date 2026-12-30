@@ -68,7 +68,11 @@
   {
    "id": "whole",
    "name": "Whole body",
-   "detail": "Muscles on one side, what they cover on the other"
+   "detail": "Muscles on one side, what they cover on the other",
+   "view": {
+    "azimuth": 24,
+    "elevation": 3
+   }
   },
   {
    "id": "skeletal",
@@ -34945,7 +34949,8 @@
    "name": "Orbicularis oris, right half",
    "short": "Orbicularis oris, right half",
    "systems": [
-    "muscular"
+    "muscular",
+    "whole"
    ],
    "facts": [
     {

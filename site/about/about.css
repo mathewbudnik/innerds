@@ -33,8 +33,16 @@ a {
   padding: 12px 0;
   text-decoration: none;
 }
-.ab-head a:first-child {
-  font-weight: 600;
+.ab-head .ab-name {
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+}
+.ab-name em {
+  margin-right: 0.1em;
+  padding: 0.05em 0.14em 0.08em 0.12em;
+  background: #c62f1d; /* the block of the home page */
+  font-style: normal;
 }
 .ab-head a:last-child {
   color: #b9b9be;

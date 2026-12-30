@@ -127,7 +127,7 @@ def at_home(pid, systems):
     if pid in ('skin', 'urethra', 'venous-sinuses', 'brain-veins') or systems[0] == 'reproductive':
         return False
     if systems[0] == 'muscular':
-        return not pid.startswith('right-') and pid != 'pelvic-floor'
+        return pid == 'right-orbicularis-oris' or not pid.startswith('right-') and pid != 'pelvic-floor'  # the lips are closed
     if systems[0] == 'circulatory' or info[pid].get('from') == 'nerves' or systems[0] == 'nervous' and info[pid].get('from') == 'head-mends':
         return not pid.startswith('left-')
     if pid.endswith(('lymph-nodes', 'lymph-vessels')) or pid in ('thoracic-duct', 'right-lymphatic-duct') or info[pid].get('from') == 'nerve-net':
@@ -309,7 +309,7 @@ for pid, p in info.items():
 parts.sort(key=lambda p: LABELS.index(p['id']) if p['id'] in LABELS else 99)
 
 SEE_BONES = {'nervous', 'circulatory', 'respiratory', 'digestive', 'urinary', 'endocrine', 'lymphatic', 'reproductive'}  # systems that show the skeleton around them as glass
-systems = [{'id': 'whole', 'name': 'Whole body', 'detail': 'Muscles on one side, what they cover on the other'}]
+systems = [{'id': 'whole', 'name': 'Whole body', 'detail': 'Muscles on one side, what they cover on the other', 'view': {'azimuth': 24, 'elevation': 3}}]  # turned a little, so that he does not stare at who opens the page
 for k, (name, detail, also) in SYSTEMS.items():
     if any(k in p['systems'] for p in parts):
         name = NAMES['chip'].get(name, (name,))[0]

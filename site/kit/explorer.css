@@ -1,5 +1,5 @@
 /*
- * The explorer's interface: a dark stage, dark blocks over it, one blue.
+ * The explorer's interface: a dark stage, dark blocks over it, one blue for what is chosen, one yellow for the button that leads on.
  * This file holds the frame: what every block and button looks like, the bar, the strip, the sheet, the list of systems.
  * Each piece has a stylesheet of its own. They stand outside the layer, so a rule there wins over one here.
  */
@@ -44,6 +44,9 @@
   --accent: #7fbad9;
   --accent-dim: #537386;
   --accent-ink: #0e1a21;
+  --go: #ffd447; /* the button that leads on, in the yellow of the home page */
+  --go-dim: #a08a3c;
+  --go-ink: #17172b;
   --wrong: #f0a63c;
   --rest: #8b8b92;
   --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
@@ -156,7 +159,7 @@ body {
   transition: none !important;
 }
 :is(.ex-box, .ex-quiz-low) button.ex-go:active {
-  background: var(--accent-dim) !important;
+  background: var(--go-dim) !important;
 }
 .ex button:disabled {
   opacity: 0.4;
@@ -175,7 +178,7 @@ body {
   font-weight: 600;
   white-space: nowrap;
 }
-/* The large buttons of a sheet, side by side; the one that leads on is blue, and fills up while a model loads. */
+/* The large buttons of a sheet, side by side; the one that leads on is yellow, and fills up while a model loads. */
 .ex-acts {
   display: grid;
   grid-auto-flow: column;
@@ -196,11 +199,11 @@ body {
   box-shadow: inset 0 0 0 1.5px var(--accent);
 }
 .ex-box .ex-act.ex-go {
-  background: var(--accent);
-  color: var(--accent-ink);
+  background: var(--go);
+  color: var(--go-ink);
 }
 .ex-box .ex-act.ex-go[aria-busy="true"] {
-  background: linear-gradient(to right, var(--accent) calc(var(--p, 0) * 100%), var(--accent-dim) 0);
+  background: linear-gradient(to right, var(--go) calc(var(--p, 0) * 100%), var(--go-dim) 0);
 }
 
 /* ---- the top: search and More ---- */
