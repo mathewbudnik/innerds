@@ -210,7 +210,7 @@ def main():
     middle = (bare.upper.mean(0) + bare.lower.mean(0)) / 2
     # one sheet: the upper leaf and the left triangular ligament start where the falciform ligament ends, and the right one grows out of the point where the leaves meet
     corner = snapped(box, W, np.array([RIGHT_TIP[0]], float), -.4)[0]
-    parts = {'right': (RIGHT_TIP, 11., [.9, 1, .8, .1]), 'upper': (UPPER_LEAF, 9.5, [.95, 1, 1, 1.04]), 'lower': (LOWER_LEAF, 9., [.35, 1, 1, 1.1]), 'left': (LEFT_TIP, 13., [.69, 1, .8, .08])}
+    parts = {'right': (RIGHT_TIP, 9.9, [1, 1, 1, 1]), 'upper': (UPPER_LEAF, 9.5, [.95, 1, 1, 1.04]), 'lower': (LOWER_LEAF, 9., [.35, 1, 1, 1.1]), 'left': (LEFT_TIP, 13., [.69, 1, .8, .08])}
     tip = None
     for k, (name, (line, tall, ends)) in enumerate(parts.items()):
         base = nd.gaussian_filter1d(snapped(box, W, curve(line, 2.2), -.4), 1.2, axis=0, mode='nearest')
@@ -233,6 +233,8 @@ def main():
         way = unit(nd.gaussian_filter1d(way, 3.5, axis=0, mode='nearest'))
         high = tall * np.interp(s / s[-1], [0, .2, .7, 1], ends)
         high = nd.gaussian_filter1d(high, 2, mode='nearest') * (1 + .06 * noise(base, 13, 4))
+        if name == 'right':                                                  # its free edge comes down to the liver in a round bow, not in a needle
+            high = tall * np.sqrt(1 - (.999 * s / s[-1]) ** 2)
         for joint, near in ((first, at0), (last, at1)):
             if joint and joint[1] is not None:
                 way, high = unit(mix(way, joint[1], near[:, None])), mix(high, joint[2], near)

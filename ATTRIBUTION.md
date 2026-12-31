@@ -6,7 +6,7 @@ CC BY 4.0 means https://creativecommons.org/licenses/by/4.0/ throughout. HRA is 
 
 ## Shapes
 
-| Source | Where used | Licence | Credit line | Changes | Address |
+| Source | Where used | License | Credit line | Changes | Address |
 |---|---|---|---|---|---|
 | BodyParts3D 4.0 | body (most shapes); kidney, knee, liver, lungs, male, muscle, pancreas, stomach (outlines, places, courses); eye (places only) | CC BY 4.0. An older site of the project still names CC BY-SA 2.1 Japan: see LICENSE-MODELS.md | "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International" | joined, thinned, smoothed, moved, cut, painted; on organ pages mostly remodeled after it | https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html |
 | HRA lung, male, v1.4 | body, lungs | CC BY 4.0 | Browne, Kristen, and Heidi Schlehlein. 2024. "3D Reference Organ for Lung, Male v1.4." https://doi.org/10.48539/HBM532.KLZD.394 | bent to fit the chest of another man, painted | https://cdn.humanatlas.io/digital-objects/ref-organ/lung-male/v1.4/metadata.json |
@@ -20,8 +20,8 @@ CC BY 4.0 means https://creativecommons.org/licenses/by/4.0/ throughout. HRA is 
 | HRA prostate, male, v1.2 | male (zones) | CC BY 4.0 | Browne, Kristen, and Heidi Schlehlein. 2024. "3D Reference Organ for Prostate, Male v1.2." https://doi.org/10.48539/HBM545.CTNV.442 | zones fitted into a modeled gland | https://cdn.humanatlas.io/digital-objects/ref-organ/prostate-male/v1.2/metadata.json |
 | HRA library as a whole | all HRA rows above | "All CCF 3D reference objects are released under Attribution 4.0" | Browne, Schlehlein, Herr, Quardokus, Bueckle, Börner. 2024. "HuBMAP CCF 3D Reference Object Library." https://humanatlas.io/3d-reference-library |  | https://hubmapconsortium.github.io/ccf/pages/ccf-3d-reference-library.html |
 | Allen Human Reference Atlas, 3D, 2020 (under the HRA brain) | brain | CC BY 4.0 since 2022-09-01 | Ding S.-L. and others (2020). "Allen Human Reference Atlas – 3D, 2020," RRID:SCR_017764, version 1.0.0. © 2019 Allen Institute for Brain Science. Also cite Ding and others 2016, doi 10.1002/cne.24080 | came to us through the HRA, which mirrored and resized it | https://community.brain-map.org/t/allen-human-reference-atlas-3d-2020-new/405 |
-| ICBM 152 2009 template (under the Allen atlas) | brain, at third hand | own short licence: any purpose, if the copyright notice stays in all copies | "Copyright (C) 1993–2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University" | none by us; no file of it is here | https://www.bic.mni.mcgill.ca/ServicesAtlases/ICBM152NLin2009 |
-| Visible Human Project (under the other HRA organs) | body and lungs (lung), heart, knee, kidney, female, female-pelvis, male | no licence needed since 2019; terms and conditions | "Courtesy of the U.S. National Library of Medicine" | came to us through the HRA | https://www.nlm.nih.gov/research/visible/getting_data.html |
+| ICBM 152 2009 template (under the Allen atlas) | brain, at third hand | own short license: any purpose, if the copyright notice stays in all copies | "Copyright (C) 1993–2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University" | none by us; no file of it is here | https://www.bic.mni.mcgill.ca/ServicesAtlases/ICBM152NLin2009 |
+| Visible Human Project (under the other HRA organs) | body and lungs (lung), heart, knee, kidney, female, female-pelvis, male | no license needed since 2019; terms and conditions | "Courtesy of the U.S. National Library of Medicine" | came to us through the HRA | https://www.nlm.nih.gov/research/visible/getting_data.html |
 | OpenEar library, specimen ZETA | ear: bone, ear bones, eardrum, inner ear; the look of cut bone comes from its CT | CC BY 4.0 | D. Sieber and others, The OpenEar library of 3D models of the human temporal bone, Scientific Data 2019;6:180297 | turned to the head, thinned, cut, painted | https://zenodo.org/records/1473724 |
 | temporal-bone-atlas (OpenEar repacked) | ear: the copy that was downloaded | code MIT; data stay CC BY 4.0 (its README; no LICENSE file) | "attribute when distributing packs made from it" | none beyond the row above | https://github.com/geemod01/temporal-bone-atlas |
 | FABIAN head-related transfer function data base | ear: the shell | CC BY 4.0 for versions 4 and 5. **Versions 1 to 3 were CC BY-NC-SA 4.0** | F. Brinkmann and others, TU Berlin 2017, doi 10.14279/depositonce-5718.5 | right ear cut out, given a thickness | https://depositonce.tu-berlin.de/items/3b423df7-a764-4ce1-9065-4e6034bba759 |
@@ -34,7 +34,7 @@ CC BY 4.0 means https://creativecommons.org/licenses/by/4.0/ throughout. HRA is 
 
 ## Pictures and light
 
-| Source | Where used | Licence | Credit line | Changes | Address |
+| Source | Where used | License | Credit line | Changes | Address |
 |---|---|---|---|---|---|
 | "Green iris" by Lizapopova143 | eye: **pixels** of the iris, also visible in `eye/poster.jpg` | CC BY 4.0 | Lizapopova143, "Green iris", CC BY 4.0, via Wikimedia Commons | cut out, unrolled, recolored | https://commons.wikimedia.org/wiki/File:Green_iris.jpg |
 | High-Resolution Fundus Image Database, picture 12_h | eye: **pixels** of the retina, and its vessels | CC BY 4.0 | A. Budai and others 2013, doi 10.1155/2013/154860 | light evened out, vessels carried on beyond the edge | https://www5.cs.fau.de/research/data/fundus-images/ |
@@ -47,10 +47,10 @@ The pictures of the pages (`poster.jpg`) show our own models, so the credits of 
 
 ## Code, typeface and terms
 
-| Source | Where used | Licence | Credit line | Changes | Address |
+| Source | Where used | License | Credit line | Changes | Address |
 |---|---|---|---|---|---|
 | three.js r188 | `site/vendor/three/` | MIT | "Copyright © 2010-2026 three.js authors", with the full MIT text | none known | https://github.com/mrdoob/three.js/blob/r188/LICENSE |
-| Draco decoder | `site/vendor/three/examples/jsm/libs/draco/` | Apache License 2.0 | a copy of the licence must go along | none known | https://github.com/google/draco/blob/master/LICENSE |
+| Draco decoder | `site/vendor/three/examples/jsm/libs/draco/` | Apache License 2.0 | a copy of the license must go along | none known | https://github.com/google/draco/blob/master/LICENSE |
 | meshoptimizer decoder | `…/libs/meshopt_decoder.module.js` | MIT | "Copyright (c) 2016-2026 Arseny Kapoulkine", with the full MIT text | none known | https://github.com/zeux/meshoptimizer |
 | earcut 3.0.2, inside three.js | `site/vendor/three/build/three.core.js` (from line 34743), on all pages | ISC | "Copyright (c) 2024, Mapbox", with the full ISC text | none known | https://github.com/mapbox/earcut/blob/v3.0.2/LICENSE |
 | Tabler Icons 3.64.0 | the signs on the buttons: `ICON` in `site/kit/atlas.js`, and the arrow in `site/about/about.css` | MIT | "Copyright (c) 2020-2026 Paweł Kuna", with the full MIT text | none: the paths as they are | https://github.com/tabler/tabler-icons/blob/v3.64.0/LICENSE |
@@ -59,11 +59,11 @@ The pictures of the pages (`poster.jpg`) show our own models, so the credits of 
 | Medical Subject Headings (MeSH) 2027 | texts of body; cited on heart, female, female-pelvis | terms of the U.S. National Library of Medicine | name the library, claim no endorsement, name the version | terms and facts used in our own words | https://www.nlm.nih.gov/databases/download/terms_and_conditions_mesh.html |
 | Terminologia Anatomica 2 (FIPAT) | names of the parts | PDFs CC BY-ND 4.0; the publisher calls single terms public domain | none asked for single terms | names only | https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Front-Matter.pdf |
 
-The licence texts are in `licences/` and beside the files they belong to.
+The license texts are in `licences/` and beside the files they belong to.
 
 ## Page by page
 
-The credits as each page shows them under More, About. The sources of the facts, with address and licence, stand on the page too and in its `manifest.json`; facts and sizes were taken from them, put in our own words, and no picture was taken from a modern paper or book. Some shapes were drawn anew after plates of old books; the table "Shapes" names them.
+The credits as each page shows them under More, About. The sources of the facts, with address and license, stand on the page too and in its `manifest.json`; facts and sizes were taken from them, put in our own words, and no picture was taken from a modern paper or book. Some shapes were drawn anew after plates of old books; the table "Shapes" names them.
 
 ### The human body (`body`)
 
@@ -71,9 +71,10 @@ Shapes and pictures from: BodyParts3D, HRA lung, old drawings, measurements.
 
 - Shapes: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html). Joined, thinned, smoothed at the groin and painted for this page.
 - Lungs: Browne, Kristen, and Heidi Schlehlein. 2024. "3D Reference Organ for Lung, Male v1.4." https://doi.org/10.48539/HBM532.KLZD.394 HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human Male, courtesy of the U.S. National Library of Medicine. Changed: bent to fit this chest, painted.
+- Ears: F. Brinkmann and others, The FABIAN head-related transfer function data base, TU Berlin 2017, https://doi.org/10.14279/depositonce-5718.5, CC BY 4.0. Changed: right ear cut out, given a thickness, reduced, scaled and mirrored for the left.
 - Skin areas of the nerves and the pale middle of the diaphragm drawn after plates in Gray's Anatomy, 20th edition, 1918.
 - Terms: Medical Subject Headings (MeSH), 2027 version, courtesy of the U.S. National Library of Medicine, which has not reviewed or endorsed this page.
-- Facts: 1344 sources, listed on the page.
+- Facts: 1354 sources, listed on the page.
 
 ### The human brain (`brain`)
 

@@ -92,10 +92,10 @@ def main():
         b = shell(g, v, more[0], more[1], more[3], more[2], .068, .3, rows=(0., .5, 1.), bulge=.5, name=name, bend=.05, all_over=True)
         out |= {f'{name}/{k}': y for k, y in b.items()}
         print(name, len(b['f']))
-        # the membrane, to a torn edge
+        # the membrane, to a torn edge; only a narrow hem of it, for over the dark ground a wide clear sheet turns gray and looks like a rag
         edge = reach - (mix(8.5, 4.5, upper) if name == 'curve-fat' else 6.5) + 2.6 * noise(mid, 13, 211) + 1.7 * noise(mid, 5, 212) + .9 * noise(mid, 2.2, 213) - 5 * (1 - ease(S, ends[0], ends[0] + 10)) - 5 * (1 - ease(curve.length + ends[1] - S, 0, 10)) - Tt
         holes = 1.15 - ease(noise(mid, 8, 214), .55, 1.0) * ease(Tt, belt[2], belt[3]) * 1.4
-        thin_ = np.minimum.reduce([edge, (short - .34 - .08 * noise(mid, 4, 217)) * 12, holes, S - ends[0] - 1 - .8 * noise(mid, 4, 215), curve.length + ends[1] - 1 - S - .8 * noise(mid, 4, 216), 2.2 - np.minimum(h, 3) * 2])
+        thin_ = np.minimum.reduce([edge, (short - .34 - .08 * noise(mid, 4, 217)) * 12, holes, S - ends[0] - 1 - .8 * noise(mid, 4, 215), curve.length + ends[1] - 1 - S - .8 * noise(mid, 4, 216), 2.2 - np.minimum(h, 3) * 2, (where - .16) * 12])
         v, g, x, more = carve(base, f, thin_, [mid + a * .06, mid - a * .06, flat, paper])
         g = g[x[g].sum(1) > 0]
         n = np.cross(v[g[:, 1]] - v[g[:, 0]], v[g[:, 2]] - v[g[:, 0]])

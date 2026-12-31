@@ -40,18 +40,18 @@ export function mountMore(atlas) {
     });
     atlas.openSheet('more', {
       title: NAME,
-      sub: 'Free. No account. Every fact names its source, and every size measured on the model says so.',
+      sub: ['Free. No account. Every fact names its source, and every size measured on the model says so.', el('span', { class: 'ex-also' }, 'The texts were made with AI tools. A second AI reader compared most of the facts with their sources. No anatomist has reviewed the atlas yet. ', el('a', { class: 'ex-link', href: `${ABOUT}#who` }, 'Who makes it'))],
       over: true,
       body: el(
         'div',
         { class: 'ex-tile' },
-        el('a', { class: 'ex-row', href: HOME, 'data-option': '' }, el('span', {}, 'Home'), el('span', {}, icon('into'))),
+        el('a', { class: 'ex-row', href: HOME, 'data-option': '' }, el('span', {}, 'Home'), el('span', {}, icon('home'))),
         row('About this model', icon('into'), atlas.about),
         el('a', { class: 'ex-row', href: ABOUT, 'data-option': '' }, el('span', {}, 'About the atlas'), el('span', {}, icon('into'))),
         atlas.lost ? null : names,
         link,
         words.length ? row(TERMS, icon('into'), () => atlas.terms()) : null,
-        row('Keys and gestures', icon('into'), keys),
+        row('Help: keys and gestures', icon('into'), keys),
         atlas.more.map((extra) => extra()),
       ),
     });
@@ -75,8 +75,8 @@ export function mountMore(atlas) {
         el('div', { class: 'ex-tile' }, facts.map(atlas.factRow)),
         (manifest.notes ?? []).map((n) => el('p', { class: 'ex-note' }, n)),
         manifest.credits?.length ? el('div', { class: 'ex-tile' }, el('p', { class: 'ex-tile-title' }, 'Credits'), manifest.credits.map((c) => el('div', { class: 'ex-source' }, linked(c))),
-              el('div', { class: 'ex-source' }, el('a', { class: 'ex-link', href: 'https://creativecommons.org/licenses/by/4.0/', target: '_blank', rel: 'noopener noreferrer' }, 'The licence CC BY 4.0 in full')),
-              el('div', { class: 'ex-source' }, el('a', { class: 'ex-link', href: LICENCES }, 'All credits and licences, what has been checked and what is wrong'))) : null,
+              el('div', { class: 'ex-source' }, el('a', { class: 'ex-link', href: 'https://creativecommons.org/licenses/by/4.0/', target: '_blank', rel: 'noopener noreferrer' }, 'The license CC BY 4.0 in full')),
+              el('div', { class: 'ex-source' }, el('a', { class: 'ex-link', href: LICENCES }, 'All credits and licenses, what has been checked and what is wrong'))) : null,
         atlas.sourceTile([...sourceOf.keys()]),
       ],
     });
@@ -85,7 +85,7 @@ export function mountMore(atlas) {
   const table = (title, lines) => el('div', { class: 'ex-tile' }, el('p', { class: 'ex-tile-title' }, title), lines.map(([label, value]) => atlas.factRow({ label, value })));
   const keys = () =>
     atlas.openSheet('keys', {
-      title: 'Keys and gestures',
+      title: 'Help: keys and gestures',
       over: true,
       body: [
         table('Touch', [['Turn', 'Drag'], ['Zoom', 'Pinch'], ['Move', 'Drag with two fingers'], ['Read about a part', 'Tap it']]),
@@ -102,7 +102,8 @@ export function mountMore(atlas) {
   // While one is searching, the same button closes the search.
   const face = (searching) => {
     slots.more.replaceChildren(icon(searching ? 'close' : 'more'));
-    slots.more.setAttribute('aria-label', searching ? 'Close the search' : 'More');
+    slots.more.title = searching ? 'Close the search' : 'More';
+    slots.more.setAttribute('aria-label', slots.more.title);
   };
   atlas.searching = (yes) => {
     root.toggleAttribute('data-search', yes);

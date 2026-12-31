@@ -184,6 +184,14 @@
   "accessed": "2026-12-29"
  },
  {
+  "id": "gray-1918-p181",
+  "title": "Gray's Anatomy, 1918 edition, page 181",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/181/mode/1up",
+  "licence": "Public domain",
+  "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+  "accessed": "2026-12-30"
+ },
+ {
   "id": "gray-1918-p183",
   "title": "Gray's Anatomy, 1918 edition, page 183",
   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/183/mode/1up",
@@ -800,6 +808,22 @@
   "accessed": "2026-12-29"
  },
  {
+  "id": "gray-1918-p902",
+  "title": "Gray's Anatomy, 1918 edition, page 902",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/902/mode/1up",
+  "licence": "Public domain",
+  "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+  "accessed": "2026-12-30"
+ },
+ {
+  "id": "gray-1918-p931",
+  "title": "Gray's Anatomy, 1918 edition, page 931",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/931/mode/1up",
+  "licence": "Public domain",
+  "credit": "Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive",
+  "accessed": "2026-12-30"
+ },
+ {
   "id": "gray-1918-p1087",
   "title": "Gray's Anatomy, 1918 edition, page 1087",
   "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/1087/mode/1up",
@@ -1064,6 +1088,14 @@
   "accessed": "2026-12-29"
  },
  {
+  "id": "statpearls-nbk531473",
+  "title": "StatPearls: Anatomy, Head and Neck: Brachial Plexus",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK531473/",
+  "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+  "credit": "Lauren Polcaro, Matthew Charlick, Daniel T. Daly; StatPearls Publishing LLC, 2023; read through Europe PMC",
+  "accessed": "2026-12-30"
+ },
+ {
   "id": "statpearls-nbk531508",
   "title": "StatPearls: Anatomy, Bony Pelvis and Lower Limb: Iliopsoas Muscle",
   "url": "https://www.ncbi.nlm.nih.gov/books/NBK531508/",
@@ -1128,6 +1160,14 @@
   "accessed": "2026-12-29"
  },
  {
+  "id": "statpearls-nbk535432",
+  "title": "StatPearls: Anatomy, Head and Neck: Foramen Spinosum",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK535432/",
+  "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+  "credit": "Joe M. Das, Fassil B. Mesfin; StatPearls Publishing LLC, 2026; read through Europe PMC",
+  "accessed": "2026-12-30"
+ },
+ {
   "id": "statpearls-nbk537018",
   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Glenohumeral Joint",
   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537018/",
@@ -1168,12 +1208,28 @@
   "accessed": "2026-12-29"
  },
  {
+  "id": "statpearls-nbk538507",
+  "title": "StatPearls: Anatomy, Head and Neck: Jugular Foramen",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK538507/",
+  "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+  "credit": "Omesh Singh, Joe M. Das; StatPearls Publishing LLC, 2023; read through Europe PMC",
+  "accessed": "2026-12-30"
+ },
+ {
   "id": "statpearls-nbk539843",
   "title": "StatPearls: Anatomy, Head and Neck, Orbit",
   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539843/",
   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
   "credit": "Nicholas Luibil, Michael J. Lopez, Bhupendra C. Patel; StatPearls Publishing LLC, 2023",
   "accessed": "2026-12-29"
+ },
+ {
+  "id": "statpearls-nbk541026",
+  "title": "StatPearls: Anatomy, Head and Neck: Foramen Lacerum",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK541026/",
+  "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+  "credit": "Ali A. Bazroon, Paramvir Singh; StatPearls Publishing LLC, 2023; read through Europe PMC",
+  "accessed": "2026-12-30"
  },
  {
   "id": "statpearls-nbk541093",

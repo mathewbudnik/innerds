@@ -1482,27 +1482,27 @@
    ],
    "group": "airways",
    "status": "approximate",
-   "summary": "One of the two tubes the trachea splits into, one for each lung. The right one is the shorter and wider of the two, and inhaled objects end up on that side more often.",
+   "summary": "One of the two tubes the trachea splits into, one for each lung. The left one is the longer and narrower of the two, and inhaled objects end up in the right one more often.",
    "facts": [
     {
      "label": "Length",
-     "value": "1.6 to 2.5 cm on the right, depending on where it is said to end; 4.5 cm on the left",
+     "value": "4.5 cm on the left; 1.6 to 2.5 cm on the right, depending on where it is said to end",
      "source": "R25"
     },
     {
-     "label": "Left one",
+     "label": "Path",
      "value": "Runs below the aorta's arch and in front of the esophagus",
      "source": "R11"
+    },
+    {
+     "label": "Rings",
+     "value": "9 to 12 bands of cartilage on the left, 6 to 8 on the right",
+     "source": "R23"
     },
     {
      "label": "Slant",
      "value": "The right one was steeper in about 4 out of 5 of 2,107 people scanned in China",
      "source": "R26"
-    },
-    {
-     "label": "Rings",
-     "value": "6 to 8 bands of cartilage on the right, 9 to 12 on the left",
-     "source": "R23"
     },
     {
      "label": "Inhaled objects",
@@ -2301,13 +2301,13 @@
    "summary": "The very top of the lung, reaching above the first rib into the base of the neck. On the left it is usually merged with the posterior segment, and the two count as one.",
    "facts": [
     {
-     "label": "Size, right lung",
-     "value": "About 250 ml after a breath in (190 to 326 in half of 253 people), 6% of both lungs",
+     "label": "Size, left lung",
+     "value": "With the posterior one: 356 ml after a breath in (286 to 427 in half of 253 people), 8%",
      "source": "R15"
     },
     {
-     "label": "Size, left lung",
-     "value": "With the posterior one: 356 ml after a breath in (286 to 427 in half of 253 people), 8%",
+     "label": "Size, right lung",
+     "value": "About 250 ml after a breath in (190 to 326 in half of 253 people), 6% of both lungs",
      "source": "R15"
     },
     {
@@ -2376,13 +2376,13 @@
    "summary": "The back of the superior lobe, below the apical segment that forms the lung's tip. On the left the two are usually merged and count as one.",
    "facts": [
     {
-     "label": "Size, right lung",
-     "value": "About 248 ml after a breath in (189 to 307 in half of 253 people), 6% of both lungs",
+     "label": "Size, left lung",
+     "value": "With the apical one: 356 ml after a breath in (286 to 427 in half of 253 people), 8%",
      "source": "R15"
     },
     {
-     "label": "Size, left lung",
-     "value": "With the apical one: 356 ml after a breath in (286 to 427 in half of 253 people), 8%",
+     "label": "Size, right lung",
+     "value": "About 248 ml after a breath in (189 to 307 in half of 253 people), 6% of both lungs",
      "source": "R15"
     },
     {
@@ -2443,13 +2443,13 @@
    "summary": "The lower front of the superior lobe. On average it is the largest segment in the right lung. In the left lung it reaches down to the lingula, the tongue-shaped strip beside the heart.",
    "facts": [
     {
-     "label": "Size, right lung",
-     "value": "About 347 ml after a breath in (267 to 420 in half of 253 people), 8% of both lungs",
+     "label": "Size, left lung",
+     "value": "About 332 ml after a breath in (276 to 419 in half of 253 people), 8% of both lungs",
      "source": "R15"
     },
     {
-     "label": "Size, left lung",
-     "value": "About 332 ml after a breath in (276 to 419 in half of 253 people), 8% of both lungs",
+     "label": "Size, right lung",
+     "value": "About 347 ml after a breath in (267 to 420 in half of 253 people), 8% of both lungs",
      "source": "R15"
     },
     {
@@ -2659,13 +2659,13 @@
    "summary": "The top of the inferior lobe, at the back of the lung. When someone lying on their back breathes in a small object, it usually ends up in this part of the right lung.",
    "facts": [
     {
-     "label": "Size, right lung",
-     "value": "About 257 ml after a breath in (203 to 318 in half of 253 people), 6% of both lungs",
+     "label": "Size, left lung",
+     "value": "About 216 ml after a breath in (151 to 270 in half of 253 people), 5% of both lungs",
      "source": "R15"
     },
     {
-     "label": "Size, left lung",
-     "value": "About 216 ml after a breath in (151 to 270 in half of 253 people), 5% of both lungs",
+     "label": "Size, right lung",
+     "value": "About 257 ml after a breath in (203 to 318 in half of 253 people), 6% of both lungs",
      "source": "R15"
     },
     {
@@ -2725,27 +2725,22 @@
    "short": "S7+8",
    "group": "segments",
    "status": "false-colour",
-   "summary": "The inner part of the inferior lobe's base, and the smallest segment in the right lung. On the left it is usually joined to the anterior basal segment, and some authors count it as missing.",
+   "summary": "The inner part of the inferior lobe's base, in the left lung usually joined to the anterior basal segment. Some authors count it as missing.",
    "facts": [
     {
-     "label": "Size, right lung",
-     "value": "About 92 ml after a breath in (65 to 123 in half of 253 people), 2% of both lungs",
-     "source": "R15"
-    },
-    {
-     "label": "In the left lung",
-     "value": "Usually counted with the anterior basal, as the anteromedial basal segment",
+     "label": "Joined to",
+     "value": "The anterior basal; the two count as one, the anteromedial basal segment",
      "source": "R7"
     },
     {
      "label": "Number",
-     "value": "S7 (segment 7); on the left, part of S7/S8",
+     "value": "Part of S7/S8; on the right it is S7 (segment 7)",
      "source": "R2"
     },
     {
-     "label": "Extra slit",
-     "value": "A slit runs around it in 5% to 22% of right lungs, depending on the study",
-     "source": "R4"
+     "label": "Size, right lung",
+     "value": "About 92 ml after a breath in (65 to 123 in half of 253 people), 2% of both lungs",
+     "source": "R15"
     }
    ],
    "sources": [
@@ -2798,13 +2793,13 @@
    "summary": "The front of the inferior lobe's base. On the left it is usually counted together with the medial basal segment, its neighbor on the inner side.",
    "facts": [
     {
-     "label": "Size, right lung",
-     "value": "About 233 ml after a breath in (178 to 299 in half of 253 people), 6% of both lungs",
+     "label": "Size, left lung",
+     "value": "About 242 ml (176 to 308 in half of 253 people); no medial basal is counted on the left",
      "source": "R15"
     },
     {
-     "label": "Size, left lung",
-     "value": "About 242 ml (176 to 308 in half of 253 people); no medial basal is counted on the left",
+     "label": "Size, right lung",
+     "value": "About 233 ml after a breath in (178 to 299 in half of 253 people), 6% of both lungs",
      "source": "R15"
     },
     {
@@ -2865,13 +2860,13 @@
    "summary": "The outer side of the inferior lobe's base. The anterior basal segment lies in front of it and the posterior basal behind it; like them, it has an airway, an artery and a vein of its own.",
    "facts": [
     {
-     "label": "Size, right lung",
-     "value": "About 172 ml after a breath in (135 to 222 in half of 253 people), 4% of both lungs",
+     "label": "Size, left lung",
+     "value": "About 174 ml after a breath in (118 to 246 in half of 253 people), 4% of both lungs",
      "source": "R15"
     },
     {
-     "label": "Size, left lung",
-     "value": "About 174 ml after a breath in (118 to 246 in half of 253 people), 4% of both lungs",
+     "label": "Size, right lung",
+     "value": "About 172 ml after a breath in (135 to 222 in half of 253 people), 4% of both lungs",
      "source": "R15"
     },
     {
@@ -2931,13 +2926,13 @@
    "summary": "The back of the inferior lobe's base. The one in the right lung is part of the area where a small object usually ends up if a person breathes it in while upright.",
    "facts": [
     {
-     "label": "Size, right lung",
-     "value": "About 235 ml after a breath in (188 to 321 in half of 253 people), 6% of both lungs",
+     "label": "Size, left lung",
+     "value": "About 243 ml after a breath in (168 to 314 in half of 253 people), 6% of both lungs",
      "source": "R15"
     },
     {
-     "label": "Size, left lung",
-     "value": "About 243 ml after a breath in (168 to 314 in half of 253 people), 6% of both lungs",
+     "label": "Size, right lung",
+     "value": "About 235 ml after a breath in (188 to 321 in half of 253 people), 6% of both lungs",
      "source": "R15"
     },
     {

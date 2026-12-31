@@ -1,9 +1,12 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "sports": [
   {
    "id": "running",
    "title": "Running",
+   "same": [
+    "jogging"
+   ],
    "about": [
     "running-about-how-often",
     "running-site-ultramarathon"
@@ -52,7 +55,14 @@
        "area": "Hip and groin",
        "value": 11.3,
        "spot": "left-hip-joint",
-       "fact": "running-site-hip"
+       "fact": "running-site-hip",
+       "care": [
+        "bone-care",
+        "care-drive",
+        "bone-care-3",
+        "bone-care-4",
+        "bone-care-child"
+       ]
       },
       {
        "area": "Thigh",
@@ -67,6 +77,9 @@
   {
    "id": "soccer",
    "title": "Soccer",
+   "same": [
+    "football"
+   ],
    "about": [
     "soccer-about-women",
     "soccer-about-men",
@@ -392,7 +405,15 @@
  "injuries": [
   {
    "id": "ankle",
-   "title": "Lateral ankle sprain",
+   "title": "Sprained ankle",
+   "medical": "Lateral ankle sprain",
+   "same": [
+    "Lateral ankle sprain",
+    "ankle sprain",
+    "twisted ankle",
+    "rolled ankle"
+   ],
+   "beside": [],
    "area": {
     "running": "Ankle",
     "soccer": "Ankle",
@@ -414,7 +435,9 @@
     "ankle-grade"
    ],
    "care": [
-    "ankle-care"
+    "ankle-care",
+    "care-drive",
+    "ankle-care-2"
    ],
    "share": {
     "running": [
@@ -432,7 +455,16 @@
   },
   {
    "id": "acl",
-   "title": "Anterior cruciate ligament tear",
+   "title": "ACL tear",
+   "medical": "Anterior cruciate ligament tear",
+   "same": [
+    "Anterior cruciate ligament tear",
+    "torn ACL",
+    "ACL injury",
+    "ACL rupture",
+    "cruciate ligament tear"
+   ],
+   "beside": [],
    "area": {
     "soccer": "Knee",
     "basketball": "Knee"
@@ -455,7 +487,10 @@
     "acl-grade"
    ],
    "care": [
-    "acl-care"
+    "acl-care",
+    "care-drive",
+    "acl-care-2",
+    "acl-care-3"
    ],
    "share": {
     "soccer": [
@@ -469,6 +504,12 @@
   {
    "id": "meniscus",
    "title": "Meniscus tear",
+   "medical": "",
+   "same": [
+    "torn meniscus",
+    "torn knee cartilage"
+   ],
+   "beside": [],
    "area": {
     "running": "Knee",
     "soccer": "Knee"
@@ -492,7 +533,10 @@
     "meniscus-grade"
    ],
    "care": [
-    "meniscus-care"
+    "meniscus-care",
+    "care-drive",
+    "meniscus-care-2",
+    "meniscus-care-3"
    ],
    "share": {
     "running": [
@@ -505,7 +549,15 @@
   },
   {
    "id": "pfp",
-   "title": "Patellofemoral pain",
+   "title": "Runner's knee",
+   "medical": "Patellofemoral pain",
+   "same": [
+    "Patellofemoral pain",
+    "patellofemoral pain syndrome",
+    "knee pain",
+    "kneecap pain"
+   ],
+   "beside": [],
    "area": {
     "running": "Knee"
    },
@@ -525,7 +577,10 @@
    "signs": [],
    "grade": [],
    "care": [
-    "pfp-care"
+    "pfp-care",
+    "care-drive",
+    "pfp-care-2",
+    "pfp-care-3"
    ],
    "share": {
     "running": [
@@ -535,7 +590,15 @@
   },
   {
    "id": "hamstring",
-   "title": "Hamstring strain",
+   "title": "Pulled hamstring",
+   "medical": "Hamstring strain",
+   "same": [
+    "Hamstring strain",
+    "torn hamstring",
+    "hamstring tear",
+    "thigh strain"
+   ],
+   "beside": [],
    "area": {
     "running": "Thigh",
     "soccer": "Thigh"
@@ -558,7 +621,9 @@
     "hamstring-grade"
    ],
    "care": [
-    "hamstring-care"
+    "hamstring-care",
+    "care-drive",
+    "hamstring-care-2"
    ],
    "share": {
     "running": [
@@ -572,7 +637,16 @@
   },
   {
    "id": "quadriceps",
-   "title": "Quadriceps strain",
+   "title": "Pulled quadriceps",
+   "medical": "Quadriceps strain",
+   "same": [
+    "Quadriceps strain",
+    "pulled quad",
+    "quad strain",
+    "quad tear",
+    "thigh strain"
+   ],
+   "beside": [],
    "area": {
     "soccer": "Thigh"
    },
@@ -593,7 +667,9 @@
     "quadriceps-grade"
    ],
    "care": [
-    "quadriceps-care"
+    "quadriceps-care",
+    "care-drive",
+    "quadriceps-care-2"
    ],
    "share": {
     "soccer": [
@@ -604,7 +680,15 @@
   },
   {
    "id": "adductor",
-   "title": "Adductor strain",
+   "title": "Groin strain",
+   "medical": "Adductor strain",
+   "same": [
+    "Adductor strain",
+    "pulled groin",
+    "groin pull",
+    "groin pain"
+   ],
+   "beside": [],
    "area": {
     "soccer": "Hip and groin"
    },
@@ -625,7 +709,11 @@
     "adductor-grade"
    ],
    "care": [
-    "adductor-care"
+    "adductor-care",
+    "care-drive",
+    "adductor-care-2",
+    "adductor-care-3",
+    "adductor-care-child"
    ],
    "share": {
     "soccer": [
@@ -637,6 +725,13 @@
   {
    "id": "achilles",
    "title": "Achilles tendinopathy",
+   "medical": "",
+   "same": [
+    "Achilles tendonitis",
+    "Achilles tendinitis",
+    "Achilles pain"
+   ],
+   "beside": [],
    "area": {
     "running": "Ankle",
     "soccer": "Lower leg"
@@ -659,7 +754,8 @@
     "achilles-grade"
    ],
    "care": [
-    "achilles-care"
+    "achilles-care",
+    "achilles-care-2"
    ],
    "share": {
     "running": [
@@ -668,11 +764,31 @@
     "soccer": [
      "achilles-share-soccer"
     ]
-   }
+   },
+   "alsoFind": [
+    {
+     "words": [
+      "achilles rupture",
+      "torn achilles",
+      "achilles tear"
+     ],
+     "name": "Achilles tendon: signs of a tear"
+    }
+   ]
   },
   {
    "id": "mtss",
-   "title": "Medial tibial stress syndrome",
+   "title": "Shin splints",
+   "medical": "Medial tibial stress syndrome",
+   "same": [
+    "Medial tibial stress syndrome",
+    "MTSS",
+    "shin pain"
+   ],
+   "beside": [
+    "left-soleus",
+    "left-tibialis-posterior"
+   ],
    "area": {
     "running": "Lower leg"
    },
@@ -693,7 +809,8 @@
     "mtss-grade"
    ],
    "care": [
-    "mtss-care"
+    "mtss-care",
+    "mtss-care-2"
    ],
    "share": {
     "running": [
@@ -705,6 +822,11 @@
   {
    "id": "shoulder",
    "title": "Swimmer's shoulder",
+   "medical": "",
+   "same": [
+    "shoulder pain"
+   ],
+   "beside": [],
    "area": {
     "swimming": "Shoulder"
    },
@@ -727,7 +849,8 @@
    ],
    "grade": [],
    "care": [
-    "shoulder-care"
+    "shoulder-care",
+    "shoulder-care-2"
    ],
    "share": {
     "swimming": [
@@ -738,7 +861,15 @@
   },
   {
    "id": "itb",
-   "title": "Iliotibial band syndrome",
+   "title": "IT band syndrome",
+   "medical": "Iliotibial band syndrome",
+   "same": [
+    "Iliotibial band syndrome",
+    "ITB",
+    "ITB syndrome",
+    "knee pain"
+   ],
+   "beside": [],
    "area": {
     "running": "Knee"
    },
@@ -755,7 +886,10 @@
    "signs": [],
    "grade": [],
    "care": [
-    "itb-care"
+    "itb-care",
+    "care-drive",
+    "itb-care-2",
+    "itb-care-3"
    ],
    "share": {
     "running": [
@@ -766,6 +900,16 @@
   {
    "id": "bone",
    "title": "Bone stress injury",
+   "medical": "Stress reaction or stress fracture",
+   "same": [
+    "Stress reaction or stress fracture",
+    "stress fracture",
+    "stress reaction",
+    "shin pain",
+    "groin pain",
+    "heel pain"
+   ],
+   "beside": [],
    "area": {
     "running": "Lower leg"
    },
@@ -786,7 +930,13 @@
     "bone-grade"
    ],
    "care": [
-    "bone-care"
+    "bone-care",
+    "care-drive",
+    "bone-care-2",
+    "bone-care-3",
+    "bone-care-4",
+    "bone-care-child",
+    "bone-care-5"
    ],
    "share": {
     "running": [
@@ -797,6 +947,12 @@
   {
    "id": "plantar",
    "title": "Plantar fasciitis",
+   "medical": "",
+   "same": [
+    "heel pain",
+    "jogger's heel"
+   ],
+   "beside": [],
    "area": {
     "running": "Foot and toes"
    },
@@ -815,7 +971,8 @@
    ],
    "grade": [],
    "care": [
-    "plantar-care"
+    "plantar-care",
+    "plantar-care-2"
    ],
    "share": {
     "running": [
@@ -826,6 +983,12 @@
   {
    "id": "concussion",
    "title": "Concussion",
+   "medical": "",
+   "same": [
+    "head injury",
+    "hit to the head"
+   ],
+   "beside": [],
    "area": {
     "basketball": "Head and face"
    },
@@ -845,7 +1008,12 @@
     "concussion-grade"
    ],
    "care": [
-    "concussion-care"
+    "concussion-care",
+    "concussion-care-2",
+    "concussion-care-3",
+    "concussion-care-4",
+    "concussion-care-5",
+    "concussion-care-6"
    ],
    "share": {
     "basketball": [
@@ -1718,7 +1886,7 @@
   },
   "acl-share-soccer": {
    "title": "Anterior cruciate ligament tear",
-   "text": "In 15 elite women's soccer teams in Europe, tears of this ligament were only 2% of all injuries over four seasons. They still cost more playing time than any other injury, with a median absence of 292 days.",
+   "text": "In 15 elite women's soccer teams in Europe, tears of this ligament were only 2% of all injuries over four seasons, but no other injury cost as much playing time.",
    "ids": [
     "left-anterior-cruciate-ligament",
     "right-anterior-cruciate-ligament"
@@ -2143,11 +2311,42 @@
   },
   "ankle-care": {
    "title": "",
-   "text": "Get emergency care if the ankle is at an odd angle, bone is sticking out, the pain is severe, or the toes look blue or white or feel numb. Get medical help the same day if it hurts to put weight on it, or if pain, swelling or bruising is bad or getting worse.",
+   "text": "Get emergency care if:",
+   "list": [
+    "the ankle is at an odd angle or has changed shape",
+    "a bone is sticking out, or there is a bad cut or wound",
+    "the pain is severe",
+    "the toes or the skin look blue, gray or white, or feel cold",
+    "the foot or toes are numb, tingle or have pins and needles",
+    "you heard a crack when it happened"
+   ],
    "ids": [
     "lateral-ankle-ligaments"
    ],
-   "source": "nhs-ankle",
+   "source": [
+    "nhs-ankle",
+    "nhs-sprains"
+   ],
+   "read": "full text"
+  },
+  "ankle-care-2": {
+   "title": "",
+   "text": "Get medical help the same day if:",
+   "list": [
+    "it is very painful, or the pain is getting worse",
+    "there is a lot of swelling or bruising, or it is getting worse",
+    "it hurts to put weight on it, or you cannot walk more than a few steps",
+    "it is very stiff or hard to move",
+    "it does not feel any better after you have treated it yourself",
+    "you have a very high temperature, or feel hot, cold or shivery; this could be an infection"
+   ],
+   "ids": [
+    "lateral-ankle-ligaments"
+   ],
+   "source": [
+    "nhs-ankle",
+    "nhs-sprains"
+   ],
    "read": "full text"
   },
   "acl-signs": {
@@ -2162,22 +2361,73 @@
   },
   "acl-grade": {
    "title": "",
-   "text": "A tear can be partial or complete. Partial tears are an estimated 10 to 27 percent of injuries to this ligament alone. They can be hard to tell from complete ones, even with an examination and scans.",
+   "text": "This is a long injury: in elite women's soccer in Europe, players missed a median of 292 days. A tear can be partial or complete. Partial tears are an estimated 10 to 27 percent of injuries to this ligament alone. They can be hard to tell from complete ones, even with an examination and scans.",
    "ids": [
     "left-anterior-cruciate-ligament",
     "right-anterior-cruciate-ligament"
    ],
-   "source": "stone2021",
+   "source": [
+    "hallen2024",
+    "stone2021"
+   ],
    "read": "abstract"
   },
   "acl-care": {
    "title": "",
-   "text": "Get medical help the same day if the knee is very painful, cannot move or take weight, is badly swollen or has changed shape, or if it locks, gives way or clicks painfully.",
+   "text": "Get emergency care if:",
+   "list": [
+    "the knee has moved out of place, changed shape or points at an odd angle",
+    "the knee, leg or toes tingle or feel numb",
+    "the skin around it looks blue or gray, or is cold to the touch",
+    "you heard a crack when it happened"
+   ],
    "ids": [
     "left-anterior-cruciate-ligament",
     "right-anterior-cruciate-ligament"
    ],
-   "source": "nhs-knee",
+   "source": [
+    "nhs-meniscus",
+    "nhs-sprains"
+   ],
+   "read": "full text"
+  },
+  "acl-care-2": {
+   "title": "",
+   "text": "Get medical help the same day if:",
+   "list": [
+    "the knee is very painful, or the pain is getting worse",
+    "you cannot walk or put weight on it",
+    "you cannot move it, or cannot bend or straighten the leg",
+    "it locks, gives way or clicks painfully",
+    "there is a lot of swelling or bruising, or it is getting worse",
+    "the skin around the knee is swollen and feels hot",
+    "it does not feel any better after you have treated it yourself",
+    "the knee hurts and you have a high temperature, or feel hot, cold or shivery; this can be a sign of infection"
+   ],
+   "ids": [
+    "left-anterior-cruciate-ligament",
+    "right-anterior-cruciate-ligament"
+   ],
+   "source": [
+    "nhs-knee",
+    "nhs-meniscus",
+    "nhs-sprains"
+   ],
+   "read": "full text"
+  },
+  "acl-care-3": {
+   "title": "",
+   "text": "See a doctor if:",
+   "list": [
+    "the pain stops normal activities or disturbs your sleep",
+    "it keeps coming back",
+    "the knee is stiff for more than 30 minutes after waking up"
+   ],
+   "ids": [
+    "left-anterior-cruciate-ligament",
+    "right-anterior-cruciate-ligament"
+   ],
+   "source": "nhs-meniscus",
    "read": "full text"
   },
   "meniscus-signs": {
@@ -2209,7 +2459,59 @@
   },
   "meniscus-care": {
    "title": "",
-   "text": "Get emergency care if the knee has moved out of place or points at an odd angle, or if the knee, leg or toes tingle or feel numb. Get medical help the same day if the pain is very bad, the leg cannot take weight, bend or straighten, or the knee is hot and swollen.",
+   "text": "Get emergency care if:",
+   "list": [
+    "the knee has moved out of place, changed shape or points at an odd angle",
+    "the knee, leg or toes tingle or feel numb",
+    "the skin around it looks blue or gray, or is cold to the touch",
+    "you heard a crack when it happened"
+   ],
+   "ids": [
+    "left-medial-meniscus",
+    "right-medial-meniscus",
+    "left-lateral-meniscus",
+    "right-lateral-meniscus"
+   ],
+   "source": [
+    "nhs-meniscus",
+    "nhs-sprains"
+   ],
+   "read": "full text"
+  },
+  "meniscus-care-2": {
+   "title": "",
+   "text": "Get medical help the same day if:",
+   "list": [
+    "the knee is very painful, or the pain is getting worse",
+    "you cannot walk or put weight on it",
+    "you cannot move it, or cannot bend or straighten the leg",
+    "it locks, gives way or clicks painfully",
+    "there is a lot of swelling or bruising, or it is getting worse",
+    "the skin around the knee is swollen and feels hot",
+    "it does not feel any better after you have treated it yourself",
+    "the knee hurts and you have a high temperature, or feel hot, cold or shivery; this can be a sign of infection"
+   ],
+   "ids": [
+    "left-medial-meniscus",
+    "right-medial-meniscus",
+    "left-lateral-meniscus",
+    "right-lateral-meniscus"
+   ],
+   "source": [
+    "nhs-knee",
+    "nhs-meniscus",
+    "nhs-sprains"
+   ],
+   "read": "full text"
+  },
+  "meniscus-care-3": {
+   "title": "",
+   "text": "See a doctor if:",
+   "list": [
+    "the pain stops normal activities or disturbs your sleep",
+    "it keeps coming back",
+    "the knee is stiff for more than 30 minutes after waking up"
+   ],
    "ids": [
     "left-medial-meniscus",
     "right-medial-meniscus",
@@ -2221,7 +2523,48 @@
   },
   "pfp-care": {
    "title": "",
-   "text": "See a doctor if knee pain does not improve within a few weeks. Get medical help the same day if the knee is very painful, cannot move or take weight, is badly swollen or has changed shape, or if it locks, gives way or clicks painfully.",
+   "text": "Get emergency care if:",
+   "list": [
+    "the knee has moved out of place, changed shape or points at an odd angle",
+    "the knee, leg or toes tingle or feel numb",
+    "the skin around it looks blue or gray, or is cold to the touch",
+    "you heard a crack when it happened"
+   ],
+   "ids": [
+    "left-patella",
+    "right-patella"
+   ],
+   "source": [
+    "nhs-meniscus",
+    "nhs-sprains"
+   ],
+   "read": "full text"
+  },
+  "pfp-care-2": {
+   "title": "",
+   "text": "Get medical help the same day if:",
+   "list": [
+    "the knee is very painful",
+    "you cannot move it or put any weight on it",
+    "you cannot bend or straighten the leg",
+    "it is badly swollen",
+    "it locks, gives way or clicks painfully",
+    "the skin around the knee is swollen and feels hot",
+    "the knee hurts and you have a high temperature, or feel hot, cold or shivery; this can be a sign of infection"
+   ],
+   "ids": [
+    "left-patella",
+    "right-patella"
+   ],
+   "source": [
+    "nhs-knee",
+    "nhs-meniscus"
+   ],
+   "read": "full text"
+  },
+  "pfp-care-3": {
+   "title": "",
+   "text": "See a doctor if knee pain does not improve within a few weeks.",
    "ids": [
     "left-patella",
     "right-patella"
@@ -2255,7 +2598,31 @@
   },
   "hamstring-care": {
    "title": "",
-   "text": "Get medical help the same day if the pain is very bad or getting worse, the swelling or bruising is large, it hurts to walk or stand on the leg, or the leg is very stiff.",
+   "text": "Get emergency care if:",
+   "list": [
+    "you heard a crack when it happened",
+    "the leg has changed shape or points at an odd angle",
+    "it is numb, tingles or has pins and needles",
+    "the skin around the injury looks blue or gray, or is cold to the touch"
+   ],
+   "ids": [
+    "left-biceps-femoris",
+    "right-biceps-femoris"
+   ],
+   "source": "nhs-sprains",
+   "read": "full text"
+  },
+  "hamstring-care-2": {
+   "title": "",
+   "text": "Get medical help the same day if:",
+   "list": [
+    "it is very painful, or the pain is getting worse",
+    "there is a lot of swelling or bruising, or it is getting worse",
+    "it hurts to walk or stand on the leg",
+    "the leg is very stiff or hard to move",
+    "it does not feel any better after you have treated it yourself",
+    "you have a very high temperature, or feel hot, cold or shivery; this could be an infection"
+   ],
    "ids": [
     "left-biceps-femoris",
     "right-biceps-femoris"
@@ -2285,7 +2652,31 @@
   },
   "quadriceps-care": {
    "title": "",
-   "text": "Get medical help the same day if the pain is very bad or getting worse, the swelling or bruising is large or growing, or the leg is very stiff or cannot take weight. See a doctor if it does not get better.",
+   "text": "Get emergency care if:",
+   "list": [
+    "you heard a crack when it happened",
+    "the leg has changed shape or points at an odd angle",
+    "it is numb, tingles or has pins and needles",
+    "the skin around the injury looks blue or gray, or is cold to the touch"
+   ],
+   "ids": [
+    "left-rectus-femoris",
+    "right-rectus-femoris"
+   ],
+   "source": "nhs-sprains",
+   "read": "full text"
+  },
+  "quadriceps-care-2": {
+   "title": "",
+   "text": "Get medical help the same day if:",
+   "list": [
+    "it is very painful, or the pain is getting worse",
+    "there is a lot of swelling or bruising, or it is getting worse",
+    "you cannot put any weight on the leg or walk more than a few steps",
+    "it is very stiff or hard to move",
+    "it does not feel any better after you have treated it yourself",
+    "you have a very high temperature, or feel hot, cold or shivery; this could be an infection"
+   ],
    "ids": [
     "left-rectus-femoris",
     "right-rectus-femoris"
@@ -2315,12 +2706,68 @@
   },
   "adductor-care": {
    "title": "",
-   "text": "Get medical help the same day if the pain is very bad or getting worse, the swelling or bruising is large or growing, or the leg is very stiff or cannot take weight. See a doctor if it does not get better.",
+   "text": "Get emergency care if:",
+   "list": [
+    "you cannot walk or put weight on the leg",
+    "the hip hurts badly after a fall or an injury",
+    "a hip or groin that has been hurting during exercise cracks, pops or gives way",
+    "you heard a crack when it happened",
+    "the leg has changed shape or points at an odd angle",
+    "it is numb, tingles or has pins and needles",
+    "the skin around the injury looks blue or gray, or is cold to the touch"
+   ],
    "ids": [
     "left-adductor-longus",
     "right-adductor-longus"
    ],
-   "source": "nhs-sprains",
+   "source": [
+    "nhs-hip",
+    "nhs-sprains",
+    "robertson2017"
+   ],
+   "read": "full text"
+  },
+  "adductor-care-2": {
+   "title": "",
+   "text": "Get medical help the same day if:",
+   "list": [
+    "it is very painful, or the pain is getting worse",
+    "there is a lot of swelling or bruising, or it is getting worse",
+    "it is very stiff or hard to move",
+    "it does not feel any better after you have treated it yourself",
+    "severe hip pain starts suddenly without a fall or an injury",
+    "the hip is swollen and feels hot",
+    "the skin around the hip has changed color",
+    "you have a high temperature, or feel hot, cold or shivery; this could be an infection"
+   ],
+   "ids": [
+    "left-adductor-longus",
+    "right-adductor-longus"
+   ],
+   "source": [
+    "nhs-sprains",
+    "nhs-hip"
+   ],
+   "read": "full text"
+  },
+  "adductor-care-3": {
+   "title": "",
+   "text": "Pain in the groin can also come from the hip. If it comes with exercise, it can be a stress fracture of the neck of the femur, above all if it built up slowly and eases with rest. Put no weight on that leg and get medical help the same day.",
+   "ids": [
+    "left-adductor-longus",
+    "right-adductor-longus"
+   ],
+   "source": "robertson2017",
+   "read": "full text"
+  },
+  "adductor-care-child": {
+   "title": "",
+   "text": "The hip advice here was written for adults. In a child or teenager, hip pain should always be checked by a doctor. Get medical help the same day if pain in the hip, thigh or knee starts suddenly, or if they limp; a hip problem can be felt in the thigh or knee.",
+   "ids": [
+    "left-adductor-longus",
+    "right-adductor-longus"
+   ],
+   "source": "nhs-hip-child",
    "read": "full text"
   },
   "achilles-signs": {
@@ -2345,7 +2792,20 @@
   },
   "achilles-care": {
    "title": "",
-   "text": "Get medical help the same day if you think the tendon has torn or the pain is very bad. See a doctor if a sore tendon does not improve within a few weeks.",
+   "text": "Get medical help the same day if you are in a lot of pain, or if you think the tendon has torn. A torn one often brings sudden pain in the back of the leg and a snap.",
+   "ids": [
+    "left-achilles-tendon",
+    "right-achilles-tendon"
+   ],
+   "source": [
+    "nhs-tendon",
+    "boyd2015"
+   ],
+   "read": "full text"
+  },
+  "achilles-care-2": {
+   "title": "",
+   "text": "See a doctor if a sore tendon does not improve within a few weeks.",
    "ids": [
     "left-achilles-tendon",
     "right-achilles-tendon"
@@ -2378,12 +2838,26 @@
   },
   "mtss-care": {
    "title": "",
-   "text": "Get medical help the same day if the pain is severe or came from a blow to the shin. See a doctor if the pain gets worse or does not improve.",
+   "text": "Stop the exercise that brought it on, and do not rush back to it at your old level.",
    "ids": [
     "left-tibia",
     "right-tibia"
    ],
    "source": "nhs-shin",
+   "read": "full text"
+  },
+  "mtss-care-2": {
+   "title": "",
+   "text": "Get medical help the same day if the pain is severe or came from an injury to the shin. If the shin also hurts when you walk, stand or rest, it may be a bone stress injury: do not run on it, and see a doctor as soon as possible. See a doctor too if it is getting worse or not getting better.",
+   "ids": [
+    "left-tibia",
+    "right-tibia"
+   ],
+   "source": [
+    "nhs-shin",
+    "bsi2021",
+    "aaos-stress"
+   ],
    "read": "full text"
   },
   "shoulder-signs": {
@@ -2398,7 +2872,26 @@
   },
   "shoulder-care": {
    "title": "",
-   "text": "Get medical help the same day if the pain is sudden or very bad, the arm cannot move, the shoulder has changed shape, or there is numbness or lasting pins and needles. See a doctor if the pain gets worse or does not improve after two weeks.",
+   "text": "Get medical help the same day if:",
+   "list": [
+    "the pain is sudden or very bad, or started after an injury such as a fall",
+    "both shoulders hurt badly",
+    "you cannot move the arm",
+    "the arm or shoulder has changed shape or is badly swollen",
+    "it is hot or cold to the touch",
+    "it is numb, or has pins and needles that do not go away",
+    "you feel feverish or unwell"
+   ],
+   "ids": [
+    "left-supraspinatus",
+    "right-supraspinatus"
+   ],
+   "source": "nhs-shoulder",
+   "read": "full text"
+  },
+  "shoulder-care-2": {
+   "title": "",
+   "text": "See a doctor if the pain is getting worse or does not improve after two weeks, or if it is very hard to move the arm or shoulder.",
    "ids": [
     "left-supraspinatus",
     "right-supraspinatus"
@@ -2426,31 +2919,123 @@
   },
   "concussion-signs": {
    "title": "",
-   "text": "Signs usually come on fast but can build over minutes or hours. A person does not have to pass out to have a concussion. Dizziness, vomiting, headache and changed behavior after a hit are all warning signs.",
+   "text": "Signs usually come on fast, but some appear or are noticed only hours or days later, so keep watching the person. Nobody has to pass out to have a concussion. Dizziness, vomiting, headache and changed behavior after a hit are all warning signs.",
    "ids": [
     "brain"
    ],
    "source": [
     "concussion2013",
+    "cdc-tbi",
     "nhs-head"
    ],
    "read": "full text"
   },
   "concussion-grade": {
    "title": "",
-   "text": "Symptoms can last up to two weeks, sometimes longer. An international expert statement from 2013 says that a player with a diagnosed concussion should not play again on the same day and should not be left alone in the first hours.",
+   "text": "Symptoms can last up to two weeks, sometimes longer. Going back to sports before the brain has healed makes another concussion more likely, and repeated ones can be very serious.",
    "ids": [
     "brain"
    ],
    "source": [
     "nhs-head",
-    "concussion2013"
+    "cdc-response"
    ],
    "read": "full text"
   },
   "concussion-care": {
    "title": "",
-   "text": "Call emergency services if, after a hit to the head, someone cannot be woken or stay awake, has a seizure, has trouble seeing, hearing, speaking, walking or understanding, has new weakness or numbness, has clear fluid coming from the ears or nose, or behaves differently. The NHS page below lists more signs. Get medical help the same day for vomiting, dizziness, or anyone who takes blood thinners. See a doctor if symptoms last more than two weeks.",
+   "text": "If a concussion is suspected, stop playing at once and have a health professional check the person within 24 hours. Do not go back to play that day, even if the signs pass, nor later until a health professional says it is safe.",
+   "ids": [
+    "brain"
+   ],
+   "source": [
+    "cdc-response",
+    "uk-concussion2024"
+   ],
+   "read": "full text"
+  },
+  "concussion-care-2": {
+   "title": "",
+   "text": "Call the emergency number of the country you are in if someone has been hit on the head or body and:",
+   "list": [
+    "lost consciousness, even if they are awake again",
+    "cannot be woken, cannot stay awake or looks very drowsy",
+    "has a seizure, twitches, or lies stiff without moving",
+    "cannot remember what happened just before or after the hit",
+    "has severe neck pain; do not move the person, leave that to trained helpers",
+    "has a severe headache, or a headache that gets worse or does not go away",
+    "vomits repeatedly",
+    "has one pupil larger than the other",
+    "has problems with seeing or hearing",
+    "does not recognize people or places, or is confused, restless or agitated",
+    "has slurred speech, or problems with speaking, understanding or writing",
+    "has problems with walking, balance or coordination",
+    "has weakness or numbness in any part of the body",
+    "behaves differently, such as more irritable, distracted or without interest",
+    "has clear fluid or blood coming from the ears, or clear fluid from the nose",
+    "has bruising behind the ears, or a black eye without a hit to the eye",
+    "has a dent in the head, or a wound with something inside it",
+    "has severe pain where the head was hit, or any other sign that the skull may be broken",
+    "has a condition that thins the blood or makes them bleed easily, or takes medicine that thins the blood",
+    "has had brain surgery before",
+    "is drunk or has taken drugs",
+    "was hit at high speed, as in a road accident",
+    "fell from more than 1 meter (3 feet) or 5 stairs",
+    "is under 1 year old and has a bruise, swelling or a large cut on the head",
+    "is a small child who will not stop crying, or will not nurse or eat"
+   ],
+   "ids": [
+    "brain"
+   ],
+   "source": [
+    "nhs-head",
+    "cdc-tbi",
+    "uk-concussion2024"
+   ],
+   "read": "full text"
+  },
+  "concussion-care-3": {
+   "title": "",
+   "text": "This list joins those of the NHS, the CDC and the UK guidelines for grassroots sport. Where they differ, it follows the stricter one. After a hit to the head, do not drive yourself to the hospital.",
+   "ids": [
+    "brain"
+   ],
+   "source": [
+    "nhs-head",
+    "cdc-tbi",
+    "uk-concussion2024"
+   ],
+   "read": "full text"
+  },
+  "concussion-care-4": {
+   "title": "",
+   "text": "Get medical help the same day if, after a hit to the head, someone:",
+   "list": [
+    "vomits or feels dizzy",
+    "had been drinking alcohol or taking drugs when it happened, even if it has worn off",
+    "has any other symptom that worries you"
+   ],
+   "ids": [
+    "brain"
+   ],
+   "source": "nhs-head",
+   "read": "full text"
+  },
+  "concussion-care-5": {
+   "title": "",
+   "text": "An adult should stay with the person for at least the first 24 hours. Play no contact sports for at least 3 weeks, and after that only once a health professional says it is safe.",
+   "ids": [
+    "brain"
+   ],
+   "source": [
+    "nhs-head",
+    "cdc-response"
+   ],
+   "read": "full text"
+  },
+  "concussion-care-6": {
+   "title": "",
+   "text": "See a doctor if symptoms last more than two weeks, or if you are not sure whether it is safe to drive or to go back to work or school.",
    "ids": [
     "brain"
    ],
@@ -2501,7 +3086,7 @@
   },
   "bone-grade": {
    "title": "",
-   "text": "In a five year study of college runners and track athletes, a full return to sport took about 11 weeks for the mildest grade on a scan and 32 weeks for the most severe. The place matters too. Injuries of the navicular bone and the neck of the femur take longest and have more complications.",
+   "text": "In a five year study of college runners and track athletes, a full return to sport took about 11 weeks for the mildest grade on a scan and 32 weeks for the most severe. The place matters too. Injuries of the navicular bone and the neck of the femur take longest. These two, the front of the shaft of the tibia and the fifth metatarsal bone have the most complications.",
    "ids": [
     "left-tibia",
     "right-tibia"
@@ -2514,12 +3099,80 @@
   },
   "bone-care": {
    "title": "",
-   "text": "See a doctor if pain in the shin gets worse or does not improve, and get medical help the same day if it is severe.",
+   "text": "Get emergency care if:",
+   "list": [
+    "you cannot walk or put weight on the leg",
+    "the hip hurts badly after a fall or an injury",
+    "the hip or leg tingles or loses feeling after an injury",
+    "a hip that has been hurting during exercise cracks, pops or gives way; the bone may have broken through"
+   ],
+   "ids": [
+    "left-tibia",
+    "right-tibia"
+   ],
+   "source": [
+    "nhs-hip",
+    "robertson2017"
+   ],
+   "read": "full text"
+  },
+  "bone-care-2": {
+   "title": "",
+   "text": "Get medical help the same day if pain in the shin is severe or came from an injury.",
    "ids": [
     "left-tibia",
     "right-tibia"
    ],
    "source": "nhs-shin",
+   "read": "full text"
+  },
+  "bone-care-3": {
+   "title": "",
+   "text": "Pain in the groin or hip that comes with exercise can be a stress fracture of the neck of the femur. Put no weight on that leg and get medical help the same day; the hip needs an X-ray urgently. Waiting makes it more likely that the broken bone shifts out of place.",
+   "ids": [
+    "left-tibia",
+    "right-tibia"
+   ],
+   "source": "robertson2017",
+   "read": "full text"
+  },
+  "bone-care-4": {
+   "title": "",
+   "text": "For the hip, get medical help the same day also if:",
+   "list": [
+    "severe pain starts suddenly without a fall or an injury",
+    "the hip is swollen and feels hot",
+    "the skin around it has changed color",
+    "it hurts, you feel unwell and have a high temperature, or feel hot, cold or shivery"
+   ],
+   "ids": [
+    "left-tibia",
+    "right-tibia"
+   ],
+   "source": "nhs-hip",
+   "read": "full text"
+  },
+  "bone-care-child": {
+   "title": "",
+   "text": "The hip advice here was written for adults. In a child or teenager, hip pain should always be checked by a doctor. Get medical help the same day if pain in the hip, thigh or knee starts suddenly, or if they limp; a hip problem can be felt in the thigh or knee.",
+   "ids": [
+    "left-tibia",
+    "right-tibia"
+   ],
+   "source": "nhs-hip-child",
+   "read": "full text"
+  },
+  "bone-care-5": {
+   "title": "",
+   "text": "Stop the activity that brings the pain on, and see a doctor as soon as possible. A cracked bone can break right through if the pain is ignored. This advice was written for the foot and ankle; rest from the sport is the rule for the other bones too.",
+   "ids": [
+    "left-tibia",
+    "right-tibia"
+   ],
+   "source": [
+    "aaos-stress",
+    "bsi2021"
+   ],
    "read": "full text"
   },
   "bone-share-running": {
@@ -2564,12 +3217,29 @@
   },
   "plantar-care": {
    "title": "",
-   "text": "See a doctor if the pain is severe, stops normal activities, keeps coming back or has not improved after two weeks, if the foot tingles or loses feeling, or if you have diabetes.",
+   "text": "See a doctor if:",
+   "list": [
+    "the pain is severe or stops normal activities",
+    "it is getting worse or keeps coming back",
+    "it has not improved after you have treated it yourself for two weeks",
+    "the foot tingles or loses feeling",
+    "you have diabetes; foot problems can then be more serious"
+   ],
    "ids": [
     "left-plantar-aponeurosis",
     "right-plantar-aponeurosis"
    ],
    "source": "nhs-plantar",
+   "read": "full text"
+  },
+  "plantar-care-2": {
+   "title": "",
+   "text": "A stress fracture of the calcaneus, the heel bone, can feel similar: the heel hurts during exercise. If you think you have one, stop the activity and see a doctor as soon as possible.",
+   "ids": [
+    "left-plantar-aponeurosis",
+    "right-plantar-aponeurosis"
+   ],
+   "source": "aaos-stress",
    "read": "full text"
   },
   "plantar-share-running": {
@@ -2607,7 +3277,48 @@
   },
   "itb-care": {
    "title": "",
-   "text": "See a doctor if knee pain does not improve within a few weeks. Get medical help the same day if the knee is very painful, cannot move or take weight, is badly swollen or has changed shape, or if it locks, gives way or clicks painfully.",
+   "text": "Get emergency care if:",
+   "list": [
+    "the knee has moved out of place, changed shape or points at an odd angle",
+    "the knee, leg or toes tingle or feel numb",
+    "the skin around it looks blue or gray, or is cold to the touch",
+    "you heard a crack when it happened"
+   ],
+   "ids": [
+    "left-iliotibial-tract",
+    "right-iliotibial-tract"
+   ],
+   "source": [
+    "nhs-meniscus",
+    "nhs-sprains"
+   ],
+   "read": "full text"
+  },
+  "itb-care-2": {
+   "title": "",
+   "text": "Get medical help the same day if:",
+   "list": [
+    "the knee is very painful",
+    "you cannot move it or put any weight on it",
+    "you cannot bend or straighten the leg",
+    "it is badly swollen",
+    "it locks, gives way or clicks painfully",
+    "the skin around the knee is swollen and feels hot",
+    "the knee hurts and you have a high temperature, or feel hot, cold or shivery; this can be a sign of infection"
+   ],
+   "ids": [
+    "left-iliotibial-tract",
+    "right-iliotibial-tract"
+   ],
+   "source": [
+    "nhs-knee",
+    "nhs-meniscus"
+   ],
+   "read": "full text"
+  },
+  "itb-care-3": {
+   "title": "",
+   "text": "See a doctor if knee pain does not improve within a few weeks.",
    "ids": [
     "left-iliotibial-tract",
     "right-iliotibial-tract"
@@ -2832,13 +3543,25 @@
   },
   "soccer-about-concussion": {
    "title": "Concussion",
-   "text": "Concussion made up 8.3 percent of injuries in women and 5.2 percent in men in United States college soccer from 2014 to 2019. Its signs are listed under Basketball, Head and face.",
+   "text": "Concussion made up 8.3 percent of injuries in women and 5.2 percent in men in United States college soccer from 2014 to 2019.",
    "ids": [],
    "source": [
     "chandran2021socw",
     "chandran2021socm"
    ],
-   "read": "abstract"
+   "read": "abstract",
+   "to": {
+    "sport": "basketball",
+    "row": "concussion",
+    "text": "Signs of a concussion and when to get help"
+   }
+  },
+  "care-drive": {
+   "title": "",
+   "text": "Do not drive yourself. Ask someone to take you, or call an ambulance.",
+   "ids": [],
+   "source": "nhs-sprains",
+   "read": "full text"
   }
  },
  "sources": {
@@ -3518,6 +4241,56 @@
    "year": "2013",
    "doi": "10.4085/1062-6050-48.4.05",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3715021/"
+  },
+  "cdc-tbi": {
+   "title": "Symptoms of mild TBI and concussion",
+   "authors": "Centers for Disease Control and Prevention",
+   "journal": "cdc.gov",
+   "year": "15 September 2025",
+   "url": "https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html"
+  },
+  "cdc-response": {
+   "title": "Responding to a sports-related concussion",
+   "authors": "Centers for Disease Control and Prevention",
+   "journal": "cdc.gov",
+   "year": "15 September 2025",
+   "url": "https://www.cdc.gov/heads-up/response/index.html"
+  },
+  "aaos-stress": {
+   "title": "Stress fractures of the foot and ankle",
+   "authors": "American Academy of Orthopaedic Surgeons",
+   "journal": "OrthoInfo",
+   "year": "updated 22 December 2025",
+   "url": "https://www.orthoinfo.org/en/diseases--conditions/stress-fractures-of-the-foot-and-ankle/"
+  },
+  "robertson2017": {
+   "title": "Femoral neck stress fractures in sport: a current concepts review",
+   "authors": "Robertson GA, Wood AM",
+   "journal": "Sports Medicine International Open",
+   "year": "2017",
+   "doi": "10.1055/s-0043-103946",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6226070/"
+  },
+  "nhs-hip": {
+   "title": "Hip pain",
+   "authors": "NHS",
+   "journal": "nhs.uk, Open Government Licence v3.0",
+   "year": "last reviewed 20 November 2025",
+   "url": "https://www.nhs.uk/symptoms/hip-pain/"
+  },
+  "nhs-hip-child": {
+   "title": "Hip pain in children (irritable hip)",
+   "authors": "NHS",
+   "journal": "nhs.uk, Open Government Licence v3.0",
+   "year": "last reviewed 3 April 2024",
+   "url": "https://www.nhs.uk/symptoms/hip-pain-children-irritable-hip/"
+  },
+  "uk-concussion2024": {
+   "title": "UK concussion guidelines for non-elite (grassroots) sport",
+   "authors": "Sport and Recreation Alliance",
+   "journal": "sportandrecreation.org.uk",
+   "year": "November 2024",
+   "url": "https://sportandrecreation.org.uk/files/uk-concussion-guidelines-for-grassroots-non-elite-sport---november-2024-update-061124084139.pdf"
   }
  }
 }

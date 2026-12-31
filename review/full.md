@@ -35,7 +35,7 @@ Remarks go into the [form](form.md).
 - [ ] **Known to be wrong:** the hypoglossal nerve runs through solid bone, because the canal is closed in this skull; so do arteries in four canals of the skull, and some sacral nerves in the sacrum. [Look](../site/body/?part=left-hypoglossal-nerve&on=skeletal,nervous&az=150&el=-20)
 - [ ] **Known to be wrong:** the azygos vein lies up to about 5 mm inside some thoracic vertebrae. [Look](../site/body/?part=azygos-veins)
 - [ ] **Known to be wrong:** the middle rectal arteries are drawn on both sides; a review found them so in about one body in five.
-- [ ] **Known to be wrong:** parotid glands a third of the usual size, submandibular glands about half.
+- [ ] **Known to be wrong:** parotid glands a little more than half of the usual size, submandibular glands about half.
 - [ ] **Known to be wrong:** the medial circumflex femoral artery leaves the outer side of its parent; the external jugular vein is narrow (5.6 mm against 9.3); the superior vena cava is short; one deep vein stands beside each artery of the arm instead of two.
 - [ ] **Known to be wrong:** popliteal artery forks low; inferior vena cava begins one vertebra high.
 - [ ] **Known to be wrong:** pubic disc too wide, lateral meniscus of the body's knee 18% too wide, left lower lobe larger than the upper, urethra 169 mm against 175 to 222.

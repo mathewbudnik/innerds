@@ -61,3 +61,11 @@ up to "Second reading"; what came after stands under "The second round".
 - All 201 points were opened in the viewer at 390 x 844 (web/body, with the points put in on the way to the page only, skin off): no error. Pictures: shots/new-*.jpg.
 - The new facts were read in their sources by the one who wrote them; on 2026-12-29 a second reader compared them with their sources: research/release/points.check.json.
 - The quiz sets, search words and test words that go with them: research/body/points-study.json.
+
+## The third round (2026-12-30)
+- 22 points more, 11 kinds: jugular foramen, carotid canal, stylomastoid foramen, foramen spinosum, foramen lacerum, and the three trunks and three cords of the brachial plexus. They were left out before; the audit by a physician's eye asked for them.
+- The jugular foramen and the foramen lacerum are open gaps between the bones here. The other three are pits 3 to 4 mm deep, closed behind, and their notes say so. Each lies where the vessel or nerve of this body meets the bone:
+  the internal jugular vein runs through the jugular foramen, the carotid artery enters 3 mm behind the pit, the middle meningeal artery 4 mm above it, the facial nerve comes out 5 mm above its pit.
+- The plexus is one shape, but its strands were drawn one by one, and models/body/nerves/tmp/routes.pkl keeps their middle lines by name. The mesh was moved aside for a vessel later (vessel-mends/s_shoulder.py); `plexus` in places.py moves the lines the same way
+  and stops unless each place lies inside the mesh. Cross-check: the lateral cord lies on the outer side of the axillary artery, the posterior cord behind it, the medial cord on its inner side.
+- The plexus points belong to the nervous system (`SYSTEM` in build.py) and keep "of the brachial plexus" in the name: a bare "Lateral cord" says too little in the search.

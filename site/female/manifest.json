@@ -174,8 +174,8 @@
     0.02
    ],
    "clear": [
-    0.17,
-    0.52
+    0.34,
+    0.74
    ]
   },
   "ovarian ligament": {
@@ -1104,7 +1104,13 @@
   {
    "id": "ligaments",
    "name": "Ligaments",
-   "detail": "What holds them"
+   "detail": "What holds them",
+   "through": [
+    "uterus",
+    "uterus-front",
+    "cervix",
+    "cervix-front"
+   ]
   },
   {
    "id": "vessels",

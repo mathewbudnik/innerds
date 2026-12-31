@@ -234,7 +234,7 @@ def spread(V, F, half):
 
 
 def wall(X, tree):
-    """Outside: gray violet to pearl, pinker toward the neck, with soft branching vessels under the skin; along its duct it turns into the green of the bile ducts."""
+    """Outside: gray blue to pearl, pinker toward the neck, with soft branching vessels under the skin; along its duct it turns into the green of the bile ducts."""
     P, R, U = tree
     q = X.reshape(-1, 3)
     half = rolled(q, 0)
@@ -242,7 +242,7 @@ def wall(X, tree):
     total = np.linalg.norm(np.diff(line[:, :3], axis=0), axis=1).sum()
     neck = total - np.linalg.norm(np.diff(curve(DUCT, .5)[:, :3], axis=0), axis=1).sum()
     wander = noise(q, 13, 51) * .5 + noise(q, 5, 52) * .3 + noise(q, 1.6, 53) * .2
-    c = mix(HEX('#b28698'), HEX('#a0899e'), ease(wander, -.8, .8)[:, None])
+    c = mix(HEX('#a48fa6'), HEX('#9093ac'), ease(wander, -.8, .8)[:, None])
     c = mix(c, HEX('#b98791'), (.75 * ease(s, neck - 26, neck - 4))[:, None])
     # the vessels, as points along them
     i = np.flatnonzero(U >= 0)
@@ -258,7 +258,7 @@ def wall(X, tree):
     c = mix(c, HEX('#a8566a'), (.38 * halo)[:, None])
     c = mix(c, HEX('#8f3a52'), ink[:, None])
     c = c * (1 + .05 * noise(q, .7, 54))[:, None]
-    c = mix(mix(HEX('#b28698'), HEX('#a0899e'), .5), c, np.tile(ease(LOW + (np.arange(X.shape[1]) + .5) / PX, -5.5, -1), len(X))[:, None])      # at its tip the picture runs together into a point: plain there
+    c = mix(mix(HEX('#a48fa6'), HEX('#9093ac'), .5), c, np.tile(ease(LOW + (np.arange(X.shape[1]) + .5) / PX, -5.5, -1), len(X))[:, None])      # at its tip the picture runs together into a point: plain there
     return mix(c, HEX(GREEN), ease(s, neck + 1, total - 6)[:, None]).reshape(X.shape)
 
 

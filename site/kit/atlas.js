@@ -5,17 +5,29 @@ export const NAME = 'Innerds'; // the one place where the name stands
 // For the owner to fill in, here and nowhere else; then: node tools/build_pages.mjs. As long as one is empty, the pages do without it.
 export const OWNER = 'Mathew Budnik'; // who runs the atlas: a name or a pen name
 export const REPORTS = 'https://github.com/mathewbudnik/innerds/issues'; // where to write about an error: a mail address or a web address
-export const SITE = 'https://innerds.pages.dev/'; // where the atlas lies on the web, with a slash at its end
+export const SITE = 'https://innerds.org/'; // where the atlas lies on the web, with a slash at its end
 export const HOME = new URL('../', import.meta.url).href; // the page that lists all models
 export const ABOUT = new URL('../about/', import.meta.url).href;
 export const LICENCES = new URL('../licences/', import.meta.url).href; // made by tools/build_release.mjs
 /** What a part's "status" is called on the page. */
 export const STATUS = { survives: 'Survives', reconstruction: 'Reconstruction', schematic: 'Schematic', approximate: 'Approximate', partial: 'Partly modeled', 'false-colour': 'False color' };
 
+/** The color of each body system (hue.css), and of the pages of its organs: eleven that nobody should mix up. The quiz and the sports have those of their fields on the home page. */
+const HUES = {
+  bone: 'skeletal knee', orange: 'muscular muscle', mint: 'nervous brain ear eye', sky: 'circulatory heart', royal: 'respiratory lungs', butter: 'digestive stomach liver body',
+  violet: 'urinary kidney', magenta: 'endocrine pancreas', leaf: 'lymphatic lymph-node', pink: 'reproductive female female-pelvis male', tan: 'skin', cobalt: 'quiz', peach: 'sports sport',
+};
+const hues = new Map(Object.entries(HUES).flatMap(([hue, ids]) => ids.split(' ').map((id) => [id, hue])));
+/** The first of these pages or systems that has a color says it. */
+export const hueOf = (...ids) => hues.get(ids.find((id) => hues.has(id))) ?? 'butter';
+/** The one there is most of; of equals the first: a group has the color of most of its parts. */
+export const most = (list) => list.reduce((best, x) => (list.filter((y) => y === x).length > list.filter((y) => y === best).length ? x : best));
 /** A name as it stands in the middle of a sentence; the Z of a Z line stays. */
 export const lower = (name) => name.replace(/^[A-Z][a-z]/, (x) => x.toLowerCase());
 /** A date as it is written on the page; the manifests hold it as 2026-12-23. */
 export const day = (date) => new Date(typeof date === 'string' ? `${date}T12:00` : date).toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' });
+/** The word that the search has led to a part by, when it is only a piece of it: { id, word }. The next sheet of a part takes it; an organ opened from the body shares it. */
+export const sought = { id: null, word: '' };
 /** The id of a part without its side: what a pair has in common. */
 export const stem = (id) => id.replace(/(^|-)(left|right)-/, '$1');
 

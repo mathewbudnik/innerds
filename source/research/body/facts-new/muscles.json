@@ -2541,6 +2541,14 @@
    "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
    "credit": "David R Berezovsky, Bruno Bordoni; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
    "accessed": "2026-12-29"
+  },
+  {
+   "id": "MU89",
+   "title": "StatPearls: Anatomy, Shoulder and Upper Limb, Rotator Cuff",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441844/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Antonio Madrazo-Ibarra, James La Rose, Matthew A. Varacallo; StatPearls Publishing LLC, 2026; read through Europe PMC",
+   "accessed": "2026-12-30"
   }
  ],
  "replaces": {
@@ -2574,6 +2582,10 @@
     "brachialis",
     "coracobrachialis"
    ],
+   "summary": "Three muscles on the front of the upper arm: biceps brachii, brachialis and coracobrachialis. The first two bend the elbow.",
+   "sources": [
+    "MU72"
+   ],
    "facts": [
     {
      "label": "Moves",
@@ -2591,12 +2603,12 @@
      "source": "MU72"
     },
     {
-     "label": "Exception",
+     "label": "At the shoulder",
      "value": "Coracobrachialis moves only the shoulder, not the elbow",
      "source": "MU3"
     },
     {
-     "label": "Second exception",
+     "label": "Second nerve",
      "value": "Brachialis often also gets a branch of the radial nerve",
      "source": "MU10"
     }
@@ -2606,6 +2618,10 @@
    "title": "Back of the upper arm",
    "ids": [
     "triceps-brachii"
+   ],
+   "summary": "The back of the upper arm holds one large muscle with three heads, the triceps brachii. It straightens the elbow.",
+   "sources": [
+    "MU72"
    ],
    "facts": [
     {
@@ -2624,8 +2640,8 @@
      "source": "MU72"
     },
     {
-     "label": "Exception",
-     "value": "The long head starts on the scapula, so it crosses the shoulder too",
+     "label": "Long head",
+     "value": "Starts on the scapula, so it crosses the shoulder too",
      "source": "MU3"
     }
    ]
@@ -2641,6 +2657,11 @@
     "flexor-digitorum-profundus",
     "flexor-pollicis-longus",
     "pronator-quadratus"
+   ],
+   "summary": "The muscles on the palm side of the forearm. Most of them bend the wrist or the fingers.",
+   "sources": [
+    "MU73",
+    "MU3"
    ],
    "facts": [
     {
@@ -2659,8 +2680,8 @@
      "source": "MU88"
     },
     {
-     "label": "Exception",
-     "value": "Ulnar nerve: flexor carpi ulnaris; little finger side of flexor digitorum profundus",
+     "label": "Ulnar nerve",
+     "value": "Flexor carpi ulnaris; little finger side of flexor digitorum profundus",
      "source": "MU73"
     }
    ]
@@ -2681,6 +2702,11 @@
     "extensor-pollicis-longus",
     "extensor-indicis"
    ],
+   "summary": "The muscles on the back of the forearm. Most of them straighten the wrist or the fingers.",
+   "sources": [
+    "MU73",
+    "MU3"
+   ],
    "facts": [
     {
      "label": "Moves",
@@ -2698,13 +2724,13 @@
      "source": "MU73"
     },
     {
-     "label": "Exception",
+     "label": "Other branches",
      "value": "Straight from the radial nerve: anconeus, brachioradialis, extensor carpi radialis longus",
      "source": "MU73"
     },
     {
-     "label": "Second exception",
-     "value": "Brachioradialis bends the elbow (flexion); anconeus straightens it (extension)",
+     "label": "At the elbow",
+     "value": "Brachioradialis bends it (flexion); anconeus straightens it (extension)",
      "source": "MU3"
     }
    ]
@@ -2715,6 +2741,11 @@
     "abductor-pollicis-brevis",
     "flexor-pollicis-brevis",
     "opponens-pollicis"
+   ],
+   "summary": "The three muscles in the ball of the thumb, on the palm side of the hand. They move the thumb.",
+   "sources": [
+    "MU75",
+    "MU74"
    ],
    "facts": [
     {
@@ -2733,7 +2764,7 @@
      "source": "MU75"
     },
     {
-     "label": "Exception",
+     "label": "Second nerve",
      "value": "Deep part of flexor pollicis brevis: often the ulnar nerve",
      "source": "MU74"
     },
@@ -2751,6 +2782,11 @@
     "hand-flexor-digiti-minimi-brevis",
     "hand-opponens-digiti-minimi"
    ],
+   "summary": "Three muscles that form the fleshy base of the little finger on the palm side. They move the little finger.",
+   "sources": [
+    "MU75",
+    "MU3"
+   ],
    "facts": [
     {
      "label": "Moves",
@@ -2759,18 +2795,13 @@
     },
     {
      "label": "Nerve",
-     "value": "Deep branch of the ulnar nerve (C8, T1)",
+     "value": "One nerve serves all three: the ulnar, through its deep branch (C8, T1)",
      "source": "MU3"
     },
     {
      "label": "Artery",
      "value": "Ulnar artery",
      "source": "MU75"
-    },
-    {
-     "label": "Exception",
-     "value": "None: one nerve serves all three",
-     "source": "MU3"
     }
    ]
   },
@@ -2782,6 +2813,11 @@
     "vastus-medialis",
     "vastus-intermedius",
     "sartorius"
+   ],
+   "summary": "The muscles on the front of the thigh: the four parts of the quadriceps femoris and the sartorius. They move the knee and the hip.",
+   "sources": [
+    "MU76",
+    "MU5"
    ],
    "facts": [
     {
@@ -2800,8 +2836,8 @@
      "source": "MU76"
     },
     {
-     "label": "Exception",
-     "value": "Sartorius bends the knee (flexion) instead of straightening it",
+     "label": "Sartorius",
+     "value": "Bends the knee (flexion) instead of straightening it",
      "source": "MU5"
     }
    ]
@@ -2817,10 +2853,15 @@
     "pectineus",
     "obturator-externus"
    ],
+   "summary": "The muscles on the inner side of the thigh, most of them called adductors. Most draw the thigh toward the other one; obturator externus turns it outward.",
+   "sources": [
+    "MU6",
+    "MU5"
+   ],
    "facts": [
     {
      "label": "Moves",
-     "value": "Draw the thigh inward (adduction)",
+     "value": "Most draw the thigh inward (adduction)",
      "source": "MU5"
     },
     {
@@ -2834,13 +2875,13 @@
      "source": "MU6"
     },
     {
-     "label": "Exception",
-     "value": "Hamstring part of adductor magnus: tibial part of the sciatic nerve (L4)",
+     "label": "Adductor magnus",
+     "value": "Has a second nerve: the sciatic, whose tibial part (L4) reaches the hamstring part",
      "source": "MU6"
     },
     {
-     "label": "Second exception",
-     "value": "Pectineus: mainly the femoral nerve, sometimes also the obturator nerve",
+     "label": "Pectineus",
+     "value": "The exception: femoral nerve. In some people the obturator nerve helps",
      "source": "MU76"
     }
    ]
@@ -2882,6 +2923,11 @@
     "semitendinosus",
     "semimembranosus"
    ],
+   "summary": "Three muscles on the back of the thigh: biceps femoris, semitendinosus and semimembranosus. They pull the thigh back and bend the knee.",
+   "sources": [
+    "MU77",
+    "MU5"
+   ],
    "facts": [
     {
      "label": "Moves",
@@ -2899,13 +2945,13 @@
      "source": "MU77"
     },
     {
-     "label": "Exception",
-     "value": "Short head of biceps femoris: starts on the femur, so it moves only the knee",
+     "label": "Short head",
+     "value": "That of biceps femoris starts on the femur, so it moves only the knee",
      "source": "MU77"
     },
     {
-     "label": "Second exception",
-     "value": "That short head has its own nerve, the common fibular nerve",
+     "label": "Short head, nerve",
+     "value": "Common fibular nerve, not the tibial part of the sciatic nerve",
      "source": "MU77"
     }
    ]
@@ -2917,6 +2963,10 @@
     "vastus-lateralis",
     "vastus-medialis",
     "vastus-intermedius"
+   ],
+   "summary": "The great muscle on the front of the thigh, in four parts: rectus femoris and the three vastus muscles. It straightens the knee, for example when you climb stairs or stand up from a chair.",
+   "sources": [
+    "MU78"
    ],
    "facts": [
     {
@@ -2935,8 +2985,8 @@
      "source": "MU78"
     },
     {
-     "label": "Exception",
-     "value": "Rectus femoris also bends the hip (flexion)",
+     "label": "Rectus femoris",
+     "value": "Also bends the hip (flexion)",
      "source": "MU78"
     }
    ]
@@ -2948,6 +2998,10 @@
     "extensor-hallucis-longus",
     "extensor-digitorum-longus",
     "fibularis-tertius"
+   ],
+   "summary": "Four muscles on the front of the lower leg. They lift the foot and straighten the toes.",
+   "sources": [
+    "MU29"
    ],
    "facts": [
     {
@@ -2966,8 +3020,8 @@
      "source": "MU29"
     },
     {
-     "label": "Exception",
-     "value": "Tibialis anterior turns the sole in (inversion); fibularis tertius turns it out (eversion)",
+     "label": "Turning the sole",
+     "value": "Tibialis anterior turns it in (inversion); fibularis tertius turns it out (eversion)",
      "source": "MU29"
     }
    ]
@@ -2978,6 +3032,10 @@
     "fibularis-longus",
     "fibularis-brevis"
    ],
+   "summary": "Two muscles on the outer side of the lower leg, fibularis longus and fibularis brevis. They turn the sole outward.",
+   "sources": [
+    "MU79"
+   ],
    "facts": [
     {
      "label": "Moves",
@@ -2986,18 +3044,13 @@
     },
     {
      "label": "Nerve",
-     "value": "Superficial fibular nerve (L5, S1)",
+     "value": "Superficial fibular nerve (L5, S1), for both",
      "source": "MU1"
     },
     {
      "label": "Artery",
      "value": "Branches of the anterior tibial and fibular arteries",
      "source": "MU79"
-    },
-    {
-     "label": "Exception",
-     "value": "None: both share the same nerve and the same movement",
-     "source": "MU1"
     }
    ]
   },
@@ -3011,6 +3064,10 @@
     "tibialis-posterior",
     "flexor-digitorum-longus",
     "flexor-hallucis-longus"
+   ],
+   "summary": "The calf, in two layers. Gastrocnemius, soleus and plantaris are the outer layer. Popliteus, tibialis posterior and the two long toe flexors lie deep to them.",
+   "sources": [
+    "MU80"
    ],
    "facts": [
     {
@@ -3029,12 +3086,12 @@
      "source": "MU80"
     },
     {
-     "label": "Exception",
-     "value": "Popliteus works only at the knee: it turns the tibia to unlock it (medial rotation)",
+     "label": "Popliteus",
+     "value": "Works only at the knee: it turns the tibia to unlock it (medial rotation)",
      "source": "MU80"
     },
     {
-     "label": "Second exception",
+     "label": "Knee and toes",
      "value": "Gastrocnemius helps bend the knee; the two long toe flexors bend the toes (flexion)",
      "source": "MU80"
     }
@@ -3048,9 +3105,13 @@
     "teres-minor",
     "subscapularis"
    ],
+   "summary": "Four muscles around the shoulder joint, from the scapula to the humerus. They press the ball of the joint into its small socket, so that it stays centered while the arm moves.",
+   "sources": [
+    "MU89"
+   ],
    "facts": [
     {
-     "label": "Moves",
+     "label": "Does",
      "value": "Together they hold up and steady the shoulder joint",
      "source": "MU81"
     },
@@ -3065,13 +3126,13 @@
      "source": "MU82"
     },
     {
-     "label": "Exception",
+     "label": "Other nerves",
      "value": "Teres minor: axillary nerve (C5, C6). Subscapularis: subscapular nerves (C5 to C7)",
      "source": "MU3"
     },
     {
-     "label": "Second exception",
-     "value": "Subscapularis turns the arm in (medial rotation); infraspinatus, teres minor out (lateral)",
+     "label": "Turning the arm",
+     "value": "Subscapularis turns it in (medial rotation); infraspinatus, teres minor out (lateral)",
      "source": "MU3"
     }
    ]
@@ -3083,6 +3144,10 @@
     "temporalis",
     "medial-pterygoid",
     "lateral-pterygoid"
+   ],
+   "summary": "Four muscles on each side of the head that move the mandible, the lower jaw, when you bite and chew.",
+   "sources": [
+    "MU40"
    ],
    "facts": [
     {
@@ -3101,8 +3166,8 @@
      "source": "MU40"
     },
     {
-     "label": "Exception",
-     "value": "Lateral pterygoid pulls the mandible down (depression) and forward (protrusion), not up",
+     "label": "Lateral pterygoid",
+     "value": "Pulls the mandible down (depression) and forward (protrusion), not up",
      "source": "MU40"
     }
    ]

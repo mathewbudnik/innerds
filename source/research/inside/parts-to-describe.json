@@ -2389,6 +2389,13 @@
     "right medial basal bronchopulmonary segment"
    ]
   },
+  "left-medial-basal-segment": {
+   "name": "Left medial basal segment",
+   "system": "Lower lobes",
+   "made_of": [
+    "left medial basal bronchopulmonary segment"
+   ]
+  },
   "posterior-basal-segment": {
    "name": "Posterior basal segment",
    "system": "Lower lobes",
@@ -2470,6 +2477,15 @@
     "cartilage of the main bronchus L",
     "right main bronchus",
     "cartilage of the main bronchus R"
+   ]
+  },
+  "left-main-bronchus": {
+   "name": "Left main bronchus",
+   "system": "Airways",
+   "made_of": [
+    "bronchus",
+    "left main bronchus",
+    "cartilage of the main bronchus L"
    ]
   },
   "trachea": {

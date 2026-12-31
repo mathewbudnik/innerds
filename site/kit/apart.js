@@ -136,7 +136,7 @@ export function mountApart(atlas) {
     waiting = false;
     if (pressed) return pull(true);
     if (!query.has('apart')) return;
-    if (home) Promise.resolve(atlas.opening).then(() => out(Number(query.get('apart')) || 1));
+    if (home) atlas.opening = Promise.resolve(atlas.opening).then(() => out(Number(query.get('apart')) || 1));
     else if (stages.length) atlas.setExplode(query.get('apart'));
   });
   if (!home) return;

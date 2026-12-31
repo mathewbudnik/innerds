@@ -42,7 +42,7 @@ TISSUE = {  # sRGB colour, roughness, opacity, image
     'putamen': ['#b47669', .42], 'pallidum': ['#cfa88f', .42], 'caudate': ['#c0917f', .42], 'thalamus': ['#b98b8a', .42], 'claustrum': ['#c99a8e', .42], 'small nuclei': ['#c48f86', .42], 'pineal': ['#b07a72', .42], 'pituitary': ['#b98076', .42],
     'hippocampus': ['#d3a898', .4], 'smell': ['#d8b3a6', .4], 'fluid': ['#8fbbe0', .06, .3],
     'leaves': ['#ffffff', .4, 1, f'{HERE}/tmp/cortex-cerebellum.png'], 'tegmentum': ['#d9bcae', .42], 'pons': ['#dfc4b8', .42], 'medulla': ['#dfc6bb', .42], 'peduncle': ['#e4cfc0', .42], 'colliculi': ['#d6b3a6', .42], 'nigra': ['#4b352f', .45], 'red nucleus': ['#cc8272', .42], 'olive': ['#d8b9a8', .42], 'nerve': ['#dfd0c3', .4],
-    'artery': ['#a8323c', .36], 'vein': ['#4f3a5e', .36], 'membrane': ['#ffffff', .3, .995, f'{HERE}/tmp/membrane.png'],   # a hair under 1: so it throws no shade on the folds, and a tap goes through it to them
+    'artery': ['#a8323c', .36], 'vein': ['#2d4d7d', .36], 'membrane': ['#ffffff', .3, .995, f'{HERE}/tmp/membrane.png'],   # a hair under 1: so it throws no shade on the folds, and a tap goes through it to them
 }
 LOOK = {'putamen': 'putamen', 'globus-pallidus': 'pallidum', 'caudate-nucleus': 'caudate', 'thalamus': 'thalamus', 'claustrum': 'claustrum', 'pineal-gland': 'pineal', 'pituitary-gland': 'pituitary', 'hippocampus': 'hippocampus', 'olfactory-bulb': 'smell', 'white-matter': 'white core',
         'cerebellar-peduncles': 'cables', 'corpus-callosum': 'cables', 'fornix': 'cables', 'anterior-commissure': 'cables', 'optic-radiation': 'cables', 'optic-chiasm': 'cables',

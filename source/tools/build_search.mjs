@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { hueOf } from '../web/kit/atlas.js';
 import { entriesOf, find } from '../web/kit/search.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -44,7 +45,8 @@ for (const page of PAGES) {
     return {
       name: whole,
       ...(pair ? { left, right } : { id: list.find((q) => q.id === sideless(q.id) && low(q.name).replaceAll(' ', '-') === q.id)?.id ?? p.id }),
-      where: p.point ? `${{ joint: 'Joint at', space: 'Space at' }[p.kind] ?? 'Landmark on'} the ${hostOf(p)}` : (p.systems ?? []).filter((id) => id !== manifest.home).map((id) => systemOf.get(id)).join(', '),
+      where: p.point ? `${{ joint: 'Joint at', space: 'Space at' }[p.kind] ?? 'Landmark on'} the ${hostOf(p)}` : (p.systems ?? []).filter((id) => id !== manifest.home).toSorted((a, b) => (p.open?.split('/').at(-2) === p.id) && (hueOf(b) === hueOf(p.id)) - (hueOf(a) === hueOf(p.id))).map((id) => systemOf.get(id)).join(', '),
+      ...(page === 'body' && { hue: [p.open?.split('/').at(-2) === p.id && p.id, ...[p.systems ?? p.system ?? []].flat().filter((id) => id !== manifest.home)].filter(Boolean) }), // as hueFor() in explorer.js
       ...(others.length && { same: others }),
       ...(inside.length && { in: inside }),
     };

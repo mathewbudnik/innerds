@@ -12,6 +12,10 @@
     "nerves-of-the-bowel",
     "nerves-of-the-pelvis"
    ],
+   "summary": "The nerves that run the organs without conscious control: heart, airways, intestine, glands and more. They come in two sets, sympathetic and parasympathetic, which mostly pull in opposite directions.",
+   "sources": [
+    "CM1"
+   ],
    "facts": [
     {
      "label": "Sympathetic",
@@ -75,6 +79,10 @@
     "vagus-nerve",
     "accessory-nerve",
     "hypoglossal-nerve"
+   ],
+   "summary": "Twelve pairs of nerves that join the brain itself and leave through openings in the skull. They mainly serve the head and neck. Each row says what the nerve does, then names its opening.",
+   "sources": [
+    "CM3"
    ],
    "facts": [
     {
@@ -153,6 +161,10 @@
     "lumbar-spinal-nerves",
     "sacral-spinal-nerves"
    ],
+   "summary": "The nerves that leave the spinal cord in pairs. Each carries feeling from the body in and orders to the muscles out.",
+   "sources": [
+    "CM4"
+   ],
    "facts": [
     {
      "label": "Pairs",
@@ -228,6 +240,10 @@
     "maxilla",
     "palatine-bone"
    ],
+   "summary": "The space behind the nostrils, split in two by the septum. It warms, moistens and cleans the air on its way to the lungs, and the roof of it is where we smell.",
+   "sources": [
+    "CM10"
+   ],
    "facts": [
     {
      "label": "Does",
@@ -285,6 +301,10 @@
     "submandibular-gland",
     "parotid-gland"
    ],
+   "summary": "The first part of the digestive system: the space from the lips to the pharynx, with the teeth and the tongue.",
+   "sources": [
+    "CM11"
+   ],
    "facts": [
     {
      "label": "Vestibule",
@@ -337,6 +357,10 @@
     "sphenoid-bone",
     "maxilla"
    ],
+   "summary": "Air spaces inside the bones around the nose, in four pairs. They drain into the nasal cavity. Shown here are the bones that hold them.",
+   "sources": [
+    "CM12"
+   ],
    "facts": [
     {
      "label": "Number",
@@ -380,6 +404,10 @@
     "humerus",
     "radius",
     "ulna"
+   ],
+   "summary": "A long bone, such as the femur, has a shaft and two ends, with a zone between them where it grows in childhood. Six of them stand here as examples.",
+   "sources": [
+    "CM13"
    ],
    "facts": [
     {
@@ -438,6 +466,10 @@
     "kidney",
     "bladder"
    ],
+   "summary": "The belly is divided by lines one has to imagine, so that people can say exactly where something lies or hurts. Some use four quarters, others nine regions.",
+   "sources": [
+    "CM14"
+   ],
    "facts": [
     {
      "label": "Four quadrants",
@@ -488,7 +520,7 @@
   },
   "fetal-circulation": {
    "title": "Circulation before birth",
-   "kind": "Three detours that close after birth",
+   "kind": "Three detours that normally close after birth",
    "ids": [
     "heart",
     "aorta",
@@ -496,6 +528,12 @@
     "inferior-vena-cava",
     "liver",
     "pelvic-arteries"
+   ],
+   "summary": "Before birth oxygen comes from the placenta, not from the lungs. Three detours lead part of the blood past the liver and most of it past the lungs. They normally close after birth.",
+   "sources": [
+    "CM19",
+    "CM20",
+    "CM32"
    ],
    "facts": [
     {
@@ -510,8 +548,8 @@
     },
     {
      "label": "Ductus venosus",
-     "value": "Leads blood past the liver into the inferior vena cava",
-     "source": "CM19"
+     "value": "Leads part of the blood past the liver into the inferior vena cava",
+     "source": "CM32"
     },
     {
      "label": "Foramen ovale",
@@ -800,6 +838,14 @@
    "licence": "CC BY 4.0",
    "credit": "Theodorakis C, Bohm S, Epro G, Mersmann F, Werth J, Karamanidis K, Arampatzis A; European Journal of Applied Physiology, 2025",
    "accessed": "2026-12-29"
+  },
+  {
+   "id": "CM32",
+   "title": "Blood flow and the degree of shunting through the ductus venosus in the human fetus (American Journal of Obstetrics and Gynecology, 2000, abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/10649170/",
+   "licence": "Copyright © 2000, Mosby, Inc.; used for facts only, no text copied",
+   "credit": "Kiserud T, Rasmussen S, Skulstad S; abstract read through Europe PMC",
+   "accessed": "2026-12-30"
   }
  ]
 }

@@ -1,6 +1,6 @@
 // Search: every part, word group and model of the whole atlas, whatever is on show. The list comes from web/search.json, which
 // tools/build_search.mjs writes and then tries with every word of tools/check_words.py, through the same find() as here.
-import { el, icon, lower, read, stem } from './atlas.js';
+import { el, hueOf, icon, lower, most, read, sought, stem } from './atlas.js';
 
 // ---------------------------------------------------------------- finding, without a page: the build uses it too
 const SMALL = ['of', 'the', 'a', 'and']; // words that do not count
@@ -10,6 +10,17 @@ const COUNTED = ['rib', 'toe', 'metatarsal', 'metacarpal', 'vertebra', 'vertebra
 const ROMAN = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii'];
 const SURE = 4; // letters typed before something not drawn is spoken of
 const NEAR = 8; // most rows for a word that is spelled another way
+/** Of the words that lead to a part of the body ("in"), those that are no piece of it: everyday or other names for all of it, and the place it is at. */
+const NO_PIECE = new RegExp([
+  /^(muscles?|(deep )?veins?|nerves?|arteries|ligaments?|discs?|cartilages|membrane|bursa|lymph nodes|joint capsule|small (deep )?(muscles|branches)|venous sinuses|chambers|menisci|crown|bridge|tip|cruciate ligament) (of|for|in|above|below|between|along)\b/,
+  /^(outer|inner|external|underarm|leg|arm|chest|pelvic|wrist|ankle) (ears?|meniscus|lymph .+|bands?.*)$/,
+  /\b(calf|cheek|chin|heart|breathing|forehead|eyelid|winking|lip|jaw|chewing|shoulder|shin|smiling|temple|rib) muscles?$/,
+  /\b(nose|coccygeal|tail|elbow|forehead) bone$/,
+  /^(big toe|heel|shin|temple|chin|forehead|abs|anus|lips|nostrils|palate|roof of the mouth|perineum|earlobe|integument|back passage|blind gut|funny bone|tailbone|floating rib|adam's apple|lower neck arteries|muscle bands of the colon)$/,
+  /^(crossed ligaments|semilunar cartilages|syndesmosis|high ankle sprain|(anterior|posterior) inferior tibiofibular ligament|dorsal sacroiliac ligament|round ligament of the femur|ligamentum flavum|lateral collateral ligament of the elbow|triangular fibrocartilage complex|distal radioulnar joint|hip capsule|subdeltoid bursa|housemaid's knee)$/,
+  /^(first|second) (cervical vertebra|cranial nerve)$|^(cranial nerve|cn) ii?$|^(all|pll|ucl|lucl|tfcc)$|^(brain stem|smell nerve|nerve of sight|olfactory nerve|caval vein|celiac artery|celiac gangli.+|kidney (artery|vein)|gonadal .+|internal spermatic artery|testicles?|testis|sperm ducts|vas deferens|ductus deferens|levator ani and coccygeus|longus colli and longus capitis|tear gland and ducts)$/,
+  /^(gallstones|hormones|adrenaline|stomach acid|(digestive )?enzymes|absorption|pee|urine|back pain|(slipped|herniated) disc)$/,
+].map((r) => r.source).join('|'), 'i');
 
 const singular = (w) => (w.endsWith('ies') ? `${w.slice(0, -3)}y` : /[^sui]s$/.test(w) ? w.slice(0, -1) : w); // nerves, arteries; not meniscus, pelvis
 export function pieces(text) {
@@ -91,7 +102,8 @@ export function find(entries, text, here = 'body') {
       if (best.entry) hits.push(best);
     }
     const near = ({ entry }) => (entry.page === here ? 0 : entry.page === 'body' ? 1 : 2) + ({ group: -0.5, model: 0.5, sport: 0.7 }[entry.kind] ?? 0);
-    return hits.sort((a, b) => a.score - b.score || near(a) - near(b) || a.entry.order.localeCompare(b.entry.order));
+    const titled = ({ entry }) => (unsided.some((t) => entry.says[0].words.some((w) => same(t, w))) ? 0 : 1); // "groin pain": the groin strain before what else hurts there
+    return hits.sort((a, b) => a.score - b.score || near(a) - near(b) || titled(a) - titled(b) || a.entry.order.localeCompare(b.entry.order));
   };
   const all = (words, sided) =>
     rank(entries, (entry, says) => {
@@ -102,6 +114,9 @@ export function find(entries, text, here = 'body') {
       return short.length && short.length < now.length ? Math.min(score, fit(short, says, entry.says[0].words) + 0.3) : score;
     });
   const hits = all(typed, unsided);
+  // "hormones": the system that is plainly called so, the hormone glands, before the single glands that the word leads to.
+  const plain = hits[0]?.says.how === 'in' && hits[0].score < 1 ? hits.findIndex(({ entry, says }) => entry.kind === 'system' && typed.every((t) => says.words.some((w) => same(t, w)))) : -1;
+  if (plain > 0) hits.unshift(...hits.splice(plain, 1));
   if (hits.length || !typed.length) return { hits, close: false };
 
   const allowed = (t) => (t.length < 4 ? 0 : t.length < 7 ? 1 : 2);
@@ -152,6 +167,7 @@ export function mountSearch(atlas) {
   slots.search.append(icon('search'), input);
   root.append(hits);
   let data = null;
+  let known = new Set(); // the names of the parts of the body, and their other names
 
   // ---- choosing
   /** The parts an id without its side stands for. */
@@ -174,15 +190,23 @@ export function mountSearch(atlas) {
     }
     return !atlas.solid(left) && atlas.solid(right) ? 'right' : 'left';
   };
-  const choose = (entry, side) => {
+  /** Does this word stand for a piece of a part of the body that has no shape and no point of its own? Of a point the words are only what lies near it. */
+  const isPiece = ({ page, kind, where, name }, says) => {
+    if (page !== 'body' || kind !== 'part' || says?.how !== 'in' || / (at|on) the /.test(where) || known.has(says.text.toLowerCase()) || NO_PIECE.test(says.text)) return false;
+    const bag = (text) => pieces(text).map(singular).filter((w) => w !== 'bone').sort().join(' ');
+    return bag(says.text) !== bag(name); // "gemellus superior", "testicular vein"
+  };
+  const choose = (entry, side, says) => {
     const part = entry.id ?? entry[side ?? sideFor(entry)];
+    const piece = isPiece(entry, says);
+    Object.assign(sought, { id: piece ? part : null, word: says?.text });
     steps.search.close();
-    if (entry.kind === 'model') atlas.open(entry.page);
+    if (entry.kind === 'model') entry.page === here ? atlas.about() : atlas.open(entry.page);
     else if (entry.kind === 'term') return entry.page === here ? atlas.terms(entry.word) : atlas.open(entry.page, { sheet: 'terms' });
     else if (entry.kind === 'sport') atlas.sports(entry.id, { row: entry.row });
     else if (entry.kind === 'system') atlas.named() !== entry.id && atlas.system(entry.id);
     else if (entry.kind === 'group') entry.page === here ? atlas.showGroup(entry.id) : atlas.open(entry.page, { group: entry.id });
-    else if (entry.page === here) atlas.select(part);
+    else if (entry.page === here) piece && state.selected === part ? atlas.openSheet('part', atlas.partSheet(parts.get(part))) : atlas.select(part);
     else atlas.open(entry.page, { part });
     atlas.soon(entry.name);
   };
@@ -223,6 +247,14 @@ export function mountSearch(atlas) {
     }
     return { azimuth: depth < 0 ? 180 : 0, elevation: manifest.camera?.elevation ?? 0 };
   };
+  /** Is the way from the left ones to the right ones longer than one side of them is large, as from hand to hand? Then both in one picture are specks at its edges. */
+  const farApart = (members) => {
+    const [left, right] = ['left', 'right'].map((side) => members.filter((p) => atlas.sideName(p) === side).flatMap((p) => p.meshes).map((mesh) => {
+      if (!mesh.geometry.boundingBox) mesh.geometry.computeBoundingBox();
+      return mesh.geometry.boundingBox.clone().applyMatrix4(mesh.matrixWorld);
+    }).reduce((all, box) => all?.union(box) ?? box, null));
+    return Boolean(left && right) && left.min.x - right.max.x > left.min.distanceTo(left.max);
+  };
   /** `from`: the side to see it from, if it is not the group's own. "left-knee-joint" is that group on one side only. Asked for from the sheet of the joint or space it belongs to, sheet and view stay. */
   atlas.showGroup = async (groupId, from = null) => {
     const { groups } = await load();
@@ -233,7 +265,7 @@ export function mountSearch(atlas) {
     if (!found) return atlas.astray('group', groupId);
     if (atlas.lost) {
       const its = atlas.membersOf(found.ids, side);
-      if (!atlas.showCard(found.id, its)) atlas.openSheet('group', { title: found.title, body: el('div', { class: 'ex-tile' }, atlas.listed(its).map((p) => atlas.pickRow(p.name, '', () => atlas.select(p.id)))) });
+      atlas.showCard(found, its);
       return atlas.say(found.title);
     }
     if ('figures' in root.dataset) steps.apart.close(); // the body stands there as one figure for each system
@@ -245,11 +277,13 @@ export function mountSearch(atlas) {
     if (small) atlas.setExplode(atlas.stages().find((s) => s.level === small.birth).to);
     atlas.isolate(ids, { title: lower(found.title), group: groupId });
     follow();
-    if (!chosen) atlas.showCard(groupId, members); // before the camera: the card takes room
+    if (!chosen) atlas.showCard(found, members); // before the camera: the card takes room
     // Of a joint what holds it is framed, not its bones from end to end.
     const joint = [...parts.values()].some((p) => p.kind === 'joint' && p.shows === found.id);
     const held = joint ? members.filter((p) => !p.facts?.some((f) => f.label === 'Meets')).map((p) => p.id) : [];
-    if (!chosen) atlas.look(held.length ? held : ids, from ?? (small ? null : sideOfGroup(members)));
+    const seen = held.length ? held : ids;
+    const near = !side && farApart(members) ? seen.filter((id) => atlas.sideName(parts.get(id)) === 'left') : [];
+    if (!chosen) atlas.look(near.length ? near : seen, from ?? (small ? null : found.view ?? sideOfGroup(members)));
     atlas.say(`Only ${lower(found.title)}`);
   };
   atlas.address.group = () => state.only?.group ?? null;
@@ -268,6 +302,7 @@ export function mountSearch(atlas) {
   };
   atlas.on('change', follow);
   atlas.on('ready', () => {
+    if (atlas.query.get('sheet') === 'parts' && matchMedia('(hover: hover)').matches) input.focus({ preventScroll: true }); // come here to look something up: type at once; on a phone the keys would cover the list
     if (atlas.query.get('group')) atlas.opening = atlas.showGroup(atlas.query.get('group')).then(() => atlas.query.has('apart') && atlas.closeSheet()); // the pulling apart waits for it, and needs the room of the card
     else load().catch(() => {}); // the picture is there: now the list is no longer in its way
   });
@@ -275,18 +310,20 @@ export function mountSearch(atlas) {
   // ---- the list
   let cells = []; // of each row, what can be chosen in it
   let active = null; // [row, cell] the arrow keys have come to
+  let first = null; // the first of what was found: Enter takes it, unless the arrow keys have gone on. Null when nothing fits
   const point = (at) => {
     if (active) cells[active[0]]?.[active[1]]?.setAttribute('aria-selected', 'false');
     active = at;
+    first?.toggleAttribute('data-next', !at);
     const cell = at && cells[at[0]][at[1]];
     if (!cell) return input.removeAttribute('aria-activedescendant');
     cell.setAttribute('aria-selected', 'true');
     input.setAttribute('aria-activedescendant', cell.id);
     cell.scrollIntoView({ block: 'nearest' });
   };
-  const cell = (entry, side, attrs, ...kids) => {
+  const cell = (entry, side, { says, ...attrs }, ...kids) => {
     const lit = () => entry.kind === 'part' && entry.page === here && atlas.hover(entry.id ?? entry[side ?? sideFor(entry)]);
-    return el('button', { type: 'button', role: 'gridcell', tabindex: '-1', 'aria-selected': 'false', onclick: () => choose(entry, side), onpointerenter: (e) => e.pointerType !== 'touch' && lit(), onpointerleave: () => atlas.hover(null), ...attrs }, kids);
+    return el('button', { type: 'button', role: 'gridcell', tabindex: '-1', 'aria-selected': 'false', onclick: () => choose(entry, side, says), onpointerenter: (e) => e.pointerType !== 'touch' && lit(), onpointerleave: () => atlas.hover(null), ...attrs }, kids);
   };
   const row = (...items) => {
     items.forEach((c, k) => (c.id = `${id}-${cells.length}-${k}`));
@@ -297,20 +334,25 @@ export function mountSearch(atlas) {
   const opens = ({ page }) => page !== here && `in the model of the ${lower(nameOf.get(page) ?? 'body')}`;
   const about = (entry, says) => {
     const word = !says || says.how === 'name' ? null : entry.kind === 'group' || says.how === 'in' ? `“${says.text}”` : says.text; // in quotes: a word that leads here, but no other name for it
-    const where = entry.kind === 'model' ? 'Look inside' : entry.kind === 'term' ? entry.text : entry.kind === 'system' ? 'Only this system' : entry.kind === 'group' ? `${entry.ids.length} ${entry.ids.length > 1 ? 'parts' : 'part'}` : opens(entry) ? null : entry.where;
+    const where = entry.kind === 'model' ? (entry.page === here ? 'About this model' : 'A model to look inside') : entry.kind === 'term' ? entry.text : entry.kind === 'system' ? 'Only this system' : entry.kind === 'group' ? `${entry.ids.length} ${entry.ids.length > 1 ? 'parts' : 'part'}` : opens(entry) ? null : entry.where;
     const line = [entry.kind === 'model' ? null : word, where, entry.kind === 'model' ? null : opens(entry)].filter(Boolean).join(', ');
     return line[0].toUpperCase() + line.slice(1);
   };
+  /** The color of a hit, that of the panel it opens; a group goes with most of its parts, as its panel does. */
+  const hue = (entry) => {
+    const own = entry.ids?.map((id) => data.parts.body.find((p) => stem(p.id ?? p.left) === id)).filter(Boolean) ?? [entry];
+    return most((own.length ? own : [entry]).map((p) => hueOf(entry.kind, entry.kind === 'system' ? entry.id : null, ...(p.hue ?? []), entry.page)));
+  };
   const hitRow = (entry, says) =>
     row(
-      cell(entry, null, { class: 'ex-hit-name' }, el('b', {}, entry.name), el('span', {}, about(entry, says))),
-      ...(entry.left ? ['left', 'right'].map((side) => cell(entry, side, { class: 'ex-hit-side', 'aria-label': `${side === 'left' ? 'Left' : 'Right'} side, ${lower(entry.name)}` }, side[0].toUpperCase())) : []),
+      cell(entry, null, { class: 'ex-hit-name', says, 'data-hue': hue(entry) }, el('b', {}, entry.name), el('span', {}, about(entry, says)), entry.kind === 'model' ? icon('into') : null),
+      ...(entry.left ? ['left', 'right'].map((side) => cell(entry, side, { says, class: 'ex-hit-side', 'data-hue': hue(entry), 'aria-label': `${side === 'left' ? 'Left' : 'Right'} side, ${lower(entry.name)}` }, side[0].toUpperCase())) : []),
     );
   const block = (title, rows, attrs = {}) => el('div', { role: 'rowgroup', 'aria-label': title, ...attrs }, title ? el('p', { class: 'ex-tile-title', 'aria-hidden': 'true' }, title) : null, rows);
   /** Nothing typed: the models to look inside, then the parts of this one. */
   const everything = () => {
     const models = data.entries.filter((e) => e.kind === 'model' && e.page !== here);
-    const inTwos = models.filter((_, i) => i % 2 === 0).map((m, i) => row(...models.slice(2 * i, 2 * i + 2).map((x) => cell(x, null, { class: 'ex-hit-model' }, x.name))));
+    const inTwos = models.filter((_, i) => i % 2 === 0).map((m, i) => row(...models.slice(2 * i, 2 * i + 2).map((x) => cell(x, null, { class: 'ex-hit-model', 'data-hue': hue(x) }, x.name))));
     return [block('Look inside', inTwos, { class: 'ex-hit-models' }), block('All parts, A to Z', data.entries.filter((e) => e.kind === 'part' && e.page === here).map((e) => hitRow(e)))];
   };
   let failed = false; // the list could not be loaded
@@ -321,6 +363,7 @@ export function mountSearch(atlas) {
   };
   const fill = () => {
     cells = [];
+    first = null;
     point(null);
     atlas.hover(null);
     const text = input.value.trim();
@@ -335,6 +378,8 @@ export function mountSearch(atlas) {
       if (missing) note.append(missing, ...(close && found.length ? [' Close to it:'] : []));
       else if (close) note.append('Nothing called ', el('em', {}, text), found.length ? '. Close to it:' : '. Try a shorter word, or choose from the list.');
       grid.replaceChildren(...(found.length ? [block(null, found.map((h) => hitRow(h.entry, h.says)))] : everything()));
+      first = found.length ? cells[0][0] : null;
+      first?.toggleAttribute('data-next', true);
       tell([note.textContent, close ? null : `${found.length} found`].filter(Boolean).join(' '));
     }
     note.hidden = !note.hasChildNodes();
@@ -346,9 +391,10 @@ export function mountSearch(atlas) {
         const sports = (!atlas.lost && (await atlas.sports?.names().catch(() => null))) || []; // on the body: the sports, and the injuries in them
         if (data) return;
         for (const m of list.models) nameOf.set(m.page, m.name);
-        const own = home && !atlas.lost ? systems.filter((s) => s.id !== home).map((s) => ({ id: s.id, page: here, kind: 'system', name: s.title ?? s.name, order: s.name, says: [{ text: s.title ?? s.name, how: 'name', words: pieces(s.title ?? s.name), joined: pieces(s.title ?? s.name).join('') }] })) : [];
-        const said = sports.map((s) => ({ ...s, page: here, kind: 'sport', order: s.name, says: [s.name, s.same].filter(Boolean).map((text, i) => ({ text, how: i ? 'same' : 'name', words: pieces(text), joined: pieces(text).join('') })) }));
+        const own = home && !atlas.lost ? systems.filter((s) => s.id !== home).map((s) => ({ id: s.id, page: here, kind: 'system', name: s.title ?? s.name, order: s.name, says: [s.title ?? s.name, s.plain].filter(Boolean).map((text, i) => ({ text, how: i ? 'same' : 'name', words: pieces(text), joined: pieces(text).join('') })) })) : [];
+        const said = sports.map((s) => ({ ...s, page: here, kind: 'sport', order: s.name, says: [s.name, s.same].flat().filter(Boolean).map((text, i) => ({ text, how: i ? 'same' : 'name', words: pieces(text), joined: pieces(text).join('') })) }));
         data = { ...list, entries: [...list.entries, ...own, ...said] };
+        known = new Set(list.parts.body.flatMap((p) => [p.name, ...(p.same ?? [])]).map((t) => t.toLowerCase()));
         if (steps.search.open()) fill();
       },
       () => {
@@ -366,6 +412,7 @@ export function mountSearch(atlas) {
     hits.hidden = true;
     input.value = '';
     input.setAttribute('aria-expanded', 'false');
+    first = null;
     point(null);
     cells = [];
     grid.replaceChildren();
@@ -412,7 +459,7 @@ export function mountSearch(atlas) {
       point([active[0], Math.min(Math.max(active[1] + (e.key === 'ArrowRight' ? 1 : -1), 0), cells[active[0]].length - 1)]);
     } else if (e.key === 'Enter' && open) {
       e.preventDefault();
-      const pick = active ? cells[active[0]][active[1]] : pieces(input.value).length ? cells[0]?.[0] : null;
+      const pick = active ? cells[active[0]][active[1]] : first;
       if (!pick) return;
       // Whoever chooses by key goes on by key: in the sheet if one opens, and from there back to the top; else at the model.
       slots.more.focus({ preventScroll: true });

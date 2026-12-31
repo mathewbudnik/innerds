@@ -33,7 +33,7 @@ TISSUE = {  # sRGB color, roughness, opacity, picture. Colors as on the spread p
     'clitoris': ['#cda99d', .46], 'clitoris tip': ['#c4827c', .52], 'bulbs': ['#94595f', .34], 'gland tissue': ['#bd8566', .42],
     'wet skin': ['#ffffff', .26, .4, PICTURE('skin')], 'under skin': ['#e2bdb4', .40, .4], 'clear skin': ['#e6c0b6', .32, .4], 'web': ['#ffffff', .50, .4, PICTURE('web')], 'skin edge': ['#f7e9dd', .30], 'sheet edge': ['#d9a9a0', .40, .5], 'ovarian ligament': ['#cd868c', .28], 'round ligament': ['#c98a86', .30], 'sinew': ['#c18b80', .48],
     'uterine artery': ['#b8362f', .34], 'uterine vein': ['#3c66a6', .36],
-    'bladder wall': ['#ffffff', .30, 1, PICTURE('bladder')], 'bladder lining': ['#f3cac0', .30], 'urethra': ['#c78f80', .36], 'ureter': ['#dcc592', .36], 'bowel wall': ['#cfa493', .36], 'bowel lining': ['#c9736a', .26], 'floor': ['#a2625c', .50],
+    'bladder wall': ['#ffffff', .30, 1, PICTURE('bladder')], 'bladder lining': ['#f3cac0', .30], 'urethra': ['#c78f80', .36], 'ureter': ['#c9a795', .36], 'bowel wall': ['#cfa493', .36], 'bowel lining': ['#c9736a', .26], 'floor': ['#a2625c', .50],
     'glass bone': ['#e6dcc4', .42, .4], 'glass disc': ['#b4c6cb', .34, .4],
 }
 STAY, SIDES, NEAR, LEFT = 'Uterus and vagina', 'Right side', 'Surroundings', 'Left half'

@@ -14,7 +14,7 @@ The most useful thing you can send is a mistake you found. [Open an issue](https
 
 ## Rules for shapes
 
-- Say where a shape comes from and under which licence. Only CC BY, CC0 or public domain. Nothing with "share alike", "noncommercial" or "no derivatives".
+- Say where a shape comes from and under which license. Only CC BY, CC0 or public domain. Nothing with "share alike", "noncommercial" or "no derivatives".
 - Mark what is not from a scan: `reconstruction`, `approximate` or `schematic`. Say in the part's note what you decided yourself.
 - Compare sizes with published ones and write down where they miss.
 
@@ -24,17 +24,35 @@ The most useful thing you can send is a mistake you found. [Open an issue](https
 - American spelling. Short sentences. Explain a hard word where it first stands.
 - No advice to patients. No promise about grades.
 
+## Where to change what
+
+Many files here are written by a script. A change in one of those is lost at the next release, so change what it is made from.
+
+| To change | Edit | Written from it, do not edit |
+|---|---|---|
+| the viewer: buttons, search, quiz, sheets | `site/kit/` | |
+| the home page | `site/index.html`, `site/kit/home.css` | the lines between `<!-- head -->` and `<!-- /head -->` in every page |
+| the page about the atlas | the words in `source/tools/build_pages.mjs`; the part for teachers in `site/about/index.html` | the rest of `site/about/index.html` |
+| the text or a fact of a part | `source/research/body/facts/`, `source/research/body/facts-new/`, `source/research/inside/` | `site/*/manifest.json`, `site/search.json`, `site/quizfacts.json` |
+| everyday words and groups for the search | `source/research/body/study.json` | `site/study.json` |
+| a document such as this one | `source/release-docs/` | the same document in the main folder, `site/licences/`, `site/review/`, the known errors on `site/about/` |
+| a shape | `source/models/` | `site/*/model.glb`, `site/*/poster.jpg` |
+
+`ATTRIBUTION.md`, `source/DOWNLOADS.md`, `source/viewer/` and `.gitignore` are written too, by `source/tools/build_release.mjs`.
+
+You need not run the scripts to send a changed text. Change the file in the middle column and say so; we make the rest.
+
 ## Code
 
-Plain JavaScript, no build step, no new library without a talk first. After a change run the checks named in [source/BUILD.md](source/BUILD.md).
+Plain JavaScript, no build step, no new library without a talk first. For a small change edit `site/kit/`, look at it with any web server, and send that. To run the checks, work in the copy that [source/BUILD.md](source/BUILD.md) makes in `source/web/`; its last step says how to bring your change back to `site/`. Git leaves that copy out, so a change that stays in it is not sent.
 
 ## AI tools
 
 You may use them. Say so, check the result yourself, and never let a tool be its own second reader.
 
-## Licence of what you send
+## License of what you send
 
-By sending something you agree that it is shared under the licences of the atlas: MIT for code, CC BY 4.0 for models and texts. You must have the right to share it. If you want to be named, say how. Otherwise you are not.
+By sending something you agree that it is shared under the licenses of the atlas: MIT for code, CC BY 4.0 for models and texts. You must have the right to share it. If you want to be named, say how. Otherwise you are not.
 
 ## Be kind
 

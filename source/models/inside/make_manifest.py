@@ -75,7 +75,8 @@ for pid, p in listed.items():
     move = explode.get(pid, explode.get(group))
     entry = {'id': pid, 'name': name, **more, **({'pieceOf': whole} if whole != pid else {}), 'group': slug(group), 'status': status.get(pid, status.get('all'))}
     if f:
-        entry.update(summary=f['summary'], facts=f['facts'], sources=f['sources'])
+        rows = sorted(f['facts'], key=lambda r: 'left lung' not in r['label'].lower()) if pid.startswith('left-') else f['facts']  # a text shared by both sides gives the right lung first
+        entry.update(summary=f['summary'], facts=rows, sources=f['sources'])
     if note.get(pid):
         entry['note'] = note[pid]
     if pid in label:
@@ -124,6 +125,7 @@ for s in manifest['sources']:  # the exact licence of a source, where its own fi
     s['licence'] = licences.get((s['id'], s['licence']), s['licence'])
 os.makedirs(f'{ROOT}/web/{organ}', exist_ok=True)
 json.dump(manifest, open(f'{ROOT}/web/{organ}/manifest.json', 'w'), indent=1, ensure_ascii=False)
-html = open(f'{ROOT}/web/_fixture/index.html').read()
-open(f'{ROOT}/web/{organ}/index.html', 'w').write(re.sub(r'<title>.*?</title>', f"<title>{page['title']}</title>", html))
+if not os.path.exists(f'{ROOT}/web/{organ}/index.html'):  # a page that is there keeps its head, which tools/build_pages.mjs writes
+    html = open(f'{ROOT}/web/_fixture/index.html').read()
+    open(f'{ROOT}/web/{organ}/index.html', 'w').write(re.sub(r'<title>.*?</title>', f"<title>{page['title']}</title>", html))
 print(organ, len(parts), 'parts;', len(parts) - len(bare), 'with a sourced description', f'; none yet: {bare}' if bare else '')

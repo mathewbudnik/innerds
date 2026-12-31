@@ -10,8 +10,8 @@
     },
     {
      "label": "Main hormone",
-     "value": "Thyroxine, some 95 percent of the thyroid hormone at work; making it takes iodine",
-     "source": "Y1"
+     "value": "Thyroxine (T4); body tissues turn it into T3, the active form. Both contain iodine",
+     "source": "Y54"
     },
     {
      "label": "On its back",
@@ -940,6 +940,14 @@
    "licence": "CC BY 4.0; used for facts only, no text copied",
    "credit": "Fischerova D, Farsi E, Facchetti E, Panizzolo E, Gambino G, Reina H, Sousa F, Kadajari MR, Tiszlavicz N, Garganese G, Nanka O; doi 10.1002/uog.70197; read through Europe PMC",
    "accessed": "2026-12-23"
+  },
+  {
+   "id": "Y54",
+   "title": "StatPearls: Physiology, Thyroid Hormone",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK500006/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Muhammad A. Shahid, Muhammad A. Ashraf, Sandeep Sharma; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-30"
   }
  ]
 }

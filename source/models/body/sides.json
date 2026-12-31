@@ -1088,7 +1088,7 @@
   "elevation": 30
  },
  "right-infraspinatus": {
-  "azimuth": -150,
+  "azimuth": 180,
   "elevation": 0
  },
  "right-intermediate-cuneiform-bone": {
@@ -1340,8 +1340,8 @@
   "elevation": 0
  },
  "right-teres-minor": {
-  "azimuth": -120,
-  "elevation": -60
+  "azimuth": 180,
+  "elevation": 0
  },
  "right-third-metatarsal-bone": {
   "azimuth": -90,
@@ -1544,6 +1544,118 @@
   "elevation": 0
  },
  "posterior-longitudinal-ligament": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-flexor-digitorum-longus": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-flexor-hallucis-longus": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-gemellus-inferior": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-gemellus-superior": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-infraspinatus": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-obturator-internus": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-piriformis": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-plantaris": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-popliteus": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-quadratus-femoris": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-soleus": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-supraspinatus": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-teres-major": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-teres-minor": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "left-tibialis-posterior": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-flexor-digitorum-longus": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-flexor-hallucis-longus": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-gemellus-inferior": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-gemellus-superior": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-obturator-internus": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-piriformis": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-plantaris": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-popliteus": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-quadratus-femoris": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-soleus": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-supraspinatus": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-teres-major": {
+  "azimuth": 180,
+  "elevation": 0
+ },
+ "right-tibialis-posterior": {
   "azimuth": 180,
   "elevation": 0
  }

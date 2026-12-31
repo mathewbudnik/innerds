@@ -72,7 +72,7 @@
 }
 .ex-pad [aria-pressed="true"] {
   background-color: var(--tile-2);
-  box-shadow: inset 0 0 0 1.5px var(--accent);
+  box-shadow: inset 0 0 0 1.5px var(--hue-text);
 }
 @media (hover: hover) {
   .ex-pad button:hover {

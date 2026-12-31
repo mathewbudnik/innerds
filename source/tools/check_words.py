@@ -273,7 +273,18 @@ frontal-belly-of-occipitofrontalis: frontalis
 trigeminal-nerve: maxillary nerve, mandibular nerve, inferior alveolar nerve, lingual nerve, cn v, fifth cranial nerve
 eye-socket-nerves: ophthalmic nerve, cn iii, cn iv
 vagus-nerve: recurrent laryngeal nerve, superior laryngeal nerve, tenth cranial nerve
-brachial-plexus: long thoracic nerve, suprascapular nerve, medial cord
+brachial-plexus: long thoracic nerve, suprascapular nerve
+superior-trunk: superior trunk, upper trunk of the brachial plexus
+middle-trunk: middle trunk
+inferior-trunk: lower trunk of the brachial plexus
+lateral-cord: lateral cord
+posterior-cord: posterior cord
+medial-cord: medial cord
+jugular-foramen: jugular foramen
+carotid-canal: carotid canal
+stylomastoid-foramen: stylomastoid foramen
+foramen-spinosum: foramen spinosum
+foramen-lacerum: foramen lacerum
 median-nerve: anterior interosseous nerve
 radial-nerve: posterior interosseous nerve
 sacral-plexus: inferior gluteal nerve, posterior femoral cutaneous nerve
@@ -357,6 +368,21 @@ submandibular-gland: submandibular duct, Wharton duct
 sublingual-gland: sublingual duct
 kidney: loop of Henle, nephron loop
 brachial-plexus: thoracodorsal nerve, dorsal scapular nerve, medial pectoral nerve, subscapular nerve
+# everyday words and words of a lesson that found nothing or the wrong thing (audits of 2026-12-30)
++abdominal-regions: belly, belly button, navel, umbilicus
++abdominal-muscles: belly
++glutes: bum, bottom, butt
+bladder: pee, urine
++great-vessels: blood vessel, blood vessels
+spinal-discs: slipped disc, herniated disc, back pain
++back-muscles: back pain
+thyroid-gland: hormones, hormone
+pancreas: hormones, enzyme, enzymes, digestive enzymes
+adrenal-gland: adrenaline
+jejunum: villi, absorption
+stomach: stomach acid, enzyme
+gallbladder: gallstones, gallstone
++lower-leg-back: deep calf, deep calf muscles, back of leg, back of the leg
 """
 
 study = json.load(open('web/study.json'))

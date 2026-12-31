@@ -10,9 +10,10 @@ const APART = 31; // px at least between the middles of two discs, 26 wide and e
 const EDGE = 16; // px at least from the middle of a disc to the edge of the stage
 const FRONT = { azimuth: 0, elevation: 0 }; // all discs lie on the front
 const BACK = { azimuth: 180, elevation: 0 };
-// Rows of which one muscle lies under another: on the right side what covers it turns to glass, or all are seen from the other side.
-const SEEN = { 'running-muscle-stance-gluteals': { clear: 'right-gluteus-minimus' }, 'swim-muscle-entry': { clear: 'right-rhomboid-major' }, 'swim-muscle-pull': { from: BACK } };
-const TOLD = [['signs', 'Signs'], ['grade', 'How serious it can be'], ['care', 'When to get help']]; // of an injury, where a source says it
+// Rows of which one muscle lies under another, or whose text tells of one side: on the right side what covers it turns to glass, or all are seen from the other side.
+const SEEN = { 'running-muscle-stance-gluteals': { clear: 'right-gluteus-minimus' }, 'swim-muscle-entry': { clear: 'right-rhomboid-major' }, 'swim-muscle-pull': { from: BACK }, mtss: { from: { azimuth: -150, elevation: 0 } } }; // shin splints: the inner back edge of the left tibia
+const PULL = 40; // px: from here on a pull at the head of the panel counts, on a phone
+const TOLD = [['signs', 'Signs'], ['grade', 'How serious it can be']]; // of an injury, where a source says it
 const slug = (area) => lower(area).replaceAll(' ', '-');
 
 export function mountSports(atlas) {
@@ -37,7 +38,9 @@ export function mountSports(atlas) {
   };
   const partsOf = (ids) => [...new Set(ids.flatMap((id) => atlas.membersOf(groups.get(id) ?? [id])))];
   const factIds = (facts) => facts.flatMap((id) => data.facts[id].ids);
-  const injuryOf = (id, sport) => data.injuries.find((i) => i.id === id && i.area[sport.id]);
+  const injuriesIn = (row, sport) => (row.guest ? [row.guest] : data.injuries.filter((i) => i.area[sport.id] === row.area));
+  /** An injury of this sport, or one its texts lead to though none of its areas has it (concussion in soccer). */
+  const injuryOf = (id, sport) => data.injuries.find((i) => i.id === id && (i.area[sport.id] || sport.about.some((f) => data.facts[f].to?.row === id)));
 
   // ---------------------------------------------------------------- numbers
   /** A share in whole percent, unless another row would look the same and is not. */
@@ -63,10 +66,21 @@ export function mountSports(atlas) {
     })];
     return cite;
   };
-  const says = (id, cite) => el('p', { class: 'ex-text' }, data.facts[id].text, cite(data.facts[id].source));
+  const says = (id, cite) => {
+    const { text, list, source, to } = data.facts[id];
+    const go = to && el('a', { class: 'ex-link', href: atlas.pageUrl('body', { sport: at.sport.id, open: to.row }), onclick: (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return; // in a tab of its own
+      e.preventDefault();
+      open(at.sport.id, { count: at.count.id, row: to.row });
+    } }, to.text);
+    return [el('p', { class: 'ex-text' }, text, cite(source), go ? [' ', go] : null), list ? el('ul', { class: 'ex-text' }, list.map((x) => el('li', {}, x))) : null];
+  };
+  /** Before all else that is told of an injury. */
+  const help = (ids, cite) => el('div', { class: 'ex-sports-help' }, el('h4', {}, 'When to get help'), ids.map((id) => says(id, cite)));
+  const LEARNING = 'For learning, not for diagnosis or treatment.';
   /** Rows that open in place, one at a time: [{ id, title, body }]. */
-  const folds = (list) => el('div', { class: 'ex-quiz-rows ex-sports-folds' }, list.flatMap(({ id, title, body }) => [
-    el('button', { type: 'button', 'data-fold': id, 'aria-expanded': String(at.open === id), onclick: () => unfold(at.open === id ? null : id) }, el('span', {}, title), icon('into')),
+  const folds = (list) => el('div', { class: 'ex-quiz-rows ex-sports-folds' }, list.flatMap(({ id, title, more, body }) => [
+    el('button', { type: 'button', 'data-fold': id, 'aria-expanded': String(at.open === id), onclick: () => unfold(at.open === id ? null : id) }, el('span', {}, title, more ? el('small', {}, more) : null), icon('into')),
     el('div', { hidden: at.open !== id }, body),
   ]));
   /** Bring the open row into sight, its name before all. */
@@ -101,8 +115,8 @@ export function mountSports(atlas) {
         sport.counts.length > 1 ? el('div', { class: 'ex-sports-tabs', role: 'group', 'aria-label': 'Whose injuries' }, sport.counts.map((c) => el('button', { type: 'button', 'data-id': c.id, 'aria-pressed': String(c === count), onclick: () => go({ sport, count: c }, c.id) }, c.label))) : null,
         el('p', { class: 'ex-sports-who' }, count.who, cite(count.source)),
         head('Most often injured', count.unit === 'rate' ? 'Per 1,000 hours' : 'Share of injuries'),
-        el('div', { class: 'ex-sports-rank' }, count.rows.map((row, i) => el('button', { type: 'button', 'data-id': slug(row.area), 'aria-label': spoken(row, count), onclick: () => go({ sport, count, row }), onpointerenter: (e) => e.pointerType !== 'touch' && light(row), onpointerleave: () => light(null) },
-          el('b', { class: 'ex-disc' }, String(i + 1)), el('span', {}, row.area), el('i', { style: `width:${(100 * row.value) / most}%` }), el('span', {}, `${value(row, count)}${count.unit === 'rate' ? '' : '%'}`), icon('into')))),
+        el('div', { class: 'ex-sports-rank' }, count.rows.map((row, i) => el('button', { type: 'button', 'data-id': slug(row.area), 'aria-label': `${spoken(row, count)}${injuriesIn(row, sport).length ? '' : row.care ? ', when to get help' : ', no injuries written yet'}`, onclick: () => go({ sport, count, row }), onpointerenter: (e) => e.pointerType !== 'touch' && light(row), onpointerleave: () => light(null) },
+          el('b', { class: 'ex-disc' }, String(i + 1)), el('span', {}, row.area, injuriesIn(row, sport).length ? null : el('small', {}, row.care ? 'When to get help' : 'No details yet')), el('i', { style: `width:${(100 * row.value) / most}%` }), el('span', {}, `${value(row, count)}${count.unit === 'rate' ? '' : '%'}`), icon('into')))),
         el('p', { class: 'ex-note' }, `${level.join('')}The numbers lie on the left side of the body and count both sides.`),
         head('Muscles at work'),
         folds(sport.muscles.map((id) => ({ id, title: data.facts[id].title, body: says(id, cite) }))),
@@ -119,21 +133,23 @@ export function mountSports(atlas) {
   };
   const areaOf = ({ sport, count, row }) => {
     const cite = citing();
-    const injuries = data.injuries.filter((i) => i.area[sport.id] === row.area);
-    const links = (injury) => [...new Map(atlas.listed(partsOf(injury.ids)).map((p) => [stem(p.id), p]).reverse()).values()].reverse(); // of a pair the left one, where the disc is
+    const injuries = injuriesIn(row, sport);
+    const links = (ids) => [...new Map(atlas.listed(partsOf(ids)).map((p) => [stem(p.id), p]).reverse()).values()].reverse(); // of a pair the left one, where the disc is
     return {
       title: row.area,
-      sub: `${count.label}, ${told(row, count)}`,
+      sub: row.guest ? null : `${count.label}, ${told(row, count)}`,
       body: [
-        says(row.fact, cite),
-        injuries.length ? [head('Injuries'), folds(injuries.map((injury) => ({ id: injury.id, title: injury.title, body: [
+        row.guest ? null : says(row.fact, cite),
+        row.care ? help(row.care, cite) : null,
+        injuries.length ? [head('Injuries'), folds(injuries.map((injury) => ({ id: injury.id, title: injury.title, more: injury.medical, body: [
+          help(injury.care, cite), el('p', { class: 'ex-note' }, LEARNING),
           el('h4', {}, 'What it is'), injury.what.map((id) => says(id, cite)),
           el('h4', {}, 'How it happens'), injury.how.map((id) => says(id, cite)),
           TOLD.map(([key, name]) => injury[key].length ? [el('h4', {}, name), injury[key].map((id) => says(id, cite))] : null),
-          el('h4', {}, 'How often'), injury.share[sport.id].map((id) => says(id, cite)),
-          el('h4', {}, 'Structures'), el('p', { class: 'ex-text' }, links(injury).map((p, i) => [i ? ', ' : '', atlas.wayTo(p, i ? atlas.midway(p) : atlas.plain(p))])),
-        ] })))] : null,
-        el('p', { class: 'ex-note' }, 'For learning, not for diagnosis or treatment. If you are worried about an injury, see a doctor.'),
+          row.guest ? null : [el('h4', {}, 'How often'), injury.share[sport.id].map((id) => says(id, cite))],
+          el('h4', {}, 'Structures'), el('p', { class: 'ex-text' }, links(injury.ids).map((p, i) => [i ? ', ' : '', atlas.wayTo(p, i ? atlas.midway(p) : atlas.plain(p))]), injury.beside.length ? ['. Beside it on the left leg: ', links(injury.beside).map((p, i) => [i ? ', ' : '', atlas.wayTo(p, atlas.midway(p))])] : null),
+        ] })))] : el('p', { class: 'ex-note' }, 'No injuries written for this area yet.'),
+        el('p', { class: 'ex-note' }, `${LEARNING} Compiled from the sources below; not yet read by a physician. If you are worried about an injury, see a doctor.`),
         cite.list(),
       ],
     };
@@ -143,6 +159,7 @@ export function mountSports(atlas) {
   const show = (focus) => {
     root.dataset.sports = at.row ? 'area' : at.sport ? 'sport' : 'list';
     if (!state.quiet) atlas.quiet(true);
+    tall(false);
     const { title, sub, body } = at.row ? areaOf(at) : at.sport ? sportOf(at) : listOf();
     atlas.openSheet('sports', { title, sub, body: el('div', { class: 'ex-sports' }, body), over: !at.sport && !atlas.wide() });
     if (at.sport) sheetEl.querySelector('.ex-sheet-head').prepend(el('button', { class: 'ex-sports-back', type: 'button', 'aria-label': `Back to ${at.row ? lower(at.sport.title) : 'all sports'}`, onclick: up }, icon('back'), at.row ? at.sport.title : null));
@@ -152,13 +169,37 @@ export function mountSports(atlas) {
     marks();
     stage();
   };
+  let left = 0; // how far the panel of a sport was scrolled when one of its areas was opened
   const go = (next, focus) => {
+    const back = at?.row && !next.row && next.sport === at.sport;
+    if (at?.sport && !at.row) left = sheetEl.querySelector('.ex-sheet-body').scrollTop;
+    else if (!back) left = 0;
     at = next;
     bare();
     show(focus);
+    if (back) sheetEl.querySelector('.ex-sheet-body').scrollTop = left;
   };
   /** One step back: from an area to its sport, from a sport to the list. */
   const up = () => (at.row ? go({ sport: at.sport, count: at.count }, slug(at.row.area)) : at.sport ? go({}, at.sport.id) : close());
+
+  // On a phone the head of the panel is pulled up to make it tall, and down again; pulled down from there it closes, as any sheet does.
+  const pull = { id: null, y: 0, grab: false };
+  const tall = (on) => sheetEl.toggleAttribute('data-tall', on);
+  const pulls = (e) => state.sheet === 'sports' && at?.sport && !atlas.wide() && e.target.closest('.ex-grab, .ex-sheet-head') && !e.target.closest('button, a');
+  root.addEventListener('pointerdown', (e) => {
+    if (!pulls(e)) return;
+    Object.assign(pull, { id: e.pointerId, y: e.clientY, grab: Boolean(e.target.closest('.ex-grab')) });
+    if (sheetEl.hasAttribute('data-tall')) e.stopPropagation(); // else the frame would close it
+  }, true);
+  for (const kind of ['pointerup', 'pointercancel']) root.addEventListener(kind, (e) => {
+    if (e.pointerId !== pull.id) return;
+    pull.id = null;
+    const by = e.clientY - pull.y;
+    if (kind === 'pointercancel') return;
+    if (Math.abs(by) < 6 && pull.grab) tall(!sheetEl.hasAttribute('data-tall'));
+    else if (by < -PULL) tall(true);
+    else if (by > PULL && sheetEl.hasAttribute('data-tall')) tall(false);
+  }, true);
 
   // ---------------------------------------------------------------- the body
   let aim = () => {}; // brings the camera to where it belongs now
@@ -176,16 +217,20 @@ export function mountSports(atlas) {
       if (state.hidden.size) atlas.showAll();
       atlas.taps((id) => (id ? atlas.leap(() => atlas.select(id)) : atlas.stepBack(state.sheet === 'sports' ? ['pad'] : ['pad', 'link'])));
     }
-    const lit = partsOf(row ? (open ? injuryOf(open, sport).ids : factIds([row.fact])) : factIds(open ? [open] : sport.muscles));
-    atlas.isolate(lit.map((p) => p.id));
+    const injury = row && (open ? injuryOf(open, sport) : row.guest);
+    // Bursae are only drawn where an injury names them: at the knee they would lie as dark drops on the ligaments.
+    const hurt = row ? injuriesIn(row, sport).flatMap((i) => i.ids) : [];
+    const lit = partsOf(injury ? injury.ids : factIds(row ? [row.fact] : open ? [open] : sport.muscles)).filter((p) => !p.id.endsWith('-bursa') || hurt.includes(p.id));
+    const beside = row && open ? injuryOf(open, sport).beside : [];
+    atlas.isolate([...lit.map((p) => p.id), ...beside]);
     atlas.paint(row && open ? Object.fromEntries(lit.map((p) => [p.id, 'right'])) : null);
     const near = lit.filter((p) => atlas.sideName(p) !== 'right');
     const { clear, from } = SEEN[open] ?? {};
     const behind = near.filter((p) => Math.cos((p.view?.azimuth ?? 0) * Math.PI / 180) < 0).length >= near.length / 2;
-    const side = !open ? FRONT : row ? (near.find((p) => p.view)?.view ?? FRONT) : (from ?? (behind ? BACK : FRONT));
+    const side = !open ? FRONT : (from ?? (row ? near.find((p) => p.view)?.view ?? FRONT : behind ? BACK : FRONT));
     aim = () => atlas.look(row && open ? [near[0].id] : row || open ? (clear ? lit : near).map((p) => p.id) : bones(), side, { wide: true }); // an injury: its first structure, the patella and not the whole femur
     aim();
-    atlas.uncover(clear);
+    atlas.uncover(beside.length ? near[0].id : clear);
   };
   const giveBack = () => {
     if (!before) return;
@@ -292,14 +337,19 @@ export function mountSports(atlas) {
     if (!sport) return go({});
     const counts = sport.counts.find((c) => c.id === count) ?? sport.counts[0];
     const injury = injuryOf(row, sport);
-    const its = counts.rows.find((r) => (injury ? r.area === injury.area[id] : slug(r.area) === area));
+    const its = injury && !injury.area[id] ? { area: Object.values(injury.area)[0], guest: injury } : counts.rows.find((r) => (injury ? r.area === injury.area[id] : slug(r.area) === area));
     go({ sport, count: counts, row: its, open: injury || (!its && sport.muscles.includes(row)) ? row : null });
   };
   atlas.sports = open;
-  /** What the search finds here: the sports, and every injury once for each sport it stands in. */
+  /** The injuries that name this part, on either side: [{ sport, row, title }], each once, in the first sport that has it. */
+  atlas.sports.of = async (id) => {
+    await load();
+    return data.injuries.filter((i) => partsOf(i.ids).some((p) => stem(p.id) === stem(id))).map((i) => ({ sport: Object.keys(i.area)[0], row: i.id, title: i.title }));
+  };
+  /** What the search finds here: the sports, and every injury once for each sport it stands in; for words that mean something near it, under a name that says so (alsoFind). */
   atlas.sports.names = async () => {
     await load();
-    return data.sports.flatMap((s) => [{ id: s.id, name: s.title, where: 'Sport' }, ...data.injuries.filter((i) => i.area[s.id]).map((i) => ({ id: s.id, row: i.id, name: i.title, same: data.facts[i.what[0]].title.match(/\((.+)\)/)?.[1], where: `Injury, ${lower(s.title)}` }))]);
+    return data.sports.flatMap((s) => [{ id: s.id, name: s.title, same: s.same ?? [], where: 'Sport' }, ...data.injuries.filter((i) => i.area[s.id]).flatMap((i) => [{ name: i.title, words: i.same }, ...(i.alsoFind ?? [])].map(({ name, words }) => ({ id: s.id, row: i.id, name, same: words, where: `Injury, ${lower(s.title)}` })))]);
   };
   atlas.on('ready', async () => {
     const { query } = atlas;

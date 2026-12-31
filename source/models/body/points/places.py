@@ -5,7 +5,7 @@
 The left side is written out; the right one goes through the same steps on the right bones, mirrored for the search and
 mirrored back. Nothing is typed in as a coordinate: numbers here only say in which part of a bone to look.
 """
-import os, sys
+import os, pickle, sys
 
 import numpy as np
 from scipy.ndimage import grey_closing, label
@@ -136,6 +136,26 @@ def pit(bone, out, at, reach, width, step=.4, back=60):
     lab = label(deep > deep.max() / 3)[0]
     q = np.argwhere(lab == lab[i])
     return place(*n[q].mean(0), np.median(lid[tuple(q.T)])), deep.max()
+
+
+def plexus(m, s):
+    """The trunks and cords of the brachial plexus. Its strands were drawn one by one (models/body/nerves/routes.py) and their middle lines kept by name;
+    models/body/vessel-mends/s_shoulder.py then moved the mesh aside for a vessel, so the lines are moved the same way. Each place is checked to lie inside the mesh."""
+    tubes = pickle.load(open(f'{ROOT}/models/body/nerves/tmp/routes.pkl', 'rb'))['tubes']
+    ease = lambda x, a, b: (lambda t: t * t * (3 - 2 * t))(np.clip((x - a) / (b - a), 0, 1))
+    mesh, out = Bone(f'{s}-brachial-plexus', m), {}
+    for k, line in {'superior-trunk': 'C5 and upper trunk', 'middle-trunk': 'C7 and middle trunk', 'inferior-trunk': 'C8 and lower trunk', 'lateral-cord': 'lateral cord', 'posterior-cord': 'posterior cord', 'medial-cord': 'medial cord'}.items():
+        i, t = next((i, t) for i, t in enumerate(tubes) if t['side'] == s and t['name'] == line)
+        p = t['p'] * [m, 1, 1]
+        p = p + (ease(p[:, 0], 56, 74) * (1 - ease(p[:, 0], 88, 106)))[:, None] * [0, 4.8, 3.2]
+        along = np.r_[0, np.cumsum(np.linalg.norm(np.diff(t['p'], axis=0), axis=1))]
+        at = lambda end: [o for q in tubes for e, j, o in q['links'] if j == i and e == end and ('trunk' in q['name'] or 'cord' in q['name'] or 'cord' in line)]  # where the others run in (-1) and leave (0)
+        there = min(at(0)) - 8 if 'trunk' in line else max(at(-1)) + .75 * (min(at(0)) - max(at(-1)))
+        mid = np.array([np.interp(there, along, p[:, j]) for j in range(3)])
+        assert len(mesh.ray(mid, [.3, .2, 1])) % 2, f'{s} {k}: not inside the plexus'
+        a, e = np.radians(VIEW[k])
+        out[k] = f'{s}-brachial-plexus', mesh.ray(mid, [np.sin(a) * np.cos(e), -np.cos(a) * np.cos(e), np.sin(e)])[0] * [m, 1, 1], f'front of the strand "{line}", {there:.0f} mm along it'
+    return out
 
 
 def one_side(m):
@@ -361,6 +381,17 @@ def more_marks(s, B, m, centre, r):
     out['optic-canal'] = 'sphenoid-bone', p, 'its front part, at the back of the orbit: on the middle line of the optic nerve, just before the bone closes'
     p, deep = pit(back, (45, 0), np.array([20, -78, 1493.]), 10, 9, back=15)
     out['hypoglossal-canal'] = 'occipital-bone', p, f'middle of its outer mouth, above the condyle ({deep:.0f} mm deep here, closed behind)'
+    both, skull = B(f'{s}-temporal-bone', 'occipital-bone'), B(f'{s}-temporal-bone', 'occipital-bone', 'sphenoid-bone')
+    p, a, b = hole(both, (0, -50), np.array([32, -72, 1495.]), 14)
+    out['jugular-foramen'] = f'{s}-temporal-bone', p, f'middle of the gap between the two bones ({a:.0f} x {b:.0f} mm seen from below and in front); the jugular vein of this body runs through it'
+    p, deep = pit(temple, (0, -89), np.array([33, -85, 1488.]), 8, 9, back=20)
+    out['carotid-canal'] = f'{s}-temporal-bone', p, f'middle of its outer mouth ({deep:.0f} mm deep here, closed behind), where the carotid artery of this body goes into the bone'
+    p, deep = pit(temple, (0, -80), np.array([47, -78, 1488.]), 6, 6, back=20)
+    out['stylomastoid-foramen'] = f'{s}-temporal-bone', p, f'pit between the styloid and the mastoid process ({deep:.0f} mm deep here, closed behind), where the facial nerve of this body comes out'
+    p, deep = pit(wing, (0, -75), np.array([29, -98, 1500.]), 3.5, 5, .25, back=20)
+    out['foramen-spinosum'] = 'sphenoid-bone', p, f'pit behind the foramen ovale ({deep:.0f} mm deep here, closed above), where the middle meningeal artery of this body goes into the bone'
+    p, a, b = hole(skull, (0, -89), np.array([13.5, -98, 1495.]), 6, .25)
+    out['foramen-lacerum'] = f'{s}-temporal-bone', p, f'middle of the gap at the tip of the petrous part ({a:.1f} x {b:.1f} mm seen from below)'
     q = gap(back, atlas, 5, lambda x, y, z: (x > 5) & (z < 1490), snap=True)
     out['occipital-condyle'] = 'occipital-bone', back.ray(q - [0, 0, 30], [0, 0, 1])[0], 'lower side of the bone, in the middle of where it rests on the atlas'
     out['condylar-process-of-mandible'] = 'mandible', jaw.far([0, 0, 1], lambda x, y, z: (x > 20) & (y > -110)), 'top of the head behind the notch'
@@ -569,6 +600,8 @@ VIEW = {
     'coracoid-process': (0, 5), 'glenoid-cavity': (75, 0), 'greater-tubercle': (90, 0), 'lesser-tubercle': (20, 0), 'intertubercular-groove': (45, 0), 'trochlea-of-humerus': (0, 0), 'capitulum-of-humerus': (20, 0),
     'radial-tuberosity': (-45, 0), 'styloid-process-of-radius': (60, -10), 'styloid-process-of-ulna': (180, -10), 'coronoid-process-of-ulna': (20, 0),
     'styloid-process-of-temporal-bone': (90, 0), 'zygomatic-arch': (90, 0), 'internal-acoustic-meatus': (-140, 20), 'superior-orbital-fissure': (0, 0), 'foramen-rotundum': (0, 0), 'optic-canal': (25, 5),
+    'jugular-foramen': (0, -50), 'carotid-canal': (0, -80), 'stylomastoid-foramen': (30, -70), 'foramen-spinosum': (0, -75), 'foramen-lacerum': (0, -85),
+    **dict.fromkeys(['superior-trunk', 'middle-trunk', 'inferior-trunk', 'lateral-cord', 'posterior-cord', 'medial-cord'], (10, 0)),
     'hypoglossal-canal': (45, 0), 'occipital-condyle': (20, -60), 'condylar-process-of-mandible': (90, 10), 'coronoid-process-of-mandible': (90, 0), 'mental-foramen': (50, 0),
     'transverse-process': (90, 15), 'superior-articular-process': (150, 25), 'inferior-articular-process': (160, -10), 'intervertebral-foramen': (90, 0),
     'manubrium': (0, 0), 'xiphoid-process': (0, 0), 'sternal-angle': (30, 0), 'foramen-magnum': (180, -50), 'vertebral-foramen': (0, 75), 'sella-turcica': (30, 60), 'cribriform-plate': (0, 75),
@@ -584,7 +617,7 @@ def view(pid):
 def places():
     out = dict(middle())
     for m, s in ((1, 'left'), (-1, 'right')):
-        out |= {f'{s}-{k}': v for k, v in one_side(m).items()}
+        out |= {f'{s}-{k}': v for k, v in {**one_side(m), **plexus(m, s)}.items()}
     return out
 
 

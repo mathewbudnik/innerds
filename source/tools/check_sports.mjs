@@ -14,6 +14,7 @@ const data = read('web/sports.json');
 const groups = new Map(read('web/study.json').groups.filter((g) => (g.page ?? 'body') === 'body').map((g) => [g.id, g.ids]));
 const SIZES = { phone: [[390, 844], [320, 568], [844, 390]], computer: [[1440, 900], [1280, 680], [768, 1024]] };
 const slug = (area) => area.toLowerCase().replaceAll(' ', '-');
+const lines = (id) => [data.facts[id].text, ...(data.facts[id].list ?? [])];
 const factIds = (facts) => facts.flatMap((f) => data.facts[f].ids);
 let failed = 0;
 let tried = 0;
@@ -57,10 +58,10 @@ const run = async (device) => {
   });
   const partsOf = (ids) => page.evaluate((ids) => [...new Set(ids.flatMap((id) => window.__explorer.atlas.membersOf([id])).map((p) => p.id))].sort().join(), ids.flatMap((id) => groups.get(id) ?? [id]));
   /** Exactly these are lit, and every single id of them stands for something to be seen. */
-  const lit = async (ids, where, blue = false) => {
+  const lit = async (ids, where, blue = false, beside = []) => {
     const { lit: on, blue: painted } = await now();
-    must(on === (await partsOf(ids)), `${where}: other parts are lit than it names`);
-    if (blue) must(painted === on, `${where}: the structures are not blue`);
+    must(on === (await partsOf([...ids, ...beside])), `${where}: other parts are lit than it names`);
+    if (blue) must(painted === (await partsOf(ids)), `${where}: the structures are not blue`);
     for (const id of ids) must(await page.evaluate((ids) => window.__explorer.atlas.membersOf(ids).some((p) => p.meshes.some((m) => m.visible)), groups.get(id) ?? [id]), `${where}: nothing to see of ${id}`);
   };
   /** Those of these that can hardly be seen on either side of the body. */
@@ -134,16 +135,22 @@ const run = async (device) => {
         const here = `${where}, ${row.area}`;
         await press(`.ex-sports-rank [data-id="${slug(row.area)}"]`);
         must((await page.locator('.ex-sheet').innerText()).includes(data.facts[row.fact].text), `${here}: no text`);
-        await lit(data.facts[row.fact].ids, here);
-        await layout(here);
         const its = data.injuries.filter((i) => i.area[sport.id] === row.area);
+        const hurt = its.flatMap((i) => i.ids);
+        const drawn = (await partsOf(data.facts[row.fact].ids)).split(',').filter((id) => !id.endsWith('-bursa') || hurt.includes(id)); // a bursa only where an injury names it
+        await lit(drawn, here);
+        await layout(here);
         must(String(await page.locator('[data-fold]').evaluateAll((all) => all.map((n) => n.dataset.fold))) === String(its.map((i) => i.id)), `${here}: other injuries than in the data`);
+        if (!its.length) must((await page.locator('.ex-sheet').innerText()).includes('No injuries written for this area yet.'), `${here}: it is not said that there are no injuries`);
+        for (const id of row.care ?? []) must((await page.locator('.ex-sports-help').innerText()).includes(data.facts[id].text), `${here}: no ${id}`);
         for (const injury of count === sport.counts[0] ? its : []) {
           await press(`[data-fold="${injury.id}"]`);
           const says = await page.locator('.ex-sheet').innerText();
-          for (const id of [...injury.what, ...injury.how, ...injury.signs, ...injury.grade, ...injury.care, ...injury.share[sport.id]]) must(says.includes(data.facts[id].text), `${here}, ${injury.title}: no ${id}`);
+          for (const id of [...injury.what, ...injury.how, ...injury.signs, ...injury.grade, ...injury.care, ...injury.share[sport.id]]) for (const line of lines(id)) must(says.includes(line), `${here}, ${injury.title}: no ${id}: ${line}`);
+          must((await page.locator(`[data-fold="${injury.id}"] + div h4`).first().innerText()) === 'When to get help', `${here}, ${injury.title}: when to get help is not told first`);
+          must(says.includes('not yet read by a physician'), `${here}, ${injury.title}: it is not said that no physician has read it`);
           for (const id of [...injury.what, ...injury.how, ...injury.signs, ...injury.grade, ...injury.care].flatMap((f) => data.facts[f].source)) must(says.includes(data.sources[id].title), `${here}, ${injury.title}: no source ${id}`);
-          await lit(injury.ids, `${here}, ${injury.title}`, true);
+          await lit(injury.ids, `${here}, ${injury.title}`, true, injury.beside);
           await layout(`${here}, ${injury.title}`);
           if (views.length < 5) await note();
         }
@@ -157,6 +164,12 @@ const run = async (device) => {
       if (!touch) for (const one of await covered(data.facts[id].ids)) must(false, `${id}: ${one} lies under the others on both sides`);
     }
     await layout(`${sport.title}, muscles`);
+    // A text that leads to an injury none of the areas has opens it here, not in the sport it is written for.
+    for (const { to } of sport.about.map((id) => data.facts[id]).filter((f) => f.to)) {
+      await press('.ex-sports a.ex-link:has-text("' + to.text + '")');
+      must((await now()).open === to.row && (await page.locator('.ex-sports-back').innerText()).trim() === sport.title, `${sport.title}: "${to.text}" leads out of it`);
+      await press('.ex-sports-back');
+    }
     if (!k) await note();
     await press('.ex-sports-back');
   }
@@ -219,6 +232,28 @@ const run = async (device) => {
     await settled();
   }
 
+  // ---- the panel made tall on a phone, and the injuries of a part
+  if (touch) {
+    await load('&sport=running&area=lower-leg');
+    await page.waitForFunction(() => window.__explorer.atlas.state.sheet === 'sports', null, { timeout: 5000 });
+    const pullBy = async (by) => {
+      const { x, y, width } = await page.locator('.ex-grab').boundingBox(); // it goes over the whole width; at its left end lies the arrow back
+      await page.mouse.move(x + width / 2, y + 2);
+      await page.mouse.down();
+      await page.mouse.move(x + width / 2, y + by, { steps: 4 });
+      await page.mouse.up();
+      return page.evaluate(() => [document.querySelector('.ex-sheet').offsetHeight / innerHeight, window.__explorer.atlas.state.sheet]);
+    };
+    must((await pullBy(-120))[0] > 0.85, 'pulled up, the panel is not tall');
+    const [share, kind] = await pullBy(200);
+    must(share < 0.5 && kind === 'sports', 'pulled down, the tall panel is not as it was');
+  }
+  for (const injury of data.injuries.filter((i) => i.ids.some((id) => id.startsWith('left-')))) for (const id of injury.ids.filter((i) => !groups.has(i))) {
+    const its = await page.evaluate((id) => window.__explorer.atlas.sports.of(id), id.replace('left-', 'right-'));
+    must(its.some((i) => i.row === injury.id && i.title === injury.title && injury.area[i.sport]), `the card of ${id} has no way to ${injury.title}`);
+  }
+  await load('');
+
   // ---- the search
   for (const [name, title] of [...data.sports.map((s) => [s.title, s.title]), ...data.injuries.map((i) => [i.title, Object.values(i.area)[0]])]) {
     await page.locator('.ex-query').fill(name);
@@ -234,6 +269,12 @@ const run = async (device) => {
     await press('.ex-sheet [aria-label="Close"]');
     await settled();
   }
+
+  for (const it of [...data.sports, ...data.injuries]) for (const word of it.same ?? []) {
+    await page.locator('.ex-query').fill(word);
+    must(await page.locator('.ex-hit-name', { has: page.locator('b', { hasText: new RegExp(`^${it.title}$`) }) }).first().waitFor({ timeout: 5000 }).then(() => true, () => false), `the search does not lead from ${word} to ${it.title}`);
+  }
+  await load('');
 
   // ---- the quiz, with exactly those parts
   for (const sport of data.sports) {

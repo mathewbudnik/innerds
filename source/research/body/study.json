@@ -523,7 +523,9 @@
      "pylorus",
      "pyloric antrum",
      "greater curvature",
-     "lesser curvature"
+     "lesser curvature",
+     "stomach acid",
+     "enzymes"
     ]
    },
    "esophagus": {
@@ -541,7 +543,9 @@
    "ileum": {
     "in": [
      "ileocecal valve",
-     "ileocecal junction"
+     "ileocecal junction",
+     "absorption",
+     "villi"
     ]
    },
    "ascending-colon": {
@@ -587,6 +591,9 @@
    "gallbladder": {
     "same": [
      "gall bladder"
+    ],
+    "in": [
+     "gallstones"
     ]
    },
    "bile-ducts": {
@@ -606,7 +613,9 @@
     "in": [
      "head of the pancreas",
      "body of the pancreas",
-     "tail of the pancreas"
+     "tail of the pancreas",
+     "hormones",
+     "digestive enzymes"
     ]
    },
    "parotid-gland": {
@@ -1468,19 +1477,11 @@
      "crown of the head"
     ]
    },
-   "occipital-bone": {
-    "in": [
-     "jugular foramen"
-    ]
-   },
    "temporal-bone": {
     "in": [
      "zygomatic process of the temporal bone",
      "mandibular fossa",
-     "carotid canal",
      "external acoustic meatus",
-     "stylomastoid foramen",
-     "jugular foramen",
      "petrous part of the temporal bone",
      "temple"
     ]
@@ -1490,8 +1491,7 @@
      "sphenoidal sinus",
      "greater wing of the sphenoid",
      "lesser wing of the sphenoid",
-     "pterygoid process",
-     "foramen spinosum"
+     "pterygoid process"
     ]
    },
    "ethmoid": {
@@ -1633,7 +1633,10 @@
     ],
     "in": [
      "annulus fibrosus",
-     "nucleus pulposus"
+     "nucleus pulposus",
+     "slipped disc",
+     "herniated disc",
+     "back pain"
     ]
    },
    "rib-06": {
@@ -1996,12 +1999,6 @@
    },
    "brachial-plexus": {
     "in": [
-     "upper trunk of the brachial plexus",
-     "middle trunk of the brachial plexus",
-     "lower trunk of the brachial plexus",
-     "lateral cord",
-     "medial cord",
-     "posterior cord",
      "long thoracic nerve",
      "suprascapular nerve",
      "medial cutaneous nerve of the forearm",
@@ -2155,7 +2152,9 @@
      "urine bladder"
     ],
     "in": [
-     "trigone of the bladder"
+     "trigone of the bladder",
+     "pee",
+     "urine"
     ]
    },
    "kidney": {
@@ -2163,7 +2162,8 @@
      "nephron",
      "loop of Henle",
      "Henle loop",
-     "nephron loop"
+     "nephron loop",
+     "pee"
     ]
    },
    "thoracic-duct": {
@@ -2184,6 +2184,10 @@
    "adrenal-gland": {
     "same": [
      "suprarenal"
+    ],
+    "in": [
+     "hormones",
+     "adrenaline"
     ]
    },
    "spleen": {
@@ -2210,18 +2214,25 @@
    "pituitary-gland": {
     "same": [
      "master gland"
+    ],
+    "in": [
+     "hormones"
     ]
    },
    "pineal-gland": {
     "same": [
      "pineal body",
      "epiphysis cerebri"
+    ],
+    "in": [
+     "hormones"
     ]
    },
    "thyroid-gland": {
     "in": [
      "isthmus of the thyroid",
-     "lobe of the thyroid"
+     "lobe of the thyroid",
+     "hormones"
     ]
    },
    "prostate": {
@@ -2320,6 +2331,17 @@
    "condylar-process-of-mandible": {
     "in": [
      "condyle of the mandible"
+    ]
+   },
+   "parathyroid-glands": {
+    "in": [
+     "hormones"
+    ]
+   },
+   "jejunum": {
+    "in": [
+     "villi",
+     "absorption"
     ]
    }
   },
@@ -4548,7 +4570,8 @@
     "back muscles",
     "muscles of the back",
     "upper back",
-    "lower back"
+    "lower back",
+    "back pain"
    ],
    "ids": [
     "trapezius",
@@ -4646,7 +4669,8 @@
     "belly muscles",
     "abdominals",
     "core muscles",
-    "abdominal wall"
+    "abdominal wall",
+    "belly"
    ],
    "ids": [
     "rectus-abdominis",
@@ -4839,7 +4863,10 @@
     "gluteal region",
     "buttocks",
     "buttock",
-    "buttock muscles"
+    "buttock muscles",
+    "bum",
+    "bottom",
+    "butt"
    ],
    "ids": [
     "gluteus-maximus",
@@ -5027,7 +5054,10 @@
    "title": "Back of the lower leg",
    "words": [
     "back of the lower leg",
-    "posterior compartment of the leg"
+    "posterior compartment of the leg",
+    "deep calf",
+    "deep calf muscles",
+    "back of leg"
    ],
    "ids": [
     "gastrocnemius",
@@ -5037,7 +5067,11 @@
     "tibialis-posterior",
     "flexor-digitorum-longus",
     "flexor-hallucis-longus"
-   ]
+   ],
+   "view": {
+    "azimuth": 180,
+    "elevation": 0
+   }
   },
   {
    "id": "foot-muscles",
@@ -5169,7 +5203,8 @@
    "title": "Great vessels",
    "words": [
     "great vessels",
-    "big vessels of the heart"
+    "big vessels of the heart",
+    "blood vessels"
    ],
    "ids": [
     "aorta",
@@ -5300,7 +5335,11 @@
     "hypochondriac region",
     "lumbar region of the abdomen",
     "iliac region",
-    "inguinal region"
+    "inguinal region",
+    "belly",
+    "belly button",
+    "navel",
+    "umbilicus"
    ],
    "ids": [
     "liver",

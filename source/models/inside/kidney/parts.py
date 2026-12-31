@@ -16,7 +16,7 @@ CREDIT = 'Outline: Browne, Kristen, and Heidi Schlehlein. 2024. "3D Reference Or
 
 GRAIN = dict(mottle=0, over=1, relief=0, fine=1)
 TISSUE = {  # sRGB colour, roughness, opacity, picture
-    'outside': ['#ffffff', .24, 1, f'{HERE}/tmp/outside.png'], **{f'cut {k}': ['#ffffff', .46, 1, f'{HERE}/tmp/face-{k}.png'] for k in ('top', 'bottom')}, **{f'cut pyramid {k}': ['#ffffff', .50, 1, f'{HERE}/tmp/face-{k}.png'] for k in ('top', 'bottom')},
+    'outside': ['#ffffff', .30, 1, f'{HERE}/tmp/outside.png'], **{f'cut {k}': ['#ffffff', .46, 1, f'{HERE}/tmp/face-{k}.png'] for k in ('top', 'bottom')}, **{f'cut pyramid {k}': ['#ffffff', .50, 1, f'{HERE}/tmp/face-{k}.png'] for k in ('top', 'bottom')},
     'cortex': ['#74383a', .45], 'pyramid': ['#5a2a2e', .50], 'papilla': ['#87474a', .42], 'pore': ['#2b0d0e', .7], 'lining': ['#cb9f95', .26], 'funnel': ['#c9a795', .36],
     'renal artery': ['#a43c36', .36], 'renal vein': ['#4b5d84', .32], 'fat': ['#d4944f', .28], 'adrenal gland': ['#ffffff', .24, 1, f'{HERE}/tmp/adrenal.png'],
     'capsule': ['#eab9a6', .5, .3],
@@ -54,11 +54,11 @@ PAGE = {
     'status': {'all': 'reconstruction'},
     'same': {'cortex': 'left-cortex', **{f'{k}-front': f'left-{k}' for k in ('cortex', 'columns', 'pyramid', 'papilla', 'minor-calyx', 'major-calyx', 'renal-pelvis', 'sinus-fat')}},        # they share a text; with "left-" before it the kit keeps the name a part has here, so that no name stands on the model twice
     'tissue': {
-        'outside': {**GRAIN, 'relief': .28, 'fine': 1.8}, **{f'cut {k}': {**GRAIN, 'relief': .16, 'fine': .35, 'shine': .3} for k in ('top', 'bottom')}, **{f'cut pyramid {k}': {**GRAIN, 'relief': .12, 'fine': .3, 'shine': .3} for k in ('top', 'bottom')},
+        'outside': {**GRAIN, 'relief': .10, 'fine': 1.1, 'shine': .6}, **{f'cut {k}': {**GRAIN, 'relief': .16, 'fine': .35, 'shine': .3} for k in ('top', 'bottom')}, **{f'cut pyramid {k}': {**GRAIN, 'relief': .12, 'fine': .3, 'shine': .3} for k in ('top', 'bottom')},
         'cortex': dict(mottle=.22, over=2.5, relief=.12, fine=.9), 'pyramid': {'strands': [1.0, .3], 'second': '#87474a', 'glint': [.05, .02, .02]}, 'papilla': {'strands': [1.0, .3], 'second': '#87474a', 'glint': [.05, .02, .02]}, 'pore': GRAIN,
         'lining': dict(mottle=.12, over=2.5, relief=.08, fine=.7), 'funnel': {'strands': [1.6, .45], 'second': '#c9a795', 'glint': [.03, .03, .03]},
         'renal artery': {'strands': [1.4, .4], 'second': '#d98a80', 'glint': [.05, .02, .02]}, 'renal vein': dict(mottle=.1, over=3, relief=.1, fine=1.4),
-        'fat': dict(mottle=.18, over=2, relief=.12, fine=.9), 'adrenal gland': {**GRAIN, 'relief': .3, 'fine': .8},
+        'fat': dict(mottle=.18, over=2, relief=.12, fine=.9), 'adrenal gland': {**GRAIN, 'relief': .12, 'fine': .8},
         'capsule': {'strands': [3.2, .6], 'second': '#eab9a6', 'glint': [.25, .22, .2], 'clear': [.16, .8], 'sunk': .2},
     },
     'notes': ['The outline and the opening on the inner side are those of the left kidney in the Human Reference Atlas, made a little narrower and thinner to fit measured kidneys, and a little rounder at the lower end. Everything inside is built from published measurements, not scanned from one person.',

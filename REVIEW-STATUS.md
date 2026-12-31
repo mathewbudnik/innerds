@@ -4,7 +4,7 @@
 
 | Page | Facts | Read by a second reader | Only the abstract read | From Gray 1918 | Reviewed by an anatomist | Tried with students |
 |---|---|---|---|---|---|---|
-| The human body | 3422 | yes, 2026-12-29 | 125 | 1352 | not yet | not yet |
+| The human body | 3463 | yes, 2026-12-29 | 126 | 1365 | not yet | not yet |
 | The human brain | 250 | yes, 2026-12-29 | 2 | 1 | not yet | not yet |
 | The human ear | 125 | yes, 2026-12-27 | 9 | 20 | not yet | not yet |
 | The human eye | 112 | yes, 2026-12-23 | 0 | 8 | not yet | not yet |
@@ -14,7 +14,7 @@
 | The human kidney | 58 | yes, 2026-12-29 | 0 | 6 | not yet | not yet |
 | The human knee | 141 | yes, 2026-12-28 | 26 | 29 | not yet | not yet |
 | The human liver | 118 | yes, 2026-12-29 | 22 | 10 | not yet | not yet |
-| The human lungs | 130 | yes, 2026-12-29 | 0 | 9 | not yet | not yet |
+| The human lungs | 138 | yes, 2026-12-29 | 0 | 10 | not yet | not yet |
 | A human lymph node | 85 | yes, 2026-12-29 | 18 | 14 | not yet | not yet |
 | Male reproductive organs | 148 | yes, 2026-12-29 | 23 | 22 | not yet | not yet |
 | A human muscle | 125 | yes, 2026-12-29 | 25 | 4 | not yet | not yet |
@@ -24,15 +24,15 @@
 
 ## What the words mean
 
-**Facts.** A fact has a label, a value and a named source. Facts of parts, joints, landmarks, spaces and muscle groups are counted; left and right share theirs. All pages together have 5,449: 5,127 from named sources, and 322 on the whole body about the model itself, nearly all of them sizes a script measured on it.
+**Facts.** A fact has a label, a value and a named source. Facts of parts, joints, landmarks, spaces and muscle groups are counted; left and right share theirs. All pages together have 5,498: 5,176 from named sources, and 322 on the whole body about the model itself, nearly all of them sizes a script measured on it.
 
 **Second reader.** Someone other than the writer opened the source and compared it with the fact. Writers and second readers were AI agents. No physician or teacher has looked at the facts yet. The date is that of the newest reading on the page; other facts of the page may have been read earlier. This is a check of the texts against their sources. It is not a review by an expert, and we do not call it one.
 
 **Open.** Facts without a record of such a reading: 0. A fact counts as open as soon as it is new, reworded or rests on another source, until a second reader has compared it. The record of what was read is kept fact by fact in `source/research/release/facts-read.json`.
 
-**Only the abstract.** For about 410 facts only the abstract of the paper could be read, not the paper itself. The licence line of the source, or its title, says so.
+**Only the abstract.** For about 410 facts only the abstract of the paper could be read, not the paper itself. The license line of the source, or its title, says so.
 
-**Gray 1918.** About 1,560 facts rest on Gray's Anatomy of 1918. Most anatomy has not changed since then, but ages, lengths and shares may have.
+**Gray 1918.** About 1,570 facts rest on Gray's Anatomy of 1918. Most anatomy has not changed since then, but ages, lengths and shares may have.
 
 **Anatomist.** An expert has gone through the page: names, shapes, facts. When that has happened it will say here who, when, which version and what was looked at, with their written consent:
 
@@ -48,7 +48,7 @@ A part can say that it is not a true copy of a real one. This is how many do:
 
 | Page | Parts | Schematic | Approximate | Reconstruction | Partly modeled | False color | No mark |
 |---|---|---|---|---|---|---|---|
-| The human body | 892 | 274 | 5 | 0 | 42 | 0 | 571 |
+| The human body | 892 | 274 | 5 | 0 | 44 | 0 | 569 |
 | The human brain | 118 | 12 | 101 | 0 | 0 | 5 | 0 |
 | The human ear | 29 | 9 | 10 | 10 | 0 | 0 | 0 |
 | The human eye | 23 | 0 | 0 | 23 | 0 | 0 | 0 |

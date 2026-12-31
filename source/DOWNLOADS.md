@@ -1,10 +1,10 @@
 # Files to fetch again
 
-None of these files is in this folder. Each has its own licence; read it before you use the file.
+None of these files is in this folder. Each has its own license; read it before you use the file.
 
 ## Shapes and data that the scripts read
 
-| Folder | What | Licence | Address |
+| Folder | What | License | Address |
 |---|---|---|---|
 | research/body/atlas/adipose-male | 3D reference organ for subcutaneous adipose tissue, Male v1.0 | CC BY 4.0 | https://cdn.humanatlas.io/digital-objects/ref-organ/adipose-male/v1.0/assets/3d-vh-m-adipose.glb |
 | research/body/atlas/blood-vasculature-female | 3D Reference Organ for Blood Vasculature, Female v1.3 | CC BY 4.0 | https://cdn.humanatlas.io/digital-objects/ref-organ/blood-vasculature-female/v1.3/assets/3d-vh-f-blood-vasculature.glb |
@@ -58,15 +58,28 @@ None of these files is in this folder. Each has its own licence; read it before 
 | research/heart/models/hra-vh-m-heart | 3D Reference Organ for Heart, Male v1.3 (HuBMAP / Human Reference Atlas CCF 3D Reference Object Library) | CC BY 4.0 | https://cdn.humanatlas.io/digital-objects/ref-organ/heart-male/v1.3/assets/3d-vh-m-heart.glb |
 | research/inside/ear/shapes/bone-block | Block of the temporal bone in two halves, made from the scan of OpenEar ZETA | CC BY 4.0 | https://github.com/geemod01/temporal-bone-atlas/releases/download/data/openear_zeta.tba |
 | research/inside/ear/shapes/fabian-ear | The FABIAN head-related transfer function data base, version 4: surface mesh of the FABIAN head and torso (right ear cut out) | CC BY 4.0 | https://depositonce.tu-berlin.de/bitstreams/34c0f074-dd89-4c35-93d5-fe21ad53d799/download |
-| research/inside/ear/shapes/iemap | IE-Map: a novel in-vivo atlas and template of the human inner ear (data folder of the repository) | CC BY 4.0 | https://media.githubusercontent.com/media/pydsgz/IEMap/HEAD/data/ |
-| research/inside/ear/shapes/membranes-in-zeta | IE-Map membranes fitted into the bone of OpenEar ZETA | CC BY 4.0 | https://media.githubusercontent.com/media/pydsgz/IEMap/HEAD/data/ |
+| research/inside/ear/shapes/iemap | IE-Map: a novel in-vivo atlas and template of the human inner ear (data folder of the repository) | CC BY 4.0 | https://github.com/pydsgz/IEMap/tree/4c3ede9cbe994bb3546044446e3b51a84efd514d/data (every .vtk file there; they are in Git LFS, so clone the repository with git lfs) |
+| research/inside/ear/shapes/membranes-in-zeta | IE-Map membranes fitted into the bone of OpenEar ZETA | CC BY 4.0 | nothing to fetch: made from the .vtk files of ../iemap, turned, scaled by 0.964 and bent to fit ../openear-zeta. The script for that was not kept, so the soft inner ear cannot be made again exactly |
 | research/inside/ear/shapes/openear-zeta | OpenEar library, specimen ZETA (right ear): surfaces and CT scan of a human temporal bone | CC BY 4.0 | https://github.com/geemod01/temporal-bone-atlas/releases/download/data/openear_zeta.tba |
+
+## The list of anatomical names
+
+For `tools/check_names.py`. The five PDFs of Terminologia Anatomica, second edition (FIPAT, 2019), are under CC BY-ND 4.0. `pdftotext` is part of Poppler.
+
+```
+mkdir -p research/names/ta2
+for n in 1 2 3 4 5; do
+  curl -o research/names/ta2/part-$n.pdf https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-$n.pdf
+  pdftotext -tsv research/names/ta2/part-$n.pdf research/names/ta2/part-$n.tsv
+done
+python3 -I tools/read_ta2.py research/names/ta2 research/names/ta2.json
+```
 
 ## Pictures
 
 Looked at while modeling. The eye page also takes the pixels of two of them (see ATTRIBUTION.md); its scripts need those files.
 
-| Folder | What | Licence | Address |
+| Folder | What | License | Address |
 |---|---|---|---|
 | research/heart/references/commons-human-heart-male-adult-autopsy | Human heart male adult autopsy (photograph, 13 March 2017) | CC0 1.0 Universal Public Domain Dedication | https://upload.wikimedia.org/wikipedia/commons/8/85/Human_heart_male_adult_autopsy.jpg |
 | research/heart/references/gray1918-p525-fig489-pericardial-sac-posterior-wall | Anatomy of the Human Body, 20th edition (1918), page 525. Fig. 489: Posterior wall of the pericardial sac, showing the lines of reflection of the serous pericardium on the great vessels | Public domain in the United States (published 1918) | https://archive.org/download/anatomyofhumanbo1918gray/page/n524.jpg |

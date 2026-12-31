@@ -1,4 +1,4 @@
-/* The page about the atlas: one column of text under a row of text tabs. Phone first. */
+/* The page about the atlas, and that of the licenses (../licences/): one column of text under its text tabs. Phone first. */
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 40px;
@@ -55,28 +55,25 @@ h1 {
   letter-spacing: -0.01em;
 }
 .ab-tabs {
-  position: sticky;
-  top: 0;
-  z-index: 1;
   display: flex;
+  flex-wrap: wrap;
   margin: 0 -16px;
-  overflow-x: auto;
-  scrollbar-width: none;
+  padding: 0 8px 8px;
   background: var(--bg);
   box-shadow: inset 0 -1px #2c2c31;
 }
 .ab-tabs a {
   flex: none;
-  padding: 16px;
+  padding: 10px 8px;
   color: #b9b9be;
   text-decoration: none;
 }
 .ab-tabs a:focus-visible {
   outline-offset: -4px;
 }
-.ab-tabs a[aria-current] {
-  color: var(--fg);
-  box-shadow: inset 0 -1px var(--accent);
+.ab-for {
+  margin: 0 0 24px;
+  color: #b9b9be;
 }
 section {
   padding-top: 48px;
@@ -97,6 +94,90 @@ section > :is(p, ul, ol) {
 li + li {
   margin-top: 8px;
 }
+section :is(p, li, code) {
+  overflow-wrap: anywhere; /* a long address breaks */
+}
+
+section > h3 {
+  margin: 32px 0 8px;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 600;
+}
+:is(.ab-credit, blockquote) {
+  margin: 0 0 16px;
+  padding-left: 16px;
+  border-left: 2px solid var(--accent);
+}
+
+/* ---- the licenses: long tables ---- */
+.ab-lic .wide {
+  margin: 0 0 24px;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  line-height: 20px;
+}
+:is(th, td) {
+  min-width: 88px;
+  max-width: 280px;
+  padding: 8px 16px 8px 0;
+  border-bottom: 1px solid #2c2c31;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: break-word;
+}
+th {
+  color: #b9b9be;
+  font-weight: 400;
+}
+.ab-lic pre {
+  margin: 0 0 24px;
+  font: inherit;
+  white-space: pre-wrap;
+}
+html:has(.ab-lic) {
+  scroll-behavior: auto; /* it is too long to glide through */
+}
+/* On a phone each row is a block: the name, and under it each cell with its heading beside it. */
+@media screen and (max-width: 899px) {
+  .ab-lic :is(table, tbody, tr) {
+    display: block;
+  }
+  .ab-lic tr {
+    padding: 12px 0;
+    border-bottom: 1px solid #2c2c31;
+  }
+  .ab-lic tr:has(th),
+  .ab-lic td:empty {
+    display: none;
+  }
+  .ab-lic td {
+    display: flow-root;
+    max-width: none;
+    padding: 2px 0 2px 122px;
+    border: 0;
+  }
+  .ab-lic td::before {
+    content: attr(data-head);
+    float: left;
+    width: 112px;
+    margin-left: -122px;
+    color: #b9b9be;
+  }
+  .ab-lic td:first-child {
+    display: block;
+    padding-left: 0;
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .ab-lic td:first-child::before {
+    content: none;
+  }
+}
 
 /* ---- known errors: a folded line for each page ---- */
 details {
@@ -114,6 +195,9 @@ summary {
   min-height: 52px;
   cursor: pointer;
   list-style: none;
+}
+.ab-lic summary {
+  justify-content: space-between;
 }
 summary::-webkit-details-marker {
   display: none;
@@ -198,9 +282,12 @@ details ul {
   }
   .ab-tabs {
     margin: 0 -80px;
-    padding: 0 80px;
+    padding: 0 64px;
     font-size: 16px;
     line-height: 24px;
+  }
+  .ab-tabs a {
+    padding: 16px;
   }
   section {
     max-width: 628px;
@@ -210,7 +297,13 @@ details ul {
     font-size: 32px;
     line-height: 40px;
   }
-  details h3 {
+  .ab-lic section {
+    max-width: none;
+  }
+  .ab-lic :is(section, details) > :not(.wide, h2, details) {
+    max-width: 628px;
+  }
+  :is(details h3, section > h3) {
     font-size: 18px;
     line-height: 28px;
   }
@@ -218,8 +311,75 @@ details ul {
     height: 44px;
   }
 }
+/* Where the tabs have room in one row, they stay in sight and tell what is being read. */
+@media (min-width: 900px) {
+  .ab-tabs {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+  }
+  .ab-tabs a[aria-current] {
+    color: var(--fg);
+    box-shadow: inset 0 -1px var(--accent);
+  }
+}
+@media (min-width: 900px) and (max-width: 1199px) {
+  .ab-lic .ab-tabs {
+    position: static;
+    padding-bottom: 8px;
+  }
+  .ab-lic .ab-tabs a[aria-current] {
+    box-shadow: none;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+}
+/* on paper: black on white, nothing to press; a table does not scroll there, so a long address breaks, or the last column would be cut off */
+@media print {
+  details::details-content {
+    content-visibility: visible;
+  }
+  :root {
+    color-scheme: light;
+    --bg: #fff;
+    --fg: #000;
+  }
+  body {
+    padding: 0;
+    background: #fff;
+    color: #000;
+    font-size: 10pt;
+    line-height: 1.4;
+  }
+  :is(.ab-head a:last-child, .ab-for, .ab-tabs, .ab-copy) {
+    display: none;
+  }
+  .ab-name em {
+    color: #fff;
+    print-color-adjust: exact;
+  }
+  :is(th, summary span) {
+    color: #000;
+  }
+  :is(section, .ab-lic section > *, .ab-lic details > *) {
+    max-width: none;
+  }
+  .ab-lic .wide {
+    overflow: visible;
+  }
+  :is(th, td) {
+    min-width: 0;
+    font-size: 8pt;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+  }
+  :is(tr, h2, h3) {
+    break-inside: avoid;
+  }
+  :is(h2, h3) {
+    break-after: avoid;
   }
 }

@@ -1,0 +1,169 @@
+/*
+ * One color for each body system, as flat as the fields of the home page (HUES in atlas.js says which page or system has which). They were chosen
+ * by measuring: any two of the eleven lie at least 15 apart (OKLab x 100), neighbors in the list at least 10 also for eyes that cannot tell red from green.
+ * --hue fills a field, a button or a square, --hue-ink is what is written on it, --hue-text the same color for words on the dark.
+ * Blue (--accent) stays the color of what is chosen on the model: no tissue looks like it, and in the color of its system a bone would not
+ * show at all and a liver would look ill. Beside the mouse the name carries the color instead.
+ */
+.ex,
+[data-hue] { --hue-ink: #17172b; --hue-text: var(--hue); --hue-dim: color-mix(in srgb, var(--hue) 60%, var(--sheet)); }
+.ex,
+[data-hue="butter"] { --hue: #ffd447; }
+[data-hue="bone"] { --hue: #f7f1e6; --hue-text: #e8cfa0; } /* as pale as the field it would pass for plain text */
+[data-hue="orange"] { --hue: #fc871e; }
+[data-hue="mint"] { --hue: #8be7b1; }
+[data-hue="sky"] { --hue: #68c5f8; }
+[data-hue="royal"] { --hue: #4a88da; --hue-text: #6fa3ec; }
+[data-hue="violet"] { --hue: #b88efc; }
+[data-hue="magenta"] { --hue: #e55aa1; --hue-text: #ef7cb8; }
+[data-hue="leaf"] { --hue: #58b954; }
+[data-hue="pink"] { --hue: #f1a7ba; }
+[data-hue="tan"] { --hue: #a0876a; --hue-text: #bba386; }
+[data-hue="peach"],
+.ex[data-sports] { --hue: #ffa877; }
+[data-hue="cobalt"],
+.ex[data-quiz] { --hue: #2446c8; --hue-ink: #fff; --hue-text: #9db0ff; }
+
+/* The head of a sheet is a field of that color. */
+.ex-sheet[data-field] {
+  overflow: hidden;
+}
+.ex-sheet[data-field] > :is(.ex-grab, .ex-sheet-head) {
+  --press: rgb(0 0 0 / 0.2);
+  background: var(--hue);
+  color: var(--hue-ink);
+}
+.ex-sheet[data-field] > .ex-sheet-head button { /* above the wide touch area of the handle */
+  position: relative;
+  z-index: 1;
+}
+.ex-sheet[data-field] > .ex-grab {
+  width: 100%;
+  height: 10px;
+  margin: 0;
+  border-radius: 0;
+}
+.ex-sheet[data-field] > .ex-grab::after {
+  content: "";
+  display: block;
+  width: 36px;
+  height: 4px;
+  margin: 0 auto;
+  border-radius: 2px;
+  background: currentcolor;
+  opacity: 0.45;
+  translate: 0 6px;
+}
+.ex-sheet[data-field] > .ex-sheet-body {
+  padding-top: 12px; /* with the handle: a muscle's origin, insertion and action must be in sight at 390 by 844 */
+}
+.ex[data-sports] .ex-sheet[data-field] > .ex-sheet-body {
+  padding-top: 6px; /* and here all six areas of a sport */
+}
+.ex-sheet[data-field] > .ex-sheet-head :is(.ex-sub, .ex-also, .ex-chip) {
+  color: inherit;
+}
+.ex-sheet[data-field] > .ex-sheet-head .ex-chip {
+  border-color: currentcolor;
+}
+.ex-sheet[data-field] > .ex-sheet-head .ex-name,
+.ex-sheet[data-field] > .ex-sheet-head .ex-name:hover {
+  color: inherit;
+}
+.ex-sheet[data-field] > .ex-sheet-head .ex-name > span {
+  text-decoration-color: currentcolor;
+}
+/* The ring of the keyboard, on everything that is a field. */
+:is(.ex-sheet[data-field] > .ex-sheet-head, .ex-sys:has([aria-pressed="true"].ex-sys-name)) :is(a, button):focus-visible,
+.ex-box .ex-act.ex-go:focus-visible,
+.ex-box .ex-door[aria-pressed="true"]:focus-visible {
+  outline-color: var(--hue-ink);
+}
+@media (hover: hover) {
+  .ex-sheet[data-field] > .ex-sheet-head button:hover {
+    background-color: rgb(0 0 0 / 0.1);
+  }
+}
+
+/* The bar: one color, that of the page. */
+.ex-bar svg {
+  color: var(--hue-text);
+}
+
+/* The name beside the mouse. */
+.ex-tag {
+  background: var(--hue);
+  color: var(--hue-ink);
+  border-color: transparent;
+}
+
+/* The list of systems: an open eye in the color of its system, the one alone on show as a field. The whole body has no color of its own there. */
+.ex-sys:not([data-shut]) .ex-eye {
+  color: var(--hue-text);
+}
+.ex-sys[data-hue="royal"] { --hue-text: var(--hue); } /* its eye stands right under the sky blue one of the vessels, so not lightened as words are */
+.ex-sys:not([data-shut]) .ex-eye path:first-child {
+  fill: currentColor;
+  stroke-width: 4; /* a full iris: a thin line shows too little of the color */
+}
+.ex-sys[data-hue=""] { --hue: var(--tile-2); --hue-ink: var(--fg); }
+.ex-sys:has([aria-pressed="true"].ex-sys-name),
+.ex-box .ex-door[aria-pressed="true"] {
+  --press: rgb(0 0 0 / 0.2);
+  background: var(--hue);
+  color: var(--hue-ink);
+  box-shadow: none;
+}
+.ex-sys:has([aria-pressed="true"].ex-sys-name) :is(.ex-eye, small),
+.ex-box .ex-door[aria-pressed="true"] svg {
+  color: inherit;
+}
+
+/* The search: a small square says where a name belongs; the models to look inside are fields. */
+.ex-hit-name b::before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 8px;
+  background: var(--hue);
+}
+.ex-hits .ex-hit-model {
+  background-color: var(--hue);
+  color: var(--hue-ink);
+  border-radius: 4px;
+}
+.ex-hits .ex-hit-models .ex-hit {
+  gap: 3px;
+  margin-bottom: 3px;
+}
+.ex-hits .ex-hit-model[aria-selected="true"] {
+  background-color: var(--hue);
+  box-shadow: inset 0 0 0 2px var(--bg), 0 0 0 2px var(--fg);
+}
+@media (hover: hover) {
+  .ex-sys[data-system]:not([data-hue=""], :has([aria-pressed="true"].ex-sys-name)):hover {
+    background: color-mix(in srgb, var(--hue) 14%, var(--sheet));
+  }
+  .ex-sys[data-system]:not([data-hue=""]) .ex-sys-name:hover {
+    background: none;
+  }
+  .ex-sys[data-system]:not([data-hue=""]):has([aria-pressed="true"].ex-sys-name) .ex-eye:hover {
+    background-color: rgb(0 0 0 / 0.1);
+  }
+  .ex-box .ex-hit-model:hover,
+  .ex-box .ex-act.ex-go:hover {
+    background-color: color-mix(in srgb, var(--hue) 86%, #fff);
+  }
+}
+
+@media (forced-colors: active) {
+  .ex-hit-name b::before { forced-color-adjust: none; }
+  .ex-bar svg:not(#x) { color: inherit; }
+  .ex-tag { border-color: CanvasText; }
+}
+@media print {
+  .ex:not(#x),
+  .ex [data-hue] { --hue-text: #000; }
+  .ex-sheet[data-field] > .ex-sheet-head { background: none; color: #000; }
+}

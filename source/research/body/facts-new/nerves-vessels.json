@@ -12,6 +12,16 @@
   "brachial-plexus": {
    "facts": [
     {
+     "label": "Trunks",
+     "value": "Middle: C7 alone. Above it, the superior: C5 with C6. Below it, the inferior: C8 with T1",
+     "source": "NV201"
+    },
+    {
+     "label": "Cords",
+     "value": "Called by the side of the axillary artery they lie on: lateral, medial and posterior",
+     "source": "NV201"
+    },
+    {
      "label": "Moves",
      "value": "The shoulder, arm and hand",
      "source": "NV2"
@@ -1706,8 +1716,13 @@
     },
     {
      "label": "Blood from",
-     "value": "Left half: inferior mesenteric artery. The rest: superior mesenteric artery",
-     "source": "NV96"
+     "value": "First two thirds: superior mesenteric artery. Last third: inferior mesenteric artery",
+     "source": "NV199"
+    },
+    {
+     "label": "In the embryo",
+     "value": "First two thirds from the midgut, last third from the hindgut; the arteries change there",
+     "source": "NV200"
     }
    ]
   },
@@ -3875,6 +3890,30 @@
    "licence": "Public domain in the United States (published 1918); the archive page states no licence",
    "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
    "accessed": "2026-12-29"
+  },
+  {
+   "id": "NV199",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Superior Mesenteric Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519560/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Marjorie V. Launico; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "NV200",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Inferior Mesenteric Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482156/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Kelly Van Fossen; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "NV201",
+   "title": "StatPearls: Anatomy, Head and Neck: Brachial Plexus",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK531473/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Lauren Polcaro, Matthew Charlick, Daniel T. Daly; Copyright © 2023, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-30"
   }
  ],
  "replaces": {

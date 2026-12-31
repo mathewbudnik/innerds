@@ -8,10 +8,11 @@ export const KINDS = ['find', 'name', 'fact'];
 const ASK = [['find,name', 'Find and name'], ['find', 'Find only'], ['name', 'Name only'], ['fact', 'Facts only'], ['find,fact', 'Find and facts'], ['name,fact', 'Name and facts'], ['find,name,fact', 'All three']];
 const MANY = [[10, '10'], [20, '20'], [40, '40'], [0, 'All']];
 const WHICH = [['all', 'All parts'], ['missed', 'Missed'], ['new', 'New']];
+const FEW = 40; // parts at most in a link that shows only these, for it holds them all by name
 const START = { ask: ['find', 'name'], many: 10, which: 'all' };
 
-/** topics: [{ id, title, sets }], regions: [{ id, name }]. A part that stands in two sets is chosen in both or in neither. */
-export function mountMaker(atlas, { topics, regions, knows, ready, questionsOf, start, look, due, kinds, note, show }) {
+/** topics: [{ id, title, sets }], regions: [{ id, name }], groups: the word groups of this page, [{ title, words, ids }]. A part that stands in two sets is chosen in both or in neither. */
+export function mountMaker(atlas, { topics, regions, groups, knows, ready, questionsOf, start, look, due, resume, kinds, note, show }) {
   const slots = topics.flatMap((t) => t.sets.flatMap((s) => s.items.map((item) => ({ topic: t, set: s, item }))));
   const idsOf = (list) => list.map((x) => x.item.id);
   const every = new Set(idsOf(slots));
@@ -50,6 +51,7 @@ export function mountMaker(atlas, { topics, regions, knows, ready, questionsOf, 
     while (!words.at(-1)) words.pop();
     return words.join('~');
   };
+  const address = () => new URL(`?quiz=${written()}`, location.href).href;
   /** Take up what an address says. False if nothing in it is known here. */
   const readFrom = (text) => {
     const [what = '', where = '', ask = '', many = '', which = ''] = text.split('~');
@@ -86,13 +88,18 @@ export function mountMaker(atlas, { topics, regions, knows, ready, questionsOf, 
     return from.filter(({ item }) => mix.picked.has(item.id) && (!mix.where.size || mix.where.has(item.region)) && !seen.has(item.id) && seen.add(item.id));
   };
   const questions = () => questionsOf(chosen(), mix.ask, mix.which);
+  /** What is ticked, by the names of its systems and sets, or of its parts if those are few. */
   const named = () => {
     if (whole([...every])) return topics.length > 1 ? 'Everything' : topics[0].title;
-    const full = topics.filter((t) => whole(of.get(t.id)));
-    const sets = topics.filter((t) => !full.includes(t)).flatMap((t) => t.sets).filter((s) => whole(of.get(s.id)));
-    const names = [...full, ...sets].map((x) => x.title);
+    const full = topics.filter((t) => whole(of.get(t.id)) && (t.id !== 'start' || same(mix.picked, short20())));
+    const sets = topics.filter((t) => t.id !== 'start' && !full.includes(t)).flatMap((t) => t.sets).filter((s) => whole(of.get(s.id)));
     const covered = new Set([...full, ...sets].flatMap((x) => of.get(x.id)));
-    return names.length && names.length < 3 && [...mix.picked].every((id) => covered.has(id)) ? names.map((name, i) => (i ? lower(name) : name)).join(' and ') : 'Your quiz';
+    const single = [...mix.picked].filter((id) => !covered.has(id)).map((id) => itemOf.get(id));
+    const names = [...full, ...sets, ...(single.length < 4 ? single.map((i) => ({ title: i.name })) : [])].map((x, i) => (i ? lower(x.title) : x.title));
+    if (!names.length) return 'Your quiz';
+    const more = names.length > 3 ? names.splice(2).length : 0;
+    const rest = more ? `${more} more` : single.length > 3 ? `${single.length} other parts` : names.length > 1 ? names.pop() : '';
+    return rest ? `${names.join(', ')} and ${rest}` : names[0];
   };
 
   // ---------------------------------------------------------------- the sheet
@@ -157,16 +164,23 @@ export function mountMaker(atlas, { topics, regions, knows, ready, questionsOf, 
       return tick(t.title, ids, { under: t.id, key: t.id, make });
     };
 
-    const menu = (title, list, get, set) => {
+    /** `can` says of a value whether there is anything to ask that way; else it is gray. */
+    const menu = (title, list, get, set, can = () => true) => {
       const node = el('select', { onchange: () => (set(node.value), paint()) }, list.map(([value, text]) => el('option', { value }, text)));
-      paints.push([node, () => (node.value = get())]);
+      paints.push([node, () => {
+        node.value = get();
+        for (const option of node.options) option.disabled = Boolean(mix.picked.size) && !can(option.value);
+      }]);
       return el('label', { class: 'ex-menu' }, el('span', {}, title), node);
     };
     const ways = ASK.filter(([k]) => k.split(',').every((x) => kinds.includes(x)));
+    const asks = (k) => questionsOf(chosen(), new Set([k]), 'all').length > 0;
     const menus = el('div', { class: 'ex-menus' },
-      menu('Ask me to', ways, () => KINDS.filter((k) => mix.ask.has(k)).join(), (v) => (mix.ask = new Set(v.split(',')))),
+      menu('Ask me to', ways, () => KINDS.filter((k) => mix.ask.has(k)).join(), (v) => (mix.ask = new Set(v.split(','))), (v) => v.split(',').every(asks)),
       menu('Questions', MANY.map(([n, text]) => [String(n), text]), () => String(mix.many), (v) => (mix.many = Number(v))),
-      menu('Include', WHICH, () => mix.which, (v) => (mix.which = v)));
+      menu('Include', WHICH, () => mix.which, (v) => (mix.which = v), (v) => questionsOf(chosen(), mix.ask, v).length > 0));
+    const noFacts = el('p', { class: 'ex-note' }, 'Fact questions exist for muscles, nerves and vessels only.');
+    paints.push([noFacts, () => (noFacts.hidden = !kinds.includes('fact') || !mix.picked.size || asks('fact'))]);
 
     const byEnter = (e) => e.key === 'Enter' && e.target.type === 'checkbox' && go.click(); // as in any form: no need to go through the whole list
     const list = el('div', { onkeydown: byEnter });
@@ -185,7 +199,11 @@ export function mountMaker(atlas, { topics, regions, knows, ready, questionsOf, 
       const hits = !words.length ? [] : slots.filter(({ topic, item }) => (topic.id !== 'start' || !home.has(item.id)) && !seen.has(item.id) && seen.add(item.id) && words.every((w) => ` ${[item.name, ...(item.pair[0].also ?? [])].join(' ').toLowerCase()}`.includes(` ${w}`)));
       found.hidden = !words.length;
       list.hidden = Boolean(words.length);
-      found.replaceChildren(...(hits.length ? hits.slice(0, 40).flatMap(({ set, item }) => tick(item.name, [item.id], { sub: set.title })) : words.length ? [el('p', { class: 'ex-note' }, 'No such part in the quiz.')] : []));
+      // Whole sets and word groups before the single parts, each to tick at one go; of two with the same parts only the first.
+      const fits = (names) => words.every((w) => ` ${names.join(' ').toLowerCase()}`.includes(` ${w}`));
+      const lots = !words.length ? [] : [...topics.flatMap((t) => (t.id === 'start' ? [] : t.sets.length > 1 ? [{ title: t.title, names: [t.title], ids: of.get(t.id), under: t.id }, ...t.sets.map((s) => ({ title: s.title, names: [s.title], ids: of.get(s.id), under: t.id }))] : [{ title: t.title, names: [t.title], ids: of.get(t.id), under: t.id }])), ...groups.map((g) => ({ ...g, names: [g.title, ...g.words] }))]
+        .filter((g) => g.ids.length > 1 && fits(g.names)).filter((g, i, all) => all.findIndex((x) => same(x.ids, g.ids)) === i).slice(0, 12);
+      found.replaceChildren(...(hits.length || lots.length ? [...lots.flatMap(({ title, ids, under }) => tick(title, ids, { under, key: `find ${title}`, make: () => ids.flatMap((id) => tick(itemOf.get(id).name, [id])) })), ...hits.slice(0, 40).flatMap(({ set, item }) => tick(item.name, [item.id], { sub: set.title }))] : words.length ? [el('p', { class: 'ex-note' }, 'No such part in the quiz.')] : []));
       paint();
     } });
 
@@ -213,16 +231,23 @@ export function mountMaker(atlas, { topics, regions, knows, ready, questionsOf, 
       list.append(open, inside);
     }).catch(() => {}); // then there is no way to them from here
 
-    const go = ready('', () => start(named(), questions(), mix.many || Infinity), true);
+    const goOn = resume();
+    const again = due(!goOn);
+    const go = ready('', () => start(named(), questions(), mix.many || Infinity), !goOn && !again); // one button leads: what was broken off, else what is due, else this quiz
     const first = ready('Look first', () => {
       const asked = new Set(questions().map((q) => q.item));
       look(named(), chosen().filter(({ item }) => asked.has(item)));
     });
     first.className = 'ex-word';
-    const link = el('button', { class: 'ex-word', type: 'button', onclick: async () => {
-      link.textContent = (await copy(new URL(`?quiz=${written()}`, location.href).href)) ? 'Copied' : 'Not copied';
-      setTimeout(() => (link.textContent = 'Copy link'), 1500);
-    } }, 'Copy link');
+    const copier = (text, url) => {
+      const node = el('button', { class: 'ex-word', type: 'button', onclick: async () => {
+        node.textContent = (await copy(url())) ? 'Copied' : 'Not copied';
+        setTimeout(() => (node.textContent = text), 1500);
+      } }, text);
+      return node;
+    };
+    const link = copier('Copy link', address);
+    const bare = copier('Copy link to these parts only', () => new URL(`?only=${chosen().flatMap(({ item }) => item.pair.filter((p) => !p.point).map((p) => p.id)).join()}`, location.href).href);
     const says = el('p', { class: 'ex-quiz-says', role: 'status' });
     paints.push([says, () => {
       const picked = chosen();
@@ -236,22 +261,31 @@ export function mountMaker(atlas, { topics, regions, knows, ready, questionsOf, 
       go.disabled = !ask;
       first.disabled = !n;
       link.disabled = !mix.picked.size;
-      says.textContent = !picked.length ? (mix.picked.size ? 'None of these parts are in that region.' : 'Nothing is ticked yet.') : !n ? questionsOf(picked, mix.ask, 'all').length && { missed: 'You have not missed any of these.', new: 'You have been asked all of these.' }[mix.which] || 'There are no such questions about these parts.' : items < picked.length ? `${items} of ${picked.length} ticked parts${place} ${left}.` : `${items} ${items > 1 ? 'parts' : 'part'} ticked${place}.`;
+      bare.hidden = !picked.length || picked.length > FEW || picked.some(({ item }) => item.pair[0].point);
+      const what = named() === 'Your quiz' ? '' : `${named()}: `;
+      const only = mix.ask.has('find') && mix.ask.has('name') && mix.which === 'all' ? picked.filter(({ item }) => !item.frame).length : 0;
+      const fewer = mix.many && n < mix.many ? (only ? ` ${only === items ? 'They' : `${only} of them`} can only be named, so there ${n > 1 ? `are ${n} questions` : 'is 1 question'}.` : ` That makes ${n} ${n > 1 ? 'questions' : 'question'}.`) : ''; // the button says fewer than the menu
+      says.textContent = !picked.length ? (mix.picked.size ? 'None of these parts are in that region.' : 'Nothing is ticked yet.') : !n ? questionsOf(picked, mix.ask, 'all').length && { missed: 'You have not missed any of these.', new: 'You have been asked all of these.' }[mix.which] || 'There are no such questions about these parts.' : items < picked.length ? `${what}${items} of ${picked.length} ticked parts${place} ${left}.${fewer}` : `${what}${items} ${items > 1 ? 'parts' : 'part'} ticked${place}.${fewer}`;
     }]);
 
+    const also = el('div', { class: 'ex-quiz-also' }, first, link, bare);
+    const low = matchMedia('(min-width: 560px) and (max-height: 499.98px)').matches; // a phone on its side: only the button that leads stands under the list
     atlas.openSheet('quiz', {
       title: 'Quiz',
       over: !atlas.wide(),
       body: [
-        due(),
+        goOn,
+        again,
         menus,
+        noFacts,
         el('label', { class: 'ex-tick-find' }, icon('search'), field),
         el('p', { class: 'ex-tick-head', 'aria-hidden': 'true' }, el('span', {}, 'Parts'), el('span', {}, 'You know')),
         found,
         list,
+        low ? [says, also] : null,
         el('p', { class: 'ex-note' }, note()),
       ],
-      foot: el('div', { class: 'ex-quiz-foot' }, says, go, el('div', { class: 'ex-quiz-also' }, first, link)),
+      foot: el('div', { class: 'ex-quiz-foot' }, low ? go : [says, go, also]),
     });
     paint();
   }
@@ -259,7 +293,7 @@ export function mountMaker(atlas, { topics, regions, knows, ready, questionsOf, 
   return {
     // for tools/check_quizmake.mjs
     every, picked: () => mix.picked, set: (change) => Object.assign(mix, change),
-    sheet, preview, written, readFrom, chosen, questions, named,
+    sheet, preview, written, address, readFrom, chosen, questions, named,
     /** Choose one topic afresh, and leave how it asks as it was. */
     topic: (ids) => {
       const known = ids.filter((id) => of.has(id));

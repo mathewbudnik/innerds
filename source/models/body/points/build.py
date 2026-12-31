@@ -12,11 +12,12 @@ from places import places, view
 from texts import TEXTS, CHAPTERS
 
 SEEN = '2026-12-29'
+LATER = dict.fromkeys(['G181', 'G931', 'S538507', 'S535432', 'S541026', 'G902', 'S531473'], '2026-12-30')
 ORDER = ['joint', 'landmark', 'space']
-SYSTEM = {'mediastinum': 'skeletal', 'pleural-cavity': 'respiratory', 'pericardial-cavity': 'circulatory', 'peritoneal-cavity': 'digestive'}
+SYSTEM = {'mediastinum': 'skeletal', 'pleural-cavity': 'respiratory', 'pericardial-cavity': 'circulatory', 'peritoneal-cavity': 'digestive', **dict.fromkeys(['superior-trunk', 'middle-trunk', 'inferior-trunk', 'lateral-cord', 'posterior-cord', 'medial-cord'], 'nervous')}
 # an opening is marked in its middle: how far, in mm, the nearest bone may lie
 OPEN = {'foramen-magnum': 20, 'obturator-foramen': 20, 'vertebral-foramen': 14, 'intervertebral-foramen': 9, 'foramen-ovale': 2,
-        'superior-orbital-fissure': 5, 'optic-canal': 5, 'foramen-rotundum': 5, 'hypoglossal-canal': 5, 'internal-acoustic-meatus': 5, 'mental-foramen': 5}
+        'superior-orbital-fissure': 5, 'optic-canal': 5, 'foramen-rotundum': 5, 'hypoglossal-canal': 5, 'internal-acoustic-meatus': 5, 'mental-foramen': 5, 'jugular-foramen': 7, 'carotid-canal': 4, 'stylomastoid-foramen': 4, 'foramen-spinosum': 3, 'foramen-lacerum': 2}
 P = places()
 
 
@@ -24,10 +25,10 @@ def source(key):
     n = key[1:]
     if key[0] == 'G':
         return dict(id=f'gray-1918-p{n}', title=f"Gray's Anatomy, 1918 edition, page {n}", url=f'https://archive.org/details/anatomyofhumanbo1918gray/page/{n}/mode/1up',
-                    licence='Public domain', credit='Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive', accessed=SEEN)
+                    licence='Public domain', credit='Henry Gray, Warren H. Lewis; Lea and Febiger, 1918; read in full text through the Internet Archive', accessed=LATER.get(key, SEEN))
     title, who, year = CHAPTERS[n]
     return dict(id=f'statpearls-nbk{n}', title=f'StatPearls: {title}', url=f'https://www.ncbi.nlm.nih.gov/books/NBK{n}/',
-                licence='CC BY-NC-ND 4.0; used for facts only, no text copied', credit=f'{who}; StatPearls Publishing LLC, {year}', accessed=SEEN)
+                licence='CC BY-NC-ND 4.0; used for facts only, no text copied', credit=f'{who}; StatPearls Publishing LLC, {year}' + ('; read through Europe PMC' if key in LATER else ''), accessed=LATER.get(key, SEEN))
 
 
 points, cited = [], {}

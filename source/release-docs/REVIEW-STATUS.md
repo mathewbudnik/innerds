@@ -12,7 +12,7 @@
 
 **Open.** Facts without a record of such a reading: {{open}}. A fact counts as open as soon as it is new, reworded or rests on another source, until a second reader has compared it. The record of what was read is kept fact by fact in `source/research/release/facts-read.json`.
 
-**Only the abstract.** For about {{abstract_only}} facts only the abstract of the paper could be read, not the paper itself. The licence line of the source, or its title, says so.
+**Only the abstract.** For about {{abstract_only}} facts only the abstract of the paper could be read, not the paper itself. The license line of the source, or its title, says so.
 
 **Gray 1918.** About {{gray_1918}} facts rest on Gray's Anatomy of 1918. Most anatomy has not changed since then, but ages, lengths and shares may have.
 

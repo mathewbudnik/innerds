@@ -8,6 +8,7 @@
 //   release/site/      what visitors get: any static server can show it; licences/ and review/ in it are made here from release-docs/
 //   release/source/    tools, build scripts, texts, names and notes to build it again (source/BUILD.md); downloaded files are only named
 //   release/*.md, LICENSE, CITATION.cff, review/, licences/     from release-docs/; words in {{double braces}} are filled in here
+//   release/.gitignore what the steps of source/BUILD.md put beside the files that are kept
 //   release/CHECK.txt  what the checks found
 //
 // It is built in <folder>.new and takes the place of the old one at the very end, so a crash leaves the old one as it was.
@@ -102,10 +103,11 @@ const html = (words, { link = (to) => to, prefix = '', tabs = false } = {}) => {
       out.push(`<h${level + 1} id="${prefix}${level > 1 ? slug(name) : ''}">${inline(name)}</h${level + 1}>`);
     } else if (line.startsWith('|')) {
       const cells = (l) => l.slice(1, -1).split(/(?<!\\)\|/).map((c) => inline(c.trim()));
+      const heads = cells(line).map((c) => c.replace(/<[^>]*>/g, '')); // on a phone each cell stands under the last with its heading beside it
       to('');
       out.push('<div class="wide"><table>', `<tr>${cells(line).map((c) => `<th scope="col">${c}</th>`).join('')}</tr>`);
       i++; // the line of dashes
-      while (next().startsWith('|')) out.push(`<tr>${cells(lines[++i]).map((c) => `<td>${c}</td>`).join('')}</tr>`);
+      while (next().startsWith('|')) out.push(`<tr>${cells(lines[++i]).map((c, k) => `<td data-head="${heads[k]}">${c}</td>`).join('')}</tr>`);
       out.push('</table></div>');
     } else if (/^(- |\d+\. )/.test(line)) {
       to(line.startsWith('-') ? 'ul' : 'ol');
@@ -305,19 +307,25 @@ write(
 const cell = (s) => String(s ?? '').replace(/\s+/g, ' ').replaceAll('|', '/').trim();
 const row = (...cells) => `| ${cells.map(cell).join(' | ')} |`;
 const downloads = { build: [], look: [] };
+// Where the address noted at the download leads nowhere, because that server hands out single files and not their folder.
+const PLACES = {
+  'research/inside/ear/shapes/iemap': 'https://github.com/pydsgz/IEMap/tree/4c3ede9cbe994bb3546044446e3b51a84efd514d/data (every .vtk file there; they are in Git LFS, so clone the repository with git lfs)',
+  'research/inside/ear/shapes/membranes-in-zeta': 'nothing to fetch: made from the .vtk files of ../iemap, turned, scaled by 0.964 and bent to fit ../openear-zeta. The script for that was not kept, so the soft inner ear cannot be made again exactly',
+};
 let leftOut = 0;
 for (const top of ['research/body', 'research/heart', 'research/inside'].filter((d) => fs.existsSync(at(d))))
   for (const f of files(at(top), (rel) => /(^|\/)(tmp|cache)(\/|$)/.test(rel)).filter((f) => path.basename(f) === 'SOURCE.json')) {
     const folder = path.posix.join(top, path.dirname(f));
     for (const s of [json(at(top, f))].flat()) {
       if (OFF_LIMITS.test(folder + JSON.stringify(s))) leftOut++;
-      else if (s.title) downloads[/\/references\/|\/pictures$/.test(folder) ? 'look' : 'build'].push(row(folder, s.title, s.licence, [s.download_url ?? s.file_url ?? s.url ?? s.page_url].flat()[0]));
+      else if (s.title) downloads[/\/references\/|\/pictures$/.test(folder) ? 'look' : 'build'].push(row(folder, s.title, s.licence, PLACES[folder] ?? [s.download_url ?? s.file_url ?? s.url ?? s.page_url].flat()[0]));
     }
   }
-const head = [row('Folder', 'What', 'Licence', 'Address'), '|---|---|---|---|'];
+const TA2 = ['mkdir -p research/names/ta2', 'for n in 1 2 3 4 5; do', '  curl -o research/names/ta2/part-$n.pdf https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-$n.pdf', '  pdftotext -tsv research/names/ta2/part-$n.pdf research/names/ta2/part-$n.tsv', 'done', 'python3 -I tools/read_ta2.py research/names/ta2 research/names/ta2.json'];
+const head = [row('Folder', 'What', 'License', 'Address'), '|---|---|---|---|'];
 write(
   path.join(source, 'DOWNLOADS.md'),
-  ['# Files to fetch again', '', 'None of these files is in this folder. Each has its own licence; read it before you use the file.', '', '## Shapes and data that the scripts read', '', ...head, ...downloads.build, '', '## Pictures', '', 'Looked at while modeling. The eye page also takes the pixels of two of them (see ATTRIBUTION.md); its scripts need those files.', '', ...head, ...downloads.look, ''].join('\n'),
+  ['# Files to fetch again', '', 'None of these files is in this folder. Each has its own license; read it before you use the file.', '', '## Shapes and data that the scripts read', '', ...head, ...downloads.build, '', '## The list of anatomical names', '', 'For `tools/check_names.py`. The five PDFs of Terminologia Anatomica, second edition (FIPAT, 2019), are under CC BY-ND 4.0. `pdftotext` is part of Poppler.', '', '```', ...TA2, '```', '', '## Pictures', '', 'Looked at while modeling. The eye page also takes the pixels of two of them (see ATTRIBUTION.md); its scripts need those files.', '', ...head, ...downloads.look, ''].join('\n'),
 );
 
 // ---- the documents ----
@@ -343,6 +351,7 @@ const inner = (s) =>
     .replace(/; not compared byte by byte/, '')
     .replace(/^(?:same folder: )?([a-z-]+\/v[\d.]+)$/, 'https://cdn.humanatlas.io/digital-objects/ref-organ/$1/metadata.json')
     .replace(/^its GitHub LICENSE and README$/, 'https://github.com/pydsgz/IEMap')
+    .replace(/\blicence\b/g, 'license')
     .replaceAll('web/', 'site/');
 const reword = fs.existsSync(at('research/release/reword.json')) ? json(at('research/release/reword.json')) : [];
 const stands = (r) => // is the old wording still on the page, or in the file it is made from, which is shipped too?
@@ -351,7 +360,7 @@ const tooClose = reword.filter(stands);
 const NOT_LISTED = /^(Other small libraries inside three\.js|The \d+ posters)$/; // the first are not shipped, the second are named under "Pictures and light"
 const sourceTable = (name) => {
   if (!tables[name]) fails.push(`research/release/assets.md has no table "${name}"`);
-  return [row('Source', 'Where used', 'Licence', 'Credit line', 'Changes', 'Address'), '|---|---|---|---|---|---|', ...(tables[name] ?? []).filter((r) => !NOT_LISTED.test(r.Source)).map((r) => row(...[r.Source, r['Where used'], r.Licence, r['Credit line as asked'], r['Changes made'], r.Address].map(inner)))];
+  return [row('Source', 'Where used', 'License', 'Credit line', 'Changes', 'Address'), '|---|---|---|---|---|---|', ...(tables[name] ?? []).filter((r) => !NOT_LISTED.test(r.Source)).map((r) => row(...[r.Source, r['Where used'], r.Licence, r['Credit line as asked'], r['Changes made'], r.Address].map(inner)))];
 };
 const shapesOf = (p) => (tables['3. Which files a visitor gets'] ?? []).find((r) => r.Page?.split(', ').includes(p))?.['Sources of shapes and pictures'];
 const attribution = [
@@ -361,9 +370,9 @@ const attribution = [
   '## Shapes', '', ...sourceTable('Shapes'), '',
   '## Pictures and light', '', ...sourceTable('Pictures, textures, lighting'), '', 'The pictures of the pages (`poster.jpg`) show our own models, so the credits of the page hold for them too.', '',
   '## Code, typeface and terms', '', ...sourceTable('Code, font, words'), '',
-  'The licence texts are in `licences/` and beside the files they belong to.', '',
+  'The license texts are in `licences/` and beside the files they belong to.', '',
   '## Page by page', '',
-  'The credits as each page shows them under More, About. The sources of the facts, with address and licence, stand on the page too and in its `manifest.json`; facts and sizes were taken from them, put in our own words, and no picture was taken from a modern paper or book. Some shapes were drawn anew after plates of old books; the table "Shapes" names them.' + (tooClose.length ? ` ${tooClose.length} short texts are still too close to their source and are about to be reworded.` : ''), '',
+  'The credits as each page shows them under More, About. The sources of the facts, with address and license, stand on the page too and in its `manifest.json`; facts and sizes were taken from them, put in our own words, and no picture was taken from a modern paper or book. Some shapes were drawn anew after plates of old books; the table "Shapes" names them.' + (tooClose.length ? ` ${tooClose.length} short texts are still too close to their source and are about to be reworded.` : ''), '',
   ...pages.flatMap((p) => {
     const m = manifests.get(p);
     if (!shapesOf(p)) open.push(`research/release/assets.md, section 3, says nothing on where the shapes of "${p}" come from`);
@@ -407,25 +416,72 @@ for (const f of documents) {
   write(path.join(out, f), text(at('release-docs', f)).replace(/\{\{(\w+)\}\}/g, (all, key) => (key in fill ? fill[key] : (fails.push(`release-docs/${f}: nothing to put for ${all}`), all))));
 }
 write(path.join(out, 'ATTRIBUTION.md'), attribution);
+write(
+  path.join(out, '.gitignore'),
+  ['# Written by source/tools/build_release.mjs: what the steps of source/BUILD.md make or fetch.', '/source/web/', '/source/node_modules/', '/source/package-lock.json', '/source/shots/', '/source/release/', '/source/release.new/', 'tmp/', '__pycache__/', '.DS_Store', '# downloads', '/source/research/names/ta2/', '/source/research/names/ta2.json', '/source/research/body/bp3d-notes/packed/', ...'glb npz npy vtk nrrd zip tba pdf csv g0* jpg JPG png webp'.split(' ').map((end) => `/source/research/**/*.${end}`), ''].join('\n'),
+);
 fs.renameSync(path.join(out, 'BUILD.md'), path.join(source, 'BUILD.md'));
 write(path.join(source, 'research/release/assets.md'), ['# Sources of shapes, pictures and code', '', ...['Shapes', 'Pictures, textures, lighting', 'Code, font, words'].flatMap((name) => [`### ${name}`, '', ...sourceTable(name).map((l) => l.replace(/^\| Source .*/, '| Source | Where used | Licence | Credit line as asked | Changes made | Address |')), '']), '## 3. Which files a visitor gets', '', '| Page | Sources of shapes and pictures |', '|---|---|', ...pages.map((p) => row(p, shapesOf(p) ?? '')), ''].join('\n'));
 // Credits, licence and the state of the review have to travel with the site: one page, licences/index.html.
 const released = (f) => text(path.join(out, f));
-const SECTIONS = { 'REVIEW-STATUS.md': 'review-status', 'KNOWN-GAPS.md': 'known-gaps', 'ATTRIBUTION.md': 'credits', 'LICENSE-MODELS.md': 'licence', LICENSE: 'code', 'ACCESSIBILITY.md': 'accessibility', 'CONTRIBUTING.md': 'help' };
-const NAMES = { 'REVIEW-STATUS.md': 'What has been checked', 'KNOWN-GAPS.md': 'What we know to be wrong or missing', 'ATTRIBUTION.md': 'Credits: whose shapes, pictures and code these are', 'LICENSE-MODELS.md': 'Licence of the models and texts', LICENSE: 'Licence of the code', 'ACCESSIBILITY.md': 'Accessibility', 'CONTRIBUTING.md': 'Report a mistake, help to make it better' };
+const SECTIONS = { 'LICENSE-MODELS.md': 'licence', LICENSE: 'code', 'ATTRIBUTION.md': 'credits', 'REVIEW-STATUS.md': 'review-status', 'KNOWN-GAPS.md': 'known-gaps', 'ACCESSIBILITY.md': 'accessibility', 'CONTRIBUTING.md': 'help' };
+const TABS = { use: 'Use it', licence: 'Models and texts', code: 'Code', credits: 'Credits', 'review-status': 'What has been checked', 'known-gaps': 'Known errors', accessibility: 'Accessibility', help: 'Help', texts: 'License texts' };
+const NAMES = { 'REVIEW-STATUS.md': 'What has been checked', 'KNOWN-GAPS.md': 'What we know to be wrong or missing', 'ATTRIBUTION.md': 'Credits: whose shapes, pictures and code these are', 'LICENSE-MODELS.md': 'License of the models and texts', LICENSE: 'License of the code', 'ACCESSIBILITY.md': 'Accessibility', 'CONTRIBUTING.md': 'Report a mistake, help to make it better' };
 const siteLink = (to) =>
   to.startsWith('../site/') ? to.replace('../site/', '../')
   : SECTIONS[to.replace('../', '')] ? `../licences/#${SECTIONS[to.replace('../', '')]}`
   : /(^|\/)quick\.md$/.test(to) ? '../review/' : /(^|\/)form\.md$/.test(to) ? '../review/#form' : /(^|\/)full\.md$/.test(to) ? '../review/full.html' : /(^|\/)students\.md$/.test(to) ? '../review/students.html'
   : /^(https?:|#)/.test(to) ? to : ''; // everything else is not on the site
+// It looks like web/about/ and takes its stylesheet and its script. What one may do stands first, with the credit line of LICENSE-MODELS.md.
+const creditLine = released('LICENSE-MODELS.md').match(/^> (.+)$/m)[1];
+/** What stands under each smaller heading, folded as the known errors on the page about the atlas are. */
+const folded = (page) => page.replace(/<h3 id="([^"]*)">(.*)<\/h3>\n([\s\S]*?)(?=<h3 |$)/g, '<details id="$1"><summary>$2</summary>\n$3</details>\n');
+const parted = (id, title, ...lines) => `<section id="${id}">\n<h2>${title}</h2>\n${lines.join('\n')}\n</section>`;
 write(
   path.join(site, 'licences/index.html'),
-  htmlPage('Credits, licences and what has been checked', [
-    '<p><a href="../">Back to the atlas</a></p>',
-    `<ul>${Object.entries(SECTIONS).map(([f, id]) => `<li><a href="#${id}">${NAMES[f]}</a></li>`).join('')}<li><a href="../review/">For teachers of anatomy: look it over in 45 minutes</a></li></ul>`,
-    ...Object.entries(SECTIONS).map(([f, id]) => (f === 'LICENSE' ? `<h2 id="${id}">${NAMES[f]}</h2>\n<pre>${safe(released(f))}</pre>` : html(released(f), { link: siteLink, prefix: id }))),
-    `<h2 id="texts">Licence texts of the code of others</h2>\n<ul>${[...Object.values(licenceTexts), 'vendor/fonts/chivo/OFL.txt'].map((f) => `<li><a href="../${f}">${f}</a></li>`).join('')}</ul>`,
-  ].join('\n')),
+  `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121214">
+<title>Licenses and credits: Innerds</title>
+<meta name="description" content="What you may do with the pictures, texts and models, whose work is in them, and what has been checked.">
+<link rel="icon" href="../icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../icons/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="manifest" href="../app.webmanifest">
+<script type="module" src="../kit/offline.js"></script>
+<link rel="stylesheet" href="../kit/explorer.css">
+<link rel="stylesheet" href="../about/about.css">
+</head>
+<body class="ab-lic">
+<header class="ab-head"><a class="ab-name" href="../" aria-label="Innerds, home"><em>In</em>nerds</a><a href="../about/">About</a></header>
+<main>
+<h1>Licenses and credits</h1>
+<nav class="ab-tabs" aria-label="On this page">${Object.entries(TABS).map(([id, name]) => `<a href="#${id}">${name}</a>`).join('')}</nav>
+${[
+    parted(
+      'use', 'Use it',
+      '<p>You may print, copy, show, change and share the pictures, texts and models, also in slides and worksheets, also for money. Put this line with them, and say so if you changed something:</p>',
+      html(`> ${creditLine}`),
+      '<p>If you take a model, add the <a href="#credits">credits of its page</a>. The <a href="#code">code</a> is free too, under the MIT license.</p>',
+      '<p>A few things belong to others and have terms of their own: <a href="#licence">Models and texts</a> lists them.</p>',
+    ),
+    ...Object.entries(SECTIONS).map(([f, id]) =>
+      parted(
+        id, NAMES[f],
+        f === 'LICENSE' ? `<pre>${safe(released(f))}</pre>` : (id === 'licence' ? String : folded)(html(released(f).replace(/^# .*\n/, '').replace(/^Written by .*\n/m, ''), { link: siteLink, prefix: `${id}-` })), // the terms themselves stand open
+        ...(id === 'review-status' ? ['<p><a href="../review/">For teachers of anatomy: look it over in 45 minutes</a></p>'] : []),
+      ),
+    ),
+    parted('texts', 'License texts of the code of others', `<ul>${[...Object.values(licenceTexts), 'vendor/fonts/chivo/OFL.txt'].map((f) => `<li><a href="../${f}">${f}</a></li>`).join('')}</ul>`),
+  ].join('\n')}
+</main>
+<script type="module" src="../about/tabs.js"></script>
+</body>
+</html>
+`,
 );
 // The review pack as pages with room to write. Nothing typed there is sent or kept.
 // A box prints only the lines that fit into it, so on paper its words stand in its place as plain text.

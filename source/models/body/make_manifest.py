@@ -72,7 +72,7 @@ for path in sorted(glob.glob(f'{ROOT}/research/body/facts-new/*.json')):
         assert not set(new_texts) & set(more_rows), 'two batches add rows to one part'
         more_rows.update(new_texts)
         told_now.update(batch['replaces'])
-        cards += [{'id': i, 'title': g['title'], 'ids': g['ids'], 'facts': [{**f, 'source': ids[f['source']]} for f in g['facts']]} for i, g in batch.get('groups', {}).items() if i != 'thigh-back']  # the same three muscles as the hamstrings
+        cards += [with_ids({'id': i, **g}, ids) for i, g in batch.get('groups', {}).items() if i != 'thigh-back']  # the same three muscles as the hamstrings
     else:
         assert not set(new_texts) & set(facts['parts']), 'described twice'
         facts['parts'].update(new_texts)
@@ -81,7 +81,7 @@ for path in sorted(glob.glob(f'{ROOT}/research/body/facts-new/*.json')):
 study = json.load(open(f'{ROOT}/research/body/study.json'))
 more_cards = json.load(open(f'{ROOT}/research/body/cards-more.json'))
 ids = taken_in(more_cards['sources'])
-cards += [{'id': i, **g, 'facts': [{**f, 'source': ids[f['source']]} for f in g['facts']]} for i, g in more_cards['groups'].items()]
+cards += [with_ids({'id': i, **g}, ids) for i, g in more_cards['groups'].items()]
 
 # Joints, landmarks and spaces: names and texts without a shape (models/body/points/build.py).
 points_at = f'{HERE}/points'
@@ -168,7 +168,7 @@ WRONG = {'femoral-nerve', 'sphenomandibular-ligament', 'hypoglossal-nerve', 'olf
 # A piece of these was added or redrawn, as their notes say.
 PARTIAL = set('''aorta femoral-artery carotid-artery jugular-vein eye-socket-nerves linea-alba inner-intercostal-muscles adductor-pollicis extensor-digitorum erector-spinae vertebral-arteries small-aorta-branches
     chest-wall-veins femoral-vein ulnar-artery hand-veins anal-sphincter rectum coronary-arteries heart-veins submandibular-gland portal-vein celiac-arteries urethra rib-cartilages superior-mesenteric-artery iliac-arteries
-    sympathetic-trunk'''.split())
+    sympathetic-trunk ears skin'''.split())
 # What the notes of the pieces do not say.
 MORE_NOTE = {'azygos-veins': 'In this body the azygos vein lies up to 5 mm inside some thoracic vertebrae; in life it runs on their front.',
              'carotid-artery': 'In this body it lies in front of the lower end of the thyroid gland; in life the gland lies in front of it.',
@@ -176,6 +176,8 @@ MORE_NOTE = {'azygos-veins': 'In this body the azygos vein lies up to 5 mm insid
              'popliteal-artery': 'In this body it forks lower than usual: the anterior tibial artery leaves it about 5 cm (2 in) below the head of the fibula.',
              'anterior-tibial-artery': 'In this body it starts lower than usual, about 5 cm (2 in) below the head of the fibula.',
              **dict.fromkeys(['inferior-vena-cava', 'iliac-veins'], 'In this body the two common iliac veins join in front of the fourth lumbar vertebra, one higher than usual.'),
+             'ears': "Shown as bare cartilage, so without the earlobe, which belongs to the skin. The lower edge is approximate, drawn after figures in Gray's Anatomy of 1918.",
+             'skin': 'Not as measured everywhere: the groin is smoothed over, a deep fold in the left thigh is replaced by the shape of the right one, and both calves are pushed outward by up to 14 mm, because the calf muscles came through.',
              'adductor-magnus': 'In this body its lowest tendon ends about 7 mm short of the adductor tubercle, which it reaches in life.'}
 
 NOT_SHOWN = {'ethmoid': 'Not shown: the sinuses, hollows full of air in this and other bones around the nose.',
@@ -309,11 +311,12 @@ for pid, p in info.items():
 parts.sort(key=lambda p: LABELS.index(p['id']) if p['id'] in LABELS else 99)
 
 SEE_BONES = {'nervous', 'circulatory', 'respiratory', 'digestive', 'urinary', 'endocrine', 'lymphatic', 'reproductive'}  # systems that show the skeleton around them as glass
+PLAIN = {'skeletal': 'skeleton and joints', 'nervous': 'brain and nerves', 'circulatory': 'heart and vessels', 'respiratory': 'breathing', 'digestive': 'food and digestion', 'urinary': 'kidneys, bladder', 'endocrine': 'hormone glands', 'lymphatic': 'lymph and defense', 'skin': 'skin'}  # everyday words for the systems list
 systems = [{'id': 'whole', 'name': 'Whole body', 'detail': 'Muscles on one side, what they cover on the other', 'view': {'azimuth': 24, 'elevation': 3}}]  # turned a little, so that he does not stare at who opens the page
 for k, (name, detail, also) in SYSTEMS.items():
     if any(k in p['systems'] for p in parts):
         name = NAMES['chip'].get(name, (name,))[0]
-        systems.append({'id': k, 'name': name, 'title': f'{name} system', 'detail': detail, **({'also': also} if also else {}), **({'through': ['skeletal', *(['jejunum', 'ileum'] if k == 'circulatory' else [])]} if k in SEE_BONES else {})})
+        systems.append({'id': k, 'name': name, 'title': f'{name} system', 'detail': detail, **({'plain': PLAIN[k]} if k in PLAIN else {}), **({'also': also} if also else {}), **({'through': ['skeletal', *(['jejunum', 'ileum'] if k == 'circulatory' else [])]} if k in SEE_BONES else {})})
     if k == 'reproductive':  # this body is a man's: a woman's organs have a page of their own, and so have his
         doors = [{'id': o, 'name': n, 'open': f'../{o}/manifest.json', 'openAt': organ_fit(o, theirs, PELVIS)} for o, n, theirs in (('female', 'Female', ['pelvis']), ('female-pelvis', 'Female, in place', ['pelvis', 'pelvis-left']), ('male', 'Male', ['pelvis'])) if finished(o)]
         if doors:
@@ -325,7 +328,7 @@ cited = {x for p in parts + points + cards for x in p.get('sources', []) + [f['s
 manifest = {
     'id': 'body', 'order': 1, 'title': 'The human body', 'kicker': 'Life size', 'category': 'The body', 'checked': checked,
     'blurb': 'A whole man, system by system. Choose a system, zoom in, tap any bone, muscle, vessel or organ to see what it is, and look inside the parts that have a model of their own.',
-    'model': 'model.glb', 'tissue': {'lung': {'mottle': .2, 'over': 6, 'relief': .12, 'fine': 1.2, 'fields': [15, .7], 'ink': '#885860'}, 'cornea': {'clear': [.03, .42], 'mottle': 0, 'over': 1, 'relief': 0, 'fine': 1}, 'bursa': {'clear': [.06, .5], 'mottle': 0, 'over': 1, 'relief': 0, 'fine': 1}, 'hypothalamus': {'mottle': .12, 'over': 5, 'relief': .14, 'fine': 1}}, 'environment': '../env/studio_small_08_1k.hdr', 'environmentIntensity': 0.55, 'autoRotate': False, 'context': 0.07,
+    'model': 'model.glb', 'tissue': {'lung': {'mottle': .2, 'over': 6, 'relief': .12, 'fine': 1.2, 'fields': [15, .7], 'ink': '#885860'}, 'cornea': {'clear': [.03, .42], 'mottle': 0, 'over': 1, 'relief': 0, 'fine': 1}, 'bursa': {'clear': [.06, .5], 'mottle': 0, 'over': 1, 'relief': 0, 'fine': 1}, 'hypothalamus': {'mottle': .12, 'over': 5, 'relief': .14, 'fine': 1}, 'ligament': {'strands': [1, .32], 'glint': [.06, .06, .06]}}, 'environment': '../env/studio_small_08_1k.hdr', 'environmentIntensity': 0.55, 'autoRotate': False, 'context': 0.07,
     'keyLight': {'azimuth': -34, 'elevation': 38, 'intensity': 2.4, 'color': '#fff3e6', 'follow': True},
     'camera': {'azimuth': 0, 'elevation': 3, 'fov': 24}, 'scale': 'Life size: this body stands 1.72 m tall',
     'home': 'whole', 'systems': systems, 'parts': parts, 'points': points, 'cards': cards, **({'threads': {'file': 'threads.glb', 'system': 'nervous'}} if FINE else {}),
@@ -347,6 +350,7 @@ manifest = {
                 {'id': 'A3', 'title': 'BodyParts3D: 3D structure database for anatomical concepts (Nucleic Acids Research, 2009)', 'url': 'https://pmc.ncbi.nlm.nih.gov/articles/PMC2686534/', 'licence': 'CC BY-NC 2.0 UK; read for facts only', 'credit': 'Nobutaka Mitsuhashi and others'}] + [source for source in facts['sources'] + list(piece_sources.values()) if source['id'] in cited],
     'credits': ['Shapes: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html). Joined, thinned, smoothed at the groin and painted for this page.',
                 'Lungs: Browne, Kristen, and Heidi Schlehlein. 2024. "3D Reference Organ for Lung, Male v1.4." https://doi.org/10.48539/HBM532.KLZD.394 HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human Male, courtesy of the U.S. National Library of Medicine. Changed: bent to fit this chest, painted.',
+                'Ears: F. Brinkmann and others, The FABIAN head-related transfer function data base, TU Berlin 2017, https://doi.org/10.14279/depositonce-5718.5, CC BY 4.0. Changed: right ear cut out, given a thickness, reduced, scaled and mirrored for the left.',
                 "Skin areas of the nerves and the pale middle of the diaphragm drawn after plates in Gray's Anatomy, 20th edition, 1918.",
                 'Terms: Medical Subject Headings (MeSH), 2027 version, courtesy of the U.S. National Library of Medicine, which has not reviewed or endorsed this page.'],
 }

@@ -5,16 +5,18 @@ lacks them (PIECES below) join here. Writes arrays for step 2 (simplify.mjs).
     tools/blender-run.sh -P models/body/prepare.py -- models/body/tmp
 """
 import json, os, re, sys
+import bmesh, bpy
 import numpy as np
+from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 from mathutils.kdtree import KDTree
 
 ROOT = os.getcwd()
 OUT = os.path.join(ROOT, sys.argv[sys.argv.index('--') + 1])
-sys.path[:0] = [f'{ROOT}/tools', f'{ROOT}/models/body', f'{ROOT}/models/body/last-mends/muscles']
+sys.path[:0] = [f'{ROOT}/tools', f'{ROOT}/models/body', f'{ROOT}/models/body/last-mends/muscles', f'{ROOT}/models/body/last-mends/roles']
 import bp3d, parts as P  # noqa: E402
 from arrays import Arrays, meshes, weld, without_crumbs  # noqa: E402
-import mend, mends  # noqa: E402
+import mend, mends, tints as tissues  # noqa: E402
 
 made, left_out, forgotten = P.parts()
 assert not forgotten, [e['name'] for e in forgotten]
@@ -34,6 +36,11 @@ for folder in PIECES:
             if key + '|t' in d.files:
                 tints[key] = d[key + '|t']
         print('PIECE', folder, 'reshapes', len({k.split('|')[0] for k in d.files}), 'shapes')
+for name in ('roles', 'cheek'):  # ears, masseters and nose; zygomatic muscles and parotid glands: made better after the pieces (roles.py and cheek.py there)
+    d = np.load(f'{ROOT}/models/body/last-mends/roles/{name}.npz')
+    reshaped.update({k[:-2]: (d[k], d[k[:-1] + 'f']) for k in d.files if k.endswith('|v')})
+    tints.update({k[:-2]: d[k] for k in d.files if k.endswith('|t')})
+skin_ears = reshaped.pop('skin-ears')  # the skin of the source has no ears
 gone = {key for key, (_, f) in reshaped.items() if not len(f)}
 reshaped = {key: made_new for key, made_new in reshaped.items() if key not in gone}
 
@@ -61,16 +68,21 @@ def neutral(v, f):
         v[region] = (total / count)[region]
     print('SKIN points made neutral:', region.sum())
     # There is a deep fold in the sculpted left thigh, there by mistake, which cuts in behind the nerve. Its front takes the shape of the right thigh.
+    # The skin is a shell 2 mm thick: its outer face follows the outer face there and its inner face the inner one, or the inside would show through.
     mirrored = BVHTree.FromPolygons((v * (-1, 1, 1)).tolist(), f[:, ::-1].tolist())
+    outer = mend.facing(v, f)[:, 1] < 0
     front = np.flatnonzero((v[:, 0] > .015) & (v[:, 0] < .13) & (v[:, 2] > .43) & (v[:, 2] < .72) & (v[:, 1] < -.07))
     ease = lambda x, a, b: (lambda t: t * t * (3 - 2 * t))(np.clip((x - a) / (b - a), 0, 1))
     share = ease(v[front, 2], .43, .48) * ease(-v[front, 2], -.72, -.67) * ease(-v[front, 1], .07, .11) * ease(v[front, 0], .015, .03) * ease(-v[front, 0], -.13, -.115)
     most = 0
     for i, much in zip(front, share):
-        at = mirrored.ray_cast((v[i, 0], -.4, v[i, 2]), (0, 1, 0), .5)[0]
-        if at is not None and much > 0:
-            most = max(most, abs(at.y - v[i, 1]) * much)
-            v[i, 1] += (at.y - v[i, 1]) * much
+        if much > 0:
+            at, facing, *_ = mirrored.ray_cast((v[i, 0], -.4, v[i, 2]), (0, 1, 0), .5)
+            while at is not None and (facing.y < 0) != outer[i]:
+                at, facing, *_ = mirrored.ray_cast(at + Vector((0, 1e-6, 0)), (0, 1, 0), .5)
+            if at is not None:
+                most = max(most, abs(at.y - v[i, 1]) * much)
+                v[i, 1] += (at.y - v[i, 1]) * much
     print(f'SKIN left thigh after the right one: {len(front)} points, moved by up to {most * 1000:.1f} mm')
     return v, f
 
@@ -97,6 +109,32 @@ def chin(v):
                           for of in (lambda r: r[:, 1].max(), lambda r: (r[:, 0].max() + r[:, 0].min()) / 2, lambda r: np.ptp(r[:, 0]) / 2))
     side = (v[:, 0] - middle) / wide
     return np.stack([middle + (v[:, 0] - middle) * (1 + .12 * np.sin(np.pi * t) - .15 * t ** 3), back + (v[:, 1] - back) * (1 - .8 * t ** 1.5) - .0006 * t, v[:, 2] + .0032 * side ** 2 * t ** 2], 1)
+
+
+def on_chin(v, f):
+    """The twigs of artery and nerve that climb the chin ended in the air, up to 12 mm before it: laid on the bone."""
+    share = lambda v: eases(-v[:, 2], -1.446, -1.439) * eases(-v[:, 1], .15, .158) * eases(-abs(v[:, 0]), -.027, -.021)
+    me = bpy.data.meshes.new('twigs')
+    me.from_pydata(v.tolist(), [], f.tolist())
+    bm = bmesh.new()
+    bm.from_mesh(me)
+    near = share(v) > 0  # more points there first, or a twig could not bend round the chin
+    bmesh.ops.subdivide_edges(bm, edges=[e for e in bm.edges if near[[p.index for p in e.verts]].any() and e.calc_length() > .0015], cuts=5)
+    bmesh.ops.triangulate(bm, faces=bm.faces)
+    bm.verts.index_update()
+    v, f = np.array([p.co for p in bm.verts], float), np.array([[p.index for p in t.verts] for t in bm.faces])
+    bm.free()
+    bpy.data.meshes.remove(me)
+    jaw = BVHTree.FromPolygons(*(a.tolist() for a in weld(*bp3d.arrays('FJ3289'))[:2]))
+    at = np.flatnonzero(np.min(np.linalg.norm(v[:, None] - v[share(v) > 0][None, ::4], axis=2), 1) < .005)
+    for _ in range(6):
+        w = np.exp(-(np.linalg.norm(v[at][:, None] - v[at][None], axis=2) / .0015) ** 2)
+        w /= w.sum(1, keepdims=True)
+        core = w @ v[at]  # about the middle line: all round a twig the same way, so that it stays round
+        way = np.array([np.array(jaw.find_nearest(p)[0]) - p for p in core])
+        far = np.linalg.norm(way, axis=1, keepdims=True).clip(1e-9)
+        v[at] += w @ (way * np.clip(1 - .0009 / far, 0, 1) * share(core)[:, None]) * .7
+    return v, f
 
 
 PLATE = [(252, 75), (285, 62), (322, 60), (360, 64), (390, 80), (397, 105), (385, 128), (400, 133), (430, 132), (462, 150), (490, 185), (508, 230), (515, 275), (505, 310), (480, 325), (455, 312), (435, 285), (420, 255),
@@ -181,7 +219,7 @@ TRUNKS = [('FJ3411 FJ3413 FJ3427 FJ3417 FJ3479 FJ3579 FJ3483 FJ3564 FJ2216 FJ226
           ('FJ3645 FJ3482 FJ3583 FJ3486 FJ3587 FJ3485 FJ3585 FJ2217 FJ2269 FJ2218 FJ2313 FJ2270 FJ2341', {}), ('FJ2220 FJ2228', {}), ('FJ2272 FJ2280', {}), ('FJ3577 FJ3578', {'step': .0003}),
           ('FJ3078 FJ3081 FJ3117 FJ3095 FJ3076 FJ3594', {}), ('FJ3079 FJ3123 FJ3096', {'step': .0004}),
           ('FJ1760 FJ1768 FJ1780 FJ1808 FJ1815 FJ1828 FJ1796', {'step': .0004, 'gap': .001, 'rounds': 12, 'reach': .002, 'near': .002}),  # the hypothalamus with the pituitary gland on its stalk
-          ('FJ3441 FJ3659 FJ3465 FJ3566 FJ3484 FJ3568 FJ2102 FJ2144 FJ2117 FJ2171 FJ3469 FJ3470 FJ3471 FJ3522 FJ3523 FJ3524 FJ3531 FJ3570 FJ3571 FJ3572 FJ3607 FJ3608 FJ3609 FJ3616 FJ2118 FJ2183 FJ2187 FJ2173 FJ2193 FJ2200', GROIN),
+          ('FJ3441 FJ3659 FJ3477 FJ3465 FJ3566 FJ3484 FJ3568 FJ2102 FJ2144 FJ2117 FJ2171 FJ3469 FJ3470 FJ3471 FJ3522 FJ3523 FJ3524 FJ3531 FJ3570 FJ3571 FJ3572 FJ3607 FJ3608 FJ3609 FJ3616 FJ2118 FJ2183 FJ2187 FJ2173 FJ2193 FJ2200', GROIN),
           ('nerves:left-sciatic-nerve:22 nerves:left-tibial-nerve:26 nerves:left-common-fibular-nerve:6', SCIATIC), ('nerves:right-sciatic-nerve:51 nerves:right-tibial-nerve:55 nerves:right-common-fibular-nerve:35', SCIATIC)]
 HELD = {sid: None for sids, _ in TRUNKS for sid in sids.split() if ':' in sid}  # those of them that come from a piece
 
@@ -214,10 +252,11 @@ def slimmer(v, f):
     return np.stack([v[:, 0], y + (v[:, 1] - y) * (1 - .3 * t), z + (v[:, 2] - z) * (1 - .15 * t)], 1), f
 
 
+KIDNEY = lambda v, f: (lambda r: (mend.calmed(*r, 30), r[1]))(mend.rounded(v, f))  # coarse in the source: its corners showed in the outline and tore the shine
 # Single shapes that miss what they run into, stand out of it by a hair, or have a pocket
 AMENDED = {
     'FJ3477': moved((0, .008, 0), lambda x, y, z: eases(-x, -.002, .014)),  # the left renal vein: into the side of the vena cava, not along its front
-    'FJ3476': slimmer,
+    'FJ3476': slimmer, 'FJ3145': KIDNEY, 'FJ3147': KIDNEY,
     'FJ2103': moved((0, .0006, 0), lambda x, y, z: eases(z, .775, .785)), 'FJ3580': moved((0, .0005, 0), lambda x, y, z: eases(z, 1.083, 1.085)),
     **{sid: moved((0, -.001, 0), lambda x, y, z: eases(-x, -.052, -.047) * eases(z, 1.218, 1.223) * eases(-z, -1.24, -1.235)) for sid in ('FJ2950', 'FJ2955')},
     'FJ2455': lambda v, f: mends.squared(v, f, (-.0854, -.0652, 1.1749), (-.68, -.2, -.7)),  # cut short where it is still a round tube inside the lung
@@ -246,6 +285,8 @@ for folder in PIECES:
         else:
             v, f, t = weld(v, f, tendon(ob, len(v)))
         t = painted(pid, v, f) if t is None else t
+        if pid.endswith(('-facial-artery', '-trigeminal-nerve')):
+            v, f = on_chin(v, f)
         if pid.endswith('-mentalis'):
             v, f = mend.rounded(v, f)
             v, t = mend.calmed(chin(v), f, 6), None
@@ -399,6 +440,7 @@ for pid, p in made.items():
             v, f = neutral(v, f)
             for side, k in (('left', 1), ('right', -1)):
                 v, f = mends.loosened(v, f, [whole(s) for m in ('gastrocnemius', 'soleus') for s, _ in made[f'{side}-{m}']['shapes']], k)
+            v, f, light, beside = mends.hollowed(v, f, skin_ears[0].astype(float), skin_ears[1])
         if pid.endswith('-eye'):
             v, f = mend.creased(v, f)
         way = None
@@ -406,10 +448,13 @@ for pid, p in made.items():
             way, n = np.array([.182 if pid.startswith('left') else -.182, -.085, 1.262]) - v, mend.facing(v, f)
             way -= n * np.einsum('ij,ij->i', way, n)[:, None]
             way /= np.linalg.norm(way, axis=1, keepdims=True).clip(1e-9)
-        body.add(sid, pid, material, v, f, painted(pid, v, f), way)
+        body.add(sid, pid, material, v, f, painted(pid, v, f), way, normal=light if pid == 'skin' else None)
+        if pid == 'skin':
+            body.h[-1][beside] = 0  # the edge lies hidden under the ear: no crease to paint darker
     if forks:
         v, f = mend.joined([mend.rounded(*s) for s in forks], .0003)
         body.add(f'{pid}:forks', pid, p['material'], mend.calmed(v, f, 20), f)
+body.add('skin-ears', 'skin', 'skin', skin_ears[0].astype(float), skin_ears[1])
 assert set(reshaped) <= asked, ('reshaped, but not in use', set(reshaped) - asked)
 shapes_of = lambda want: [k for k, s in enumerate(body.index.values()) if s['part'] in want]
 for deep, covers in TUCKED.items():
@@ -418,6 +463,9 @@ for deep, covers in TUCKED.items():
         before, body.v[k] = body.v[k], mend.tucked(body.v[k], body.f[k], covers, .0015)
         far = np.linalg.norm(body.v[k] - before, axis=1) * 1000
         print(f'TUCKED {deep}: {(far > .01).sum()} points of {len(far)}, up to {far.max():.1f} mm')
+covers = [BVHTree.FromPolygons(body.v[k].tolist(), body.f[k].tolist()) for k in shapes_of(['ears'])]
+for k in shapes_of(['left-parotid-gland', 'right-parotid-gland']):  # their tops came up through the floor of the ear
+    body.v[k] = mend.tucked(body.v[k], body.f[k], covers, .0008)
 covers = [BVHTree.FromPolygons(body.v[k].tolist(), body.f[k].tolist()) for k in shapes_of(['pharynx'])]
 for k in shapes_of(['larynx']):  # two corners of the cartilage came through the back wall of the throat
     body.v[k] = mends.tucked_at(body.v[k], body.f[k], covers, [((side * .0155, -.0925, z), (0, 1, 0)) for side in (1, -1) for z in (1.396, 1.402, 1.408, 1.414, 1.42, 1.429)])
@@ -433,4 +481,5 @@ if fascia:  # the white sheet of the back, over the long muscles and the ligamen
 print('DRAWN IN', poking, 'points of vessels and airways,', cut, 'triangles cut off, twigs left out:', without)
 for s in body.index.values():
     s['soft'] = s['part'] in common
+    s['material'] = tissues.tissue(s['part'], s['material'])
 body.save(OUT, listed)

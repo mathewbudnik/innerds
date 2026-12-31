@@ -1,8 +1,8 @@
 # Innerds
 
-A free anatomy atlas for students and teachers. It has {{pages}} pages: a whole body in 3D, and {{organs}} organs you can look into and take apart. Tap any part to read what it is. {{sourced}} facts from named sources, and {{measured}} about the model itself, nearly all of them sizes measured on it.
+A free anatomy atlas for students and teachers. It has {{pages}} pages: a whole body in 3D, and {{organs}} close-ups you can look into and take apart. Tap any part to read what it is. {{sourced}} facts from named sources, and {{measured}} about the model itself, nearly all of them sizes measured on it.
 
-**Open it: [innerds.pages.dev](https://innerds.pages.dev/)**
+**Open it: [innerds.org](https://innerds.org/)**
 
 ![Innerds: the human body in 3D](site/share.jpg)
 
@@ -20,7 +20,7 @@ A study and reference tool. You can:
 - put together your own quiz, from whole systems down to single parts, and send it on as a link;
 - look at running, soccer, basketball and swimming: which muscles work, what gets hurt, the signs of an injury, how serious it can be and when to get help.
 
-There is no account. Nothing you do is sent anywhere. Quiz results stay in your own browser.
+There is no account, no advertising and no tracking by us. The host, Cloudflare, sees what every web host sees: which address is opened, from where and with which browser. Quiz results stay in your own browser.
 
 ## What it is not
 
@@ -36,7 +36,7 @@ The texts, and most of the shapes that are not from a scan, were made with the h
 
 {{page_list}}
 
-**For teachers.** The pages of the whole body, the male and female reproductive organs and the female pelvis show sex organs, as an anatomy book does. The home page shows nine single organs. It names the pages on the reproductive organs, without a picture of them. Look at all of them first and follow the rules of your school. Every page has its own address, so you can send a class straight to another one.
+**For teachers.** The pages of the whole body, the male and female reproductive organs and the female pelvis show sex organs, as an anatomy book does. On the whole body they are off when it opens, and its quiz does not ask about them. The home page shows ten single organs. It names the pages on the reproductive organs, without a picture of them. Look at all of them first and follow the rules of your school. You may print, copy and change pictures and texts for your class; the line to put with them, and more, stands under [For teachers and parents](https://innerds.org/about/#teachers). Every page has its own address, so you can send a class straight to another one.
 
 ## Open it on your own computer
 
@@ -54,9 +54,9 @@ It has been tested in Chrome on a Mac, in windows as large as a phone and as a c
 
 Plain JavaScript and [three.js](https://threejs.org), with no build step for the site. The models are made with Python and Blender, starting from open scans and published measurements. [source/BUILD.md](source/BUILD.md) tells how to make them again. What is wrong or missing in the models is listed in [KNOWN-GAPS.md](KNOWN-GAPS.md).
 
-## Licences
+## Licenses
 
-| What | Licence |
+| What | License |
 |---|---|
 | Code: the viewer in `site/kit`, the tools and the build scripts | MIT, see [LICENSE](LICENSE) |
 | Models, pictures of the pages, texts and quiz | CC BY 4.0, see [LICENSE-MODELS.md](LICENSE-MODELS.md) |
@@ -64,10 +64,10 @@ Plain JavaScript and [three.js](https://threejs.org), with no build step for the
 
 ## Cite it
 
-> Mathew Budnik (2026). Innerds, version 1.0. https://innerds.pages.dev/. Opened on (the day you read it).
+> Mathew Budnik (2026). Innerds, version 1.0. https://innerds.org/. Opened on (the day you read it).
 
 Add the name of the page if you mean one page. [CITATION.cff](CITATION.cff) holds the same for programs. For a fact, cite the source that stands beside it.
 
 ## Report a mistake
 
-Please do. [Open an issue](https://github.com/mathewbudnik/innerds/issues). You need a free GitHub account for that. Tell us the page, the part, what is wrong, and your source if you have one. [review/form.md](review/form.md) has the questions. More in [CONTRIBUTING.md](CONTRIBUTING.md).
+Please do. [Open an issue](https://github.com/mathewbudnik/innerds/issues). It is public, and you need a free GitHub account for that. For now there is no other way. Tell us the page, the part, what is wrong, and your source if you have one. [review/form.md](review/form.md) has the questions. More in [CONTRIBUTING.md](CONTRIBUTING.md).

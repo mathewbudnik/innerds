@@ -179,9 +179,14 @@
    "summary": "The one-way door from the left atrium to the left ventricle. It has two leaflets. The front one hangs from about a third of the ring around the opening, the back one from the rest. The leaflets shown are a reconstruction.",
    "facts": [
     {
-     "label": "Back leaflet",
-     "value": "In most hearts two notches divide it into three scallops",
+     "label": "Leaflets",
+     "value": "Two; in most hearts two notches divide the back one into three scallops",
      "source": "H20"
+    },
+    {
+     "label": "Heart sound",
+     "value": "The first one, 'lub', comes from this valve and the tricuspid closing",
+     "source": "H23"
     },
     {
      "label": "Ring in life",
@@ -197,11 +202,6 @@
      "label": "Leaflet thickness",
      "value": "After death: front 1.6 mm, back 1.1 at ages 20 to 59; front 3.2, back 2.0 from 60 on",
      "source": "H22"
-    },
-    {
-     "label": "Heart sound",
-     "value": "The first one, 'lub', comes from this valve and the tricuspid closing",
-     "source": "H23"
     }
    ],
    "sources": [
@@ -218,6 +218,11 @@
      "source": "H9"
     },
     {
+     "label": "Heart sound",
+     "value": "Closes together with the mitral valve; that is the 'lub' of the heartbeat",
+     "source": "H23"
+    },
+    {
      "label": "Ring in life",
      "value": "109 mm (4.3 in) around in men, 100 mm in women, while shut (ultrasound)",
      "source": "H25"
@@ -231,11 +236,6 @@
      "label": "Largest leaflet",
      "value": "The front one; the one against the dividing wall is the smallest and moves least",
      "source": "H7"
-    },
-    {
-     "label": "Heart sound",
-     "value": "Closes together with the mitral valve; that is the 'lub' of the heartbeat",
-     "source": "H23"
     }
    ],
    "sources": [
@@ -249,9 +249,9 @@
    "summary": "The one-way door from the left ventricle into the aorta, with three pocket-shaped cusps. The two arteries that feed the heart muscle leave the aorta just above it. The cusps shown are a reconstruction, set in a short cuff of the aorta.",
    "facts": [
     {
-     "label": "Width",
-     "value": "In donated hearts, 23 mm (0.9 in) across in men and 21 mm in women",
-     "source": "H29"
+     "label": "Cusps",
+     "value": "Three; thicker than those of the pulmonary valve",
+     "source": "H26"
     },
     {
      "label": "Heart sound",
@@ -259,9 +259,9 @@
      "source": "H23"
     },
     {
-     "label": "Cusps",
-     "value": "Sturdier than those of the pulmonary valve",
-     "source": "H26"
+     "label": "Width",
+     "value": "In donated hearts, 23 mm (0.9 in) across in men and 21 mm in women",
+     "source": "H29"
     },
     {
      "label": "With age",
@@ -281,8 +281,13 @@
    "facts": [
     {
      "label": "Cusps",
-     "value": "Named anterior, left and right",
+     "value": "Three, named anterior, left and right",
      "source": "H30"
+    },
+    {
+     "label": "Heart sound",
+     "value": "Shuts together with the aortic valve; that is the 'dub' of the heartbeat",
+     "source": "H23"
     },
     {
      "label": "Width",
@@ -293,11 +298,6 @@
      "label": "Timing",
      "value": "Opens as the ventricle squeezes, shuts as it relaxes and refills",
      "source": "H30"
-    },
-    {
-     "label": "Heart sound",
-     "value": "Shuts together with the aortic valve; that is the 'dub' of the heartbeat",
-     "source": "H23"
     }
    ],
    "sources": [

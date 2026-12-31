@@ -1,7 +1,7 @@
 // The sheet of a chosen part: its name, what one can do with it, the core facts of its kind in a fixed order, and under "More facts" the
 // rest, the sources and two copy buttons. And the points of the chosen part, joints, landmarks and spaces, as small dots on the model.
 import { Raycaster } from 'three';
-import { ABOUT, NAME, STATUS, copy, day, el, lower, read, stem } from './atlas.js';
+import { ABOUT, NAME, OWNER, STATUS, copy, day, el, lower, most, read, sought, stem } from './atlas.js';
 
 /** The core rows of each kind of part, in order. Of the labels in one row the first that the part has is taken; all others go under "More facts". */
 const CORE = {
@@ -33,6 +33,9 @@ const ONE = { arterie: 'artery' };
 const FEW = 3; // an organ, or a part with fewer than two core rows, shows its first facts up to this many
 /** Before the name of a part these words mean another one: the deep femoral artery is not the femoral artery. */
 const OTHER = /\b(deep|superficial|anterior|posterior|lateral|medial|common|internal|external|superior|inferior|middle|greater|lesser|accessory|recurrent|transverse) $/i;
+/** In the Nerve fact of a muscle: before a nerve that only goes along with the one meant, and before one that is not always there. */
+const ALONG = /\brun with the $/i;
+const AT_TIMES = /\bsometimes also the $/i;
 const FINGER = 22; // px: a dot is as easy to hit as this
 const BEHIND = 0.04; // a point is out of sight when its own part covers it by more than this share of the part's size
 
@@ -77,7 +80,7 @@ export function mountPart(atlas) {
   if (home) read('study.json').then(({ words }) => {
     for (const p of atlas.listed([...parts.values()]).filter((q) => kindOf(q) === 'nerve')) {
       const { same = [], in: inside = [] } = words.body?.[p.id] ?? words.body?.[stem(p.id)] ?? {};
-      for (const word of new Set([...same, ...inside, ...(p.find ?? [])].map((t) => t.toLowerCase()))) if (/nerve|branch|division|plexus/.test(word) && !byName.has(word)) byWord.set(word, [...(byWord.get(word) ?? []), p]);
+      for (const word of new Set([...same, ...inside, ...(p.find ?? [])].map((t) => t.toLowerCase()))) if (/nerve|branch|division|plexus|^v[123]$/.test(word) && !byName.has(word)) byWord.set(word, [...(byWord.get(word) ?? []), p]);
     }
     for (const [word, list] of byWord) if (new Set(list.map((p) => stem(p.id))).size > 1) byWord.delete(word); // of two nerves: neither
     nerves = pattern([...byName.keys(), ...byWord.keys()]);
@@ -111,6 +114,13 @@ export function mountPart(atlas) {
         return atlas.showGroup(card.id);
       });
     } }, el('span', {}, text));
+  /** A link to an injury, in the sports. */
+  const wayToInjury = (sport, id, text) =>
+    el('a', { class: 'ex-name', href: atlas.pageUrl(manifest.id, { sport, open: id }), onclick: (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      atlas.sports(sport, { row: id });
+    } }, el('span', {}, text));
   /** The link in the sheet of a joint or a space: only what makes it up, on its side; the sheet stays. The same again: the rest. */
   const onlyThese = (p) => {
     const ligament = [...parts.values()].some((q) => p.about?.has(q.id) && /ligament/i.test(q.name));
@@ -137,8 +147,8 @@ export function mountPart(atlas) {
       });
     }),
   ];
-  /** A text of the part `from` with links to the parts it names: on the same side, or for a part in the middle to the one that is there to be seen. */
-  const linked = (text, from, known = from.kind === 'joint' ? atJoint : names) => {
+  /** The parts that a text of the part `from` names, each once, with the word and its place: on the same side, or for a part in the middle the one that is there to be seen. */
+  const namedIn = (text, from, known = from.kind === 'joint' ? atJoint : names) => {
     const out = [];
     const done = new Set([...from.kin, ...atlas.listed(from.kin)]);
     let at = 0;
@@ -153,36 +163,97 @@ export function mountPart(atlas) {
       if (from.kind === 'joint' && from.shows && kindOf(p) === 'ligament' && !from.about?.has(p.id)) continue; // that of another joint
       if (done.has(p) || pair.some((q) => from.kin.includes(q)) || OTHER.test(text.slice(0, m.index))) continue;
       done.add(p);
-      out.push(text.slice(at, m.index), wayTo(p, m[0]));
+      out.push({ p, index: m.index, word: m[0] });
       at = m.index + m[0].length;
     }
+    return out;
+  };
+  /** The same text with a link at each of them. */
+  const linked = (text, from, known) => {
+    let at = 0;
+    const out = namedIn(text, from, known).flatMap(({ p, index, word }) => {
+      const before = text.slice(at, index);
+      at = index + word.length;
+      return [before, wayTo(p, word)];
+    });
     return [...out, text.slice(at)];
   };
+  /** The muscles that a nerve moves, by their own Nerve facts: [{ p, how }], "partly" where another nerve has a share of its own, told after a semicolon. */
+  const musclesOf = (nerve) =>
+    atlas.listed([...parts.values()]).flatMap((p) => {
+      const fact = kindOf(p) === 'muscle' && !p.standsFor && [atlas.sideName(nerve), null].includes(atlas.sideName(p)) && p.facts?.find((f) => f.label === 'Nerve');
+      if (!fact) return [];
+      const shares = fact.value.split(';').map((text) => ({ nerve: /nerve/i.test(text), at: namedIn(text, p, nerves).find((m) => stem(m.p.id) === stem(nerve.id) && !ALONG.test(text.slice(0, m.index))), text }));
+      const mine = shares.find((s) => s.at);
+      if (!mine) return [];
+      return [{ p, how: AT_TIMES.test(mine.text.slice(0, mine.at.index)) ? 'sometimes' : shares.some((s) => s.nerve && !s.at) ? 'partly' : null }];
+    }).sort((a, b) => atlas.plain(a.p).localeCompare(atlas.plain(b.p)));
+
+  // ---------------------------------------------------------------- the same part in a model of its own organ
+  /** Of a part of the body: where else it stands, by its name, [{ page, part }]. From the list of the search, once the model is here. */
+  let closer = null;
+  const closeUps = () => (closer ??= read('search.json').then(({ parts: lists, models }) => {
+    const found = new Map(models.map((m) => [m.page, lower(m.name)]));
+    const [mine, there] = [new Map(), new Map()];
+    for (const [page, list] of Object.entries(lists)) if (page !== manifest.id) for (const e of list) there.set(e.name, [...(there.get(e.name) ?? []), { page, name: found.get(page), e }]);
+    for (const b of lists[manifest.id]) for (const { page, name, e } of there.get(b.name) ?? []) for (const [id, part] of [[b.id, e.id ?? e.left], [b.left, e.id ?? e.left], [b.right, e.id ?? e.right]]) if (id) mine.set(id, [...(mine.get(id) ?? []), { page, name, part }]);
+    return mine;
+  }));
+  const pageOf = (p) => p.open?.split('/').at(-2);
+  if (home && !atlas.inside) atlas.on('ready', () => closeUps().catch(() => (closer = null)));
+  /** Into the model that `door` leads to, at the same part if it has it. */
+  const inside = (door, name, part) => el('button', { class: 'ex-act ex-go', type: 'button', onclick: (e) => atlas.enter(door.id, { button: e.currentTarget, params: part ? { part } : {} }) }, name);
 
   // ---------------------------------------------------------------- the card of a muscle group, from "cards" in the manifest
   const cards = manifest.cards ?? [];
   const NOBODY = { id: '', name: '', kin: [], own: [] }; // a card speaks for both sides
   const cardsOf = (p) => cards.filter((c) => c.ids.includes(stem(p.id)));
-  /** Open the card of the word group with this id; false if it has none. */
-  atlas.showCard = (id, members) => {
-    const card = cards.find((c) => c.id === id);
-    if (!card) return false;
-    const its = [...new Map(atlas.listed(members).map((p) => [stem(p.id), p])).values()]; // of a pair one is enough
+  /** Open the card of a word group ({ id, title }): what "cards" says of it, and in any case its parts. */
+  atlas.showCard = (group, members) => {
+    const card = cards.find((c) => c.id === group.id);
+    const { title, kind, summary, facts = [], sources = [] } = card ?? group;
+    const all = atlas.listed(members);
+    const its = [...new Map(all.map((p) => [stem(p.id), p]).reverse()).values()].reverse(); // of a pair the left one is enough
+    const muscles = its.every((p) => kindOf(p) === 'muscle' && !/tendon|aponeurosis/i.test(p.name));
+    // Only parts are counted: one of them can stand for several bones or muscles, as the lumbricals do. The groups with a card have been looked through.
+    const paired = all.length === 2 * its.length;
+    const n = paired ? its.length : all.length;
+    const count = `${n} ${n === 1 ? 'part' : 'parts'}${paired ? ' on each side' : n > its.length ? ', both sides counted' : ''}`;
+    // Where each part has its row, as in the wrist, they stand row by row.
+    const rowOf = (p) => p.facts?.find((f) => f.label === 'Row');
+    const inRows = its.every(rowOf);
+    const lists = inRows
+      ? [...new Set(its.map((p) => rowOf(p).value))].map((value) => its.filter((p) => rowOf(p).value === value)).map((list) => [['Row: ', rowOf(list[0]).value.replace(/^the /i, ''), cite(rowOf(list[0]).source)], list])
+      : [[kind || !muscles ? 'Parts' : 'Muscles', its]];
     atlas.openSheet('group', {
-      title: card.title,
-      sub: card.kind ?? `Muscle group, ${its.length} ${its.length === 1 ? 'muscle' : 'muscles'} on each side`,
+      hue: most(its.map(atlas.hueFor)),
+      title,
+      sub: kind ?? (!muscles ? count : card ? `Muscle group, ${its.length} ${its.length === 1 ? 'muscle' : 'muscles'} on each side` : 'Muscle group'),
       body: [
-        el('div', { class: 'ex-tile' }, card.facts.map((f) => row([f.label], linked(f.value, NOBODY, f.label === 'Nerve' ? nerves : names), f.source))),
-        el('div', { class: 'ex-tile' }, el('p', { class: 'ex-tile-title' }, card.kind ? 'Parts' : 'Muscles'), its.map((p) => atlas.pickRow(atlas.plain(p), '', () => atlas.leap(() => atlas.select(p.id)), p.id))),
-        atlas.sourceTile([...new Set(card.facts.map((f) => f.source))]),
+        summary ? el('p', { class: 'ex-text' }, summary) : null,
+        facts.length ? el('div', { class: 'ex-tile' }, facts.map((f) => row([f.label], linked(f.value, NOBODY, f.label === 'Nerve' ? nerves : names), f.source))) : null,
+        lists.map(([name, list]) => el('div', { class: 'ex-tile' }, el('p', { class: 'ex-tile-title' }, name), list.map((p) => atlas.pickRow(atlas.plain(p), '', () => atlas.leap(() => atlas.select(p.id)), p.id)))),
+        atlas.sourceTile([...new Set([...facts.map((f) => f.source), ...sources, ...(inRows ? its.map((p) => rowOf(p).source) : [])])]),
         el('div', { class: 'ex-acts' }, copyButton('Copy link', atlas.link)),
       ],
     });
-    return true;
   };
 
   // ---------------------------------------------------------------- the sheet
-  const row = ([word, plain], value, source) => el('div', { class: 'ex-row ex-fact' }, el('span', {}, word, plain ? el('small', {}, plain) : null), el('span', {}, value, source ? el('sup', {}, source) : null));
+  /** The code of a source behind a text leads to that source, further down in the same sheet. */
+  const cite = (id) => (id ? el('sup', {}, atlas.sourceOf.has(id) ? el('button', { class: 'ex-cite', type: 'button', 'aria-label': `Source ${id}`, onclick: () => toSource(id) }, id) : id) : null);
+  const toSource = (id) => {
+    const go = () => {
+      const all = [...sheet.querySelectorAll('.ex-source')];
+      const at = all.find((s) => s.firstChild.textContent === id);
+      for (const s of all) s.toggleAttribute('data-lit', s === at);
+      at?.scrollIntoView({ block: 'center' });
+      (at?.querySelector('a') ?? sheet).focus({ preventScroll: true });
+    };
+    const rest = sheet.querySelector('.ex-rest');
+    rest?.hidden ? rest.unfold(go) : go();
+  };
+  const row = ([word, plain], value, source) => el('div', { class: 'ex-row ex-fact' }, el('span', {}, word, plain ? el('small', {}, plain) : null), el('span', {}, value, cite(source)));
   const pointsOn = (p) => [...parts.values()].filter((q) => q.point && p.kin.some((r) => r.id === q.on));
   const brief = (p) => p.short ?? atlas.plain(p); // beside its bone a point needs no "of the femur"
   const pointRow = (word, points) => (points.length ? row([word], points.map((q, i) => [i ? ', ' : '', wayTo(q, i ? lower(brief(q)) : brief(q))])) : null);
@@ -201,7 +272,7 @@ export function mountPart(atlas) {
     return button;
   };
   const citation = (p) =>
-    [p.name, NAME, manifest.checked && `Facts of this page last compared with their sources ${day(manifest.checked)}`, atlas.pageUrl(manifest.id, { part: p.id }), `Opened ${day(new Date())}`]
+    [OWNER, p.name, NAME, manifest.checked && `Facts of this page last compared with their sources ${day(manifest.checked)}`, atlas.pageUrl(manifest.id, { part: p.id }), `Opened ${day(new Date())}`, 'CC BY 4.0']
       .filter(Boolean)
       .map((t) => `${t}.`)
       .join(' ');
@@ -220,54 +291,103 @@ export function mountPart(atlas) {
     const points = pointsOn(p);
     const groups = cardsOf(p);
     const groupRow = groups.length ? row(['Group'], groups.map((c, i) => [i ? ', ' : '', wayToGroup(c, i ? lower(c.title) : c.title)])) : null;
+    const word = sought.id === p.id ? sought.word : null;
+    sought.id = null;
     const rows = [...core.map(factRow), groupRow, p.shows ? row(['Parts'], onlyThese(p)) : null, pointRow('Joints', points.filter((q) => q.kind === 'joint')), pointRow('Landmarks', points.filter((q) => q.kind === 'landmark')), pointRow('Spaces', points.filter((q) => q.kind === 'space'))].filter(Boolean);
     const reach = lenses.map((lens) => ({ lens, options: lens.options.filter((o) => p.kin.some((q) => o.parts?.includes(q.id))) })).filter((r) => r.options.length);
-    // An organ says first what it is, and a muscle without a row for it what it does; all others tell that under "More facts".
     const text = (words) => (words ? el('p', { class: 'ex-text' }, words) : null);
-    const silent = kind === 'muscle' && !core.some((f) => EXAM[f.label]?.[0] === 'Action');
-    const first = !rows.length || silent ? p.summary : kind ? null : p.summary?.match(/^.*?[.!?](?=\s|$)/)?.[0];
+    const muscles = kind === 'nerve' && /\bnerves?\b/i.test(p.name) ? musclesOf(p) : []; // of a plexus most go by the nerves that come from it
+    const muscleRow = muscles.length ? row(['Muscles'], muscles.map(({ p: q, how }, i) => [i ? ', ' : '', wayTo(q, (i ? atlas.midway(q) : atlas.plain(q)).replace(/, half$/, '')), how ? ` (${how})` : ''])) : null;
     const cited = [...new Set([...facts.map((f) => f.source), ...(p.sources ?? [])].filter(Boolean))];
 
     const more = el(
       'div',
       { class: 'ex-rest', hidden: true },
-      text(p.summary?.slice(first?.length ?? 0).trim()),
-      rest.length ? el('div', { class: 'ex-tile' }, rest.map(factRow)) : null,
+      rest.length || muscleRow ? el('div', { class: 'ex-tile' }, muscleRow, rest.map(factRow)) : null,
       reach.map(({ lens, options }) => el('div', { class: 'ex-tile' }, el('p', { class: 'ex-tile-title' }, lens.reachTitle ?? lens.name), options.map((o) => atlas.pickRow(o.name, o.detail, () => atlas.lens(lens, o), o.id)))),
       p.note && !p.wrong ? el('p', { class: 'ex-note' }, p.note) : null,
       atlas.sourceTile(cited),
       el('div', { class: 'ex-acts' }, copyButton('Copy link', atlas.link), copyButton('Copy citation', () => citation(p))),
       el('p', { class: 'ex-note' }, el('a', { class: 'ex-link', href: `${ABOUT}?${new URLSearchParams({ page: manifest.id, part: p.id, name: p.name })}#report` }, 'Report an error')),
     );
-    const unfold = el('button', {
-      class: 'ex-unfold',
-      type: 'button',
-      'aria-expanded': 'false',
-      onclick: () => {
-        const from = sheet.offsetHeight;
-        more.hidden = !more.hidden;
-        fit();
-        unfold.textContent = more.hidden ? 'More facts' : 'Fewer facts';
-        unfold.setAttribute('aria-expanded', String(!more.hidden));
-        if (!reduced) sheet.animate({ height: [`${from}px`, `${sheet.offsetHeight}px`], maxHeight: ['none', 'none'] }, { duration: 320, easing: 'cubic-bezier(0.2, 0.8, 0.2, 1)' });
-      },
-    }, 'More facts');
+    /** What had no room folded, or else the first of the rest: the reader goes on there, by key and by ear too. */
+    const readOn = (at) => {
+      at.setAttribute('tabindex', '-1');
+      at.focus({ preventScroll: true });
+      at.scrollIntoView({ block: 'nearest' });
+    };
+    more.unfold = (then) => {
+      const from = sheet.offsetHeight;
+      const next = cut ?? more.firstElementChild;
+      more.hidden = !more.hidden;
+      fit();
+      unfold.textContent = more.hidden ? 'More facts' : 'Fewer facts';
+      unfold.setAttribute('aria-expanded', String(!more.hidden));
+      if (!more.hidden) then ? then() : readOn(next);
+      if (!reduced) sheet.animate({ height: [`${from}px`, `${sheet.offsetHeight}px`], maxHeight: ['none', 'none'] }, { duration: 320, easing: 'cubic-bezier(0.2, 0.8, 0.2, 1)' });
+    };
+    const unfold = el('button', { class: 'ex-unfold', type: 'button', 'aria-expanded': 'false', onclick: () => more.unfold() }, 'More facts');
 
     /** Folded, the sheet ends between two rows, never in the middle of a fact; the rest is there by scrolling, or under "More facts". */
+    let cut = null; // the first row that has no room
     const fit = () => {
       sheet.style.maxHeight = '';
+      cut = null;
       if (!more.hidden) return;
       const body = more.parentNode;
       body.scrollTop = 0;
       const { bottom } = body.getBoundingClientRect();
-      const cut = [...body.querySelectorAll('.ex-core > .ex-fact')].find((r, i) => i && r.getBoundingClientRect().bottom > bottom + 1);
-      if (cut) sheet.style.maxHeight = `${Math.min(root.clientHeight - 48, Math.round(sheet.offsetHeight - (bottom - cut.getBoundingClientRect().top)))}px`; // the first fact in full, as far as the window goes
+      const facts = [...body.querySelectorAll('.ex-core > .ex-fact')];
+      cut = facts.find((r, i) => i && r.getBoundingClientRect().bottom > bottom + 1);
+      const upTo = (r) => Math.round(sheet.offsetHeight - (bottom - r.getBoundingClientRect().top));
+      const most = root.clientHeight - 48;
+      if (cut && upTo(cut) > most) cut = facts[0]; // the first fact in full, if the window is high enough for it; else the text alone
+      if (cut) sheet.style.maxHeight = `${Math.min(most, upTo(cut))}px`;
+      const words = body.querySelector(':scope > .ex-text');
+      if (!words) return;
+      const end = body.getBoundingClientRect().bottom;
+      const { top, bottom: last } = words.getBoundingClientRect();
+      const line = parseFloat(getComputedStyle(words).lineHeight);
+      if (last > end + 1 && end > top + line) sheet.style.maxHeight = `${Math.floor(sheet.offsetHeight - ((end - top) % line))}px`; // not even the text has room: it ends on a whole line
     };
+
+    const page = pageOf(p);
+    const enter = page && !atlas.inside ? inside(p, 'Look inside') : null;
+    const acts = p.objects.length
+      ? el(
+          'div',
+          { class: 'ex-acts' },
+          el('button', { class: 'ex-act ex-alone', type: 'button', 'aria-pressed': 'false', onclick: () => atlas.alone(p.id) }, 'Alone'),
+          el('button', { class: 'ex-act', type: 'button', onclick: () => atlas.hide(p.id) }, 'Hide'),
+          enter,
+        )
+      : null;
+    const coreTile = el('div', { class: 'ex-tile ex-core', hidden: !rows.length }, rows);
+    // What two other lists know of this part: before the sheet is drawn, or, the first time, a moment later.
+    const late = (list, add) => list?.then((found) => {
+      if (!found?.length) return;
+      add(found);
+      if (coreTile.isConnected) fit();
+    }).catch(() => {});
+    if (home && !atlas.inside && acts) late(closeUps().then((all) => all.get(p.id)), (found) => {
+      const same = page ? found.find((f) => f.page === page) : found.length === 1 ? found[0] : null; // in several of them: none is the one
+      if (!same) return;
+      if (enter) return enter.replaceWith(inside(p, 'Look inside', same.part));
+      const doors = [...parts.values()].filter((q) => pageOf(q) === same.page);
+      acts.classList.add('ex-acts-with');
+      acts.append(inside(doors.find((q) => atlas.sideName(q) === atlas.sideName(p)) ?? doors[0], `See it with the ${same.name}`, same.part));
+    });
+    if (!atlas.lost) late(atlas.sports?.of?.(p.id), (found) => {
+      const once = [...new Map(found.map((f) => [f.row, f]).reverse()).values()].reverse(); // the same injury in several sports: the first of them
+      coreTile.append(row(['Injuries'], once.map(({ sport, row: id, title }, i) => [i ? ', ' : '', wayToInjury(sport, id, i ? lower(title) : title)])));
+      coreTile.hidden = false;
+    });
 
     const host = parts.get(p.on);
     const status = STATUS[p.status];
     const means = status ? el('span', { class: 'ex-also', role: 'status', hidden: true }, MEANS[status]) : null;
     return {
+      hue: atlas.hueFor(p),
       title: [p.name, status ? el('button', { class: 'ex-chip', type: 'button', 'aria-expanded': 'false', onclick: (e) => {
         means.hidden = !means.hidden;
         e.currentTarget.setAttribute('aria-expanded', String(!means.hidden));
@@ -276,20 +396,13 @@ export function mountPart(atlas) {
         p.point && host ? [{ joint: 'Joint at the ', space: 'Space at the ' }[p.kind] ?? 'Landmark on the ', wayTo(host, atlas.midway(host))] : [atlas.whereOf(p), p.kicker].filter(Boolean).join(' · '),
         p.also?.length ? el('span', { class: 'ex-also' }, `Also called ${p.also.join(', ')}`) : null,
         means,
+        word ? el('span', { class: 'ex-also ex-piece' }, `${word[0].toUpperCase()}${word.slice(1)}: part of this, not marked separately`) : null,
       ],
       body: [
-        p.objects.length
-          ? el(
-              'div',
-              { class: 'ex-acts' },
-              el('button', { class: 'ex-act ex-alone', type: 'button', 'aria-pressed': 'false', onclick: () => atlas.alone(p.id) }, 'Alone'),
-              el('button', { class: 'ex-act', type: 'button', onclick: () => atlas.hide(p.id) }, 'Hide'),
-              p.open && !atlas.inside ? el('button', { class: 'ex-act ex-go', type: 'button', onclick: (e) => atlas.enter(p.id, { button: e.currentTarget }) }, 'Look inside') : null,
-            )
-          : null,
-        text(first),
+        acts,
+        text(p.summary),
         p.wrong ? el('p', { class: 'ex-note' }, p.note) : null, // a shape known to be off says so at once
-        rows.length ? el('div', { class: 'ex-tile ex-core' }, rows) : null,
+        coreTile,
         more,
       ],
       foot: unfold,
@@ -355,7 +468,8 @@ export function mountPart(atlas) {
       const w = chosen ? d.full : d.w;
       const left = Math.max(4, Math.min(x - w / 2, root.clientWidth - w - 4)); // not over the edge of the screen
       const other = side && ![side, undefined, null].includes(atlas.sideName(d.p)); // with a left one chosen, the right ones are dots only
-      const spots = d.at && (chosen || (state.names && !other)) ? [[left, y - d.h - 6], [left, y + 8]] : [];
+      const still = d.p.kind === 'space' && host.id === state.selected; // the heart is not to be read as "Pericardial cavity": under the mouse it has its name, as all have
+      const spots = d.at && (chosen || (state.names && !other && !still)) ? [[left, y - d.h - 6], [left, y + 8]] : [];
       const where = spots.findIndex(([l, t]) => chosen || !taken.some((o) => l < o[0] + o[2] && o[0] < l + w && t < o[1] + o[3] && o[1] < t + d.h));
       d.box = where < 0 ? null : [...spots[where], w, d.h];
       if (d.box) taken.push(d.box);

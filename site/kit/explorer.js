@@ -11,7 +11,7 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { amend, tissue } from './tissue.js';
 import { raycast } from './rays.js';
 import { DEEP, measure, threads } from './threads.js';
-import { STATUS, day, el, icon, lower, read, stem, store } from './atlas.js';
+import { HOME, LICENCES, NAME, STATUS, day, el, hueOf, icon, lower, read, stem, store } from './atlas.js';
 import { mountSystems } from './systems.js';
 import { mountMore } from './more.js';
 import { mountWay, stateIn } from './way.js';
@@ -25,6 +25,8 @@ import { mountSports } from './sports.js';
 const DRACO_PATH = new URL('../vendor/three/examples/jsm/libs/draco/gltf/', import.meta.url).href;
 const TONE = { agx: THREE.AgXToneMapping, neutral: THREE.NeutralToneMapping, aces: THREE.ACESFilmicToneMapping, none: THREE.NoToneMapping };
 const SLOP = 6; // px a press may move and still be a tap
+const POSTER = 0.92; // the share of its height that the model fills on a poster (with "bare")
+const LIGHT_MS = 400; // how long the model waits for its light picture before it is shown in the light of a plain room
 const LABEL_LOOKS = 4; // how many spots of a part are tried for its name; each try is a ray through the whole model
 const LABEL_GAP = 4; // px kept clear between two names
 const CONTEXT = 0.25; // a chosen part is framed no tighter than this share of the whole model, so its surroundings say where it is
@@ -46,9 +48,13 @@ const GLOW = { tint: 0.8, base: 0.1, light: 1.7, edge: 0.75 }; // how far its co
 const SIGHTS = 48; // rays cast at a chosen part to find what stands in front of it
 const BESIDE = 0.09; // what lies this near to a landmark is seen with it, as a share of what the view takes in: 2 cm on a body
 const SPARE = 0.25; // the share of it that may stay hidden before something in front turns to glass
+const DISSOLVE = 0.2; // the share of a stage in which a piece fades out or in: half faded, it is a screen of dots, which one should see for a moment only
 const NEAR = 1.7; // a chosen part stands this many times farther away than would just fit it
+const LARGE = 0.4; // on a computer, a part that takes this share of the model leaves all of it in view; a smaller one is gone up to
 const NAMED = 9; // px: how large on screen (as a radius) a part marked for a label must be to get its name
 const UNNAMED = 44; // px: the same for all the other parts, which get their names as the viewer comes closer
+const LONG = 40; // letters: a longer name would lie over half the model, so it stands there only where it is asked for
+const NAMES = [8, 14, 150000]; // how many names a computer's window has at least and at most, and px of the window for each
 const BONES = 'skeletal'; // the system that stands around a part shown alone, as thin glass
 const STRIPS = ['failed', 'apart', 'alone', 'hidden', 'hint']; // what the strip can hold; the first of these that has something to say is on show
 const { damp, clamp, degToRad, radToDeg, smoothstep } = THREE.MathUtils;
@@ -83,6 +89,8 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   const loadedEl = el('span', { 'aria-hidden': 'true' });
   const soonEl = el('b'); // what has been chosen already, and has to wait for the model
   const statusEl = el('div', { class: 'ex-status', role: 'status', 'data-unsure': '' }, 'Loading the model', loadedEl, el('i'), soonEl);
+  const lostEl = el('div', { class: 'ex-status ex-lost', role: 'alert' }); // says so when the browser has taken the picture away
+  const posterEl = root.querySelector('.ex-poster'); // the page brings a picture of the model, to look at until the model is there
   const liveEl = el('div', { class: 'ex-live', 'aria-live': 'polite' });
   const barButton = (name, picture, word, onclick) => el('button', { class: `ex-bar-${name}`, type: 'button', onclick }, icon(picture), el('span', {}, word));
   /** The places in the frame that the pieces fill. */
@@ -95,14 +103,15 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     apart: barButton('apart', 'apart', 'Pull apart'),
     quiz: barButton('quiz', 'quiz', 'Quiz'),
   };
-  const topEl = el('div', { class: 'ex-top', 'data-clear': 'top -' }, el('div', { class: 'ex-box ex-find' }, slots.search), slots.more);
+  const topEl = el('div', { class: 'ex-top', 'data-clear': 'top -' }, el('div', { class: 'ex-box ex-find' }, el('a', { class: 'ex-home', href: HOME, title: `${NAME}, home`, 'aria-label': `${NAME}, home` }, el('b', {}, 'In')), slots.search), slots.more);
+  const calledEl = el('p', { class: 'ex-called', 'data-clear': 'top -', 'aria-hidden': 'true' }); // which model this is, on a phone, where the list of layers is shut
   const stripEl = el('div', { class: 'ex-box ex-strip', 'data-off': '' });
-  const barEl = el('div', { class: 'ex-box ex-bar', 'data-clear': 'bottom' }, slots.systems, slots.apart, slots.quiz, barButton('reset', 'home', 'Reset', () => atlas.reset()));
+  const barEl = el('div', { class: 'ex-box ex-bar', 'data-clear': 'bottom' }, slots.systems, slots.apart, slots.quiz, barButton('reset', '<path d="M19.933 13.041a8 8 0 1 1 -9.925 -8.788c3.899 -1 7.935 1.007 9.425 4.747"/><path d="M20 4v5h-5"/>', 'Reset', () => atlas.reset()));
   const headingId = `ex-sheet-title${inside ? '-inside' : ''}`;
   const sheetEl = el('section', { class: 'ex-box ex-sheet', tabindex: '-1', 'aria-labelledby': headingId });
   stripEl.inert = sheetEl.inert = true;
   root.addEventListener('touchstart', () => {}, { passive: true, signal: gone.signal }); // without it Safari on a phone does not show a press
-  root.replaceChildren(stageEl, labelsEl, spotEl, topEl, slots.panel, slots.view, stripEl, barEl, statusEl, sheetEl, tagEl, liveEl);
+  root.replaceChildren(...(posterEl ? [posterEl] : []), stageEl, labelsEl, spotEl, topEl, calledEl, slots.panel, slots.view, stripEl, barEl, statusEl, lostEl, sheetEl, tagEl, liveEl);
 
   const fail = (message, error) => {
     statusEl.replaceChildren(message, el('button', { class: 'ex-word', type: 'button', onclick: () => location.reload() }, 'Try again'));
@@ -145,6 +154,13 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   const pageTitle = document.title;
   if (!('home' in root.dataset)) document.title = manifest.title; // under the words of the home page it keeps theirs
   root.prepend(el('h1', { class: 'ex-live' }, manifest.title));
+  const modelName = manifest.title.replace(/^(the|an?) /i, '').replace(/^human /i, '').replace(/^./, (c) => c.toUpperCase());
+  /** The systems a part belongs to; a stretch of the aorta that keeps the kidneys company belongs where the aorta does. */
+  const systemsOf = (p) => (parts.get(p?.standsFor) ?? p)?.own ?? [];
+  /** The color of a part: of the page that is about it, else on the body of its system, else of the page one is on. */
+  const hueFor = (p) => hueOf(p?.open?.split('/').at(-2) === p?.id ? p?.id : null, ...(manifest.id === 'body' ? systemsOf(p) : []), manifest.id);
+  root.dataset.hue = hueOf(manifest.id);
+  if (manifest.id !== 'body') calledEl.textContent = modelName;
 
   const parts = new Map();
   const points = (manifest.points ?? []).map(({ at, system, ...p }) => ({ ...p, point: at, systems: [system].flat().filter(Boolean) })); // joints, landmarks and spaces: parts without a shape
@@ -165,8 +181,8 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   const midway = (p) => lower(plain(p));
   /** What to call a part where nothing else says which one is meant: in a body the side goes without saying, but the two ventricles of a heart are two things. */
   const called = (p) => (home ? plain(p) : p.name.replace(/ \(.+\)$/, ''));
-  /** Where a part belongs, in words: its systems, else the group it lifts with. */
-  const whereOf = (p) => (systems.length ? p.own.map((id) => systemOf.get(id)?.title ?? systemOf.get(id)?.name).filter(Boolean).join(', ') : groupOf.get(mainOf(p).group)?.name);
+  /** Where a part belongs, in words: its systems, first the one that gives it its color, else the group it lifts with. */
+  const whereOf = (p) => (systems.length ? systemsOf(p).toSorted((a, b) => (hueOf(b) === hueFor(p)) - (hueOf(a) === hueFor(p))).map((id) => systemOf.get(id)?.title ?? systemOf.get(id)?.name).filter(Boolean).join(', ') : groupOf.get(mainOf(p).group)?.name);
   /** Of a part in pieces, only the main one is listed. */
   const listed = (list) => list.filter((p) => mainOf(p) === p || !list.includes(mainOf(p)));
 
@@ -177,7 +193,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     on: new Set([whole]), // the systems on show; `whole` among them stands for the opening picture
     off: new Set(), // the systems taken out of that picture, or out of the glass that stands around
     hidden: new Set(), // parts put away one by one, the last one last
-    only: null, // { ids, around, part, title, group } while nothing but these parts shows, with the bones around them as glass or not; part: the one shown alone; group: the word group shown alone
+    only: null, // { ids, around, part, title, group, list } while nothing but these parts shows, with the bones around them as glass or not; part: the one shown alone; group: the word group shown alone; list: the parts a link asks for
     paint: null, // Map of part id to "right", "wrong" or "rest" while parts are painted
     names: true, // names on the model
     named: null, // a Set of part ids while only these have their names
@@ -192,6 +208,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     goal: null, // { target, distance } the camera is easing to
     follow: false, // the camera keeps all of it in view while the lift plays
     near: false, // the camera has gone to a chosen part
+    turned: false, // the viewer has turned or moved the model since the camera last went to a side of its own
     shift: new THREE.Vector2(),
     shiftGoal: new THREE.Vector2(),
   };
@@ -242,6 +259,12 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   const askedOnly = parts.get(query.get(query.get('only') === '1' ? 'part' : 'only'));
   const aloneOf = (p) => ({ ids: new Set(p.kin.map((q) => q.id)), around: true, part: mainOf(p).id });
   if (askedOnly) state.only = aloneOf(askedOnly);
+  const few = idsIn('only', parts); // a list of parts, such as ?only=liver,stomach,pancreas
+  if (!askedOnly && few.length) {
+    const called = few.map((id) => lower(parts.get(id).short ?? parts.get(id).name));
+    const title = called.length > 3 ? `these ${called.length} parts` : new Intl.ListFormat('en').format(called);
+    state.only = { ids: new Set(few.flatMap((id) => parts.get(id).kin.map((q) => q.id))), around: true, list: few, title };
+  }
 
   // Events: "change" (something about what is on show or open is different; once for all changes made at one go), "ready",
   // "frame" (a picture has been drawn), "rest" (the view has come to rest), "stage" (the lift is in another stage), "resize".
@@ -249,7 +272,9 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   const on = (name, fn) => heard.set(name, [...(heard.get(name) ?? []), fn]);
   const emit = (name) => heard.get(name)?.forEach((fn) => fn());
   let changing = false;
+  let stirred = 0; // when the parts were last looked over, one by one, for what fades in or out; 0: do it with the next frame
   const changed = () => {
+    stirred = 0;
     if (changing) return;
     changing = true;
     queueMicrotask(() => {
@@ -258,6 +283,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     });
   };
   let hovered = null; // the part under the mouse, which a click would choose
+  let glowing = null; // the one that lights up for it
   let front = new Set(); // ids of the parts standing in front of the chosen one
   let taps = null; // who gets the taps on the model instead of the sheet, such as the quiz; false: nobody, and nothing lights up under the mouse
   let dirty = true;
@@ -270,6 +296,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   const free = { w: 1, h: 1 }; // the share of the view left clear of the blocks around the model
   /** Keep the model in the part of the stage that the blocks around it leave free. */
   const refit = () => {
+    if (!stands) view = [Math.max(1, root.clientWidth), Math.max(1, root.clientHeight)];
     const edge = { top: 0, bottom: 0, left: 0, right: 0 };
     for (const node of root.querySelectorAll('[data-clear]')) {
       const words = node.dataset.clear.split(' ');
@@ -280,10 +307,12 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
       edge[at] = Math.max(edge[at], taken[at]);
     }
     if (wide() && !bare) edge.top = Math.max(edge.top, 24);
+    if (wide() && 'clear' in sheetEl.dataset && !['quiz', 'sports'].includes(state.sheet) && topEl.offsetHeight && !slots.panel.offsetHeight) edge.top = Math.max(edge.top, topEl.offsetTop + topEl.offsetHeight + GAP[0]); // the model stands beside the sheet, right under the search
     if (!edge.right && view[0] >= MIDDLE && !state.near) edge.right = edge.left; // seen from near, it would reach under the systems
+    for (const [at, px] of Object.entries(edge)) root.style.setProperty(`--free-${at}`, `${px}px`); // for what the stylesheet puts there: the picture and the line while the model loads
     state.shiftGoal.set((edge.right - edge.left) / 2, (edge.bottom - edge.top) / 2);
     free.w = 1 - (edge.left + edge.right) / view[0];
-    free.h = 1 - (bare ? 0.08 : (edge.top + edge.bottom) / view[1]);
+    free.h = bare ? POSTER : 1 - (edge.top + edge.bottom) / view[1];
     invalidate();
   };
 
@@ -331,11 +360,22 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   };
 
   // One sheet at a time. "over": it lies over the model for a moment, which stays where it is; otherwise the model moves out of its way.
+  // "frame": all that is on show is brought into the room that is left, and when the sheet closes the view is as it was.
   let opener = null; // what had the focus when the sheet opened
   let trail = []; // the sheets a link was tapped in, the last one last: going back leads through them
   let coming = null; // the trail of the sheet that a link is about to open
-  const openSheet = (kind, { title, sub, body, foot, over = false, fit }) => {
+  let before = null; // the view that comes back then: { target, distance, clear: what the view block took of the room }
+  const unframe = () => {
+    if (!before) return;
+    state.goal = { target: before.target, distance: before.distance };
+    slots.view.dataset.clear = before.clear;
+    before = null;
+  };
+  const FIELDS = new Set(['part', 'group', 'quiz', 'sports']); // the sheets whose head is a field of color
+  const openSheet = (kind, { title, sub, body, foot, over = false, frame = false, fit, hue }) => {
     [trail, coming] = [coming ?? [], null];
+    if (!frame) unframe();
+    else if (stands) before ??= { ...bound(), clear: slots.view.dataset.clear };
     hovered = null; // the row the mouse was on goes
     for (const step of [steps.search, steps.pad]) if (step.open()) step.close();
     const active = document.activeElement;
@@ -354,14 +394,17 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     );
     state.sheet = kind;
     root.dataset.sheet = kind;
+    sheetEl.dataset.hue = hue ?? hueOf(kind, manifest.id);
+    sheetEl.toggleAttribute('data-field', FIELDS.has(kind));
     sheetEl.style.maxHeight = '';
     fit?.();
     sheetEl.inert = false;
     cover();
-    if (over) delete sheetEl.dataset.clear;
+    if (over || (frame && !stands)) delete sheetEl.dataset.clear;
     else sheetEl.dataset.clear = 'bottom right';
     if (byKey) sheetEl.focus({ preventScroll: true });
     refit();
+    if (before) state.goal = overview();
     changed();
   };
   const closeSheet = () => {
@@ -374,6 +417,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     sheetEl.inert = true;
     cover();
     if (inHand) hand(opener);
+    unframe();
     refit();
     changed();
   };
@@ -426,7 +470,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   /** Follow a link in a sheet: `go` opens another part or group. Going back leads to this sheet again, with what was on show. */
   const leap = async (go) => {
     const body = sheetEl.querySelector('.ex-sheet-body');
-    const from = { kind: state.sheet, part: state.selected, on: new Set(state.on), off: new Set(state.off), only: state.only, view: bound(), nodes: [...sheetEl.childNodes], scroll: body.scrollTop, high: sheetEl.style.maxHeight };
+    const from = { kind: state.sheet, part: state.selected, on: new Set(state.on), off: new Set(state.off), only: state.only, view: bound(), nodes: [...sheetEl.childNodes], scroll: body.scrollTop, high: sheetEl.style.maxHeight, hue: sheetEl.dataset.hue };
     coming = [...trail, from];
     await go();
     coming = null;
@@ -442,6 +486,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     else openSheet(from.kind, { title: '' });
     sheetEl.replaceChildren(...from.nodes);
     sheetEl.style.maxHeight = from.high;
+    sheetEl.dataset.hue = from.hue;
     sheetEl.querySelector('.ex-sheet-body').scrollTop = from.scroll;
     refresh();
     state.near = Boolean(from.part);
@@ -475,6 +520,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
 
   // ---------------------------------------------------------------- what the pieces get
   let stands = false; // the model has arrived
+  let eager = null; // the last part chosen before that: { id, how }
   let within = null; // the explorer open over this one: { box, api (null while it loads), part, button, from: where to see this one from again }
   const groupsOf = new Map(); // of the word groups on this page: the ids in each
   const ready = new Promise((done) => on('ready', done));
@@ -482,27 +528,28 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   const late = (fn) => (...args) => (stands ? fn(...args) : void ready.then(() => fn(...args)));
   const atlas = {
     root, slots, manifest, query, reduced, inside, signal: gone.signal, ready, wide, clicks, on, changed, state,
-    parts, systems, systemOf, sourceOf, lenses, doors, home, whole,
+    page: manifest.id, modelName, parts, systems, systemOf, sourceOf, lenses, doors, home, whole,
     // names
     plain, midway, sideName, whereOf, listed,
     // what is on show
-    membersOf, bound: () => bound(), solid: own, eye, solidOn, named,
-    select: late(select), hide: late(hide), undo: late(undo), showAll: late(showAll), alone: late(alone), isolate: late(isolate),
+    membersOf, bound: () => bound(), solid: own, eye, solidOn, named, hueFor,
+    select: (id, how) => (stands ? select(id, how) : early(id, how)), hide: late(hide), undo: late(undo), showAll: late(showAll), alone: late(alone), isolate: late(isolate),
     system: late(showSystem), toggle: late(toggleSystem), lens: late(showLens), reset: late(resetView),
     // light and names on the model
     paint: late(paint), names: late(showNames), nameOnly: late(nameOnly), hover: (id) => (hovered = id), taps: (fn) => (taps = fn), quiet: late(quiet),
     // the camera
-    look: late(look), uncover: late(uncover), turnTo: late(turnTo), turnBy: late(turnBy), zoom: late(zoom), side,
+    viewWords: () => viewWords(), look: late(look), uncover: late(uncover), turnTo: late(turnTo), turnBy: late(turnBy), zoom: late(zoom), side,
     goTo: late(({ target, distance, azimuth, elevation }) => swing({ target, position: sideOf(azimuth, elevation, distance).add(target) })), // back to a view that bound() gave
     // the lift
     lost: false, // true once it is clear that the model will not come: then its texts can still be read
     /** While the model is on its way: say that what has been chosen opens then. */
-    soon: (name) => !stands && soonEl.replaceChildren(`${name} opens when the model is here.`),
+    soon: (name) => !stands && state.sheet !== 'part' && soonEl.replaceChildren(`${name} opens when the model is here.`),
+    early: () => (!stands && state.sheet === 'part' ? eager?.id : null), // the part whose sheet is open before the model is here
     stages: () => (stands ? stages : []), wayOf: (p, e) => wayOf(p, e), setExplode: late(setExplode), layOut: late(layOut),
     // where things are on the screen
     free: () => [free.w * view[0], free.h * view[1]], onScreen: (world) => onScreen(world), screenOf: (id) => screenOf(id), pickAt: (x, y) => pickAt(x, y),
     // the frame
-    openSheet, closeSheet, leap: (go) => leap(go), strip, word, say, hint, refit, steps, stepBack,
+    openSheet, closeSheet, leap: (go) => (stands ? leap(go) : go()), strip, word, say, hint, refit, steps, stepBack,
     more: [], // rows for the More sheet: functions that give a row, or null
     address: {}, // more to say in the address: { name: () => value or null }
     // rows that several sheets use
@@ -515,16 +562,44 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   const way = mountWay(atlas); // gives atlas.link(), and keeps the address and the back button in step
   atlas.still = way.still;
   for (const mount of [mountSystems, mountMore, mountSearch, mountView, mountPart, mountApart, mountQuiz, mountSports]) mount(atlas);
-  if (manifest.id && manifest.id !== 'body') slots.search.before(el('button', { class: 'ex-leave', type: 'button', onclick: () => (inside ? inside.leave() : location.assign(pageUrl('body'))) }, icon('back'), el('span', {}, 'Body')));
+  if (manifest.id && manifest.id !== 'body') slots.search.before(el('button', { class: 'ex-leave', type: 'button', 'aria-label': 'Body', onclick: () => (inside ? inside.leave() : location.assign(pageUrl('body'))) }, icon('back'), el('span', {}, 'Body')));
   if (!store.get('hint')) hint(true);
   tellHidden();
   // Going back works from here on, also while the model is on its way.
   addEventListener('keydown', (e) => e.key === 'Escape' && !root.inert && !within?.api && !stepBack() && (within ? stay() : stands && inside?.leave()), { signal: gone.signal });
   if (!inside) addEventListener('popstate', () => (stands ? goneBack() : way.stepped()), { signal: gone.signal });
+  addEventListener('resize', () => !stands && refit(), { signal: gone.signal });
+  refit();
+  if (!inside && !bare && parts.has(query.get('part'))) early(query.get('part'));
+
+  /** The facts are here before the model: the sheet of a part opens at once, and the part is chosen when the model has come. */
+  function early(id, how) {
+    if (!parts.has(id)) return state.sheet === 'part' ? closeSheet() : undefined;
+    eager = { id, how };
+    soonEl.replaceChildren();
+    openSheet('part', atlas.partSheet(parts.get(id)));
+    say(parts.get(id).name);
+  }
+  /** Now it is chosen on the model too; its sheet stays as it is, unfolded or scrolled. */
+  function catchUp() {
+    const [nodes, high, held] = [[...sheetEl.childNodes], sheetEl.style.maxHeight, document.activeElement];
+    const { scrollTop } = sheetEl.querySelector('.ex-sheet-body');
+    select(eager.id, eager.how);
+    if (parts.get(eager.id).shows) return; // what makes up a joint is known only now
+    const acts = sheetEl.querySelector('.ex-sheet-body > .ex-acts'); // Alone, Hide and Look inside came with the model
+    const fresh = sheetEl.style.maxHeight;
+    sheetEl.replaceChildren(...nodes);
+    sheetEl.style.maxHeight = high && fresh;
+    const body = sheetEl.querySelector('.ex-sheet-body');
+    if (acts) body.prepend(acts);
+    body.scrollTop = scrollTop && scrollTop + (acts ? body.children[1].offsetTop - acts.offsetTop : 0); // what one is reading stays where it is
+    if (sheetEl.contains(held)) held.focus({ preventScroll: true });
+    refit();
+  }
 
   /** Without the model its parts can still be found and read about, and the way to the other models is open. */
   function readOnly() {
-    let shows = null;
+    let shows = atlas.early();
     atlas.lost = true;
     strip('hint');
     atlas.leap = (go) => go();
@@ -539,7 +614,8 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
       await way.still();
       location.assign(pageUrl(page, params));
     };
-    if (query.get('part')) parts.has(query.get('part')) ? atlas.select(query.get('part')) : atlas.astray('part', query.get('part'));
+    if (shows) atlas.select(shows); // its sheet again, now without what needs the model
+    else if (query.get('part') && !parts.has(query.get('part'))) atlas.astray('part', query.get('part'));
     else if (query.get('group')) atlas.showGroup(query.get('group'));
   }
 
@@ -554,6 +630,20 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   renderer.toneMapping = TONE[manifest.toneMapping ?? 'neutral'] ?? THREE.NeutralToneMapping;
   renderer.toneMappingExposure = manifest.exposure ?? 1;
   stageEl.append(renderer.domElement);
+  // A phone short of memory, or a driver that starts anew, takes the picture away. Nearly always it comes back within a moment, but then nothing has asked for it to be drawn.
+  const tellLost = () => {
+    const lost = stands && renderer.getContext().isContextLost();
+    if (gone.signal.aborted || lost === 'lost' in root.dataset) return;
+    root.toggleAttribute('data-lost', lost);
+    lostEl.replaceChildren(...(lost ? ['The picture was lost. It should be back in a moment. ', el('button', { class: 'ex-word', type: 'button', onclick: () => location.reload() }, 'Try again')] : []));
+  };
+  renderer.domElement.addEventListener('webglcontextlost', tellLost);
+  renderer.domElement.addEventListener('webglcontextrestored', () => {
+    if (plainRoom) roomLight();
+    renderer.shadowMap.needsUpdate = true;
+    invalidate();
+    tellLost();
+  });
   renderer.domElement.setAttribute('role', 'img');
   renderer.domElement.setAttribute('aria-label', `${manifest.title}: a 3D model. The search field finds every part of it.`);
 
@@ -561,20 +651,22 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   scene.background = new THREE.Color(getComputedStyle(root).getPropertyValue('--bg').trim() || '#121214');
   const camera = new THREE.PerspectiveCamera(inside?.pose().fov ?? manifest.camera?.fov ?? 28, 1, 0.01, 1000);
 
-  if (manifest.environment) {
-    try {
-      const env = await new HDRLoader().loadAsync(new URL(manifest.environment, base).href);
-      env.mapping = THREE.EquirectangularReflectionMapping;
-      scene.environment = env;
-    } catch (e) {
-      console.warn('The environment map failed to load; using the built-in room light.', e);
-    }
-  }
-  if (!scene.environment) {
+  // The light picture is as heavy as a small model. It is asked for when the model has come over the line, and is there, on a line that is not slow, before
+  // the model is unpacked; else the model stands in the light of a plain room till it comes.
+  let plainRoom = false;
+  function roomLight() {
     const pmrem = new THREE.PMREMGenerator(renderer);
     scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
     pmrem.dispose();
+    plainRoom = true;
   }
+  let light = null;
+  const lightUp = () => (light ??= manifest.environment ? new HDRLoader().loadAsync(new URL(manifest.environment, base).href).then((env) => {
+    env.mapping = THREE.EquirectangularReflectionMapping;
+    scene.environment = env;
+    plainRoom = false;
+    invalidate();
+  }, (e) => console.warn('The environment map failed to load; using the built-in room light.', e)) : Promise.resolve());
   scene.environmentIntensity = manifest.environmentIntensity ?? 1;
   if (manifest.environmentRotation) scene.environmentRotation.y = degToRad(manifest.environmentRotation);
   // An optional sun: a directional light, with shadows if asked for. Azimuth is measured like the camera's,
@@ -599,7 +691,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
 
   // ---------------------------------------------------------------- the model
   const loader = new GLTFLoader();
-  const draco = new DRACOLoader().setDecoderPath(DRACO_PATH);
+  const draco = new DRACOLoader().setDecoderPath(DRACO_PATH).preload(); // along with the model, not after it
   loader.setDRACOLoader(draco);
   loader.setMeshoptDecoder(MeshoptDecoder);
   let gltf;
@@ -607,6 +699,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     gltf = await new Promise((resolve, reject) =>
       loader.load(new URL(manifest.model, base).href, resolve, (e) => {
         const share = e.total ? e.loaded / e.total : null; // not every server says how much there is
+        if (share === 1) lightUp();
         loaded(share, `: ${share ? `${Math.round(100 * share)}%` : `${(e.loaded / 1e6).toFixed(1)} MB`}`);
         inside?.progress(share, loadedEl.textContent);
       }, reject),
@@ -618,6 +711,8 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     return fail('Could not load this model. ', e);
   }
   draco.dispose(); // the decoder's workers are not needed again
+  await Promise.race([lightUp(), new Promise((done) => setTimeout(done, LIGHT_MS))]);
+  if (!scene.environment) roomLight();
   const model = gltf.scene;
   scene.add(model);
   model.updateMatrixWorld(true);
@@ -803,9 +898,10 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   /** How far a part has come out in its own stage, and how far it has cleared away. */
   const wayOf = (p, e) => {
     const through = (stage, share = 1) => (stage ? smoothstep(e, stage.from, share < 1 ? stage.from + share * span : stage.to) : 0);
-    const local = through(stageOf.get(p.level));
+    const own = stageOf.get(p.level);
+    const local = through(own);
     const heir = stageOf.get(groupOf.get(groupOf.get(p.group)?.clears)?.index); // the stage of the group it makes way for
-    return [local, Math.max(p.comes ? 1 - through(stageOf.get(p.birth)) : p.fades ? local : 0, through(heir, 0.5))];
+    return [local, Math.max(p.comes ? 1 - through(stageOf.get(p.birth), 2 * DISSOLVE) : p.fades && own ? smoothstep(e, own.to - DISSOLVE * span, own.to) : 0, through(heir, DISSOLVE))];
   };
   const placeParts = (e) => {
     for (const p of parts.values()) {
@@ -1238,7 +1334,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     return [p.spot, ...close.filter((_, i) => i % Math.ceil(close.length / SIGHTS) === 0)];
   };
   /** The parts to look through for a good view of one part from `eye`, as few as will do. Clear stuff in its place hides nothing, but goes with the rest. */
-  const inFrontOf = (p, eye) => {
+  const inFrontOf = (p, eye, spare = SPARE) => {
     const bone = p.kind === 'landmark' ? parts.get(p.on) : null;
     const others = pickable.filter((m) => {
       const o = parts.get(m.userData.partId);
@@ -1261,7 +1357,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     });
     sight.far = Infinity;
     const through = new Set(bone ? hidden[0] : []);
-    while ((hidden = hidden.filter((ids) => ids.some((id) => !through.has(id)))).length > spots.length * SPARE) {
+    while ((hidden = hidden.filter((ids) => ids.some((id) => !through.has(id)))).length > spots.length * spare) {
       const counts = new Map();
       for (const id of hidden.flat()) if (!through.has(id)) counts.set(id, (counts.get(id) ?? 0) + 1);
       through.add([...counts].reduce((a, b) => (b[1] > a[1] ? b : a))[0]);
@@ -1277,63 +1373,100 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     const mid = spots.reduce((sum, s) => sum.add(s.world), new THREE.Vector3()).divideScalar(spots.length);
     return spots.reduce((best, s) => (s.world.distanceToSquared(mid) < best.world.distanceToSquared(mid) ? s : best));
   };
+  /** How much surface a part has: of the parts that lie in one piece of a model pulled apart, the largest gives it its name. A vessel is long, but has little. */
+  const areaOf = (l) => (l.area ??= l.p.meshes.reduce((sum, { geometry: { index, attributes } }) => {
+    const tri = new THREE.Triangle();
+    const count = (index ?? attributes.position).count / 3;
+    const step = Math.ceil(count / 2000); // so many of its triangles tell it well enough
+    for (let i = 0; i < count; i += step) sum += step * tri.setFromAttributeAndIndices(attributes.position, ...[0, 1, 2].map((k) => (index ? index.getX(3 * i + k) : 3 * i + k))).getArea();
+    return sum;
+  }, 0));
+  /** What has gone the same way lies together in one piece. */
+  const pieceOf = ({ moves: [{ o, rest }] }) => o.position.clone().sub(rest).toArray().map((x) => (x / restSphere.radius).toFixed(3)).join();
   const aimLabels = () => {
     const placed = [];
     const taken = [...root.querySelectorAll('.ex-box')].filter((box) => !box.inert).map((box) => box.getBoundingClientRect()).map((r) => [r.left, r.top, r.right, r.bottom]); // no name goes under the buttons
     const lit = state.lens?.option?.parts; // while a path is lit, only what lies on it has a name, and all of that
-    const most = state.named ? Infinity : !state.names ? 0 : lit ? Infinity : wide() ? 8 : 5;
+    const apart = state.explode > 0 && !laid && !state.named && !lit; // the model in its own pieces: here every piece has a name first
+    const room = wide() ? clamp(Math.round((view[0] * view[1]) / NAMES[2]), NAMES[0], NAMES[1]) : 5;
+    const most = state.named ? Infinity : !state.names ? 0 : lit || state.only?.list ? Infinity : apart ? room + (wide() ? 6 : 5) : room;
     const solid = solidMeshes();
     const scale = view[1] / 2 / Math.tan(degToRad(camera.fov) / 2);
     for (const l of labels) {
       l.shown = false;
       l.px = shown(l.p) && !isGlass(l.p) ? (l.radius * scale) / sphereOf(l.p.objects).center.distanceTo(camera.position) : 0;
     }
-    const first = stages[state.stage]?.view?.names ?? []; // those a stop of the lift asks for come before all others
+    const first = state.only?.list ?? stages[state.stage]?.view?.names ?? []; // those a link or a stop of the lift asks for come before all others
     const guest = (p) => p.standsFor || (!state.on.has(whole) && p.own.length && !state.on.has(p.own[0])); // in a system, what is shown there only for company
-    const turn = (l) => (first.includes(l.p.id) ? first.indexOf(l.p.id) - first.length : l.p.label ? (guest(l.p) ? 0.5 : 0) : 1);
+    const turn = (l) => (first.includes(l.p.id) ? first.indexOf(l.p.id) - first.length : guest(l.p) ? 2 : l.p.label ? 0 : 1);
     const wrong = (id) => state.paint?.get(id) === 'wrong';
     const through = (id) => wrong(id) || state.paint?.get(id) === 'right' || lit?.includes(id); // its outline shines through whatever stands before it, and so does its name
-    const wanted = labels.filter((l) => l.px > (through(l.p.id) ? 0 : turn(l) < 1 || state.named ? NAMED : UNNAMED) && (!state.named || state.named.has(l.p.id)) && (!lit || (lit.includes(l.p.id) && l.p.cover.value > 0 && !(mainOf(l.p) !== l.p && lit.includes(mainOf(l.p).id)))) && (l.p.label !== false || state.explode > 0 || lit));
+    const wanted = labels.filter((l) => l.px > (through(l.p.id) ? 0 : turn(l) < 1 || state.named ? NAMED : turn(l) === 1 && !state.on.has(whole) ? UNNAMED / 2 : UNNAMED) && (!state.named || state.named.has(l.p.id)) && (!lit || (lit.includes(l.p.id) && l.p.cover.value > 0 && !(mainOf(l.p) !== l.p && lit.includes(mainOf(l.p).id)))) && (l.p.label !== false || state.explode > 0 || lit) && (l.p.label || state.named || lit || l.node.textContent.length <= LONG));
     if (state.named) wanted.sort((a, b) => [...state.named].indexOf(a.p.id) - [...state.named].indexOf(b.p.id));
     else if (lit) wanted.sort((a, b) => a.px - b.px); // the small ones have the fewest places for a name
     else wanted.sort((a, b) => turn(a) - turn(b) || (turn(a) < 1 ? 0 : b.px - a.px)); // the marked ones stay in the manifest's order
-    for (const l of wanted) {
-      if (placed.length >= most) break;
-      if (wanted.some((o) => o.shown && o.node.textContent === l.node.textContent)) continue; // two halves of one part need one name
+    // Pulled apart, each piece first gets the name of its main part, or of the next one if there is no place for that, the largest piece first; what is left goes to the parts in it.
+    const pieces = new Map();
+    if (apart) for (const l of [...wanted, ...labels.filter((l) => l.px > NAMED && !wanted.includes(l))]) pieces.set(pieceOf(l.p), [...(pieces.get(pieceOf(l.p)) ?? []), l]);
+    const largest = (list) => Math.max(...list.map(areaOf));
+    const heads = [...pieces.values()].sort((a, b) => largest(b) - largest(a)).flatMap((list) => {
+      const least = 0.4 * largest(list); // of the large ones the first in line, so the funnel of a kidney before its cups
+      return [...list.filter((l) => areaOf(l) >= least), ...list.filter((l) => areaOf(l) < least).sort((a, b) => areaOf(b) - areaOf(a))].slice(0, 3).map((l) => ({ l, list }));
+    });
+    for (const { l, list } of [...heads, ...wanted.map((l) => ({ l }))]) {
+      if (placed.length >= (list && most ? Infinity : most)) break;
+      if (l.shown || list?.some((o) => o.shown)) continue;
+      if (!list && wanted.some((o) => o.shown && o.node.textContent === l.node.textContent)) continue; // two halves of one part need one name, as long as they are together
       l.spots ??= spotsOf(l.p.meshes, 300);
       for (const s of l.spots) s.far = s.world.copy(s.local).applyMatrix4(s.mesh.matrixWorld).distanceToSquared(camera.position);
-      const facing = [...l.spots].sort((a, b) => a.far - b.far).slice(0, through(l.p.id) ? undefined : Math.ceil(l.spots.length / 6));
+      const nearest = [...l.spots].sort((a, b) => a.far - b.far);
+      const sixth = Math.ceil(l.spots.length / 6);
+      const facing = nearest.slice(0, through(l.p.id) ? undefined : sixth);
       l.w ??= l.node.offsetWidth;
       l.h ??= l.node.offsetHeight;
       // In order of preference: the middle of the side facing the viewer, the rest of that side from its
       // middle outwards, the part's own middle. A spot is looked at only if the name has room there.
       const first = laid && state.explode ? facing.reduce((a, b) => (b.world.y > a.world.y ? b : a)) : middleSpot(facing); // laid out, the pieces are small: the name stands above its own
       const rest = facing.filter((s) => s !== first).sort((a, b) => a.world.distanceToSquared(first.world) - b.world.distanceToSquared(first.world));
-      let looks = 0;
-      for (const spot of [first, ...rest, middleSpot(l.spots)]) {
-        const [x, y, z] = onScreen(spot.world);
-        const rect = [x - l.w / 2, y - l.h - 6, x + l.w / 2, y + 3];
-        if (z >= 1 || rect[0] < 0 || rect[1] < 0 || rect[2] > view[0] || rect[3] > view[1]) continue;
-        if ([...taken, ...placed].some((r) => rect[0] < r[2] + LABEL_GAP && r[0] < rect[2] + LABEL_GAP && rect[1] < r[3] + LABEL_GAP && r[1] < rect[3] + LABEL_GAP)) continue;
-        if (++looks > (l.p.label ? 3 * LABEL_LOOKS : LABEL_LOOKS)) break;
-        sight.set(camera.position, spotAt.copy(spot.world).sub(camera.position).normalize());
-        const hits = wrong(l.p.id) ? null : sight.intersectObjects(solid, false);
-        if (!through(l.p.id) && firstSeen(hits)?.object.userData.partId !== l.p.id) continue;
-        if (hits?.some((h) => wrong(h.object.userData.partId) && wanted.some((o) => o.shown && o.p.id === h.object.userData.partId))) continue; // there one would take it for the name of the missed part
-        Object.assign(l, { spot, shown: true });
-        placed.push(rect);
-        break;
-      }
+      const stand = (spots, looks, low = false, side = 0) => {
+        for (const spot of spots) {
+          const [x, y, z] = onScreen(spot.world);
+          const reach = l.w / 2; // no farther to one side: the dot lies under the end of the name
+          const aside = list ? clamp(x + side * reach, l.w / 2 + 1, view[0] - l.w / 2 - 1) - x : 0;
+          const left = x + aside - l.w / 2;
+          const rect = low ? [left, y - 3, left + l.w, y + l.h + 6] : [left, y - l.h - 6, left + l.w, y + 3];
+          if (z >= 1 || Math.abs(aside) > reach || rect[0] < 0 || rect[1] < 0 || rect[2] > view[0] || rect[3] > view[1]) continue;
+          if ([...taken, ...placed].some((r) => rect[0] < r[2] + LABEL_GAP && r[0] < rect[2] + LABEL_GAP && rect[1] < r[3] + LABEL_GAP && r[1] < rect[3] + LABEL_GAP)) continue;
+          if (--looks < 0) return false;
+          sight.set(camera.position, spotAt.copy(spot.world).sub(camera.position).normalize());
+          const hits = wrong(l.p.id) ? null : sight.intersectObjects(solid, false);
+          if (!through(l.p.id) && firstSeen(hits)?.object.userData.partId !== l.p.id) continue;
+          if (hits?.some((h) => wrong(h.object.userData.partId) && wanted.some((o) => o.shown && o.p.id === h.object.userData.partId))) continue; // there one would take it for the name of the missed part
+          Object.assign(l, { spot, low, aside, shown: true });
+          placed.push(rect);
+          return true;
+        }
+        return false;
+      };
+      const over = [first, ...rest, middleSpot(l.spots), ...(list || state.only?.list ? nearest.slice(sixth) : [])];
+      if (stand(over, (state.only?.list ? Infinity : list ? 6 : l.p.label ? 3 : 1) * LABEL_LOOKS) || !list) continue;
+      // No room over the middle of a piece: then under it, and then to one side.
+      const under = nearest.slice(0, 3 * sixth).sort((a, b) => a.world.y - b.world.y).filter((_, i) => i % 3 === 0);
+      [[under, true, 0], [over, false, 1], [over, false, -1], [under, true, 1], [under, true, -1]].some(([spots, low, side]) => stand(spots, 3 * LABEL_LOOKS, low, side));
     }
-    for (const l of labels) l.node.toggleAttribute('data-off', !l.shown);
+    for (const l of labels) {
+      l.node.toggleAttribute('data-off', !l.shown);
+      l.node.toggleAttribute('data-low', Boolean(l.low));
+      l.node.style.setProperty('--aside', `${l.aside ?? 0}px`);
+    }
     placeLabels();
   };
-  const pin = (node, spot) => {
+  const pin = (node, spot, low = false, aside = 0) => {
     const [x, y] = onScreen(spot.world.copy(spot.local).applyMatrix4(spot.mesh.matrixWorld));
-    node.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) translate(-50%, calc(-100% - 6px))`;
+    node.style.transform = `translate(${(x + aside).toFixed(1)}px, ${y.toFixed(1)}px) translate(-50%, ${low ? '6px' : 'calc(-100% - 6px)'})`;
   };
   const placeLabels = () => {
-    for (const l of labels) if (l.shown) pin(l.node, l.spot);
+    for (const l of labels) if (l.shown) pin(l.node, l.spot, l.low, l.aside);
     const point = parts.get(state.selected);
     spotEl.toggleAttribute('data-off', !point?.spot);
     if (!point?.spot) return;
@@ -1365,6 +1498,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     const ratio = renderer.getPixelRatio();
     mask.setSize(Math.round(view[0] * ratio), Math.round(view[1] * ratio));
     edge.material.uniforms.step.value.set(EDGE / view[0], EDGE / view[1]);
+    for (const l of labels) l.w = l.h = undefined; // the names grow with the window
     measure(camera, view[1]);
     camera.aspect = view[0] / view[1];
     if (wide() && state.sheet === 'systems') closeSheet(); // there the systems are always in sight
@@ -1386,11 +1520,12 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     const p = parts.get(state.selected)?.kin.includes(parts.get(id)) ? null : parts.get(id);
     hovered = p?.id ?? null;
     renderer.domElement.style.cursor = p ? 'pointer' : 'grab';
-    if (p) tagEl.textContent = p.name;
+    if (p) [tagEl.textContent, tagEl.dataset.hue] = [p.name, hueFor(p)];
     tagEl.toggleAttribute('data-off', !p || state.quiet);
   };
   const lastEye = new THREE.Vector3();
   let held = false; // a finger or the mouse button is down on the model
+  const grip = new THREE.Vector3(); // where the camera stood then
   let partner = null; // during a crossing, the other explorer: it is drawn along with this one, from the same spot
   const frame = (time) => {
     timer.update(time);
@@ -1437,7 +1572,10 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
       state.fine = reduced ? fineGoal : clamp(state.fine + ((fineGoal ? 1 : -1) * dt * 1000) / FADE_MS, 0, 1);
       changed = true;
     }
-    for (const p of parts.values()) {
+    // While nothing changes there is no need to ask that of nine hundred parts sixty times a second; four times is for what comes unannounced.
+    const all = dirty || moving || changed || hovered !== glowing || time - stirred > 250 ? [...parts.values()] : [];
+    if (all.length) [stirred, glowing] = [time, hovered];
+    for (const p of all) {
       const [seen, glazed] = [shown(p) ? 1 : 0, isGlass(p) ? 1 : 0];
       if (p.seen === seen && p.glass === glazed) continue;
       p.seen = reduced ? seen : clamp(p.seen + ((seen ? 1 : -1) * dt * 1000) / FADE_MS, 0, 1);
@@ -1448,13 +1586,16 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     let relit = changed;
     const lies = taps === false ? null : parts.get(hovered);
     const [under, chosen] = [(lies && state.explode > 0 && laid?.kin?.(lies)) || lies?.kin, parts.get(state.selected)?.kin];
-    for (const p of parts.values()) {
+    for (const p of all) {
       const glow = under?.includes(p) && under !== chosen ? 1 : 0;
       if (p.glow.value === glow) continue;
       p.glow.value = reduced ? glow : clamp(p.glow.value + ((glow ? 1 : -1) * dt * 1000) / GLOW_MS, 0, 1);
       relit = true;
     }
-    if (relit) dress();
+    if (relit) {
+      dress();
+      stirred = 0;
+    }
     if (changed) moving = true;
     if (!state.shift.equals(state.shiftGoal)) {
       if (reduced || state.shift.distanceToSquared(state.shiftGoal) < 0.05) state.shift.copy(state.shiftGoal);
@@ -1490,6 +1631,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
       if (state.selected) {
         front = inFrontOf(parts.get(state.selected), camera.position);
         dirty = true;
+        stirred = 0;
       }
       aimLabels();
       emit('rest');
@@ -1511,7 +1653,6 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     }
     partner?.follow(time, pose());
   };
-  renderer.setAnimationLoop(frame);
 
   // ---------------------------------------------------------------- rows that several sheets use
   function sourceTile(ids, heading = 'Sources') {
@@ -1638,19 +1779,22 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
       openSheet('part', atlas.partSheet(p));
       if (focus && (p.objects.length || p.spot)) {
         placeParts(state.explode); // looked at where the lift is going, not where it has got to
-        const s = framed(p);
-        const distance = clamp(fitDistance(s) * (p.comes || p.unlined ? 1.1 : NEAR), controls.minDistance, Math.max(overview().distance, fitDistance(s)));
+        let s = framed(p);
+        const all = overview();
+        const large = wide() && !p.comes && !p.unlined && fitDistance(s) > LARGE * all.distance && s.center.distanceTo(all.target) < roomNow().radius; // at the stop of a detail "all" is that detail, and a part of the rest lies outside it
+        const distance = large ? all.distance : clamp(fitDistance(s) * (p.comes || p.unlined ? 1.1 : NEAR), controls.minDistance, Math.max(all.distance, fitDistance(s)));
+        if (large) s = { center: all.target };
         const eye = camera.position.clone().sub(controls.target).setLength(distance).add(s.center);
         front = inFrontOf(p, eye);
         // Hidden from here, it may lie free on another side: go round to that one. A point is always looked at from its own side.
         const round = (p.point || front.size) && p.view && (p.kind === 'landmark' || !state.explode) ? sideOf(p.view.azimuth, p.view.elevation, distance).add(s.center) : null;
         const there = round && inFrontOf(p, round);
-        if (there && (p.point || there.size < front.size)) {
+        if (there && (p.point || there.size < front.size || p.own.includes('muscular'))) { // a deep muscle is known from its own side, however much lies over it there
           front = there;
           swing({ target: s.center, position: round });
         } else state.goal = { target: s.center, distance };
         placeParts(state.e);
-        state.near = true;
+        state.near = !large;
       }
       say(p.name);
     } else {
@@ -1706,8 +1850,8 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     if (!state.selected) state.goal = overview();
   }
   /** Nothing but these parts, with the bones as glass around them or not; null ends it. With a title the strip says so: "Only hamstrings". */
-  function isolate(ids, { around = true, part = null, title, group } = {}) {
-    state.only = ids && { ids: new Set(ids), around, part, title, group };
+  function isolate(ids, { around = true, part = null, title, group, list } = {}) {
+    state.only = ids && { ids: new Set(ids), around, part, title, group, list };
     refresh();
   }
   /** What is on show has changed: let go of what no longer is, and dress every part anew. */
@@ -1749,6 +1893,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   }
   /** Add a system to what is on show, or take it away. Without the last one the whole comes back. */
   function toggleSystem(id) {
+    if (state.only) return alone(null); // the eyes tell of what was on show before: that comes back, and nothing else changes
     const open = eye(id);
     if (open) {
       state.on.delete(id);
@@ -1762,7 +1907,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
       state.off.clear();
     }
     newChoice();
-    say(`${systemOf.get(id).title ?? systemOf.get(id).name} ${eye(id) ? 'on' : 'off'}`);
+    say(open && eye(id) ? (systemOf.get(whole)?.name ?? 'Everything shown') : `${systemOf.get(id).title ?? systemOf.get(id).name} ${eye(id) ? 'on' : 'off'}`);
   }
 
   // ---------------------------------------------------------------- light and names
@@ -1840,6 +1985,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   let heading = null; // the side the last swing is going to
   /** Bring the camera round to a place, turning about the model rather than passing through it. */
   function swing(o) {
+    state.turned = false;
     const along = state.follow && Boolean(o.all); // the lift sees to the distance: the camera only turns
     state.follow = along;
     state.goal = null;
@@ -1880,6 +2026,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     const { target, distance } = bound();
     controls.autoRotate = false;
     swing({ target, position: sideOf(azimuth, clamp(elevation, -88, 88), distance).add(target) });
+    turned();
   }
   function turnBy(azimuth, elevation) {
     const now = bound();
@@ -1891,7 +2038,36 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     if (turning !== landed) landed = ++turning;
     controls.autoRotate = state.follow = false;
     state.goal = { target: now.target, distance: clamp(now.distance * ZOOM ** steps, controls.minDistance, controls.maxDistance) };
+    turned();
   }
+  /** The viewer has turned or moved the model: from now until the camera next goes to a side of its own, the address says where it stands. */
+  function turned() {
+    state.turned = true;
+    emit('turned');
+  }
+  /** The distance at which the model at rest would just fit the bare window: the same share of it is seen from a link in a window of another shape. */
+  const fitBare = (elevation) => {
+    const was = [free.w, free.h];
+    [free.w, free.h] = [1, 1];
+    const distance = fitDistance(restSphere, degToRad(elevation));
+    [free.w, free.h] = was;
+    return distance;
+  };
+  /** The camera in words for the address: azimuth, elevation, distance; then the point looked at, where that is not the middle of the model. */
+  const viewWords = () => {
+    if (!state.turned || state.quiet) return null;
+    const { azimuth, elevation, target, distance } = bound();
+    const at = target.clone().sub(restSphere.center).divideScalar(restSphere.radius);
+    return [azimuth.toFixed(1), elevation.toFixed(1), (distance / fitBare(elevation)).toFixed(3), ...(at.length() > 0.01 ? at.toArray().map((x) => x.toFixed(3)) : [])].map(Number).join();
+  };
+  const lookFrom = (words) => {
+    const [azimuth, elevation, far, ...at] = words.split(',').map(Number);
+    if (![azimuth, elevation, far, ...at].every(Number.isFinite) || !(far > 0) || ![0, 3].includes(at.length)) return;
+    const target = at.length ? new THREE.Vector3(...at).clampLength(0, controls.maxTargetRadius / restSphere.radius).multiplyScalar(restSphere.radius).add(restSphere.center) : restSphere.center.clone();
+    controls.autoRotate = false;
+    swing({ target, position: sideOf(azimuth, clamp(elevation, -88, 88), clamp(far * fitBare(elevation), controls.minDistance, controls.maxDistance)).add(target) });
+    turned();
+  };
   /** Frame these parts, or everything on show (null), from a side in degrees or from the one it is seen from now. "wide": with some of what lies around them; "given": a room of one's own instead. */
   function look(ids = null, from = null, { wide = false, given = null } = {}) {
     placeParts(state.explode);
@@ -1909,11 +2085,11 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     swing({ target: center, position: sideOf(to.azimuth, to.elevation, distance).add(center), all: !spot && !meshes.length });
   }
 
-  /** What stands before a part, from where the camera is or is going, turns to glass, as it does for a chosen one; null ends it. */
-  function uncover(id) {
+  /** What stands before a part, from where the camera is or is going, turns to glass, as it does for a chosen one; null ends it. "all": everything that hides any of it. */
+  function uncover(id, { all = false } = {}) {
     const p = parts.get(id);
     const { azimuth, elevation, distance, target } = bound();
-    front = p ? inFrontOf(p, sideOf(azimuth, elevation, distance).add(target)) : new Set();
+    front = p ? inFrontOf(p, sideOf(azimuth, elevation, distance).add(target), all ? 0 : SPARE) : new Set();
     invalidate();
   }
 
@@ -1969,8 +2145,9 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
       box.remove();
       if (within === mine) {
         stay();
-        const told = el('p', { class: 'ex-note ex-failed', role: 'alert' }, 'Could not load this model. Try again.');
-        if (button === statusEl) strip('failed', [el('span', {}, 'Could not load this model.'), word('Try again', () => enter(id, { past, params })), word('Close', () => strip('failed', null))]);
+        const why = navigator.onLine ? 'Could not load this model.' : 'No internet, and this close-up has not been opened on this computer before.';
+        const told = el('p', { class: 'ex-note ex-failed', role: 'alert' }, `${why}${navigator.onLine ? ' Try again.' : ''}`);
+        if (button === statusEl) strip('failed', [el('span', {}, why), navigator.onLine ? word('Try again', () => enter(id, { past, params })) : '', word('Close', () => strip('failed', null))]);
         else (button.closest('.ex-acts') ?? button).after(told);
       }
       if (!within) [window.__explorer, document.title] = [publicApi, manifest.title];
@@ -2190,8 +2367,12 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     landed = ++turning;
     controls.autoRotate = false;
     held = true;
+    grip.copy(camera.position);
   });
-  controls.addEventListener('end', () => (held = false));
+  controls.addEventListener('end', () => {
+    held = false;
+    if (camera.position.distanceTo(grip) > 5e-3 * camera.position.distanceTo(controls.target)) turned(); // more than the tremor of a tap
+  });
   renderer.domElement.addEventListener('wheel', () => hint(false), { passive: true });
   controls.addEventListener('change', invalidate); // the wheel and a pinch move the camera between frames
   const watcher = new ResizeObserver(resize);
@@ -2208,26 +2389,25 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     takePose(inside.pose());
     state.goal = overview();
   } else if (!reduced && !query.has('still')) {
-    // The model settles in: the camera eases the last tenth of the way.
-    camera.position.sub(o.target).multiplyScalar(1.1).add(o.target);
+    // The model settles in: it takes the place of its picture, just as large, and goes to its own from there. Without one, or seen from another side, the camera eases the last tenth of the way.
+    const r = posterEl?.getBoundingClientRect();
+    const { azimuth = 35, elevation = 20 } = systemOf.get(whole)?.view ?? manifest.camera ?? {};
+    let start = o.distance * 1.1;
+    if (r && posterEl.naturalWidth && o.position.clone().sub(o.target).angleTo(sideOf(azimuth, elevation, 1)) < 0.01) {
+      const was = [free.w, free.h, camera.aspect];
+      [free.w, free.h, camera.aspect] = [1, POSTER, r.width / r.height];
+      start = (fitDistance(restSphere, elevationNow()) * view[1]) / r.height;
+      [free.w, free.h, camera.aspect] = was;
+      state.shift.set(view[0] / 2 - (r.left + r.width / 2), view[1] / 2 - (r.top + r.height / 2));
+      applyShift();
+      stageEl.style.transition = 'none';
+    }
+    camera.position.sub(o.target).setLength(start).add(o.target);
     state.goal = { target: o.target.clone(), distance: o.distance };
   }
   controls.update();
   Object.assign(atlas.three, { renderer, scene, camera, controls, model, invalidate });
   for (const g of (await study)?.groups ?? []) if ((g.page ?? 'body') === manifest.id) groupsOf.set(g.id, g.ids);
-  stands = true;
-  if (query.has('explode')) setExplode(query.get('explode'));
-  const [askedSystem, askedPart, askedLens] = ['system', 'part', 'lens'].map((word) => query.get(word));
-  if (askedSystem) askedSystem === whole || systemOf.has(askedSystem) ? showSystem(askedSystem, true, !query.has('az')) : atlas.astray('system', askedSystem);
-  if (askedPart) parts.has(askedPart) ? select(askedPart) : atlas.astray('part', askedPart);
-  else if (askedLens) {
-    const lens = lenses.find((l) => l.id === askedLens);
-    if (lens) showLens(lens, lens.options.find((x) => x.id === query.get('option')) ?? null);
-    else atlas.astray('lens', askedLens);
-  } else if (query.get('sheet') === 'parts') steps.search.show?.();
-  else if (query.get('sheet') === 'about') atlas.about();
-  else if (query.get('sheet') === 'terms') atlas.terms();
-  emit('ready');
   // Build the shaders before the first frame, so the model does not appear and then hitch; those for fading and
   // dimming too, so that the first tap does not either.
   if (renderer.extensions.has('KHR_parallel_shader_compile')) {
@@ -2236,12 +2416,42 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     dress();
     await renderer.compileAsync(scene, camera);
   }
+  renderer.setAnimationLoop(frame);
+  stands = true;
+  if (query.has('explode')) setExplode(query.get('explode'));
+  const [askedSystem, askedPart, askedLens] = ['system', 'part', 'lens'].map((word) => query.get(word));
+  if (askedSystem) askedSystem === whole || systemOf.has(askedSystem) ? showSystem(askedSystem, true, !query.has('az')) : atlas.astray('system', askedSystem);
+  if (eager) state.sheet === 'part' && catchUp(); // closed again meanwhile, it stays closed
+  else if (askedPart) parts.has(askedPart) ? select(askedPart) : atlas.astray('part', askedPart);
+  else if (askedLens) {
+    const lens = lenses.find((l) => l.id === askedLens);
+    if (lens) showLens(lens, lens.options.find((x) => x.id === query.get('option')) ?? null);
+    else atlas.astray('lens', askedLens);
+  } else if (query.get('sheet') === 'parts') steps.search.show?.();
+  else if (query.get('sheet') === 'about') atlas.about();
+  else if (query.get('sheet') === 'terms') atlas.terms();
+  emit('ready');
   if (inside) {
     takePose(inside.pose()); // it may have been turned while this was loading
     state.goal = overview();
     partner = inside;
   }
+  if (query.get('view')) {
+    // A word group and the pulling apart lead the camera to a side of their own: the one asked for comes after that, unless the viewer has turned the model meanwhile.
+    let due = true;
+    const arrive = () => {
+      if (!due || state.e !== state.explode) return;
+      due = false;
+      if (!state.turned) lookFrom(query.get('view'));
+    };
+    Promise.resolve(atlas.opening).catch(() => {}).then(() => {
+      on('rest', arrive);
+      arrive();
+    });
+  }
   root.dataset.ready = '';
+  if (posterEl) wait(stageEl.style.transition ? 60 : 400).then(() => posterEl.remove()); // a moment after the first picture, or once the stage has faded in over it
+  tellLost();
   soonEl.replaceChildren();
   say([`${manifest.title} is ready`, parts.get(state.selected)?.name ?? strips.get('failed')?.[0].textContent].filter(Boolean).join('. '));
   wait(200).then(() => (statusEl.hidden = !statusEl.hasAttribute('aria-busy'))); // once it has faded, as long as no other model is on its way
@@ -2255,6 +2465,40 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
       });
   }
   invalidate();
+
+  // On paper: the model on white with the names it has on the screen, then what the open sheet says, then where it comes from. The rest is in the stylesheet.
+  const paper = [el('div', { class: 'ex-paper', 'aria-hidden': 'true' }), el('p', { class: 'ex-paper', 'aria-hidden': 'true' })];
+  root.append(...paper);
+  addEventListener('beforeprint', () => {
+    if (root.inert) return;
+    const { background } = scene;
+    scene.background = null;
+    renderer.render(scene, camera);
+    if (state.dim > 0) drawOutline();
+    scene.background = background;
+    invalidate();
+    const [left, right, top, bottom] = ['left', 'right', 'top', 'bottom'].map((at) => parseFloat(root.style.getPropertyValue(`--free-${at}`)) || 0);
+    const scale = renderer.getPixelRatio();
+    const picture = el('canvas', { width: (view[0] - left - right) * scale, height: (view[1] - top - bottom) * scale });
+    const pen = picture.getContext('2d');
+    pen.scale(scale, scale);
+    pen.translate(-left, -top);
+    pen.drawImage(renderer.domElement, 0, 0, view[0], view[1]);
+    Object.assign(pen, { textAlign: 'center', textBaseline: 'middle', lineJoin: 'round', lineWidth: 4, strokeStyle: '#fff' });
+    const away = getComputedStyle(labelsEl).opacity === '0'; // while a part is chosen
+    for (const node of root.querySelectorAll('.ex-label:not([data-off]), .ex-point:not([data-off]) > span')) {
+      const { font, visibility } = getComputedStyle(node);
+      if (visibility === 'hidden' || (away && labelsEl.contains(node))) continue;
+      const r = node.getBoundingClientRect();
+      const [x, y] = [r.left + r.width / 2, r.top + r.height / 2];
+      pen.font = font;
+      pen.strokeText(node.textContent, x, y);
+      pen.fillText(node.textContent, x, y);
+      if (labelsEl.contains(node)) pen.fillRect(x - 2 - (parseFloat(node.style.getPropertyValue('--aside')) || 0), 'low' in node.dataset ? r.top - 8 : r.bottom + 4, 4, 4); // the place it means
+    }
+    paper[0].replaceChildren(el('p', {}, modelName), picture);
+    paper[1].textContent = `${NAME}, ${location.href}. Printed ${day(new Date())}. Texts made with AI tools; no anatomist has reviewed the atlas yet. Credits and licenses: ${LICENCES}`;
+  }, { signal: gone.signal });
 
   const publicApi = {
     atlas, // for tests that need more than what stands here

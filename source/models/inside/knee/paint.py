@@ -14,7 +14,7 @@ RAMPS = {
     'cruciate': [(0, '#d3a9a0'), (.30, '#dcc0b8'), (.55, '#e6d8d2'), (1, '#efe6df')],
     'tendon': [(0, '#dfc0af'), (.3, '#e3d0c2'), (.42, '#e2d8c7'), (.6, '#e9e2d3'), (.8, '#efe9dc'), (1, '#e9d8ba')],      # pink, cream, then bone
     'collateral': [(0, '#d2bfa4'), (.5, '#dfd0b8'), (1, '#ebe0cc')],
-    'capsule': [(0, '#c8ab9b'), (.2, '#d1b8a9'), (.42, '#d8c6b8'), (.6, '#b9b1a3'), (.76, '#c6beb0'), (.89, '#e8e1d2'), (1, '#e9d8ba')],      # then the retinacula, then tendon, then bone
+    'capsule': [(0, '#c8ab9b'), (.2, '#d1b8a9'), (.42, '#d8c6b8'), (.6, '#cdb9a5'), (.76, '#d9c9b6'), (.89, '#e8e1d2'), (1, '#e9d8ba')],      # then the retinacula, then tendon, then bone
     'link': [(0, '#e3d6c3'), (.5, '#e5d6ca'), (1, '#e9dcd5')],
     'fat': [(0, '#c98748'), (.25, '#dba656'), (.5, '#e9c26f'), (1, '#f6e2a4')],
     'artery': [(0, '#b8362f'), (.12, '#b8362f'), (.3, '#e2a294'), (.7, '#dc9486'), (.9, '#6e1d18'), (1, '#5a1512')],

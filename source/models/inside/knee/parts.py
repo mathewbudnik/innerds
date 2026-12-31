@@ -6,7 +6,9 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 TMP = f'{HERE}/tmp'
 sys.path.append(f'{HERE}/../../../tools')
+sys.path.append(HERE)
 from names import called, names as names_of  # noqa: E402
+from window import CUT, cut  # noqa: E402
 SOURCES, RULES = [], []
 CREDIT = 'Femur, tibia, fibula and the courses of ligaments, vessels and nerve after BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html). Patella and the outlines of the joint surfaces after Browne, Kristen. 2024. "3D Reference Organ for Knee, Male, Right v1.2." https://doi.org/10.48539/HBM984.JRHT.838 HuBMAP CCF 3D Reference Object Library, CC BY 4.0. Made from the Visible Human Male, courtesy of the U.S. National Library of Medicine. Both changed: reshaped, scaled to fit each other, painted. A few outlines at the ends of the bones after Gray\'s Anatomy, 20th edition, 1918. Everything else modeled for this page.'
 PLUG, CROSS, FEMUR, CAPSULE, STRAP, VESSELS = 'Cartilage plug', 'Menisci and ligaments', 'Femur', 'Joint capsule', 'Patella and tendons', 'Vessels and nerve'
@@ -28,8 +30,11 @@ def make(add):
     for key in sorted({k.split('/')[0] for k in z.files}):
         pid, tissue, _ = key.split(':')
         get = lambda k: z[f'{key}/{k}'].astype(float) if f'{key}/{k}' in z.files else None
-        v = get('v') + (PLACE if GROUP[pid] == PLUG else 0)
-        add(pid, called(names, pid)[0], GROUP[pid], tissue, v / 1000, z[f'{key}/f'].astype(int), second=get('second'), fibre=get('way'), uv=get('uv'), normal=get('n'))
+        v, f, more = get('v') + (PLACE if GROUP[pid] == PLUG else 0), z[f'{key}/f'].astype(int), {k: x for k in ('second', 'way', 'uv', 'n') if (x := get(k)) is not None}
+        if pid in CUT:                                                       # laid open on the lateral side in front
+            more, f = cut(v, f, more, CUT[pid], cap=pid != 'synovial-membrane')
+            v = more['v']
+        add(pid, called(names, pid)[0], GROUP[pid], tissue, v / 1000, f, second=more.get('second'), fibre=more.get('way'), uv=more.get('uv'), normal=more.get('n'))
 
 
 PIC = lambda k: f'{TMP}/{k}.png'
@@ -64,11 +69,11 @@ NOTE = {  # what each sheet needs beside it; the numbers of this model come from
     'fibular-collateral': 'It is 54 mm (2.1 in) long here. Averages differ from study to study, between 48 mm (N1) and 70 mm (KN28). Its upper end was placed by measurements of its own (N2). The tendon of biceps femoris is left out.',
     'quadriceps-tendon': 'Cut off at the height of the femur, so 49 mm (1.9 in) of it are shown. A whole one would be longer here. The muscles and the layers of the tendon are left out.',
     'patellar-ligament': 'The free part is 49 mm (1.9 in) long here, up to 28 mm (1.1 in) wide and 23 mm (0.9 in) at its foot. The bursa behind it is left out.',
-    'patellar-retinacula': 'They are 1 mm (0.04 in) thick beside the patella here and thin out to nothing toward the back, where they go over into the capsule. How far they reach follows an atlas of 1918 (KN30), their look a photograph (N13). Their thickness and exact outline are drawn by eye, their strands by rule. The muscles and the fascia they spring from are left out.',
+    'patellar-retinacula': 'They are 1 mm (0.04 in) thick beside the patella here and thin out to nothing toward the back, where they go over into the capsule. How far they reach follows an atlas of 1918 (KN30), their look a photograph (N13). Their thickness and exact outline are drawn by eye, their strands by rule. The muscles and the fascia they spring from are left out. The lateral one is cut open here in front, so that you can see into the joint.',
     'popliteus-tendon': 'Cut off where the muscle begins, about 55 mm (2.2 in) from its start. It runs under the fibrous membrane and comes out through a gap behind.',
-    'fibrous-capsule': 'It is 1.5 mm (0.06 in) thick here, which is our choice: we found no measurement. Its bundles are drawn by rule. In front it is left open where the patella, its tendons and the retinacula close the joint.',
+    'fibrous-capsule': 'It is 1.5 mm (0.06 in) thick here, which is our choice: we found no measurement. Its bundles are drawn by rule. In front it is left open where the patella, its tendons and the retinacula close the joint. A window is cut into it here in front on the lateral side, so that you can see into the joint.',
     'oblique-popliteal-ligament': 'About 58 mm (2.3 in) long here and drawn as one band that fans out into the capsule. The tendon it springs from is left out.',
-    'synovial-membrane': 'It is 0.3 mm thick here, which is our choice: we found no measurement. It is drawn partly clear, so that you can look through it. Above the patella it is a closed pouch that lies against the back of the quadriceps tendon. How high it reaches follows a study of 2021 (N7), but on the medial side it is drawn about 1 cm (0.4 in) higher, so that it meets the patella. The round hole in front was cut where the patella sits. Its vessels are drawn by rule. Its folds and its lining of the fat pad are left out.',
+    'synovial-membrane': 'It is 0.3 mm thick here, which is our choice: we found no measurement. It is drawn partly clear, so that you can look through it. Above the patella it is a closed pouch that lies against the back of the quadriceps tendon. How high it reaches follows a study of 2021 (N7), but on the medial side it is drawn about 1 cm (0.4 in) higher, so that it meets the patella. The round hole in front was cut where the patella sits. Its vessels are drawn by rule. Its folds and its lining of the fat pad are left out. It is cut open here in front on the lateral side, as the capsule is.',
     'fat-pad': 'It holds about 18 ml (0.6 fl oz) here and is 49 mm (1.9 in) wide. A study of 41 knees found an average width of 75 mm (3.0 in) for this shape (KN45). The tongue on its medial side is short. The lumps and the pale films are drawn by rule.',
     'popliteal-artery': CODE + 'The first piece of its two main branches is counted in here. The small branches to the joint are left out. At the joint its wall is 9.4 mm (0.4 in) from the nearest point of the tibia.',
     'popliteal-vein': CODE + 'It is 7.8 mm (0.3 in) wide here, about 1.2 times the artery next to it (N6). The first piece of the veins that form it is counted in here.',
@@ -102,10 +107,10 @@ BOOKS = [
     ('Revealing the complexity of meniscus microvasculature through 3D visualization and analysis (Scientific Reports, 2024), Figure 4', f'{DOI}10.1038/s41598-024-61497-2', f'CC BY 4.0; {COLORS}', 'F. Orellana and others: vessels of the menisci')]
 PAGE = {
     'order': 13.85, 'title': 'The human knee', 'kicker': 'A right knee', 'blurb': 'The joint with its ligaments, menisci and cartilage, opened step by step.',
-    'context': .05, 'camera': {'azimuth': -18, 'elevation': 9, 'fov': 24}, 'apartView': {'azimuth': -14, 'elevation': 12},
+    'context': .05, 'camera': {'azimuth': -34, 'elevation': 10, 'fov': 24}, 'apartView': {'azimuth': -14, 'elevation': 12},
     'groups': GROUPS, 'appears': [PLUG], 'clears': {VESSELS: STRAP, STRAP: CAPSULE, CAPSULE: FEMUR, FEMUR: CROSS, CROSS: PLUG},
-    'label': ['patella', 'quadriceps-tendon', 'patellar-ligament', 'patellar-retinacula', 'femur', 'tibia', 'fibula', 'fibrous-capsule', 'tibial-collateral', 'fibular-collateral', 'anterior-cruciate', 'posterior-cruciate', 'medial-meniscus', 'lateral-meniscus',
-              'femoral-cartilage', 'patellar-cartilage', 'medial-tibial-cartilage', 'lateral-tibial-cartilage', 'fat-pad', 'synovial-membrane', 'popliteal-artery', 'popliteal-vein', 'tibial-nerve', 'oblique-popliteal-ligament', 'popliteus-tendon', 'meniscofemoral-ligament', 'transverse-ligament', *IN[PLUG]],
+    'label': ['patella', 'quadriceps-tendon', 'patellar-ligament', 'femoral-cartilage', 'lateral-meniscus', 'femur', 'tibia', 'fibula', 'fibular-collateral', 'patellar-retinacula', 'fibrous-capsule', 'tibial-collateral', 'anterior-cruciate', 'posterior-cruciate', 'medial-meniscus',
+              'patellar-cartilage', 'medial-tibial-cartilage', 'lateral-tibial-cartilage', 'fat-pad', 'synovial-membrane', 'popliteal-artery', 'popliteal-vein', 'tibial-nerve', 'oblique-popliteal-ligament', 'popliteus-tendon', 'meniscofemoral-ligament', 'transverse-ligament', *IN[PLUG]],
     'explode': {VESSELS: [0, 75, 0], STRAP: [76, -70, -40],
                 'fibrous-capsule': [-76, 0, 64], 'oblique-popliteal-ligament': [-76, 45, 64], 'synovial-membrane': [78, 0, 50], 'fat-pad': [62, -20, -42],
                 FEMUR: [0, 0, 62], 'tibial-collateral': [38, 0, 20], 'fibular-collateral': [-34, 0, 20], 'popliteus-tendon': [-30, 8, 0],
@@ -116,8 +121,8 @@ PAGE = {
              'anterior-cruciate': [-66, 0, 10], 'posterior-cruciate': [66, 0, 10], **dict.fromkeys(('medial-meniscus', 'lateral-meniscus', 'transverse-ligament'), [0, 0, 44]), 'meniscofemoral-ligament': [0, 14, 44]},      # beside the joint, not above it
     'turn': {STRAP: [[0, 0, 1], 160, [-78, -122, 390]]},
     'status': {'all': 'reconstruction', **dict.fromkeys(IN[PLUG], 'schematic')},
-    'chips': {'Bones': {'parts': ['femur', 'tibia', 'fibula', 'patella']}, 'Cartilage': {'parts': ['femoral-cartilage', 'medial-tibial-cartilage', 'lateral-tibial-cartilage', 'patellar-cartilage', 'medial-meniscus', 'lateral-meniscus', *IN[PLUG]]},
-              'Ligaments': {'parts': ['anterior-cruciate', 'posterior-cruciate', 'tibial-collateral', 'fibular-collateral', 'medial-meniscus', 'lateral-meniscus', 'meniscofemoral-ligament', 'transverse-ligament', 'popliteus-tendon', 'oblique-popliteal-ligament']},
+    'chips': {'Bones': {'parts': ['femur', 'tibia', 'fibula', 'patella']}, 'Cartilage': {'parts': ['femoral-cartilage', 'medial-tibial-cartilage', 'lateral-tibial-cartilage', 'patellar-cartilage', 'medial-meniscus', 'lateral-meniscus', *IN[PLUG]], 'through': ['bones']},
+              'Ligaments': {'parts': ['anterior-cruciate', 'posterior-cruciate', 'tibial-collateral', 'fibular-collateral', 'medial-meniscus', 'lateral-meniscus', 'meniscofemoral-ligament', 'transverse-ligament', 'popliteus-tendon', 'oblique-popliteal-ligament'], 'through': ['bones']},
               STRAP: {'parts': IN[STRAP]},
               'Capsule': {'parts': ['fibrous-capsule', 'synovial-membrane', 'fat-pad', 'oblique-popliteal-ligament', 'patellar-retinacula']}, 'Vessels': {'parts': IN[VESSELS]}},
     'tissue': {'femur': dict(mottle=.05, over=6, relief=.14, fine=.7), 'tibia': dict(mottle=.05, over=6, relief=.14, fine=.7), 'bone cut': dict(mottle=.06, over=2, relief=.35, fine=.5), 'patella': dict(strands=[1.0, .32], second='#e3c9a8', glint=[.07, .07, .06]),

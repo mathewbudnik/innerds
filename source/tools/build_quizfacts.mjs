@@ -16,6 +16,7 @@ const read = (f) => JSON.parse(fs.readFileSync(path.join(root, f), 'utf8'));
 const { parts } = read('web/body/manifest.json');
 const { sets, regions } = read('web/study.json');
 const never = read('research/body/quizfacts-never.json'); // pairs that a reader found to be true of both, or not fit to ask: { "*": [parts whose value is true of nearly all], "part/label": ["part", ...] or true }
+const first = read('research/body/quizfacts-first.json'); // picked by hand, from the same or the next joint, where the nearest that share no word are toes and fingers: { "part/label": ["part", ...] }
 
 const KINDS = { muscular: ['Nerve', 'Starts at', 'Ends at', 'Moves'], nervous: ['Moves', 'Feels'], circulatory: ['Supplies', 'Drains'] };
 const WRONG = 9; // looked at for each question, the nearest first; three are shown
@@ -55,11 +56,11 @@ for (const [id, p] of all) {
     const true_ = words(facts(p).map((f) => bare(label, f.value)).join(' '));
     if (!true_.size || meet(words(bare(label, fact.value)), words(p.short ?? p.name)) ) continue; // the answer would stand in the question
     const barred = new Set(never[`${id}/${label}`] ?? []);
-    const wrong = [];
+    const wrong = [...(first[`${id}/${label}`] ?? [])]; // these come first, and may share a word with the right one
     const others = [...all].filter(([x, q]) => x !== id && q.systems[0] === system && facts(q)[0] && !never['*'].includes(x)).sort(([a], [b]) => near(regionOf.get(a), regionOf.get(id)) - near(regionOf.get(b), regionOf.get(id)));
     for (const [x, q] of others) {
       const w = words(bare(label, facts(q)[0].value));
-      if (wrong.length < WRONG && w.size && !meet(w, true_) && !wrong.some((o) => bare(label, facts(all.get(o))[0].value) === bare(label, facts(q)[0].value))) wrong.push(x);
+      if (wrong.length < WRONG && !wrong.includes(x) && w.size && !meet(w, true_) && !wrong.some((o) => bare(label, facts(all.get(o))[0].value) === bare(label, facts(q)[0].value))) wrong.push(x);
     }
     const kept = wrong.filter((x) => !barred.has(x) && !LOOSE.test(facts(all.get(x))[0].value)); // none comes in the place of one that was barred, for nobody has read it
     const sum = (x) => crypto.createHash('sha1').update([id, label, fact.value, facts(all.get(x))[0].value].join('\n')).digest('hex').slice(0, 10);

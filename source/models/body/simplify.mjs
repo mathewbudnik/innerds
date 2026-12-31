@@ -25,12 +25,12 @@ const [D, U] = [load('d.bin', Float32Array), load('u.bin', Float32Array)];
 const index = JSON.parse(fs.readFileSync(`${dir}/welded.json`));
 // Large, smooth or mostly hidden things can take more; what one looks at closely, less.
 const LEEWAY = { skin: 2.2, brain: 0.4, hypothalamus: 0.12, bone: 0.6, tooth: 0.25, cartilage: 0.3, bursa: 0.3, airway: 0.3, cerebellum: 0.03, brainstem: 0.12, sclera: 0.05, iris: 0.05, cornea: 0.05, pupil: 0.05 };
-for (const organ of ['lung', 'gland', 'thymus']) LEEWAY[organ] = 0.3;
+for (const organ of ['lung', 'gland', 'thymus', 'thyroid', 'tonsil', 'salivary']) LEEWAY[organ] = 0.3;
 for (const organ of ['heart', 'liver', 'spleen', 'kidney', 'adrenal', 'pancreas', 'tongue', 'esophagus', 'stomach', 'duodenum', 'bowel', 'bowel2', 'colon', 'rectum', 'bladder']) LEEWAY[organ] = 0.4;
-const FINER = { 'left-maxilla': 0.135, 'right-maxilla': 0.135, 'left-parietal-bone': 0.135, 'right-parietal-bone': 0.135, mandible: 0.135, FJ1464: 0.22, 'anal-sphincter': 0.15, 'perineal-muscles': 0.15, urethra: 0.15, rectum: 0.2,
+const FINER = { ears: 0.12, 'skin-ears': 0.1, FJ3145: 0.12, FJ3147: 0.12, 'left-renal-vein:trunk': 0.15, 'left-parotid-gland': 0.11, 'right-parotid-gland': 0.11, 'left-zygomaticus-major': 0.05, 'left-zygomaticus-minor': 0.05, 'right-zygomaticus-major': 0.05, 'right-zygomaticus-minor': 0.05, 'nose-cartilages': 0.12, 'left-maxilla': 0.135, 'right-maxilla': 0.135, 'left-parietal-bone': 0.135, 'right-parietal-bone': 0.135, mandible: 0.135, FJ1464: 0.22, 'anal-sphincter': 0.15, 'perineal-muscles': 0.15, urethra: 0.15, rectum: 0.2,
   FJ3513: 0.12, FJ3525: 0.12, FJ3606: 0.12, FJ3610: 0.12, 'left-iliac-veins:trunk': 0.15, 'right-iliac-veins:trunk': 0.15, 'brachiocephalic-artery:trunk': 0.2, 'right-carotid-artery:trunk': 0.2, 'right-subclavian-artery:trunk': 0.2,
   'aorta:trunk': 0.2, 'left-femoral-artery:trunk': 0.2, 'right-femoral-artery:trunk': 0.2, 'pelvis-vessels:aorta:0': 0.2, 'pelvis-vessels:left-iliac-arteries:3': 0.2, 'pelvis-vessels:right-iliac-arteries:9': 0.2, FJ3511: 0.1, FJ3529: 0.1, FJ1971: 0.1, FJ1936: 0.1, FJ2221: 0.1, FJ2222: 0.1, FJ2273: 0.1, FJ2274: 0.1, FJ2250: 0.1, FJ2302: 0.1, FJ3512: 0.1, FJ3605: 0.1, FJ3604: 0.1, FJ3614: 0.1, // a ceiling of its own, in mm: these fold at the usual one
-  ...Object.fromEntries(['left', 'right'].flatMap((s) => [[`${s}-sciatic-nerve`, 0.15], [`${s}-tibial-nerve`, 0.3], [`${s}-common-fibular-nerve`, 0.3], [`${s}-patellar-ligament`, 0.15], [`${s}-extensor-digitorum`, 0.15], [`${s}-platysma`, 0.14], [`${s}-ankle-retinacula`, 0.2],
+  ...Object.fromEntries(['left', 'right'].flatMap((s) => [[`${s}-sciatic-nerve`, 0.15], [`${s}-tibial-nerve`, 0.3], [`${s}-common-fibular-nerve`, 0.3], [`${s}-patellar-ligament`, 0.15], [`${s}-extensor-digitorum`, 0.15], [`${s}-flexor-digitorum-superficialis`, 0.12], [`${s}-flexor-digitorum-profundus`, 0.12], [`${s}-flexor-pollicis-longus`, 0.12], [`${s}-platysma`, 0.14], [`${s}-ankle-retinacula`, 0.2],
     ...Object.entries({ 0.05: 'iliofemoral-ligament pubofemoral-ligament ischiofemoral-ligament hip-joint-capsule', // coarser, the seams between them turn ragged
       0.07: 'glenoid-labrum', 0.08: 'alar-ligament temporomandibular-ligament sphenomandibular-ligament stylomandibular-ligament', 0.1: 'suprapatellar-bursa prepatellar-bursa infrapatellar-bursa',
       0.15: 'anterior-cruciate-ligament posterior-cruciate-ligament medial-meniscus lateral-meniscus', 0.18: 'tibial-collateral-ligament fibular-collateral-ligament',
@@ -68,7 +68,7 @@ for (const [id, s] of Object.entries(index)) {
     if (Math.abs(t[a] - t[b]) > opt.tint) stays[a] = stays[b] = 1;
   }
   const thin = (f, stays, error) => M.simplifyWithAttributes(f, v, 3, n, 3, [bend, bend, bend], stays, 0, error, ['ErrorAbsolute'])[0];
-  const seams = /muscle|tendon|bone/.test(s.material) ? SEAMS : [];
+  const seams = /muscle|tendon|ligament|bone/.test(s.material) ? SEAMS : id === 'FJ2810' ? [[74, -83, 1513, 38, 0.1]] : []; // the skin around the ears: across long triangles the edge of the bowl would shade the head
   const fine = new Float32Array(t.length); // the ceiling near a seam
   for (const [x, y, z, r, mm] of seams) for (let i = 0; i < t.length; i++) if (Math.hypot(Math.abs(v[3 * i]) * 1000 - x, v[3 * i + 1] * 1000 - y, v[3 * i + 2] * 1000 - z) < r) fine[i] = mm;
   let thinned = thin(f, fine.some((x) => x) ? Uint8Array.from(fine, (x, i) => (x || stays?.[i] ? 1 : 0)) : stays, error);

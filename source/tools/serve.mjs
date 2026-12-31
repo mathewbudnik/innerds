@@ -16,7 +16,12 @@ const TYPES = {
 };
 http
   .createServer((req, res) => {
-    let rel = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+    let rel;
+    try {
+      rel = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+    } catch {
+      return res.writeHead(400).end(); // a mistyped address, such as /%zz
+    }
     if (rel.endsWith('/')) rel += 'index.html';
     const file = path.join(root, rel);
     if (!file.startsWith(root)) return res.writeHead(403).end();

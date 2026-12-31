@@ -26,6 +26,8 @@ facts['acl-what'] |= {'source': ['runer2023', 'nhan2021'], 'read': 'full text; a
 facts['quadriceps-what']['source'] = 'begum2020'
 # Titles: one the second reader turned down in "notes", and two that stand under the head "How often".
 for k, title in {'soccer-muscles-cut-knee': 'Changing direction, forces at the knee', 'soccer-about-women': 'Women', 'soccer-about-men': 'Men'}.items(): facts[k]['title'] = title
+# The days lost to a torn ligament stand under "How serious it can be" too, for basketball as well; here they are said once more, shorter.
+facts['acl-share-soccer']['text'] = "In 15 elite women's soccer teams in Europe, tears of this ligament were only 2% of all injuries over four seasons, but no other injury cost as much playing time."
 # Signs, severity and when to get help, four more injuries, and basketball: written in our own words from the papers and NHS pages named there.
 more = json.loads((root / 'tools/sports_signs.json').read_text())
 assert not set(more['facts']) & set(facts) and not set(more['sources']) & set(sources)
@@ -40,15 +42,32 @@ AREA = { # what an area lights, the same in every sport
   'Hip and groin': ['pelvis', 'thigh-inner', 'iliopsoas', *both('hip-joint-capsule', 'iliofemoral-ligament', 'pubofemoral-ligament', 'ischiofemoral-ligament', 'inguinal-ligament')],
   'Thigh': ['thigh-front', 'hamstrings', *both('femur')], 'Lower leg': ['lower-leg-front', 'lower-leg-outer', 'lower-leg-back', *both('tibia', 'fibula')], 'Foot and toes': FOOT, 'Foot': FOOT}
 ACHILLES = {('running', 'Ankle'), ('soccer', 'Lower leg')} # where the studies count the tendon
-INJURIES = [('ankle', 'Lateral ankle sprain', 'Ankle'), ('acl', 'Anterior cruciate ligament tear', 'Knee'), ('meniscus', 'Meniscus tear', 'Knee'), ('pfp', 'Patellofemoral pain', 'Knee'), ('hamstring', 'Hamstring strain', 'Thigh'), ('quadriceps', 'Quadriceps strain', 'Thigh'), ('adductor', 'Adductor strain', 'Hip and groin'), ('achilles', 'Achilles tendinopathy', 'Lower leg'), ('mtss', 'Medial tibial stress syndrome', 'Lower leg'), ('shoulder', "Swimmer's shoulder", 'Shoulder'),
-  ('itb', 'Iliotibial band syndrome', 'Knee'), ('bone', 'Bone stress injury', 'Lower leg'), ('plantar', 'Plantar fasciitis', 'Foot and toes'), ('concussion', 'Concussion', 'Head and face')]
-def row(area, value, id): return {'area': area, 'value': value, 'spot': SPOT[area], 'fact': id}
+# id, title, area, the medical name where the title is the everyday one, and what else people call it or type
+INJURIES = [
+  ('ankle', 'Sprained ankle', 'Ankle', 'Lateral ankle sprain', ['ankle sprain', 'twisted ankle', 'rolled ankle']),
+  ('acl', 'ACL tear', 'Knee', 'Anterior cruciate ligament tear', ['torn ACL', 'ACL injury', 'ACL rupture', 'cruciate ligament tear']),
+  ('meniscus', 'Meniscus tear', 'Knee', '', ['torn meniscus', 'torn knee cartilage']),
+  ('pfp', "Runner's knee", 'Knee', 'Patellofemoral pain', ['patellofemoral pain syndrome', 'knee pain', 'kneecap pain']),
+  ('hamstring', 'Pulled hamstring', 'Thigh', 'Hamstring strain', ['torn hamstring', 'hamstring tear', 'thigh strain']),
+  ('quadriceps', 'Pulled quadriceps', 'Thigh', 'Quadriceps strain', ['pulled quad', 'quad strain', 'quad tear', 'thigh strain']),
+  ('adductor', 'Groin strain', 'Hip and groin', 'Adductor strain', ['pulled groin', 'groin pull', 'groin pain']),
+  ('achilles', 'Achilles tendinopathy', 'Lower leg', '', ['Achilles tendonitis', 'Achilles tendinitis', 'Achilles pain']),
+  ('mtss', 'Shin splints', 'Lower leg', 'Medial tibial stress syndrome', ['MTSS', 'shin pain']),
+  ('shoulder', "Swimmer's shoulder", 'Shoulder', '', ['shoulder pain']),
+  ('itb', 'IT band syndrome', 'Knee', 'Iliotibial band syndrome', ['ITB', 'ITB syndrome', 'knee pain']),
+  ('bone', 'Bone stress injury', 'Lower leg', 'Stress reaction or stress fracture', ['stress fracture', 'stress reaction', 'shin pain', 'groin pain', 'heel pain']),
+  ('plantar', 'Plantar fasciitis', 'Foot and toes', '', ['heel pain', "jogger's heel"]),
+  ('concussion', 'Concussion', 'Head and face', '', ['head injury', 'hit to the head'])]
+ALSO_FIND = {'achilles': [{'words': ['achilles rupture', 'torn achilles', 'achilles tear'], 'name': 'Achilles tendon: signs of a tear'}]} # another injury that its card warns of; the search shows it by this name, not as one more name of the first
+BESIDE = {'mtss': ['left-soleus', 'left-tibialis-posterior']} # muscles that start on the bone, shown beside it; what stands before it turns to glass
+def row(area, value, id, care=None): return {'area': area, 'value': value, 'spot': SPOT[area], 'fact': id} | ({'care': care} if care else {})
 def of(prefix): return [k for k in facts if k.startswith(prefix)]
+def care(id): return [j for k in of(f'{id}-care') for j in ([k, 'care-drive'] if facts[k]['text'].startswith('Get emergency care') else [k])]
 sports = [
-  {'id': 'running', 'title': 'Running', 'about': ['running-about-how-often', 'running-site-ultramarathon'], 'muscles': of('running-muscle-'), 'counts': [
+  {'id': 'running', 'title': 'Running', 'same': ['jogging'], 'about': ['running-about-how-often', 'running-site-ultramarathon'], 'muscles': of('running-muscle-'), 'counts': [
     {'id': 'runners', 'label': 'Runners', 'who': 'Novice to elite runners in 19 studies that followed them over time. Ultramarathon runners are left out.', 'unit': 'share', 'source': facts['running-site-knee']['source'], 'rows': [
-      row('Knee', 26.2, 'running-site-knee'), row('Ankle', 19.0, 'running-site-ankle'), row('Lower leg', 16.6, 'running-site-lower-leg'), row('Foot and toes', 13.5, 'running-site-foot'), row('Hip and groin', 11.3, 'running-site-hip'), row('Thigh', 8.0, 'running-site-thigh')]}]},
-  {'id': 'soccer', 'title': 'Soccer', 'about': ['soccer-about-women', 'soccer-about-men', 'soccer-about-concussion', 'soccer-diagnoses-men', 'soccer-share-knee-women-older'], 'muscles': of('soccer-muscles-'), 'counts': [
+      row('Knee', 26.2, 'running-site-knee'), row('Ankle', 19.0, 'running-site-ankle'), row('Lower leg', 16.6, 'running-site-lower-leg'), row('Foot and toes', 13.5, 'running-site-foot'), row('Hip and groin', 11.3, 'running-site-hip', ['bone-care', 'care-drive', 'bone-care-3', 'bone-care-4', 'bone-care-child']), row('Thigh', 8.0, 'running-site-thigh')]}]},
+  {'id': 'soccer', 'title': 'Soccer', 'same': ['football'], 'about': ['soccer-about-women', 'soccer-about-men', 'soccer-about-concussion', 'soccer-diagnoses-men', 'soccer-share-knee-women-older'], 'muscles': of('soccer-muscles-'), 'counts': [
     {'id': 'women', 'label': 'Women', 'who': '15 elite teams in Europe over four seasons. 1,527 injuries.', 'unit': 'share', 'source': facts['soccer-share-thigh-women']['source'], 'rows': [
       row('Thigh', 27, 'soccer-share-thigh-women'), row('Knee', 18, 'soccer-share-knee-women'), row('Ankle', 14, 'soccer-share-ankle-women'), row('Lower leg', 11, 'soccer-share-lower-leg-women'), row('Hip and groin', 10, 'soccer-share-hip-groin-women'), row('Foot and toes', 6, 'soccer-share-foot-women')]},
     {'id': 'men', 'label': 'Men', 'who': 'Professional players, many studies pooled. Injuries of the lower limb for every 1,000 hours of play and training.', 'unit': 'rate', 'source': facts['soccer-share-thigh-men']['source'], 'rows': [
@@ -69,23 +88,27 @@ for s in sports:
             if r['area'] in AREA: facts[r['fact']]['ids'] = AREA[r['area']] + (both('achilles-tendon') if (s['id'], r['area']) in ACHILLES else [])
 KNOWN = {'running': 'running', 'soccer': 'soccer', 'basketball': 'basketball', 'swimming': 'swimming'}
 injuries = []
-for id, title, area in INJURIES:
+for id, title, area, medical, others in INJURIES:
     what, how, share = of(f'{id}-what'), of(f'{id}-how'), of(f'{id}-share')
     by = {s: [k for k in share if s in k] for s in KNOWN}
     ids = list(dict.fromkeys(i for k in what for i in facts[k]['ids']))
-    injuries.append({'id': id, 'title': title, 'area': {s: 'Ankle' if (id, s) == ('achilles', 'running') else area for s, k in by.items() if k}, 'ids': ids, # the review of runners counts the Achilles tendon with the ankle
-        'what': what, 'how': how, 'signs': of(f'{id}-signs'), 'grade': of(f'{id}-grade'), 'care': of(f'{id}-care'), 'share': {s: k for s, k in by.items() if k}})
+    injuries.append({'id': id, 'title': title, 'medical': medical, 'same': [n for n in [medical, *others] if n], 'beside': BESIDE.get(id, []), 'area': {s: 'Ankle' if (id, s) == ('achilles', 'running') else area for s, k in by.items() if k}, 'ids': ids, # the review of runners counts the Achilles tendon with the ankle
+        'what': what, 'how': how, 'signs': of(f'{id}-signs'), 'grade': of(f'{id}-grade'), 'care': care(id), 'share': {s: k for s, k in by.items() if k}} | ({'alsoFind': ALSO_FIND[id]} if id in ALSO_FIND else {}))
     for k in share: assert any(s in k for s in KNOWN), k
 manifest = json.loads((root / 'web/body/manifest.json').read_text()); groups = {g['id'] for g in json.loads((root / 'web/study.json').read_text())['groups']}
 have = groups | {p['id'] for p in manifest['parts']} | {p['id'] for p in manifest['points']}
 for k, f in facts.items():
     for i in f['ids']: assert i in have, (k, i)
+for i in injuries:
+    for b in i['beside']: assert b in have, b
+facts['soccer-about-concussion']['to'] = {'sport': 'basketball', 'row': 'concussion', 'text': 'Signs of a concussion and when to get help'} # its card stands there
 print('spots not in the model:', sorted({r['spot'] for s in sports for c in s['counts'] for r in c['rows']} - have))
 used = {k for s in sports for k in s['about'] + s['muscles'] + [r['fact'] for c in s['counts'] for r in c['rows']]} | {k for i in injuries for k in i['what'] + i['how'] + i['signs'] + i['grade'] + i['care'] + sum(i['share'].values(), [])}
 print('facts not used:', sorted(set(facts) - used)); print('doubts:', sum(bool(facts[k]['doubt']) for k in used))
 keep = {k: {a: b for a, b in facts[k].items() if a != 'doubt'} for k in facts if k in used}
 cited = {k for f in keep.values() for k in ([f['source']] if isinstance(f['source'], str) else f['source'])} | {c['source'] for s in sports for c in s['counts']}
-(root / 'web/sports.json').write_text(json.dumps({'checked': '2026-12-29', 'sports': sports, 'injuries': injuries, 'facts': keep, 'sources': {k: v for k, v in sources.items() if k in cited}}, ensure_ascii=False, indent=1) + '\n')
+(root / 'web/sports.json').write_text(json.dumps({'checked': '2026-12-30', 'sports': sports, 'injuries': injuries, 'facts': keep, 'sources': {k: v for k, v in sources.items() if k in cited}}, ensure_ascii=False, indent=1) + '\n')
 print(len(keep), 'facts', len(cited), 'sources', len(injuries), 'injuries')
 for t in keep.values():
-    if re.search('[–—]', t['text']): print('dash:', t['text'][:80])
+    for x in [t['text'], *t.get('list', [])]:
+        if re.search('[–—]', x): print('dash:', x[:80])

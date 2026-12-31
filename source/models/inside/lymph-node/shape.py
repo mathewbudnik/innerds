@@ -202,17 +202,37 @@ def half(side):
 SHOWN, NEAR = np.array([.86, .49, 2.47]), .75                                # where the few venules are that make a piece of their own
 
 
+def mouth(out, part, ring, middle, share, way):
+    """The flat cut face of a hollow vessel, from the ring of its outer points to that share of the way in."""
+    k = len(ring)
+    v, i = np.concatenate([ring, middle + (ring - middle) * share]), np.arange(k)
+    f = np.concatenate([np.stack([i, (i + 1) % k, (i + 1) % k + k], 1), np.stack([i, (i + 1) % k + k, i + k], 1)])
+    f = f if np.cross(v[f[0, 1]] - v[f[0, 0]], v[f[0, 2]] - v[f[0, 0]]) @ way > 0 else f[:, ::-1]
+    out.add(part, 'vessel cut', v, f, np.tile(way, (2 * k, 1)))
+
+
 def blood():
     out = Shapes('vessels')
     for kind, part, tissue in (('artery', 'node-artery', 'artery'), ('vein', 'node-vein', 'vein'), ('hev', 'high-endothelial-venules', 'venule')):
         vs, fs, ns, near, at = [], [], [], [], 0
         for q, r in V.load()[kind]:
-            step = max(5.6 * np.median(r), .10)
+            stump = min(q[0, 2], q[-1, 2]) < -5                              # the two trunks, cut off below the node: round, and hollow at the cut
+            if stump and q[0, 2] < q[-1, 2]:
+                q, r = q[::-1], np.broadcast_to(r, len(q))[::-1]
+            step = max(5.6 * np.median(r), .10) if not stump else .14
             m = max(int(np.ceil(run(q)[-1] / step)) + 1, 3)
             s = np.linspace(0, run(q)[-1], m)
             w = np.stack([np.interp(s, run(q), q[:, k]) for k in range(3)], 1)
             rr = np.interp(s, run(q), r)
-            v, f, n = tube(w, rr, 12 if rr.max() > .05 else 5 if rr.max() > .018 else 4)
+            v, f, n = tube(w, rr, 28 if stump else 12 if rr.max() > .05 else 5 if rr.max() > .018 else 4, (True, not stump))
+            if stump:
+                i, j = np.arange(140).reshape(5, 28), np.roll(np.arange(140).reshape(5, 28), -1, 1)
+                wall = v[(m - 5) * 28:m * 28]
+                hole = np.repeat(w[-5:], 28, 0) * .30 + wall * .70           # its inside, as far as light comes; the wall is by eye
+                mouth(out, part, wall[-28:], w[-1], .70, unit(w[-1] - w[-2]))
+                a, b, c, d = (x.ravel() + len(v) for x in (i[:-1], i[1:], j[1:], j[:-1]))
+                f = np.concatenate([f, np.stack([a, b, c], 1), np.stack([a, c, d], 1)])
+                v, n = np.concatenate([v, hole]), np.concatenate([n, -n[(m - 5) * 28:m * 28]])
             near += [np.linalg.norm(q.mean(0) - SHOWN) if kind == 'hev' else 0] * len(f)
             vs.append(v); fs.append(f + at); ns.append(n); at += len(v)
         v, f, n = map(np.concatenate, (vs, fs, ns))
@@ -342,7 +362,7 @@ def vessel(out, part, tubes, ends):
             out.add(part, tis, *thin(p, g, m, err, .022))
 
 
-def flaps(out, part, q, width, at, r, turn=0):
+def flaps(out, part, q, width, at, r, rows=6, cols=9):
     """The two cusps of every valve, small, inside the vessel."""
     s = run(q)
     for x in at:
@@ -351,11 +371,11 @@ def flaps(out, part, q, width, at, r, turn=0):
         e1 = unit(np.cross(t, [0, 1, .2]))
         e2 = np.cross(t, e1)
         for k in (1, -1):
-            g = valve.cusp(.22, 6, 9, 1.55)
+            g = valve.cusp(.22, rows, cols, 1.55)
             spine = np.stack([np.interp(x + g[..., 2].ravel() * width, s, q[:, j]) for j in range(3)], 1)
             # commissures toward the viewer and away, so that one sees the two cusps as a V
             p = spine + width * .97 * k * (g[..., 0].ravel()[:, None] * e2 + g[..., 1].ravel()[:, None] * e1)
-            i = np.arange(54).reshape(6, 9)
+            i = np.arange(rows * cols).reshape(rows, cols)
             a, b_, c_, d_ = i[:-1, :-1].ravel(), i[:-1, 1:].ravel(), i[1:, 1:].ravel(), i[1:, :-1].ravel()
             f = np.concatenate([np.stack([a, b_, c_], 1), np.stack([a, c_, d_], 1)])
             out.add(part, 'flap', p, f, facing(p, f))
@@ -381,8 +401,12 @@ def lymph():
         flaps(out, 'efferent-roots', q, ROOT, at, r)
         tubes.append((q, r))
     r, at = beads(run(trunk), TRUNK, .55, 2.0)
-    flaps(out, 'efferent-vessel', trunk, TRUNK, at, r)
-    vessel(out, 'efferent-vessel', [(trunk, r)], [(join, -down, .45), (trunk[-5], unit(trunk[-1] - trunk[-5]), .45)])
+    flaps(out, 'efferent-vessel', trunk, TRUNK, at, r, 12, 21)
+    own, wide = trunk[5:-4], r[5:-4]                                         # a plain round tube, for it is looked at from near: the skin made like the others has steps, and the torn edge of its lining showed through the clear wall as holes
+    v, f, n = tube(own, wide, 32, (False, False))
+    out.add('efferent-vessel', 'lymph vessel', v, f, n)
+    mouth(out, 'efferent-vessel', v[:32], own[0], 1 - .034 / wide[0], -down)
+    mouth(out, 'efferent-vessel', v[-32:], own[-1], 1 - .034 / wide[-1], unit(own[-1] - own[-2]))
     tops = [(q[1], unit(q[0] - q[1]), .2) for q in ROOTS]
     for who, tubs, side in (('efferent-roots', tubes + [(trunk[:9], r[:9])], 1), ('efferent-roots-front', tubes[:1], -1)):     # the cut goes through the first root
         vessel(out, who, tubs, tops + [(join, down, .45), (np.zeros(3), np.array([0, -side, 0.]), 9)])

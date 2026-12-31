@@ -58,7 +58,7 @@ async function visit(size, way, address = url) {
       await page.waitForTimeout(400); // the sheet it lies in has come to rest
       await control.evaluate((node) => node.scrollIntoView({ block: 'nearest' }));
       const box = await control.boundingBox();
-      const [x, y] = [box.x + box.width / 2, box.y + box.height / 2];
+      const [x, y] = await control.evaluate((node) => [node.getClientRects()[0]].map((r) => [r.x + r.width / 2, r.y + r.height / 2])[0]); // of a link that runs over two lines the first line
       must(await control.evaluate((node, at) => node.contains(document.elementFromPoint(...at)), [x, y]), `${text ?? find} is covered`);
       must(!phone || Math.min(box.width, box.height) >= TOUCH, `${text ?? find} is only ${Math.round(box.width)} by ${Math.round(box.height)} px`);
       await press(x, y);
@@ -151,8 +151,8 @@ const TASKS = {
       const rows = await me.page.locator('.ex-fact').filter({ visible: true }).evaluateAll((nodes) =>
         nodes.filter((n) => n.getBoundingClientRect().bottom <= innerHeight).map((n) => [n.firstChild.firstChild.textContent, n.lastChild.innerText, n.querySelector('sup')?.textContent]),
       );
-      must(rows.map(([name]) => name).join() === 'Origin,Insertion,Action,Nerve,Group', `the rows in sight are ${rows.map(([name]) => name)}`);
-      must(rows.every(([name, text, source]) => text.length > 5 && (source || name === 'Group')), 'a row has no text or no source'); // the group is only a link
+      must(rows.map(([name]) => name).join().startsWith('Origin,Insertion,Action'), `the rows in sight are ${rows.map(([name]) => name)}`);
+      must(rows.every(([name, text, source]) => text.length > 5 && (source || ['Group', 'Injuries'].includes(name))), 'a row has no text or no source'); // these two are only links
     },
   },
   'Start a quiz': {

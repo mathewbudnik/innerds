@@ -1,6 +1,6 @@
 # What we know to be wrong or missing
 
-As of December 29, 2026. For each page: first what is wrong, then what is drawn or chosen, then what is missing. What is not listed was not noticed, or nobody looked. No anatomist has gone through the pages yet. Sizes were measured on the models by script and may have moved a little since.
+As of December 30, 2026. For each page: first what is wrong, then what is drawn or chosen, then what is missing. What is not listed was not noticed, or nobody looked. No anatomist has gone through the pages yet. Sizes were measured on the models by script and may have moved a little since.
 
 If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -11,9 +11,9 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 - The common carotid arteries lie in front of the lower ends of the thyroid gland. They should lie beside and behind it.
 - Above the groin the femoral nerve runs through bowel and muscle: up to about 13 mm deep in the descending colon on the left, about 10 mm in psoas major.
 - Below the knee the tibial nerve cuts into the calf muscles, up to about 1 cm.
-- The hypoglossal nerve runs through solid bone, because the canal for it is closed in this skull. Arteries of the head do the same in four canals, and some sacral nerves in the sacrum.
+- The hypoglossal nerve runs through solid bone, because the canal for it is closed in this skull. Arteries of the head do the same in four canals, and some sacral nerves in the sacrum. The carotid canal, the stylomastoid foramen and the foramen spinosum are only pits in this skull; their points say so.
 - The azygos vein lies up to about 5 mm inside some thoracic vertebrae.
-- The parotid glands are about a third of the usual size, the submandibular glands about half.
+- The parotid glands are a little more than half of the usual size, the submandibular glands about half.
 - The medial circumflex femoral artery leaves the outer side of its parent.
 - The external jugular vein is 5.6 mm wide; 9.3 mm is usual. The superior vena cava is short, about 3.5 cm.
 - One deep vein runs beside each artery of the arm. Usually there are two.
@@ -31,12 +31,18 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 - The body is one man's. The lungs come from another man and were bent to fit.
 - Nerves, nearly all ligaments, joint capsules, joint discs, tendon ends, the thyroid, the salivary glands, the lower rib cartilages and many vessels of the face, neck and pelvis are drawn from descriptions and published sizes. They show the usual course, not this man's.
 - Where the source had a vessel or a small muscle on one side only, the other side is its mirror image.
+- The ears are the shell of the Ear page, made a little smaller to stand for the bare cartilage. The hollow at the upper front reached into the temporalis muscle and the temporal bone, so the ears stand 2.5 mm farther out than measured and the floor of the hollow up to 4 mm more. The lower edge is drawn after two figures in Gray's Anatomy of 1918.
+- The skin is not as measured everywhere. The groin is smoothed over. A deep fold in the left thigh is replaced by the shape of the right one. Both calves are pushed outward by up to 14 mm, because the calf muscles came through. Behind the bowl of each ear the skin of the head is pressed in, because it covered the bowl.
 - The number of fine nerves and of small vessels to the bowel is far lower than in life.
 
 **Missing**
 
 - A woman's whole body, breast, wisdom teeth.
 - Quiz: questions about facts exist for this page only. Their wrong answers are true facts of other parts; Claude, an AI model, read them all to take out those that would also be right. No teacher has. Skin, reproductive organs and the anal region are not asked here.
+- Quiz: no question asks yet what an organ does.
+- A text about a whole system, such as what digestion is and which way food takes. Only single parts and groups have texts.
+- The brachial plexus is one part. Points mark its three trunks and three cords; its divisions and side branches cannot be chosen one by one.
+- The oculomotor, trochlear and ophthalmic nerves are one part, the nerves of the orbit. Their paths cannot be shown one by one.
 - Labrum of the hip, ligaments of the finger joints, most bursae, tendon sheaths.
 - Pleura, pericardium and peritoneum with its folds: no shape of the linings of chest and abdomen.
 - A map of the skin by spinal nerve (dermatomes).
@@ -250,8 +256,9 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 - The studies count by region of the body. Which bones, ligaments and muscles light up for a region is our choice.
 - The muscles at work come from small studies of single movements. They are not a full list of the muscles a sport uses.
 - For the shoulder in college swimmers the text and the table of the study disagree for women (31.3% and 36.8%). We use the table.
-- The signs of an injury, its severity and when to get help come from pages of the NHS in the United Kingdom, written for the public, and from single studies. The times until athletes were back come from elite or college athletes with medical staff, so they do not foretell anybody's own recovery. No physician has read these texts. The lists of warning signs are shortened.
-- One AI reader wrote and checked the signs, basketball, and four injuries: iliotibial band syndrome, bone stress injury, plantar fasciitis and concussion. No second reader has compared them with their sources yet.
+- The signs of an injury, its severity and when to get help come from pages for the public of the NHS in the United Kingdom, the CDC, the American Academy of Orthopaedic Surgeons and, for concussion, the guideline for amateur sport in the United Kingdom, and from single studies. The times until athletes were back come from elite or college athletes with medical staff, so they do not foretell anybody's own recovery. No physician has read these texts.
+- One AI reader wrote and checked the signs, basketball, and four injuries: iliotibial band syndrome, bone stress injury, plantar fasciitis and concussion. Apart from "When to get help", no second reader has compared them with their sources yet. "When to get help" was compared with its sources three times by other AI readers on December 30, for all 14 injuries, and corrected after each reading. Nobody has read the corrections of the third reading.
+- Concussion: sources differ on what is an emergency. Our list joins those of the NHS, the CDC and the guideline for amateur sport in the United Kingdom (2024), and follows the stricter one. So it is longer than any single one of them.
 - Not every injury has a line on how serious it can be, because we found no source we could read for it.
 
 **Missing:** all sports but running, soccer, basketball and swimming. For several papers on college sports in the United States our second reader could open only the abstract.

@@ -951,6 +951,13 @@
    ]
   }
  },
+ "blurb": "A soft gland behind the stomach with two jobs. Most of it makes digestive juice for the small intestine. Small clusters of cells, the islets, release hormones such as insulin and glucagon into the blood.",
+ "blurbSources": [
+  "PA2",
+  "PA3",
+  "PA4",
+  "PA8"
+ ],
  "sources": [
   {
    "id": "PA1",

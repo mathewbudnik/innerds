@@ -5167,6 +5167,464 @@
   }
  },
  {
+  "id": "left-jugular-foramen",
+  "name": "Left jugular foramen",
+  "kind": "landmark",
+  "on": "left-temporal-bone",
+  "at": [
+   0.02946,
+   -0.07442,
+   1.49322
+  ],
+  "system": "skeletal",
+  "summary": "The gap between the temporal and the occipital bone at the base of the skull. Blood from the brain leaves through it, and so do three cranial nerves.",
+  "facts": [
+   {
+    "label": "Passes through",
+    "value": "Glossopharyngeal, vagus and accessory nerves; the internal jugular vein starts here",
+    "source": "statpearls-nbk538507"
+   },
+   {
+    "label": "Between",
+    "value": "Petrous part of the temporal bone in front, occipital bone behind",
+    "source": "gray-1918-p181"
+   },
+   {
+    "label": "Where",
+    "value": "Directly behind the carotid canal, to the side of the occipital condyle",
+    "source": "statpearls-nbk538507"
+   },
+   {
+    "label": "Left and right",
+    "value": "Usually larger on the right",
+    "source": "gray-1918-p181"
+   }
+  ],
+  "find": [
+   "foramen jugulare",
+   "base of the skull"
+  ],
+  "sources": [
+   "statpearls-nbk538507",
+   "gray-1918-p181"
+  ],
+  "view": {
+   "azimuth": 0,
+   "elevation": -50
+  }
+ },
+ {
+  "id": "right-jugular-foramen",
+  "name": "Right jugular foramen",
+  "kind": "landmark",
+  "on": "right-temporal-bone",
+  "at": [
+   -0.03085,
+   -0.07444,
+   1.49318
+  ],
+  "system": "skeletal",
+  "summary": "The gap between the temporal and the occipital bone at the base of the skull. Blood from the brain leaves through it, and so do three cranial nerves.",
+  "facts": [
+   {
+    "label": "Passes through",
+    "value": "Glossopharyngeal, vagus and accessory nerves; the internal jugular vein starts here",
+    "source": "statpearls-nbk538507"
+   },
+   {
+    "label": "Between",
+    "value": "Petrous part of the temporal bone in front, occipital bone behind",
+    "source": "gray-1918-p181"
+   },
+   {
+    "label": "Where",
+    "value": "Directly behind the carotid canal, to the side of the occipital condyle",
+    "source": "statpearls-nbk538507"
+   },
+   {
+    "label": "Left and right",
+    "value": "Usually larger on the right",
+    "source": "gray-1918-p181"
+   }
+  ],
+  "find": [
+   "foramen jugulare",
+   "base of the skull"
+  ],
+  "sources": [
+   "statpearls-nbk538507",
+   "gray-1918-p181"
+  ],
+  "view": {
+   "azimuth": 0,
+   "elevation": -50
+  }
+ },
+ {
+  "id": "left-carotid-canal",
+  "name": "Left carotid canal",
+  "kind": "landmark",
+  "on": "left-temporal-bone",
+  "at": [
+   0.03043,
+   -0.08481,
+   1.49785
+  ],
+  "system": "skeletal",
+  "summary": "A tunnel in the temporal bone. Through it the internal carotid artery enters the skull on its way to the brain. The dot marks its outer mouth.",
+  "facts": [
+   {
+    "label": "Passes through",
+    "value": "Internal carotid artery and the network of sympathetic nerves around it",
+    "source": "gray-1918-p181"
+   },
+   {
+    "label": "Runs",
+    "value": "Straight up at first, then it bends and goes forward and inward",
+    "source": "gray-1918-p143"
+   },
+   {
+    "label": "Where",
+    "value": "Its outer mouth lies just in front of the jugular foramen",
+    "source": "statpearls-nbk538507"
+   }
+  ],
+  "find": [
+   "canalis caroticus",
+   "base of the skull"
+  ],
+  "note": "In this model only its outer mouth is open; the bone is closed behind it.",
+  "sources": [
+   "gray-1918-p181",
+   "gray-1918-p143",
+   "statpearls-nbk538507"
+  ],
+  "view": {
+   "azimuth": 0,
+   "elevation": -80
+  }
+ },
+ {
+  "id": "right-carotid-canal",
+  "name": "Right carotid canal",
+  "kind": "landmark",
+  "on": "right-temporal-bone",
+  "at": [
+   -0.03143,
+   -0.08412,
+   1.49777
+  ],
+  "system": "skeletal",
+  "summary": "A tunnel in the temporal bone. Through it the internal carotid artery enters the skull on its way to the brain. The dot marks its outer mouth.",
+  "facts": [
+   {
+    "label": "Passes through",
+    "value": "Internal carotid artery and the network of sympathetic nerves around it",
+    "source": "gray-1918-p181"
+   },
+   {
+    "label": "Runs",
+    "value": "Straight up at first, then it bends and goes forward and inward",
+    "source": "gray-1918-p143"
+   },
+   {
+    "label": "Where",
+    "value": "Its outer mouth lies just in front of the jugular foramen",
+    "source": "statpearls-nbk538507"
+   }
+  ],
+  "find": [
+   "canalis caroticus",
+   "base of the skull"
+  ],
+  "note": "In this model only its outer mouth is open; the bone is closed behind it.",
+  "sources": [
+   "gray-1918-p181",
+   "gray-1918-p143",
+   "statpearls-nbk538507"
+  ],
+  "view": {
+   "azimuth": 0,
+   "elevation": -80
+  }
+ },
+ {
+  "id": "left-stylomastoid-foramen",
+  "name": "Left stylomastoid foramen",
+  "kind": "landmark",
+  "on": "left-temporal-bone",
+  "at": [
+   0.04618,
+   -0.07765,
+   1.49365
+  ],
+  "system": "skeletal",
+  "summary": "A small opening between the styloid process and the mastoid process of the temporal bone. The facial nerve leaves the skull through it.",
+  "facts": [
+   {
+    "label": "Passes through",
+    "value": "Facial nerve and stylomastoid artery",
+    "source": "gray-1918-p144"
+   },
+   {
+    "label": "End of",
+    "value": "The facial canal, the tunnel of this nerve through the temporal bone",
+    "source": "gray-1918-p144"
+   },
+   {
+    "label": "After it",
+    "value": "The nerve enters the parotid gland and splits into its end branches inside it",
+    "source": "gray-1918-p902"
+   }
+  ],
+  "find": [
+   "foramen stylomastoideum",
+   "base of the skull"
+  ],
+  "note": "In this model it is only a small pit; the bone is closed behind it.",
+  "sources": [
+   "gray-1918-p144",
+   "gray-1918-p902"
+  ],
+  "view": {
+   "azimuth": 30,
+   "elevation": -70
+  }
+ },
+ {
+  "id": "right-stylomastoid-foramen",
+  "name": "Right stylomastoid foramen",
+  "kind": "landmark",
+  "on": "right-temporal-bone",
+  "at": [
+   -0.04696,
+   -0.07785,
+   1.49369
+  ],
+  "system": "skeletal",
+  "summary": "A small opening between the styloid process and the mastoid process of the temporal bone. The facial nerve leaves the skull through it.",
+  "facts": [
+   {
+    "label": "Passes through",
+    "value": "Facial nerve and stylomastoid artery",
+    "source": "gray-1918-p144"
+   },
+   {
+    "label": "End of",
+    "value": "The facial canal, the tunnel of this nerve through the temporal bone",
+    "source": "gray-1918-p144"
+   },
+   {
+    "label": "After it",
+    "value": "The nerve enters the parotid gland and splits into its end branches inside it",
+    "source": "gray-1918-p902"
+   }
+  ],
+  "find": [
+   "foramen stylomastoideum",
+   "base of the skull"
+  ],
+  "note": "In this model it is only a small pit; the bone is closed behind it.",
+  "sources": [
+   "gray-1918-p144",
+   "gray-1918-p902"
+  ],
+  "view": {
+   "azimuth": -30,
+   "elevation": -70
+  }
+ },
+ {
+  "id": "left-foramen-spinosum",
+  "name": "Left foramen spinosum",
+  "short": "Left foramen spinosum",
+  "kind": "landmark",
+  "on": "sphenoid-bone",
+  "at": [
+   0.029,
+   -0.09776,
+   1.50091
+  ],
+  "system": "skeletal",
+  "summary": "A small round opening in the sphenoid bone, just behind the foramen ovale. The main artery of the coverings of the brain enters the skull here.",
+  "facts": [
+   {
+    "label": "Passes through",
+    "value": "Middle meningeal artery and vein, and a small branch of the mandibular nerve",
+    "source": "statpearls-nbk535432"
+   },
+   {
+    "label": "Where",
+    "value": "In the greater wing of the sphenoid bone, behind the foramen ovale and to its side",
+    "source": "statpearls-nbk535432"
+   },
+   {
+    "label": "Size",
+    "value": "About 2.5 mm (0.1 in) across in adults",
+    "source": "statpearls-nbk535432"
+   },
+   {
+    "label": "Why learn it",
+    "value": "An injury here can tear the artery, which then bleeds between skull and dura mater",
+    "source": "statpearls-nbk535432"
+   }
+  ],
+  "find": [
+   "spinous foramen",
+   "base of the skull"
+  ],
+  "note": "In this model only its mouth is open; the bone is closed above it.",
+  "sources": [
+   "statpearls-nbk535432"
+  ],
+  "view": {
+   "azimuth": 0,
+   "elevation": -75
+  }
+ },
+ {
+  "id": "right-foramen-spinosum",
+  "name": "Right foramen spinosum",
+  "short": "Right foramen spinosum",
+  "kind": "landmark",
+  "on": "sphenoid-bone",
+  "at": [
+   -0.02924,
+   -0.09763,
+   1.50098
+  ],
+  "system": "skeletal",
+  "summary": "A small round opening in the sphenoid bone, just behind the foramen ovale. The main artery of the coverings of the brain enters the skull here.",
+  "facts": [
+   {
+    "label": "Passes through",
+    "value": "Middle meningeal artery and vein, and a small branch of the mandibular nerve",
+    "source": "statpearls-nbk535432"
+   },
+   {
+    "label": "Where",
+    "value": "In the greater wing of the sphenoid bone, behind the foramen ovale and to its side",
+    "source": "statpearls-nbk535432"
+   },
+   {
+    "label": "Size",
+    "value": "About 2.5 mm (0.1 in) across in adults",
+    "source": "statpearls-nbk535432"
+   },
+   {
+    "label": "Why learn it",
+    "value": "An injury here can tear the artery, which then bleeds between skull and dura mater",
+    "source": "statpearls-nbk535432"
+   }
+  ],
+  "find": [
+   "spinous foramen",
+   "base of the skull"
+  ],
+  "note": "In this model only its mouth is open; the bone is closed above it.",
+  "sources": [
+   "statpearls-nbk535432"
+  ],
+  "view": {
+   "azimuth": 0,
+   "elevation": -75
+  }
+ },
+ {
+  "id": "left-foramen-lacerum",
+  "name": "Left foramen lacerum",
+  "kind": "landmark",
+  "on": "left-temporal-bone",
+  "at": [
+   0.01227,
+   -0.09629,
+   1.50708
+  ],
+  "system": "skeletal",
+  "summary": "A ragged gap at the base of the skull, at the tip of the petrous part of the temporal bone. In life cartilage closes it from below.",
+  "facts": [
+   {
+    "label": "Closed by",
+    "value": "A plate of fibrocartilage across its lower part",
+    "source": "gray-1918-p181"
+   },
+   {
+    "label": "Passes over it",
+    "value": "Internal carotid artery, which crosses the upper side of that plate",
+    "source": "gray-1918-p181"
+   },
+   {
+    "label": "Between",
+    "value": "Sphenoid bone in front, temporal bone behind, sphenoid and occipital bones on the inside",
+    "source": "gray-1918-p181"
+   },
+   {
+    "label": "Nerve",
+    "value": "The greater petrosal nerve enters it and joins the deep petrosal nerve",
+    "source": "statpearls-nbk541026"
+   }
+  ],
+  "find": [
+   "lacerated foramen",
+   "base of the skull"
+  ],
+  "sources": [
+   "gray-1918-p181",
+   "statpearls-nbk541026"
+  ],
+  "view": {
+   "azimuth": 0,
+   "elevation": -85
+  }
+ },
+ {
+  "id": "right-foramen-lacerum",
+  "name": "Right foramen lacerum",
+  "kind": "landmark",
+  "on": "right-temporal-bone",
+  "at": [
+   -0.0136,
+   -0.09627,
+   1.50709
+  ],
+  "system": "skeletal",
+  "summary": "A ragged gap at the base of the skull, at the tip of the petrous part of the temporal bone. In life cartilage closes it from below.",
+  "facts": [
+   {
+    "label": "Closed by",
+    "value": "A plate of fibrocartilage across its lower part",
+    "source": "gray-1918-p181"
+   },
+   {
+    "label": "Passes over it",
+    "value": "Internal carotid artery, which crosses the upper side of that plate",
+    "source": "gray-1918-p181"
+   },
+   {
+    "label": "Between",
+    "value": "Sphenoid bone in front, temporal bone behind, sphenoid and occipital bones on the inside",
+    "source": "gray-1918-p181"
+   },
+   {
+    "label": "Nerve",
+    "value": "The greater petrosal nerve enters it and joins the deep petrosal nerve",
+    "source": "statpearls-nbk541026"
+   }
+  ],
+  "find": [
+   "lacerated foramen",
+   "base of the skull"
+  ],
+  "sources": [
+   "gray-1918-p181",
+   "statpearls-nbk541026"
+  ],
+  "view": {
+   "azimuth": 0,
+   "elevation": -85
+  }
+ },
+ {
   "id": "left-internal-acoustic-meatus",
   "name": "Left internal acoustic meatus",
   "kind": "landmark",
@@ -8777,6 +9235,558 @@
   ],
   "view": {
    "azimuth": -90,
+   "elevation": 0
+  }
+ },
+ {
+  "id": "left-superior-trunk",
+  "name": "Left superior trunk of the brachial plexus",
+  "short": "Superior trunk",
+  "kind": "landmark",
+  "on": "left-brachial-plexus",
+  "at": [
+   0.05545,
+   -0.09193,
+   1.37072
+  ],
+  "system": "nervous",
+  "summary": "The topmost of the three trunks of the brachial plexus, in the side of the neck. Two nerve roots join to form it.",
+  "facts": [
+   {
+    "label": "Formed by",
+    "value": "Roots C5 and C6",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Goes on as",
+    "value": "Front division to the lateral cord, back division to the posterior cord",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Side branches",
+    "value": "Suprascapular nerve and the nerve to the subclavius",
+    "source": "statpearls-nbk531473"
+   }
+  ],
+  "also": [
+   "upper trunk of the brachial plexus"
+  ],
+  "find": [
+   "truncus superior"
+  ],
+  "sources": [
+   "statpearls-nbk531473"
+  ],
+  "view": {
+   "azimuth": 10,
+   "elevation": 0
+  }
+ },
+ {
+  "id": "right-superior-trunk",
+  "name": "Right superior trunk of the brachial plexus",
+  "short": "Superior trunk",
+  "kind": "landmark",
+  "on": "right-brachial-plexus",
+  "at": [
+   -0.05614,
+   -0.09182,
+   1.37026
+  ],
+  "system": "nervous",
+  "summary": "The topmost of the three trunks of the brachial plexus, in the side of the neck. Two nerve roots join to form it.",
+  "facts": [
+   {
+    "label": "Formed by",
+    "value": "Roots C5 and C6",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Goes on as",
+    "value": "Front division to the lateral cord, back division to the posterior cord",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Side branches",
+    "value": "Suprascapular nerve and the nerve to the subclavius",
+    "source": "statpearls-nbk531473"
+   }
+  ],
+  "also": [
+   "upper trunk of the brachial plexus"
+  ],
+  "find": [
+   "truncus superior"
+  ],
+  "sources": [
+   "statpearls-nbk531473"
+  ],
+  "view": {
+   "azimuth": -10,
+   "elevation": 0
+  }
+ },
+ {
+  "id": "left-middle-trunk",
+  "name": "Left middle trunk of the brachial plexus",
+  "short": "Middle trunk",
+  "kind": "landmark",
+  "on": "left-brachial-plexus",
+  "at": [
+   0.05599,
+   -0.09311,
+   1.35989
+  ],
+  "system": "nervous",
+  "summary": "The middle one of the three trunks of the brachial plexus, in the side of the neck. A single nerve root runs on as this trunk.",
+  "facts": [
+   {
+    "label": "Formed by",
+    "value": "Root C7 alone",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Goes on as",
+    "value": "Front division to the lateral cord, back division to the posterior cord",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Side branches",
+    "value": "None",
+    "source": "statpearls-nbk531473"
+   }
+  ],
+  "find": [
+   "truncus medius"
+  ],
+  "sources": [
+   "statpearls-nbk531473"
+  ],
+  "view": {
+   "azimuth": 10,
+   "elevation": 0
+  }
+ },
+ {
+  "id": "right-middle-trunk",
+  "name": "Right middle trunk of the brachial plexus",
+  "short": "Middle trunk",
+  "kind": "landmark",
+  "on": "right-brachial-plexus",
+  "at": [
+   -0.05707,
+   -0.09275,
+   1.35954
+  ],
+  "system": "nervous",
+  "summary": "The middle one of the three trunks of the brachial plexus, in the side of the neck. A single nerve root runs on as this trunk.",
+  "facts": [
+   {
+    "label": "Formed by",
+    "value": "Root C7 alone",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Goes on as",
+    "value": "Front division to the lateral cord, back division to the posterior cord",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Side branches",
+    "value": "None",
+    "source": "statpearls-nbk531473"
+   }
+  ],
+  "find": [
+   "truncus medius"
+  ],
+  "sources": [
+   "statpearls-nbk531473"
+  ],
+  "view": {
+   "azimuth": -10,
+   "elevation": 0
+  }
+ },
+ {
+  "id": "left-inferior-trunk",
+  "name": "Left inferior trunk of the brachial plexus",
+  "short": "Inferior trunk",
+  "kind": "landmark",
+  "on": "left-brachial-plexus",
+  "at": [
+   0.05317,
+   -0.0919,
+   1.35182
+  ],
+  "system": "nervous",
+  "summary": "The lowest of the three trunks of the brachial plexus, at the root of the neck. Two nerve roots join to form it.",
+  "facts": [
+   {
+    "label": "Formed by",
+    "value": "Roots C8 and T1",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Goes on as",
+    "value": "Front division, which becomes the medial cord; back division to the posterior cord",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Side branches",
+    "value": "None",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Where",
+    "value": "Behind the subclavian artery",
+    "source": "gray-1918-p931"
+   }
+  ],
+  "also": [
+   "lower trunk of the brachial plexus"
+  ],
+  "find": [
+   "truncus inferior"
+  ],
+  "sources": [
+   "statpearls-nbk531473",
+   "gray-1918-p931"
+  ],
+  "view": {
+   "azimuth": 10,
+   "elevation": 0
+  }
+ },
+ {
+  "id": "right-inferior-trunk",
+  "name": "Right inferior trunk of the brachial plexus",
+  "short": "Inferior trunk",
+  "kind": "landmark",
+  "on": "right-brachial-plexus",
+  "at": [
+   -0.05437,
+   -0.09174,
+   1.3517
+  ],
+  "system": "nervous",
+  "summary": "The lowest of the three trunks of the brachial plexus, at the root of the neck. Two nerve roots join to form it.",
+  "facts": [
+   {
+    "label": "Formed by",
+    "value": "Roots C8 and T1",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Goes on as",
+    "value": "Front division, which becomes the medial cord; back division to the posterior cord",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Side branches",
+    "value": "None",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Where",
+    "value": "Behind the subclavian artery",
+    "source": "gray-1918-p931"
+   }
+  ],
+  "also": [
+   "lower trunk of the brachial plexus"
+  ],
+  "find": [
+   "truncus inferior"
+  ],
+  "sources": [
+   "statpearls-nbk531473",
+   "gray-1918-p931"
+  ],
+  "view": {
+   "azimuth": -10,
+   "elevation": 0
+  }
+ },
+ {
+  "id": "left-lateral-cord",
+  "name": "Left lateral cord of the brachial plexus",
+  "short": "Lateral cord",
+  "kind": "landmark",
+  "on": "left-brachial-plexus",
+  "at": [
+   0.11918,
+   -0.09696,
+   1.32522
+  ],
+  "system": "nervous",
+  "summary": "One of the three cords of the brachial plexus. They are named after the side of the axillary artery on which they lie.",
+  "facts": [
+   {
+    "label": "End branches",
+    "value": "Musculocutaneous nerve; with the medial cord it also forms the median nerve",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Formed by",
+    "value": "Front divisions of the superior and the middle trunk (C5 to C7)",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Where",
+    "value": "On the outer side of the axillary artery",
+    "source": "gray-1918-p931"
+   },
+   {
+    "label": "Side branch",
+    "value": "Lateral pectoral nerve, to the pectoralis major",
+    "source": "statpearls-nbk531473"
+   }
+  ],
+  "find": [
+   "fasciculus lateralis"
+  ],
+  "sources": [
+   "statpearls-nbk531473",
+   "gray-1918-p931"
+  ],
+  "view": {
+   "azimuth": 10,
+   "elevation": 0
+  }
+ },
+ {
+  "id": "right-lateral-cord",
+  "name": "Right lateral cord of the brachial plexus",
+  "short": "Lateral cord",
+  "kind": "landmark",
+  "on": "right-brachial-plexus",
+  "at": [
+   -0.12031,
+   -0.09716,
+   1.32458
+  ],
+  "system": "nervous",
+  "summary": "One of the three cords of the brachial plexus. They are named after the side of the axillary artery on which they lie.",
+  "facts": [
+   {
+    "label": "End branches",
+    "value": "Musculocutaneous nerve; with the medial cord it also forms the median nerve",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Formed by",
+    "value": "Front divisions of the superior and the middle trunk (C5 to C7)",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Where",
+    "value": "On the outer side of the axillary artery",
+    "source": "gray-1918-p931"
+   },
+   {
+    "label": "Side branch",
+    "value": "Lateral pectoral nerve, to the pectoralis major",
+    "source": "statpearls-nbk531473"
+   }
+  ],
+  "find": [
+   "fasciculus lateralis"
+  ],
+  "sources": [
+   "statpearls-nbk531473",
+   "gray-1918-p931"
+  ],
+  "view": {
+   "azimuth": -10,
+   "elevation": 0
+  }
+ },
+ {
+  "id": "left-posterior-cord",
+  "name": "Left posterior cord of the brachial plexus",
+  "short": "Posterior cord",
+  "kind": "landmark",
+  "on": "left-brachial-plexus",
+  "at": [
+   0.11195,
+   -0.08803,
+   1.32133
+  ],
+  "system": "nervous",
+  "summary": "One of the three cords of the brachial plexus. They are named after the side of the axillary artery on which they lie.",
+  "facts": [
+   {
+    "label": "End branches",
+    "value": "Axillary nerve and radial nerve",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Formed by",
+    "value": "Back divisions of all three trunks (C5 to T1)",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Where",
+    "value": "Behind the axillary artery",
+    "source": "gray-1918-p931"
+   },
+   {
+    "label": "Side branches",
+    "value": "Upper and lower subscapular nerves, and the thoracodorsal nerve between them",
+    "source": "statpearls-nbk531473"
+   }
+  ],
+  "find": [
+   "fasciculus posterior"
+  ],
+  "sources": [
+   "statpearls-nbk531473",
+   "gray-1918-p931"
+  ],
+  "view": {
+   "azimuth": 10,
+   "elevation": 0
+  }
+ },
+ {
+  "id": "right-posterior-cord",
+  "name": "Right posterior cord of the brachial plexus",
+  "short": "Posterior cord",
+  "kind": "landmark",
+  "on": "right-brachial-plexus",
+  "at": [
+   -0.1134,
+   -0.08795,
+   1.32118
+  ],
+  "system": "nervous",
+  "summary": "One of the three cords of the brachial plexus. They are named after the side of the axillary artery on which they lie.",
+  "facts": [
+   {
+    "label": "End branches",
+    "value": "Axillary nerve and radial nerve",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Formed by",
+    "value": "Back divisions of all three trunks (C5 to T1)",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Where",
+    "value": "Behind the axillary artery",
+    "source": "gray-1918-p931"
+   },
+   {
+    "label": "Side branches",
+    "value": "Upper and lower subscapular nerves, and the thoracodorsal nerve between them",
+    "source": "statpearls-nbk531473"
+   }
+  ],
+  "find": [
+   "fasciculus posterior"
+  ],
+  "sources": [
+   "statpearls-nbk531473",
+   "gray-1918-p931"
+  ],
+  "view": {
+   "azimuth": -10,
+   "elevation": 0
+  }
+ },
+ {
+  "id": "left-medial-cord",
+  "name": "Left medial cord of the brachial plexus",
+  "short": "Medial cord",
+  "kind": "landmark",
+  "on": "left-brachial-plexus",
+  "at": [
+   0.10193,
+   -0.09266,
+   1.32137
+  ],
+  "system": "nervous",
+  "summary": "One of the three cords of the brachial plexus. They are named after the side of the axillary artery on which they lie.",
+  "facts": [
+   {
+    "label": "End branches",
+    "value": "Ulnar nerve; with the lateral cord it also forms the median nerve",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Formed by",
+    "value": "Front division of the inferior trunk (C8 and T1)",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Where",
+    "value": "On the inner side of the axillary artery",
+    "source": "gray-1918-p931"
+   },
+   {
+    "label": "Side branches",
+    "value": "Medial pectoral nerve; medial cutaneous nerves of the arm and of the forearm",
+    "source": "statpearls-nbk531473"
+   }
+  ],
+  "find": [
+   "fasciculus medialis"
+  ],
+  "sources": [
+   "statpearls-nbk531473",
+   "gray-1918-p931"
+  ],
+  "view": {
+   "azimuth": 10,
+   "elevation": 0
+  }
+ },
+ {
+  "id": "right-medial-cord",
+  "name": "Right medial cord of the brachial plexus",
+  "short": "Medial cord",
+  "kind": "landmark",
+  "on": "right-brachial-plexus",
+  "at": [
+   -0.10304,
+   -0.09075,
+   1.32158
+  ],
+  "system": "nervous",
+  "summary": "One of the three cords of the brachial plexus. They are named after the side of the axillary artery on which they lie.",
+  "facts": [
+   {
+    "label": "End branches",
+    "value": "Ulnar nerve; with the lateral cord it also forms the median nerve",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Formed by",
+    "value": "Front division of the inferior trunk (C8 and T1)",
+    "source": "statpearls-nbk531473"
+   },
+   {
+    "label": "Where",
+    "value": "On the inner side of the axillary artery",
+    "source": "gray-1918-p931"
+   },
+   {
+    "label": "Side branches",
+    "value": "Medial pectoral nerve; medial cutaneous nerves of the arm and of the forearm",
+    "source": "statpearls-nbk531473"
+   }
+  ],
+  "find": [
+   "fasciculus medialis"
+  ],
+  "sources": [
+   "statpearls-nbk531473",
+   "gray-1918-p931"
+  ],
+  "view": {
+   "azimuth": -10,
    "elevation": 0
   }
  },

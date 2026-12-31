@@ -28,7 +28,7 @@ TISSUE = {  # sRGB color, roughness, opacity, picture
     'clitoris': ['#cfa597', .34], 'clitoris tip': ['#c4827c', .32], 'bulbs': ['#94595f', .34], 'gland tissue': ['#bd8566', .42],
     'sheet': ['#ffffff', .36, .5, f'{HERE}/tmp/sheet.png'], 'ovarian ligament': ['#cd868c', .28], 'round ligament': ['#c98a86', .30], 'sinew': ['#c08880', .42],
     'uterine artery': ['#b8362f', .34], 'uterine vein': ['#3c66a6', .36],
-    'bladder wall': ['#c08573', .34], 'urethra': ['#c78f80', .36], 'ureter': ['#dcc592', .36], 'bowel wall': ['#cfa493', .36], 'floor': ['#a2625c', .50],
+    'bladder wall': ['#c08573', .34], 'urethra': ['#c78f80', .36], 'ureter': ['#c9a795', .36], 'bowel wall': ['#cfa493', .36], 'floor': ['#a2625c', .50],
     'glass bone': ['#e6dcc4', .42, .4], 'glass disc': ['#b4c6cb', .34, .4],
 }
 STAY, LOW, SIDES, FRONT, CORDS, NEAR = 'Uterus and vagina', 'Clitoris, bulbs and glands', 'Tubes and ovaries', 'Front half', 'Ligaments and vessels', 'Neighbors'
@@ -68,7 +68,7 @@ PAGE = {
         'vagina': {'strands': [1.1, .24], 'second': '#dfa99c', 'glint': [.05, .03, .03]}, 'tube': {'strands': [1.6, .5], 'second': '#d98a86', 'glint': [.05, .02, .02]}, 'tube cut': dict(mottle=.1, over=2, relief=.1, fine=.5),
         'fringe': {'strands': [1.0, .35], 'second': '#d47a80', 'glint': [.05, .02, .02]}, 'left ovary': {**GRAIN, 'relief': .22, 'fine': .8}, 'right ovary': {**GRAIN, 'relief': .22, 'fine': .8}, 'ovary cut': {**GRAIN, 'relief': .20, 'fine': .4, 'shine': .8}, 'follicle wall': dict(mottle=.12, over=1.5, relief=.08, fine=.5), 'follicle fluid': {**GRAIN, 'clear': [.26, .5]},
         'clitoris': {'strands': [1.6, .5], 'second': '#dccfb6', 'glint': [.04, .03, .03]}, 'clitoris tip': dict(mottle=.12, over=1.5, relief=.12, fine=.5), 'bulbs': dict(mottle=.42, over=2.2, relief=.34, fine=.9), 'gland tissue': dict(mottle=.3, over=1.0, relief=.5, fine=.6),
-        'sheet': {'strands': [18, 9], 'second': '#f2a797', 'glint': [.03, .02, .02], 'clear': [.17, .52]}, 'ovarian ligament': {'strands': [1.4, .45], 'second': '#e0b2a8', 'glint': [.05, .03, .03]}, 'round ligament': {'strands': [1.4, .45], 'second': '#dfb0a6', 'glint': [.05, .03, .03]},
+        'sheet': {'strands': [18, 9], 'second': '#f2a797', 'glint': [.03, .02, .02], 'clear': [.34, .74]}, 'ovarian ligament': {'strands': [1.4, .45], 'second': '#e0b2a8', 'glint': [.05, .03, .03]}, 'round ligament': {'strands': [1.4, .45], 'second': '#dfb0a6', 'glint': [.05, .03, .03]},
         'sinew': {'strands': [1.8, .6], 'second': '#dcb2a8', 'glint': [.03, .02, .02]},
         'uterine artery': dict(mottle=.08, over=3, relief=.06, fine=1), 'uterine vein': dict(mottle=.08, over=3, relief=.08, fine=1.2),
         'bladder wall': {'strands': [3.2, .9], 'second': '#d9aa94', 'glint': [.05, .03, .02]}, 'bowel wall': dict(mottle=.12, over=5, relief=.1, fine=1.4), 'floor': {'strands': [2.6, .8], 'second': '#cf9f92', 'glint': [.06, .03, .03]},
@@ -114,7 +114,7 @@ PAGE = {
         'Uterus': {'parts': [f'{k}{t}' for k in ('uterus', 'uterine-lining', 'cervix') for t in ('', '-front')], 'detail': 'Wall, lining and neck'},
         'Tubes and ovaries': {'parts': [SIDES], 'detail': 'Egg cells'},
         'Vagina and clitoris': {'parts': ['vagina', 'vagina-front', LOW], 'detail': 'And glands'},
-        'Ligaments': {'parts': [f'{s}-{k}' for s in ('left', 'right') for k in ('broad-ligament', 'ovarian-ligament', 'round-ligament', 'suspensory-ligament', 'uterosacral-ligament', 'cardinal-ligament')], 'detail': 'What holds them'},
+        'Ligaments': {'parts': [f'{s}-{k}' for s in ('left', 'right') for k in ('broad-ligament', 'ovarian-ligament', 'round-ligament', 'suspensory-ligament', 'uterosacral-ligament', 'cardinal-ligament')], 'detail': 'What holds them', 'through': ['uterus', 'uterus-front', 'cervix', 'cervix-front']},
         'Vessels': {'parts': [f'{s}-{k}' for s in ('left', 'right') for k in ('uterine-artery', 'uterine-veins', 'ovarian-artery', 'ovarian-vein')], 'detail': 'Red in, blue out'},
         'Neighbors': {'parts': [NEAR, 'left-female-ureters', 'right-female-ureters'], 'detail': 'Bladder to bone'},
     },

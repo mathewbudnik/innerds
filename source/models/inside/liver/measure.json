@@ -343,9 +343,9 @@
    "length_mm": 213.7
   },
   "coronary-ligament": {
-   "triangles": 5299,
+   "triangles": 4976,
    "min_mm": [
-    -120.1,
+    -111.1,
     -132.0,
     1094.6
    ],
@@ -355,11 +355,11 @@
     1181.8
    ],
    "size_mm": [
-    183.3,
-    95.6,
+    174.3,
+    95.7,
     87.2
    ],
-   "length_mm": 185.7
+   "length_mm": 181.8
   },
   "falciform-ligament": {
    "triangles": 2170,
@@ -514,5 +514,5 @@
    "length_mm": 143.7
   }
  },
- "triangles": 286912
+ "triangles": 286589
 }

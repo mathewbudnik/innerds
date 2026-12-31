@@ -27,6 +27,7 @@
 }
 .ex-quiz-foot {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 10px;
   padding: 12px 0 10px;
 }
@@ -45,7 +46,15 @@
 }
 .ex-quiz-also {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
+  gap: 0 10px;
+}
+.ex-menu option:disabled {
+  color: var(--fg-muted);
+}
+.ex[data-sheet="quiz"] .ex-menus + .ex-note {
+  margin: -4px 0 10px;
 }
 .ex-quiz-also:empty {
   display: none;
@@ -53,6 +62,7 @@
 .ex-quiz-also .ex-word {
   height: 44px;
   padding: 0;
+  font-size: 14px;
 }
 .ex-quiz-also .ex-word:disabled {
   opacity: 0.45;
@@ -123,7 +133,7 @@
   opacity: 1;
 }
 .ex-tick-find:focus-within {
-  border-color: var(--accent);
+  border-color: var(--hue-text);
 }
 .ex-tick-head {
   display: flex;
@@ -203,8 +213,8 @@
   cursor: pointer;
 }
 .ex-tick input:is(:checked, :indeterminate) {
-  border-color: var(--accent);
-  background-color: var(--accent);
+  border-color: var(--hue-text);
+  background-color: var(--hue-text);
 }
 .ex-tick input:checked {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14' fill='none' stroke='%230e1a21' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m2.5 7.5 3 3 6-7'/%3E%3C/svg%3E");
@@ -303,7 +313,7 @@ a.ex-tick {
   bottom: 0;
   width: 100%;
   height: 2px;
-  background: linear-gradient(to right, var(--accent) calc(var(--p, 0) * 100%), var(--hair) 0);
+  background: linear-gradient(to right, var(--hue-text) calc(var(--p, 0) * 100%), var(--hair) 0);
 }
 .ex-quiz-task {
   padding: 8px 0;
@@ -418,7 +428,7 @@ a.ex-tick {
   cursor: pointer;
 }
 .ex-quiz-rows > button:active {
-  color: var(--accent);
+  color: var(--hue-text);
 }
 .ex-quiz-rows span:first-child {
   flex: 1;
@@ -461,8 +471,19 @@ a.ex-tick {
   text-wrap: pretty;
 }
 .ex[data-quiz="end"][data-sheet="quiz"] .ex-sheet h2 {
-  font-size: 40px;
+  font-size: 32px;
   line-height: 1;
+}
+.ex[data-quiz="end"][data-sheet="quiz"] .ex-sheet h2 > span {
+  font-size: 17px;
+  font-weight: 600;
+}
+.ex-quiz-stop > .ex-word {
+  display: inline;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  font-size: inherit;
 }
 
 /* ---- a point that is asked for: a dot on its bone, with its name once it is told ---- */
@@ -488,6 +509,18 @@ a.ex-tick {
 .ex-quiz-dots > [data-tone="rest"] {
   background: var(--rest);
 }
+/* On the result, of a part whose name stands there: the dot of any name on the model. */
+.ex-quiz-dots > [data-tone="name"] {
+  left: -3px;
+  top: -3px;
+  width: 6px;
+  height: 6px;
+  background: var(--fg);
+  box-shadow: 0 0 0 1.5px var(--bg);
+}
+.ex[data-quiz="end"]:is([data-selected], [data-unsettled]) .ex-quiz-dots {
+  visibility: hidden;
+}
 .ex-quiz-dots > div {
   position: absolute;
   left: 0;
@@ -505,14 +538,22 @@ a.ex-tick {
   display: none;
 }
 
-/* ---- the end of a round: what the colors on the model mean ---- */
+/* ---- the end of a round: what the colors on the model mean, on the model ---- */
 .ex-quiz-key {
-  display: flex;
+  display: none;
+  position: absolute;
+  top: max(14px, env(safe-area-inset-top));
+  left: 16px;
   gap: 16px;
-  margin: 0;
-  padding: 0 0 8px;
+  border: 0;
+  box-shadow: none;
+  background: none;
   font-size: 14px;
-  color: var(--fg-muted);
+  color: var(--fg);
+  pointer-events: none;
+}
+.ex[data-quiz="end"][data-sheet="quiz"] .ex-quiz-key {
+  display: flex;
 }
 .ex-quiz-key span::before {
   content: "";
@@ -544,6 +585,15 @@ a.ex-tick {
   }
   .ex:is([data-sheet="quiz"], [data-sheet="sports"]) .ex-sheet-head {
     padding-top: 18px;
+  }
+  .ex-quiz-key {
+    top: max(10px, env(safe-area-inset-top));
+    left: 10px;
+    flex-direction: column;
+    gap: 4px;
+    padding: 6px 8px;
+    border-radius: 8px;
+    background: rgb(18 18 20 / 0.7);
   }
   .ex:is([data-quiz="told"], [data-quiz="ask"], [data-quiz="look"]) .ex-view {
     display: none;
@@ -649,23 +699,27 @@ a.ex-tick {
     padding-bottom: 8px;
   }
   .ex-quiz-foot {
-    grid-template-columns: 1fr auto;
-    align-items: center;
-    column-gap: 16px;
-    padding: 8px 0;
+    gap: 4px;
+    padding: 8px 0 0;
   }
   .ex-quiz-foot .ex-act {
     height: 44px;
   }
-  .ex-quiz-foot > .ex-quiz-says {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
+  .ex-sheet-body > .ex-quiz-says {
+    padding-top: 12px;
   }
-  .ex-quiz-also {
-    gap: 14px;
+  /* The search and the heading of the list on one line. */
+  .ex-tick-find {
+    margin-right: 90px;
+  }
+  .ex[data-sheet="quiz"] .ex-tick-find + .ex-tick-head {
+    justify-content: flex-end;
+    margin-top: -30px;
+    padding: 0 40px 12px 0;
+    pointer-events: none;
+  }
+  .ex-tick-find + .ex-tick-head > :first-child {
+    display: none;
   }
   .ex-quiz-also .ex-word {
     font-size: 13px;
@@ -682,6 +736,20 @@ a.ex-tick {
   }
 }
 @media (max-width: 339.98px) {
+  .ex-quiz-foot .ex-quiz-also .ex-word {
+    flex-shrink: 1;
+    height: auto;
+    min-height: 36px;
+    white-space: normal;
+    text-align: left;
+  }
+  .ex[data-quiz="end"][data-sheet="quiz"] .ex-sheet {
+    height: 100%;
+    max-height: none;
+  }
+  .ex[data-quiz="end"][data-sheet="quiz"] .ex-sheet h2 {
+    font-size: 24px;
+  }
   .ex-menu > select {
     padding: 0 16px 0 7px;
     background-position: right 5px center;

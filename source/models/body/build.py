@@ -39,12 +39,13 @@ TISSUE = {
     'brain': ('#dbb0a4', .46), 'hypothalamus': ('#dbb0a4', .46), 'cerebellum': ('#cf9f92', .46), 'brainstem': ('#e0c9a8', .48), 'nerve': ('#e8cf82', .45), 'sclera': ('#ece7de', .12), 'iris': ('#6a5138', .55), 'pupil': ('#0c0b0c', .08), 'cornea': ('#dfe8ea', .12, .14), 'bursa': ('#d98f84', .2, .3),
     'airway': ('#d9b9a8', .45), 'lung': ('#cf9089', .5), 'tongue': ('#b9625c', .42),
     'liver': ('#833f3f', .3), 'bile': ('#6f7f3a', .34), 'stomach': ('#cf8f7a', .38), 'duodenum': ('#d29a80', .38), 'bowel': ('#d89a84', .38), 'bowel2': ('#c98672', .38), 'colon': ('#b97f62', .42), 'rectum': ('#b3705b', .42),
-    'pancreas': ('#dcb27c', .45), 'esophagus': ('#c07a68', .42), 'gland': ('#d6ab7e', .46), 'kidney': ('#86382c', .32), 'duct': ('#dcc592', .42), 'bladder': ('#d3a07f', .4), 'adrenal': ('#d9a944', .45),
+    'pancreas': ('#d28b76', .42), 'esophagus': ('#c07a68', .42), 'gland': ('#d6ab7e', .46), 'kidney': ('#86382c', .46), 'duct': ('#dcc592', .42), 'bladder': ('#d3a07f', .4), 'adrenal': ('#cf944b', .4),
+    'thyroid': ('#7a4232', .4), 'tonsil': ('#d78f88', .34), 'salivary': ('#c98d70', .46), 'ureter': ('#d9ad9c', .36), 'gallbladder': ('#9a91a9', .27), 'ligament': ('#d3dbd8', .28),
     'thymus': ('#d8a99a', .5), 'spleen': ('#642737', .34), 'lymph': ('#8fae72', .46), 'skin': ('#c79d84', .5),
 }
 if os.path.exists(f'{TMP}/tissue.json'):
     TISSUE.update(json.load(open(f'{TMP}/tissue.json')))
-SOFT = {'muscle', 'tendon'}
+SOFT = {'muscle', 'tendon', 'ligament'}
 
 read = lambda name, kind: np.fromfile(f'{TMP}/{name}.bin', kind)
 WAY, UV = read('d2', '<f4').reshape(-1, 3).astype(np.float64), read('u2', '<f4').reshape(-1, 2)
@@ -298,7 +299,7 @@ for sid in soft:
         renumber[mine] = np.arange(len(mine))
         d, share, _ = fibres(v[mine], renumber[f[piece[f[:, 0]] == k]], n[mine])
         direction[a.start + mine] = round_and_round(v[mine], n[mine], v[mine].mean(0) * (0 if 'oris' in sid else 1, 1, 1)) if RING.search(index[sid]['part']) else d
-        tendon[a.start + mine] = 1 if index[sid]['material'] == 'tendon' else share
+        tendon[a.start + mine] = 1 if index[sid]['material'] in ('tendon', 'ligament') else share
 tendon = np.select([GIVEN >= 2, GIVEN >= 0, GIVEN <= -2], [np.maximum(tendon, GIVEN - 2), GIVEN, np.minimum(tendon, -2 - GIVEN)], tendon)  # where the step before says itself what is tendon: this much, at least (2 more) or at most (from -2 down)
 known = np.linalg.norm(WAY, axis=1) > .5
 direction[known] = WAY[known]
@@ -349,6 +350,38 @@ def lit(v, f, n, least):
     return corner.reshape(-1, 3)
 
 
+def turned(v, f, n, least):
+    """Thinning leaves needles a hundredth as high as they are long. Where one stands askew to its points (see lit) it
+    shows as a sliver, light or dark: the edge it shares with a neighbor is turned, if both then face as their points do."""
+    f, unit = f.copy(), lambda a: a / max(np.linalg.norm(a), 1e-15)
+    fit = lambda t: (n[list(t)] @ unit(np.cross(v[t[1]] - v[t[0]], v[t[2]] - v[t[0]]))).min()
+    for _ in range(4):
+        at = {(a, b): i for i, t in enumerate(f.tolist()) for a, b in zip(t, t[1:] + t[:1])}
+        way = np.cross(v[f[:, 1]] - v[f[:, 0]], v[f[:, 2]] - v[f[:, 0]])
+        way /= np.linalg.norm(way, axis=1, keepdims=True).clip(1e-15)
+        touched = set()
+        for i in np.flatnonzero((np.einsum('tcx,tx->tc', n[f], way) < least).any(1)):
+            best = None
+            for k in range(3):
+                a, b, c = np.roll(f[i], -k).tolist()
+                j = at.get((b, a))
+                if j is None or {i, j} & touched:
+                    continue
+                d = next(x for x in f[j].tolist() if x not in (a, b))
+                if d == c or (c, d) in at or (d, c) in at:
+                    continue
+                new = (a, d, c), (d, b, c)
+                much = min(map(fit, new))
+                if much > max(min(fit(f[i]), fit(f[j])), least) and (best is None or much > best[0]):
+                    best = much, j, new
+            if best:
+                f[i], f[best[1]] = best[2]
+                touched |= {i, best[1]}
+        if not touched:
+            break
+    return f
+
+
 col = bpy.data.collections.new('Body')
 scene.collection.children.link(col)
 report = {'parts': {}}
@@ -359,14 +392,17 @@ for i, pid in enumerate(ids):
     f = np.concatenate([F[slices[s][1]] for s in sids])
     renumber = np.zeros(pick.max() + 1 - pick.min(), np.int64)
     renumber[pick - pick.min()] = np.arange(len(pick))
-    me = surface(pid, V[pick], renumber[f - pick.min()])
+    f = renumber[f - pick.min()]
+    if pid == 'skin':
+        f = turned(V[pick], f, N[pick], .2)
+    me = surface(pid, V[pick], f)
     for m in mats:
         me.materials.append(material(m))
     if len(mats) > 1:
         me.polygons.foreach_set('material_index', np.concatenate([np.full(index[s]['f'][1], mats.index(index[s]['material']), np.int32) for s in sids]))
     me.shade_smooth()
     # (the rim of the lumbar fascia took the way of its hidden face and glared white, so it is held to a stricter limit)
-    me.normals_split_custom_set(lit(V[pick], renumber[f - pick.min()], N[pick], .5 if pid == 'thoracolumbar-fascia' else 0 if SOFT & set(mats) else .2).tolist())
+    me.normals_split_custom_set(lit(V[pick], f, N[pick], .5 if pid == 'thoracolumbar-fascia' else 0 if SOFT & set(mats) else .2).tolist())
     colours = me.color_attributes.new('paint', 'FLOAT_COLOR', 'POINT')
     colours.data.foreach_set('color', paint[pick].astype(np.float32).ravel())
     me.color_attributes.active_color = colours

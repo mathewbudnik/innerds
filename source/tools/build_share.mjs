@@ -41,7 +41,7 @@ const drawHome = async () => {
   await page.setViewportSize({ width: 1200, height: 630 });
   await page.setContent(`<style>
     @font-face { font-family: Chivo; font-weight: 100 900; src: url(${inside('vendor/fonts/chivo/chivo-latin.woff2', 'font/woff2')}); }
-    body { margin: 0; background: linear-gradient(to right, #ffd447 800px, #a9d4f5 0); color: #17172b; font-family: Chivo; overflow: hidden; }
+    body { margin: 0; background: linear-gradient(to right, #ffd447 800px, #68c5f8 0); color: #17172b; font-family: Chivo; overflow: hidden; }
     b { position: absolute; left: 44px; top: 128px; font-size: 166px; line-height: 0.8; font-weight: 900; letter-spacing: -0.055em; white-space: nowrap; }
     em { display: inline-block; margin-right: 0.08em; padding: 0.13em 0.1em 0.12em; background: #c62f1d; color: #fff; font-style: normal; }
     p { position: absolute; left: 46px; top: 340px; margin: 0; font-size: 44px; line-height: 50px; font-weight: 750; letter-spacing: -0.02em; }

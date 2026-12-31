@@ -2,10 +2,10 @@
   "about": "What has been checked on each page. Written by tools/build_review.mjs, which explains the fields.",
   "pages": {
     "body": {
-      "facts": 3422,
+      "facts": 3463,
       "measured": 322,
-      "abstract_only": 125,
-      "gray_1918": 1352,
+      "abstract_only": 126,
+      "gray_1918": 1365,
       "second_reader": {
         "done": true,
         "date": "2026-12-29",
@@ -132,10 +132,10 @@
       "students": null
     },
     "lungs": {
-      "facts": 130,
+      "facts": 138,
       "measured": 0,
       "abstract_only": 0,
-      "gray_1918": 9,
+      "gray_1918": 10,
       "second_reader": {
         "done": true,
         "date": "2026-12-29",

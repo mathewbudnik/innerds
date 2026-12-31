@@ -117,11 +117,34 @@ def roofed(sheet, deep, over, room=.0013, near=.006):
 
 
 # ------------------------------------------------------------------------------------------------- the skin of the calf
+def finer(v, f, where, most):
+    """Triangles with no edge longer than `most` where where(points) holds: such edges are halved, again and again."""
+    while True:
+        e = np.concatenate([f[:, [0, 1]], f[:, [1, 2]], f[:, [2, 0]]])
+        both, at = np.unique(e.min(1) * len(v) + e.max(1), return_inverse=True)
+        a, b = v[both // len(v)], v[both % len(v)]
+        long = (np.linalg.norm(a - b, axis=1) > most) & where((a + b) / 2)
+        if not long.any():
+            return v, f
+        half = np.where(long, len(v) + np.cumsum(long) - 1, -1)[at].reshape(3, -1).T  # the new point on each side of a triangle, or -1
+        v = np.concatenate([v, (a + b)[long] / 2])
+        count, out = (half >= 0).sum(1), [f[(half < 0).all(1)]]
+        for turn in range(3):
+            (a, b, c), (x, y, z) = np.roll(f, -turn, 1).T, np.roll(half, -turn, 1).T
+            for on, new in (((count == 1) & (x >= 0), ((a, x, c), (x, b, c))), ((count == 2) & (z < 0), ((x, b, y), (a, x, y), (a, y, c)))):
+                out += [np.stack(t, 1)[on] for t in new]
+        (a, b, c), (x, y, z) = f.T, half.T
+        out += [np.stack(t, 1)[count == 3] for t in ((a, x, z), (x, b, y), (z, y, c), (x, y, z))]
+        f = np.concatenate(out)
+
+
 def loosened(v, f, muscles, side, room=.0028):
     """The skin of the inner calf, out of which the gastrocnemius stood by up to 8 mm: pushed outward from the middle of
     the leg until its inner face lies `room` beyond the muscles, and evenly eased out around. side: 1 for the left leg."""
     turn, zs = np.radians(np.arange(0, 360, 3)), np.arange(.08, .4401, .003)
     middle = np.array([side * .077, -.058])
+    # Some triangles here were 75 mm long: moved by their corners alone, the inner face of the skin came through the outer one.
+    v, f = finer(v, f, lambda p: (p[:, 0] * side > 0) & (p[:, 2] > .06) & (p[:, 2] < .46) & (np.linalg.norm(p[:, :2] - middle, axis=1) < .1), .008)
     out = np.stack([np.cos(turn), np.sin(turn), 0 * turn], 1)
     shell, flesh = tree(v, f), [tree(*m) for m in muscles]
     need = np.zeros((len(turn), len(zs)))
@@ -136,7 +159,7 @@ def loosened(v, f, muscles, side, room=.0028):
     push = want.copy()
     for _ in range(60):
         push = np.maximum(want, soft(push, 1) * .97)
-    push = soft(push, 4) * ease(zs, .08, .1) * ease(-zs, -.44, -.41)
+    push = soft(push, 8) * ease(zs, .08, .1) * ease(-zs, -.44, -.41)
     d = v[:, :2] - middle
     far = np.linalg.norm(d, axis=1)
     on = (v[:, 0] * side > 0) & (far < .1) & (v[:, 2] > .08) & (v[:, 2] < .44)
@@ -272,3 +295,63 @@ def rim_of(v, f):
         rim.insert(v[i], int(i))
     rim.balance()
     return np.array([rim.find(p)[2] for p in v])
+
+
+def hollowed(v, f, ears, ears_f, step=.0005):
+    """The skin of the head lay up to 8 mm over the floor of the ears, so that each looked like a ring with a hole in it. Within
+    the bowl it is pressed in until it lies behind that floor, under the overhang of the rim as well; its two faces move alike.
+    Over the way into the canal the ear is open: there it goes 4 mm deeper, for a dent. Gives the way each point faces
+    too, and the points beside the edge."""
+    lo, hi = ears.min(0), ears.max(0)
+    near = lambda p, room=0: (abs(p[:, 0]) > .05) & ((p[:, 1:] > lo[1:] - room) & (p[:, 1:] < hi[1:] + room)).all(1)
+    for room, most in ((.03, .006), (.02, .003), (0, .0012)):  # in steps, or long thin triangles are left around
+        v, f = finer(v, f, lambda p: near(p, room), most)
+    beside = np.maximum(lo[1:] - v[:, 1:], v[:, 1:] - hi[1:]).max(1)
+    v = mend.calmed(v, f, 60, share=np.where(abs(v[:, 0]) > .05, 1 - ease(beside, .015, .03), 0))  # and round, or the flat pieces of the coarser triangles show
+    ys, zs = (np.arange(lo[k] - .004, hi[k] + .004, step) for k in (1, 2))
+    around = lambda m, way, times: m if not times else around(way([np.roll(m, s, k) for s, k in ((0, 0), (1, 0), (-1, 0), (1, 1), (-1, 1))], axis=0), way, times - 1)
+
+    def flood(seed, within):
+        while (more := around(seed, np.any, 1) & within).sum() > seed.sum():
+            seed = more
+        return seed
+    far = v.copy()
+    for side in (1, -1):
+        def met(tree, last):
+            """from the side, how far out the first surface lies, or the last one that faces out"""
+            seen = np.full((len(ys), len(zs)), np.nan)
+            for i, y in enumerate(ys):
+                for j, z in enumerate(zs):
+                    at = Vector((side * .2, y, z))
+                    while (hit := tree.ray_cast(at, Vector((-side, 0, 0)), abs(at.x) - .05))[0] is not None:
+                        if hit[1].x * side > 0:
+                            seen[i, j] = abs(hit[0].x)
+                            if not last:
+                                break
+                        at = hit[0] - Vector((side * 1e-6, 0, 0))
+            return seen
+        ear, skin = met(tree(ears, ears_f), True), met(tree(v, f), False)
+        out = np.zeros(ear.shape, bool)
+        out[0, 0] = True
+        out = flood(out, np.isnan(ear))
+        canal = np.isnan(ear) & ~out
+        floor = np.where(out, 1, ear)
+        floor[canal] = np.nanmin(np.where(around(canal, np.any, 2), ear, np.nan)) - .004
+        press = (skin - around(floor, np.min, 2) + .0008).clip(0)
+        bowl = flood(canal, (press > 0) & ~around(out, np.any, 4))  # 2 mm short of the outline of the ear, so that the edge stays under it
+        press = np.where(bowl, press, 0)
+        some = np.flatnonzero(near(v) & (v[:, 0] * side > 0))
+        i, j = (v[some, 1] - ys[0]) / step, (v[some, 2] - zs[0]) / step
+        a, b = i.astype(int), j.astype(int)
+        i, j = i - a, j - b
+        much = press[a, b] * (1 - i) * (1 - j) + press[a + 1, b] * i * (1 - j) + press[a, b + 1] * (1 - i) * j + press[a + 1, b + 1] * i * j
+        much = much * (abs(v[some, 0]) > skin[a, b] - .006)  # the two faces of the skin there, nothing deeper
+        far[some, 0] -= side * much
+        print(f"SKIN in the bowl of the {'left' if side > 0 else 'right'} ear: pressed in by up to {much.max() * 1000:.1f} mm over {bowl.sum() * step * step * 1e6:.0f} square mm, {canal.sum() * step * step * 1e6:.0f} of them the canal; reaches the outside: {bool((around(bowl, np.any, 1) & out).any())}")
+    n = mend.facing(v, f)  # what is not pressed in keeps its light, or the edge would shade the skin beside the ear
+    moved = (far != v).any(1)
+    n[moved] = mend.facing(far, f)[moved]
+    beside = moved.copy()
+    for _ in range(2):
+        beside[f[beside[f].any(1)]] = True
+    return far, f, n, beside & ~moved

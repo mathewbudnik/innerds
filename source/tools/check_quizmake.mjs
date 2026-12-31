@@ -63,6 +63,49 @@ const check = async (id) => {
   await page.close();
 };
 for (let i = 0; i < pages.length; i += 3) await Promise.all(pages.slice(i, i + 3).map((id) => check(id).catch((e) => (failed++, console.log(`FAIL  ${id}: ${e.message.split('\n')[0]}`)))));
+/** One round on a phone, every answer the first in the list or "Show me": with a reload in the middle, stopped after the last new question. */
+const round = async () => {
+  const context = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, reducedMotion: 'reduce', permissions: ['clipboard-read', 'clipboard-write'] });
+  const page = await context.newPage();
+  const settled = () => page.waitForFunction(() => window.__explorer?.state().settled, null, { timeout: 60000 });
+  const tap = async (selector) => (await page.locator(selector).first().tap({ timeout: 8000 }), await page.waitForTimeout(450), await settled()); // so long the quiz takes no answer
+  const expect = (yes, what) => yes || (failed++, console.log(`FAIL  a round: ${what}`));
+  const text = (selector) => page.locator(selector).allInnerTexts();
+  const answer = async () => ((await page.locator('.ex-quiz-low .ex-quiz-rows > button').count()) ? tap('.ex-quiz-low .ex-quiz-rows > button') : tap('.ex-quiz-low .ex-word:has-text("Show me")'));
+  await page.goto('http://localhost:4173/body/?still&off=skin&quiz=muscles-thigh');
+  await page.waitForFunction(() => window.__explorer?.state().sheet === 'quiz');
+  await settled();
+  expect((await text('.ex-quiz-says'))[0] === 'Muscles of the thigh: 14 parts ticked.', `the ticked set is not named: ${await text('.ex-quiz-says')}`);
+  await tap('.ex-quiz-foot .ex-go');
+  for (let n = 1; n <= 10; n++) {
+    if (n === 4) {
+      await page.reload();
+      await page.waitForFunction(() => window.__explorer?.state().sheet === 'quiz');
+      await settled();
+      expect(String(await text('.ex-go')) === 'Go on with question 4 of 10', `after a reload the yellow button is ${await text('.ex-go')}`);
+      await tap('.ex-go');
+    }
+    await answer();
+    if (n < 10) await tap('.ex-quiz-low > .ex-go');
+  }
+  const again = Number((await text('.ex-quiz-stop')).join().match(/(\d+) you missed/)?.[1]);
+  expect(again > 0, 'no way to stop after the last new question');
+  await tap('.ex-quiz-low > .ex-go');
+  expect((await text('.ex-quiz-top > span'))[0] === `Again, 1 of ${again}`, `a repeat is counted as ${await text('.ex-quiz-top > span')}`);
+  await answer();
+  await tap('.ex-quiz-stop .ex-word');
+  await tap('.ex-quiz-foot .ex-word:has-text("Copy result")');
+  const copied = (await page.evaluate(() => navigator.clipboard.readText())).split('\n');
+  expect(/^Innerds quiz: Muscles of the thigh$/.test(copied[0]) && /^\d+ of 10 right the first time$/.test(copied[1]) && copied[4]?.endsWith('?quiz=muscles-thigh'), `the copied result is ${copied.join(' / ')}`);
+  await page.goto('http://localhost:4173/body/?still&off=skin');
+  await settled();
+  await tap('.ex-bar button:has-text("Quiz")');
+  expect((await text('.ex-quiz-says'))[0]?.startsWith('Muscles of the thigh:'), `the last quiz does not come back: ${await text('.ex-quiz-says')}`);
+  await page.locator('.ex-tick-find input').fill('rotator cuff');
+  expect((await text('.ex-sheet-body > div:not([hidden]) .ex-tick > label')).length === 1, 'the rotator cuff is not found as a group');
+  await context.close();
+};
+if (pages.includes('body')) await round().catch((e) => (failed++, console.log(`FAIL  a round: ${e.message.split('\n')[0]}`)));
 await browser.close();
 console.log(failed ? `${failed} faults` : 'Every quiz can be put together and sent on.');
 process.exitCode = failed ? 1 : 0;

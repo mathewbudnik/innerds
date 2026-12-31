@@ -1008,6 +1008,12 @@
    ]
   }
  },
+ "blurb": "The largest joint in the body, where the femur, the tibia and the patella meet. It bends and straightens the leg. Four strong ligaments hold the bones together, and two menisci spread the load between them.",
+ "blurbSources": [
+  "KN35",
+  "KN23",
+  "KN12"
+ ],
  "sources": [
   {
    "id": "KN1",

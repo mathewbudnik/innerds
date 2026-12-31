@@ -75,6 +75,8 @@ async function measure() {
   const [W, H] = [innerWidth, innerHeight];
   const items = window.__question.set.items;
   const members = items.flatMap((item, i) => item.pair.map((p) => ({ i, p })));
+  const mine = new Set(members.flatMap(({ p }) => p.kin));
+  for (const id of atlas.state.only.ids) if (!mine.has(atlas.parts.get(id))) members.push({ i: -1, p: { id, kin: [atlas.parts.get(id)] } }); // the rest of an organ: it takes taps, but is no answer
   const LAYER = 7;
   const target = new THREE.WebGLRenderTarget(W, H);
   const pixels = new Uint8Array(W * H * 4);

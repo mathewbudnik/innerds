@@ -31,8 +31,9 @@
   "outside": {
    "mottle": 0,
    "over": 1,
-   "relief": 0.28,
-   "fine": 1.8
+   "relief": 0.1,
+   "fine": 1.1,
+   "shine": 0.6
   },
   "cut top": {
    "mottle": 0,
@@ -143,7 +144,7 @@
   "adrenal gland": {
    "mottle": 0,
    "over": 1,
-   "relief": 0.3,
+   "relief": 0.12,
    "fine": 0.8
   },
   "capsule": {

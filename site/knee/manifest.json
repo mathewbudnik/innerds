@@ -17,11 +17,11 @@
  "order": 13.85,
  "title": "The human knee",
  "kicker": "A right knee",
- "blurb": "The joint with its ligaments, menisci and cartilage, opened step by step.",
+ "blurb": "The largest joint in the body, where the femur, the tibia and the patella meet. It bends and straightens the leg. Four strong ligaments hold the bones together, and two menisci spread the load between them.",
  "context": 0.05,
  "camera": {
-  "azimuth": -18,
-  "elevation": 9,
+  "azimuth": -34,
+  "elevation": 10,
   "fov": 24
  },
  "apartView": {
@@ -1017,11 +1017,17 @@
   },
   {
    "id": "cartilage",
-   "name": "Cartilage"
+   "name": "Cartilage",
+   "through": [
+    "bones"
+   ]
   },
   {
    "id": "ligaments",
-   "name": "Ligaments"
+   "name": "Ligaments",
+   "through": [
+    "bones"
+   ]
   },
   {
    "id": "patella-and-tendons",
@@ -1231,66 +1237,104 @@
    ]
   },
   {
-   "id": "patellar-retinacula",
-   "name": "Patellar retinacula",
-   "group": "patella-and-tendons",
+   "id": "femoral-cartilage",
+   "name": "Articular cartilage of the femur",
+   "short": "Femoral cartilage",
+   "group": "femur",
    "status": "reconstruction",
-   "summary": "Two sheets that run down from the sides of the quadriceps tendon, past the patella, to the tibia, merging with the capsule. If the tendon or the patellar ligament tears, they can still pass on part of the pull that straightens the knee.",
+   "summary": "One smooth sheet that lines the groove for the patella and wraps under and behind both condyles. In a study of 2,481 healthy knees it was thicker than the cartilage facing it on the tibia.",
    "facts": [
     {
-     "label": "Made by",
-     "value": "Vastus medialis on the medial side, vastus lateralis on the lateral side",
-     "source": "KN29"
+     "label": "In front",
+     "value": "About 2.1 mm (0.08 in) thick, averaged over 2,481 knees",
+     "source": "KN10"
     },
     {
-     "label": "Joined by",
-     "value": "Fibers of the fascia lata and its iliotibial band",
-     "source": "KN30"
+     "label": "Under load",
+     "value": "About 1.8 mm (0.07 in) where the condyles bear weight",
+     "source": "KN10"
     },
     {
-     "label": "Medial side",
-     "value": "A band just under this sheet gives 53 to 80 percent of the hold on that side",
-     "source": "KN34"
+     "label": "At the back",
+     "value": "About 1.6 mm (0.06 in)",
+     "source": "KN10"
     },
     {
-     "label": "Ends at",
-     "value": "The tibia, on both sides of its tuberosity",
-     "source": "KN30"
+     "label": "Vessels, nerves",
+     "value": "None; its cells are fed by fluid from the joint",
+     "source": "KN11"
     }
    ],
    "sources": [
-    "KN30",
-    "KN29",
-    "KN9"
+    "KN1",
+    "KN10"
    ],
-   "note": "They are 1 mm (0.04 in) thick beside the patella here and thin out to nothing toward the back, where they go over into the capsule. How far they reach follows an atlas of 1918 (KN30), their look a photograph (N13). Their thickness and exact outline are drawn by eye, their strands by rule. The muscles and the fascia they spring from are left out.",
+   "note": "Up to 2.2 mm (0.09 in) thick here and thinning to its rim. It is 2.0 mm where the condyles bear weight, between the 1.8 mm of the scans on this sheet and the 2.4 mm measured under the microscope (KN58). Its outline follows the second man, but in front its upper edge is drawn by eye after an atlas of 1918.",
    "label": true,
    "systems": [
-    "patella-and-tendons",
-    "capsule"
+    "cartilage"
    ],
    "explode": [
-    0.076,
-    -0.07,
-    -0.04
+    0.0,
+    0.0,
+    0.062
+   ]
+  },
+  {
+   "id": "lateral-meniscus",
+   "name": "Lateral meniscus",
+   "find": [
+    "outer meniscus"
+   ],
+   "group": "menisci-and-ligaments",
+   "status": "reconstruction",
+   "summary": "Almost a closed ring. It is not attached to the fibular collateral ligament, and near the popliteus tendon it is free of the capsule too, so it moves more than the medial meniscus and tears less often.",
+   "facts": [
+    {
+     "label": "Slides",
+     "value": "About 11 mm (0.4 in) as the knee bends, in tests on 5 knees",
+     "source": "KN12"
+    },
+    {
+     "label": "Outer rim",
+     "value": "Vessels reach the outer 10 to 25 percent",
+     "source": "KN12"
+    },
+    {
+     "label": "Bare spot",
+     "value": "No vessels enter it beside the popliteus tendon",
+     "source": "KN18"
+    },
+    {
+     "label": "Groove",
+     "value": "The popliteus tendon marks its outer edge",
+     "source": "KN14"
+    },
+    {
+     "label": "Tied to",
+     "value": "The femur, by the meniscofemoral ligaments at its back end",
+     "source": "KN12"
+    }
+   ],
+   "sources": [
+    "KN14",
+    "KN17"
+   ],
+   "note": "It is 33 by 36 mm (1.3 by 1.4 in) here, as in a study of 280 menisci (N5). The fine vessels in its rim are drawn by rule (N16). Its front end lies partly under the foot of the anterior cruciate ligament and is joined to it here. The shallow groove for the popliteus tendon is drawn by eye.",
+   "label": true,
+   "systems": [
+    "cartilage",
+    "ligaments"
+   ],
+   "explode": [
+    0.0,
+    0.0,
+    0.042
    ],
    "explodeWide": [
-    0.118,
-    -0.03,
-    -0.01
-   ],
-   "turn": [
-    [
-     0,
-     0,
-     1
-    ],
-    160,
-    [
-     -0.078,
-     -0.122,
-     0.39
-    ]
+    0.0,
+    0.0,
+    0.044
    ]
   },
   {
@@ -1338,8 +1382,8 @@
     0.062
    ],
    "view": {
-    "azimuth": -60,
-    "elevation": 30
+    "azimuth": -90,
+    "elevation": 0
    }
   },
   {
@@ -1442,6 +1486,125 @@
    ]
   },
   {
+   "id": "fibular-collateral",
+   "name": "Fibular collateral ligament",
+   "also": [
+    "lateral collateral ligament",
+    "LCL"
+   ],
+   "short": "Fibular collateral",
+   "group": "femur",
+   "status": "reconstruction",
+   "summary": "A round cord on the lateral side that stands clear of the lateral meniscus. The popliteus tendon passes beneath it, and near the fibula it splits the tendon of biceps femoris in two.",
+   "facts": [
+    {
+     "label": "Holds against",
+     "value": "The knee bowing outward, at every angle of bending",
+     "source": "KN28"
+    },
+    {
+     "label": "Also resists",
+     "value": "The tibia turning outward, when the knee is straight or slightly bent",
+     "source": "KN28"
+    },
+    {
+     "label": "Size",
+     "value": "4 to 5 mm wide and 2 to 3 mm thick",
+     "source": "KN28"
+    },
+    {
+     "label": "Nerve",
+     "value": "Common fibular nerve",
+     "source": "KN28"
+    }
+   ],
+   "sources": [
+    "KN23"
+   ],
+   "note": "It is 54 mm (2.1 in) long here. Averages differ from study to study, between 48 mm (N1) and 70 mm (KN28). Its upper end was placed by measurements of its own (N2). The tendon of biceps femoris is left out.",
+   "label": true,
+   "systems": [
+    "ligaments"
+   ],
+   "explode": [
+    -0.034,
+    0.0,
+    0.02
+   ],
+   "explodeWide": [
+    -0.092,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "id": "patellar-retinacula",
+   "name": "Patellar retinacula",
+   "group": "patella-and-tendons",
+   "status": "reconstruction",
+   "summary": "Two sheets that run down from the sides of the quadriceps tendon, past the patella, to the tibia, merging with the capsule. If the tendon or the patellar ligament tears, they can still pass on part of the pull that straightens the knee.",
+   "facts": [
+    {
+     "label": "Made by",
+     "value": "Vastus medialis on the medial side, vastus lateralis on the lateral side",
+     "source": "KN29"
+    },
+    {
+     "label": "Joined by",
+     "value": "Fibers of the fascia lata and its iliotibial band",
+     "source": "KN30"
+    },
+    {
+     "label": "Medial side",
+     "value": "A band just under this sheet gives 53 to 80 percent of the hold on that side",
+     "source": "KN34"
+    },
+    {
+     "label": "Ends at",
+     "value": "The tibia, on both sides of its tuberosity",
+     "source": "KN30"
+    }
+   ],
+   "sources": [
+    "KN30",
+    "KN29",
+    "KN9"
+   ],
+   "note": "They are 1 mm (0.04 in) thick beside the patella here and thin out to nothing toward the back, where they go over into the capsule. How far they reach follows an atlas of 1918 (KN30), their look a photograph (N13). Their thickness and exact outline are drawn by eye, their strands by rule. The muscles and the fascia they spring from are left out. The lateral one is cut open here in front, so that you can see into the joint.",
+   "label": true,
+   "systems": [
+    "patella-and-tendons",
+    "capsule"
+   ],
+   "explode": [
+    0.076,
+    -0.07,
+    -0.04
+   ],
+   "explodeWide": [
+    0.118,
+    -0.03,
+    -0.01
+   ],
+   "turn": [
+    [
+     0,
+     0,
+     1
+    ],
+    160,
+    [
+     -0.078,
+     -0.122,
+     0.39
+    ]
+   ],
+   "view": {
+    "azimuth": 30,
+    "elevation": 0
+   }
+  },
+  {
    "id": "fibrous-capsule",
    "name": "Fibrous membrane of the joint capsule",
    "find": [
@@ -1476,7 +1639,7 @@
    "sources": [
     "KN30"
    ],
-   "note": "It is 1.5 mm (0.06 in) thick here, which is our choice: we found no measurement. Its bundles are drawn by rule. In front it is left open where the patella, its tendons and the retinacula close the joint.",
+   "note": "It is 1.5 mm (0.06 in) thick here, which is our choice: we found no measurement. Its bundles are drawn by rule. In front it is left open where the patella, its tendons and the retinacula close the joint. A window is cut into it here in front on the lateral side, so that you can see into the joint.",
    "label": true,
    "systems": [
     "capsule"
@@ -1492,7 +1655,7 @@
     0.0
    ],
    "view": {
-    "azimuth": -150,
+    "azimuth": -180,
     "elevation": 0
    }
   },
@@ -1555,62 +1718,6 @@
    ],
    "view": {
     "azimuth": 60,
-    "elevation": 0
-   }
-  },
-  {
-   "id": "fibular-collateral",
-   "name": "Fibular collateral ligament",
-   "also": [
-    "lateral collateral ligament",
-    "LCL"
-   ],
-   "short": "Fibular collateral",
-   "group": "femur",
-   "status": "reconstruction",
-   "summary": "A round cord on the lateral side that stands clear of the lateral meniscus. The popliteus tendon passes beneath it, and near the fibula it splits the tendon of biceps femoris in two.",
-   "facts": [
-    {
-     "label": "Holds against",
-     "value": "The knee bowing outward, at every angle of bending",
-     "source": "KN28"
-    },
-    {
-     "label": "Also resists",
-     "value": "The tibia turning outward, when the knee is straight or slightly bent",
-     "source": "KN28"
-    },
-    {
-     "label": "Size",
-     "value": "4 to 5 mm wide and 2 to 3 mm thick",
-     "source": "KN28"
-    },
-    {
-     "label": "Nerve",
-     "value": "Common fibular nerve",
-     "source": "KN28"
-    }
-   ],
-   "sources": [
-    "KN23"
-   ],
-   "note": "It is 54 mm (2.1 in) long here. Averages differ from study to study, between 48 mm (N1) and 70 mm (KN28). Its upper end was placed by measurements of its own (N2). The tendon of biceps femoris is left out.",
-   "label": true,
-   "systems": [
-    "ligaments"
-   ],
-   "explode": [
-    -0.034,
-    0.0,
-    0.02
-   ],
-   "explodeWide": [
-    -0.092,
-    0.0,
-    0.0
-   ],
-   "view": {
-    "azimuth": -90,
     "elevation": 0
    }
   },
@@ -1781,107 +1888,6 @@
    ]
   },
   {
-   "id": "lateral-meniscus",
-   "name": "Lateral meniscus",
-   "find": [
-    "outer meniscus"
-   ],
-   "group": "menisci-and-ligaments",
-   "status": "reconstruction",
-   "summary": "Almost a closed ring. It is not attached to the fibular collateral ligament, and near the popliteus tendon it is free of the capsule too, so it moves more than the medial meniscus and tears less often.",
-   "facts": [
-    {
-     "label": "Slides",
-     "value": "About 11 mm (0.4 in) as the knee bends, in tests on 5 knees",
-     "source": "KN12"
-    },
-    {
-     "label": "Outer rim",
-     "value": "Vessels reach the outer 10 to 25 percent",
-     "source": "KN12"
-    },
-    {
-     "label": "Bare spot",
-     "value": "No vessels enter it beside the popliteus tendon",
-     "source": "KN18"
-    },
-    {
-     "label": "Groove",
-     "value": "The popliteus tendon marks its outer edge",
-     "source": "KN14"
-    },
-    {
-     "label": "Tied to",
-     "value": "The femur, by the meniscofemoral ligaments at its back end",
-     "source": "KN12"
-    }
-   ],
-   "sources": [
-    "KN14",
-    "KN17"
-   ],
-   "note": "It is 33 by 36 mm (1.3 by 1.4 in) here, as in a study of 280 menisci (N5). The fine vessels in its rim are drawn by rule (N16). Its front end lies partly under the foot of the anterior cruciate ligament and is joined to it here. The shallow groove for the popliteus tendon is drawn by eye.",
-   "label": true,
-   "systems": [
-    "cartilage",
-    "ligaments"
-   ],
-   "explode": [
-    0.0,
-    0.0,
-    0.042
-   ],
-   "explodeWide": [
-    0.0,
-    0.0,
-    0.044
-   ]
-  },
-  {
-   "id": "femoral-cartilage",
-   "name": "Articular cartilage of the femur",
-   "short": "Femoral cartilage",
-   "group": "femur",
-   "status": "reconstruction",
-   "summary": "One smooth sheet that lines the groove for the patella and wraps under and behind both condyles. In a study of 2,481 healthy knees it was thicker than the cartilage facing it on the tibia.",
-   "facts": [
-    {
-     "label": "In front",
-     "value": "About 2.1 mm (0.08 in) thick, averaged over 2,481 knees",
-     "source": "KN10"
-    },
-    {
-     "label": "Under load",
-     "value": "About 1.8 mm (0.07 in) where the condyles bear weight",
-     "source": "KN10"
-    },
-    {
-     "label": "At the back",
-     "value": "About 1.6 mm (0.06 in)",
-     "source": "KN10"
-    },
-    {
-     "label": "Vessels, nerves",
-     "value": "None; its cells are fed by fluid from the joint",
-     "source": "KN11"
-    }
-   ],
-   "sources": [
-    "KN1",
-    "KN10"
-   ],
-   "note": "Up to 2.2 mm (0.09 in) thick here and thinning to its rim. It is 2.0 mm where the condyles bear weight, between the 1.8 mm of the scans on this sheet and the 2.4 mm measured under the microscope (KN58). Its outline follows the second man, but in front its upper edge is drawn by eye after an atlas of 1918.",
-   "label": true,
-   "systems": [
-    "cartilage"
-   ],
-   "explode": [
-    0.0,
-    0.0,
-    0.062
-   ]
-  },
-  {
    "id": "patellar-cartilage",
    "name": "Articular cartilage of the patella",
    "short": "Patellar cartilage",
@@ -1942,11 +1948,7 @@
      -0.122,
      0.39
     ]
-   ],
-   "view": {
-    "azimuth": -90,
-    "elevation": 60
-   }
+   ]
   },
   {
    "id": "medial-tibial-cartilage",
@@ -2117,7 +2119,7 @@
     "KN41",
     "KN35"
    ],
-   "note": "It is 0.3 mm thick here, which is our choice: we found no measurement. It is drawn partly clear, so that you can look through it. Above the patella it is a closed pouch that lies against the back of the quadriceps tendon. How high it reaches follows a study of 2021 (N7), but on the medial side it is drawn about 1 cm (0.4 in) higher, so that it meets the patella. The round hole in front was cut where the patella sits. Its vessels are drawn by rule. Its folds and its lining of the fat pad are left out.",
+   "note": "It is 0.3 mm thick here, which is our choice: we found no measurement. It is drawn partly clear, so that you can look through it. Above the patella it is a closed pouch that lies against the back of the quadriceps tendon. How high it reaches follows a study of 2021 (N7), but on the medial side it is drawn about 1 cm (0.4 in) higher, so that it meets the patella. The round hole in front was cut where the patella sits. Its vessels are drawn by rule. Its folds and its lining of the fat pad are left out. It is cut open here in front on the lateral side, as the capsule is.",
    "label": true,
    "systems": [
     "capsule"

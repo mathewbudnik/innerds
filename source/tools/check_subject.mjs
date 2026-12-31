@@ -129,7 +129,10 @@ if (manifest) {
     for (const f of p.facts ?? []) cite(f.source, `${at}, fact "${f.label}"`);
     for (const id of p.sources ?? []) cite(id, `${at}, sources`);
   }
-  for (const c of manifest.cards ?? []) for (const f of c.facts ?? []) cite(f.source, `card ${c.id}, fact "${f.label}"`);
+  for (const c of manifest.cards ?? []) {
+    for (const f of c.facts ?? []) cite(f.source, `card ${c.id}, fact "${f.label}"`);
+    for (const id of c.sources ?? []) cite(id, `card ${c.id}`);
+  }
   if (subject === 'body') for (const t of JSON.parse(fs.readFileSync(path.join(ROOT, 'web/study.json'), 'utf8')).terms ?? []) cite(t.source, `term "${t.word}"`);
   for (const lens of manifest.lenses ?? []) {
     const at = `lens ${lens.id ?? '?'}`;

@@ -217,11 +217,11 @@
   ],
   "kind": "gland",
   "status": "schematic",
-  "note": "Drawn from published size and position into the room this body leaves for it, not copied from a scan, and only about a third of the average size, because there is little of that room between the mandible, the ear and the sternocleidomastoid.",
+  "note": "Drawn from published size and position into the room this body leaves for it, not copied from a scan, and only a little more than half of the average size, because there is little of that room between the mandible, the ear and the sternocleidomastoid.",
   "facts": [
    {
     "label": "Volume in this body",
-    "value": "9 ml",
+    "value": "16 ml",
     "source": "model"
    },
    {
@@ -286,11 +286,11 @@
   ],
   "kind": "gland",
   "status": "schematic",
-  "note": "Drawn from published size and position into the room this body leaves for it, not copied from a scan, and only about a third of the average size, because there is little of that room between the mandible, the ear and the sternocleidomastoid.",
+  "note": "Drawn from published size and position into the room this body leaves for it, not copied from a scan, and only a little more than half of the average size, because there is little of that room between the mandible, the ear and the sternocleidomastoid.",
   "facts": [
    {
     "label": "Volume in this body",
-    "value": "9 ml",
+    "value": "16 ml",
     "source": "model"
    },
    {

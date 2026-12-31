@@ -16,7 +16,7 @@
 - The atlas lung is another man's, in places stretched 3.9 times or squeezed to a quarter. The left lower lobe is larger than the upper; usually it is smaller. The tongue below the heart notch is short. The right lung's lower border is one rib high at the front and side.
 - 41 of 277 branches of this body's bronchi and lung vessels stick out of the lungs by 2 to 17 mm, some into the liver or heart. Trim those tips wherever the lungs are shown with them, as `shots.py` does.
 - A gullet artery (FJ1934) runs 15 mm deep through the right lower lobe. Five shapes named "Left posterior segmental vein" (FJ2939 to FJ2943) lie in the lower lobe and were counted there.
-- The parotids have a third of the average volume, for lack of room, and sink up to 2 mm into the chewing muscle.
+- The parotids have a little more than half of the average volume (16 ml; men 28, women 22), for lack of room: the skin of this body lies on the masseter. They sink 1 mm into the masseter and up to 0.9 mm into the skin's thickness.
 - 22% of the thyroid lies behind the common carotids, which run far forward in this body.
 - The thoracic duct starts at the 1st lumbar vertebra, not the 2nd, because the root of the right renal artery is sunk into the spine there; so it is 36.5 cm long (Gray: 38 to 45). It crosses the midline at the 6th thoracic vertebra, not the 5th.
 - The great neck vessels are missing for 5 cm in the upper neck; the nodes there follow an estimated line.
@@ -27,3 +27,5 @@ Nodes of the face, ear, gut, chest wall and inner lung; lymph vessels of the tru
 
 ## Repairs of 2026-12-29
 Left parotid: the hard line across the front lobe at (62, -118, 1481) was shade, not a step: `lit()` in models/body/build.py gave one triangle at a point its own normal. The surface there is evened by up to 2.3 mm at 40 points, so that the line is gone with the present `lit()` too. The new surface is in `reshaped.npz` (new, one key: `organs:left-parotid-gland`), made by `models/body/last-mends/upper/parotid.py --write`; the glb is unchanged.
+
+Both parotids (December 30): made anew with their ducts by `models/body/last-mends/roles/cheek.py`, which `prepare.py` lays over the shapes above.

@@ -309,10 +309,10 @@ PG, AROUND = .06 / SCALE, 28.6                                                # 
 w, h = int(GLAND[0] * AROUND / PG), int(GLAND[1] / PG)
 A, C = np.meshgrid(((np.arange(w) + .5) / w - .5) * GLAND[0] * AROUND, (.5 - (np.arange(h) + .5) / h) * GLAND[1])
 bump = lambda size, seed: plan.noise(A, C, .6 * A + .7 * C, size, seed)
-skin = mix(hexa('#a8604a'), hexa('#bf8460'), (.5 + .45 * bump(9, 51) + .25 * bump(3.4, 52)).clip(0, 1))
-skin = mix(skin, hexa('#964238'), .75 * smooth(bump(6, 53) + .5 * bump(2.4, 54), 0, 1))
-skin = mix(skin, hexa('#9c4230'), .5 * np.exp(-((C + 5.6 + np.sin(4 * A / AROUND)) / .9) ** 2) + .35 * smooth(abs(C), 7.5, 11))        # redder in the furrow and toward the edges
-skin = mix(skin, hexa('#cf9a58'), .7 * smooth(bump(1.5, 55) + .8 * bump(5, 56), .1, .9))        # yellow lobules
+skin = mix(hexa('#c07f42'), hexa('#d29c52'), (.5 + .45 * bump(9, 51) + .25 * bump(3.4, 52)).clip(0, 1))
+skin = mix(skin, hexa('#ad6438'), .55 * smooth(bump(6, 53) + .5 * bump(2.4, 54), 0, 1))
+skin = mix(skin, hexa('#a5582f'), .45 * np.exp(-((C + 5.6 + np.sin(4 * A / AROUND)) / .9) ** 2) + .35 * smooth(abs(C), 7.5, 11))        # redder in the furrow and toward the edges
+skin = mix(skin, hexa('#e0b063'), .7 * smooth(bump(1.5, 55) + .8 * bump(5, 56), .1, .9))        # yellow lobules
 lines = Image.new('L', (w * 2, h * 2))
 dr = ImageDraw.Draw(lines)
 

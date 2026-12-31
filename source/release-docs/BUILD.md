@@ -13,8 +13,8 @@ You need this only to change a model or a text. To look at the atlas, `site/` is
 | `research/names/` | the names of all parts and the rule for them |
 | `viewer/` | how the viewer reads a page (`MANIFEST.md`), how its pieces fit (`HOOKS.md`), and the page the checks use |
 | `_fixture/` | the empty page that every new page starts from |
-| `vendor/` | one file of three.js that only the builders need: the meshoptimizer simplifier, with its licence |
-| `DOWNLOADS.md` | files to fetch again: what, licence, address |
+| `vendor/` | one file of three.js that only the builders need: the meshoptimizer simplifier, with its license |
+| `DOWNLOADS.md` | files to fetch again: what, license, address |
 
 What is wrong or missing in the models is listed in `../KNOWN-GAPS.md`. Notes and remarks between the people who made it are left out. Some comments still name helpers or pictures that are not here.
 
@@ -34,7 +34,7 @@ Run everything from this folder (`source/`).
    cp -R _fixture web/
    npm install
    ```
-2. Fetch the files of the first table in `DOWNLOADS.md` into the folders named there. Read their licences first. `tools/hra_catalog.py` writes the list that `tools/hra_fetch.py` works from. The lymph node, the skin and the eye without its two photographs need no download.
+2. Fetch the files of the first table in `DOWNLOADS.md` into the folders named there. Read their licenses first. `tools/hra_catalog.py` writes the list that `tools/hra_fetch.py` works from. The lymph node, the skin and the eye without its two photographs need no download.
 3. Unpack the shapes of the body map once (130 MB; needed for the body and for most organs):
    ```
    python3 -I tools/bp3d_pack.py research/body/bodyparts3d/isa_BP3D_4.0_obj_99.zip research/body/bp3d-notes/packed
@@ -51,17 +51,24 @@ Run everything from this folder (`source/`).
    `female-pelvis` needs `female` first.
 5. The body: `models/body/build.sh`. Organs come first, because the body takes a few texts from them.
 6. The lists, in this order, since the second reads the first: `node tools/build_review.mjs`, `node tools/build_gallery.mjs`, `node tools/build_search.mjs body`, `node tools/build_study.mjs body`, `node tools/build_quizfacts.mjs`. After them `node tools/build_pages.mjs` writes the heads of the pages and the page about the atlas. After a new poster, `node tools/build_share.mjs` makes the picture for sharing; it needs Chrome.
+7. Bring your change back. `web/` is a copy that Git leaves out; only what you copy to `../site` can be sent. For the viewer:
+   ```
+   cp web/kit/*.js web/kit/*.css ../site/kit/
+   ```
+   `HOOKS.md` and `MANIFEST.md` in `web/kit` belong to `viewer/`, not to the site. For a page, copy the files that changed, such as `web/liver/manifest.json` to `../site/liver/`. Then `git status` shows what you are about to send.
 
 **What was tried.** On December 29, 2026, the lymph node was built from a copy of this folder by steps 1 and 4, on the Mac the atlas was made on. The lists of step 6 and the checks below ran there too, except the one for the names. The other organs and the body were not built this way. Expect to find something missing, and please tell us.
 
 `node tools/build_release.mjs --try` repeats the test with the lymph node.
+
+**What cannot be repeated.** The soft inner ear on the page of the ear: the script that fitted its shapes into the bone was not kept, see the row `membranes-in-zeta` in `DOWNLOADS.md`.
 
 ## Checks
 
 ```
 node tools/serve.mjs                                   the pages at http://localhost:4173
 python3 tools/check_facts.py liver research/inside     every fact of a batch has a source; the batch is the file's name without .json
-python3 tools/check_names.py                           names against the list; first make research/names/ta2.json with tools/read_ta2.py
+python3 tools/check_names.py                           names against the list; first make research/names/ta2.json, see `DOWNLOADS.md`
 node tools/check_subject.mjs liver                     a page and its model fit together
 node tools/check_tasks.mjs --body body --kit kit       the five tasks by mouse, taps and keyboard; in Chrome, while tools/serve.mjs runs
 node tools/check_quiz.mjs --check                       every quiz part can be reached; without --check it writes web/quiz.json anew

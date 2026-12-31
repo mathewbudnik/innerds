@@ -52,7 +52,7 @@ _ = {   # name: (color, roughness, opacity, picture), grain
     'floor muscle': (['#a2625c', .50], {'strands': [1.8, .5], 'second': '#c99b8e', 'glint': [.05, .03, .025]}),
     'root muscle': (['#a4574c', .46], {'strands': [1.2, .4], 'second': '#c99b8e', 'glint': [.05, .03, .025]}),
     'fibrous sheet': (['#e2d3c6', .40], dict(mottle=.10, over=3, relief=.10, fine=.8)),
-    'ureter': (['#d9a08c', .34], dict(mottle=.10, over=3, relief=.10, fine=.8)),
+    'ureter': (['#c9a795', .36], dict(mottle=.10, over=3, relief=.10, fine=.8)),
     'sac': (['#f4ebe8', .16, .3], {**GRAIN, 'clear': [.015, .24]}),
 }
 TISSUE = {k: v[0] for k, v in _.items()}

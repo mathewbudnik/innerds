@@ -244,8 +244,8 @@
     },
     {
      "label": "Supplies",
-     "value": "The cecum, ascending colon, half the transverse colon and nearly all the small intestine",
-     "source": "V35"
+     "value": "Nearly all the small intestine; the colon as far as two thirds along its transverse part",
+     "source": "V182"
     },
     {
      "label": "Small intestine",
@@ -259,7 +259,7 @@
     }
    ],
    "sources": [
-    "V35",
+    "V182",
     "V34"
    ]
   },
@@ -508,7 +508,7 @@
    ]
   },
   "inferior-mesenteric-artery": {
-   "summary": "Feeds the last stretch of the large intestine, from midway along the transverse colon to the rectum. Arches along the colon tie it to the larger superior mesenteric artery, so the two supplies meet.",
+   "summary": "Feeds the last stretch of the large intestine, from the last third of the transverse colon to the rectum. Arches along the colon tie it to the larger superior mesenteric artery, so the two supplies meet.",
    "facts": [
     {
      "label": "Comes from",
@@ -517,8 +517,8 @@
     },
     {
      "label": "Supplies",
-     "value": "Most of the rectum; the sigmoid, descending and left half of the transverse colon",
-     "source": "V62"
+     "value": "The colon from the last third of its transverse part onward, and most of the rectum",
+     "source": "V183"
     },
     {
      "label": "Sigmoid branches",
@@ -532,7 +532,7 @@
     }
    ],
    "sources": [
-    "V62",
+    "V183",
     "V63",
     "V61"
    ]
@@ -2040,14 +2040,6 @@
    "accessed": "2026-12-23"
   },
   {
-   "id": "V35",
-   "title": "Medical Subject Headings (MeSH) 2027: Mesenteric Artery, Superior",
-   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D017538",
-   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
-   "credit": "National Library of Medicine, National Institutes of Health",
-   "accessed": "2026-12-23"
-  },
-  {
    "id": "V36",
    "title": "Gray's Anatomy, 1918 edition, page 545: the pulmonary artery and the aorta",
    "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/545/mode/1up",
@@ -2253,14 +2245,6 @@
    "url": "https://archive.org/details/anatomyofhumanbo1918gray/page/609/mode/1up",
    "licence": "Public domain in the United States (published 1918); the archive page states no licence",
    "credit": "Henry Gray, Anatomy of the Human Body, 20th ed., edited by Warren H. Lewis (Lea & Febiger, 1918); scan: Internet Archive",
-   "accessed": "2026-12-23"
-  },
-  {
-   "id": "V62",
-   "title": "Medical Subject Headings (MeSH) 2027: Mesenteric Artery, Inferior",
-   "url": "https://meshb.nlm.nih.gov/record/ui?ui=D017537",
-   "licence": "\"Works produced by the U.S. government are not subject to copyright protection in the United States\" (nlm.nih.gov/web_policies.html); asks for the credit line \"Source: National Library of Medicine.\"",
-   "credit": "National Library of Medicine, National Institutes of Health",
    "accessed": "2026-12-23"
   },
   {
@@ -2934,6 +2918,22 @@
    "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
    "credit": "Barret Zimmerman, Donna Williams; StatPearls Publishing LLC, 2025; read through Europe PMC",
    "accessed": "2026-12-29"
+  },
+  {
+   "id": "V182",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Superior Mesenteric Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK519560/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Marjorie V. Launico; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "V183",
+   "title": "StatPearls: Anatomy, Abdomen and Pelvis, Inferior Mesenteric Artery",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482156/",
+   "licence": "CC BY-NC-ND 4.0; used for facts only, no text copied",
+   "credit": "Adekunle E. Omole, Kelly Van Fossen; Copyright © 2026, StatPearls Publishing LLC; read through Europe PMC",
+   "accessed": "2026-12-30"
   }
  ]
 }

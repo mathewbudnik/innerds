@@ -2,7 +2,7 @@
 // back button closes what is open, one thing at a time, and leads back through the links tapped in a sheet, before it leaves the page.
 
 /** The words of the address that say what is on show. All others (m, still, bare, az, el, in) are left as they are. */
-const WORDS = ['on', 'off', 'part', 'hide', 'only', 'group', 'apart', 'quiz', 'lens', 'option', 'system', 'explode', 'sheet', 'sport', 'count', 'area', 'open'];
+const WORDS = ['on', 'off', 'part', 'hide', 'only', 'view', 'group', 'apart', 'quiz', 'lens', 'option', 'system', 'explode', 'sheet', 'sport', 'count', 'area', 'open'];
 /** Only those words of an address, or only the others. */
 export const stateIn = (params, yes) => new URLSearchParams([...params].filter(([word]) => WORDS.includes(word) === yes));
 
@@ -19,9 +19,10 @@ export function mountWay(atlas) {
     const now = {
       on: state.on.size === 1 && state.on.has(whole) ? null : [...state.on].join(),
       off: [...state.off].join(),
-      part: state.selected,
+      part: state.selected ?? atlas.early(),
       hide: [...state.hidden].join(),
-      only: part && (part === state.selected ? '1' : part),
+      only: part ? (part === state.selected ? '1' : part) : state.only?.list?.join(),
+      view: atlas.viewWords(),
       lens: state.selected ? null : state.lens?.lens.id,
       option: state.selected ? null : state.lens?.option?.id,
     };
@@ -58,13 +59,20 @@ export function mountWay(atlas) {
   const fresh = !taken(); // not a page loaded again with something open: there the steps wait for what the address opens
   atlas.on('ready', () => {
     begun = true;
-    written = String(words());
+    const told = new URLSearchParams(location.search).get('part'); // a part may have been chosen, or its sheet closed, before the model was here
+    written = told === state.selected ? String(words()) : null;
   });
   atlas.on('change', () => {
     if (begun || fresh) step();
     if (!begun) return;
     clearTimeout(timer);
     timer = setTimeout(write, PAUSE);
+  });
+
+  atlas.on('turned', () => {
+    if (!begun) return;
+    clearTimeout(timer);
+    timer = setTimeout(write, 4 * PAUSE); // once it has stopped gliding
   });
 
   /** Take a word that leads nowhere out of the address. */

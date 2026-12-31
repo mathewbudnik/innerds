@@ -1,0 +1,28 @@
+# Written by source/tools/build_release.mjs: what the steps of source/BUILD.md make or fetch.
+/source/web/
+/source/node_modules/
+/source/package-lock.json
+/source/shots/
+/source/release/
+/source/release.new/
+tmp/
+__pycache__/
+.DS_Store
+# downloads
+/source/research/names/ta2/
+/source/research/names/ta2.json
+/source/research/body/bp3d-notes/packed/
+/source/research/**/*.glb
+/source/research/**/*.npz
+/source/research/**/*.npy
+/source/research/**/*.vtk
+/source/research/**/*.nrrd
+/source/research/**/*.zip
+/source/research/**/*.tba
+/source/research/**/*.pdf
+/source/research/**/*.csv
+/source/research/**/*.g0*
+/source/research/**/*.jpg
+/source/research/**/*.JPG
+/source/research/**/*.png
+/source/research/**/*.webp

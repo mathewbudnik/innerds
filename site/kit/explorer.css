@@ -1,5 +1,5 @@
 /*
- * The explorer's interface: a dark stage, dark blocks over it, one blue for what is chosen, one yellow for the button that leads on.
+ * The explorer's interface: a dark stage, dark blocks over it, one blue for what is chosen on the model; around it the color of the page or system one is in (hue.css).
  * This file holds the frame: what every block and button looks like, the bar, the strip, the sheet, the list of systems.
  * Each piece has a stylesheet of its own. They stand outside the layer, so a rule there wins over one here.
  */
@@ -9,6 +9,7 @@
 @import url("apart.css");
 @import url("quiz.css");
 @import url("sports.css");
+@import url("hue.css");
 
 @layer frame {
 /* Chivo (SIL Open Font License; see web/vendor/fonts/chivo). */
@@ -44,9 +45,6 @@
   --accent: #7fbad9;
   --accent-dim: #537386;
   --accent-ink: #0e1a21;
-  --go: #ffd447; /* the button that leads on, in the yellow of the home page */
-  --go-dim: #a08a3c;
-  --go-ink: #17172b;
   --wrong: #f0a63c;
   --rest: #8b8b92;
   --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
@@ -85,6 +83,26 @@ body {
 }
 .ex[data-ready] .ex-stage {
   opacity: 1;
+}
+/* Until the model is there, its picture stands where the model will, as large as it will be. How much room the blocks take (--free-...) explorer.js says as soon
+   as it is there; --wide, in the page, is how wide the model needs the picture's height to be when it turns. */
+.ex {
+  --free-top: 68px;
+  --free-bottom: 84px;
+  --free-left: 0px;
+  --free-right: 0px;
+}
+.ex-poster {
+  position: absolute;
+  left: calc((100% + var(--free-left) - var(--free-right)) / 2);
+  top: calc((100% + var(--free-top) - var(--free-bottom) - 52px) / 2); /* 52px: the line that says how much has loaded */
+  height: min((100% - var(--free-top) - var(--free-bottom) - 52px) / 0.92, (100vw - var(--free-left) - var(--free-right)) / var(--wide, 0.7));
+  transform: translate(-50%, -50%);
+  transition:
+    left 320ms var(--ease),
+    top 320ms var(--ease),
+    height 320ms var(--ease);
+  pointer-events: none;
 }
 .ex-stage canvas {
   display: block;
@@ -159,7 +177,7 @@ body {
   transition: none !important;
 }
 :is(.ex-box, .ex-quiz-low) button.ex-go:active {
-  background: var(--go-dim) !important;
+  background: color-mix(in srgb, var(--hue) 80%, #fff) !important;
 }
 .ex button:disabled {
   opacity: 0.4;
@@ -173,12 +191,12 @@ body {
   min-width: 48px;
   padding: 0 10px;
   border-radius: 12px;
-  color: var(--accent);
+  color: var(--hue-text);
   font-size: 15px;
   font-weight: 600;
   white-space: nowrap;
 }
-/* The large buttons of a sheet, side by side; the one that leads on is yellow, and fills up while a model loads. */
+/* The large buttons of a sheet, side by side; the one that leads on has the color of where it leads, and a bar along its foot while a model loads. */
 .ex-acts {
   display: grid;
   grid-auto-flow: column;
@@ -196,14 +214,14 @@ body {
 }
 .ex-box .ex-act[aria-pressed="true"] {
   background: var(--tile-2);
-  box-shadow: inset 0 0 0 1.5px var(--accent);
+  box-shadow: inset 0 0 0 1.5px var(--hue-text);
 }
 .ex-box .ex-act.ex-go {
-  background: var(--go);
-  color: var(--go-ink);
+  background: var(--hue);
+  color: var(--hue-ink);
 }
 .ex-box .ex-act.ex-go[aria-busy="true"] {
-  background: linear-gradient(to right, var(--go) calc(var(--p, 0) * 100%), var(--go-dim) 0);
+  background: linear-gradient(var(--hue-ink) 0 0) left bottom / calc(var(--p, 0) * 100%) 5px no-repeat, var(--hue);
 }
 
 /* ---- the top: search and More ---- */
@@ -230,8 +248,8 @@ body {
   min-width: 0;
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 0 16px;
+  gap: 6px;
+  padding: 0 10px;
 }
 .ex-more {
   flex: none;
@@ -239,12 +257,48 @@ body {
   place-items: center;
   width: 48px;
 }
-.ex-box .ex-leave {
-  gap: 4px;
-  padding: 0 14px 0 12px;
-  border-right: 1px solid var(--hair);
+/* The first half of the name, on its red block as on the home page: the way back there. */
+.ex-home {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  padding-left: 4px;
   border-radius: 23px 0 0 23px;
+  text-decoration: none;
+}
+.ex-home b {
+  padding: 5px 4px;
+  background: #c62f1d;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+.ex-box .ex-leave {
+  gap: 2px;
+  padding: 0 12px 0 6px;
+  border-right: 1px solid var(--hair);
   font-weight: 600;
+}
+/* Which model this is, on a phone. It leaves when a sheet or the search needs the room. */
+.ex-called {
+  position: absolute;
+  top: calc(max(12px, env(safe-area-inset-top)) + 54px);
+  left: 16px;
+  right: 16px;
+  margin: 0;
+  color: var(--fg-muted);
+  font-size: 13px;
+  line-height: 18px;
+  text-align: center;
+  text-shadow: 0 0 3px var(--bg), 0 0 6px var(--bg);
+  pointer-events: none;
+}
+.ex-called:empty,
+.ex:is([data-sheet], [data-search], [data-quiet]) .ex-called {
+  display: none;
 }
 
 /* ---- the bar ---- */
@@ -277,10 +331,10 @@ body {
 }
 .ex-bar .ex-bar-systems {
   flex-grow: 1.25;
-  background-color: var(--tile-2);
 }
 .ex-bar button[data-on] {
-  color: var(--accent);
+  background-color: var(--tile-2);
+  color: var(--hue-text);
 }
 
 /* ---- the strip over the bar: there only when it has something to say ---- */
@@ -386,7 +440,7 @@ body {
   padding-left: 28px;
 }
 .ex button[aria-busy="true"] {
-  background: linear-gradient(to right, var(--accent-dim) calc(var(--p, 0) * 100%), var(--tile) 0);
+  background: linear-gradient(to right, var(--hue-dim) calc(var(--p, 0) * 100%), var(--tile) 0);
 }
 
 /* ---- one explorer over another: it fades in over the outer one, which rests underneath ---- */
@@ -424,8 +478,8 @@ body {
 .ex-label,
 .ex-point > span {
   position: absolute;
-  padding: 1px 7px 2px;
-  font-size: 13px;
+  padding: 1px 0.54em 2px;
+  font-size: clamp(13px, min(1.75vh, 1.25vw), 22px); /* to be read from the back row, on a large window */
   font-weight: 500;
   color: var(--fg);
   background: color-mix(in srgb, var(--bg) 62%, transparent);
@@ -440,7 +494,7 @@ body {
 .ex-label::after {
   content: "";
   position: absolute;
-  left: calc(50% - 3px);
+  left: calc(50% - 3px - var(--aside, 0px));
   bottom: -9px;
   width: 6px;
   height: 6px;
@@ -451,14 +505,19 @@ body {
 .ex-label[data-off] {
   visibility: hidden;
 }
+/* No room above it: the name hangs under its spot. With --aside it stands to one side of it. */
+.ex-label[data-low]::after {
+  top: -9px;
+  bottom: auto;
+}
 /* What the mouse is on: its name goes along beside it. */
 .ex-tag {
   position: absolute;
   left: 0;
   top: 0;
-  max-width: 250px;
+  max-width: 18em;
   padding: 5px 11px 6px;
-  font-size: 14px;
+  font-size: clamp(14px, min(1.75vh, 1.25vw), 22px);
   font-weight: 500;
   color: var(--fg);
   background: var(--pill);
@@ -511,7 +570,7 @@ body {
   height: 4px;
   margin: 8px auto 2px;
   border-radius: 2px;
-  background: var(--accent-dim);
+  background: var(--hue-dim);
 }
 .ex-sheet-head {
   flex: none;
@@ -651,7 +710,7 @@ a.ex-row {
   margin-left: 3px;
   font-size: 11px;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--hue-text);
 }
 .ex-source {
   padding: 12px 16px;
@@ -664,7 +723,7 @@ a.ex-row {
   border-top: 0;
 }
 .ex-source b {
-  color: var(--accent);
+  color: var(--hue-text);
   font-weight: 600;
   margin-right: 6px;
 }
@@ -686,10 +745,15 @@ a.ex-row {
 /* ---- loading and errors ---- */
 .ex-status {
   position: absolute;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
+  left: calc((100% + var(--free-left) - var(--free-right)) / 2);
+  bottom: calc(var(--free-bottom) + 4px);
+  transform: translateX(-50%);
+  box-sizing: border-box;
+  width: max-content;
   max-width: min(320px, 80vw);
+  padding: 8px 14px 12px;
+  background: color-mix(in srgb, var(--bg) 80%, transparent); /* it lies over the picture of the model */
+  border-radius: 14px;
   font-size: 14px;
   line-height: 1.4;
   color: var(--fg-muted);
@@ -703,7 +767,6 @@ a.ex-row {
 .ex .ex-status[aria-busy="true"] {
   /* another model is on its way, and no button says so */
   opacity: 1;
-  box-sizing: border-box;
   width: 230px;
   padding: 14px 16px 16px;
   color: var(--fg);
@@ -725,7 +788,7 @@ a.ex-row {
   display: block;
   height: 100%;
   width: calc(var(--p, 0) * 100%);
-  background: var(--accent);
+  background: var(--hue-text);
   transition: width 120ms linear;
 }
 /* As long as nobody knows how much there is to load, the line only moves. */
@@ -754,6 +817,19 @@ a.ex-row {
   border: 0;
   cursor: pointer;
 }
+.ex .ex-status.ex-lost {
+  bottom: calc((100% + var(--free-bottom) - var(--free-top)) / 2);
+  opacity: 1;
+  pointer-events: auto;
+  color: var(--fg);
+}
+.ex-lost:empty {
+  display: none;
+}
+/* Names and dots would float on black. */
+.ex[data-lost] > :is(.ex-labels, .ex-label, .ex-points, .ex-figs, .ex-discs, .ex-tag) {
+  visibility: hidden;
+}
 .ex-note.ex-failed {
   color: var(--fg);
 }
@@ -768,6 +844,9 @@ a.ex-row {
   }
 }
 @media (max-width: 359.98px) {
+  .ex-leave span {
+    display: none; /* the arrow alone, to leave the search its words */
+  }
   .ex-sys-grid {
     grid-template-columns: 1fr;
   }
@@ -779,11 +858,30 @@ a.ex-row {
 
 /* ---- a computer: search and systems at the left, the part at the right, the bar in the middle ---- */
 @media (min-width: 760px), (min-width: 560px) and (max-width: 759.98px) and (max-height: 499.98px) {
+  .ex {
+    --free-top: 24px;
+    --free-bottom: 92px;
+    --free-left: 272px;
+  }
+  @media (min-width: 1100px) {
+    .ex {
+      --free-right: 272px;
+    }
+  }
+  @media (min-width: 1200px) {
+    .ex-label,
+    .ex-point > span {
+      font-size: clamp(15px, min(1.75vh, 1.25vw), 22px);
+    }
+  }
   .ex-top {
     top: 24px;
     left: 24px;
     right: auto;
     width: 328px;
+  }
+  .ex-called {
+    display: none; /* the list says it */
   }
   .ex-panel {
     display: block;
@@ -869,11 +967,14 @@ a.ex-row {
     width: min(420px, calc(100% - 368px));
   }
 }
-/* A phone on its side: the part and the search share the width, the part reaches down over the bar, and the bar has its words under the icons. */
+/* A phone on its side: the part and the search share the width, the part takes the place of the bar, and the bar has its words under the icons. */
 @media (min-width: 560px) and (max-height: 499.98px) {
   .ex-sheet {
     width: min(352px, 50%);
     max-height: calc(100% - 48px);
+  }
+  .ex[data-sheet] .ex-bar {
+    display: none;
   }
   .ex-top {
     width: min(328px, 50% - 56px);
@@ -888,6 +989,9 @@ a.ex-row {
   }
 }
 @media (min-width: 560px) and (max-width: 759.98px) and (max-height: 499.98px) {
+  .ex-leave span {
+    display: none;
+  }
   .ex[data-figures] .ex-panel {
     display: none; /* the names under the figures need the width */
   }
@@ -952,5 +1056,100 @@ a.ex-row {
   .ex-point,
   .ex-label::after {
     forced-color-adjust: none; /* as on the model, which keeps its colors */
+  }
+}
+
+.ex-paper {
+  display: none;
+}
+/* On paper: white, the picture of the model, the open sheet with all its facts and sources, and no buttons (explorer.js, "beforeprint"). */
+@media print {
+  :root {
+    color-scheme: light;
+    --bg: #fff;
+    --sheet: #fff;
+    --tile: #fff;
+    --tile-2: #bbb;
+    --fg: #000;
+    --fg-muted: #333;
+    --hair: #bbb;
+    --hair-strong: #777;
+    --accent: #000;
+  }
+  html,
+  body {
+    height: auto;
+  }
+  .ex {
+    position: static;
+    overflow: visible;
+    display: flex;
+    flex-direction: column;
+  }
+  .ex > :not(.ex-paper, .ex-sheet),
+  .ex:is([inert], :not([data-sheet]), [data-sheet="more"], [data-sheet="systems"]) > .ex-sheet,
+  .ex[inert],
+  .ex-sheet :is(.ex-grab, .ex-round, .ex-acts, .ex-sheet-foot),
+  .ex-sheet a[href*="#report"] {
+    display: none !important;
+  }
+  .ex > .ex-sheet {
+    order: 1;
+    position: static !important; /* the panel of the quiz and the sports too */
+    display: block;
+    width: auto !important;
+    height: auto !important;
+    max-height: none !important;
+    border: 0 !important;
+    box-shadow: none;
+    transform: none;
+  }
+  .ex-sheet :is(.ex-sheet-head, .ex-sheet-body) {
+    padding-inline: 0;
+    overflow: visible;
+  }
+  .ex-sheet .ex-rest[hidden] {
+    display: block;
+  }
+  .ex-sheet .ex-tile {
+    border-radius: 0;
+    overflow: visible;
+  }
+  .ex-sheet :is(.ex-row, .ex-source) {
+    min-height: 0;
+    padding: 4px 0;
+    font-size: 12px;
+    break-inside: avoid;
+  }
+  .ex-sheet .ex-tile-title {
+    padding: 8px 0 2px;
+    break-after: avoid;
+  }
+  .ex-sheet .ex-name {
+    padding: 0;
+    margin: 0;
+  }
+  .ex > .ex-paper {
+    display: block;
+    color: #000;
+    font-size: 12px;
+  }
+  .ex-paper > p {
+    margin: 0 0 8px;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .ex > p.ex-paper {
+    order: 2;
+    margin: 16px 0 0;
+    padding-top: 8px;
+    border-top: 1px solid #bbb;
+    overflow-wrap: anywhere;
+  }
+  .ex-paper canvas {
+    display: block;
+    max-width: 100%;
+    max-height: 130mm;
+    margin: 0 auto;
   }
 }

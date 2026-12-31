@@ -51,16 +51,57 @@
   position: relative;
   z-index: 1;
   text-decoration: underline;
-  text-decoration-color: var(--accent);
+  text-decoration-color: var(--hue-text);
   text-underline-offset: 3px;
 }
 @media (hover: hover) {
   .ex-name:hover {
-    color: var(--accent);
+    color: var(--hue-text);
   }
 }
 
+.ex-tile-title sup {
+  margin-left: 3px;
+  font-size: 11px;
+  line-height: 0;
+  color: var(--hue-text);
+}
+/* The code of a source leads to it. Its room to tap reaches over the lines around it. */
+.ex-box .ex-cite {
+  display: inline;
+  padding: 12px 8px;
+  margin: -12px -8px -12px -6px;
+  font: inherit;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--hue-dim);
+  text-underline-offset: 2px;
+}
+@media (hover: hover) {
+  .ex-box .ex-cite:hover {
+    background: none;
+    text-decoration-color: currentColor;
+  }
+}
+/* A word that is only a piece of this part, and led here. */
+.ex-sheet .ex-piece {
+  margin-top: 4px;
+  color: var(--fg);
+}
+/* The button into the model of another part needs more words than the two beside it. */
+.ex-acts-with {
+  grid-template-columns: minmax(64px, auto) minmax(64px, auto) 1fr;
+}
+
 /* ---- more facts ---- */
+.ex-source[data-lit] {
+  box-shadow: inset 0 0 0 1.5px var(--accent);
+  border-radius: 12px;
+}
+.ex-core > [tabindex="-1"]:focus,
+.ex-rest > [tabindex="-1"]:focus {
+  outline: none; /* only where the reading goes on */
+}
 .ex-source {
   overflow-wrap: anywhere; /* some name a long address */
 }
@@ -71,7 +112,7 @@
   width: 100%;
   height: 48px;
   border-radius: 24px;
-  color: var(--accent);
+  color: var(--hue-text);
   font-size: 14px;
   font-weight: 600;
 }
@@ -83,7 +124,7 @@
 }
 @media (max-width: 559.98px), (max-width: 759.98px) and (min-height: 500px) {
   .ex[data-sheet="part"] .ex-sheet {
-    max-height: min(494px, 58.6%); /* the core facts of nearly every part fit, and on a small phone the part is still to be seen above them */
+    max-height: min(506px, 60%); /* the core facts of nearly every part fit, and on a small phone the part is still to be seen above them */
   }
   /* All of the height under the search field. */
   .ex[data-sheet="part"] .ex-sheet:has(.ex-rest:not([hidden])) {

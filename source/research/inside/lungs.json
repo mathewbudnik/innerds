@@ -512,6 +512,31 @@
     "R7"
    ]
   },
+  "left-medial-basal-segment": {
+   "summary": "The inner part of the inferior lobe's base, in the left lung usually joined to the anterior basal segment. Some authors count it as missing.",
+   "facts": [
+    {
+     "label": "Joined to",
+     "value": "The anterior basal; the two count as one, the anteromedial basal segment",
+     "source": "R7"
+    },
+    {
+     "label": "Number",
+     "value": "Part of S7/S8; on the right it is S7 (segment 7)",
+     "source": "R2"
+    },
+    {
+     "label": "Size, right lung",
+     "value": "About 92 ml after a breath in (65 to 123 in half of 253 people), 2% of both lungs",
+     "source": "R15"
+    }
+   ],
+   "sources": [
+    "R2",
+    "R15",
+    "R7"
+   ]
+  },
   "anterior-basal-segment": {
    "summary": "The front of the inferior lobe's base. On the left it is usually counted together with the medial basal segment, its neighbor on the inner side.",
    "facts": [
@@ -692,6 +717,40 @@
      "label": "Rings",
      "value": "6 to 8 bands of cartilage on the right, 9 to 12 on the left",
      "source": "R23"
+    },
+    {
+     "label": "Inhaled objects",
+     "value": "In adults, 61% to 81% lodge on the right side, depending on the study",
+     "source": "R27"
+    }
+   ],
+   "sources": [
+    "R11",
+    "R27"
+   ]
+  },
+  "left-main-bronchus": {
+   "summary": "One of the two tubes the trachea splits into, one for each lung. The left one is the longer and narrower of the two, and inhaled objects end up in the right one more often.",
+   "facts": [
+    {
+     "label": "Length",
+     "value": "4.5 cm on the left; 1.6 to 2.5 cm on the right, depending on where it is said to end",
+     "source": "R25"
+    },
+    {
+     "label": "Path",
+     "value": "Runs below the aorta's arch and in front of the esophagus",
+     "source": "R11"
+    },
+    {
+     "label": "Rings",
+     "value": "9 to 12 bands of cartilage on the left, 6 to 8 on the right",
+     "source": "R23"
+    },
+    {
+     "label": "Slant",
+     "value": "The right one was steeper in about 4 out of 5 of 2,107 people scanned in China",
+     "source": "R26"
     },
     {
      "label": "Inhaled objects",

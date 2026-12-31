@@ -1,21 +1,21 @@
-# Licence of the models and texts
+# License of the models and texts
 
 The models, the pictures of the pages, the descriptions, the facts in our words, the lists and the quiz of Innerds are licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
 
 - In short: https://creativecommons.org/licenses/by/4.0/
 - In full: https://creativecommons.org/licenses/by/4.0/legalcode.en
 
-You may copy, change and share them, also for money, if you give credit, link to the licence and say what you changed.
+You may copy, change and share them, also for money, if you give credit, link to the license and say what you changed.
 
 **Credit line:**
 
-> Mathew Budnik, Innerds, version 1.0, https://innerds.pages.dev/, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+> Mathew Budnik, Innerds, version 1.0, https://innerds.org/, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 If you take a model, give the credits of its page as well. They are in [ATTRIBUTION.md](ATTRIBUTION.md), and every model carries them inside the file (`asset.copyright`).
 
 ## What stays under others' terms
 
-This licence covers only what was made for this atlas. These parts belong to others:
+This license covers only what was made for this atlas. These parts belong to others:
 
 | What | Terms |
 |---|---|
@@ -28,11 +28,11 @@ This licence covers only what was made for this atlas. These parts belong to oth
 | The typeface Chivo | SIL Open Font License 1.1; text beside the files |
 | The code of this atlas | MIT, see [LICENSE](LICENSE) |
 
-**BodyParts3D is offered under two licences.** The archive that our files come from, https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html, states CC BY 4.0 (updated 2025-02-27). The older site of the project, https://lifesciencedb.jp/bp3d/info/license/index.html, still names CC BY-SA 2.1 Japan, which asks that changed copies are shared under the same terms, and points to the archive for the details. We follow the archive. Both pages were read on December 29, 2026. We have not asked the makers yet. If you want to be certain before you reuse these shapes, ask the Database Center for Life Science.
+**BodyParts3D is offered under two licenses.** The archive that our files come from, https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html, states CC BY 4.0 (updated 2025-02-27). The older site of the project, https://lifesciencedb.jp/bp3d/info/license/index.html, still names CC BY-SA 2.1 Japan, which asks that changed copies are shared under the same terms, and points to the archive for the details. We follow the archive. Both pages were read on December 29, 2026. We have not asked the makers yet. If you want to be certain before you reuse these shapes, ask the Database Center for Life Science.
 
-**The two photographs of eyes.** Their licences allow the use. Whether the two people in them agreed is not known to us: the page of the iris says nothing about it, and the page of the retina was not read for it. Some other colors of the eye were measured in photographs under share-alike licences; no such photograph is part of the atlas.
+**The two photographs of eyes.** Their licenses allow the use. Whether the two people in them agreed is not known to us: the page of the iris says nothing about it, and the page of the retina was not read for it. Some other colors of the eye were measured in photographs under share-alike licenses; no such photograph is part of the atlas.
 
-The papers and books behind the facts are not part of the atlas. Facts and sizes were taken from them, in our own words. No picture was taken from a modern paper or book. Each has its own licence, named on the page.
+The papers and books behind the facts are not part of the atlas. Facts and sizes were taken from them, in our own words. No picture was taken from a modern paper or book. Each has its own license, named on the page.
 
 The names of the makers of these sources do not mean that they endorse the atlas.
 
