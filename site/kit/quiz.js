@@ -48,10 +48,12 @@ export function mountQuiz(atlas) {
     facts = asks;
     const regionOf = new Map(Object.entries(study.regions.of).flatMap(([region, ids]) => ids.map((id) => [id, region])));
     const all = [...parts.values()].filter((p) => !p.pieceOf && !p.standsFor);
+    const byStem = new Map();
+    for (const p of all) byStem.set(stem(p.id), [...(byStem.get(stem(p.id)) ?? []), p]);
     sets = study.sets.filter((s) => s.page === manifest.id).map((s) => ({
       ...s,
       items: s.ids.map((id) => {
-        const pair = parts.has(id) ? [parts.get(id)] : all.filter((p) => stem(p.id) === id).sort((a, b) => a.id.localeCompare(b.id)); // the left one first
+        const pair = parts.has(id) ? [parts.get(id)] : [...(byStem.get(id) ?? [])].sort((a, b) => a.id.localeCompare(b.id)); // the left one first
         const full = pair[0].name.replace(/ \(.+\)$/, '');
         const name = pair.length > 1 ? full.replace(/, (left|right) half$/i, '').replace(/\b(left|right) /i, '') : full;
         // stop: how many stages of the pulling apart lay it free. frame: how much of the set is in sight while one looks for it; without one it can only be named.
@@ -331,12 +333,14 @@ export function mountQuiz(atlas) {
     const lost = !active?.checkVisibility() || active === document.body || active.closest('[inert]') || sideEl.contains(active);
     if (kind !== 'look' || root.dataset.quiz !== 'look') since = performance.now(); // from part to part one may go fast
     root.dataset.quiz = kind;
+    const top = sideEl.hidden ? root.clientHeight : lowEl.getBoundingClientRect().top;
     sideEl.hidden = !nodes;
     taskEl.replaceChildren(...task);
     const foot = nodes?.at(-1)?.tagName === 'BUTTON' ? nodes.at(-1) : null; // the way on: always in sight, under what may have to be scrolled
     lowEl.replaceChildren(...[nodes?.length > (foot ? 1 : 0) ? el('div', { class: 'ex-quiz-body' }, foot ? nodes.slice(0, -1) : nodes) : null, foot].filter(Boolean));
     lowEl.querySelector('[data-tone="right"]')?.scrollIntoView({ block: 'nearest' }); // in a low window
     if (lost) next?.focus({ preventScroll: true });
+    if (nodes) atlas.glide(lowEl, top);
     atlas.refit();
   };
   /** Up to four answers in one list; once it is told, with a tick or a cross. */
@@ -568,7 +572,7 @@ export function mountQuiz(atlas) {
     results();
     // A missed point is a dot: a tap by it or on its name opens the point, not the bone it is on.
     atlas.taps((id, x, y) => {
-      const [far, near] = marks.filter(({ p }) => p.point).map(({ p }) => { const [a, b] = atlas.onScreen(middle(p)); return [Math.hypot(a - x, b - y), p.id]; }).sort((a, b) => a[0] - b[0])[0] ?? [];
+      const [far, near] = marks.filter(({ p }) => p.point).map(({ p }) => { const [a, b] = atlas.onScreen(middle(p)); return [Math.hypot(a + root.offsetLeft - x, b - y), p.id]; }).sort((a, b) => a[0] - b[0])[0] ?? [];
       const named = marks.find(({ sign }) => {
         const name = sign.firstChild;
         const r = name && !name.style.visibility ? name.getBoundingClientRect() : null;
@@ -592,7 +596,7 @@ export function mountQuiz(atlas) {
     const meshes = meshesOf(onStage.ids);
     const list = told.map((i) => [i, faced(i, atlas.side())]).filter(([, p]) => !p.point).map(([i, p]) => ({ p, called: p.short ?? i.name, spots: freeSpots(p, meshes), node: el('i', { 'data-tone': 'name' }), sign: el('div', {}, el('span', { class: 'ex-label' }, p.short ?? i.name)) })).filter((m) => m.spots.length > 1);
     dotsEl.append(...list.map((m) => m.sign)); // to be measured
-    const taken = [...root.querySelectorAll('.ex-box')].filter((box) => !box.inert).map((box) => box.getBoundingClientRect()).map((r) => [r.left, r.top, r.right, r.bottom]);
+    const taken = [...root.querySelectorAll('.ex-box')].filter((box) => !box.inert).map((box) => box.getBoundingClientRect()).map((r) => [r.left - root.offsetLeft, r.top, r.right - root.offsetLeft, r.bottom]);
     for (const m of list) {
       const [w, h] = [m.sign.firstChild.offsetWidth / 2 + 2, m.sign.firstChild.offsetHeight + 13];
       const mid = m.spots.reduce((sum, s) => sum.add(worldOf(s)), new Vector3()).divideScalar(m.spots.length);

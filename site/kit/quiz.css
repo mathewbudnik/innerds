@@ -289,7 +289,8 @@ a.ex-tick {
   display: grid;
   grid-template-columns: 64px 1fr 64px;
   align-items: center;
-  min-height: 56px;
+  min-height: calc(59px + env(safe-area-inset-top)); /* as high as a task with a hint, so that it never changes */
+  box-sizing: border-box;
   padding: env(safe-area-inset-top) 4px 0 16px;
   border: 0;
   border-radius: 0;
@@ -700,7 +701,7 @@ a.ex-tick {
   }
   .ex-quiz-foot {
     gap: 4px;
-    padding: 8px 0 0;
+    padding: 8px 0 max(0px, 12px - env(safe-area-inset-bottom));
   }
   .ex-quiz-foot .ex-act {
     height: 44px;
@@ -754,5 +755,15 @@ a.ex-tick {
     padding: 0 16px 0 7px;
     background-position: right 5px center;
     font-size: 13px;
+  }
+}
+/* With less than 16 px an iPhone enlarges the whole page when a menu is tapped. */
+@media (pointer: coarse) {
+  .ex-menu > select {
+    padding: 0 18px 0 8px;
+    font-size: 16px;
+  }
+  .ex-menus {
+    grid-template-columns: 1.7fr 0.66fr 1fr;
   }
 }

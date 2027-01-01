@@ -115,8 +115,8 @@ export function mountSports(atlas) {
         sport.counts.length > 1 ? el('div', { class: 'ex-sports-tabs', role: 'group', 'aria-label': 'Whose injuries' }, sport.counts.map((c) => el('button', { type: 'button', 'data-id': c.id, 'aria-pressed': String(c === count), onclick: () => go({ sport, count: c }, c.id) }, c.label))) : null,
         el('p', { class: 'ex-sports-who' }, count.who, cite(count.source)),
         head('Most often injured', count.unit === 'rate' ? 'Per 1,000 hours' : 'Share of injuries'),
-        el('div', { class: 'ex-sports-rank' }, count.rows.map((row, i) => el('button', { type: 'button', 'data-id': slug(row.area), 'aria-label': `${spoken(row, count)}${injuriesIn(row, sport).length ? '' : row.care ? ', when to get help' : ', no injuries written yet'}`, onclick: () => go({ sport, count, row }), onpointerenter: (e) => e.pointerType !== 'touch' && light(row), onpointerleave: () => light(null) },
-          el('b', { class: 'ex-disc' }, String(i + 1)), el('span', {}, row.area, injuriesIn(row, sport).length ? null : el('small', {}, row.care ? 'When to get help' : 'No details yet')), el('i', { style: `width:${(100 * row.value) / most}%` }), el('span', {}, `${value(row, count)}${count.unit === 'rate' ? '' : '%'}`), icon('into')))),
+        el('div', { class: 'ex-sports-rank' }, count.rows.map((row, i) => el('button', { type: 'button', 'data-id': slug(row.area), 'aria-label': `${spoken(row, count)}${injuriesIn(row, sport).length ? '' : row.care ? ', when to get help' : ''}`, onclick: () => go({ sport, count, row }), onpointerenter: (e) => e.pointerType !== 'touch' && light(row), onpointerleave: () => light(null) },
+          el('b', { class: 'ex-disc' }, String(i + 1)), el('span', {}, row.area, !injuriesIn(row, sport).length && row.care ? el('small', {}, 'When to get help') : null), el('i', { style: `width:${(100 * row.value) / most}%` }), el('span', {}, `${value(row, count)}${count.unit === 'rate' ? '' : '%'}`), icon('into')))),
         el('p', { class: 'ex-note' }, `${level.join('')}The numbers lie on the left side of the body and count both sides.`),
         head('Muscles at work'),
         folds(sport.muscles.map((id) => ({ id, title: data.facts[id].title, body: says(id, cite) }))),
@@ -148,8 +148,8 @@ export function mountSports(atlas) {
           TOLD.map(([key, name]) => injury[key].length ? [el('h4', {}, name), injury[key].map((id) => says(id, cite))] : null),
           row.guest ? null : [el('h4', {}, 'How often'), injury.share[sport.id].map((id) => says(id, cite))],
           el('h4', {}, 'Structures'), el('p', { class: 'ex-text' }, links(injury.ids).map((p, i) => [i ? ', ' : '', atlas.wayTo(p, i ? atlas.midway(p) : atlas.plain(p))]), injury.beside.length ? ['. Beside it on the left leg: ', links(injury.beside).map((p, i) => [i ? ', ' : '', atlas.wayTo(p, atlas.midway(p))])] : null),
-        ] })))] : el('p', { class: 'ex-note' }, 'No injuries written for this area yet.'),
-        el('p', { class: 'ex-note' }, `${LEARNING} Compiled from the sources below; not yet read by a physician. If you are worried about an injury, see a doctor.`),
+        ] })))] : el('p', { class: 'ex-note' }, 'The model shows where this area is. Single injuries are not described for it.'),
+        el('p', { class: 'ex-note' }, `${LEARNING} Put together from the sources below, not reviewed by a physician. If you are worried about an injury, see a doctor.`),
         cite.list(),
       ],
     };
@@ -184,7 +184,11 @@ export function mountSports(atlas) {
 
   // On a phone the head of the panel is pulled up to make it tall, and down again; pulled down from there it closes, as any sheet does.
   const pull = { id: null, y: 0, grab: false };
-  const tall = (on) => sheetEl.toggleAttribute('data-tall', on);
+  const tall = (on) => {
+    const { top } = sheetEl.getBoundingClientRect();
+    sheetEl.toggleAttribute('data-tall', on);
+    if (state.sheet) atlas.glide(sheetEl, top); // closed, it comes up as any sheet does
+  };
   const pulls = (e) => state.sheet === 'sports' && at?.sport && !atlas.wide() && e.target.closest('.ex-grab, .ex-sheet-head') && !e.target.closest('button, a');
   root.addEventListener('pointerdown', (e) => {
     if (!pulls(e)) return;
@@ -271,7 +275,7 @@ export function mountSports(atlas) {
   const place = () => {
     if (!discs.length || !atlas.three.scene) return;
     const [w, h] = atlas.wide() ? [sheetEl.offsetLeft, root.clientHeight] : [root.clientWidth, sheetEl.offsetTop];
-    const spots = discs.map(({ row }) => atlas.screenOf(row.spot)).map((s) => (s && s[0] > 0 && s[1] > 0 && s[0] < w && s[1] < h ? s : null)); // null: out of the picture
+    const spots = discs.map(({ row }) => atlas.screenOf(row.spot)).map((s) => s && [s[0] - root.offsetLeft, s[1]]).map((s) => (s && s[0] > 0 && s[1] > 0 && s[0] < w && s[1] < h ? s : null)); // null: out of the picture
     // Two that would lie over one another move apart, each by half, and none over the edge.
     const there = spots.flatMap((s, i) => (s ? [[s, discs[i].row === at.row ? 3 : 0]] : []));
     for (let n = 0, moved = true; moved && n < 200; n++) {

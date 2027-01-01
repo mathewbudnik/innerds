@@ -20,7 +20,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { OWNER, REPORTS, SITE } from '../web/kit/atlas.js';
+import { MAIL, OWNER, REPORTS, SITE } from '../web/kit/atlas.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const elsewhere = process.argv.includes('--out');
@@ -401,7 +401,7 @@ const fill = {
     ...pages.map((p) => row(manifests.get(p).title, review[p].facts, yes(review[p]), review[p].abstract_only, review[p].gray_1918, review[p].anatomist ? `${review[p].anatomist.name}, ${review[p].anatomist.date}` : 'not yet', review[p].students ? review[p].students.date : 'not yet')),
   ].join('\n'),
   status_table: [
-    row('Page', 'Parts', 'Schematic', 'Approximate', 'Reconstruction', 'Partly modeled', 'False color', 'No mark'), '|---|---|---|---|---|---|---|---|',
+    row('Page', 'Parts', 'Schematic', 'Approximate', 'Reconstruction', 'Adjusted shape', 'False color', 'No mark'), '|---|---|---|---|---|---|---|---|',
     ...pages.map((p) => {
       const parts = manifests.get(p).parts.filter((x) => !x.standsFor && !x.pieceOf);
       const marks = ['schematic', 'approximate', 'reconstruction', 'partial', 'false-colour'];
@@ -425,8 +425,8 @@ write(path.join(source, 'research/release/assets.md'), ['# Sources of shapes, pi
 // Credits, licence and the state of the review have to travel with the site: one page, licences/index.html.
 const released = (f) => text(path.join(out, f));
 const SECTIONS = { 'LICENSE-MODELS.md': 'licence', LICENSE: 'code', 'ATTRIBUTION.md': 'credits', 'REVIEW-STATUS.md': 'review-status', 'KNOWN-GAPS.md': 'known-gaps', 'ACCESSIBILITY.md': 'accessibility', 'CONTRIBUTING.md': 'help' };
-const TABS = { use: 'Use it', licence: 'Models and texts', code: 'Code', credits: 'Credits', 'review-status': 'What has been checked', 'known-gaps': 'Known errors', accessibility: 'Accessibility', help: 'Help', texts: 'License texts' };
-const NAMES = { 'REVIEW-STATUS.md': 'What has been checked', 'KNOWN-GAPS.md': 'What we know to be wrong or missing', 'ATTRIBUTION.md': 'Credits: whose shapes, pictures and code these are', 'LICENSE-MODELS.md': 'License of the models and texts', LICENSE: 'License of the code', 'ACCESSIBILITY.md': 'Accessibility', 'CONTRIBUTING.md': 'Report a mistake, help to make it better' };
+const TABS = { use: 'Use it', licence: 'Models and texts', code: 'Code', credits: 'Credits', 'review-status': 'What has been checked', 'known-gaps': 'Known limits', accessibility: 'Accessibility', help: 'Help', texts: 'License texts' };
+const NAMES = { 'REVIEW-STATUS.md': 'What has been checked', 'KNOWN-GAPS.md': 'Known limits', 'ATTRIBUTION.md': 'Credits: whose shapes, pictures and code these are', 'LICENSE-MODELS.md': 'License of the models and texts', LICENSE: 'License of the code', 'ACCESSIBILITY.md': 'Accessibility', 'CONTRIBUTING.md': 'Report a mistake, help to make it better' };
 const siteLink = (to) =>
   to.startsWith('../site/') ? to.replace('../site/', '../')
   : SECTIONS[to.replace('../', '')] ? `../licences/#${SECTIONS[to.replace('../', '')]}`
@@ -559,15 +559,15 @@ for (const f of all) {
   size[top] = (size[top] ?? 0) + data.length;
   count[top] = (count[top] ?? 0) + 1;
   if (data.length > largest[1]) largest = [f, data.length];
-  const rest = Buffer.from([REPORTS, OWNER].filter(Boolean).reduce((s, own) => s.replaceAll(own, ''), data.toString('latin1')), 'latin1'); // the owner's name and address for reports are meant to be read
+  const rest = Buffer.from([REPORTS, MAIL, OWNER].filter(Boolean).reduce((s, own) => s.replaceAll(own, ''), data.toString('latin1')), 'latin1'); // the owner's name and address for reports are meant to be read
   for (const p of PATHS) if (rest.includes(p)) fails.push(`${f}: names this computer's user or home folder`);
   if (/\.(glb|npz|jpg|hdr|woff2|wasm)$/.test(f)) continue;
   const words = data.toString('utf8');
   if (f.endsWith('build_release.mjs')) continue; // it names what it looks for
   if (PRIVATE.test(words)) fails.push(`${f}: a path of this computer: ${words.match(PRIVATE)[0]}`);
   if (OFF_LIMITS.test(words)) fails.push(`${f}: names OpenStax or the MedlinePlus encyclopedia`);
-  for (const mail of f.includes('/vendor/') ? [] : new Set(words.match(EMAIL) ?? [])) // in the files of others their authors name themselves
-    if (mail !== REPORTS && !mail.endsWith('.js') && !mail.includes('matrix_world@')) fails.push(`${f}: an email address: ${mail}`);
+  for (const mail of f.includes('/vendor/') ? [] : new Set((words.match(EMAIL) ?? []).map((m) => m.replace(/\.+$/, '')))) // in the files of others their authors name themselves
+    if (![REPORTS, MAIL].includes(mail) && !mail.endsWith('.js') && !mail.includes('matrix_world@')) fails.push(`${f}: an email address: ${mail}`);
   for (const word of keepOut) if (words.toLowerCase().includes(word.toLowerCase())) open.push(`${f}: says "${word}", which research/release/words-to-keep-out.txt wants out`);
   if (/^site\/.*\.(html|css)$/.test(f) && /\ssrc="https?:|<link(?! rel="canonical")[^>]*https?:|url\(['"]?https?:/.test(words)) fails.push(`${f}: loads something from another server`);
 }
@@ -594,9 +594,9 @@ if (stillOpen && /Facts checked/.test(kitWords)) fails.push(`${kit}/more.js (Abo
 for (const [p, m] of manifests)
   for (const n of m.notes ?? []) {
     if (/(every|each|all)\b[^.]*\b(descriptions?|facts?|texts?)\b[^.]*(checked|compared|read)/i.test(n) && !review[p].second_reader.done) fails.push(`${p}: a note says that everything was checked, but ${review[p].second_reader.open} facts are open: "${n.slice(0, 80)}"`);
-    if (/No physician or teacher has looked/.test(n) && review[p].anatomist) fails.push(`${p}: the note says that no teacher has looked at the page, but review.json names one`);
+    if (/No physician or teacher has reviewed/.test(n) && review[p].anatomist) fails.push(`${p}: the note says that no teacher has looked at the page, but review.json names one`);
   }
-for (const [p, m] of manifests) if (m.checked && !(m.notes ?? []).some((n) => /Both are AI agents\. No physician or teacher has looked/.test(n)) && !review[p].anatomist) fails.push(`${p}: no note under About says that both readers are AI agents and that no physician or teacher has looked yet (make_manifest.py)`);
+for (const [p, m] of manifests) if (m.checked && !(m.notes ?? []).some((n) => /also with AI\. No physician or teacher has reviewed/.test(n)) && !review[p].anatomist) fails.push(`${p}: no note under About says that both readers are AI agents and that no physician or teacher has looked yet (make_manifest.py)`);
 // Every link of the documents into the atlas has to lead to a page, and to a part, group or system that is there.
 const groups = json(path.join(site, 'study.json')).groups;
 for (const f of all.filter((f) => !f.startsWith('site/') && f.endsWith('.md')))

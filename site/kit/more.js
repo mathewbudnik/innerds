@@ -40,7 +40,7 @@ export function mountMore(atlas) {
     });
     atlas.openSheet('more', {
       title: NAME,
-      sub: ['Free. No account. Every fact names its source, and every size measured on the model says so.', el('span', { class: 'ex-also' }, 'The texts were made with AI tools. A second AI reader compared most of the facts with their sources. No anatomist has reviewed the atlas yet. ', el('a', { class: 'ex-link', href: `${ABOUT}#who` }, 'Who makes it'))],
+      sub: ['Free. No account. Every fact names its source, and every size measured on the model says so.', el('span', { class: 'ex-also' }, 'Made by Mathew Budnik, with help from AI tools. No anatomist has reviewed it so far. ', el('a', { class: 'ex-link', href: `${ABOUT}#who` }, 'Who makes it'))],
       over: true,
       body: el(
         'div',
@@ -63,7 +63,7 @@ export function mountMore(atlas) {
   atlas.about = () => {
     const facts = [
       manifest.scale ? { label: 'Scale', value: manifest.scale } : null,
-      manifest.checked ? { label: 'Second reading', value: `Most facts, by an AI reader; last on ${day(manifest.checked)}` } : null,
+      manifest.checked ? { label: 'Compared with sources', value: `Most facts, with AI tools; last on ${day(manifest.checked)}` } : null,
       { label: 'Parts', value: String([...parts.values()].filter((p) => !p.standsFor && !p.pieceOf && !p.point).length) },
     ].filter(Boolean);
     atlas.openSheet('about', {
@@ -76,7 +76,7 @@ export function mountMore(atlas) {
         (manifest.notes ?? []).map((n) => el('p', { class: 'ex-note' }, n)),
         manifest.credits?.length ? el('div', { class: 'ex-tile' }, el('p', { class: 'ex-tile-title' }, 'Credits'), manifest.credits.map((c) => el('div', { class: 'ex-source' }, linked(c))),
               el('div', { class: 'ex-source' }, el('a', { class: 'ex-link', href: 'https://creativecommons.org/licenses/by/4.0/', target: '_blank', rel: 'noopener noreferrer' }, 'The license CC BY 4.0 in full')),
-              el('div', { class: 'ex-source' }, el('a', { class: 'ex-link', href: LICENCES }, 'All credits and licenses, what has been checked and what is wrong'))) : null,
+              el('div', { class: 'ex-source' }, el('a', { class: 'ex-link', href: LICENCES }, 'All credits and licenses, what has been checked and the known limits'))) : null,
         atlas.sourceTile([...sourceOf.keys()]),
       ],
     });

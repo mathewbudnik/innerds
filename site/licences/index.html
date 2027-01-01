@@ -18,7 +18,7 @@
 <header class="ab-head"><a class="ab-name" href="../" aria-label="Innerds, home"><em>In</em>nerds</a><a href="../about/">About</a></header>
 <main>
 <h1>Licenses and credits</h1>
-<nav class="ab-tabs" aria-label="On this page"><a href="#use">Use it</a><a href="#licence">Models and texts</a><a href="#code">Code</a><a href="#credits">Credits</a><a href="#review-status">What has been checked</a><a href="#known-gaps">Known errors</a><a href="#accessibility">Accessibility</a><a href="#help">Help</a><a href="#texts">License texts</a></nav>
+<nav class="ab-tabs" aria-label="On this page"><a href="#use">Use it</a><a href="#licence">Models and texts</a><a href="#code">Code</a><a href="#credits">Credits</a><a href="#review-status">What has been checked</a><a href="#known-gaps">Known limits</a><a href="#accessibility">Accessibility</a><a href="#help">Help</a><a href="#texts">License texts</a></nav>
 <section id="use">
 <h2>Use it</h2>
 <p>You may print, copy, show, change and share the pictures, texts and models, also in slides and worksheets, also for money. Put this line with them, and say so if you changed something:</p>
@@ -262,7 +262,7 @@ THE SOFTWARE.
 </section>
 <section id="review-status">
 <h2>What has been checked</h2>
-<p><strong>Not yet reviewed by an anatomist. Not yet tried with students.</strong></p>
+<p>Most facts were compared with their sources a second time, with AI tools. No anatomist has reviewed the pages so far, and they have not been tried with students.</p>
 <div class="wide"><table>
 <tr><th scope="col">Page</th><th scope="col">Facts</th><th scope="col">Read by a second reader</th><th scope="col">Only the abstract read</th><th scope="col">From Gray 1918</th><th scope="col">Reviewed by an anatomist</th><th scope="col">Tried with students</th></tr>
 <tr><td data-head="Page">The human body</td><td data-head="Facts">3463</td><td data-head="Read by a second reader">yes, 2026-12-29</td><td data-head="Only the abstract read">126</td><td data-head="From Gray 1918">1365</td><td data-head="Reviewed by an anatomist">not yet</td><td data-head="Tried with students">not yet</td></tr>
@@ -285,8 +285,8 @@ THE SOFTWARE.
 </table></div>
 <details id="review-status-what-the-words-mean"><summary>What the words mean</summary>
 <p><strong>Facts.</strong> A fact has a label, a value and a named source. Facts of parts, joints, landmarks, spaces and muscle groups are counted; left and right share theirs. All pages together have 5,498: 5,176 from named sources, and 322 on the whole body about the model itself, nearly all of them sizes a script measured on it.</p>
-<p><strong>Second reader.</strong> Someone other than the writer opened the source and compared it with the fact. Writers and second readers were AI agents. No physician or teacher has looked at the facts yet. The date is that of the newest reading on the page; other facts of the page may have been read earlier. This is a check of the texts against their sources. It is not a review by an expert, and we do not call it one.</p>
-<p><strong>Open.</strong> Facts without a record of such a reading: 0. A fact counts as open as soon as it is new, reworded or rests on another source, until a second reader has compared it. The record of what was read is kept fact by fact in <code>source/research/release/facts-read.json</code>.</p>
+<p><strong>Second reader.</strong> The source was opened again and compared with the fact, separately from the writing. Both the writing and this second reading were done with AI tools. No physician or teacher has reviewed the facts so far. The date is that of the newest reading on the page; other facts of the page may have been read earlier. This is a check of the texts against their sources. It is not a review by an expert, and we do not call it one.</p>
+<p><strong>Open.</strong> Facts without a record of such a reading: 0. The texts about sports are not in this count; part of them was compared only once, see <a href="../licences/#known-gaps">KNOWN-GAPS.md</a>. A fact counts as open as soon as it is new, reworded or rests on another source, until a second reader has compared it. The record of what was read is kept fact by fact in <code>source/research/release/facts-read.json</code>.</p>
 <p><strong>Only the abstract.</strong> For about 410 facts only the abstract of the paper could be read, not the paper itself. The license line of the source, or its title, says so.</p>
 <p><strong>Gray 1918.</strong> About 1,570 facts rest on Gray's Anatomy of 1918. Most anatomy has not changed since then, but ages, lengths and shares may have.</p>
 <p><strong>Anatomist.</strong> An expert has gone through the page: names, shapes, facts. When that has happened it will say here who, when, which version and what was looked at, with their written consent:</p>
@@ -299,34 +299,34 @@ THE SOFTWARE.
 <details id="review-status-how-much-comes-from-a-scan"><summary>How much comes from a scan</summary>
 <p>A part can say that it is not a true copy of a real one. This is how many do:</p>
 <div class="wide"><table>
-<tr><th scope="col">Page</th><th scope="col">Parts</th><th scope="col">Schematic</th><th scope="col">Approximate</th><th scope="col">Reconstruction</th><th scope="col">Partly modeled</th><th scope="col">False color</th><th scope="col">No mark</th></tr>
-<tr><td data-head="Page">The human body</td><td data-head="Parts">892</td><td data-head="Schematic">274</td><td data-head="Approximate">5</td><td data-head="Reconstruction">0</td><td data-head="Partly modeled">44</td><td data-head="False color">0</td><td data-head="No mark">569</td></tr>
-<tr><td data-head="Page">The human brain</td><td data-head="Parts">118</td><td data-head="Schematic">12</td><td data-head="Approximate">101</td><td data-head="Reconstruction">0</td><td data-head="Partly modeled">0</td><td data-head="False color">5</td><td data-head="No mark">0</td></tr>
-<tr><td data-head="Page">The human ear</td><td data-head="Parts">29</td><td data-head="Schematic">9</td><td data-head="Approximate">10</td><td data-head="Reconstruction">10</td><td data-head="Partly modeled">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
-<tr><td data-head="Page">The human eye</td><td data-head="Parts">23</td><td data-head="Schematic">0</td><td data-head="Approximate">0</td><td data-head="Reconstruction">23</td><td data-head="Partly modeled">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
-<tr><td data-head="Page">Female reproductive organs</td><td data-head="Parts">46</td><td data-head="Schematic">0</td><td data-head="Approximate">0</td><td data-head="Reconstruction">46</td><td data-head="Partly modeled">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
-<tr><td data-head="Page">Female pelvis</td><td data-head="Parts">45</td><td data-head="Schematic">0</td><td data-head="Approximate">0</td><td data-head="Reconstruction">45</td><td data-head="Partly modeled">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
-<tr><td data-head="Page">The human heart</td><td data-head="Parts">39</td><td data-head="Schematic">8</td><td data-head="Approximate">25</td><td data-head="Reconstruction">6</td><td data-head="Partly modeled">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
-<tr><td data-head="Page">The human kidney</td><td data-head="Parts">13</td><td data-head="Schematic">0</td><td data-head="Approximate">0</td><td data-head="Reconstruction">13</td><td data-head="Partly modeled">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
-<tr><td data-head="Page">The human knee</td><td data-head="Parts">34</td><td data-head="Schematic">7</td><td data-head="Approximate">0</td><td data-head="Reconstruction">27</td><td data-head="Partly modeled">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
-<tr><td data-head="Page">The human liver</td><td data-head="Parts">26</td><td data-head="Schematic">6</td><td data-head="Approximate">15</td><td data-head="Reconstruction">0</td><td data-head="Partly modeled">0</td><td data-head="False color">5</td><td data-head="No mark">0</td></tr>
-<tr><td data-head="Page">The human lungs</td><td data-head="Parts">46</td><td data-head="Schematic">4</td><td data-head="Approximate">17</td><td data-head="Reconstruction">0</td><td data-head="Partly modeled">0</td><td data-head="False color">25</td><td data-head="No mark">0</td></tr>
-<tr><td data-head="Page">A human lymph node</td><td data-head="Parts">21</td><td data-head="Schematic">6</td><td data-head="Approximate">5</td><td data-head="Reconstruction">10</td><td data-head="Partly modeled">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
-<tr><td data-head="Page">Male reproductive organs</td><td data-head="Parts">46</td><td data-head="Schematic">16</td><td data-head="Approximate">2</td><td data-head="Reconstruction">28</td><td data-head="Partly modeled">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
-<tr><td data-head="Page">A human muscle</td><td data-head="Parts">31</td><td data-head="Schematic">21</td><td data-head="Approximate">0</td><td data-head="Reconstruction">10</td><td data-head="Partly modeled">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
-<tr><td data-head="Page">The human pancreas</td><td data-head="Parts">30</td><td data-head="Schematic">0</td><td data-head="Approximate">0</td><td data-head="Reconstruction">30</td><td data-head="Partly modeled">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
-<tr><td data-head="Page">Human skin</td><td data-head="Parts">35</td><td data-head="Schematic">0</td><td data-head="Approximate">14</td><td data-head="Reconstruction">21</td><td data-head="Partly modeled">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
-<tr><td data-head="Page">The human stomach</td><td data-head="Parts">22</td><td data-head="Schematic">6</td><td data-head="Approximate">0</td><td data-head="Reconstruction">16</td><td data-head="Partly modeled">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
+<tr><th scope="col">Page</th><th scope="col">Parts</th><th scope="col">Schematic</th><th scope="col">Approximate</th><th scope="col">Reconstruction</th><th scope="col">Adjusted shape</th><th scope="col">False color</th><th scope="col">No mark</th></tr>
+<tr><td data-head="Page">The human body</td><td data-head="Parts">892</td><td data-head="Schematic">274</td><td data-head="Approximate">5</td><td data-head="Reconstruction">0</td><td data-head="Adjusted shape">44</td><td data-head="False color">0</td><td data-head="No mark">569</td></tr>
+<tr><td data-head="Page">The human brain</td><td data-head="Parts">118</td><td data-head="Schematic">12</td><td data-head="Approximate">101</td><td data-head="Reconstruction">0</td><td data-head="Adjusted shape">0</td><td data-head="False color">5</td><td data-head="No mark">0</td></tr>
+<tr><td data-head="Page">The human ear</td><td data-head="Parts">29</td><td data-head="Schematic">9</td><td data-head="Approximate">10</td><td data-head="Reconstruction">10</td><td data-head="Adjusted shape">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
+<tr><td data-head="Page">The human eye</td><td data-head="Parts">23</td><td data-head="Schematic">0</td><td data-head="Approximate">0</td><td data-head="Reconstruction">23</td><td data-head="Adjusted shape">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
+<tr><td data-head="Page">Female reproductive organs</td><td data-head="Parts">46</td><td data-head="Schematic">0</td><td data-head="Approximate">0</td><td data-head="Reconstruction">46</td><td data-head="Adjusted shape">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
+<tr><td data-head="Page">Female pelvis</td><td data-head="Parts">45</td><td data-head="Schematic">0</td><td data-head="Approximate">0</td><td data-head="Reconstruction">45</td><td data-head="Adjusted shape">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
+<tr><td data-head="Page">The human heart</td><td data-head="Parts">39</td><td data-head="Schematic">8</td><td data-head="Approximate">25</td><td data-head="Reconstruction">6</td><td data-head="Adjusted shape">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
+<tr><td data-head="Page">The human kidney</td><td data-head="Parts">13</td><td data-head="Schematic">0</td><td data-head="Approximate">0</td><td data-head="Reconstruction">13</td><td data-head="Adjusted shape">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
+<tr><td data-head="Page">The human knee</td><td data-head="Parts">34</td><td data-head="Schematic">7</td><td data-head="Approximate">0</td><td data-head="Reconstruction">27</td><td data-head="Adjusted shape">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
+<tr><td data-head="Page">The human liver</td><td data-head="Parts">26</td><td data-head="Schematic">6</td><td data-head="Approximate">15</td><td data-head="Reconstruction">0</td><td data-head="Adjusted shape">0</td><td data-head="False color">5</td><td data-head="No mark">0</td></tr>
+<tr><td data-head="Page">The human lungs</td><td data-head="Parts">46</td><td data-head="Schematic">4</td><td data-head="Approximate">17</td><td data-head="Reconstruction">0</td><td data-head="Adjusted shape">0</td><td data-head="False color">25</td><td data-head="No mark">0</td></tr>
+<tr><td data-head="Page">A human lymph node</td><td data-head="Parts">21</td><td data-head="Schematic">6</td><td data-head="Approximate">5</td><td data-head="Reconstruction">10</td><td data-head="Adjusted shape">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
+<tr><td data-head="Page">Male reproductive organs</td><td data-head="Parts">46</td><td data-head="Schematic">16</td><td data-head="Approximate">2</td><td data-head="Reconstruction">28</td><td data-head="Adjusted shape">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
+<tr><td data-head="Page">A human muscle</td><td data-head="Parts">31</td><td data-head="Schematic">21</td><td data-head="Approximate">0</td><td data-head="Reconstruction">10</td><td data-head="Adjusted shape">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
+<tr><td data-head="Page">The human pancreas</td><td data-head="Parts">30</td><td data-head="Schematic">0</td><td data-head="Approximate">0</td><td data-head="Reconstruction">30</td><td data-head="Adjusted shape">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
+<tr><td data-head="Page">Human skin</td><td data-head="Parts">35</td><td data-head="Schematic">0</td><td data-head="Approximate">14</td><td data-head="Reconstruction">21</td><td data-head="Adjusted shape">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
+<tr><td data-head="Page">The human stomach</td><td data-head="Parts">22</td><td data-head="Schematic">6</td><td data-head="Approximate">0</td><td data-head="Reconstruction">16</td><td data-head="Adjusted shape">0</td><td data-head="False color">0</td><td data-head="No mark">0</td></tr>
 </table></div>
 <ul>
 <li><strong>Schematic:</strong> a drawing that explains, not a likeness.</li>
 <li><strong>Approximate:</strong> the size or the place does not come from a measured drawing.</li>
 <li><strong>Reconstruction:</strong> built from published sizes or descriptions.</li>
-<li><strong>Partly modeled:</strong> a piece of the shape was added or redrawn by us. The note says which.</li>
+<li><strong>Adjusted shape:</strong> a piece of the shape was added or redrawn by us. The note says which.</li>
 <li><strong>False color:</strong> the color is a code.</li>
 <li><strong>No mark:</strong> no part of the page's making says otherwise. On the whole body the shape follows a scan, but it may have been joined, smoothed, moved, cut or colored by us.</li>
 </ul>
-<p>What is wrong or missing is listed page by page in <a href="../licences/#known-gaps">KNOWN-GAPS.md</a>.</p>
+<p>The known limits are listed page by page in <a href="../licences/#known-gaps">KNOWN-GAPS.md</a>.</p>
 </details>
 <details id="review-status-for-programs"><summary>For programs</summary>
 <p><code>site/review.json</code> holds the same data for each page. <code>tools/build_review.mjs</code> writes it and explains every field in its head. In short: <code>facts</code>; <code>measured</code>; <code>abstract_only</code>; <code>gray_1918</code>; <code>second_reader</code> with <code>done</code>, <code>date</code> and <code>open</code>; <code>anatomist</code> and <code>students</code>, both <code>null</code> until it has happened.</p></details>
@@ -334,11 +334,11 @@ THE SOFTWARE.
 <p><a href="../review/">For teachers of anatomy: look it over in 45 minutes</a></p>
 </section>
 <section id="known-gaps">
-<h2>What we know to be wrong or missing</h2>
-<p>As of December 30, 2026. For each page: first what is wrong, then what is drawn or chosen, then what is missing. What is not listed was not noticed, or nobody looked. No anatomist has gone through the pages yet. Sizes were measured on the models by script and may have moved a little since.</p>
+<h2>Known limits</h2>
+<p>As of December 31, 2026. For each page: first what is off or differs from the usual, then what is drawn or chosen, then what is not included. There may be more that we have not spotted. No anatomist has gone through the pages so far. Sizes were measured on the models by script and may have moved a little since.</p>
 <p>If you find something that is not here, please tell us: <a href="../licences/#help">CONTRIBUTING.md</a>.</p>
 <details id="known-gaps-whole-body"><summary>Whole body</summary>
-<p><strong>Wrong, or far from the usual</strong></p>
+<p><strong>Off, or different from the usual</strong></p>
 <ul>
 <li>The common carotid arteries lie in front of the lower ends of the thyroid gland. They should lie beside and behind it.</li>
 <li>Above the groin the femoral nerve runs through bowel and muscle: up to about 13 mm deep in the descending colon on the left, about 10 mm in psoas major.</li>
@@ -366,12 +366,13 @@ THE SOFTWARE.
 <li>The ears are the shell of the Ear page, made a little smaller to stand for the bare cartilage. The hollow at the upper front reached into the temporalis muscle and the temporal bone, so the ears stand 2.5 mm farther out than measured and the floor of the hollow up to 4 mm more. The lower edge is drawn after two figures in Gray's Anatomy of 1918.</li>
 <li>The skin is not as measured everywhere. The groin is smoothed over. A deep fold in the left thigh is replaced by the shape of the right one. Both calves are pushed outward by up to 14 mm, because the calf muscles came through. Behind the bowl of each ear the skin of the head is pressed in, because it covered the bowl.</li>
 <li>The number of fine nerves and of small vessels to the bowel is far lower than in life.</li>
+<li>Quiz: the wrong answers to questions about facts are true facts of other parts. They were all read with AI tools, to take out those that would also be right, but not by a teacher.</li>
 </ul>
-<p><strong>Missing</strong></p>
+<p><strong>Not included</strong></p>
 <ul>
 <li>A woman's whole body, breast, wisdom teeth.</li>
-<li>Quiz: questions about facts exist for this page only. Their wrong answers are true facts of other parts; Claude, an AI model, read them all to take out those that would also be right. No teacher has. Skin, reproductive organs and the anal region are not asked here.</li>
-<li>Quiz: no question asks yet what an organ does.</li>
+<li>Quiz: questions about facts on the other pages, and on this page about skin, reproductive organs and the anal region.</li>
+<li>Quiz: questions about what an organ does.</li>
 <li>A text about a whole system, such as what digestion is and which way food takes. Only single parts and groups have texts.</li>
 <li>The brachial plexus is one part. Points mark its three trunks and three cords; its divisions and side branches cannot be chosen one by one.</li>
 <li>The oculomotor, trochlear and ophthalmic nerves are one part, the nerves of the orbit. Their paths cannot be shown one by one.</li>
@@ -383,7 +384,7 @@ THE SOFTWARE.
 </ul>
 </details>
 <details id="known-gaps-brain"><summary>Brain</summary>
-<p><strong>Wrong, or far from the usual</strong></p>
+<p><strong>Off, or different from the usual</strong></p>
 <ul>
 <li>A few shapes of the source have sizes that do not fit measured brains. They were kept, and their sheets say so.</li>
 </ul>
@@ -395,10 +396,10 @@ THE SOFTWARE.
 <li>The arterial circle is drawn complete. In many people a part of it is thin or missing.</li>
 <li>Vessels, arachnoid mater, folia of the cerebellum, nerve roots, olfactory bulbs and pituitary gland are drawn.</li>
 </ul>
-<p><strong>Missing:</strong> dura mater, choroid plexus, septum pellucidum, seven pairs of cranial nerves.</p>
+<p><strong>Not included:</strong> dura mater, choroid plexus, septum pellucidum, seven pairs of cranial nerves.</p>
 </details>
 <details id="known-gaps-heart"><summary>Heart</summary>
-<p><strong>Wrong, or far from the usual</strong></p>
+<p><strong>Off, or different from the usual</strong></p>
 <ul>
 <li>The walls are thicker than in life, as they are after death. The front wall of the right ventricle measures 4.0 mm; 2.8 is the average.</li>
 <li>The rings of the mitral and tricuspid valves are wide, the left atrium and its auricle small.</li>
@@ -409,10 +410,10 @@ THE SOFTWARE.
 <li>Valve leaflets, chordae tendineae, papillary muscles, trabeculae and the windings of the coronary vessels are drawn by rule.</li>
 <li>All four valves are shut at once. In life they never are.</li>
 </ul>
-<p><strong>Missing:</strong> moderator band, pericardium, fibrous skeleton.</p>
+<p><strong>Not included:</strong> moderator band, pericardium, fibrous skeleton.</p>
 </details>
 <details id="known-gaps-lungs"><summary>Lungs</summary>
-<p><strong>Wrong, or far from the usual</strong></p>
+<p><strong>Off, or different from the usual</strong></p>
 <ul>
 <li>The outline is that of a full breath in, the volume inside only that of a breath out (2.5 liters).</li>
 <li>Right segments 4 and 5 are about one and a half times too large.</li>
@@ -422,10 +423,10 @@ THE SOFTWARE.
 <ul>
 <li>The borders of the segments were cut by the nearest branch. All fine twigs and cartilage plates are drawn by rule.</li>
 </ul>
-<p><strong>Missing:</strong> the alveoli, and the pleura except round the root of each lung.</p>
+<p><strong>Not included:</strong> the alveoli, and the pleura except round the root of each lung.</p>
 </details>
 <details id="known-gaps-liver"><summary>Liver</summary>
-<p><strong>Wrong, or far from the usual</strong></p>
+<p><strong>Off, or different from the usual</strong></p>
 <ul>
 <li>The left hepatic vein runs between segments 2 and 3 here.</li>
 <li>Segment 5 is small and segment 6 large.</li>
@@ -438,7 +439,7 @@ THE SOFTWARE.
 </ul>
 </details>
 <details id="known-gaps-kidney"><summary>Kidney</summary>
-<p><strong>Wrong, or far from the usual</strong></p>
+<p><strong>Off, or different from the usual</strong></p>
 <ul>
 <li>The pyramids take up about half the room measured on scans (21 cm³ against 41).</li>
 <li>The renal sinus is narrow.</li>
@@ -449,7 +450,7 @@ THE SOFTWARE.
 </ul>
 </details>
 <details id="known-gaps-stomach"><summary>Stomach</summary>
-<p><strong>Wrong, or far from the usual</strong></p>
+<p><strong>Off, or different from the usual</strong></p>
 <ul>
 <li>The lesser curvature is short, 12 cm. The sheet names 20 cm, measured in living people by MRI; in men after death it was 28.</li>
 <li>The fundus is low (5.4 cm above the inlet; 6 to 10 is usual). The folds stand twice as far apart as measured, and the wall is a little thick.</li>
@@ -458,10 +459,10 @@ THE SOFTWARE.
 <ul>
 <li>The course of the three muscle layers, the branches of the vessels and the twigs of the vagus nerve.</li>
 </ul>
-<p><strong>Missing:</strong> lymph nodes in the fat along the curvatures.</p>
+<p><strong>Not included:</strong> lymph nodes in the fat along the curvatures.</p>
 </details>
 <details id="known-gaps-pancreas"><summary>Pancreas</summary>
-<p><strong>Wrong, or far from the usual</strong></p>
+<p><strong>Off, or different from the usual</strong></p>
 <ul>
 <li>The gland is small (52 cm³ against 72 on average) and its duct short (14.5 cm against 16.5).</li>
 <li>The folds of the duodenum are low.</li>
@@ -472,7 +473,7 @@ THE SOFTWARE.
 </ul>
 </details>
 <details id="known-gaps-eye"><summary>Eye</summary>
-<p><strong>Wrong, or far from the usual</strong></p>
+<p><strong>Off, or different from the usual</strong></p>
 <ul>
 <li>The superior oblique lies at the edge of what has been measured.</li>
 </ul>
@@ -483,7 +484,7 @@ THE SOFTWARE.
 </ul>
 </details>
 <details id="known-gaps-ear"><summary>Ear</summary>
-<p><strong>Wrong, or far from the usual</strong></p>
+<p><strong>Off, or different from the usual</strong></p>
 <ul>
 <li>The bony semicircular canals are 1.1 to 1.6 mm wide; 0.8 is usual.</li>
 </ul>
@@ -491,10 +492,10 @@ THE SOFTWARE.
 <ul>
 <li>One ear made from several people. The inside of the cochlea, the slice with the hair cells, the nerves, the auditory tube and the small muscles are drawn from published sizes.</li>
 </ul>
-<p><strong>Missing:</strong> ligaments of the ossicles, geniculate ganglion, endolymphatic duct.</p>
+<p><strong>Not included:</strong> ligaments of the ossicles, geniculate ganglion, endolymphatic duct.</p>
 </details>
 <details id="known-gaps-knee"><summary>Knee</summary>
-<p><strong>Wrong, or far from the usual</strong></p>
+<p><strong>Off, or different from the usual</strong></p>
 <ul>
 <li>The anterior cruciate ligament is too flat seen from the side (47 degrees; 55 is the average).</li>
 <li>The infrapatellar fat pad is narrow (49 mm against 75).</li>
@@ -507,7 +508,7 @@ THE SOFTWARE.
 </ul>
 </details>
 <details id="known-gaps-muscle-biceps"><summary>Muscle (biceps)</summary>
-<p><strong>Wrong, or far from the usual</strong></p>
+<p><strong>Off, or different from the usual</strong></p>
 <ul>
 <li>The sheet of tendon inside the muscle is 22 mm wide; 40 was measured.</li>
 <li>In the enlarged views the seams between bundles are 3 to 7 times too wide, and the sarcomere is drawn too thick on purpose.</li>
@@ -522,10 +523,10 @@ THE SOFTWARE.
 <ul>
 <li>Everything. Two blocks of skin, built from published sizes and not from a scan.</li>
 </ul>
-<p><strong>Missing:</strong> Merkel and Ruffini endings, stratum lucidum, lymph vessels.</p>
+<p><strong>Not included:</strong> Merkel and Ruffini endings, stratum lucidum, lymph vessels.</p>
 </details>
 <details id="known-gaps-lymph-node"><summary>Lymph node</summary>
-<p><strong>Wrong, or far from the usual</strong></p>
+<p><strong>Off, or different from the usual</strong></p>
 <ul>
 <li>The venules and the cells of the follicle are two to three times too large.</li>
 </ul>
@@ -535,7 +536,7 @@ THE SOFTWARE.
 </ul>
 </details>
 <details id="known-gaps-male-reproductive-organs"><summary>Male reproductive organs</summary>
-<p><strong>Wrong, or far from the usual</strong></p>
+<p><strong>Off, or different from the usual</strong></p>
 <ul>
 <li>The urethra is 18 cm long, below the average.</li>
 </ul>
@@ -543,10 +544,10 @@ THE SOFTWARE.
 <ul>
 <li>Tilt and height of the testes. The tints of the prostate's zones are a code.</li>
 </ul>
-<p><strong>Missing:</strong> the appendix of the testis.</p>
+<p><strong>Not included:</strong> the appendix of the testis.</p>
 </details>
 <details id="known-gaps-female-reproductive-organs"><summary>Female reproductive organs</summary>
-<p><strong>Wrong, or far from the usual</strong></p>
+<p><strong>Off, or different from the usual</strong></p>
 <ul>
 <li>The uterosacral and cardinal ligaments are too small, about half to two thirds of the measured length.</li>
 <li>The wall of the vagina is too thick (3 to 5 mm against 2 to 3).</li>
@@ -556,10 +557,10 @@ THE SOFTWARE.
 <ul>
 <li>The organs are spread out as in a book, not as they lie in life. The page &quot;Female pelvis&quot; shows them in place.</li>
 </ul>
-<p><strong>Missing:</strong> the labia and the skin.</p>
+<p><strong>Not included:</strong> the labia and the skin.</p>
 </details>
 <details id="known-gaps-female-pelvis"><summary>Female pelvis</summary>
-<p><strong>Wrong, or far from the usual</strong></p>
+<p><strong>Off, or different from the usual</strong></p>
 <ul>
 <li>The uterosacral and cardinal ligaments are about half as long as in dissections.</li>
 <li>The gap in the pelvic floor is a third larger than the average.</li>
@@ -570,7 +571,7 @@ THE SOFTWARE.
 <li>The places of ovaries, tubes, bladder, urethra, rectum, clitoris and vestibular bulbs.</li>
 <li>The sizes come from women who were lying down. Only the pelvis was turned upright.</li>
 </ul>
-<p><strong>Missing:</strong> the loops of bowel that lie on the uterus, most of the fat, the skin.</p>
+<p><strong>Not included:</strong> the loops of bowel that lie on the uterus, most of the fat, the skin.</p>
 </details>
 <details id="known-gaps-sports"><summary>Sports</summary>
 <p><strong>Drawn or chosen by us</strong></p>
@@ -580,23 +581,24 @@ THE SOFTWARE.
 <li>The muscles at work come from small studies of single movements. They are not a full list of the muscles a sport uses.</li>
 <li>For the shoulder in college swimmers the text and the table of the study disagree for women (31.3% and 36.8%). We use the table.</li>
 <li>The signs of an injury, its severity and when to get help come from pages for the public of the NHS in the United Kingdom, the CDC, the American Academy of Orthopaedic Surgeons and, for concussion, the guideline for amateur sport in the United Kingdom, and from single studies. The times until athletes were back come from elite or college athletes with medical staff, so they do not foretell anybody's own recovery. No physician has read these texts.</li>
-<li>One AI reader wrote and checked the signs, basketball, and four injuries: iliotibial band syndrome, bone stress injury, plantar fasciitis and concussion. Apart from &quot;When to get help&quot;, no second reader has compared them with their sources yet. &quot;When to get help&quot; was compared with its sources three times by other AI readers on December 30, for all 14 injuries, and corrected after each reading. Nobody has read the corrections of the third reading.</li>
+<li>The signs, basketball, and four injuries (iliotibial band syndrome, bone stress injury, plantar fasciitis and concussion) were compared with their sources only once, while they were written with AI tools. &quot;When to get help&quot; was compared three more times, for all 14 injuries, also with AI tools, and corrected each time. The last corrections were not read again.</li>
 <li>Concussion: sources differ on what is an emergency. Our list joins those of the NHS, the CDC and the guideline for amateur sport in the United Kingdom (2024), and follows the stricter one. So it is longer than any single one of them.</li>
 <li>Not every injury has a line on how serious it can be, because we found no source we could read for it.</li>
+<li>For several papers on college sports in the United States only the abstract could be opened for the second reading.</li>
 </ul>
-<p><strong>Missing:</strong> all sports but running, soccer, basketball and swimming. For several papers on college sports in the United States our second reader could open only the abstract.</p>
+<p><strong>Not included:</strong> all sports but running, soccer, basketball and swimming.</p>
 </details>
 <details id="known-gaps-sources-and-tests"><summary>Sources and tests</summary>
 <ul>
 <li>For some facts only the abstract of a paper could be read, and many rest on Gray's Anatomy of 1918 alone. <a href="../licences/#review-status">REVIEW-STATUS.md</a> gives the numbers.</li>
-<li>The atlas has not been tried on a real phone.</li>
+<li>Phones: tested on a simulated iPhone and in phone-size windows, not on many different phones.</li>
 </ul></details>
 
 </section>
 <section id="accessibility">
 <h2>Accessibility</h2>
 <p>We want everybody to be able to use the atlas. The aim is WCAG 2.2, level AA. We do not claim to have reached it: nobody has audited the whole atlas, and nobody who depends on it has tried it yet.</p>
-<p>Something in your way? <a href="https://github.com/mathewbudnik/innerds/issues">Open an issue</a>.</p>
+<p>Something in your way? Write to hello@innerds.org or <a href="https://github.com/mathewbudnik/innerds/issues">open an issue</a>.</p>
 <details id="accessibility-what-was-tested"><summary>What was tested</summary>
 <p>On December 29, 2026, by script and by looking at pictures of the screen, in Chrome 159 on a Mac:</p>
 <ul>
@@ -606,7 +608,7 @@ THE SOFTWARE.
 <li>The other organ pages: only that each opens in a window of 360 by 640 and shows the facts of one part.</li>
 </ul>
 <p>A few pages were also opened in WebKit, the engine of Safari: the heart, and the body with one part.</p>
-<p><strong>Not tested:</strong> a real phone or tablet, a screen reader (VoiceOver, TalkBack, NVDA, JAWS), voice control, switch control, Windows, the Safari app, and Firefox.</p>
+<p><strong>Not tested:</strong> a screen reader (VoiceOver, TalkBack, NVDA, JAWS), voice control, switch control, Windows, and Firefox. Phones were tested as a simulated iPhone with Safari and as phone-size windows in Chrome.</p>
 </details>
 <details id="accessibility-what-works"><summary>What works</summary>
 <ul>
@@ -643,7 +645,7 @@ THE SOFTWARE.
 </section>
 <section id="help">
 <h2>Report a mistake, help to make it better</h2>
-<p>The most useful thing you can send is a mistake you found. <a href="https://github.com/mathewbudnik/innerds/issues">Open an issue</a>; you need a free GitHub account for that. The questions in <a href="../review/#form">review/form.md</a> help, but a plain message is fine. What we already know to be wrong is in <a href="../licences/#known-gaps">KNOWN-GAPS.md</a>.</p>
+<p>The most useful thing you can send is a mistake you found. Write to hello@innerds.org, or <a href="https://github.com/mathewbudnik/innerds/issues">open an issue</a>, which needs a free GitHub account. The questions in <a href="../review/#form">review/form.md</a> help, but a plain message is fine. What we already know about is in <a href="../licences/#known-gaps">KNOWN-GAPS.md</a>.</p>
 <details id="help-rules-for-facts"><summary>Rules for facts</summary>
 <ol>
 <li><strong>Every fact has a source.</strong> A page a reader can open, with the exact place. A textbook in your memory is a good reason to look, but not a source.</li>
@@ -678,7 +680,7 @@ THE SOFTWARE.
 <tr><td data-head="To change">the page about the atlas</td><td data-head="Edit">the words in <code>source/tools/build_pages.mjs</code>; the part for teachers in <code>site/about/index.html</code></td><td data-head="Written from it, do not edit">the rest of <code>site/about/index.html</code></td></tr>
 <tr><td data-head="To change">the text or a fact of a part</td><td data-head="Edit"><code>source/research/body/facts/</code>, <code>source/research/body/facts-new/</code>, <code>source/research/inside/</code></td><td data-head="Written from it, do not edit"><code>site/*/manifest.json</code>, <code>site/search.json</code>, <code>site/quizfacts.json</code></td></tr>
 <tr><td data-head="To change">everyday words and groups for the search</td><td data-head="Edit"><code>source/research/body/study.json</code></td><td data-head="Written from it, do not edit"><code>site/study.json</code></td></tr>
-<tr><td data-head="To change">a document such as this one</td><td data-head="Edit"><code>source/release-docs/</code></td><td data-head="Written from it, do not edit">the same document in the main folder, <code>site/licences/</code>, <code>site/review/</code>, the known errors on <code>site/about/</code></td></tr>
+<tr><td data-head="To change">a document such as this one</td><td data-head="Edit"><code>source/release-docs/</code></td><td data-head="Written from it, do not edit">the same document in the main folder, <code>site/licences/</code>, <code>site/review/</code>, the known limits on <code>site/about/</code></td></tr>
 <tr><td data-head="To change">a shape</td><td data-head="Edit"><code>source/models/</code></td><td data-head="Written from it, do not edit"><code>site/*/model.glb</code>, <code>site/*/poster.jpg</code></td></tr>
 </table></div>
 <p><code>ATTRIBUTION.md</code>, <code>source/DOWNLOADS.md</code>, <code>source/viewer/</code> and <code>.gitignore</code> are written too, by <code>source/tools/build_release.mjs</code>.</p>

@@ -83,20 +83,31 @@ a.field {
   width: var(--w, 80cqw);
   height: auto;
   transform: translate(-50%, -50%) rotate(var(--r, 0deg));
-  transition: transform 500ms cubic-bezier(0.2, 0.7, 0.2, 1), opacity 250ms linear;
+  transition: transform 360ms cubic-bezier(0.32, 0.72, 0, 1), opacity 250ms linear;
 }
 @media (scripting: enabled) {
   .field img:not(.in) { opacity: 0; }
 }
 /* a stray sliver of another part, cut off the edge of the picture */
 .heart img { clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 0 45.9%, 10.2% 45.9%, 12.3% 43.2%, 0 43.2%); }
-.field:is(:hover, :focus-visible) img {
+.field:focus-visible img {
   transform: translate(-50%, -50%) rotate(calc(var(--r, 0deg) + var(--turn, 3deg))) scale(var(--grow, 1.05));
 }
 :is(.quiz, .sports) { /* no organ to move: the field itself answers */
   transition: background-color 150ms linear, color 150ms linear;
 }
-@media (hover: hover) { /* on a phone it would stay dark after a tap */
+@media (hover: hover) { /* on a phone it would stay so after a tap */
+  .field:hover img {
+    transform: translate(-50%, -50%) rotate(calc(var(--r, 0deg) + var(--turn, 3deg))) scale(var(--grow, 1.05));
+  }
+  .go:hover {
+    background: var(--cobalt);
+  }
+  .more li a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 0.08em;
+    text-underline-offset: 0.12em;
+  }
   :is(a.quiz, a.sports):hover {
     background: var(--ink);
     color: #fff;
@@ -186,9 +197,7 @@ a.field:focus-visible {
   text-decoration: none;
   transition: background-color 150ms linear;
 }
-.go:hover {
-  background: var(--cobalt);
-}
+
 .status {
   margin-top: 14px;
   font-size: 16px;
@@ -235,11 +244,6 @@ a.field:focus-visible {
   font-weight: 400;
   line-height: 1.25;
   letter-spacing: 0;
-}
-.more li a:hover {
-  text-decoration: underline;
-  text-decoration-thickness: 0.08em;
-  text-underline-offset: 0.12em;
 }
 .big {
   text-wrap: balance;
@@ -347,6 +351,10 @@ a.heart { overflow: visible; } /* the one that leans over its border */
   .big { font-size: 3.6vw; }
 }
 
+/* a phone on its side: no words under the notch */
+:is(.name, .brain, .quiz, .kidney, .liver, .lungs, .knee, .stomach, .more, .foot) {
+  padding-left: max(var(--pad), env(safe-area-inset-left));
+}
 /* a phone on its side: the button stays on the first screen */
 @media (max-height: 480px) and (max-width: 1023px) {
   .name h1 { margin-top: 4px; font-size: 26vh; }
@@ -357,4 +365,15 @@ a.heart { overflow: visible; } /* the one that leans over its border */
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
   .field:is(:hover, :focus-visible) img { transform: translate(-50%, -50%) rotate(var(--r, 0deg)); }
+}
+
+/* From page to page the picture fades over instead of flashing from bright to dark. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 200ms;
+  }
 }

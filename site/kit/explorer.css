@@ -47,11 +47,14 @@
   --accent-ink: #0e1a21;
   --wrong: #f0a63c;
   --rest: #8b8b92;
-  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
-  --sheet-ms: 320ms;
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
+  --sheet-ms: 360ms;
   --font: "Chivo", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
+html {
+  -webkit-text-size-adjust: 100%;
+}
 html,
 body {
   margin: 0;
@@ -66,7 +69,7 @@ body {
 
 .ex {
   position: fixed;
-  inset: 0;
+  inset: 0 env(safe-area-inset-right) 0 env(safe-area-inset-left);
   overflow: hidden;
   overflow: clip; /* not even a script can scroll it */
   background: var(--bg);
@@ -548,7 +551,8 @@ body {
   border: 0;
   border-top: 1px solid var(--hair);
   border-radius: 28px 28px 0 0;
-  box-shadow: 0 -18px 40px rgb(0 0 0 / 0.45);
+  --skirt: 0 220px 0 var(--sheet), 0 440px 0 var(--sheet), 0 660px 0 var(--sheet); /* what shows under it while it goes down to a lower height; its overflow is hidden, so no ::after */
+  box-shadow: 0 -18px 40px rgb(0 0 0 / 0.45), var(--skirt);
   transform: translateY(105%);
   transition: transform var(--sheet-ms) var(--ease);
   user-select: text;
@@ -556,6 +560,13 @@ body {
 }
 .ex[data-sheet] .ex-sheet {
   transform: none;
+}
+.ex-quiz-low::after {
+  content: ""; /* what shows under it while it goes down to a lower height */
+  position: absolute;
+  inset: calc(100% - 1px) 0 auto;
+  height: 100vh;
+  background: var(--sheet);
 }
 .ex-sheet:focus {
   outline: none;
@@ -842,13 +853,48 @@ a.ex-row {
   .ex[data-search] > :is(.ex-view, .ex-strip, .ex-bar, .ex-sheet) {
     visibility: hidden;
   }
+  .ex[data-search] > :is(.ex-view, .ex-bar) {
+    opacity: 0;
+  }
+  .ex-hits,
+  .ex > :is(.ex-top, .ex-bar, .ex-view) {
+    transition: opacity 160ms linear;
+  }
+  .ex-quiz-top {
+    transition: translate var(--sheet-ms) var(--ease);
+  }
+  @starting-style {
+    .ex-hits,
+    .ex > :is(.ex-top, .ex-bar, .ex-view) {
+      opacity: 0;
+    }
+    .ex-quiz-top {
+      translate: 0 -100%;
+    }
+  }
 }
 @media (max-width: 359.98px) {
   .ex-leave span {
     display: none; /* the arrow alone, to leave the search its words */
   }
+  .ex-box .ex-leave {
+    min-width: 44px;
+    justify-content: center;
+  }
   .ex-sys-grid {
     grid-template-columns: 1fr;
+  }
+}
+/* Two columns with little room: a name and its second line fit on two lines. */
+@media (min-width: 360px) and (max-width: 389.98px) {
+  .ex-sys .ex-eye {
+    width: 44px;
+  }
+  .ex-sys .ex-sys-name {
+    padding-left: 8px;
+  }
+  .ex-sys-name small {
+    letter-spacing: -0.02em;
   }
 }
 /* In a quiz the frame is out of sight. */
@@ -932,9 +978,11 @@ a.ex-row {
     max-height: calc(100% - 48px);
     border: 1px solid var(--hair);
     border-radius: 24px;
+    --skirt: 0 0 transparent;
     transform: translateX(calc(100% + 48px));
   }
-  .ex-grab {
+  .ex-grab,
+  .ex-quiz-low::after {
     display: none;
   }
   .ex-sheet-head {
@@ -1002,7 +1050,10 @@ a.ex-row {
   .ex-sheet,
   .ex-strip,
   .ex-labels,
-  .ex-box button {
+  .ex-box button,
+  .ex-hits,
+  .ex-quiz-top,
+  .ex > :is(.ex-top, .ex-bar, .ex-view) {
     transition-duration: 1ms;
     transition-delay: 0s;
   }
@@ -1151,5 +1202,16 @@ a.ex-row {
     max-width: 100%;
     max-height: 130mm;
     margin: 0 auto;
+  }
+}
+
+/* From page to page the picture fades over instead of flashing from bright to dark. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 200ms;
   }
 }

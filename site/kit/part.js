@@ -24,7 +24,7 @@ const MEANS = {
   Reconstruction: 'The shape was rebuilt from published evidence.',
   Schematic: 'The shape is simplified.',
   Approximate: 'The size or the place does not come from a measured drawing.',
-  'Partly modeled': 'A piece of this shape was added or redrawn by us. The note says which.',
+  'Adjusted shape': 'A piece of this shape was added or redrawn by us. The note says which.',
   'False color': 'The color only tells the parts apart.',
 };
 /** "Iliofemoral, pubofemoral and ischiofemoral ligaments": names that share their last words. */
@@ -317,14 +317,15 @@ export function mountPart(atlas) {
       at.scrollIntoView({ block: 'nearest' });
     };
     more.unfold = (then) => {
-      const from = sheet.offsetHeight;
+      const from = sheet.getBoundingClientRect().top;
+      sheet.gliding?.cancel();
       const next = cut ?? more.firstElementChild;
       more.hidden = !more.hidden;
       fit();
       unfold.textContent = more.hidden ? 'More facts' : 'Fewer facts';
       unfold.setAttribute('aria-expanded', String(!more.hidden));
       if (!more.hidden) then ? then() : readOn(next);
-      if (!reduced) sheet.animate({ height: [`${from}px`, `${sheet.offsetHeight}px`], maxHeight: ['none', 'none'] }, { duration: 320, easing: 'cubic-bezier(0.2, 0.8, 0.2, 1)' });
+      atlas.glide(sheet, from);
     };
     const unfold = el('button', { class: 'ex-unfold', type: 'button', 'aria-expanded': 'false', onclick: () => more.unfold() }, 'More facts');
 
@@ -340,7 +341,8 @@ export function mountPart(atlas) {
       const facts = [...body.querySelectorAll('.ex-core > .ex-fact')];
       cut = facts.find((r, i) => i && r.getBoundingClientRect().bottom > bottom + 1);
       const upTo = (r) => Math.round(sheet.offsetHeight - (bottom - r.getBoundingClientRect().top));
-      const most = root.clientHeight - 48;
+      const low = root.clientHeight < 700 && !atlas.wide(); // a small phone: the part itself has to stay in sight
+      const most = low ? root.clientHeight * 0.7 : root.clientHeight - 48;
       if (cut && upTo(cut) > most) cut = facts[0]; // the first fact in full, if the window is high enough for it; else the text alone
       if (cut) sheet.style.maxHeight = `${Math.min(most, upTo(cut))}px`;
       const words = body.querySelector(':scope > .ex-text');
@@ -352,6 +354,7 @@ export function mountPart(atlas) {
     };
 
     const page = pageOf(p);
+    more.fit = fit;
     const enter = page && !atlas.inside ? inside(p, 'Look inside') : null;
     const acts = p.objects.length
       ? el(
@@ -484,6 +487,7 @@ export function mountPart(atlas) {
 
   /** The point whose dot or name a tap there would choose. The frame asks this before it looks for a shape. */
   atlas.pointAt = (x, y) => {
+    x -= root.offsetLeft; // the dots are counted from the edge of the stage
     let best = null;
     let reach = FINGER;
     for (const { p, at, box } of dots) {
@@ -496,6 +500,15 @@ export function mountPart(atlas) {
   const light = (id) => {
     for (const d of dots) d.node.toggleAttribute('data-lit', d.p.id === id);
   };
+  atlas.on('resize', () => {
+    const rest = root.querySelector('.ex-sheet .ex-rest');
+    if (!rest?.fit || state.sheet !== 'part') return;
+    const body = rest.parentNode;
+    const { scrollTop } = body;
+    rest.fit();
+    body.scrollTop = scrollTop;
+    atlas.refit();
+  });
   root.querySelector('.ex-stage').addEventListener('pointermove', (e) => e.pointerType !== 'touch' && light(e.buttons ? null : atlas.pointAt(e.clientX, e.clientY)));
 
   atlas.on('change', () => {

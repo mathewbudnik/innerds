@@ -31,6 +31,6 @@ const rank = (c) => (ORDER.includes(c) ? ORDER.indexOf(c) : ORDER.length);
 subjects.sort((a, b) => rank(a.category) - rank(b.category) || a.order - b.order || a.title.localeCompare(b.title));
 const read = JSON.parse(fs.readFileSync(path.join(web, 'review.json'), 'utf8')).pages; // written by tools/build_review.mjs, which has to run first
 const unread = subjects.reduce((n, s) => n + (read[s.id]?.second_reader.open ?? 0), 0);
-const note = `Most facts were compared with their sources by a second AI reader.${unread ? ` ${unread} are still open.` : ''} Not yet reviewed by an anatomist.`;
+const note = `Most facts were compared with their sources a second time, with AI tools.${unread ? ` ${unread} are still open.` : ''} Not yet reviewed by an anatomist.`;
 fs.writeFileSync(path.join(web, 'subjects.json'), JSON.stringify({ note, subjects }, null, 2) + '\n');
 console.log(`subjects.json: ${subjects.length} subjects`, subjects.map((s) => s.id).join(', '));

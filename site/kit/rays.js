@@ -5,7 +5,7 @@ import * as THREE from 'three';
 const LEAF = 8; // triangles in the smallest boxes
 const trees = new WeakMap();
 
-function treeOf(geometry) {
+export function treeOf(geometry) {
   let tree = trees.get(geometry);
   if (tree) return tree;
   const at = geometry.attributes.position;

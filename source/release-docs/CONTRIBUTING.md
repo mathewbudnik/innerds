@@ -1,6 +1,6 @@
 # Help to make it better
 
-The most useful thing you can send is a mistake you found. [Open an issue](https://github.com/mathewbudnik/innerds/issues); you need a free GitHub account for that. The questions in [review/form.md](review/form.md) help, but a plain message is fine. What we already know to be wrong is in [KNOWN-GAPS.md](KNOWN-GAPS.md).
+The most useful thing you can send is a mistake you found. Write to hello@innerds.org, or [open an issue](https://github.com/mathewbudnik/innerds/issues), which needs a free GitHub account. The questions in [review/form.md](review/form.md) help, but a plain message is fine. What we already know about is in [KNOWN-GAPS.md](KNOWN-GAPS.md).
 
 ## Rules for facts
 
@@ -35,7 +35,7 @@ Many files here are written by a script. A change in one of those is lost at the
 | the page about the atlas | the words in `source/tools/build_pages.mjs`; the part for teachers in `site/about/index.html` | the rest of `site/about/index.html` |
 | the text or a fact of a part | `source/research/body/facts/`, `source/research/body/facts-new/`, `source/research/inside/` | `site/*/manifest.json`, `site/search.json`, `site/quizfacts.json` |
 | everyday words and groups for the search | `source/research/body/study.json` | `site/study.json` |
-| a document such as this one | `source/release-docs/` | the same document in the main folder, `site/licences/`, `site/review/`, the known errors on `site/about/` |
+| a document such as this one | `source/release-docs/` | the same document in the main folder, `site/licences/`, `site/review/`, the known limits on `site/about/` |
 | a shape | `source/models/` | `site/*/model.glb`, `site/*/poster.jpg` |
 
 `ATTRIBUTION.md`, `source/DOWNLOADS.md`, `source/viewer/` and `.gitignore` are written too, by `source/tools/build_release.mjs`.

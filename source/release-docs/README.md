@@ -6,7 +6,7 @@ A free anatomy atlas for students and teachers. It has {{pages}} pages: a whole 
 
 ![Innerds: the human body in 3D](site/share.jpg)
 
-**Not yet reviewed by an anatomist. Not yet tried with students.** What has been checked, page by page, is in [REVIEW-STATUS.md](REVIEW-STATUS.md).
+A project by Mathew Budnik. Every fact names its source, so you can check it. No anatomist has reviewed it so far. If you are one, please [take a look](review/quick.md) or write to hello@innerds.org. What has been checked, page by page, is in [REVIEW-STATUS.md](REVIEW-STATUS.md).
 
 ## What it is
 
@@ -24,13 +24,13 @@ There is no account, no advertising and no tracking by us. The host, Cloudflare,
 
 ## What it is not
 
-- It is no medical advice. Do not use it for diagnosis, treatment, planning an operation or emergencies. Ask a health professional.
-- It is no promise of better grades. No study has tested this atlas.
-- It is not everybody's body. The whole body is one man's, and bodies differ. A woman's organs have their own pages. The breast is not in the atlas yet.
-- Not everything is a scan. Some parts are drawn after measurements, some by rule. Their sheet says "Schematic", "Approximate", "Reconstruction" or "Partly modeled", and the notes under More, About say more.
+- It is not medical advice. Do not use it for diagnosis, treatment, planning an operation or emergencies. Ask a health professional.
+- It is not a promise of better grades. No study has tested this atlas.
+- It is not everybody's body. The whole body is one man's, and bodies differ. A woman's organs have their own pages. The breast is not included.
+- Not everything is a scan. Some parts are drawn after measurements, some by rule. Their sheet says "Schematic", "Approximate", "Reconstruction" or "Adjusted shape", and the notes under More, About say more.
 - The makers of the sources have not reviewed or endorsed it.
 
-The texts, and most of the shapes that are not from a scan, were made with the help of AI tools. A second AI reader compared most of the facts with their sources; facts without a record of that: {{open}}. No physician or teacher has looked at them yet.
+The idea, the direction and the calls on what goes in, how it looks and how it works are Mathew's. AI tools helped a lot along the way: with researching and writing the texts, building most of the shapes that are not from a scan, and comparing most of the facts with their sources a second time. No physician or teacher has reviewed them so far.
 
 ## The pages
 
@@ -48,11 +48,11 @@ python3 -m http.server 8000 --directory site
 
 Then open http://localhost:8000 in a browser. It works without the internet. To put it online, copy `site/` to any web host. Nothing has to run there.
 
-It has been tested in Chrome on a Mac, in windows as large as a phone and as a computer. A few pages were also looked at in WebKit, the engine of Safari. It has not been tried on a real phone. See [ACCESSIBILITY.md](ACCESSIBILITY.md).
+It has been tested in Chrome on a Mac, in windows as large as a phone and as a computer. On the phone side it was tested in Safari on a simulated iPhone. See [ACCESSIBILITY.md](ACCESSIBILITY.md).
 
 ## How it is built
 
-Plain JavaScript and [three.js](https://threejs.org), with no build step for the site. The models are made with Python and Blender, starting from open scans and published measurements. [source/BUILD.md](source/BUILD.md) tells how to make them again. What is wrong or missing in the models is listed in [KNOWN-GAPS.md](KNOWN-GAPS.md).
+Plain JavaScript and [three.js](https://threejs.org), with no build step for the site. The models are made with Python and Blender, starting from open scans and published measurements. [source/BUILD.md](source/BUILD.md) tells how to make them again. The known limits of the models are listed in [KNOWN-GAPS.md](KNOWN-GAPS.md).
 
 ## Licenses
 
@@ -70,4 +70,4 @@ Add the name of the page if you mean one page. [CITATION.cff](CITATION.cff) hold
 
 ## Report a mistake
 
-Please do. [Open an issue](https://github.com/mathewbudnik/innerds/issues). It is public, and you need a free GitHub account for that. For now there is no other way. Tell us the page, the part, what is wrong, and your source if you have one. [review/form.md](review/form.md) has the questions. More in [CONTRIBUTING.md](CONTRIBUTING.md).
+Please do. [Open an issue](https://github.com/mathewbudnik/innerds/issues). It is public, and you need a free GitHub account for that. Or write to hello@innerds.org. Tell us the page, the part, what is wrong, and your source if you have one. [review/form.md](review/form.md) has the questions. More in [CONTRIBUTING.md](CONTRIBUTING.md).

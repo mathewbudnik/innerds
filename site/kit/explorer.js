@@ -9,7 +9,7 @@ import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { amend, tissue } from './tissue.js';
-import { raycast } from './rays.js';
+import { raycast, treeOf } from './rays.js';
 import { DEEP, measure, threads } from './threads.js';
 import { HOME, LICENCES, NAME, STATUS, day, el, hueOf, icon, lower, read, stem, store } from './atlas.js';
 import { mountSystems } from './systems.js';
@@ -41,6 +41,7 @@ const GLIDE = 0.08; // the share of a turn's leftover speed spent each sixtieth 
 const ZOOM = 0.72; // one step nearer leaves this share of the distance
 const HEIGHTS = 24; // how many levels a model's outline is measured at
 const MEASURED = 40000; // vertices looked at to measure it; with more than that, an even selection
+const [SLIDE, EASE] = [360, 'cubic-bezier(0.32, 0.72, 0, 1)']; // how a sheet moves, in ms: --sheet-ms and --ease of the stylesheet
 const FADE_MS = 240; // how long a system takes to appear or clear away
 const GLASS_MS = 320; // how long a part takes to turn to glass, or back
 const GLOW_MS = 110; // how long the part under the mouse takes to light up, or to go out again
@@ -365,18 +366,28 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   let trail = []; // the sheets a link was tapped in, the last one last: going back leads through them
   let coming = null; // the trail of the sheet that a link is about to open
   let before = null; // the view that comes back then: { target, distance, clear: what the view block took of the room }
+  let fitWas = 0; // how far away the whole just fitted before the sheet opened
+  let resized = false; // the window has changed its shape since
   const unframe = () => {
     if (!before) return;
     state.goal = { target: before.target, distance: before.distance };
     slots.view.dataset.clear = before.clear;
     before = null;
   };
+  /** On a phone a block at the bottom edge that has just changed its height goes there from where its top edge was seen, instead of jumping. */
+  const glide = (node, top) => {
+    node.gliding?.cancel();
+    const from = top - (root.getBoundingClientRect().bottom - node.offsetHeight);
+    if (!wide() && !reduced && Math.abs(from) >= 1) node.gliding = node.animate({ transform: [`translateY(${from}px)`, 'none'] }, { duration: SLIDE, easing: EASE });
+  };
   const FIELDS = new Set(['part', 'group', 'quiz', 'sports']); // the sheets whose head is a field of color
   const openSheet = (kind, { title, sub, body, foot, over = false, frame = false, fit, hue }) => {
+    if (!state.sheet) [fitWas, resized] = [stands ? fitDistance(restSphere, elevationNow()) : 0, false];
     [trail, coming] = [coming ?? [], null];
     if (!frame) unframe();
     else if (stands) before ??= { ...bound(), clear: slots.view.dataset.clear };
     hovered = null; // the row the mouse was on goes
+    const { top } = sheetEl.getBoundingClientRect();
     for (const step of [steps.search, steps.pad]) if (step.open()) step.close();
     const active = document.activeElement;
     const byKey = root.contains(active) && active.closest('a, button, input, [tabindex="-1"]'); // not the stage: whoever steers the model by keys goes on doing so
@@ -396,8 +407,9 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     root.dataset.sheet = kind;
     sheetEl.dataset.hue = hue ?? hueOf(kind, manifest.id);
     sheetEl.toggleAttribute('data-field', FIELDS.has(kind));
-    sheetEl.style.maxHeight = '';
+    Object.assign(sheetEl.style, { height: '', maxHeight: '', transitionDuration: '' });
     fit?.();
+    if (top < root.clientHeight) glide(sheetEl, top); // seen already
     sheetEl.inert = false;
     cover();
     if (over || (frame && !stands)) delete sheetEl.dataset.clear;
@@ -411,6 +423,17 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     hovered = null;
     trail = [];
     const inHand = sheetEl.contains(document.activeElement);
+    const stayed = before || !('clear' in sheetEl.dataset); // the view is to be as it was
+    if (!wide()) {
+      const { top } = sheetEl.getBoundingClientRect();
+      Object.assign(sheetEl.style, { height: `${sheetEl.offsetHeight}px`, maxHeight: 'none' }); // it leaves as high as it stood
+      if (sheetEl.gliding?.playState === 'running') { // closed on its way: it leaves from where it is
+        sheetEl.gliding.cancel();
+        Object.assign(sheetEl.style, { transition: 'none', transform: `translateY(${top - (root.getBoundingClientRect().bottom - sheetEl.offsetHeight)}px)` });
+        sheetEl.getBoundingClientRect();
+        Object.assign(sheetEl.style, { transition: '', transform: '' });
+      }
+    }
     state.sheet = null;
     delete root.dataset.sheet;
     delete sheetEl.dataset.clear;
@@ -419,29 +442,41 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     if (inHand) hand(opener);
     unframe();
     refit();
+    if (resized && fitWas && stayed && !state.quiet) { // as large a share of the model as before, in the window as it is now
+      const { target, distance } = bound();
+      state.goal = { target, distance: (distance * fitDistance(restSphere, elevationNow())) / fitWas };
+    }
+    resized = false;
     changed();
   };
   // On a phone the sheet can be pulled down by its handle or heading to close it.
-  const pull = { id: null, y: 0, t: 0, dy: 0, v: 0 };
+  const pull = { id: null, y: 0, dy: 0, moves: [] };
   sheetEl.addEventListener('pointerdown', (e) => {
     if (wide() || reduced || !e.target.closest('.ex-grab, .ex-sheet-head') || e.target.closest('button, a')) return;
-    Object.assign(pull, { id: e.pointerId, y: e.clientY, t: e.timeStamp, dy: 0, v: 0 });
+    const dy = Math.max(0, sheetEl.getBoundingClientRect().top - (root.getBoundingClientRect().bottom - sheetEl.offsetHeight)); // taken hold of while it is on its way: from there
+    Object.assign(pull, { id: e.pointerId, y: e.clientY - dy, dy, moves: [] });
     sheetEl.setPointerCapture(e.pointerId);
-    sheetEl.style.transition = 'none';
+    sheetEl.gliding?.cancel();
+    Object.assign(sheetEl.style, { transition: 'none', transform: `translateY(${dy}px)` });
   });
   sheetEl.addEventListener('pointermove', (e) => {
     if (e.pointerId !== pull.id) return;
     const dy = Math.max(0, e.clientY - pull.y);
-    if (e.timeStamp > pull.t) pull.v = ((dy - pull.dy) / (e.timeStamp - pull.t)) * 1000;
-    Object.assign(pull, { dy, t: e.timeStamp });
-    sheetEl.style.transform = `translateY(${dy * 0.7}px)`;
+    pull.dy = dy;
+    pull.moves.push({ t: e.timeStamp, dy });
+    sheetEl.style.transform = `translateY(${dy}px)`;
   });
   const drop = (e) => {
     if (e.pointerId !== pull.id) return;
     pull.id = null;
     sheetEl.style.transition = '';
+    const last = pull.moves.filter((m) => e.timeStamp - m.t < 80); // held still before it was let go, it has no speed
+    const v = last.length > 1 ? (last.at(-1).dy - last[0].dy) / Math.max(1, last.at(-1).t - last[0].t) : 0; // px a ms
+    if (e.type === 'pointerup' && (v > 0.5 || (pull.dy > 90 && v > -0.1))) {
+      if (v > 0.5) sheetEl.style.transitionDuration = `${Math.round(clamp((2.25 * (sheetEl.offsetHeight - pull.dy)) / v, 180, SLIDE))}ms`; // it goes on as fast as the finger went: 2.25 is how steeply EASE begins
+      back();
+    }
     sheetEl.style.transform = '';
-    if (e.type === 'pointerup' && (pull.dy > 90 || pull.v > 600)) back();
   };
   sheetEl.addEventListener('pointerup', drop);
   sheetEl.addEventListener('pointercancel', drop);
@@ -482,10 +517,13 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     letGo();
     Object.assign(state, { on: from.on, off: from.off, only: from.only });
     coming = rest;
+    const { top } = sheetEl.getBoundingClientRect();
     if (from.part) select(from.part, { focus: false });
     else openSheet(from.kind, { title: '' });
     sheetEl.replaceChildren(...from.nodes);
     sheetEl.style.maxHeight = from.high;
+    sheetEl.querySelector('.ex-rest')?.fit?.(); // the window may have another shape by now
+    glide(sheetEl, top);
     sheetEl.dataset.hue = from.hue;
     sheetEl.querySelector('.ex-sheet-body').scrollTop = from.scroll;
     refresh();
@@ -549,7 +587,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     // where things are on the screen
     free: () => [free.w * view[0], free.h * view[1]], onScreen: (world) => onScreen(world), screenOf: (id) => screenOf(id), pickAt: (x, y) => pickAt(x, y),
     // the frame
-    openSheet, closeSheet, leap: (go) => (stands ? leap(go) : go()), strip, word, say, hint, refit, steps, stepBack,
+    openSheet, closeSheet, glide, leap: (go) => (stands ? leap(go) : go()), strip, word, say, hint, refit, steps, stepBack,
     more: [], // rows for the More sheet: functions that give a row, or null
     address: {}, // more to say in the address: { name: () => value or null }
     // rows that several sheets use
@@ -584,6 +622,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   function catchUp() {
     const [nodes, high, held] = [[...sheetEl.childNodes], sheetEl.style.maxHeight, document.activeElement];
     const { scrollTop } = sheetEl.querySelector('.ex-sheet-body');
+    const { top } = sheetEl.getBoundingClientRect();
     select(eager.id, eager.how);
     if (parts.get(eager.id).shows) return; // what makes up a joint is known only now
     const acts = sheetEl.querySelector('.ex-sheet-body > .ex-acts'); // Alone, Hide and Look inside came with the model
@@ -593,6 +632,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     const body = sheetEl.querySelector('.ex-sheet-body');
     if (acts) body.prepend(acts);
     body.scrollTop = scrollTop && scrollTop + (acts ? body.children[1].offsetTop - acts.offsetTop : 0); // what one is reading stays where it is
+    glide(sheetEl, top); // not from the height of the fresh sheet
     if (sheetEl.contains(held)) held.focus({ preventScroll: true });
     refit();
   }
@@ -676,6 +716,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   if (manifest.keyLight) {
     const k = manifest.keyLight;
     sun = new THREE.DirectionalLight(k.color ?? '#ffffff', k.intensity ?? 2);
+    sun.layers.enable(1); // it is there in the outline's pass too: a light that comes and goes between two passes makes three.js look up every shader anew
     sun.userData.direction = new THREE.Vector3().setFromSphericalCoords(1, degToRad(90 - (k.elevation ?? 45)), degToRad(k.azimuth ?? 40));
     if (k.shadow && !k.follow) {
       renderer.shadowMap.enabled = true;
@@ -1081,7 +1122,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   const showsFine = () => state.on.has(manifest.threads?.system) && !(laid && state.explode); // the threads stay where they are, so they are not there while the rest is laid out
   // What lies on a part or in it goes along with it, unless the chosen one lies in there too.
   const lensGlass = (p) => Boolean((state.selected ? parts.get(state.selected)?.view : state.lens?.option)?.through?.some((x) => x === p.id || p.own.includes(x))); // what the view of the chosen part, or an option of a lens, looks through
-  const isGlass = (p) => Boolean(p) && !litParts()?.has(p.id) && (lensGlass(p) || front.has(p.on ?? p.id) || !own(p) || (Boolean(p.carrier) && front.has(p.carrier.id) && parts.get(state.selected)?.carrier !== p.carrier));
+  const isGlass = (p, lit = litParts()) => Boolean(p) && !lit?.has(p.id) && (lensGlass(p) || front.has(p.on ?? p.id) || !own(p) || (Boolean(p.carrier) && front.has(p.carrier.id) && parts.get(state.selected)?.carrier !== p.carrier));
 
   // A selection dims everything else and draws an outline round the chosen parts; a system that is not on
   // show dissolves. For both, each part has a twin of its material that draws the same picture darker, by an
@@ -1115,6 +1156,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     return Array.isArray(mesh.userData.orig) ? mesh.userData.orig.map((m) => twinOf(m, p)) : twinOf(mesh.userData.orig, p);
   };
   const sceneryDim = { value: 1 };
+  const dimmed = { id: 'dimmed', dim: sceneryDim, cover: { value: 1 }, wash: { value: new THREE.Vector4(0, 0, 0, 0) }, glow: { value: 0 } }; // stands for every part that is only darkened: they share one material
   const glass = new THREE.ShaderMaterial({
     uniforms: { color: { value: new THREE.Color(manifest.ghostColor ?? '#9cc3d8').convertLinearToSRGB() }, strength: { value: 0 } },
     vertexShader: 'varying vec3 n; varying vec3 v; void main() { vec4 p = modelViewMatrix * vec4(position, 1.0); n = normalMatrix * normal; v = -p.xyz; gl_Position = projectionMatrix * p; }',
@@ -1171,7 +1213,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
       const orig = mesh.userData.orig;
       const plain = (on || state.dim === 0) && (!p || (p.dim.value <= 1 && p.cover.value === 1 && p.wash.value.w === 0 && p.glow.value === 0));
       mesh.visible = !p || (p.seen > 0 && (p.cover.value > 0 || p.glass > 0.5));
-      mesh.material = p?.glass > 0.5 ? glassOf(p) : plain ? orig : twinsOf(mesh);
+      mesh.material = p?.glass > 0.5 ? glassOf(p) : plain ? orig : p && !Array.isArray(orig) && p.dim.value === down && p.cover.value === 1 && p.wash.value.w === 0 && p.glow.value === 0 ? twinOf(orig, dimmed) : twinsOf(mesh);
       mesh.layers.set(0);
       if (((lit && on && state.dim > 0) || p?.glow.value > 0) && (!p?.unlined || (state.lens?.option && !state.lens.option.through))) mesh.layers.enable(1); // layer 1 is what the outline is drawn from; round every twig of a chosen tree it would hide the tree, but in a lens it is what shows through
     }
@@ -1306,7 +1348,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   };
   const labels = [...parts.values()]
     .filter((p) => p.meshes.length && !p.ghost)
-    .map((p) => ({ p, radius: sphereOf(p.objects).radius, spots: null, spot: null, shown: false, node: labelsEl.appendChild(el('div', { class: 'ex-label', 'data-off': '' }, typeof p.label === 'string' ? p.label : (p.short ?? p.name))) }));
+    .map((p) => ({ p, radius: sphereOf(p.objects).radius, spots: null, spot: null, shown: false, node: el('div', { class: 'ex-label' }, typeof p.label === 'string' ? p.label : (p.short ?? p.name)) })); // on the page only while in sight: Safari keeps a layer for each, and nine hundred of them slow down every tap
   /** What to look at for a part: all its pieces while they stand together, else the one in hand; and never closer than leaves some of its surroundings in view. */
   const framed = (p) => {
     const least = sphereAt(state.explode).radius * (manifest.context ?? CONTEXT);
@@ -1318,7 +1360,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   /** What one sees along a line of sight: clear stuff in its place, such as a cornea, gives way to what lies behind it. */
   const firstSeen = (hits) => hits.find((h) => !h.object.userData.clear || parts.get(h.object.userData.partId).lift > 0.5) ?? hits[0];
   /** The tappable meshes in view; glass is left out. */
-  const solidMeshes = () => pickable.filter((m) => m.visible && !isGlass(parts.get(m.userData.partId)));
+  const solidMeshes = (now = litParts()) => pickable.filter((m) => m.visible && !isGlass(parts.get(m.userData.partId), now));
   const sight = new THREE.Raycaster();
   /** Of a joint or a space: spots on what makes it up, near the point itself. */
   const sightsAt = (p) => {
@@ -1385,7 +1427,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   const pieceOf = ({ moves: [{ o, rest }] }) => o.position.clone().sub(rest).toArray().map((x) => (x / restSphere.radius).toFixed(3)).join();
   const aimLabels = () => {
     const placed = [];
-    const taken = [...root.querySelectorAll('.ex-box')].filter((box) => !box.inert).map((box) => box.getBoundingClientRect()).map((r) => [r.left, r.top, r.right, r.bottom]); // no name goes under the buttons
+    const taken = [...root.querySelectorAll('.ex-box')].filter((box) => !box.inert).map((box) => box.getBoundingClientRect()).map((r) => [r.left - root.offsetLeft, r.top, r.right - root.offsetLeft, r.bottom]); // no name goes under the buttons
     const lit = state.lens?.option?.parts; // while a path is lit, only what lies on it has a name, and all of that
     const apart = state.explode > 0 && !laid && !state.named && !lit; // the model in its own pieces: here every piece has a name first
     const room = wide() ? clamp(Math.round((view[0] * view[1]) / NAMES[2]), NAMES[0], NAMES[1]) : 5;
@@ -1422,8 +1464,10 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
       const nearest = [...l.spots].sort((a, b) => a.far - b.far);
       const sixth = Math.ceil(l.spots.length / 6);
       const facing = nearest.slice(0, through(l.p.id) ? undefined : sixth);
-      l.w ??= l.node.offsetWidth;
-      l.h ??= l.node.offsetHeight;
+      if (!l.w) {
+        labelsEl.append(l.node); // to be measured
+        [l.w, l.h] = [l.node.offsetWidth, l.node.offsetHeight];
+      }
       // In order of preference: the middle of the side facing the viewer, the rest of that side from its
       // middle outwards, the part's own middle. A spot is looked at only if the name has room there.
       const first = laid && state.explode ? facing.reduce((a, b) => (b.world.y > a.world.y ? b : a)) : middleSpot(facing); // laid out, the pieces are small: the name stands above its own
@@ -1455,7 +1499,11 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
       [[under, true, 0], [over, false, 1], [over, false, -1], [under, true, 1], [under, true, -1]].some(([spots, low, side]) => stand(spots, 3 * LABEL_LOOKS, low, side));
     }
     for (const l of labels) {
-      l.node.toggleAttribute('data-off', !l.shown);
+      if (!l.shown) {
+        l.node.remove();
+        continue;
+      }
+      if (!l.node.isConnected) labelsEl.append(l.node);
       l.node.toggleAttribute('data-low', Boolean(l.low));
       l.node.style.setProperty('--aside', `${l.aside ?? 0}px`);
     }
@@ -1492,6 +1540,8 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     else camera.setViewOffset(view[0], view[1], state.shift.x, state.shift.y, view[0], view[1]);
   };
   const resize = () => {
+    const was = stands && !state.sheet && !state.quiet && fitDistance(restSphere, elevationNow());
+    if (state.sheet) resized = true;
     const r = stageEl.getBoundingClientRect();
     view = [Math.max(1, r.width), Math.max(1, r.height)];
     renderer.setSize(view[0], view[1], false);
@@ -1505,10 +1555,19 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     cover();
     refit();
     setLimits();
+    if (was) { // in a window of another shape as large a share of the model is seen
+      const k = fitDistance(restSphere, elevationNow()) / was;
+      camera.position.sub(controls.target).multiplyScalar(k).add(controls.target);
+      if (state.goal) state.goal.distance *= k;
+    }
     state.shift.copy(state.shiftGoal);
     applyShift();
     root.dataset.unsettled = '';
     emit('resize');
+    if (!stands) return;
+    renderer.render(scene, camera); // a canvas is empty after a change of size, and would be shown so for one picture
+    if (state.dim > 0) drawOutline();
+    placeLabels();
   };
 
   const timer = new THREE.Timer();
@@ -1524,6 +1583,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     tagEl.toggleAttribute('data-off', !p || state.quiet);
   };
   const lastEye = new THREE.Vector3();
+  const unsorted = [...new Set(pickable.map((m) => m.geometry))];
   let held = false; // a finger or the mouse button is down on the model
   const grip = new THREE.Vector3(); // where the camera stood then
   let partner = null; // during a crossing, the other explorer: it is drawn along with this one, from the same spot
@@ -1553,7 +1613,8 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
         const side = sideApart();
         if (side && stageAt(state.explode) === state.stage) {
           state.owed = Boolean(state.selected); // with a part in hand the turn waits until it is let go
-          if (!state.owed) swing(viewFrom(side.azimuth, side.elevation));
+          if (!state.owed && state.sliding) state.turns = side; // once the finger lifts
+          else if (!state.owed) swing(viewFrom(side.azimuth, side.elevation));
         }
       }
       // A selected part is carried along; the camera goes with it.
@@ -1575,8 +1636,9 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     // While nothing changes there is no need to ask that of nine hundred parts sixty times a second; four times is for what comes unannounced.
     const all = dirty || moving || changed || hovered !== glowing || time - stirred > 250 ? [...parts.values()] : [];
     if (all.length) [stirred, glowing] = [time, hovered];
+    const now = litParts();
     for (const p of all) {
-      const [seen, glazed] = [shown(p) ? 1 : 0, isGlass(p) ? 1 : 0];
+      const [seen, glazed] = [shown(p) ? 1 : 0, isGlass(p, now) ? 1 : 0];
       if (p.seen === seen && p.glass === glazed) continue;
       p.seen = reduced ? seen : clamp(p.seen + ((seen ? 1 : -1) * dt * 1000) / FADE_MS, 0, 1);
       p.glass = reduced ? glazed : clamp(p.glass + ((glazed ? 1 : -1) * dt * 1000) / GLASS_MS, 0, 1);
@@ -1606,7 +1668,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     if (state.goal) {
       const g = state.goal;
       const offset = camera.position.clone().sub(controls.target);
-      const k = reduced ? 1 : 1 - Math.exp((state.follow ? -12 : -5.5) * dt);
+      const k = reduced ? 1 : 1 - Math.exp((state.follow ? -12 : -9) * dt);
       const want = clamp(g.distance, controls.minDistance, controls.maxDistance);
       controls.target.lerp(g.target, k);
       offset.setLength(offset.length() + (want - offset.length()) * k);
@@ -1622,7 +1684,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     controls.dampingFactor = 1 - Math.pow(1 - GLIDE, dt * 60); // the same glide whatever the screen's refresh rate
     const turned = controls.update(dt);
     // At rest: nothing easing, no finger down, and the camera creeping by less than about half a pixel a frame.
-    const resting = !moving && !held && turning === landed && camera.position.distanceTo(lastEye) < 5e-4 * camera.position.distanceTo(controls.target);
+    const resting = !moving && !held && turning === landed && camera.position.distanceTo(lastEye) < 5e-4 * Math.max(1, dt * 60) * camera.position.distanceTo(controls.target) && !unsorted.length;
     lastEye.copy(camera.position);
     if (!resting) {
       if (!('unsettled' in root.dataset)) root.dataset.unsettled = '';
@@ -1633,7 +1695,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
         dirty = true;
         stirred = 0;
       }
-      aimLabels();
+      if (!state.selected) aimLabels(); // they are out of sight then
       emit('rest');
     }
     if (turned || moving || dirty) {
@@ -1651,6 +1713,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
       placeLabels();
       emit('frame');
     }
+    if (!held) for (const end = performance.now() + (moving || turned ? 4 : 12); unsorted.length && performance.now() < end; ) treeOf(unsorted.pop()); // for the first rays, a little in every frame
     partner?.follow(time, pose());
   };
 
@@ -1801,6 +1864,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
       letGo();
       if (amid && named() === BONES) Object.assign(state, amid);
       amid = null;
+      root.dataset.unsettled = ''; // the names are placed again
       if (state.lens) return showLens(state.lens.lens, state.lens.option);
       closeSheet();
       const side = state.owed && state.explode > 0 && sideApart();
@@ -1947,6 +2011,12 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     controls.autoRotate = false;
     if (!state.selected) state.goal = overview(); // frame the whole of it at the size it is about to be
     state.follow = Boolean(state.play); // playing by itself, it takes the camera along
+    state.sliding = sliding;
+    if (!sliding && state.turns) {
+      const side = state.explode > 0 && !state.selected && state.turns;
+      state.turns = null;
+      if (side) swing(viewFrom(side.azimuth, side.elevation));
+    }
     invalidate();
     changed();
   }
@@ -2375,12 +2445,16 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   });
   renderer.domElement.addEventListener('wheel', () => hint(false), { passive: true });
   controls.addEventListener('change', invalidate); // the wheel and a pinch move the camera between frames
-  const watcher = new ResizeObserver(resize);
+  const watcher = new ResizeObserver(() => {
+    const [r, now] = [stageEl.getBoundingClientRect(), renderer.getSize(new THREE.Vector2())];
+    if (Math.max(1, r.width) !== now.x || Math.max(1, r.height) !== now.y) resize(); // not at its first look: that would undo the hand-over from the picture
+  });
   watcher.observe(stageEl);
 
   // ---------------------------------------------------------------- go
   resize();
-  const o = openingView(Number(query.get('explode') ?? query.get('apart')) > 0); // a link to the model taken apart shows it from the side meant for that
+  const opening = () => openingView(Number(query.get('explode') ?? query.get('apart')) > 0); // a link to the model taken apart shows it from the side meant for that
+  let o = opening();
   controls.target.copy(o.target);
   camera.position.copy(o.position);
   state.shift.copy(state.shiftGoal);
@@ -2388,7 +2462,8 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
   if (inside) {
     takePose(inside.pose());
     state.goal = overview();
-  } else if (!reduced && !query.has('still')) {
+  }
+  const settle = () => {
     // The model settles in: it takes the place of its picture, just as large, and goes to its own from there. Without one, or seen from another side, the camera eases the last tenth of the way.
     const r = posterEl?.getBoundingClientRect();
     const { azimuth = 35, elevation = 20 } = systemOf.get(whole)?.view ?? manifest.camera ?? {};
@@ -2398,13 +2473,14 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
       [free.w, free.h, camera.aspect] = [1, POSTER, r.width / r.height];
       start = (fitDistance(restSphere, elevationNow()) * view[1]) / r.height;
       [free.w, free.h, camera.aspect] = was;
-      state.shift.set(view[0] / 2 - (r.left + r.width / 2), view[1] / 2 - (r.top + r.height / 2));
+      state.shift.set(view[0] / 2 - (r.left - root.offsetLeft + r.width / 2), view[1] / 2 - (r.top + r.height / 2));
       applyShift();
       stageEl.style.transition = 'none';
     }
     camera.position.sub(o.target).setLength(start).add(o.target);
     state.goal = { target: o.target.clone(), distance: o.distance };
-  }
+    controls.update();
+  };
   controls.update();
   Object.assign(atlas.three, { renderer, scene, camera, controls, model, invalidate });
   for (const g of (await study)?.groups ?? []) if ((g.page ?? 'body') === manifest.id) groupsOf.set(g.id, g.ids);
@@ -2415,7 +2491,22 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
     await renderer.compileAsync(scene, camera);
     dress();
     await renderer.compileAsync(scene, camera);
+    // What the first tap draws, drawn once out of sight: the outline, the glass, and all but the chosen part darkened.
+    await renderer.compileAsync(new THREE.Scene().add(new THREE.Mesh(edge.geometry, glass), new THREE.Mesh(edge.geometry, edge.material)), camera);
+    for (const mesh of allMeshes) {
+      mesh.material = Array.isArray(mesh.userData.orig) ? twinsOf(mesh) : twinOf(mesh.userData.orig, dimmed);
+      mesh.layers.enable(1);
+    }
+    renderer.render(scene, camera);
+    drawOutline();
+    dress();
   }
+  if (!inside) { // the window may have been turned meanwhile
+    o = opening();
+    camera.position.sub(controls.target).setLength(o.distance).add(o.target);
+    controls.target.copy(o.target);
+  }
+  if (!inside && !reduced && !query.has('still')) settle(); // only now: the picture has been moving meanwhile
   renderer.setAnimationLoop(frame);
   stands = true;
   if (query.has('explode')) setExplode(query.get('explode'));
@@ -2497,7 +2588,7 @@ export async function mountExplorer(root, manifestUrl, inside = null) {
       if (labelsEl.contains(node)) pen.fillRect(x - 2 - (parseFloat(node.style.getPropertyValue('--aside')) || 0), 'low' in node.dataset ? r.top - 8 : r.bottom + 4, 4, 4); // the place it means
     }
     paper[0].replaceChildren(el('p', {}, modelName), picture);
-    paper[1].textContent = `${NAME}, ${location.href}. Printed ${day(new Date())}. Texts made with AI tools; no anatomist has reviewed the atlas yet. Credits and licenses: ${LICENCES}`;
+    paper[1].textContent = `${NAME}, ${location.href}. Printed ${day(new Date())}. Made with help from AI tools; not yet reviewed by an anatomist. Credits and licenses: ${LICENCES}`;
   }, { signal: gone.signal });
 
   const publicApi = {

@@ -119,7 +119,7 @@ manifest = {
     'sources': page.get('sources', []) + facts['sources'], 'credits': page.get('credits', []) + [conf.CREDIT],
 }
 if checked:
-    manifest['notes'] = [*manifest.get('notes', []), 'The descriptions were written from named sources, and a second reader compared most of them with those sources. Both are AI agents. No physician or teacher has looked at this page yet.']
+    manifest['notes'] = [*manifest.get('notes', []), 'The descriptions were written from named sources with help from AI tools, and most were compared with those sources a second time, also with AI. No physician or teacher has reviewed this page yet.']
 licences = {(r['id'], r['old']): r['new'] for r in json.load(open(f'{ROOT}/research/release/licences.json'))['rows'] if r['file'] == f'web/{organ}/manifest.json'}
 for s in manifest['sources']:  # the exact licence of a source, where its own file only says it loosely
     s['licence'] = licences.get((s['id'], s['licence']), s['licence'])

@@ -5,12 +5,13 @@ export const NAME = 'Innerds'; // the one place where the name stands
 // For the owner to fill in, here and nowhere else; then: node tools/build_pages.mjs. As long as one is empty, the pages do without it.
 export const OWNER = 'Mathew Budnik'; // who runs the atlas: a name or a pen name
 export const REPORTS = 'https://github.com/mathewbudnik/innerds/issues'; // where to write about an error: a mail address or a web address
+export const MAIL = 'hello@innerds.org'; // where a message reaches the owner; forwarded by Cloudflare
 export const SITE = 'https://innerds.org/'; // where the atlas lies on the web, with a slash at its end
 export const HOME = new URL('../', import.meta.url).href; // the page that lists all models
 export const ABOUT = new URL('../about/', import.meta.url).href;
 export const LICENCES = new URL('../licences/', import.meta.url).href; // made by tools/build_release.mjs
 /** What a part's "status" is called on the page. */
-export const STATUS = { survives: 'Survives', reconstruction: 'Reconstruction', schematic: 'Schematic', approximate: 'Approximate', partial: 'Partly modeled', 'false-colour': 'False color' };
+export const STATUS = { survives: 'Survives', reconstruction: 'Reconstruction', schematic: 'Schematic', approximate: 'Approximate', partial: 'Adjusted shape', 'false-colour': 'False color' };
 
 /** The color of each body system (hue.css), and of the pages of its organs: eleven that nobody should mix up. The quiz and the sports have those of their fields on the home page. */
 const HUES = {

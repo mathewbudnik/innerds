@@ -1,6 +1,6 @@
 # What has been checked
 
-**Not yet reviewed by an anatomist. Not yet tried with students.**
+Most facts were compared with their sources a second time, with AI tools. No anatomist has reviewed the pages so far, and they have not been tried with students.
 
 {{review_table}}
 
@@ -8,9 +8,9 @@
 
 **Facts.** A fact has a label, a value and a named source. Facts of parts, joints, landmarks, spaces and muscle groups are counted; left and right share theirs. All pages together have {{facts}}: {{sourced}} from named sources, and {{measured}} on the whole body about the model itself, nearly all of them sizes a script measured on it.
 
-**Second reader.** Someone other than the writer opened the source and compared it with the fact. Writers and second readers were AI agents. No physician or teacher has looked at the facts yet. The date is that of the newest reading on the page; other facts of the page may have been read earlier. This is a check of the texts against their sources. It is not a review by an expert, and we do not call it one.
+**Second reader.** The source was opened again and compared with the fact, separately from the writing. Both the writing and this second reading were done with AI tools. No physician or teacher has reviewed the facts so far. The date is that of the newest reading on the page; other facts of the page may have been read earlier. This is a check of the texts against their sources. It is not a review by an expert, and we do not call it one.
 
-**Open.** Facts without a record of such a reading: {{open}}. A fact counts as open as soon as it is new, reworded or rests on another source, until a second reader has compared it. The record of what was read is kept fact by fact in `source/research/release/facts-read.json`.
+**Open.** Facts without a record of such a reading: {{open}}. The texts about sports are not in this count; part of them was compared only once, see [KNOWN-GAPS.md](KNOWN-GAPS.md). A fact counts as open as soon as it is new, reworded or rests on another source, until a second reader has compared it. The record of what was read is kept fact by fact in `source/research/release/facts-read.json`.
 
 **Only the abstract.** For about {{abstract_only}} facts only the abstract of the paper could be read, not the paper itself. The license line of the source, or its title, says so.
 
@@ -33,11 +33,11 @@ A part can say that it is not a true copy of a real one. This is how many do:
 - **Schematic:** a drawing that explains, not a likeness.
 - **Approximate:** the size or the place does not come from a measured drawing.
 - **Reconstruction:** built from published sizes or descriptions.
-- **Partly modeled:** a piece of the shape was added or redrawn by us. The note says which.
+- **Adjusted shape:** a piece of the shape was added or redrawn by us. The note says which.
 - **False color:** the color is a code.
 - **No mark:** no part of the page's making says otherwise. On the whole body the shape follows a scan, but it may have been joined, smoothed, moved, cut or colored by us.
 
-What is wrong or missing is listed page by page in [KNOWN-GAPS.md](KNOWN-GAPS.md).
+The known limits are listed page by page in [KNOWN-GAPS.md](KNOWN-GAPS.md).
 
 ## For programs
 

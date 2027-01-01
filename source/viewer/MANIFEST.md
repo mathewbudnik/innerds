@@ -189,7 +189,7 @@ After adding or changing a subject, run `node tools/build_gallery.mjs` (web/subj
 `node tools/check_subject.mjs <subject>` (every check above, plus the standard screenshots in `shots/<subject>/`),
 `node tools/build_search.mjs` (the search looks in `web/search.json`, not in the manifests) and, where parts, stages or quiz sets have changed,
 `node tools/check_quiz.mjs <subject>` (from which side each part of a set lies free, in `web/quiz.json`). Word groups, regions and quiz sets stand in `web/study.json`.
-It may also hold `"not_drawn": [{ "words": ["breast"], "text": "The breast is not in this atlas yet." }]`, which the search says when one of the words is typed, above whatever else it finds,
+It may also hold `"not_drawn": [{ "words": ["breast"], "text": "The breast is not in this atlas." }]`, which the search says when one of the words is typed, above whatever else it finds,
 and `"terms": [{ "word": "Flexion", "text": "Bending a joint, so that the angle gets smaller", "source": "S3" }]` for the sheet "Words for position and movement" under More on the body (`?sheet=terms`; the sources are those of the body's manifest).
 A quiz set may list points as well as parts: they are only asked by name, as a dot on their bone.
 

@@ -266,7 +266,7 @@
   .ex[data-sheet="sports"]:not([data-sports="list"]) .ex-sheet {
     height: 49%;
     max-height: none;
-    box-shadow: none;
+    box-shadow: var(--skirt);
   }
 }
 /* Where the panel is low, the two words stand on the line of the title, if there is room; then all six areas are in view on a phone. */

@@ -1,12 +1,12 @@
-# What we know to be wrong or missing
+# Known limits
 
-As of December 30, 2026. For each page: first what is wrong, then what is drawn or chosen, then what is missing. What is not listed was not noticed, or nobody looked. No anatomist has gone through the pages yet. Sizes were measured on the models by script and may have moved a little since.
+As of December 31, 2026. For each page: first what is off or differs from the usual, then what is drawn or chosen, then what is not included. There may be more that we have not spotted. No anatomist has gone through the pages so far. Sizes were measured on the models by script and may have moved a little since.
 
 If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Whole body
 
-**Wrong, or far from the usual**
+**Off, or different from the usual**
 
 - The common carotid arteries lie in front of the lower ends of the thyroid gland. They should lie beside and behind it.
 - Above the groin the femoral nerve runs through bowel and muscle: up to about 13 mm deep in the descending colon on the left, about 10 mm in psoas major.
@@ -34,12 +34,13 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 - The ears are the shell of the Ear page, made a little smaller to stand for the bare cartilage. The hollow at the upper front reached into the temporalis muscle and the temporal bone, so the ears stand 2.5 mm farther out than measured and the floor of the hollow up to 4 mm more. The lower edge is drawn after two figures in Gray's Anatomy of 1918.
 - The skin is not as measured everywhere. The groin is smoothed over. A deep fold in the left thigh is replaced by the shape of the right one. Both calves are pushed outward by up to 14 mm, because the calf muscles came through. Behind the bowl of each ear the skin of the head is pressed in, because it covered the bowl.
 - The number of fine nerves and of small vessels to the bowel is far lower than in life.
+- Quiz: the wrong answers to questions about facts are true facts of other parts. They were all read with AI tools, to take out those that would also be right, but not by a teacher.
 
-**Missing**
+**Not included**
 
 - A woman's whole body, breast, wisdom teeth.
-- Quiz: questions about facts exist for this page only. Their wrong answers are true facts of other parts; Claude, an AI model, read them all to take out those that would also be right. No teacher has. Skin, reproductive organs and the anal region are not asked here.
-- Quiz: no question asks yet what an organ does.
+- Quiz: questions about facts on the other pages, and on this page about skin, reproductive organs and the anal region.
+- Quiz: questions about what an organ does.
 - A text about a whole system, such as what digestion is and which way food takes. Only single parts and groups have texts.
 - The brachial plexus is one part. Points mark its three trunks and three cords; its divisions and side branches cannot be chosen one by one.
 - The oculomotor, trochlear and ophthalmic nerves are one part, the nerves of the orbit. Their paths cannot be shown one by one.
@@ -51,7 +52,7 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 
 ## Brain
 
-**Wrong, or far from the usual**
+**Off, or different from the usual**
 
 - A few shapes of the source have sizes that do not fit measured brains. They were kept, and their sheets say so.
 
@@ -63,11 +64,11 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 - The arterial circle is drawn complete. In many people a part of it is thin or missing.
 - Vessels, arachnoid mater, folia of the cerebellum, nerve roots, olfactory bulbs and pituitary gland are drawn.
 
-**Missing:** dura mater, choroid plexus, septum pellucidum, seven pairs of cranial nerves.
+**Not included:** dura mater, choroid plexus, septum pellucidum, seven pairs of cranial nerves.
 
 ## Heart
 
-**Wrong, or far from the usual**
+**Off, or different from the usual**
 
 - The walls are thicker than in life, as they are after death. The front wall of the right ventricle measures 4.0 mm; 2.8 is the average.
 - The rings of the mitral and tricuspid valves are wide, the left atrium and its auricle small.
@@ -78,11 +79,11 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 - Valve leaflets, chordae tendineae, papillary muscles, trabeculae and the windings of the coronary vessels are drawn by rule.
 - All four valves are shut at once. In life they never are.
 
-**Missing:** moderator band, pericardium, fibrous skeleton.
+**Not included:** moderator band, pericardium, fibrous skeleton.
 
 ## Lungs
 
-**Wrong, or far from the usual**
+**Off, or different from the usual**
 
 - The outline is that of a full breath in, the volume inside only that of a breath out (2.5 liters).
 - Right segments 4 and 5 are about one and a half times too large.
@@ -92,11 +93,11 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 
 - The borders of the segments were cut by the nearest branch. All fine twigs and cartilage plates are drawn by rule.
 
-**Missing:** the alveoli, and the pleura except round the root of each lung.
+**Not included:** the alveoli, and the pleura except round the root of each lung.
 
 ## Liver
 
-**Wrong, or far from the usual**
+**Off, or different from the usual**
 
 - The left hepatic vein runs between segments 2 and 3 here.
 - Segment 5 is small and segment 6 large.
@@ -109,7 +110,7 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 
 ## Kidney
 
-**Wrong, or far from the usual**
+**Off, or different from the usual**
 
 - The pyramids take up about half the room measured on scans (21 cm³ against 41).
 - The renal sinus is narrow.
@@ -120,7 +121,7 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 
 ## Stomach
 
-**Wrong, or far from the usual**
+**Off, or different from the usual**
 
 - The lesser curvature is short, 12 cm. The sheet names 20 cm, measured in living people by MRI; in men after death it was 28.
 - The fundus is low (5.4 cm above the inlet; 6 to 10 is usual). The folds stand twice as far apart as measured, and the wall is a little thick.
@@ -129,11 +130,11 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 
 - The course of the three muscle layers, the branches of the vessels and the twigs of the vagus nerve.
 
-**Missing:** lymph nodes in the fat along the curvatures.
+**Not included:** lymph nodes in the fat along the curvatures.
 
 ## Pancreas
 
-**Wrong, or far from the usual**
+**Off, or different from the usual**
 
 - The gland is small (52 cm³ against 72 on average) and its duct short (14.5 cm against 16.5).
 - The folds of the duodenum are low.
@@ -144,7 +145,7 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 
 ## Eye
 
-**Wrong, or far from the usual**
+**Off, or different from the usual**
 
 - The superior oblique lies at the edge of what has been measured.
 
@@ -155,7 +156,7 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 
 ## Ear
 
-**Wrong, or far from the usual**
+**Off, or different from the usual**
 
 - The bony semicircular canals are 1.1 to 1.6 mm wide; 0.8 is usual.
 
@@ -163,11 +164,11 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 
 - One ear made from several people. The inside of the cochlea, the slice with the hair cells, the nerves, the auditory tube and the small muscles are drawn from published sizes.
 
-**Missing:** ligaments of the ossicles, geniculate ganglion, endolymphatic duct.
+**Not included:** ligaments of the ossicles, geniculate ganglion, endolymphatic duct.
 
 ## Knee
 
-**Wrong, or far from the usual**
+**Off, or different from the usual**
 
 - The anterior cruciate ligament is too flat seen from the side (47 degrees; 55 is the average).
 - The infrapatellar fat pad is narrow (49 mm against 75).
@@ -180,7 +181,7 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 
 ## Muscle (biceps)
 
-**Wrong, or far from the usual**
+**Off, or different from the usual**
 
 - The sheet of tendon inside the muscle is 22 mm wide; 40 was measured.
 - In the enlarged views the seams between bundles are 3 to 7 times too wide, and the sarcomere is drawn too thick on purpose.
@@ -195,11 +196,11 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 
 - Everything. Two blocks of skin, built from published sizes and not from a scan.
 
-**Missing:** Merkel and Ruffini endings, stratum lucidum, lymph vessels.
+**Not included:** Merkel and Ruffini endings, stratum lucidum, lymph vessels.
 
 ## Lymph node
 
-**Wrong, or far from the usual**
+**Off, or different from the usual**
 
 - The venules and the cells of the follicle are two to three times too large.
 
@@ -209,7 +210,7 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 
 ## Male reproductive organs
 
-**Wrong, or far from the usual**
+**Off, or different from the usual**
 
 - The urethra is 18 cm long, below the average.
 
@@ -217,11 +218,11 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 
 - Tilt and height of the testes. The tints of the prostate's zones are a code.
 
-**Missing:** the appendix of the testis.
+**Not included:** the appendix of the testis.
 
 ## Female reproductive organs
 
-**Wrong, or far from the usual**
+**Off, or different from the usual**
 
 - The uterosacral and cardinal ligaments are too small, about half to two thirds of the measured length.
 - The wall of the vagina is too thick (3 to 5 mm against 2 to 3).
@@ -231,11 +232,11 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 
 - The organs are spread out as in a book, not as they lie in life. The page "Female pelvis" shows them in place.
 
-**Missing:** the labia and the skin.
+**Not included:** the labia and the skin.
 
 ## Female pelvis
 
-**Wrong, or far from the usual**
+**Off, or different from the usual**
 
 - The uterosacral and cardinal ligaments are about half as long as in dissections.
 - The gap in the pelvic floor is a third larger than the average.
@@ -246,7 +247,7 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 - The places of ovaries, tubes, bladder, urethra, rectum, clitoris and vestibular bulbs.
 - The sizes come from women who were lying down. Only the pelvis was turned upright.
 
-**Missing:** the loops of bowel that lie on the uterus, most of the fat, the skin.
+**Not included:** the loops of bowel that lie on the uterus, most of the fat, the skin.
 
 ## Sports
 
@@ -257,13 +258,14 @@ If you find something that is not here, please tell us: [CONTRIBUTING.md](CONTRI
 - The muscles at work come from small studies of single movements. They are not a full list of the muscles a sport uses.
 - For the shoulder in college swimmers the text and the table of the study disagree for women (31.3% and 36.8%). We use the table.
 - The signs of an injury, its severity and when to get help come from pages for the public of the NHS in the United Kingdom, the CDC, the American Academy of Orthopaedic Surgeons and, for concussion, the guideline for amateur sport in the United Kingdom, and from single studies. The times until athletes were back come from elite or college athletes with medical staff, so they do not foretell anybody's own recovery. No physician has read these texts.
-- One AI reader wrote and checked the signs, basketball, and four injuries: iliotibial band syndrome, bone stress injury, plantar fasciitis and concussion. Apart from "When to get help", no second reader has compared them with their sources yet. "When to get help" was compared with its sources three times by other AI readers on December 30, for all 14 injuries, and corrected after each reading. Nobody has read the corrections of the third reading.
+- The signs, basketball, and four injuries (iliotibial band syndrome, bone stress injury, plantar fasciitis and concussion) were compared with their sources only once, while they were written with AI tools. "When to get help" was compared three more times, for all 14 injuries, also with AI tools, and corrected each time. The last corrections were not read again.
 - Concussion: sources differ on what is an emergency. Our list joins those of the NHS, the CDC and the guideline for amateur sport in the United Kingdom (2024), and follows the stricter one. So it is longer than any single one of them.
 - Not every injury has a line on how serious it can be, because we found no source we could read for it.
+- For several papers on college sports in the United States only the abstract could be opened for the second reading.
 
-**Missing:** all sports but running, soccer, basketball and swimming. For several papers on college sports in the United States our second reader could open only the abstract.
+**Not included:** all sports but running, soccer, basketball and swimming.
 
 ## Sources and tests
 
 - For some facts only the abstract of a paper could be read, and many rest on Gray's Anatomy of 1918 alone. [REVIEW-STATUS.md](REVIEW-STATUS.md) gives the numbers.
-- The atlas has not been tried on a real phone.
+- Phones: tested on a simulated iPhone and in phone-size windows, not on many different phones.

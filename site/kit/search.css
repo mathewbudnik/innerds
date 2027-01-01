@@ -32,7 +32,7 @@
   top: calc(max(12px, env(safe-area-inset-top)) + 56px);
   left: 16px;
   right: 16px;
-  max-height: calc(100% - 76px - var(--keys, 0px)); /* --keys: what the keyboard of a phone takes */
+  max-height: calc(100% - 64px - max(12px, env(safe-area-inset-top)) - var(--keys, 0px)); /* --keys: what the keyboard of a phone takes */
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;

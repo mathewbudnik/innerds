@@ -16,7 +16,7 @@ You need this only to change a model or a text. To look at the atlas, `site/` is
 | `vendor/` | one file of three.js that only the builders need: the meshoptimizer simplifier, with its license |
 | `DOWNLOADS.md` | files to fetch again: what, license, address |
 
-What is wrong or missing in the models is listed in `../KNOWN-GAPS.md`. Notes and remarks between the people who made it are left out. Some comments still name helpers or pictures that are not here.
+The known limits of the models are listed in `../KNOWN-GAPS.md`. Notes and remarks between the people who made it are left out. Some comments still name helpers or pictures that are not here.
 
 ## You need
 

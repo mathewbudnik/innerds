@@ -31,4 +31,4 @@ I agree in writing that these stand on the page and in the review status:   yes 
 Do you have a stake in this atlas or in a competing one?
 ```
 
-Send it as an issue at https://github.com/mathewbudnik/innerds/issues. Issues are public. Without a "yes" your name is not kept with the remarks and not shown anywhere.
+Send it to hello@innerds.org, or as an issue at https://github.com/mathewbudnik/innerds/issues. Issues are public. Without a "yes" your name is not kept with the remarks and not shown anywhere.

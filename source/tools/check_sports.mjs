@@ -141,14 +141,14 @@ const run = async (device) => {
         await lit(drawn, here);
         await layout(here);
         must(String(await page.locator('[data-fold]').evaluateAll((all) => all.map((n) => n.dataset.fold))) === String(its.map((i) => i.id)), `${here}: other injuries than in the data`);
-        if (!its.length) must((await page.locator('.ex-sheet').innerText()).includes('No injuries written for this area yet.'), `${here}: it is not said that there are no injuries`);
+        if (!its.length) must((await page.locator('.ex-sheet').innerText()).includes('Single injuries are not described for it.'), `${here}: it is not said that there are no injuries`);
         for (const id of row.care ?? []) must((await page.locator('.ex-sports-help').innerText()).includes(data.facts[id].text), `${here}: no ${id}`);
         for (const injury of count === sport.counts[0] ? its : []) {
           await press(`[data-fold="${injury.id}"]`);
           const says = await page.locator('.ex-sheet').innerText();
           for (const id of [...injury.what, ...injury.how, ...injury.signs, ...injury.grade, ...injury.care, ...injury.share[sport.id]]) for (const line of lines(id)) must(says.includes(line), `${here}, ${injury.title}: no ${id}: ${line}`);
           must((await page.locator(`[data-fold="${injury.id}"] + div h4`).first().innerText()) === 'When to get help', `${here}, ${injury.title}: when to get help is not told first`);
-          must(says.includes('not yet read by a physician'), `${here}, ${injury.title}: it is not said that no physician has read it`);
+          must(says.includes('not reviewed by a physician'), `${here}, ${injury.title}: it is not said that no physician has read it`);
           for (const id of [...injury.what, ...injury.how, ...injury.signs, ...injury.grade, ...injury.care].flatMap((f) => data.facts[f].source)) must(says.includes(data.sources[id].title), `${here}, ${injury.title}: no source ${id}`);
           await lit(injury.ids, `${here}, ${injury.title}`, true, injury.beside);
           await layout(`${here}, ${injury.title}`);

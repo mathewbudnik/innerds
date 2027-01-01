@@ -55285,7 +55285,7 @@
   "Joints, landmarks and spaces have no shape of their own: a dot marks where each lies on this body. The middle of a space was judged by eye, halfway between its borders.",
   "Red, blue and violet on the vessels are a code, not their real color: oxygen-rich blood, oxygen-poor blood, and blood on its way from the intestines to the liver.",
   "The organs one can look into are models of their own, built from other people’s scans and published sizes, and scaled to fit this body.",
-  "The descriptions were written from named sources, and a second reader compared most of them with those sources. Both are AI agents. No physician or teacher has looked at this page yet. Where no newer source was free to use, lengths and counts come from Gray’s Anatomy of 1918 and may differ a little from today’s figures. This is for learning, not for medical decisions."
+  "The descriptions were written from named sources with help from AI tools, and most were compared with those sources a second time, also with AI. No physician or teacher has reviewed this page yet. Where no newer source was free to use, lengths and counts come from Gray’s Anatomy of 1918 and may differ a little from today’s figures. This is for learning, not for medical decisions."
  ],
  "sources": [
   {

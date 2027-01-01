@@ -1,6 +1,6 @@
 # Watching 5 to 8 students
 
-**Why.** Until this has happened, the atlas says "not yet tried with students". We want to see where people get stuck. We do not test the students, and this does not show whether anybody learns more.
+**Why.** Until this has happened, the atlas says that it has not been tried with students. We want to see where people get stuck. We do not test the students, and this does not show whether anybody learns more.
 
 **Who.** 5 to 8 adults who study anatomy or start soon. They use their own phones, one at a time, about 20 minutes each. Ask first whether your school wants to approve this. For anyone under 18 the school and the parents have to agree.
 

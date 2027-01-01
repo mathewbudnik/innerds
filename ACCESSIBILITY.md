@@ -2,7 +2,7 @@
 
 We want everybody to be able to use the atlas. The aim is WCAG 2.2, level AA. We do not claim to have reached it: nobody has audited the whole atlas, and nobody who depends on it has tried it yet.
 
-Something in your way? [Open an issue](https://github.com/mathewbudnik/innerds/issues).
+Something in your way? Write to hello@innerds.org or [open an issue](https://github.com/mathewbudnik/innerds/issues).
 
 ## What was tested
 
@@ -15,7 +15,7 @@ On December 29, 2026, by script and by looking at pictures of the screen, in Chr
 
 A few pages were also opened in WebKit, the engine of Safari: the heart, and the body with one part.
 
-**Not tested:** a real phone or tablet, a screen reader (VoiceOver, TalkBack, NVDA, JAWS), voice control, switch control, Windows, the Safari app, and Firefox.
+**Not tested:** a screen reader (VoiceOver, TalkBack, NVDA, JAWS), voice control, switch control, Windows, and Firefox. Phones were tested as a simulated iPhone with Safari and as phone-size windows in Chrome.
 
 ## What works
 

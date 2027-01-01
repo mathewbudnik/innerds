@@ -7,7 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { NAME, OWNER, REPORTS, SITE } from '../web/kit/atlas.js';
+import { MAIL, NAME, OWNER, REPORTS, SITE } from '../web/kit/atlas.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const web = path.join(root, 'web');
@@ -79,7 +79,7 @@ const byAnatomist = review.filter((r) => r.anatomist).length;
 
 const gaps = text('release-docs/KNOWN-GAPS.md');
 const inline = (s) => safe(s).replace(/ ?\[REVIEW-STATUS\.md\]\([^)]*\) gives the numbers\./, ' <a href="../licences/#review-status">What has been checked</a> gives the numbers.').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
-const known = gaps.split(/^## /m).slice(1).map((section, i) => {
+const known = gaps.split(/^## /m).slice(1).map((section) => {
   const [title, ...lines] = section.trim().split('\n');
   let items = 0;
   const out = [];
@@ -94,27 +94,27 @@ const known = gaps.split(/^## /m).slice(1).map((section, i) => {
     items++;
   }
   end();
-  return `<details${i ? '' : ' open'}><summary>${inline(title)}<span>${items}</span></summary>${out.join('')}</details>`;
+  return `<details><summary>${inline(title)}<span>${items}</span></summary>${out.join('')}</details>`;
 });
 const address = REPORTS && `<a href="${safe(REPORTS.includes('://') ? REPORTS : `mailto:${REPORTS}`)}">${safe(REPORTS)}</a>`;
 const words = [
   '<section id="what">',
   '<h2>What it is</h2>',
-  `<p>${safe(NAME)} is a free, open source atlas of the human body in 3D, for students and teachers${OWNER ? `, run by ${safe(OWNER)}` : ''}. It has ${pages.length} pages: a whole body, and ${pages.length - 1} close-ups you can look into and take apart.</p>`,
+  `<p>${safe(NAME)} is a free, open source atlas of the human body in 3D, for students and teachers. It has ${pages.length} pages: a whole body, and ${pages.length - 1} close-ups you can look into and take apart.</p>`,
   '<p>There is no account, no ads and no tracking by us. Quiz results stay in your own browser. <a href="#teachers">For teachers and parents</a> says what the host sees.</p>',
   '<p>What it is not:</p>',
   '<ul>',
-  '<li>It is no medical advice. Do not use it for diagnosis, treatment, planning an operation or emergencies. Ask a health professional.</li>',
-  '<li>It is no promise of better grades. No study has tested it.</li>',
-  "<li>It is not everybody's body. The whole body is one man's, and bodies differ. A woman's organs have their own pages. The breast is not in the atlas yet.</li>",
+  '<li>It is not medical advice. Do not use it for diagnosis, treatment, planning an operation or emergencies. Ask a health professional.</li>',
+  '<li>It is not a promise of better grades. No study has tested it.</li>',
+  "<li>It is not everybody's body. The whole body is one man's, and bodies differ. A woman's organs have their own pages. The breast is not included.</li>",
   '<li>Not everything is a scan. Some parts are drawn after measurements, some by rule. Their sheet says so.</li>',
   '</ul>',
   '</section>',
   '<section id="who">',
   '<h2>Who makes it</h2>',
-  `<p>${OWNER ? `${safe(OWNER)} runs the atlas.` : 'The atlas is not published yet. The name of the person who runs it will stand here.'}</p>`,
-  `<p>The texts, and most of the shapes that are not from a scan, were made with AI tools. A second AI reader compared most of the facts with their sources.${unread === '0' ? '' : ` For ${unread} facts there is no record of that.`}</p>`,
-  `<p>${byAnatomist ? `An anatomist has reviewed ${byAnatomist} of the ${pages.length} pages.` : 'No anatomist, physician or teacher has reviewed the atlas yet.'} The makers of the sources have not reviewed or endorsed it either. It has not been tried with students yet. <a href="../licences/#review-status">What has been checked</a> says it page by page.</p>`,
+  `<p>${safe(NAME)} is ${safe(OWNER)}'s project. The idea, the direction and the calls on what goes in, how it looks and how it works are Mathew's. So is the rule that every fact has to name its source.</p>`,
+  `<p>AI tools helped a lot along the way: with researching and writing the texts, building most of the shapes that are not from a scan, and comparing most of the facts with their sources a second time.${unread === '0' ? '' : ` For ${unread} facts there is no record of that.`} The scans, studies and books behind it all are the work of many other people. <a href="../licences/#credits">Credits</a> names them. They have not reviewed or endorsed the atlas.</p>`,
+  `<p>${byAnatomist ? `An anatomist has reviewed ${byAnatomist} of the ${pages.length} pages.` : 'No anatomist, physician or teacher has reviewed it so far.'} If you are one and would like to take a look, please write to <a href="mailto:${MAIL}">${MAIL}</a>. <a href="../licences/#review-status">What has been checked</a> goes page by page.</p>`,
   '</section>',
   '<section id="sources">',
   '<h2>Sources</h2>',
@@ -123,9 +123,9 @@ const words = [
   '<p>The shapes come from open scans and published measurements. <a href="../licences/#credits">Credits</a> names whose shapes, pictures and code these are, and <a href="../licences/">Licenses</a> what you may do with them.</p>',
   '</section>',
   '<section id="known-errors">',
-  '<h2>Known errors</h2>',
-  '<p>This is what we know to be wrong, what was drawn or chosen instead of measured, and what is missing. It stands here so that you know what not to rely on. What is not listed was not noticed, or nobody looked. Sizes were measured on the models by script and may have moved a little since.</p>',
-  '<p>If you find something that is not here, <a href="#report">tell us</a>.</p>',
+  '<h2>Known limits</h2>',
+  '<p>No model matches every body. Here is where this one is off or differs from the usual, what was drawn or chosen instead of measured, and what is not included, so that you know what not to rely on. There may be more that we have not spotted. Sizes were measured on the models by script and may have moved a little since.</p>',
+  '<p>Found something that is not here? <a href="#report">Tell us</a>.</p>',
   `<p>Last updated ${gaps.match(/^As of ([A-Z][a-z]+ \d+, \d{4})/m)[1]}</p>`,
   ...known,
   '</section>',
@@ -135,7 +135,7 @@ const words = [
   '<ol>',
   '<li>Open the part in the atlas, tap "More facts", then "Report an error" at the end. Its name and address then stand in the lines below.</li>',
   '<li>Add what is wrong, and where you read otherwise: a book with its page, or a link.</li>',
-  `<li>${address ? `Open a new issue at ${address} and paste the lines there. It is public, and you need a free GitHub account. For now there is no other way.` : 'Copy the lines and keep them. There is no address for reports yet, because the atlas is not published. It will stand here.'}</li>`,
+  `<li>${address ? `Send the lines to <a href="mailto:${MAIL}">${MAIL}</a>. Or open a public issue at ${address}, which needs a free GitHub account.` : 'Copy the lines and keep them. There is no address for reports yet, because the atlas is not published. It will stand here.'}</li>`,
   '</ol>',
   '<pre class="ab-lines">Part:',
   'What is wrong:',
@@ -143,7 +143,7 @@ const words = [
   '<button class="ab-copy" type="button" hidden>Copy</button>',
   '</section>',
 ];
-const about = between(text('web/about/index.html'), 'head', head({ dir: 'about/', title: `About: ${NAME}`, line: 'What the atlas is, who makes it, where the facts come from, what we know to be wrong, and how to report an error.', alt: FIGURE }));
+const about = between(text('web/about/index.html'), 'head', head({ dir: 'about/', title: `About: ${NAME}`, line: 'What the atlas is, who makes it, where the facts come from, where the model has its limits, and how to report an error.', alt: FIGURE }));
 write('about/index.html', between(about, 'words', words).replace(/^ +(What is wrong:|Where I read otherwise:)/gm, '$1'));
 
 // ---- the atlas as an app ----
